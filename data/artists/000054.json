@@ -1,0 +1,768 @@
+{
+ "id": 54,
+ "name": "KOKIA",
+ "kana": null,
+ "roma": "Kokia",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "東京都",
+ "qid": "Q285832",
+ "mbid": "9e090eeb-8e2b-441c-b892-5dad97b67fee",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "LAYERS ～lights and shadows～ 森羅万象",
+   "kind": "Album",
+   "date": "2026-02-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6Dz6HOqMLlHIyJvxbH3oz2"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1876187848"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_nsGeXPJYgqBZ6HE_i71wOkw25EgShAygw"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb000000000505e277"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/32771a41866e84d26748"
+    }
+   ]
+  },
+  {
+   "title": "essence -25th Anniversary All Time Best-",
+   "kind": "Album",
+   "date": "2024-11-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4IRBCsxLOwiLPeTYYigh3d"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1777389593"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-66021/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/666353331"
+    }
+   ]
+  },
+  {
+   "title": "KOKIA 25th Anniversary Best Album「The Lighthouse」",
+   "kind": "Album",
+   "date": "2023-09-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1717399325"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/514638362"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/329949421"
+    }
+   ]
+  },
+  {
+   "title": "pieces 2",
+   "kind": "Album",
+   "date": "2022-12-28",
+   "links": []
+  },
+  {
+   "title": "Animal CD Vol. 4",
+   "kind": "Album",
+   "date": "2022-09-30",
+   "links": []
+  },
+  {
+   "title": "Late blooming Cherry blossoms",
+   "kind": "Single",
+   "date": "2022-06-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0QknB39jFypfPAydkZyqOY"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1631092948"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/329495017"
+    }
+   ]
+  },
+  {
+   "title": "銀のキツネと金の紅茶を",
+   "kind": "EP",
+   "date": "2022-05-23",
+   "links": []
+  },
+  {
+   "title": "I would have golden tea with a silver fox during being lost",
+   "kind": "Single",
+   "date": "2022-05-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0g0O7KoFYvfoYvrbijZrAm"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1622726699"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/316466177"
+    }
+   ]
+  },
+  {
+   "title": "この世界のかたすみで",
+   "kind": "EP",
+   "date": "2021-04-12",
+   "links": []
+  },
+  {
+   "title": "翼を広げて",
+   "kind": "Single",
+   "date": "2021-03-18",
+   "links": []
+  },
+  {
+   "title": "子の空であなたお待ってる",
+   "kind": "Single",
+   "date": "2021-03-18",
+   "links": []
+  },
+  {
+   "title": "星のうた 風のなか",
+   "kind": "EP",
+   "date": "2020-09-17",
+   "links": []
+  },
+  {
+   "title": "フクロウ",
+   "kind": "Single",
+   "date": "2020-09-09",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5bXjYOgdi49OERrBvttXCr"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000683944/"
+    }
+   ]
+  },
+  {
+   "title": "Isolated Island",
+   "kind": "Single",
+   "date": "2020-09-09",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/50lmKwMRd8LVQ1jkaRFydi"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1605974962"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/288804362"
+    }
+   ]
+  },
+  {
+   "title": "Animal CD Vol. 3",
+   "kind": "Album",
+   "date": "2020-08-27",
+   "links": []
+  },
+  {
+   "title": "Watching from Above vol.2",
+   "kind": "Album",
+   "date": "2019-09-07",
+   "links": []
+  },
+  {
+   "title": "Tokyo Mermaid",
+   "kind": "Album",
+   "date": "2018-04-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1369897592"
+    }
+   ]
+  },
+  {
+   "title": "EVOLVE to LOVE –20 years Anniversary BEST–",
+   "kind": "Album",
+   "date": "2018-02-21",
+   "links": []
+  },
+  {
+   "title": "Animal CD Vol. 2",
+   "kind": "Album",
+   "date": "2018",
+   "links": []
+  },
+  {
+   "title": "Nostalgia",
+   "kind": "Single",
+   "date": "2017-10-11",
+   "links": []
+  },
+  {
+   "title": "Animal CD Vol. 1",
+   "kind": "Album",
+   "date": "2017-09-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2IEnTAaD4m44D1q8CgAztu"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1650588708"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/457480645"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/301663879"
+    }
+   ]
+  },
+  {
+   "title": "LAYERS~lights and shadows~ 森羅万象",
+   "kind": "Album",
+   "date": "2017-01-23",
+   "links": []
+  },
+  {
+   "title": "偽りの空の先にあるもの",
+   "kind": "Single",
+   "date": "2016-09-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1144831956"
+    }
+   ]
+  },
+  {
+   "title": "Watching from Above",
+   "kind": "Album",
+   "date": "2016-04-01",
+   "links": []
+  },
+  {
+   "title": "I Found You",
+   "kind": "Album",
+   "date": "2015-03-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4OZ2sPSCqP904pPsEI0CSU"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/971967529"
+    }
+   ]
+  },
+  {
+   "title": "COLOR OF LIFE",
+   "kind": "Album",
+   "date": "2014-02-12",
+   "links": []
+  },
+  {
+   "title": "記憶の光",
+   "kind": "Single",
+   "date": "2013-03-27",
+   "links": []
+  },
+  {
+   "title": "Where to go my love?",
+   "kind": "Album",
+   "date": "2013-03-20",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-64012_F/"
+    }
+   ]
+  },
+  {
+   "title": "Battle of destiny",
+   "kind": "Single",
+   "date": "2013-02-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/battle-of-destiny-single/604946851"
+    }
+   ]
+  },
+  {
+   "title": "コンサートツアー2012「History」",
+   "kind": "Album",
+   "date": "2012-08-31",
+   "links": []
+  },
+  {
+   "title": "心ばかり",
+   "kind": "Album",
+   "date": "2012-03-07",
+   "links": []
+  },
+  {
+   "title": "music like a prayer",
+   "kind": "Album",
+   "date": "2012-03-07",
+   "links": []
+  },
+  {
+   "title": "至学館高等学校校歌『夢追人』",
+   "kind": "Single",
+   "date": "2012-03-01",
+   "links": []
+  },
+  {
+   "title": "光をあつめて",
+   "kind": "Single",
+   "date": "2012-01-25",
+   "links": []
+  },
+  {
+   "title": "New Day, New Life",
+   "kind": "Single",
+   "date": "2012-01-25",
+   "links": []
+  },
+  {
+   "title": "Memorial days",
+   "kind": "Single",
+   "date": "2012-01-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0fPBoESnGFyPT2dFRTuUOl"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1690740932"
+    }
+   ]
+  },
+  {
+   "title": "世界を包む Ribbon in our heart",
+   "kind": "Single",
+   "date": "2011-11-23",
+   "links": []
+  },
+  {
+   "title": "pieces",
+   "kind": "Album",
+   "date": "2011-08-24",
+   "links": []
+  },
+  {
+   "title": "moment",
+   "kind": "Album",
+   "date": "2011-05-18",
+   "links": []
+  },
+  {
+   "title": "桜の樹の下／光の方へ",
+   "kind": "Single",
+   "date": "2011-04-27",
+   "links": []
+  },
+  {
+   "title": "Road to Glory~long journey~",
+   "kind": "Single",
+   "date": "2010-10-27",
+   "links": []
+  },
+  {
+   "title": "Musique a la Carte",
+   "kind": "Album",
+   "date": "2010-09-15",
+   "links": []
+  },
+  {
+   "title": "\"文学少女\" メモワール サウンドトラックI -夢見る少女の前奏曲 (プレリュード)-",
+   "kind": "Album",
+   "date": "2010-07-07",
+   "links": []
+  },
+  {
+   "title": "Fate",
+   "kind": "Single",
+   "date": "2010-05-26",
+   "links": []
+  },
+  {
+   "title": "REAL WORLD",
+   "kind": "Album",
+   "date": "2010-03-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/fr/album/id361119275"
+    }
+   ]
+  },
+  {
+   "title": "孤独な生きもの/あの日の私に",
+   "kind": "Single",
+   "date": "2010-03-17",
+   "links": []
+  },
+  {
+   "title": "Coquillage 〜The Best Collection II〜",
+   "kind": "Album",
+   "date": "2009-12-02",
+   "links": []
+  },
+  {
+   "title": "single mother/クリスマスの響き",
+   "kind": "EP",
+   "date": "2009-11-18",
+   "links": []
+  },
+  {
+   "title": "Transparent",
+   "kind": "Single",
+   "date": "2009-08-26",
+   "links": []
+  },
+  {
+   "title": "君をさがして／last love song",
+   "kind": "Single",
+   "date": "2009-08-05",
+   "links": []
+  },
+  {
+   "title": "KARMA",
+   "kind": "Single",
+   "date": "2009-04-22",
+   "links": []
+  },
+  {
+   "title": "KOKIA∞AKIKO〜balance〜",
+   "kind": "Album",
+   "date": "2009-03-18",
+   "links": []
+  },
+  {
+   "title": "AKIKO∞KOKIA〜balance〜",
+   "kind": "Album",
+   "date": "2009-03-18",
+   "links": []
+  },
+  {
+   "title": "Love Tears",
+   "kind": "EP",
+   "date": "2008-12-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id297097542"
+    }
+   ]
+  },
+  {
+   "title": "Christmas Gift",
+   "kind": "Album",
+   "date": "2008-11-12",
+   "links": []
+  },
+  {
+   "title": "Fairy Dance ～KOKIA meets Ireland～",
+   "kind": "Album",
+   "date": "2008-09-24",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VEAHD-11113_F/"
+    }
+   ]
+  },
+  {
+   "title": "KOKIA complete collection 1998-1999",
+   "kind": "Album",
+   "date": "2008-09-17",
+   "links": []
+  },
+  {
+   "title": "The VOICE: 10th anniversary concert",
+   "kind": "Album",
+   "date": "2008-07-16",
+   "links": []
+  },
+  {
+   "title": "The VOICE",
+   "kind": "Album",
+   "date": "2008-02-20",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-62758_F/"
+    }
+   ]
+  },
+  {
+   "title": "たった1つの想い",
+   "kind": "Single",
+   "date": "2008-01-23",
+   "links": []
+  },
+  {
+   "title": "Follow the Nightingale",
+   "kind": "Single",
+   "date": "2007-11-21",
+   "links": []
+  },
+  {
+   "title": "私にできること",
+   "kind": "Single",
+   "date": "2007-09-16",
+   "links": []
+  },
+  {
+   "title": "Les couleurs de Paris",
+   "kind": "Album",
+   "date": "2007-05-05",
+   "links": []
+  },
+  {
+   "title": "ありがとう…",
+   "kind": "Single",
+   "date": "2007-03-16",
+   "links": []
+  },
+  {
+   "title": "aigakikoeru",
+   "kind": "Album",
+   "date": "2006-11-29",
+   "links": []
+  },
+  {
+   "title": "pearl 〜The Best Collection〜",
+   "kind": "Album",
+   "date": "2006-02-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/album/118215709"
+    }
+   ]
+  },
+  {
+   "title": "愛のメロディー／調和oto ～with reflection～",
+   "kind": "Single",
+   "date": "2006-01-01",
+   "links": []
+  },
+  {
+   "title": "time to say goodbye",
+   "kind": "Single",
+   "date": "2005-07-21",
+   "links": []
+  },
+  {
+   "title": "dandelion",
+   "kind": "Single",
+   "date": "2005-02-23",
+   "links": []
+  },
+  {
+   "title": "歌がチカラ",
+   "kind": "Album",
+   "date": "2004-07-21",
+   "links": []
+  },
+  {
+   "title": "夢がチカラ",
+   "kind": "Single",
+   "date": "2004-06-23",
+   "links": []
+  },
+  {
+   "title": "So Much Love for You",
+   "kind": "Single",
+   "date": "2004-04-21",
+   "links": []
+  },
+  {
+   "title": "Remember me",
+   "kind": "Album",
+   "date": "2003-11-12",
+   "links": []
+  },
+  {
+   "title": "The Power of Smile ／ Remember the kiss",
+   "kind": "Single",
+   "date": "2003-09-24",
+   "links": []
+  },
+  {
+   "title": "かわらないこと 〜Since 1976〜",
+   "kind": "Single",
+   "date": "2003-05-21",
+   "links": []
+  },
+  {
+   "title": "人間ってそんなものね",
+   "kind": "Single",
+   "date": "2002-01-23",
+   "links": []
+  },
+  {
+   "title": "trip trip",
+   "kind": "Album",
+   "date": "2002-01-09",
+   "links": []
+  },
+  {
+   "title": "天使",
+   "kind": "Single",
+   "date": "2001-11-21",
+   "links": []
+  },
+  {
+   "title": "Say Hi!!",
+   "kind": "Single",
+   "date": "2001-08-22",
+   "links": []
+  },
+  {
+   "title": "tomoni",
+   "kind": "Single",
+   "date": "2001-05-23",
+   "links": []
+  },
+  {
+   "title": "melody",
+   "kind": "Single",
+   "date": "2000-09-21",
+   "links": []
+  },
+  {
+   "title": "goes on forever",
+   "kind": "Single",
+   "date": "2000-07-26",
+   "links": []
+  },
+  {
+   "title": "songbird",
+   "kind": "Album",
+   "date": "1999-07-16",
+   "links": []
+  },
+  {
+   "title": "ありがとう…",
+   "kind": "Single",
+   "date": "1999-06-17",
+   "links": []
+  },
+  {
+   "title": "Tears in Love",
+   "kind": "Single",
+   "date": "1998-11-18",
+   "links": []
+  },
+  {
+   "title": "愛の輪郭",
+   "kind": "Single",
+   "date": "1998-05-21",
+   "links": []
+  },
+  {
+   "title": "愛しているから",
+   "kind": "Single",
+   "date": "1998-04-29",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174972576271f8680f62f6e584a",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.kokia.com"
+  },
+  {
+   "type": "blog",
+   "url": "http://www.kokia.com/blog/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/kokia_info"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/kokia_musician/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/KOKIAofficial"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UC7Nj69kzQ3ARDEuetOibj6A"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/0gUsuVOGa73jzUAJ0WEJgo"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1525532329"
+  },
+  {
+   "type": "ytmusic",
+   "url": "https://music.youtube.com/channel/UC5Xuv8f7gxHUl-fcm1gLJ7A"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/16096"
+  },
+  {
+   "type": "tidal",
+   "url": "https://tidal.com/artist/4132027"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/KOKIA"
+  }
+ ],
+ "updated": "2026-12-16"
+}

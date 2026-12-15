@@ -1,0 +1,1305 @@
+{
+ "id": 55,
+ "name": "aiko",
+ "kana": "あいこ",
+ "roma": "Aiko",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "大阪府",
+ "qid": "Q284066",
+ "mbid": "53e90c12-6ad0-4d1e-ad5b-f2e5d0059946",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "最後に熱い日々を狂わしき想いで",
+   "kind": "Album",
+   "date": "2026-10-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4q5OSaJVTrfLYcVeOOQAbM"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/6813318544"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/1081350242"
+    }
+   ]
+  },
+  {
+   "title": "Cry High Fly",
+   "kind": "Single",
+   "date": "2026-01-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1860516112"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/875109582"
+    }
+   ]
+  },
+  {
+   "title": "シネマ/カプセル",
+   "kind": "Single",
+   "date": "2025-04-30",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6SJrdmcFtXB3UMAvmS48Bz"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1808844367"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/744192371"
+    }
+   ]
+  },
+  {
+   "title": "cinema/capsule",
+   "kind": "EP",
+   "date": "2025-04-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cinema-capsule-ep/1808844367"
+    }
+   ]
+  },
+  {
+   "title": "カプセル",
+   "kind": "Single",
+   "date": "2025-04-09",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1mqpKVbPTX1VVDHzn8oU3t"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1803534461"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/730696841"
+    }
+   ]
+  },
+  {
+   "title": "capsule",
+   "kind": "Single",
+   "date": "2025-04-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/capsule-single/1803534461"
+    }
+   ]
+  },
+  {
+   "title": "シネマ",
+   "kind": "Single",
+   "date": "2025-01-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5Mzn1FhD3v7UF8e2B7bvKI"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1787246847"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-06231/"
+    }
+   ]
+  },
+  {
+   "title": "cinema",
+   "kind": "Single",
+   "date": "2025-01-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cinema-single/1787246847"
+    }
+   ]
+  },
+  {
+   "title": "残心残暑",
+   "kind": "Album",
+   "date": "2024-08-28",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7jP1J26XhTXiLzVAIcDc0D"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1760698642"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_lmb16GXQe3EljYe8vNbQd4UzuVgBTXeao"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.com/albums/B0DBZFTWKV"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCCA-15034/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/623838881"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/379742282"
+    }
+   ]
+  },
+  {
+   "title": "相思相愛",
+   "kind": "Single",
+   "date": "2024-04-12",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4gvyW8861hllsH1hKlw4q6"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1741310908"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-05714_F/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/573641951"
+    }
+   ]
+  },
+  {
+   "title": "星の降る日に",
+   "kind": "Single",
+   "date": "2023-11-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1FlBbo3OAyLReiNrDcx7jN"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1713851613"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_mYRdL15jpIAV8nDlCARTJS3im2rJe5n0Q"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2003851073/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCCA-15028/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/505340801"
+    }
+   ]
+  },
+  {
+   "title": "ラジオ",
+   "kind": "Single",
+   "date": "2023-11-03",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/26vIvuoyMCPaYRC2ezOh1e"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1712597712"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1020306046/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-05469/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/502088951"
+    }
+   ]
+  },
+  {
+   "title": "いつ逢えたら",
+   "kind": "Single",
+   "date": "2023-04-11",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2ObLoP9QlsMdbU1O0KssLI"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1678574606"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_kKa7lV0V1PsWpL-P0KmH6MCCooHv6NZeE"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A1025718527/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-04892/"
+    }
+   ]
+  },
+  {
+   "title": "今の二人をお互いが見てる",
+   "kind": "Album",
+   "date": "2023-03-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5jpVyUJmD6OAcXP8VXcQP8"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1676396993"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCCA-15025/"
+    }
+   ]
+  },
+  {
+   "title": "あかときリロード",
+   "kind": "Single",
+   "date": "2023-01-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1659809876"
+    }
+   ]
+  },
+  {
+   "title": "果てしない二人",
+   "kind": "Single",
+   "date": "2022-10-12",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3lsFV7fRAbrkA5HV3VLIj4"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1646930480"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCCA-15008/"
+    }
+   ]
+  },
+  {
+   "title": "夏恋のライフ",
+   "kind": "Single",
+   "date": "2022-09-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%8F%E6%81%8B%E3%81%AE%E3%83%A9%E3%82%A4%E3%83%95-single/1642748983"
+    }
+   ]
+  },
+  {
+   "title": "ねがう夜",
+   "kind": "Single",
+   "date": "2022-04-13",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4bakxnFZ4TVWz6duQH8Nut"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1619032518"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCCA-15007/"
+    }
+   ]
+  },
+  {
+   "title": "食べた愛/あたしたち",
+   "kind": "EP",
+   "date": "2021-09-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1584275358"
+    }
+   ]
+  },
+  {
+   "title": "どうしたって伝えられないから",
+   "kind": "Album",
+   "date": "2021-03-03",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6iAm7kOVHDz2qKzsuGsfe3"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1552197074"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B08VWHRH7W"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A1015841658/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCCA-15014_F/"
+    }
+   ]
+  },
+  {
+   "title": "ハニーメモリー",
+   "kind": "Single",
+   "date": "2020-10-09",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6K86hT4dBXw2gIHsffM8Xk"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1533401114"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCCA-15002/"
+    }
+   ]
+  },
+  {
+   "title": "青空",
+   "kind": "Single",
+   "date": "2020-02-26",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0XfvsBnBx12x6dIGtxTVp7"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1498904468"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/171904142"
+    }
+   ]
+  },
+  {
+   "title": "aikoの詩。",
+   "kind": "Album",
+   "date": "2019-06-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/aiko%E3%81%AE%E8%A9%A9/1499635026"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2001677929/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCCA-15020_F/"
+    }
+   ]
+  },
+  {
+   "title": "湿った夏の始まり",
+   "kind": "Album",
+   "date": "2018-06-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0XiH5wf8IAI9h0sM8f0PtN"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1445107024"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2001376624/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCCA-15013_F/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/132665822"
+    }
+   ]
+  },
+  {
+   "title": "ストロー",
+   "kind": "Single",
+   "date": "2018-05-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3CsIWUkyN5d7lyDA0bgFD6"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B9%E3%83%88%E3%83%AD%E3%83%BC-ep/1376403610"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/132918962"
+    }
+   ]
+  },
+  {
+   "title": "予告",
+   "kind": "Single",
+   "date": "2017-11-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2AYCquFLqdlH4QnBWHoURn"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%BA%88%E5%91%8A-ep/1321829061"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/132665642"
+    }
+   ]
+  },
+  {
+   "title": "恋をしたのは",
+   "kind": "Single",
+   "date": "2016-09-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1160081700"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCCA-15036/"
+    }
+   ]
+  },
+  {
+   "title": "May Dream",
+   "kind": "Album",
+   "date": "2016-05-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7DSPBqBwj9yiGNKC4WMYNv"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1317707832"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2001124962/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCCA-15012_F/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/132668232"
+    }
+   ]
+  },
+  {
+   "title": "もっと",
+   "kind": "Single",
+   "date": "2016-03-09",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7d5LZvF9zREv0fa41vnsEW"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1092446547"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCCA-15019_F/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/132665862"
+    }
+   ]
+  },
+  {
+   "title": "プラマイ",
+   "kind": "Single",
+   "date": "2015-11-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4vZicXlV2xCgF6ss5v9iIr"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%97%E3%83%A9%E3%83%9E%E3%82%A4-ep/1060949936"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/132665652"
+    }
+   ]
+  },
+  {
+   "title": "夢見る隙間",
+   "kind": "Single",
+   "date": "2015-04-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2AKkD0xTKgDgu1yA7IyxxC"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%A2%E8%A6%8B%E3%82%8B%E9%9A%99%E9%96%93-ep/993121163"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/132668242"
+    }
+   ]
+  },
+  {
+   "title": "あたしの向こう",
+   "kind": "Single",
+   "date": "2014-11-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%81%9F%E3%81%97%E3%81%AE%E5%90%91%E3%81%93%E3%81%86-ep/939972950"
+    }
+   ]
+  },
+  {
+   "title": "泡のような愛だった",
+   "kind": "Album",
+   "date": "2014-02-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4ZBBbHlf1pP65idTD0g5zC"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/881842563"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCCA-15011W_F/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/132734652"
+    }
+   ]
+  },
+  {
+   "title": "君の隣",
+   "kind": "Single",
+   "date": "2014-01-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%90%9B%E3%81%AE%E9%9A%A3-ep/809425157"
+    }
+   ]
+  },
+  {
+   "title": "Loveletter / 4月の雨",
+   "kind": "Single",
+   "date": "2013-07-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/loveletter-4%E6%9C%88%E3%81%AE%E9%9B%A8-ep/1499617028"
+    }
+   ]
+  },
+  {
+   "title": "時のシルエット",
+   "kind": "Album",
+   "date": "2012-06-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7o3c5QBIOMjHuHAKW30cP9"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1109978203"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2000744030/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCCA-05515_F/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/132668252"
+    }
+   ]
+  },
+  {
+   "title": "ずっと",
+   "kind": "Single",
+   "date": "2011-11-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%9A%E3%81%A3%E3%81%A8-ep/1499621706"
+    }
+   ]
+  },
+  {
+   "title": "恋のスーパーボール / ホーム",
+   "kind": "Single",
+   "date": "2011-05-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%81%8B%E3%81%AE%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%AB-%E3%83%9B%E3%83%BC%E3%83%A0-ep/1499613414"
+    }
+   ]
+  },
+  {
+   "title": "まとめII",
+   "kind": "Album",
+   "date": "2011-02-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%BE%E3%81%A8%E3%82%81/1109988316"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2000744036/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCCA-03515_F/"
+    }
+   ]
+  },
+  {
+   "title": "まとめI",
+   "kind": "Album",
+   "date": "2011-02-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%BE%E3%81%A8%E3%82%81/1109986108"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCCA-01535_F/"
+    }
+   ]
+  },
+  {
+   "title": "向かいあわせ",
+   "kind": "Single",
+   "date": "2010-04-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%90%91%E3%81%8B%E3%81%84%E3%81%82%E3%82%8F%E3%81%9B-ep/1499612871"
+    }
+   ]
+  },
+  {
+   "title": "BABY",
+   "kind": "Album",
+   "date": "2010-03-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/baby/1109973119"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2000744033/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCCA-03170_F/"
+    }
+   ]
+  },
+  {
+   "title": "戻れない明日",
+   "kind": "Single",
+   "date": "2010-02-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%88%BB%E3%82%8C%E3%81%AA%E3%81%84%E6%98%8E%E6%97%A5-ep/1499617011"
+    }
+   ]
+  },
+  {
+   "title": "milk / 嘆きのキス",
+   "kind": "Single",
+   "date": "2009-02-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/milk-%E5%98%86%E3%81%8D%E3%81%AE%E3%82%AD%E3%82%B9-ep/1499614898"
+    }
+   ]
+  },
+  {
+   "title": "KissHug",
+   "kind": "Single",
+   "date": "2008-07-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kisshug-ep/1499615821"
+    }
+   ]
+  },
+  {
+   "title": "秘密",
+   "kind": "Album",
+   "date": "2008-04-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%A7%98%E5%AF%86/1109978355"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCCA-02315_F/"
+    }
+   ]
+  },
+  {
+   "title": "二人",
+   "kind": "Single",
+   "date": "2008-03-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%BA%8C%E4%BA%BA-ep/1499610168"
+    }
+   ]
+  },
+  {
+   "title": "星のない世界 / 横顔",
+   "kind": "Single",
+   "date": "2007-08-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1WHuEjx12PONEV2BvWrY4H"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1499603602"
+    }
+   ]
+  },
+  {
+   "title": "シアワセ",
+   "kind": "Single",
+   "date": "2007-05-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B7%E3%82%A2%E3%83%AF%E3%82%BB-ep/1499601214"
+    }
+   ]
+  },
+  {
+   "title": "彼女",
+   "kind": "Album",
+   "date": "2006-08-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%BD%BC%E5%A5%B3/1109968323"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2000745506/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCCA-02315_F/"
+    }
+   ]
+  },
+  {
+   "title": "雲は白リンゴは赤",
+   "kind": "Single",
+   "date": "2006-07-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%9B%B2%E3%81%AF%E7%99%BD%E3%83%AA%E3%83%B3%E3%82%B4%E3%81%AF%E8%B5%A4-ep/1499600311"
+    }
+   ]
+  },
+  {
+   "title": "スター",
+   "kind": "Single",
+   "date": "2005-11-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B9%E3%82%BF%E3%83%BC-ep/1499436406"
+    }
+   ]
+  },
+  {
+   "title": "キラキラ",
+   "kind": "Single",
+   "date": "2005-08-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AD%E3%83%A9%E3%82%AD%E3%83%A9-ep/1499597731"
+    }
+   ]
+  },
+  {
+   "title": "夢の中のまっすぐな道",
+   "kind": "Album",
+   "date": "2005-03-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%A2%E3%81%AE%E4%B8%AD%E3%81%AE%E3%81%BE%E3%81%A3%E3%81%99%E3%81%90%E3%81%AA%E9%81%93/1109966390"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2000744039/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCCA-01529_F/"
+    }
+   ]
+  },
+  {
+   "title": "三国駅",
+   "kind": "Single",
+   "date": "2005-02-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%B8%89%E5%9B%BD%E9%A7%85-ep/1499601677"
+    }
+   ]
+  },
+  {
+   "title": "花風",
+   "kind": "Single",
+   "date": "2004-09-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%8A%B1%E9%A2%A8-ep/1499600025"
+    }
+   ]
+  },
+  {
+   "title": "かばん",
+   "kind": "Single",
+   "date": "2004-04-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%8B%E3%81%B0%E3%82%93-ep/1499477593"
+    }
+   ]
+  },
+  {
+   "title": "暁のラブレター",
+   "kind": "Album",
+   "date": "2003-11-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%9A%81%E3%81%AE%E3%83%A9%E3%83%96%E3%83%AC%E3%82%BF%E3%83%BC/1109964986"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2000744034/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCCA-01528_F/"
+    }
+   ]
+  },
+  {
+   "title": "えりあし",
+   "kind": "Single",
+   "date": "2003-11-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%88%E3%82%8A%E3%81%82%E3%81%97-ep/1499476799"
+    }
+   ]
+  },
+  {
+   "title": "アンドロメダ",
+   "kind": "Single",
+   "date": "2003-08-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A2%E3%83%B3%E3%83%89%E3%83%AD%E3%83%A1%E3%83%80-ep/1499476929"
+    }
+   ]
+  },
+  {
+   "title": "蝶々結び",
+   "kind": "Single",
+   "date": "2003-04-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%9D%B6%E3%80%85%E7%B5%90%E3%81%B3-ep/1499482005"
+    }
+   ]
+  },
+  {
+   "title": "秋 そばにいるよ",
+   "kind": "Album",
+   "date": "2002-09-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%A7%8B-%E3%81%9D%E3%81%B0%E3%81%AB%E3%81%84%E3%82%8B%E3%82%88/1109968934"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2000744041/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCCA-01778_F/"
+    }
+   ]
+  },
+  {
+   "title": "今度までには",
+   "kind": "Single",
+   "date": "2002-08-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%BB%8A%E5%BA%A6%E3%81%BE%E3%81%A7%E3%81%AB%E3%81%AF-ep/1499440700"
+    }
+   ]
+  },
+  {
+   "title": "あなたと握手",
+   "kind": "Single",
+   "date": "2002-04-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%81%AA%E3%81%9F%E3%81%A8%E6%8F%A1%E6%89%8B-ep/1499439568"
+    }
+   ]
+  },
+  {
+   "title": "おやすみなさい",
+   "kind": "Single",
+   "date": "2001-11-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%8A%E3%82%84%E3%81%99%E3%81%BF%E3%81%AA%E3%81%95%E3%81%84-ep/1499597069"
+    }
+   ]
+  },
+  {
+   "title": "夏服",
+   "kind": "Album",
+   "date": "2001-06-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%8F%E6%9C%8D/1109981952"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2000744031/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-01972_F/"
+    }
+   ]
+  },
+  {
+   "title": "ロージー",
+   "kind": "Single",
+   "date": "2001-05-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%AD%E3%83%BC%E3%82%B8%E3%83%BC-ep/1499439413"
+    }
+   ]
+  },
+  {
+   "title": "初恋",
+   "kind": "Single",
+   "date": "2001-02-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%88%9D%E6%81%8B-ep/1499437287"
+    }
+   ]
+  },
+  {
+   "title": "ボーイフレンド",
+   "kind": "Single",
+   "date": "2000-09-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%9C%E3%83%BC%E3%82%A4%E3%83%95%E3%83%AC%E3%83%B3%E3%83%89-ep/1499435445"
+    }
+   ]
+  },
+  {
+   "title": "桜の木の下",
+   "kind": "Album",
+   "date": "2000-03-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%A1%9C%E3%81%AE%E6%9C%A8%E3%81%AE%E4%B8%8B/1109978421"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2000744029/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-01971_F/"
+    }
+   ]
+  },
+  {
+   "title": "桜の時",
+   "kind": "Single",
+   "date": "2000-02-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%A1%9C%E3%81%AE%E6%99%82-ep/1499435739"
+    }
+   ]
+  },
+  {
+   "title": "カブトムシ",
+   "kind": "Single",
+   "date": "1999-11-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AB%E3%83%96%E3%83%88%E3%83%A0%E3%82%B7-ep/1499434725"
+    }
+   ]
+  },
+  {
+   "title": "花火",
+   "kind": "Single",
+   "date": "1999-08-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%8A%B1%E7%81%AB-ep/1499436119"
+    }
+   ]
+  },
+  {
+   "title": "小さな丸い好日",
+   "kind": "Album",
+   "date": "1999-04-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%B0%8F%E3%81%95%E3%81%AA%E4%B8%B8%E3%81%84%E5%A5%BD%E6%97%A5/1109965447"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2000744035/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCCA-01323_F/"
+    }
+   ]
+  },
+  {
+   "title": "ナキ・ムシ",
+   "kind": "Single",
+   "date": "1999-03-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%8A%E3%82%AD-%E3%83%A0%E3%82%B7-ep/1499434520"
+    }
+   ]
+  },
+  {
+   "title": "あした",
+   "kind": "Single",
+   "date": "1998-07-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%81%97%E3%81%9F-single/1499433724"
+    }
+   ]
+  },
+  {
+   "title": "GIRLIE",
+   "kind": "EP",
+   "date": "1998-05-30",
+   "links": []
+  },
+  {
+   "title": "ハチミツ",
+   "kind": "Single",
+   "date": "1998-04-21",
+   "links": []
+  },
+  {
+   "title": "astral box",
+   "kind": "EP",
+   "date": "1997-12-20",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174f198c31fe8f9380be933a4ab",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://www.aiko.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/aiko_dochibi"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/aiko15_official/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@aiko15_official"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/aiko"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCtLQyS4toPOarqufGUxTtIQ"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/6TDMbiQCWeMClsMr9ORLRK"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/635154255"
+  },
+  {
+   "type": "ytmusic",
+   "url": "https://music.youtube.com/channel/UCNrMzBJs0ZNlRApq80pqrbA"
+  },
+  {
+   "type": "amazon",
+   "url": "https://music.amazon.co.jp/artists/B07ML4WR3G"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/2643581"
+  },
+  {
+   "type": "tidal",
+   "url": "https://tidal.com/artist/47823445"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/Aiko"
+  }
+ ],
+ "updated": "2026-12-16"
+}

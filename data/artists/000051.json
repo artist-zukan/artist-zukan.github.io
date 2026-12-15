@@ -1,0 +1,2046 @@
+{
+ "id": 51,
+ "name": "加藤ミリヤ",
+ "kana": "かとう ミリヤ",
+ "roma": "Miliyah Kato",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "愛知県",
+ "qid": "Q271895",
+ "mbid": "4bdbf164-8f44-4688-a701-d62b70e8a870",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "会いたい",
+   "kind": "Single",
+   "date": "2026-11-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6U7ocaHiE3VkhapVlEZZWp"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/6822978021"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_kt2GBILB5r5O3Pzi7yoVBHogdu6-hEADk"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.com/albums/B0HN3V7Z8N"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/1121912292"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/571037903"
+    }
+   ]
+  },
+  {
+   "title": "SAYONARAベイベー",
+   "kind": "Single",
+   "date": "2026-05-08",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4sSUUKZ1OaswdlSlrkygyD"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1893589297"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/961989421"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/517444071"
+    }
+   ]
+  },
+  {
+   "title": "HEART BEAT - From THE FIRST TAKE",
+   "kind": "Single",
+   "date": "2026-05-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/heart-beat-from-the-first-take-single/1893586484"
+    }
+   ]
+  },
+  {
+   "title": "Velvet Grace",
+   "kind": "Album",
+   "date": "2026-03-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3XWJNVbKsVpQFMA7jIg9uy"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1882682043"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRXX05559B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/933214481"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/504520509"
+    }
+   ]
+  },
+  {
+   "title": "One Last Kiss",
+   "kind": "Single",
+   "date": "2025-11-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5QUrtiac2S7JJheY8PQVlK"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1851923763"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/853460332"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/472833939"
+    }
+   ]
+  },
+  {
+   "title": "#東京LIFE",
+   "kind": "Single",
+   "date": "2025-09-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1ZopAiG7fuudpo9DULQp22"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1837822231"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/816407891"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/458587097"
+    }
+   ]
+  },
+  {
+   "title": "Epiphany EP",
+   "kind": "EP",
+   "date": "2025-01-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/epiphany-ep/1790813922"
+    }
+   ]
+  },
+  {
+   "title": "愛楽",
+   "kind": "Single",
+   "date": "2024-10-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3QHpefJMnL4LycnCqXYM3a"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1774160482"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRXX05117B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "LONELY (feat. LANA)",
+   "kind": "Single",
+   "date": "2024-07-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lonely-feat-lana-single/1759312931"
+    }
+   ]
+  },
+  {
+   "title": "LONELY",
+   "kind": "Single",
+   "date": "2024-07-31",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6V5Kq4L9VMG3zhBO0FmtcZ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1759312931"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRXX05038B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "No No No",
+   "kind": "Single",
+   "date": "2024-03-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/44vht9AJsTBhUpiooHdooT"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1735650270"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRXX04929B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "Respect Me - With ensemble",
+   "kind": "Single",
+   "date": "2024-02-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/respect-me-with-ensemble-single/1728782238"
+    }
+   ]
+  },
+  {
+   "title": "Aitai - With ensemble",
+   "kind": "Single",
+   "date": "2024-02-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/18thfPmnLEUw9Qfm3nmK1R"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1728782323"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRXX04903B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "Poison",
+   "kind": "Single",
+   "date": "2023-12-13",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/27fiHBxlFutayNhLvzpwIX"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1719963703"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRXX04849B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "ROCK YOUR BODY",
+   "kind": "Single",
+   "date": "2023-08-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1oCMq00Ex2N0Q9tvm3dLFJ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1700852948"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRXX04738B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "PRAYER",
+   "kind": "Single",
+   "date": "2023-05-31",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3T7CqeQFo6O62szFbn36Kx"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1688683057"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRXX04665B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "DEVIL KISS - With ensemble",
+   "kind": "Single",
+   "date": "2023-04-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/devil-kiss-with-ensemble-single/1679773566"
+    }
+   ]
+  },
+  {
+   "title": "Respect Me",
+   "kind": "Single",
+   "date": "2023-03-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/respect-me-single/1676590969"
+    }
+   ]
+  },
+  {
+   "title": "BLONDE16",
+   "kind": "Album",
+   "date": "2023-03-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6O2yKyUdHSvRnYbH0enuL1"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1676590969"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRXX04592B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "オトナ白書",
+   "kind": "Single",
+   "date": "2022-09-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6e9ET9FEccBdgGRdyLCdrB"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1643890236"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRXX04467B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "WILD&FREE",
+   "kind": "Single",
+   "date": "2022-09-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1641474906"
+    }
+   ]
+  },
+  {
+   "title": "KILL MY LOVE",
+   "kind": "Single",
+   "date": "2022-08-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1636644758"
+    }
+   ]
+  },
+  {
+   "title": "BE MY BABY (feat. Yo-Sea)",
+   "kind": "Single",
+   "date": "2022-06-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/be-my-baby-feat-yo-sea-single/1631065212"
+    }
+   ]
+  },
+  {
+   "title": "BE MY BABY",
+   "kind": "Single",
+   "date": "2022-06-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1631065212"
+    }
+   ]
+  },
+  {
+   "title": "Goodbye Darling / Cry Me A River",
+   "kind": "Single",
+   "date": "2022-06-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7eMpZTOyBz8LheiriBdVtD"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/goodbye-darling-cry-me-a-river-single/1625033078"
+    }
+   ]
+  },
+  {
+   "title": "LIE LIE LIE",
+   "kind": "Single",
+   "date": "2022-04-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/49BCZHy36epTtLJx7Q7aDz"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lie-lie-lie-single/1619054303"
+    }
+   ]
+  },
+  {
+   "title": "DEVIL KISS",
+   "kind": "Single",
+   "date": "2021-10-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/53LrBrWWf5bWdqrwn60I0k"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRXX04141B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/260270042"
+    }
+   ]
+  },
+  {
+   "title": "WHO LOVES ME",
+   "kind": "Album",
+   "date": "2021-09-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5miIhvGAkbFFZIOK7RNW3G"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1584958741"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRXX04130B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/257335772"
+    }
+   ]
+  },
+  {
+   "title": "この夢が醒めるまで (RetroVision Remix) - SACRA BEATS Singles [feat. 吉田兄弟]",
+   "kind": "Album",
+   "date": "2021-07-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%93%E3%81%AE%E5%A4%A2%E3%81%8C%E9%86%92%E3%82%81%E3%82%8B%E3%81%BE%E3%81%A7-retrovision-remix-sacra-beats-singles-feat-%E5%90%89%E7%94%B0%E5%85%84%E5%BC%9F/1576286938"
+    }
+   ]
+  },
+  {
+   "title": "この夢が醒めるまで (RetroVision Remix)",
+   "kind": "Single",
+   "date": "2021-07-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5bQA4cSTvYwEcBJFISnD6U"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1576286938"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRXX04077B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/243929342"
+    }
+   ]
+  },
+  {
+   "title": "この夢が醒めるまで (feat. 吉田兄弟)",
+   "kind": "Single",
+   "date": "2021-04-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%93%E3%81%AE%E5%A4%A2%E3%81%8C%E9%86%92%E3%82%81%E3%82%8B%E3%81%BE%E3%81%A7-feat-%E5%90%89%E7%94%B0%E5%85%84%E5%BC%9F-single/1560174585"
+    }
+   ]
+  },
+  {
+   "title": "この夢が醒めるまで",
+   "kind": "Single",
+   "date": "2021-04-09",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/34JbQD8aevlVqawJdBkzHb"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/us/album/id1560174585"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B09139CHX6"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRXX03909B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/234744382"
+    }
+   ]
+  },
+  {
+   "title": "宿命",
+   "kind": "Single",
+   "date": "2021-03-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/54tP5uFsei0nrdN3AmSSC6"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1557864607"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/213998902"
+    }
+   ]
+  },
+  {
+   "title": "COVERS - WOMAN",
+   "kind": "Album",
+   "date": "2020-11-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/covers-woman/1538698889"
+    }
+   ]
+  },
+  {
+   "title": "COVERS - MAN",
+   "kind": "Album",
+   "date": "2020-11-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/covers-man/1538698546"
+    }
+   ]
+  },
+  {
+   "title": "COVERS -WOMAN & MAN-",
+   "kind": "Album",
+   "date": "2020-11-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1A9I8usxa4zbsLQKz2Cekh"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1538698546"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRXX03660B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "WING",
+   "kind": "Single",
+   "date": "2020-10-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1kPvLbimLhoH4nzx5z5kk2"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1533071631"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/175263832"
+    }
+   ]
+  },
+  {
+   "title": "ほんとの僕を知って – From THE FIRST TAKE",
+   "kind": "Single",
+   "date": "2020-06-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/59eqsUCEI2mjslGn4oHz3s"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1537783284"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/183225162"
+    }
+   ]
+  },
+  {
+   "title": "Aitai – From THE FIRST TAKE",
+   "kind": "Single",
+   "date": "2020-06-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0qoUdjx2CTZ3PJUNrR4riH"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1537783151"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/183225132"
+    }
+   ]
+  },
+  {
+   "title": "M BEST ‐FAN’S SELECTION‐",
+   "kind": "Album",
+   "date": "2019-12-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5N5p91dEr6B4mhaB3PQo91"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1537781549"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/225968792"
+    }
+   ]
+  },
+  {
+   "title": "M BESTⅡ UPPER SIDE -Extra Edition-",
+   "kind": "Album",
+   "date": "2019-11-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/m-best-upper-side-extra-edition/1537781100"
+    }
+   ]
+  },
+  {
+   "title": "M BESTⅡ BALLAD SIDE -Extra Edition-",
+   "kind": "Album",
+   "date": "2019-11-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/m-best-ballad-side-extra-edition/1537780680"
+    }
+   ]
+  },
+  {
+   "title": "M BESTⅡ BALLAD SIDE",
+   "kind": "Album",
+   "date": "2019-11-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/m-best-ballad-side/1538283883"
+    }
+   ]
+  },
+  {
+   "title": "M BEST II",
+   "kind": "Album",
+   "date": "2019-11-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2wtUI0Df3CdoC4fIDr5rOS"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1537781100"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/161487352"
+    }
+   ]
+  },
+  {
+   "title": "SAYONARAベイベー (feat. SKY",
+   "kind": "Single",
+   "date": "2019-11-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sayonara%E3%83%99%E3%82%A4%E3%83%99%E3%83%BC-feat-sky-hi-single/1537779516"
+    }
+   ]
+  },
+  {
+   "title": "SAYONARAベイベー",
+   "kind": "Single",
+   "date": "2019-11-13",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2aTCRFu2HdKM8LFRBC1357"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1537779516"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRXX03281B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/183223752"
+    }
+   ]
+  },
+  {
+   "title": "M BESTⅡ UPPER SIDE",
+   "kind": "Album",
+   "date": "2019-11-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/m-best-upper-side/1538283948"
+    }
+   ]
+  },
+  {
+   "title": "PARADE",
+   "kind": "Single",
+   "date": "2019-10-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/parade-single/1537779253"
+    }
+   ]
+  },
+  {
+   "title": "ほんとの僕を知って",
+   "kind": "Single",
+   "date": "2019-09-04",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2LXiX1pLoaiFR0R7E3LtG0"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1537503025"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/216593432"
+    }
+   ]
+  },
+  {
+   "title": "愛が降る",
+   "kind": "Single",
+   "date": "2019-06-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%84%9B%E3%81%8C%E9%99%8D%E3%82%8B-single/1466941311?uo=4"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366413519/"
+    }
+   ]
+  },
+  {
+   "title": "Holy Happy Family",
+   "kind": "Single",
+   "date": "2018-12-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/holy-happy-family-single/1537768467"
+    }
+   ]
+  },
+  {
+   "title": "NAO",
+   "kind": "Single",
+   "date": "2018-08-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7nKxj1Fm6oDxv3ezd9bcTn"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1537766260"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/151773222"
+    }
+   ]
+  },
+  {
+   "title": "Femme Fatale",
+   "kind": "Album",
+   "date": "2018-06-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/28wWMv8jaUcpthpztFW8Tl"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/femme-fatale/1538282659"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRXX02734B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "ROMANCE",
+   "kind": "Single",
+   "date": "2018-05-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/romance-single/1537460896"
+    }
+   ]
+  },
+  {
+   "title": "WALK TO THE DREAM",
+   "kind": "Single",
+   "date": "2018-04-13",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1PMv4vIpyfyaoyabzqrxeQ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1537756322"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/151775782"
+    }
+   ]
+  },
+  {
+   "title": "I HATE YOU –EP–",
+   "kind": "EP",
+   "date": "2018-03-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5Jln9udcAQ6pVCUt9FsCHB"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1537459734"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRCL09709B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "I HATE YOU",
+   "kind": "EP",
+   "date": "2018-03-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-hate-you-ep/1537459734"
+    }
+   ]
+  },
+  {
+   "title": "新約ディアロンリーガール (feat. ECD)",
+   "kind": "Single",
+   "date": "2017-12-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%96%B0%E7%B4%84%E3%83%87%E3%82%A3%E3%82%A2%E3%83%AD%E3%83%B3%E3%83%AA%E3%83%BC%E3%82%AC%E3%83%BC%E3%83%AB-feat-ecd-single/1537459398"
+    }
+   ]
+  },
+  {
+   "title": "新約ディアロンリーガール",
+   "kind": "Single",
+   "date": "2017-12-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0GvFCN34BUSWTh0Gj7Xyvw"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1537459398"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRCL09604B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "Utopia",
+   "kind": "Album",
+   "date": "2017-03-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1XTSJdhQQZDm2ydNAwcSe6"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1212221452"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRXX02242B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "どこまでも 〜How Far I’ll Go〜",
+   "kind": "Single",
+   "date": "2017-03-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0AexygTF4UHSbczqdvrEio"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1206203019"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366301472/"
+    }
+   ]
+  },
+  {
+   "title": "最高なしあわせ",
+   "kind": "Single",
+   "date": "2016-11-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3YgAQy8YRRzGl4I7mgNAjO"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1172696203"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366286908/"
+    }
+   ]
+  },
+  {
+   "title": "One Day",
+   "kind": "Single",
+   "date": "2016-03-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7y37pnJye89gDsIzTmDX76"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/52339242"
+    }
+   ]
+  },
+  {
+   "title": "LIBERTY",
+   "kind": "Album",
+   "date": "2016-03-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1082274970"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4988009126203/"
+    }
+   ]
+  },
+  {
+   "title": "FUTURE LOVER-未来恋人-",
+   "kind": "Single",
+   "date": "2016-01-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1069305378"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4988009124001/"
+    }
+   ]
+  },
+  {
+   "title": "リップスティック",
+   "kind": "Single",
+   "date": "2015-11-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1056569012"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4988009121703/"
+    }
+   ]
+  },
+  {
+   "title": "ピース オブ ケイク―愛を叫ぼう (feat. Kazunobu Mineta)",
+   "kind": "Single",
+   "date": "2015-09-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%94%E3%83%BC%E3%82%B9-%E3%82%AA%E3%83%96-%E3%82%B1%E3%82%A4%E3%82%AF-%E6%84%9B%E3%82%92%E5%8F%AB%E3%81%BC%E3%81%86-feat-kazunobu-mineta-single/1537457651"
+    }
+   ]
+  },
+  {
+   "title": "ピース オブ ケイク ―愛を叫ぼう―",
+   "kind": "Single",
+   "date": "2015-09-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3z53PajNt9WA68SUU7XfrB"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1537457651"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRCL08882B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "加藤ミリヤ M-MIX ～MASTERMIX Vol.1～",
+   "kind": "Album",
+   "date": "2015-07-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%8A%A0%E8%97%A4%E3%83%9F%E3%83%AA%E3%83%A4m-mix-mastermix-vol-1/1537454363"
+    }
+   ]
+  },
+  {
+   "title": "少年少女",
+   "kind": "Single",
+   "date": "2015-01-14",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/76I1oan7fkwpeSzhFdfyPE"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1537531014"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRXX01508B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "For You",
+   "kind": "Single",
+   "date": "2014-12-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1537530264"
+    }
+   ]
+  },
+  {
+   "title": "M’s X’Mas EP",
+   "kind": "EP",
+   "date": "2014-11-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6weLbpCNOmy5fbENfo7lEV"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ms-xmas-ep/1538277885"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRXX01487B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "MUSE",
+   "kind": "Album",
+   "date": "2014-10-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5kD39CYvyYZY2M3TAqUeCL"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id926164788"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRXX01455B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "YOU… (feat. Izumi Nakasone)",
+   "kind": "EP",
+   "date": "2014-09-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/you-feat-izumi-nakasone-ep/1538274673"
+    }
+   ]
+  },
+  {
+   "title": "YOU...",
+   "kind": "Single",
+   "date": "2014-09-03",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5QjxBCIUVHm0NjVxeawgrw"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1538274673"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRCL08592B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "Fighter / Gift",
+   "kind": "Single",
+   "date": "2014-04-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id860514116"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547403033328/"
+    }
+   ]
+  },
+  {
+   "title": "THE BEST",
+   "kind": "Album",
+   "date": "2014-04-02",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4988009092966/"
+    }
+   ]
+  },
+  {
+   "title": "TRUE LOVERS TOUR 2013",
+   "kind": "Album",
+   "date": "2014-02-19",
+   "links": []
+  },
+  {
+   "title": "LOVELAND",
+   "kind": "Album",
+   "date": "2014-02-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2f8eRFWIoiDNLWI1BrJuzv"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/us/album/id1071811396"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/12175396"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/98698252"
+    }
+   ]
+  },
+  {
+   "title": "Love/Affection / 神様",
+   "kind": "Single",
+   "date": "2014-01-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3Lb0S91N5K4I17JiLEiOYs"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1537450064"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRCL08474B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "RUN FREE",
+   "kind": "Single",
+   "date": "2013-11-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id738311676"
+    }
+   ]
+  },
+  {
+   "title": "Lonely Hearts",
+   "kind": "Single",
+   "date": "2013-09-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lonely-hearts-single/1537523925"
+    }
+   ]
+  },
+  {
+   "title": "EMOTION",
+   "kind": "Single",
+   "date": "2013-06-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/emotion-ep/1537523261"
+    }
+   ]
+  },
+  {
+   "title": "LOVE STORY",
+   "kind": "Single",
+   "date": "2013-04-17",
+   "links": []
+  },
+  {
+   "title": "M BEST Tour 2011",
+   "kind": "Album",
+   "date": "2012-12-12",
+   "links": []
+  },
+  {
+   "title": "TRUE LOVERS",
+   "kind": "Album",
+   "date": "2012-11-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/true-lovers/1537444661"
+    }
+   ]
+  },
+  {
+   "title": "HEART BEAT(English Ver.)",
+   "kind": "Single",
+   "date": "2012-11-14",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5F6bargPYnaKtTzLjuvJ5Y"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1537517581"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRXX00886B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/151773432"
+    }
+   ]
+  },
+  {
+   "title": "Only holy",
+   "kind": "Single",
+   "date": "2012-11-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1zVekoNwnQSPyY7aFGicwB"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/only-holy-single/573962905?uo=4"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4988009057965/"
+    }
+   ]
+  },
+  {
+   "title": "LOVERS partII (feat. Wakadanna)",
+   "kind": "EP",
+   "date": "2012-10-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lovers-partii-feat-wakadanna-ep/1537443777"
+    }
+   ]
+  },
+  {
+   "title": "LOVERS partII",
+   "kind": "Single",
+   "date": "2012-10-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1dB4qfy7AGVJTX2CKxZFbL"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1537443777"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRCL08128B00Y/"
+    }
+   ]
+  },
+  {
+   "title": "HEART BEAT",
+   "kind": "Single",
+   "date": "2012-08-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/heart-beat-ep/1537450195"
+    }
+   ]
+  },
+  {
+   "title": "AIAIAI",
+   "kind": "Single",
+   "date": "2012-06-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/aiaiai-ep/1537448125"
+    }
+   ]
+  },
+  {
+   "title": "ROMAN",
+   "kind": "Single",
+   "date": "2011-12-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/roman-ep/1537513443"
+    }
+   ]
+  },
+  {
+   "title": "“ETERNAL HEAVEN” TOUR 2010-2011",
+   "kind": "Album",
+   "date": "2011-10-12",
+   "links": []
+  },
+  {
+   "title": "RAINBOW –T.O.M. REMIX–",
+   "kind": "Single",
+   "date": "2011-09-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1C0LbQ6i6vxiJUgdvj0z2K"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRQX00641B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "RAINBOW –MIDNIGHT ROMANCE REMIX–",
+   "kind": "Single",
+   "date": "2011-09-11",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5n7pcd4D5NHorApu054j9f"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRQX00640B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "BELIEVE",
+   "kind": "Single",
+   "date": "2011-07-13",
+   "links": []
+  },
+  {
+   "title": "DESIRE/BABY!BABY!BABY!",
+   "kind": "Single",
+   "date": "2011-06-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4VIs5NOWFeH6fGg7sLcvYo"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1537433364"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRCL07673B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "勇者たち",
+   "kind": "Single",
+   "date": "2011-03-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6PL6UZA2ao1VjGdZpWztTB"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1537430536"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRCL07582B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "STRONGER",
+   "kind": "Single",
+   "date": "2010-10-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0rNdJwL3OChVEmb2Rtw6hc"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1445152212"
+    }
+   ]
+  },
+  {
+   "title": "HEAVEN",
+   "kind": "Album",
+   "date": "2010-07-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/heaven/1537420283"
+    }
+   ]
+  },
+  {
+   "title": "Last Love",
+   "kind": "Single",
+   "date": "2010-06-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/last-love-ep/1537417145"
+    }
+   ]
+  },
+  {
+   "title": "Ring Tour 2009",
+   "kind": "Album",
+   "date": "2010-05-26",
+   "links": []
+  },
+  {
+   "title": "BYE BYE",
+   "kind": "Single",
+   "date": "2010-03-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bye-bye-ep/1537512844"
+    }
+   ]
+  },
+  {
+   "title": "FOREVER LOVE",
+   "kind": "Single",
+   "date": "2010-02-03",
+   "links": []
+  },
+  {
+   "title": "WHY",
+   "kind": "Single",
+   "date": "2009-11-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/why-ep/1537411688"
+    }
+   ]
+  },
+  {
+   "title": "Ring",
+   "kind": "Album",
+   "date": "2009-07-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ring/1537404907"
+    }
+   ]
+  },
+  {
+   "title": "Love Forever",
+   "kind": "Single",
+   "date": "2009-05-13",
+   "links": []
+  },
+  {
+   "title": "20 -CRY-",
+   "kind": "Single",
+   "date": "2009-01-28",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7bgU2kYM2d1tQBatDbFSzu"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1537401225"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRCL06952B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "TOKYO STAR Tour 2008",
+   "kind": "Album",
+   "date": "2008-12-10",
+   "links": []
+  },
+  {
+   "title": "BEST DESTINY",
+   "kind": "Album",
+   "date": "2008-11-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5dr3tXEGUDQ40j5EcIhcXI"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1537399447"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRCL06898B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "SAYONARAベイベー/恋シテル",
+   "kind": "Single",
+   "date": "2008-09-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3R0BQJtsLk52BejcWFOdfz"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1537516460"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRXX00833B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "TOKYO STAR",
+   "kind": "Album",
+   "date": "2008-04-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7swBJrhWB6TZFj6eWov1uu"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1537396282"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRCL06765B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "最後のI LOVE YOU Acoustic Ver.",
+   "kind": "Single",
+   "date": "2008-04-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1CZlq7y8uuTFcXxLBmFzA5"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1537510524"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRXX00558B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "19 Memories",
+   "kind": "Single",
+   "date": "2008-02-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2GfzRaM8JDSlRaRGuXp9aI"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1537516451"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRXX00832B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "Diamond Princess Tour 2007",
+   "kind": "Album",
+   "date": "2007-12-12",
+   "links": []
+  },
+  {
+   "title": "LALALA feat. 若旦那 (湘南乃風) / FUTURECHECKA feat. SIMON, COMA",
+   "kind": "Album",
+   "date": "2007-10-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lalala-feat-%E8%8B%A5%E6%97%A6%E9%82%A3-%E6%B9%98%E5%8D%97%E4%B9%83%E9%A2%A8-futurechecka-feat-simon-coma-chi/1537516372"
+    }
+   ]
+  },
+  {
+   "title": "LALALA / FUTURECHECKA",
+   "kind": "Single",
+   "date": "2007-10-17",
+   "links": []
+  },
+  {
+   "title": "Love is...",
+   "kind": "Single",
+   "date": "2007-06-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-is-ep/1537516329"
+    }
+   ]
+  },
+  {
+   "title": "My Girl (feat. COLOR)",
+   "kind": "Single",
+   "date": "2007-05-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/my-girl-feat-color-single/1537392197"
+    }
+   ]
+  },
+  {
+   "title": "My Girl",
+   "kind": "Single",
+   "date": "2007-05-30",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1ekkIcGwJFfUK9KNx4J5KF"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1537392197"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRCL06561B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "Diamond Princess",
+   "kind": "Album",
+   "date": "2007-03-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5vTZBntYTxXkCYGG3viqkp"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1537390973"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRCL06494B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "Eyes on you",
+   "kind": "Single",
+   "date": "2007-02-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/eyes-on-you-single/1537390772"
+    }
+   ]
+  },
+  {
+   "title": "I WILL",
+   "kind": "Single",
+   "date": "2006-09-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-will/1539255371"
+    }
+   ]
+  },
+  {
+   "title": "Last Summer",
+   "kind": "Single",
+   "date": "2006-07-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id631096029"
+    }
+   ]
+  },
+  {
+   "title": "Better Days",
+   "kind": "Single",
+   "date": "2006-02-15",
+   "links": []
+  },
+  {
+   "title": "ソツギョウ",
+   "kind": "Single",
+   "date": "2006-02-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1EIm9cE6xh9mqj1LcXQFaN"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id631094962"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRCL06170B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "Rose",
+   "kind": "Album",
+   "date": "2005-10-26",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2UIsRXGd2BEn1r1DHbqfof"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1537385466"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRCL06060B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "ジョウネツ",
+   "kind": "Single",
+   "date": "2005-09-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5vWxXEFRr9hHYH87fFFp3w"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1538896940"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRCL05955B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "ディア ロンリーガール",
+   "kind": "Single",
+   "date": "2005-03-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2Qz9GMIOxTCu0dvQF1e8P3"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%87%E3%82%A3%E3%82%A2-%E3%83%AD%E3%83%B3%E3%83%AA%E3%83%BC%E3%82%AC%E3%83%BC%E3%83%AB-ep/1537515769"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRXX00820B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "Beautiful",
+   "kind": "Single",
+   "date": "2004-11-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/beautiful-ep/1537515906"
+    }
+   ]
+  },
+  {
+   "title": "Never let go / 夜空",
+   "kind": "Single",
+   "date": "2004-09-08",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6AccI5LmPKM6ppWEHmqbJL"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRCL05783B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "M BEST",
+   "kind": "Album",
+   "date": "2004-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1538459403"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051742f4e68005574d92256b788ea",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://www.miliyah.com/"
+  },
+  {
+   "type": "blog",
+   "url": "https://www.miliyah.com/blog/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/MILIYAH_MILIYAH"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/miliyahtokyo/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/Miliyah-Kato"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCqT7VnHfRlvZU8mGU-HAvGw"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/29D4iRqjepAsZt6o5hccND"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/189953960"
+  },
+  {
+   "type": "ytmusic",
+   "url": "https://music.youtube.com/channel/UC3cMrUUzM9Ncrb1m-tNC4-Q"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/4897585"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%8A%A0%E8%97%A4%E3%83%9F%E3%83%AA%E3%83%A4"
+  }
+ ],
+ "updated": "2026-12-16"
+}

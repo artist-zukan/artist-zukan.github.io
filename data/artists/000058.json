@@ -1,0 +1,1025 @@
+{
+ "id": 58,
+ "name": "平原綾香",
+ "kana": "ひらはら あやか",
+ "roma": "Ayaka Hirahara",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "東京都",
+ "qid": "Q1377827",
+ "mbid": "c09bd129-77b6-45b0-9be1-b259a3625bf2",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "my Orchestra!",
+   "kind": "Album",
+   "date": "2026-09-09",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/14c1z06kgvW4pfqKJFWYaT"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/6804537027"
+    }
+   ]
+  },
+  {
+   "title": "Inochi, Arigato / 80 Okuno Miraie",
+   "kind": "EP",
+   "date": "2025-03-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/inochi-arigato-80-okuno-miraie-ep/1800651197"
+    }
+   ]
+  },
+  {
+   "title": "Niji No Mukou E",
+   "kind": "Single",
+   "date": "2024-11-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/niji-no-mukou-e-single/1775378848"
+    }
+   ]
+  },
+  {
+   "title": "light",
+   "kind": "Single",
+   "date": "2024-01-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/light-single/1801485204"
+    }
+   ]
+  },
+  {
+   "title": "Time record",
+   "kind": "Single",
+   "date": "2024-01-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/time-record-single/1801487739"
+    }
+   ]
+  },
+  {
+   "title": "A -Ya! - Ayaka Hirahara 20th Anniversary -",
+   "kind": "Album",
+   "date": "2023-10-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/a-ya-ayaka-hirahara-20th-anniversary/1714745607"
+    }
+   ]
+  },
+  {
+   "title": "20周年アニバーサリーアルバム | A‐ya!",
+   "kind": "Album",
+   "date": "2023-09-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4oVKszNe2rGqeTOCH1cIwC"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1714745607"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0001094789/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/507856831"
+    }
+   ]
+  },
+  {
+   "title": "Wedding Day",
+   "kind": "Single",
+   "date": "2023-06-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/wedding-day-single/1688904301"
+    }
+   ]
+  },
+  {
+   "title": "Back to Life",
+   "kind": "Single",
+   "date": "2023-04-28",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0ezD3VZoX2byCJ2j1m6892"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1683996153"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/432992497"
+    }
+   ]
+  },
+  {
+   "title": "ディズニー ミュージックパレード・ゲームテーマソング",
+   "kind": "Single",
+   "date": "2022-07-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1634118876"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00050087512729/"
+    }
+   ]
+  },
+  {
+   "title": "キミへ",
+   "kind": "Single",
+   "date": "2022-06-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6Qp2TNBEinaAbDYwTcnju4"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1625292748"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000903524/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/320559907"
+    }
+   ]
+  },
+  {
+   "title": "This Is Me ~Rainbow~ (feat. AIKA, Will Jay, Sam Creighton, NicoTheOwl, RIOSKE, Lokana, Sumire, Gary Adkins, Stephanie Catherine, COZI & Joshua Vincent Ogg)",
+   "kind": "Single",
+   "date": "2021-11-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/this-is-me-rainbow-feat-aika-will-jay-sam-creighton/1592158373"
+    }
+   ]
+  },
+  {
+   "title": "Shí-Zen",
+   "kind": "Single",
+   "date": "2021-06-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sh%C3%AD-zen-single/1571619885"
+    }
+   ]
+  },
+  {
+   "title": "Save Your Life ～AYAKA HIRAHARA All Time Live Best～",
+   "kind": "Album",
+   "date": "2021-06-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5CiwRfFKjTKer79RcZfUUK"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1567866584"
+    }
+   ]
+  },
+  {
+   "title": "Luxe",
+   "kind": "Single",
+   "date": "2021-04-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/luxe-single/1562923564"
+    }
+   ]
+  },
+  {
+   "title": "Save Your Life",
+   "kind": "Single",
+   "date": "2021-02-03",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4xzhkSE8GEBTbto5xiYyIC"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/pt/album/1549774521"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/203432932"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/171193787"
+    }
+   ]
+  },
+  {
+   "title": "Moshimo",
+   "kind": "Single",
+   "date": "2020-02-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/moshimo-single/1497817250"
+    }
+   ]
+  },
+  {
+   "title": "はじめまして",
+   "kind": "Album",
+   "date": "2019-08-21",
+   "links": []
+  },
+  {
+   "title": "Hajimemashite",
+   "kind": "Album",
+   "date": "2019-08-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hajimemashite/1475713187"
+    }
+   ]
+  },
+  {
+   "title": "The Place Where Lost Things Go",
+   "kind": "EP",
+   "date": "2019-02-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-place-where-lost-things-go-ep/1450334669"
+    }
+   ]
+  },
+  {
+   "title": "15周年記念 オールシングルコレクション",
+   "kind": "Album",
+   "date": "2018-07-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/15%E5%91%A8%E5%B9%B4%E8%A8%98%E5%BF%B5-%E3%82%AA%E3%83%BC%E3%83%AB%E3%82%B7%E3%83%B3%E3%82%B0%E3%83%AB%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3/1542917805"
+    }
+   ]
+  },
+  {
+   "title": "15th Anniversary All Singles Collection",
+   "kind": "Album",
+   "date": "2018-07-25",
+   "links": []
+  },
+  {
+   "title": "Dear Music - 15th Anniversary Album",
+   "kind": "Album",
+   "date": "2018-05-09",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0LPzIkVsOaSSsoIdXFHwsP"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1376370857"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602567634973/"
+    }
+   ]
+  },
+  {
+   "title": "Korekara",
+   "kind": "Single",
+   "date": "2018-03-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/korekara-single/1444423112"
+    }
+   ]
+  },
+  {
+   "title": "LOVE 2",
+   "kind": "Album",
+   "date": "2017-04-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-2/1440890124"
+    }
+   ]
+  },
+  {
+   "title": "LOVE",
+   "kind": "Album",
+   "date": "2016-04-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love/1442247988"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00600406699503/"
+    }
+   ]
+  },
+  {
+   "title": "平原綾香 ドラマ・映画ワークスセレクション",
+   "kind": "Album",
+   "date": "2016-03-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%B9%B3%E5%8E%9F%E7%B6%BE%E9%A6%99%E3%83%89%E3%83%A9%E3%83%9E-%E6%98%A0%E7%94%BB%E3%83%AF%E3%83%BC%E3%82%AF%E3%82%B9%E3%82%BB%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3/1089047848"
+    }
+   ]
+  },
+  {
+   "title": "Someiyoshino",
+   "kind": "Single",
+   "date": "2015-03-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/someiyoshino-single/1444397938"
+    }
+   ]
+  },
+  {
+   "title": "Prayer",
+   "kind": "Album",
+   "date": "2015-03-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/prayer/985905660"
+    }
+   ]
+  },
+  {
+   "title": "「宇宙戦艦ヤマト2199 星巡る方舟」主題歌",
+   "kind": "Single",
+   "date": "2014-12-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id946358577"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000013/COKM-32818/"
+    }
+   ]
+  },
+  {
+   "title": "Winter Songbook",
+   "kind": "Album",
+   "date": "2014-10-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id929234831"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00600406533975/"
+    }
+   ]
+  },
+  {
+   "title": "my Classics selection",
+   "kind": "Album",
+   "date": "2014-06-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/my-classics-selection/879465748"
+    }
+   ]
+  },
+  {
+   "title": "What I am",
+   "kind": "Album",
+   "date": "2013-12-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/what-i-am/1443213879"
+    }
+   ]
+  },
+  {
+   "title": "Shine -未来へかざす火のように-",
+   "kind": "Single",
+   "date": "2013-11-13",
+   "links": []
+  },
+  {
+   "title": "Shine - Miraiekazasu Hinoyouni",
+   "kind": "EP",
+   "date": "2013-11-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shine-miraiekazasu-hinoyouni-ep/1444893304"
+    }
+   ]
+  },
+  {
+   "title": "翼",
+   "kind": "Single",
+   "date": "2013-07-24",
+   "links": []
+  },
+  {
+   "title": "10周年記念シングル・コレクション ～Dear Jupiter～",
+   "kind": "Album",
+   "date": "2013-05-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/10%E5%91%A8%E5%B9%B4%E8%A8%98%E5%BF%B5%E3%82%B7%E3%83%B3%E3%82%B0%E3%83%AB-%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3-dear-jupiter/637567310"
+    }
+   ]
+  },
+  {
+   "title": "Tsubasa",
+   "kind": "EP",
+   "date": "2013-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tsubasa-ep/1445026262"
+    }
+   ]
+  },
+  {
+   "title": "スマイル スマイル",
+   "kind": "Single",
+   "date": "2012-07-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B9%E3%83%9E%E3%82%A4%E3%83%AB-%E3%82%B9%E3%83%9E%E3%82%A4%E3%83%AB-single/537598801"
+    }
+   ]
+  },
+  {
+   "title": "ドキッ!",
+   "kind": "Album",
+   "date": "2012-02-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%89%E3%82%AD%E3%83%83/503824070"
+    }
+   ]
+  },
+  {
+   "title": "DREAMOVIES 3 music video collection Vol.3",
+   "kind": "Album",
+   "date": "2012-02-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dreamovies-3-music-video-collection-vol-3/503829978"
+    }
+   ]
+  },
+  {
+   "title": "NOT A LOVE SONG",
+   "kind": "Single",
+   "date": "2012-02-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/not-a-love-song-single/495920258"
+    }
+   ]
+  },
+  {
+   "title": "My Road",
+   "kind": "Single",
+   "date": "2011-11-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/my-road-single/474074044"
+    }
+   ]
+  },
+  {
+   "title": "おひさま~大切なあなたへ",
+   "kind": "Single",
+   "date": "2011-06-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%8A%E3%81%B2%E3%81%95%E3%81%BE-%E5%A4%A7%E5%88%87%E3%81%AA%E3%81%82%E3%81%AA%E3%81%9F%E3%81%B8-single/444162785"
+    }
+   ]
+  },
+  {
+   "title": "my Classics3",
+   "kind": "Album",
+   "date": "2011-03-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/my-classics-3/420904341"
+    }
+   ]
+  },
+  {
+   "title": "別れの曲",
+   "kind": "Single",
+   "date": "2011-02-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%88%A5%E3%82%8C%E3%81%AE%E6%9B%B2-single/415610548"
+    }
+   ]
+  },
+  {
+   "title": "Greensleeves",
+   "kind": "Single",
+   "date": "2010-09-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/greensleeves-single/392600730"
+    }
+   ]
+  },
+  {
+   "title": "my Classics2",
+   "kind": "Album",
+   "date": "2010-06-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/my-classics-2/374496019"
+    }
+   ]
+  },
+  {
+   "title": "威風堂々 / Joyful, Joyful",
+   "kind": "Single",
+   "date": "2010-05-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A8%81%E9%A2%A8%E5%A0%82%E3%80%85-joyful-joyful-single/368489571"
+    }
+   ]
+  },
+  {
+   "title": "ケロパック",
+   "kind": "Single",
+   "date": "2010-02-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B1%E3%83%AD%E3%83%91%E3%83%83%E3%82%AF-ep/354628420"
+    }
+   ]
+  },
+  {
+   "title": "Sailing my life",
+   "kind": "Single",
+   "date": "2010-01-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sailing-my-life-single/346996061"
+    }
+   ]
+  },
+  {
+   "title": "Ave Maria! ~シューベルト~",
+   "kind": "Single",
+   "date": "2009-10-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ave-maria-%E3%82%B7%E3%83%A5%E3%83%BC%E3%83%99%E3%83%AB%E3%83%88-single/334974428"
+    }
+   ]
+  },
+  {
+   "title": "my Classics!",
+   "kind": "Album",
+   "date": "2009-09-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/my-classics/327538269"
+    }
+   ]
+  },
+  {
+   "title": "ミオ・アモーレ",
+   "kind": "Single",
+   "date": "2009-08-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%9F%E3%82%AA-%E3%82%A2%E3%83%A2%E3%83%BC%E3%83%AC-single/325892546"
+    }
+   ]
+  },
+  {
+   "title": "新世界",
+   "kind": "Single",
+   "date": "2009-05-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%96%B0%E4%B8%96%E7%95%8C-single/316119381"
+    }
+   ]
+  },
+  {
+   "title": "朱音 あかね",
+   "kind": "Single",
+   "date": "2009-02-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%9C%B1%E9%9F%B3-%E3%81%82%E3%81%8B%E3%81%AD-single/305274041"
+    }
+   ]
+  },
+  {
+   "title": "朱音",
+   "kind": "Single",
+   "date": "2009-02-25",
+   "links": []
+  },
+  {
+   "title": "Path of Independence",
+   "kind": "Album",
+   "date": "2008-12-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/path-of-independence/296497163"
+    }
+   ]
+  },
+  {
+   "title": "ノクターン / カンパニュラの恋",
+   "kind": "Single",
+   "date": "2008-11-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%8E%E3%82%AF%E3%82%BF%E3%83%BC%E3%83%B3-%E3%82%AB%E3%83%B3%E3%83%91%E3%83%8B%E3%83%A5%E3%83%A9%E3%81%AE%E6%81%8B-ep/295161741"
+    }
+   ]
+  },
+  {
+   "title": "さよなら 私の夏",
+   "kind": "Single",
+   "date": "2008-07-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%95%E3%82%88%E3%81%AA%E3%82%89-%E7%A7%81%E3%81%AE%E5%A4%8F-single/284829243"
+    }
+   ]
+  },
+  {
+   "title": "孤独の向こう",
+   "kind": "Single",
+   "date": "2008-04-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%AD%A4%E7%8B%AC%E3%81%AE%E5%90%91%E3%81%93%E3%81%86-single/277585927"
+    }
+   ]
+  },
+  {
+   "title": "Jupiter: 平原綾香ベスト",
+   "kind": "Album",
+   "date": "2008-02-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/jupiter-%E5%B9%B3%E5%8E%9F%E7%B6%BE%E9%A6%99%E3%83%99%E3%82%B9%E3%83%88/273136488"
+    }
+   ]
+  },
+  {
+   "title": "星つむぎの歌",
+   "kind": "Single",
+   "date": "2008-01-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%98%9F%E3%81%A4%E3%82%80%E3%81%8E%E3%81%AE%E6%AD%8C-single/271786614"
+    }
+   ]
+  },
+  {
+   "title": "今、風の中で",
+   "kind": "Single",
+   "date": "2007-11-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%BB%8A-%E9%A2%A8%E3%81%AE%E4%B8%AD%E3%81%A7-single/268650637"
+    }
+   ]
+  },
+  {
+   "title": "TRIBUTE TO CELINE DION/セリーヌ・ディオン",
+   "kind": "Single",
+   "date": "2007-09-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tribute-to-celine-dion-%E3%82%BB%E3%83%AA%E3%83%BC%E3%83%8C-%E3%83%87%E3%82%A3%E3%82%AA%E3%83%B3-single/263912264"
+    }
+   ]
+  },
+  {
+   "title": "そら",
+   "kind": "Album",
+   "date": "2007-01-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%9D%E3%82%89/213044454"
+    }
+   ]
+  },
+  {
+   "title": "感謝",
+   "kind": "Single",
+   "date": "2006-12-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%84%9F%E8%AC%9D-single/208953432"
+    }
+   ]
+  },
+  {
+   "title": "CHRISTMAS LIST",
+   "kind": "Single",
+   "date": "2006-11-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/christmas-list-single/202327307"
+    }
+   ]
+  },
+  {
+   "title": "Voyagers/心",
+   "kind": "Single",
+   "date": "2006-07-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/voyagers-%E5%BF%83-single/166349563"
+    }
+   ]
+  },
+  {
+   "title": "Yottsunoeru",
+   "kind": "Album",
+   "date": "2006-03-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yottsunoeru/130884350"
+    }
+   ]
+  },
+  {
+   "title": "4つのL",
+   "kind": "Album",
+   "date": "2006-03-22",
+   "links": []
+  },
+  {
+   "title": "誓い",
+   "kind": "Single",
+   "date": "2006-01-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%AA%93%E3%81%84-single/108490863"
+    }
+   ]
+  },
+  {
+   "title": "From To",
+   "kind": "Album",
+   "date": "2005-11-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/from-to/83010679"
+    }
+   ]
+  },
+  {
+   "title": "晩夏(ひとりの季節)/いのちの名前",
+   "kind": "Single",
+   "date": "2005-09-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%99%A9%E5%A4%8F-%E3%81%B2%E3%81%A8%E3%82%8A%E3%81%AE%E5%AD%A3%E7%AF%80-%E3%81%84%E3%81%AE%E3%81%A1%E3%81%AE%E5%90%8D%E5%89%8D-single/81762049"
+    }
+   ]
+  },
+  {
+   "title": "明日",
+   "kind": "Single",
+   "date": "2005-09-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%98%8E%E6%97%A5-single/79630813"
+    }
+   ]
+  },
+  {
+   "title": "Blessing 祝福",
+   "kind": "EP",
+   "date": "2005-09-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/blessing-%E7%A5%9D%E7%A6%8F-ep/77595417"
+    }
+   ]
+  },
+  {
+   "title": "Eternally",
+   "kind": "Single",
+   "date": "2005-05-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/eternally-ep/77595656"
+    }
+   ]
+  },
+  {
+   "title": "The Voice",
+   "kind": "Album",
+   "date": "2004-11-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-voice/77292613"
+    }
+   ]
+  },
+  {
+   "title": "Hello Again, JoJo",
+   "kind": "Single",
+   "date": "2004-11-25",
+   "links": []
+  },
+  {
+   "title": "BLESSING 祝福",
+   "kind": "Single",
+   "date": "2004-10-07",
+   "links": []
+  },
+  {
+   "title": "虹の予感",
+   "kind": "Single",
+   "date": "2004-07-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%99%B9%E3%81%AE%E4%BA%88%E6%84%9F-single/79630277"
+    }
+   ]
+  },
+  {
+   "title": "君といる時間の中で",
+   "kind": "Single",
+   "date": "2004-05-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%90%9B%E3%81%A8%E3%81%84%E3%82%8B%E6%99%82%E9%96%93%E3%81%AE%E4%B8%AD%E3%81%A7-single/79629986"
+    }
+   ]
+  },
+  {
+   "title": "ODYSSEY",
+   "kind": "Album",
+   "date": "2004-02-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/odyssey/77636215"
+    }
+   ]
+  },
+  {
+   "title": "Ashita",
+   "kind": "Single",
+   "date": "2004-02-18",
+   "links": []
+  },
+  {
+   "title": "Jupiter",
+   "kind": "Single",
+   "date": "2003-12-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/jupiter-single/79140886"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174b81bfc040514a81531d67764",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://www.camp-a-ya.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/AyakaHirahara1"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/ayaka_hirahara_official/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@ayaka_hirahara_official"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/AyakaHiraharaOfficial"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCGVlsrjTjC3OlqPL_DKYBzA"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/0AzJGufY9eXWy5wHZWQ71H"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/77289929"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/1683872"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E5%8E%9F%E7%B6%BE%E9%A6%99"
+  }
+ ],
+ "updated": "2026-12-16"
+}

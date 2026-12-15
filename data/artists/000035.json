@@ -1,0 +1,935 @@
+{
+ "id": 35,
+ "name": "平井堅",
+ "kana": "ひらい けん",
+ "roma": "Ken Hirai",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "大阪府",
+ "qid": "Q468166",
+ "mbid": "0a3ca23c-a730-4bae-b99e-c90e12566a35",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "Ken Hirai 20th Anniversary Special !! Live Tour 2016",
+   "kind": "Album",
+   "date": "2026-02-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ken-hirai-20th-anniversary-special-live-tour-2016/1875855044"
+    }
+   ]
+  },
+  {
+   "title": "Ken Hirai 10th Anniversary Tour Final at Saitama Super Arena",
+   "kind": "Album",
+   "date": "2025-05-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ken-hirai-10th-anniversary-tour-final-at-saitama-super/1809349188"
+    }
+   ]
+  },
+  {
+   "title": "あなたになりたかった",
+   "kind": "Album",
+   "date": "2021-05-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%81%AA%E3%81%9F%E3%81%AB%E3%81%AA%E3%82%8A%E3%81%9F%E3%81%8B%E3%81%A3%E3%81%9F/1563353848"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/223956062"
+    }
+   ]
+  },
+  {
+   "title": "怪物さん (feat. あいみょん)",
+   "kind": "Single",
+   "date": "2020-03-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%80%AA%E7%89%A9%E3%81%95%E3%82%93-feat-%E3%81%82%E3%81%84%E3%81%BF%E3%82%87%E3%82%93-single/1536031030"
+    }
+   ]
+  },
+  {
+   "title": "怪物さん",
+   "kind": "Single",
+   "date": "2020-03-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/54ir2RJnF8r6aujkpFtE0l"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1536031030"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/225974612"
+    }
+   ]
+  },
+  {
+   "title": "#302",
+   "kind": "Single",
+   "date": "2019-12-04",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3AWiySzuA0frdaFyeIklyo"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1538123283"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/225971222"
+    }
+   ]
+  },
+  {
+   "title": "いてもたっても",
+   "kind": "Single",
+   "date": "2019-05-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/07HrvnGa4kqZTw2f1l0hV8"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1536028622"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/225914852"
+    }
+   ]
+  },
+  {
+   "title": "half of me",
+   "kind": "Single",
+   "date": "2018-11-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/half-of-me-ep/1538122050"
+    }
+   ]
+  },
+  {
+   "title": "知らないんでしょ?",
+   "kind": "Single",
+   "date": "2018-05-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4Hk6ZPMhTs4J33gM06ku5G"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1414770860"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/BVCL00896B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "トドカナイカラ",
+   "kind": "Single",
+   "date": "2018-05-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1375396287"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366361780/"
+    }
+   ]
+  },
+  {
+   "title": "Ken Hirai Singles Best Collection 歌バカ 2",
+   "kind": "Album",
+   "date": "2017-07-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ken-hirai-singles-best-collection-%E6%AD%8C%E3%83%90%E3%82%AB-2/1538114759"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366320039/"
+    }
+   ]
+  },
+  {
+   "title": "ノンフィクション",
+   "kind": "Single",
+   "date": "2017-06-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/37PZJb5jGbcB7941WdfaHG"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1231374311"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366311556/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/225912942"
+    }
+   ]
+  },
+  {
+   "title": "僕の心をつくってよ",
+   "kind": "Single",
+   "date": "2017-03-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1204157019"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366299434/"
+    }
+   ]
+  },
+  {
+   "title": "THE STILL LIFE",
+   "kind": "Album",
+   "date": "2016-07-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1122891571"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4988017698747/"
+    }
+   ]
+  },
+  {
+   "title": "魔法って言っていいかな?",
+   "kind": "Single",
+   "date": "2016-06-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1115612193"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4988017698600/?fmid=newRelease_all_0001"
+    }
+   ]
+  },
+  {
+   "title": "Plus One / TIME",
+   "kind": "Single",
+   "date": "2016-05-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1113235298"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4988017698143/"
+    }
+   ]
+  },
+  {
+   "title": "君の鼓動は君にしか鳴らせない",
+   "kind": "EP",
+   "date": "2015-08-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%90%9B%E3%81%AE%E9%BC%93%E5%8B%95%E3%81%AF%E5%90%9B%E3%81%AB%E3%81%97%E3%81%8B%E9%B3%B4%E3%82%89%E3%81%9B%E3%81%AA%E3%81%84-ep/1536014373"
+    }
+   ]
+  },
+  {
+   "title": "君の鼓動は君にしか鳴らせない (ドラマver.)",
+   "kind": "Single",
+   "date": "2015-07-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%90%9B%E3%81%AE%E9%BC%93%E5%8B%95%E3%81%AF%E5%90%9B%E3%81%AB%E3%81%97%E3%81%8B%E9%B3%B4%E3%82%89%E3%81%9B%E3%81%AA%E3%81%84-%E3%83%89%E3%83%A9%E3%83%9Ever-single/1536014215"
+    }
+   ]
+  },
+  {
+   "title": "ソレデモシタイ / おんなじさみしさ",
+   "kind": "Single",
+   "date": "2014-12-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%BD%E3%83%AC%E3%83%87%E3%83%A2%E3%82%B7%E3%82%BF%E3%82%A4-%E3%81%8A%E3%82%93%E3%81%AA%E3%81%98%E3%81%95%E3%81%BF%E3%81%97%E3%81%95-ep/1536013698"
+    }
+   ]
+  },
+  {
+   "title": "ソレデモシタイ",
+   "kind": "Single",
+   "date": "2014-12-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%BD%E3%83%AC%E3%83%87%E3%83%A2%E3%82%B7%E3%82%BF%E3%82%A4-single/1536013422"
+    }
+   ]
+  },
+  {
+   "title": "おんなじさみしさ",
+   "kind": "Single",
+   "date": "2014-10-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%8A%E3%82%93%E3%81%AA%E3%81%98%E3%81%95%E3%81%BF%E3%81%97%E3%81%95-single/1536012720"
+    }
+   ]
+  },
+  {
+   "title": "Ken’s Bar III",
+   "kind": "Album",
+   "date": "2014-05-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kens-bar-iii/1535818040"
+    }
+   ]
+  },
+  {
+   "title": "グロテスク (feat. 安室奈美恵)",
+   "kind": "Single",
+   "date": "2014-04-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B0%E3%83%AD%E3%83%86%E3%82%B9%E3%82%AF-feat-%E5%AE%89%E5%AE%A4%E5%A5%88%E7%BE%8E%E6%81%B5-single/1535817718"
+    }
+   ]
+  },
+  {
+   "title": "グロテスク",
+   "kind": "Single",
+   "date": "2014-04-02",
+   "links": []
+  },
+  {
+   "title": "桔梗が丘",
+   "kind": "Single",
+   "date": "2013-10-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%A1%94%E6%A2%97%E3%81%8C%E4%B8%98-single/1536011535"
+    }
+   ]
+  },
+  {
+   "title": "告白",
+   "kind": "Single",
+   "date": "2012-05-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%91%8A%E7%99%BD-ep/1536148900"
+    }
+   ]
+  },
+  {
+   "title": "JAPANESE SINGER",
+   "kind": "Album",
+   "date": "2011-06-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/japanese-singer/1536150259"
+    }
+   ]
+  },
+  {
+   "title": "いとしき日々よ",
+   "kind": "Single",
+   "date": "2011-05-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%84%E3%81%A8%E3%81%97%E3%81%8D%E6%97%A5%E3%80%85%E3%82%88-single/1536116618"
+    }
+   ]
+  },
+  {
+   "title": "アイシテル",
+   "kind": "Single",
+   "date": "2010-11-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A2%E3%82%A4%E3%82%B7%E3%83%86%E3%83%AB-ep/1536148862"
+    }
+   ]
+  },
+  {
+   "title": "Ken Hirai 15th Anniversary c/w Collection ’95–’10 “裏 歌バカ”",
+   "kind": "Album",
+   "date": "2010-11-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ken-hirai-15th-anniversary-c-w-collection-95-10-%E8%A3%8F-%E6%AD%8C%E3%83%90%E3%82%AB/1536116731"
+    }
+   ]
+  },
+  {
+   "title": "Sing Forever",
+   "kind": "Single",
+   "date": "2010-10-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sing-forever-ep/1536148522"
+    }
+   ]
+  },
+  {
+   "title": "僕は君に恋をする",
+   "kind": "Single",
+   "date": "2009-10-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%83%95%E3%81%AF%E5%90%9B%E3%81%AB%E6%81%8B%E3%82%92%E3%81%99%E3%82%8B-ep/1536112999"
+    }
+   ]
+  },
+  {
+   "title": "Ken’s Bar II",
+   "kind": "Album",
+   "date": "2009-05-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kens-bar-ii/1537268128"
+    }
+   ]
+  },
+  {
+   "title": "CANDY",
+   "kind": "Single",
+   "date": "2009-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/candy-ep/1536146316"
+    }
+   ]
+  },
+  {
+   "title": "いつか離れる日が来ても",
+   "kind": "Single",
+   "date": "2008-04-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%84%E3%81%A4%E3%81%8B%E9%9B%A2%E3%82%8C%E3%82%8B%E6%97%A5%E3%81%8C%E6%9D%A5%E3%81%A6%E3%82%82-single/1536109173"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/156142822"
+    }
+   ]
+  },
+  {
+   "title": "FAKIN' POP",
+   "kind": "Album",
+   "date": "2008-03-12",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3T3WIVjfSjomy5jvtly4Ux"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1536109609"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/DFCL01500B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "キャンバス / 君はス・テ・キ♡",
+   "kind": "Single",
+   "date": "2008-02-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%90%E3%82%B9-%E5%90%9B%E3%81%AF%E3%82%B9-%E3%83%86-%E3%82%AD-ep/1536148026"
+    }
+   ]
+  },
+  {
+   "title": "君の好きなとこ",
+   "kind": "Single",
+   "date": "2007-02-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%90%9B%E3%81%AE%E5%A5%BD%E3%81%8D%E3%81%AA%E3%81%A8%E3%81%93-ep/1536148774"
+    }
+   ]
+  },
+  {
+   "title": "哀歌 (エレジー)",
+   "kind": "Single",
+   "date": "2007-01-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%93%80%E6%AD%8C-%E3%82%A8%E3%83%AC%E3%82%B8%E3%83%BC-ep/1536148450"
+    }
+   ]
+  },
+  {
+   "title": "fake star",
+   "kind": "Single",
+   "date": "2007-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fake-star-ep/1536146478"
+    }
+   ]
+  },
+  {
+   "title": "バイマイメロディー",
+   "kind": "Single",
+   "date": "2006-06-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%90%E3%82%A4%E3%83%9E%E3%82%A4%E3%83%A1%E3%83%AD%E3%83%87%E3%82%A3%E3%83%BC-single/1536147993"
+    }
+   ]
+  },
+  {
+   "title": "Ken Hirai 10th Anniversary Complete Single Collection ’95–’05 “歌バカ”",
+   "kind": "Album",
+   "date": "2005-11-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ken-hirai-10th-anniversary-complete-single-collection/1536106262"
+    }
+   ]
+  },
+  {
+   "title": "POP STAR",
+   "kind": "Single",
+   "date": "2005-10-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/pop-star-single/1536147147"
+    }
+   ]
+  },
+  {
+   "title": "SENTIMENTALovers",
+   "kind": "Album",
+   "date": "2004-11-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sentimentalovers/1536100663"
+    }
+   ]
+  },
+  {
+   "title": "思いがかさなるその前に…",
+   "kind": "Single",
+   "date": "2004-10-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%80%9D%E3%81%84%E3%81%8C%E3%81%8B%E3%81%95%E3%81%AA%E3%82%8B%E3%81%9D%E3%81%AE%E5%89%8D%E3%81%AB-single/1536103034"
+    }
+   ]
+  },
+  {
+   "title": "キミはともだち",
+   "kind": "Single",
+   "date": "2004-05-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AD%E3%83%9F%E3%81%AF%E3%81%A8%E3%82%82%E3%81%A0%E3%81%A1-ep/1536102695"
+    }
+   ]
+  },
+  {
+   "title": "瞳をとじて",
+   "kind": "Single",
+   "date": "2004-04-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%9E%B3%E3%82%92%E3%81%A8%E3%81%98%E3%81%A6-single/1536102682"
+    }
+   ]
+  },
+  {
+   "title": "Ken's Bar",
+   "kind": "Album",
+   "date": "2003-12-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kens-bar/1537268074"
+    }
+   ]
+  },
+  {
+   "title": "style",
+   "kind": "Single",
+   "date": "2003-07-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/style-ep/1536102314"
+    }
+   ]
+  },
+  {
+   "title": "LIFE is... 〜another story〜",
+   "kind": "Single",
+   "date": "2003-05-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/life-is-another-story-ep/1536147607"
+    }
+   ]
+  },
+  {
+   "title": "LIFE is...",
+   "kind": "Album",
+   "date": "2003-01-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1510356545"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/144710522"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/139141542"
+    }
+   ]
+  },
+  {
+   "title": "Ring",
+   "kind": "Single",
+   "date": "2002-11-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ring-ep/1536147568"
+    }
+   ]
+  },
+  {
+   "title": "大きな古時計",
+   "kind": "Single",
+   "date": "2002-08-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%A7%E3%81%8D%E3%81%AA%E5%8F%A4%E6%99%82%E8%A8%88-ep/1536147521"
+    }
+   ]
+  },
+  {
+   "title": "Strawberry Sex",
+   "kind": "Single",
+   "date": "2002-05-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/strawberry-sex-ep/1536148925"
+    }
+   ]
+  },
+  {
+   "title": "Missin’ You 〜It will break my heart〜",
+   "kind": "Single",
+   "date": "2002-01-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/missin-you-it-will-break-my-heart-ep/1536147181"
+    }
+   ]
+  },
+  {
+   "title": "Kh re‐mixed up 1",
+   "kind": "Album",
+   "date": "2001-11-28",
+   "links": []
+  },
+  {
+   "title": "gaining through losing",
+   "kind": "Album",
+   "date": "2001-07-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/gaining-through-losing/1536132697"
+    }
+   ]
+  },
+  {
+   "title": "Miracles",
+   "kind": "Single",
+   "date": "2001-02-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/miracles/1536147340"
+    }
+   ]
+  },
+  {
+   "title": "KISS OF LIFE",
+   "kind": "Single",
+   "date": "2001-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kiss-of-life-ep/1536146916"
+    }
+   ]
+  },
+  {
+   "title": "even if",
+   "kind": "Single",
+   "date": "2000-12-06",
+   "links": []
+  },
+  {
+   "title": "LOVE OR LUST",
+   "kind": "Single",
+   "date": "2000-10-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-or-lust-ep/1536147027"
+    }
+   ]
+  },
+  {
+   "title": "THE CHANGING SAME",
+   "kind": "Album",
+   "date": "2000-06-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-changing-same/1536131446"
+    }
+   ]
+  },
+  {
+   "title": "why",
+   "kind": "Single",
+   "date": "2000-05-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/why-ep/1536149417"
+    }
+   ]
+  },
+  {
+   "title": "楽園",
+   "kind": "Single",
+   "date": "2000-01-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%A5%BD%E5%9C%92-ep/1536131057"
+    }
+   ]
+  },
+  {
+   "title": "Love Love Love",
+   "kind": "Single",
+   "date": "1998-05-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-love-love-single/1536130589"
+    }
+   ]
+  },
+  {
+   "title": "HEAT UP",
+   "kind": "Single",
+   "date": "1997-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/heat-up-single/1536146488"
+    }
+   ]
+  },
+  {
+   "title": "Stare At",
+   "kind": "Album",
+   "date": "1996-12-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/stare-at/1536130810"
+    }
+   ]
+  },
+  {
+   "title": "Stay With Me",
+   "kind": "Single",
+   "date": "1996-11-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/stay-with-me-single/1536148612"
+    }
+   ]
+  },
+  {
+   "title": "ドシャブリ",
+   "kind": "Single",
+   "date": "1996-08-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%89%E3%82%B7%E3%83%A3%E3%83%96%E3%83%AA-single/1536148000"
+    }
+   ]
+  },
+  {
+   "title": "横顔",
+   "kind": "Single",
+   "date": "1995-11-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%A8%AA%E9%A1%94-single/1536148210"
+    }
+   ]
+  },
+  {
+   "title": "un-balanced",
+   "kind": "Album",
+   "date": "1995-07-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id721501697"
+    }
+   ]
+  },
+  {
+   "title": "片方ずつのイヤフォン",
+   "kind": "Single",
+   "date": "1995-06-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%89%87%E6%96%B9%E3%81%9A%E3%81%A4%E3%81%AE%E3%82%A4%E3%83%A4%E3%83%95%E3%82%A9%E3%83%B3-single/1536148293"
+    }
+   ]
+  },
+  {
+   "title": "Precious Junk",
+   "kind": "Single",
+   "date": "1995-05-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/precious-junk-single/1536147671"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174bfa2e97328402729c0812038",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://kenhirai.jp"
+  },
+  {
+   "type": "official",
+   "url": "http://www.kenhirai.net/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/info_khplace"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/hiraiken_official/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCtwtMDxG0n0Yd0qds38ff0Q"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/6jIhEiXcCAyBsuEI7qZ9vc"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/259883314"
+  },
+  {
+   "type": "soundcloud",
+   "url": "https://soundcloud.com/kenhirai"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E4%BA%95%E5%A0%85"
+  }
+ ],
+ "updated": "2026-12-16"
+}

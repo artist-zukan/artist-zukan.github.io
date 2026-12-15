@@ -1,0 +1,924 @@
+{
+ "id": 41,
+ "name": "藤井風",
+ "kana": null,
+ "roma": "Fujii Kaze",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "岡山県",
+ "qid": "Q84803821",
+ "mbid": "c3a4aeca-8f02-4d22-b1ff-693434ab09a8",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "You (feat. UMI)",
+   "kind": "EP",
+   "date": "2026-09-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/you-feat-umi-ep/6809710581"
+    }
+   ]
+  },
+  {
+   "title": "You",
+   "kind": "EP",
+   "date": "2026-09-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/6809710581"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/1081521782"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/562055945"
+    }
+   ]
+  },
+  {
+   "title": "Live at Apple Music Radio",
+   "kind": "EP",
+   "date": "2026-06-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/6782865889"
+    }
+   ]
+  },
+  {
+   "title": "Comets + Gold",
+   "kind": "Single",
+   "date": "2026-06-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2eZnw2HtWAVA9vDsJL7T1W"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/music-video/6780474130"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00881061008224/"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/532865928"
+    }
+   ]
+  },
+  {
+   "title": "Prema",
+   "kind": "Album",
+   "date": "2025-09-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6ELurkxQnAif7u5Vv6Wly9"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1819419299"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/812527141"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/457058722"
+    }
+   ]
+  },
+  {
+   "title": "Pre: Prema",
+   "kind": "EP",
+   "date": "2025-09-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1882935769"
+    }
+   ]
+  },
+  {
+   "title": "Love Like This",
+   "kind": "Single",
+   "date": "2025-08-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2vPe5MKYCOM31HqnY0uZEw"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/793814371"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/450174593"
+    }
+   ]
+  },
+  {
+   "title": "Hachikō",
+   "kind": "Single",
+   "date": "2025-06-13",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0qxIGHOXFdqiJEOqbUv5DR"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602478378256/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/768312271"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/440475442"
+    }
+   ]
+  },
+  {
+   "title": "masshiro (EP)",
+   "kind": "Album",
+   "date": "2025-03-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/masshiro-ep/1800633054"
+    }
+   ]
+  },
+  {
+   "title": "真っ白",
+   "kind": "EP",
+   "date": "2025-03-13",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6fQu05XtukNtn8JP09Cwj3"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1800633054"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602478000485/"
+    }
+   ]
+  },
+  {
+   "title": "真っ白",
+   "kind": "Single",
+   "date": "2025-02-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1797266565"
+    }
+   ]
+  },
+  {
+   "title": "masshiro (pure white)",
+   "kind": "Single",
+   "date": "2025-02-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/masshiro-pure-white-single/1797266565"
+    }
+   ]
+  },
+  {
+   "title": "Fujii Kaze Stadium Live \"Feelin' Good\"",
+   "kind": "Album",
+   "date": "2024-11-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0U55vgfligIVp8fFNSu2Xf"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1777393466"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602475444985/"
+    }
+   ]
+  },
+  {
+   "title": "Feelin’ Go(o)d",
+   "kind": "Single",
+   "date": "2024-07-26",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/72gjpz7C6dBlOULoVjzGzR"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1752806676"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0D7MZZFFJ"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1023022878/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602465726015/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/604416452"
+    }
+   ]
+  },
+  {
+   "title": "Best of Fujii Kaze 2020–2024",
+   "kind": "Album",
+   "date": "2024-05-28",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1DeciVpwShHj82dFZJiO0N"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1748185853"
+    }
+   ]
+  },
+  {
+   "title": "満ちてゆく",
+   "kind": "Single",
+   "date": "2024-03-15",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602465243963/"
+    }
+   ]
+  },
+  {
+   "title": "Michi Teyu Ku (Overflowing)",
+   "kind": "Single",
+   "date": "2024-03-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/michi-teyu-ku-overflowing-single/1733129984"
+    }
+   ]
+  },
+  {
+   "title": "花",
+   "kind": "Single",
+   "date": "2023-10-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1710724726"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602458618686/"
+    }
+   ]
+  },
+  {
+   "title": "花",
+   "kind": "EP",
+   "date": "2023-10-13",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7DgOPJO8Lk4NUrfAjxtDCR"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1714384567"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_kuvPw-h3-eQXO50ICXMlDNF6CxeVF37rE"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602458757828/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/506928211"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/325566328"
+    }
+   ]
+  },
+  {
+   "title": "Hana",
+   "kind": "Single",
+   "date": "2023-10-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hana-single/1714384567"
+    }
+   ]
+  },
+  {
+   "title": "Workin’ Hard",
+   "kind": "Single",
+   "date": "2023-08-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0BsBIukVE2pUB4xmWrkeAt"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1703519792"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602458321845/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/477710365"
+    }
+   ]
+  },
+  {
+   "title": "golden hour (Fujii Kaze remix)",
+   "kind": "Single",
+   "date": "2023-04-21",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=nNmwuhLfSi4"
+    },
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0Csmj0RDEYXg1ZW12fekwM"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1680177834"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/424273757"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/286455142"
+    }
+   ]
+  },
+  {
+   "title": "grace",
+   "kind": "Single",
+   "date": "2022-10-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1648420332"
+    }
+   ]
+  },
+  {
+   "title": "damn",
+   "kind": "EP",
+   "date": "2022-09-30",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3xMDL5v9ftUpE1I7XPO8oR"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/damn-single/1645444881"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602448464330/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/359482027"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/250018993"
+    }
+   ]
+  },
+  {
+   "title": "LOVE ALL SERVE ALL",
+   "kind": "Album",
+   "date": "2022-03-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7Ip9X7pnkhJ4cwDoBnvneD"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1611482396"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_kMJgg3nHAO4uXPrjjn7XZ6RI3V2znpFQY"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602445607792/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/303304977"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/221089516"
+    }
+   ]
+  },
+  {
+   "title": "LOVE ALL COVER ALL",
+   "kind": "Album",
+   "date": "2022-03-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-all-cover-all/1669629098"
+    }
+   ]
+  },
+  {
+   "title": "まつり",
+   "kind": "Single",
+   "date": "2022-03-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3Pwex5PyfxbrNTAwl6FGo5"
+    }
+   ]
+  },
+  {
+   "title": "Kirari Remixes (Asia edition)",
+   "kind": "EP",
+   "date": "2022-01-14",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2OXwORzPU4tm1Skiv6l9KT"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1604317917"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_kooMMsCEIj_7CuC1abWRiiH4oWeIbKQEc"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602438962211/"
+    }
+   ]
+  },
+  {
+   "title": "燃えよ",
+   "kind": "Single",
+   "date": "2021-09-04",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602438847518/"
+    }
+   ]
+  },
+  {
+   "title": "MO-EH-YO (Ignite)",
+   "kind": "Single",
+   "date": "2021-09-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mo-eh-yo-ignite-single/1583560892"
+    }
+   ]
+  },
+  {
+   "title": "きらり",
+   "kind": "Single",
+   "date": "2021-05-03",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1fokTD5rDI2bHnFH1QSbPy"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1564752132"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602438084005/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/225762952"
+    }
+   ]
+  },
+  {
+   "title": "Kirari",
+   "kind": "Single",
+   "date": "2021-05-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kirari-single/1564752132"
+    }
+   ]
+  },
+  {
+   "title": "Fujii Kaze “NAN-NAN SHOW 2020” HELP EVER HURT NEVER",
+   "kind": "Album",
+   "date": "2021-04-21",
+   "links": []
+  },
+  {
+   "title": "旅路",
+   "kind": "Single",
+   "date": "2021-03-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2SefMSCTkNiWFHHgs0uGz4"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1555177249"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602438847549/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/209997602"
+    }
+   ]
+  },
+  {
+   "title": "Tabiji",
+   "kind": "Single",
+   "date": "2021-03-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tabiji-single/1555177249"
+    }
+   ]
+  },
+  {
+   "title": "青春病 EP",
+   "kind": "EP",
+   "date": "2020-12-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1542503949"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602435435473/"
+    }
+   ]
+  },
+  {
+   "title": "へでもねーよ",
+   "kind": "EP",
+   "date": "2020-12-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1538080601"
+    }
+   ]
+  },
+  {
+   "title": "青春病",
+   "kind": "Single",
+   "date": "2020-10-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1537214262"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602435264981/"
+    }
+   ]
+  },
+  {
+   "title": "へでもねーよ",
+   "kind": "Single",
+   "date": "2020-10-30",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7grlPzIHgZINOD2GhYBROR"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1537342814"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/181908762"
+    }
+   ]
+  },
+  {
+   "title": "Seishun Sick",
+   "kind": "EP",
+   "date": "2020-10-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/seishun-sick-ep/1542503949"
+    }
+   ]
+  },
+  {
+   "title": "Hedemo Ne-Yo",
+   "kind": "EP",
+   "date": "2020-10-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hedemo-ne-yo-ep/1538080601"
+    }
+   ]
+  },
+  {
+   "title": "HELP EVER HURT NEVER",
+   "kind": "Album",
+   "date": "2020-05-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1OojCidx0eoPKch2M0Kz31"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1505498769"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_mQg20Da_6pFY1I_M2UW30lTqJq8gx_Myk"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.com/albums/B088K4J452"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/148513062"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/141257929"
+    }
+   ]
+  },
+  {
+   "title": "HELP EVER HURT COVER",
+   "kind": "Album",
+   "date": "2020-05-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0mBGh0XeyVwHbh9aceF2Sp"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1565892276"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602438141265/"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/183891968"
+    }
+   ]
+  },
+  {
+   "title": "優しさ",
+   "kind": "Single",
+   "date": "2020-04-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3GQZmfknolba58pfe6uSUO"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.com/albums/B086Z1RVCC"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/141388762"
+    }
+   ]
+  },
+  {
+   "title": "Mo-Eh-Wa",
+   "kind": "EP",
+   "date": "2020-02-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mo-eh-wa-ep/1491278454"
+    }
+   ]
+  },
+  {
+   "title": "Nan-Nan",
+   "kind": "EP",
+   "date": "2020-01-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nan-nan-ep/1487744574"
+    }
+   ]
+  },
+  {
+   "title": "もうええわ",
+   "kind": "Single",
+   "date": "2019-12-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4Vc9S8yAl9dh8jQQQZQKPw"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1491278454"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.com/albums/B082V1DH7W"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602508435904/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/123709162"
+    }
+   ]
+  },
+  {
+   "title": "Mo-Eh-Wa",
+   "kind": "Single",
+   "date": "2019-12-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mo-eh-wa-single/1491269950"
+    }
+   ]
+  },
+  {
+   "title": "何なんw",
+   "kind": "Single",
+   "date": "2019-11-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3pJBTNE5uJwOm6nvbzMT2K"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1487744574"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.com/albums/B0819CP289"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602508342639/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/118741242"
+    }
+   ]
+  },
+  {
+   "title": "Nan-Nan",
+   "kind": "Single",
+   "date": "2019-11-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nan-nan-single/1487401474"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174adf53c59da1a6d161a55f6d4",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://fujiikaze.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/FujiiKaze"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/fujiikazestaff"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/fujiikaze/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@fujiikaze1997"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/FujiiKazeofficial"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCNIy6zQyP7SuLEIaiwymfUA"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/6bDWAcdtVR3WHz2xtiIPUi"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1486113150"
+  },
+  {
+   "type": "amazon",
+   "url": "https://music.amazon.com/artists/B0819DDJJC"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/1197014/"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/78489662"
+  },
+  {
+   "type": "tidal",
+   "url": "https://tidal.com/artist/17354988"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E8%97%A4%E4%BA%95%E9%A2%A8"
+  }
+ ],
+ "updated": "2026-12-16"
+}

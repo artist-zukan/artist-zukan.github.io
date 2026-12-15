@@ -1,0 +1,278 @@
+{
+ "id": 38,
+ "name": "尾崎豊",
+ "kana": "おざき ゆたか",
+ "roma": "Yutaka Ozaki",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "東京都",
+ "qid": "Q1193077",
+ "mbid": "6163a297-49b6-4d23-9641-fb3fd462d171",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "LAST TOUR AROUND JAPAN YUTAKA OZAKI",
+   "kind": "Album",
+   "date": "2022-03-23",
+   "links": []
+  },
+  {
+   "title": "LIVE CORE LIMITED VERSION YUTAKA OZAKI IN TOKYO DOME 1988/9/12",
+   "kind": "Album",
+   "date": "2013-11-27",
+   "links": []
+  },
+  {
+   "title": "ALL TIME BEST",
+   "kind": "Album",
+   "date": "2013-11-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id904494198"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4988009097077/"
+    }
+   ]
+  },
+  {
+   "title": "I LOVE YOU ～BALLADE BEST",
+   "kind": "Album",
+   "date": "2011-04-06",
+   "links": []
+  },
+  {
+   "title": "Wednesday 〜 Love Song Best Of Yutaka Ozaki",
+   "kind": "Album",
+   "date": "2008-04-16",
+   "links": []
+  },
+  {
+   "title": "SATURDAY 〜 ROCK’N’ROLL BEST OF YUTAKA OZAKI",
+   "kind": "Album",
+   "date": "2008-04-16",
+   "links": []
+  },
+  {
+   "title": "71/71",
+   "kind": "Album",
+   "date": "2007-04-25",
+   "links": []
+  },
+  {
+   "title": "13/71",
+   "kind": "Album",
+   "date": "2004-04-21",
+   "links": []
+  },
+  {
+   "title": "ARTERY & VEIN : THE VERY BEST OF YUTAKA OZAKI",
+   "kind": "Album",
+   "date": "1999-11-25",
+   "links": []
+  },
+  {
+   "title": "OSAKA STADIUM on August 25th in 1985 VOL.2",
+   "kind": "Album",
+   "date": "1998-11-21",
+   "links": []
+  },
+  {
+   "title": "OSAKA STADIUM on August 25th in 1985 VOL.1",
+   "kind": "Album",
+   "date": "1998-11-21",
+   "links": []
+  },
+  {
+   "title": "MISSING BOY",
+   "kind": "Album",
+   "date": "1997-11-15",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4988009128207/"
+    }
+   ]
+  },
+  {
+   "title": "愛すべきものすべてに",
+   "kind": "Album",
+   "date": "1996-09-30",
+   "links": []
+  },
+  {
+   "title": "もうおまえしか見えない",
+   "kind": "Single",
+   "date": "1996-04-24",
+   "links": []
+  },
+  {
+   "title": "OH MY LITTLE GIRL",
+   "kind": "Single",
+   "date": "1994-01-21",
+   "links": []
+  },
+  {
+   "title": "約束の日, Volume 2",
+   "kind": "Album",
+   "date": "1993-05-10",
+   "links": []
+  },
+  {
+   "title": "約束の日, Volume 1",
+   "kind": "Album",
+   "date": "1993-05-10",
+   "links": []
+  },
+  {
+   "title": "15の夜（ライブ）●ダンスホール（ライブ）",
+   "kind": "Single",
+   "date": "1993-04-25",
+   "links": []
+  },
+  {
+   "title": "汚れた絆",
+   "kind": "Single",
+   "date": "1992-05-10",
+   "links": []
+  },
+  {
+   "title": "放熱への証",
+   "kind": "Album",
+   "date": "1992-05-10",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4988009122199/"
+    }
+   ]
+  },
+  {
+   "title": "十七歳の地図",
+   "kind": "Album",
+   "date": "1991-05-15",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000100/SRXX01786B00Z_96/"
+    }
+   ]
+  },
+  {
+   "title": "I LOVE YOU",
+   "kind": "Single",
+   "date": "1991-03-21",
+   "links": []
+  },
+  {
+   "title": "誕生",
+   "kind": "Album",
+   "date": "1990-11-15",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4988009122151/"
+    }
+   ]
+  },
+  {
+   "title": "街路樹",
+   "kind": "Album",
+   "date": "1988-09-01",
+   "links": []
+  },
+  {
+   "title": "太陽の破片",
+   "kind": "Single",
+   "date": "1988-06-21",
+   "links": []
+  },
+  {
+   "title": "LAST TEENAGE APPEARANCE —THE MYTH OF YUTAKA OZAKI—",
+   "kind": "Album",
+   "date": "1987-10-21",
+   "links": []
+  },
+  {
+   "title": "核",
+   "kind": "Single",
+   "date": "1987-10-01",
+   "links": []
+  },
+  {
+   "title": "壊れた扉から",
+   "kind": "Album",
+   "date": "1985-11-28",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4988009122144/"
+    }
+   ]
+  },
+  {
+   "title": "DRIVING ALL NIGHT",
+   "kind": "Single",
+   "date": "1985-10-21",
+   "links": []
+  },
+  {
+   "title": "回帰線",
+   "kind": "Album",
+   "date": "1985-03-21",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4988009121994/"
+    }
+   ]
+  },
+  {
+   "title": "卒業",
+   "kind": "Single",
+   "date": "1985-01-21",
+   "links": []
+  },
+  {
+   "title": "15の夜",
+   "kind": "Single",
+   "date": "1983-12-01",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02555dab2807e811549783e812",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://ozaki.org/"
+  },
+  {
+   "type": "official",
+   "url": "https://www.ozakiyutaka.jp/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/official_ozaki"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@yutakaozaki_official"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCLLPCIbtQzU9ogKGEXz4hmQ"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/7Mo0nFEU6E8fGI0P2u7MOl"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B0%BE%E5%B4%8E%E8%B1%8A"
+  }
+ ],
+ "updated": "2026-12-16"
+}

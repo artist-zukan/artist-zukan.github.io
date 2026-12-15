@@ -1,0 +1,1263 @@
+{
+ "id": 32,
+ "name": "藍井エイル",
+ "kana": "えいる",
+ "roma": "Aoi Eir",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q4021857",
+ "mbid": "9e190e5d-3612-43c6-9381-d4972efca5c3",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "Scrapping and Building",
+   "kind": "Single",
+   "date": "2026-10-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/scrapping-and-building-single/6823024830"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000100/LAZC03715B00Z_96/"
+    }
+   ]
+  },
+  {
+   "title": "UNBOUND",
+   "kind": "Album",
+   "date": "2026-09-30",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/45YisWHJ7tDlfajP1Up1vK"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/6811766087"
+    }
+   ]
+  },
+  {
+   "title": "ハナムケ",
+   "kind": "Single",
+   "date": "2026-08-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/43rN9V34h3yp3n8LBdBalR"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/6793927003"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/548728084"
+    }
+   ]
+  },
+  {
+   "title": "Walk on your way",
+   "kind": "Single",
+   "date": "2026-06-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2xvNbAscHnJSTrggMk98vG"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/6779131546"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/1003211881"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/532608063"
+    }
+   ]
+  },
+  {
+   "title": "MONSTER / 絵空事",
+   "kind": "Single",
+   "date": "2026-04-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2LyeCsCc3N4qH0u6AwCdRu"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1892267492"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/LACM24832B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "絵空事",
+   "kind": "Single",
+   "date": "2026-04-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1882330234"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/LAZC03480B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "MONSTER",
+   "kind": "Single",
+   "date": "2026-04-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1882328007"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/LAZC03479B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "POLYHEDRA",
+   "kind": "Single",
+   "date": "2024-11-30",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4kUBV823ueqF5wRZ5wg4eZ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1781870707"
+    }
+   ]
+  },
+  {
+   "title": "空のカタチ",
+   "kind": "Single",
+   "date": "2024-08-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2leepC7KBBxbS61fNaXc27"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0001219396/"
+    }
+   ]
+  },
+  {
+   "title": "Sora No Katachi",
+   "kind": "Single",
+   "date": "2024-08-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sora-no-katachi-single/1762284679"
+    }
+   ]
+  },
+  {
+   "title": "BEYOND GAZE",
+   "kind": "Single",
+   "date": "2024-05-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2B2pcaBnC1VCQgyWcmhNXY"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/beyond-gaze-single/1752926322"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0001193302_hires/"
+    }
+   ]
+  },
+  {
+   "title": "青く、青く",
+   "kind": "Single",
+   "date": "2023-12-31",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0gnXedu8kjG7R8XPdDpREc"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1719941615"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_k1S6p6rZw0jeXD_8AhjhW0KlvZLlGN6yM"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/cda84517f0b0f79a1f91"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/VVXX01562B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/520565012"
+    }
+   ]
+  },
+  {
+   "title": "KALEIDOSCOPE",
+   "kind": "Album",
+   "date": "2023-01-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kaleidoscope/1658729306"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000100/VVCL02138B00Z_96/"
+    }
+   ]
+  },
+  {
+   "title": "ANSWER",
+   "kind": "Single",
+   "date": "2022-12-28",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1neLWuwQYNoRY5pv6x6UtD"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/VVXX01389B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/384619807"
+    }
+   ]
+  },
+  {
+   "title": "心臓 (DubVision Remix)",
+   "kind": "Single",
+   "date": "2022-11-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%BF%83%E8%87%93-dubvision-remix-sacra-beats-singles-single/1652473145"
+    }
+   ]
+  },
+  {
+   "title": "蒼穹のファンファーレ",
+   "kind": "Single",
+   "date": "2022-10-28",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1SIWm59nMt5C5CTtxHmGBJ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1649507774"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1016341400/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/VVXX01299B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/365543597"
+    }
+   ]
+  },
+  {
+   "title": "心臓",
+   "kind": "Single",
+   "date": "2022-10-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0wpmbTY0B13k0r9zSeCGWm"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1648858413"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2003116443/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/VVCL02107B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/364144197"
+    }
+   ]
+  },
+  {
+   "title": "HELLO HELLO HELLO",
+   "kind": "Single",
+   "date": "2022-07-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5gAsDpWG0nCLBdJSVkGXs7"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1636628292"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0B5V9Q4XW"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/launch?target=album&item=mb000000000281178c&cc=JP&v=1"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2002997924/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/VVXX01251B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/339663567"
+    }
+   ]
+  },
+  {
+   "title": "アトック (Live at Sony Music AnimeSongs ONLINE 2022)",
+   "kind": "Single",
+   "date": "2022-04-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1616442660"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/VVXX01172B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "INNOCENCE (Live at Sony Music AnimeSongs ONLINE 2022)",
+   "kind": "Single",
+   "date": "2022-04-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/innocence-live-at-sony-music-animesongs-online-2022-single/1616442296"
+    }
+   ]
+  },
+  {
+   "title": "PHOENIX PRAYER -special edition",
+   "kind": "EP",
+   "date": "2022-02-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/phoenix-prayer-special-edition-ep/1607997782"
+    }
+   ]
+  },
+  {
+   "title": "PHOENIX PRAYER",
+   "kind": "Single",
+   "date": "2022-01-08",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3sF10xHFVzOntlAtqkuB3Q"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1599252377"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1013119937/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/VVXX01137B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/278644412"
+    }
+   ]
+  },
+  {
+   "title": "IGNITE (Fairlane remix) - Sakura Chill Beats Singles",
+   "kind": "Single",
+   "date": "2021-10-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0fK2r34vQzVTVIdjPZCYnW"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1590131560"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/VVXX01089B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/265231242"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/201088507"
+    }
+   ]
+  },
+  {
+   "title": "IGNITE (Fairlane Remix) - SACRA BEATS Singles",
+   "kind": "Album",
+   "date": "2021-10-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ignite-fairlane-remix-sacra-beats-singles/1590131560"
+    }
+   ]
+  },
+  {
+   "title": "アトック",
+   "kind": "Single",
+   "date": "2021-07-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/03nazQKVW3vGbmLAOYvnzO"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1573714336"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B097WXTVV4"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1011995676/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/VVXX01045B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/239686202"
+    }
+   ]
+  },
+  {
+   "title": "鼓動",
+   "kind": "Single",
+   "date": "2021-04-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%BC%93%E5%8B%95-single/1559030713"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000100/VVCL01877B00Z_96/"
+    }
+   ]
+  },
+  {
+   "title": "IGNITE - From THE FIRST TAKE",
+   "kind": "Single",
+   "date": "2020-12-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7ASIgZGD5lthmuliIbSQQw"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1543161440"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_khglveCraNpHuCszs22egT59ET8LwIeO0"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/229f9ee7c68002d85405"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/VVXX00869B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/190668542"
+    }
+   ]
+  },
+  {
+   "title": "I will... - From THE FIRST TAKE",
+   "kind": "Single",
+   "date": "2020-12-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1543172953"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366490381/"
+    }
+   ]
+  },
+  {
+   "title": "藍井エイル LIVE TOUR 2020 \"I will...\" ～have hope～",
+   "kind": "Album",
+   "date": "2020-12-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%97%8D%E4%BA%95%E3%82%A8%E3%82%A4%E3%83%AB-live-tour-2020-i-will-have-hope/1648834535"
+    }
+   ]
+  },
+  {
+   "title": "I will…",
+   "kind": "Single",
+   "date": "2020-07-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1524251190"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366466089/"
+    }
+   ]
+  },
+  {
+   "title": "星が降るユメ",
+   "kind": "Single",
+   "date": "2019-10-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1480465801"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366428773/"
+    }
+   ]
+  },
+  {
+   "title": "月を追う真夜中",
+   "kind": "Single",
+   "date": "2019-07-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/603XAVAICiyTR3D2aGtyZW"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1470202086"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366422047/"
+    }
+   ]
+  },
+  {
+   "title": "FRAGMENT (Special Edition)",
+   "kind": "Album",
+   "date": "2019-04-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fragment-special-edition/1538287016"
+    }
+   ]
+  },
+  {
+   "title": "FRAGMENT",
+   "kind": "Album",
+   "date": "2019-04-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6m8TwU9kiKfJXH3hMuLSrO"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1455961859"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_kQJhbc3eofpq9n00mJqmhz7qgYTAel7Mk"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/36a7490c22c72ad90874"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366404197/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/151874542"
+    }
+   ]
+  },
+  {
+   "title": "藍井エイル Special Live 2018 RE BLUE at 日本武道館",
+   "kind": "Album",
+   "date": "2018-12-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2sc1aJl5nt2lDw4bLg4VJt"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1450480725"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/VVXX00385B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/151829792"
+    }
+   ]
+  },
+  {
+   "title": "アイリス",
+   "kind": "Single",
+   "date": "2018-10-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7iPt8YDnP1wKMA5kZa7cob"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/tw/album/id1437950683"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B07JFHZJJT"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/VVCL01353B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "流星 / 約束",
+   "kind": "Single",
+   "date": "2018-06-13",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4wrLAS2If2XoK2MURPJ2SG"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1391471745"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B07DHNV9R9"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366362725/"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/144480244"
+    }
+   ]
+  },
+  {
+   "title": "流星",
+   "kind": "Single",
+   "date": "2018-04-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1371313836"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1006642705/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366359312/"
+    }
+   ]
+  },
+  {
+   "title": "Eir Aoi 5th Anniversary Special Live 2016 ～LAST BLUE～ at 日本武道館",
+   "kind": "Album",
+   "date": "2017-02-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/eir-aoi-5th-anniversary-special-live-2016-last-blue-at-%E6%97%A5%E6%9C%AC%E6%AD%A6%E9%81%93%E9%A4%A8/1648647584"
+    }
+   ]
+  },
+  {
+   "title": "BEST -E/A-",
+   "kind": "Album",
+   "date": "2016-11-18",
+   "links": []
+  },
+  {
+   "title": "BEST -E-",
+   "kind": "Album",
+   "date": "2016-10-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3wMhHVTapqataFSP8FeDTh"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/tw/album/id1162126666"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366278422/"
+    }
+   ]
+  },
+  {
+   "title": "BEST -A-",
+   "kind": "Album",
+   "date": "2016-10-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3Oejln5ISEHGTGTZsgJoHR"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/tw/album/id1162127859"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366278439/"
+    }
+   ]
+  },
+  {
+   "title": "翼",
+   "kind": "Single",
+   "date": "2016-07-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1130824754"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547557046069/"
+    }
+   ]
+  },
+  {
+   "title": "アクセンティア",
+   "kind": "Single",
+   "date": "2016-02-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1085401647"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547557043624/"
+    }
+   ]
+  },
+  {
+   "title": "シューゲイザー",
+   "kind": "Single",
+   "date": "2015-10-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1049338243"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547557041729/"
+    }
+   ]
+  },
+  {
+   "title": "D’AZUR",
+   "kind": "Album",
+   "date": "2015-06-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1005683142"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547557039641/"
+    }
+   ]
+  },
+  {
+   "title": "Bright Future",
+   "kind": "Single",
+   "date": "2015-05-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1537267578"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SEXX01019B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "ラピスラズリ",
+   "kind": "Single",
+   "date": "2015-04-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%A9%E3%83%94%E3%82%B9%E3%83%A9%E3%82%BA%E3%83%AA-ep/1537253304"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547557038606/"
+    }
+   ]
+  },
+  {
+   "title": "シンシアの光",
+   "kind": "Single",
+   "date": "2015-03-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/us/album/id973412309"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SEXX00985B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "GENESIS",
+   "kind": "Single",
+   "date": "2015-02-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id96438035"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547557037456/"
+    }
+   ]
+  },
+  {
+   "title": "BREAK OUT!",
+   "kind": "Single",
+   "date": "2014-12-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/break-out-single/1537266024"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547557036701/"
+    }
+   ]
+  },
+  {
+   "title": "ツナガルオモイ",
+   "kind": "Single",
+   "date": "2014-11-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id931887787"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547557036404/"
+    }
+   ]
+  },
+  {
+   "title": "IGNITE",
+   "kind": "Single",
+   "date": "2014-08-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/hk/album/id904543586"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547557035247/"
+    }
+   ]
+  },
+  {
+   "title": "AUBE",
+   "kind": "Album",
+   "date": "2014-01-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/hk/album/id797235351"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547557032178/"
+    }
+   ]
+  },
+  {
+   "title": "虹の音",
+   "kind": "EP",
+   "date": "2014-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%99%B9%E3%81%AE%E9%9F%B3-ep/1537264648"
+    }
+   ]
+  },
+  {
+   "title": "虹の音",
+   "kind": "Single",
+   "date": "2013-12-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id768573246"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547557031829/"
+    }
+   ]
+  },
+  {
+   "title": "サンビカ",
+   "kind": "Single",
+   "date": "2013-12-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/gb/album/id754129301"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547557031478/"
+    }
+   ]
+  },
+  {
+   "title": "クロイウタ",
+   "kind": "Single",
+   "date": "2013-11-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AF%E3%83%AD%E3%82%A4%E3%82%A6%E3%82%BF-single/1537263634"
+    }
+   ]
+  },
+  {
+   "title": "シリウス",
+   "kind": "Single",
+   "date": "2013-10-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/us/album/id749454042"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366279887/"
+    }
+   ]
+  },
+  {
+   "title": "シリウス(TV Size ver.)",
+   "kind": "Single",
+   "date": "2013-10-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B7%E3%83%AA%E3%82%A6%E3%82%B9-tv-size-ver-single/1537263972"
+    }
+   ]
+  },
+  {
+   "title": "コバルト・スカイ",
+   "kind": "Single",
+   "date": "2013-06-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/us/album/id665148069"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366279894/"
+    }
+   ]
+  },
+  {
+   "title": "BLAU(Deluxe Edition)",
+   "kind": "Album",
+   "date": "2013-01-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/blau-deluxe-edition/1537262284"
+    }
+   ]
+  },
+  {
+   "title": "BLAU",
+   "kind": "Album",
+   "date": "2013-01-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/hk/album/id797275557"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366280548/"
+    }
+   ]
+  },
+  {
+   "title": "アヴァロン・ブルー",
+   "kind": "Single",
+   "date": "2013-01-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A2%E3%83%B4%E3%82%A1%E3%83%AD%E3%83%B3-%E3%83%96%E3%83%AB%E3%83%BC-single/1539168762"
+    }
+   ]
+  },
+  {
+   "title": "INNOCENCE",
+   "kind": "Single",
+   "date": "2012-11-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1XxmA7niMSn7YtvX1GJ5km"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/us/album/id1006267265"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547557013436/"
+    }
+   ]
+  },
+  {
+   "title": "AURORA (Special Edition)",
+   "kind": "EP",
+   "date": "2012-09-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/aurora-special-edition-ep/1537260227"
+    }
+   ]
+  },
+  {
+   "title": "AURORA",
+   "kind": "Single",
+   "date": "2012-09-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/aurora-ep/1537250268"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366279917/"
+    }
+   ]
+  },
+  {
+   "title": "Prayer",
+   "kind": "Album",
+   "date": "2012-04-11",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/53AsMP0f8GPUaMf6IO3rlR"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/prayer/1537249130"
+    }
+   ]
+  },
+  {
+   "title": "MEMORIA",
+   "kind": "Single",
+   "date": "2011-10-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/01JWb7d9bvzuZXiqcdITKY"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/memoria-ep/1537248340"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366279924/"
+    }
+   ]
+  },
+  {
+   "title": "frozen eyez",
+   "kind": "Single",
+   "date": "2011-04-25",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174c7dc62cd776dd6eaa928172e",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://aoieir.jp/"
+  },
+  {
+   "type": "official",
+   "url": "http://www.aoieir.com/"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/eir-ruru/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/eir_ruru"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/aoieir/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/aoieir"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCp90rwcTPmdd3HMAQv7K3eA"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/18moNotPmBWa2YZtRnIoZ3"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/569938402"
+  },
+  {
+   "type": "amazon",
+   "url": "https://music.amazon.co.jp/artists/B00B13QFDG"
+  },
+  {
+   "type": "recochoku",
+   "url": "https://recochoku.jp/artist/2000081230/"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/110160/"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/8002046"
+  },
+  {
+   "type": "tidal",
+   "url": "https://tidal.com/artist/9930353"
+  },
+  {
+   "type": "soundcloud",
+   "url": "https://soundcloud.com/eir-aoi-official"
+  }
+ ],
+ "updated": "2026-12-16"
+}

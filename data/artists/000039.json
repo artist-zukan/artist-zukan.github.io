@@ -1,0 +1,734 @@
+{
+ "id": 39,
+ "name": "Rie fu",
+ "kana": "リエ フゥ",
+ "roma": "Rie fu",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "東京都",
+ "qid": "Q1196965",
+ "mbid": "354e2d0f-15f7-4bbe-85db-15b3be73395e",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "King of the World",
+   "kind": "Single",
+   "date": "2026-11-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/king-of-the-world-single/6829686316"
+    }
+   ]
+  },
+  {
+   "title": "Rie Fu (Anniversary Edition)",
+   "kind": "Album",
+   "date": "2025-10-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rie-fu-anniversary-edition/1841053643"
+    }
+   ]
+  },
+  {
+   "title": "Type of Girl",
+   "kind": "Single",
+   "date": "2024-10-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/type-of-girl-single/1758960566"
+    }
+   ]
+  },
+  {
+   "title": "With You",
+   "kind": "Single",
+   "date": "2024-09-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/with-you-single/1758953955"
+    }
+   ]
+  },
+  {
+   "title": "I Want More!",
+   "kind": "Single",
+   "date": "2024-08-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-want-more-single/1758960180"
+    }
+   ]
+  },
+  {
+   "title": "FREE GIRL",
+   "kind": "Album",
+   "date": "2024-04-03",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6fqeMSqAA5L9s2hTJBJgRf"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/free-girl/1771123722"
+    }
+   ]
+  },
+  {
+   "title": "JAPANESE JARGON",
+   "kind": "Album",
+   "date": "2023-04-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2WrZ8PNiqdlJaUpShSbkrG"
+    }
+   ]
+  },
+  {
+   "title": "Beautiful Boy (Side B)",
+   "kind": "Single",
+   "date": "2022-07-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/773qBysW6pX1LthAGbGNk0"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/beautiful-boy-side-b-ep/1626772548"
+    }
+   ]
+  },
+  {
+   "title": "Beautiful Boy (Side A)",
+   "kind": "Single",
+   "date": "2022-06-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7fAcDecrmH6UR8TpTc0CP4"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/beautiful-boy-side-a-ep/1626770013"
+    }
+   ]
+  },
+  {
+   "title": "Beautiful Boy (日本語バージョン)",
+   "kind": "Single",
+   "date": "2022-06-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/beautiful-boy-%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3-single/1626769316"
+    }
+   ]
+  },
+  {
+   "title": "Rie fu Classics London Sessions",
+   "kind": "Album",
+   "date": "2021-12-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1iCMhqnR422465NBbiEZLZ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rie-fu-classics-london-sessions/1592269315"
+    }
+   ]
+  },
+  {
+   "title": "Rie fu Classics Tokyo Sessions",
+   "kind": "Album",
+   "date": "2021-11-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1s8I18g6xByghoFdDZ9InV"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rie-fu-classics-tokyo-sessions/1592213148"
+    }
+   ]
+  },
+  {
+   "title": "The Temple",
+   "kind": "Single",
+   "date": "2021-04-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-temple-single/1557677244"
+    }
+   ]
+  },
+  {
+   "title": "Gilles (Classics London Sessions)",
+   "kind": "Single",
+   "date": "2020-07-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/gilles-classics-london-sessions-single/1504343324"
+    }
+   ]
+  },
+  {
+   "title": "Romantic (Classics Tokyo Sessions)",
+   "kind": "Single",
+   "date": "2020-06-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/romantic-classics-tokyo-sessions-single/1504343017"
+    }
+   ]
+  },
+  {
+   "title": "Drummy (Classics London Sessions)",
+   "kind": "Single",
+   "date": "2020-06-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/drummy-classics-london-sessions-single/1503517287"
+    }
+   ]
+  },
+  {
+   "title": "Tsukiakari - Moonshine (Classics Tokyo Sessions)",
+   "kind": "Single",
+   "date": "2020-06-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tsukiakari-moonshine-classics-tokyo-sessions-single/1503516323"
+    }
+   ]
+  },
+  {
+   "title": "Kiss U Goodbye (Classics London Sessions)",
+   "kind": "Single",
+   "date": "2020-06-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kiss-u-goodbye-classics-london-sessions-single/1503518208"
+    }
+   ]
+  },
+  {
+   "title": "One Bite (Classics Tokyo Sessions)",
+   "kind": "Single",
+   "date": "2020-05-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/one-bite-classics-tokyo-sessions-single/1503513922"
+    }
+   ]
+  },
+  {
+   "title": "London (Classics London Sessions)",
+   "kind": "Single",
+   "date": "2020-05-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/london-classics-london-sessions-single/1503513530"
+    }
+   ]
+  },
+  {
+   "title": "I Wanna Go to a Place... (Classics Tokyo Sessions)",
+   "kind": "Single",
+   "date": "2020-05-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-wanna-go-to-a-place-classics-tokyo-sessions-single/1503518177"
+    }
+   ]
+  },
+  {
+   "title": "Sunshine of My Day (Classics London Sessions)",
+   "kind": "Single",
+   "date": "2020-05-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sunshine-of-my-day-classics-london-sessions-single/1503516464"
+    }
+   ]
+  },
+  {
+   "title": "I So Wanted (Classics Tokyo Sessions)",
+   "kind": "Single",
+   "date": "2020-04-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-so-wanted-classics-tokyo-sessions-single/1503517829"
+    }
+   ]
+  },
+  {
+   "title": "Better View (Classics London Sessions)",
+   "kind": "Single",
+   "date": "2020-04-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/better-view-classics-london-sessions-single/1503516486"
+    }
+   ]
+  },
+  {
+   "title": "Hey I'm Calling Up! (Classics Tokyo Sessions)",
+   "kind": "Single",
+   "date": "2020-04-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hey-im-calling-up-classics-tokyo-sessions-single/1503514635"
+    }
+   ]
+  },
+  {
+   "title": "Beautiful Words (Classics London Sessions)",
+   "kind": "Single",
+   "date": "2020-04-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/beautiful-words-classics-london-sessions-single/1503511345"
+    }
+   ]
+  },
+  {
+   "title": "Life Is Like a Boat (Classics Tokyo Sessions)",
+   "kind": "Single",
+   "date": "2020-04-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/life-is-like-a-boat-classics-tokyo-sessions-single/1503514913"
+    }
+   ]
+  },
+  {
+   "title": "Voice (Classics London Sessions)",
+   "kind": "Single",
+   "date": "2020-03-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/voice-classics-london-sessions-single/1497738300"
+    }
+   ]
+  },
+  {
+   "title": "Decay (Classics Tokyo Sessions)",
+   "kind": "Single",
+   "date": "2020-03-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/decay-classics-tokyo-sessions-single/1497737518"
+    }
+   ]
+  },
+  {
+   "title": "5 Minutes (Classics London Sessions)",
+   "kind": "Single",
+   "date": "2020-03-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/5-minutes-classics-london-sessions-single/1497741430"
+    }
+   ]
+  },
+  {
+   "title": "Somebody's World (Classics Tokyo Sessions)",
+   "kind": "Single",
+   "date": "2020-03-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/somebodys-world-classics-tokyo-sessions-single/1497739499"
+    }
+   ]
+  },
+  {
+   "title": "Realize (Classics London Sessions)",
+   "kind": "Single",
+   "date": "2020-02-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/realize-classics-london-sessions-single/1497737292"
+    }
+   ]
+  },
+  {
+   "title": "ビジネス (Classics Tokyo Sessions)",
+   "kind": "Single",
+   "date": "2020-02-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9-classics-tokyo-sessions-single/1497741148"
+    }
+   ]
+  },
+  {
+   "title": "PLACES",
+   "kind": "Album",
+   "date": "2019-03-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/places/1455248561"
+    }
+   ]
+  },
+  {
+   "title": "Mirror",
+   "kind": "Single",
+   "date": "2019-02-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mirror-single/1450462161"
+    }
+   ]
+  },
+  {
+   "title": "Tokyo (Japanese Version)",
+   "kind": "Single",
+   "date": "2018-03-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tokyo-japanese-version-single/1361567041"
+    }
+   ]
+  },
+  {
+   "title": "Tokyo (English Version)",
+   "kind": "Single",
+   "date": "2018-03-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tokyo-english-version-single/1361554140"
+    }
+   ]
+  },
+  {
+   "title": "Portraits",
+   "kind": "Album",
+   "date": "2017-09-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/42th30BnbR8wJpYLG6UHnh"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/portraits/1275061296"
+    }
+   ]
+  },
+  {
+   "title": "Better View",
+   "kind": "Single",
+   "date": "2017-08-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/better-view-single/1274049637"
+    }
+   ]
+  },
+  {
+   "title": "O",
+   "kind": "Album",
+   "date": "2016-04-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/o/1099551069"
+    }
+   ]
+  },
+  {
+   "title": "I",
+   "kind": "Album",
+   "date": "2014-11-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i/933457835"
+    }
+   ]
+  },
+  {
+   "title": "Rie fu sings The Carpenters",
+   "kind": "Album",
+   "date": "2013-09-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rie-fu-sings-the-carpenters/687276501"
+    }
+   ]
+  },
+  {
+   "title": "You & Me",
+   "kind": "Single",
+   "date": "2013-03-13",
+   "links": []
+  },
+  {
+   "title": "BIGGER PICTURE",
+   "kind": "Album",
+   "date": "2012-11-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bigger-picture/1554435257"
+    }
+   ]
+  },
+  {
+   "title": "fu diary",
+   "kind": "EP",
+   "date": "2012-06-14",
+   "links": []
+  },
+  {
+   "title": "I Can Do Better",
+   "kind": "Album",
+   "date": "2011-11-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-can-do-better/1539323111"
+    }
+   ]
+  },
+  {
+   "title": "For You",
+   "kind": "Single",
+   "date": "2011-02-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/for-you-ep/1537428558"
+    }
+   ]
+  },
+  {
+   "title": "at Rie sessions",
+   "kind": "Album",
+   "date": "2010-03-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/at-rie-sessions/1537416338"
+    }
+   ]
+  },
+  {
+   "title": "URBAN ROMANTIC",
+   "kind": "Album",
+   "date": "2009-04-08",
+   "links": []
+  },
+  {
+   "title": "PRESENT",
+   "kind": "Single",
+   "date": "2009-02-25",
+   "links": []
+  },
+  {
+   "title": "Romantic",
+   "kind": "Single",
+   "date": "2008-11-12",
+   "links": []
+  },
+  {
+   "title": "Who is Rie fu?",
+   "kind": "Album",
+   "date": "2008-03-03",
+   "links": []
+  },
+  {
+   "title": "Home",
+   "kind": "Single",
+   "date": "2008-01-23",
+   "links": []
+  },
+  {
+   "title": "Tobira Album",
+   "kind": "Album",
+   "date": "2007-11-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tobira-album/1537229541"
+    }
+   ]
+  },
+  {
+   "title": "あなたがここにいる理由",
+   "kind": "Single",
+   "date": "2007-10-24",
+   "links": []
+  },
+  {
+   "title": "5000マイル",
+   "kind": "Single",
+   "date": "2007-09-05",
+   "links": []
+  },
+  {
+   "title": "ツキアカリ",
+   "kind": "Single",
+   "date": "2007-05-23",
+   "links": []
+  },
+  {
+   "title": "Until I Say",
+   "kind": "Single",
+   "date": "2006-07-19",
+   "links": []
+  },
+  {
+   "title": "ROSE ALBUM",
+   "kind": "Album",
+   "date": "2006-03-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2CrjeeVRKQmFY22ntJBFW8"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rose-album/1537229457"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/151866762"
+    }
+   ]
+  },
+  {
+   "title": "Tiny Tiny Melody",
+   "kind": "Single",
+   "date": "2006-03-08",
+   "links": []
+  },
+  {
+   "title": "ねがいごと",
+   "kind": "Single",
+   "date": "2005-08-31",
+   "links": []
+  },
+  {
+   "title": "I Wanna Go To A Place...",
+   "kind": "Single",
+   "date": "2005-04-26",
+   "links": []
+  },
+  {
+   "title": "Rie fu",
+   "kind": "Album",
+   "date": "2005-01-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rie-fu/1537229511"
+    }
+   ]
+  },
+  {
+   "title": "Life is Like a Boat",
+   "kind": "Single",
+   "date": "2004-09-23",
+   "links": []
+  },
+  {
+   "title": "Rie Who!?",
+   "kind": "Single",
+   "date": "2004-03-24",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174eae84a0ff641a68b53784b0d",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.riefu.com/"
+  },
+  {
+   "type": "blog",
+   "url": "https://blog.excite.co.jp/riefublog/"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/riefu-blog/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/riefuofficial"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/riefuofficial/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/riefuofficial"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCC0HwwWFTbMv6QFYTCGpTFg"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/4dP04Y2d6esI6cwOiAozgg"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/410204901"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/889"
+  },
+  {
+   "type": "soundcloud",
+   "url": "https://soundcloud.com/riefuofficial"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/Rie_fu"
+  }
+ ],
+ "updated": "2026-12-16"
+}

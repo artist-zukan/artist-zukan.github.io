@@ -1,0 +1,275 @@
+{
+ "id": 31,
+ "name": "Akeboshi",
+ "kana": "あけぼし よしお",
+ "roma": "Akeboshi",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "神奈川県",
+ "qid": "Q417100",
+ "mbid": "13487087-6297-467e-a96a-56ae35c5002e",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "The Postman from Nagasaki Original Soundtrack",
+   "kind": "Album",
+   "date": "2022-11-13",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/04AnggeT36SuOc3zR8GoPI"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1653383140"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/373339657"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/259042471"
+    }
+   ]
+  },
+  {
+   "title": "あめつちの日々 Original Soundtrack",
+   "kind": "Album",
+   "date": "2022-11-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%82%81%E3%81%A4%E3%81%A1%E3%81%AE%E6%97%A5%E3%80%85-original-soundtrack/1649633522"
+    }
+   ]
+  },
+  {
+   "title": "Day after day Original Soundtrack",
+   "kind": "Album",
+   "date": "2022-11-03",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0E3o3TQ2mHlm25Z2T8agJS"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1649633522"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/365668087"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/253864869"
+    }
+   ]
+  },
+  {
+   "title": "a little boy",
+   "kind": "Album",
+   "date": "2019-06-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/128MFx725fgdFTZh3CNL5n"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/a-little-boy-ep/1467894314"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000533400/"
+    }
+   ]
+  },
+  {
+   "title": "15.7447113 Years",
+   "kind": "Single",
+   "date": "2018-12-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7CSUoUTMkA2PypxM7fYUtT"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1446532622"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/81724822"
+    }
+   ]
+  },
+  {
+   "title": "Lying to Mom Original Soundtrack",
+   "kind": "Album",
+   "date": "2018-11-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1ytI0xqX00TBSwqDxNxwso"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1440732118"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/77277822"
+    }
+   ]
+  },
+  {
+   "title": "鈴木家の嘘 Original Soundtrack",
+   "kind": "Album",
+   "date": "2018-11-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%88%B4%E6%9C%A8%E5%AE%B6%E3%81%AE%E5%98%98-original-soundtrack/1440732118"
+    }
+   ]
+  },
+  {
+   "title": "恋人たち",
+   "kind": "EP",
+   "date": "2015-11-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1055300521"
+    }
+   ]
+  },
+  {
+   "title": "After the rain clouds go",
+   "kind": "Album",
+   "date": "2014-08-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id905881498"
+    }
+   ]
+  },
+  {
+   "title": "Start forming the words",
+   "kind": "EP",
+   "date": "2012-06-15",
+   "links": []
+  },
+  {
+   "title": "Roundabout",
+   "kind": "Album",
+   "date": "2008-06-11",
+   "links": []
+  },
+  {
+   "title": "Meet Along the Way",
+   "kind": "Album",
+   "date": "2007-11-07",
+   "links": []
+  },
+  {
+   "title": "Colorful Drops",
+   "kind": "Album",
+   "date": "2007-08-22",
+   "links": []
+  },
+  {
+   "title": "Yellow Moon",
+   "kind": "Single",
+   "date": "2006-04-19",
+   "links": []
+  },
+  {
+   "title": "Rusty Lance",
+   "kind": "Single",
+   "date": "2005-10-19",
+   "links": []
+  },
+  {
+   "title": "Akeboshi",
+   "kind": "Album",
+   "date": "2005-06-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6lTOmOSRAWvAwdv15KnMb8"
+    }
+   ]
+  },
+  {
+   "title": "Faerie Punks",
+   "kind": "Single",
+   "date": "2004-03-10",
+   "links": []
+  },
+  {
+   "title": "White reply",
+   "kind": "Album",
+   "date": "2003-05-13",
+   "links": []
+  },
+  {
+   "title": "STONED TOWN",
+   "kind": "Album",
+   "date": "2002-08-08",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67726900008f747a9c560ccddc2a6b4ac58098",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.akeboshi.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/Akeboshi_"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/akeboshi_/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@akeboshii_"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/AkeboshiOfficial"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCDtFHFVClTaVgjkOzwcDL8A"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/7whUoQAv5bVu2Cv4ZmgTyw"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/905881502"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/4918539"
+  },
+  {
+   "type": "soundcloud",
+   "url": "https://soundcloud.com/akeboshi-2"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/Akeboshi"
+  }
+ ],
+ "updated": "2026-12-16"
+}

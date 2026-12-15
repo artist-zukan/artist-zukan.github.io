@@ -1,0 +1,373 @@
+{
+ "id": 45,
+ "name": "稲葉浩志",
+ "kana": "いなば こうし",
+ "roma": "Koshi Inaba",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "岡山県",
+ "qid": "Q938749",
+ "mbid": "d05f99dc-7fe5-44a6-93b8-8947ef90d09b",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "RIZAN",
+   "kind": "Single",
+   "date": "2026-09-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rizan-single/6809739462"
+    }
+   ]
+  },
+  {
+   "title": "タッチ",
+   "kind": "Single",
+   "date": "2026-03-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/33evU1CaJ7nO5EOAV8gc4A"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1878289511"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000020/inaba-0237/"
+    }
+   ]
+  },
+  {
+   "title": "木星",
+   "kind": "Single",
+   "date": "2025-12-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2OjSBvd09ypC6hplC75ThE"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1861447468"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/482496976"
+    }
+   ]
+  },
+  {
+   "title": "Action",
+   "kind": "Single",
+   "date": "2025-09-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1830217373"
+    }
+   ]
+  },
+  {
+   "title": "只者",
+   "kind": "Album",
+   "date": "2024-06-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%8F%AA%E8%80%85/1746662738"
+    }
+   ]
+  },
+  {
+   "title": "Stray Hearts",
+   "kind": "Single",
+   "date": "2023-05-26",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4vBh1pUF953y5Sf6Y9A3Su"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1687264077"
+    }
+   ]
+  },
+  {
+   "title": "BANTAM",
+   "kind": "Single",
+   "date": "2023-01-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bantam-single/1663416250"
+    }
+   ]
+  },
+  {
+   "title": "As long as I love / Scratch",
+   "kind": "Single",
+   "date": "2022-02-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0MSYKvvoxhGFpMykGLUCVF"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/AICL04218B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/302193357"
+    }
+   ]
+  },
+  {
+   "title": "Maximum Huavo",
+   "kind": "Album",
+   "date": "2020-04-15",
+   "links": []
+  },
+  {
+   "title": "YELLOW",
+   "kind": "Single",
+   "date": "2016-08-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1142059010"
+    }
+   ]
+  },
+  {
+   "title": "Koshi Inaba LIVE 2016 〜enIII〜",
+   "kind": "Album",
+   "date": "2016-08-03",
+   "links": []
+  },
+  {
+   "title": "羽",
+   "kind": "Single",
+   "date": "2016-01-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%BE%BD-ep/1070212772"
+    }
+   ]
+  },
+  {
+   "title": "Koshi Inaba LIVE 2014 ～en-ball～",
+   "kind": "Album",
+   "date": "2015-11-18",
+   "links": []
+  },
+  {
+   "title": "Saturday",
+   "kind": "Single",
+   "date": "2014-07-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id899147559"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000020/inaba-0129/"
+    }
+   ]
+  },
+  {
+   "title": "Singing Bird",
+   "kind": "Album",
+   "date": "2014-05-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/singing-bird/883153894"
+    }
+   ]
+  },
+  {
+   "title": "Stay Free",
+   "kind": "Single",
+   "date": "2014-04-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id859081482"
+    }
+   ]
+  },
+  {
+   "title": "泣きながら",
+   "kind": "Single",
+   "date": "2014-03-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id839407010"
+    }
+   ]
+  },
+  {
+   "title": "念書",
+   "kind": "Single",
+   "date": "2014-02-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id820331660"
+    }
+   ]
+  },
+  {
+   "title": "Koshi Inaba LIVE 2010 ～enII～",
+   "kind": "Album",
+   "date": "2011-02-16",
+   "links": []
+  },
+  {
+   "title": "Hadou",
+   "kind": "Album",
+   "date": "2010-08-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hadou/1562624201"
+    }
+   ]
+  },
+  {
+   "title": "Okay",
+   "kind": "Single",
+   "date": "2010-06-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/okay-single/378067578"
+    }
+   ]
+  },
+  {
+   "title": "Sahara",
+   "kind": "Single",
+   "date": "2009-11-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id362513838"
+    }
+   ]
+  },
+  {
+   "title": "LIVE 2004 ～en～",
+   "kind": "Album",
+   "date": "2004-12-22",
+   "links": []
+  },
+  {
+   "title": "Peace Of Mind",
+   "kind": "Album",
+   "date": "2004-09-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/peace-of-mind/74945688"
+    }
+   ]
+  },
+  {
+   "title": "Wonderland",
+   "kind": "Single",
+   "date": "2004-07-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/wonderland-single/1562435007"
+    }
+   ]
+  },
+  {
+   "title": "KI",
+   "kind": "Single",
+   "date": "2003-06-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/k-i-ep/1562434675"
+    }
+   ]
+  },
+  {
+   "title": "志庵",
+   "kind": "Album",
+   "date": "2002-10-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%BF%97%E5%BA%B5/74945129"
+    }
+   ]
+  },
+  {
+   "title": "遠くまで",
+   "kind": "Single",
+   "date": "1998-12-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%81%A0%E3%81%8F%E3%81%BE%E3%81%A7-single/1562433915"
+    }
+   ]
+  },
+  {
+   "title": "マグマ",
+   "kind": "Album",
+   "date": "1997-01-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%9E%E3%82%B0%E3%83%9E/75670531"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174e025f691343f55fae803ba38",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://en-zine.jp/"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/bz_official_insta/"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/0EvnQ89Ry2DPyn2xYAH9Ls"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/74944721"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/159853/"
+  },
+  {
+   "type": "tidal",
+   "url": "https://tidal.com/artist/6170991"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E7%A8%B2%E8%91%89%E6%B5%A9%E5%BF%97"
+  }
+ ],
+ "updated": "2026-12-16"
+}

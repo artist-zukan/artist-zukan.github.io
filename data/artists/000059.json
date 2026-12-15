@@ -1,0 +1,688 @@
+{
+ "id": 59,
+ "name": "山本彩",
+ "kana": "やまもと さやか",
+ "roma": "Sayaka Yamamoto",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "大阪府",
+ "qid": "Q1052494",
+ "mbid": "ff6952ab-7e93-4c6e-9248-ab1aa29ea852",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "Narrative",
+   "kind": "Album",
+   "date": "2026-10-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/narrative/6827047029"
+    }
+   ]
+  },
+  {
+   "title": "Raspberry Summer",
+   "kind": "Single",
+   "date": "2026-07-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/raspberry-summer-single/6786945713"
+    }
+   ]
+  },
+  {
+   "title": "Butterfly Effect",
+   "kind": "Single",
+   "date": "2026-05-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/butterfly-effect-single/6771637218"
+    }
+   ]
+  },
+  {
+   "title": "Resonance",
+   "kind": "Single",
+   "date": "2025-11-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/resonance-single/1853462312"
+    }
+   ]
+  },
+  {
+   "title": "setsuna",
+   "kind": "Single",
+   "date": "2025-07-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/setsuna-single/1828178589"
+    }
+   ]
+  },
+  {
+   "title": "Bokutachi no Start  (“Shogakuichinensei” 100th anniversary theme song)",
+   "kind": "Single",
+   "date": "2025-03-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bokutachi-no-start-shogakuichinensei-100th-anniversary/1799640231"
+    }
+   ]
+  },
+  {
+   "title": "U TA CARTE",
+   "kind": "EP",
+   "date": "2024-12-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/43HyHFz2SPtXA9zXLyaecq"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1784641764"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602475332114/"
+    }
+   ]
+  },
+  {
+   "title": "Seagull",
+   "kind": "Single",
+   "date": "2024-10-30",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5Bq08WQwCrZ2NhHMbLk26i"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1775696195"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602475332121/"
+    }
+   ]
+  },
+  {
+   "title": "365日の紙飛行機 (LIVE in Taipei)",
+   "kind": "Single",
+   "date": "2024-08-28",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4mYUdxTouwqiaj98Ou0VLC"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1764876090"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602475169550/"
+    }
+   ]
+  },
+  {
+   "title": "365 Nichi No Kamihikouki (LIVE in Taipei)",
+   "kind": "Single",
+   "date": "2024-08-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/365-nichi-no-kamihikouki-live-in-taipei-single/1764876090"
+    }
+   ]
+  },
+  {
+   "title": "Sayaka Yamamoto: Ready for Asia Tour 2024",
+   "kind": "Album",
+   "date": "2024-05-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5nw1L7jcXO2hEdxYVU7Dyn"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1746439305"
+    }
+   ]
+  },
+  {
+   "title": "残影",
+   "kind": "Single",
+   "date": "2024-04-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5k13cPdumqOwWRI6QMSSdn"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602465640724/"
+    }
+   ]
+  },
+  {
+   "title": "Lingering Traces",
+   "kind": "Single",
+   "date": "2024-04-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lingering-traces-single/1741882228"
+    }
+   ]
+  },
+  {
+   "title": "ブルースター",
+   "kind": "Single",
+   "date": "2024-03-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7dm61RWHQFUhP1Lyqv8Bul"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602465370737/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/562396901"
+    }
+   ]
+  },
+  {
+   "title": "Tweedia",
+   "kind": "Single",
+   "date": "2024-03-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tweedia-single/1736139250"
+    }
+   ]
+  },
+  {
+   "title": "Nocturnal",
+   "kind": "Single",
+   "date": "2024-02-28",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6x3mTywrsCX9eSumPeownp"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nocturnal-single/1731045657"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602465190946/"
+    }
+   ]
+  },
+  {
+   "title": "&",
+   "kind": "Album",
+   "date": "2023-04-26",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/16OOfhtZJxshiy4zGXOk4W"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1683066663"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602455700643/"
+    }
+   ]
+  },
+  {
+   "title": "あいまって。",
+   "kind": "Single",
+   "date": "2021-10-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6wWxRz4EW01BgFG89CXw7l"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1590055276"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602438718931/"
+    }
+   ]
+  },
+  {
+   "title": "Aimatte",
+   "kind": "Single",
+   "date": "2021-10-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/aimatte-single/1590055276"
+    }
+   ]
+  },
+  {
+   "title": "ゼロ ユニバース (edbl Remix)",
+   "kind": "Single",
+   "date": "2021-09-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/61NcqiqnK9zT5hcZcdRO8m"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1584261022"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602438710850/"
+    }
+   ]
+  },
+  {
+   "title": "Zero Universe (edbl Remix)",
+   "kind": "Single",
+   "date": "2021-09-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/zero-universe-edbl-remix-single/1584261022"
+    }
+   ]
+  },
+  {
+   "title": "Larimar (Daul Remix)",
+   "kind": "Single",
+   "date": "2021-09-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1dJ4wlM1FwsO6ieUAR9gTi"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1583121128"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602438715121/"
+    }
+   ]
+  },
+  {
+   "title": "君とフィルムカメラ (Jazztronik Remix)",
+   "kind": "Single",
+   "date": "2021-09-03",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4bUaXFRh0hccSk4Sw0hcy2"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1582093846"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602438715510/"
+    }
+   ]
+  },
+  {
+   "title": "Kimito Film Camera (Jazztronik Remix)",
+   "kind": "Single",
+   "date": "2021-09-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kimito-film-camera-jazztronik-remix-single/1582093846"
+    }
+   ]
+  },
+  {
+   "title": "Homeward (Bit Funk Remix)",
+   "kind": "Single",
+   "date": "2021-08-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0WL6PdCMIi7JdNSJ0zRIRk"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1581042098"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602438715459/"
+    }
+   ]
+  },
+  {
+   "title": "Don’t hold me back",
+   "kind": "Single",
+   "date": "2021-08-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3tHMgmX73eHMyoWb0TJfJK"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1580651389"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602438719525/"
+    }
+   ]
+  },
+  {
+   "title": "イチリンソウ (La Felix Remix)",
+   "kind": "Single",
+   "date": "2021-08-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4eXLIvoJUyXBP48eB9Bzvz"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1581041924"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602438714575/"
+    }
+   ]
+  },
+  {
+   "title": "Ichirinso (La Felix Remix)",
+   "kind": "Single",
+   "date": "2021-08-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ichirinso-la-felix-remix-single/1581041924"
+    }
+   ]
+  },
+  {
+   "title": "yonder",
+   "kind": "Single",
+   "date": "2021-07-14",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3TXnV7tdqXWv48vHlvHp4M"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1574416319"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602438456277/"
+    }
+   ]
+  },
+  {
+   "title": "Dramatic Ni Kanpai (Sono Onna Jiruba Vocal & Piano Version)",
+   "kind": "Single",
+   "date": "2021-03-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dramatic-ni-kanpai-sono-onna-jiruba-vocal-piano-version/1556010778"
+    }
+   ]
+  },
+  {
+   "title": "Dramatic Ni Kanpai (Sono Onna Jiruba Lounge Version)",
+   "kind": "Single",
+   "date": "2021-03-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dramatic-ni-kanpai-sono-onna-jiruba-lounge-version-single/1556010780"
+    }
+   ]
+  },
+  {
+   "title": "ドラマチックに乾杯",
+   "kind": "Single",
+   "date": "2021-02-24",
+   "links": []
+  },
+  {
+   "title": "Dramatic Ni Kanpai",
+   "kind": "EP",
+   "date": "2021-02-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dramatic-ni-kanpai-ep/1550752343"
+    }
+   ]
+  },
+  {
+   "title": "ゼロ ユニバース",
+   "kind": "Single",
+   "date": "2020-10-28",
+   "links": []
+  },
+  {
+   "title": "Zero Universe",
+   "kind": "EP",
+   "date": "2020-10-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/zero-universe-ep/1535738627"
+    }
+   ]
+  },
+  {
+   "title": "Ainanteiranai",
+   "kind": "Single",
+   "date": "2020-09-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ainanteiranai-single/1531071600"
+    }
+   ]
+  },
+  {
+   "title": "Stay Free (Tofubeats Remix)",
+   "kind": "Single",
+   "date": "2020-06-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/stay-free-tofubeats-remix-single/1515839204"
+    }
+   ]
+  },
+  {
+   "title": "Feel the Night (MURO's KG Remix) [feat. Kai Takahashi]",
+   "kind": "Single",
+   "date": "2020-06-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/feel-the-night-muros-kg-remix-feat-kai-takahashi-single/1515839906"
+    }
+   ]
+  },
+  {
+   "title": "α",
+   "kind": "Album",
+   "date": "2019-12-25",
+   "links": []
+  },
+  {
+   "title": "Alfa",
+   "kind": "Album",
+   "date": "2019-12-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/alfa/1488873171"
+    }
+   ]
+  },
+  {
+   "title": "追憶の光",
+   "kind": "Single",
+   "date": "2019-11-20",
+   "links": []
+  },
+  {
+   "title": "Tsuiokuno Hikari",
+   "kind": "EP",
+   "date": "2019-11-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tsuiokuno-hikari-ep/1484644193"
+    }
+   ]
+  },
+  {
+   "title": "棘",
+   "kind": "Single",
+   "date": "2019-09-04",
+   "links": []
+  },
+  {
+   "title": "Toge",
+   "kind": "EP",
+   "date": "2019-09-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/toge-ep/1477272429"
+    }
+   ]
+  },
+  {
+   "title": "イチリンソウ",
+   "kind": "Single",
+   "date": "2019-04-17",
+   "links": []
+  },
+  {
+   "title": "Ichirinsou",
+   "kind": "EP",
+   "date": "2019-04-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ichirinsou-ep/1458560253"
+    }
+   ]
+  },
+  {
+   "title": "identity",
+   "kind": "Album",
+   "date": "2017-10-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/identity/1292259639"
+    }
+   ]
+  },
+  {
+   "title": "Nandodemo",
+   "kind": "Single",
+   "date": "2017-07-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nandodemo-single/1444267858"
+    }
+   ]
+  },
+  {
+   "title": "Rainbow",
+   "kind": "Album",
+   "date": "2016-10-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1164864135"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051749b6c9192bfbf81ed792d79d3",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://yamamotosayaka.jp"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/SayakaNeon"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/SY_official_"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/sayaka__714/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@sayakayamamoto0714"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCLQlkHgD2ltaptlgs20eZ6Q"
+  },
+  {
+   "type": "twitch",
+   "url": "https://www.twitch.tv/sayakayamamoto__714"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/0MkmM5Vy3gj9QX1JHiYCiK"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1140394489"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E6%9C%AC%E5%BD%A9"
+  }
+ ],
+ "updated": "2026-12-16"
+}

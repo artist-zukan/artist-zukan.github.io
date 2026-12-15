@@ -1,0 +1,1732 @@
+{
+ "id": 40,
+ "name": "杏里",
+ "kana": "あんり",
+ "roma": "Anri",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q2761128",
+ "mbid": "2e178faf-fbe6-44b3-8339-1b13e8ecc754",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "CAT'S EYE 2023",
+   "kind": "Single",
+   "date": "2023-01-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5RYYRU5CKKtrVjsjYOFV11"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1664681344"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000037/4988021032032/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/548666912"
+    }
+   ]
+  },
+  {
+   "title": "Lustful Companionship",
+   "kind": "Single",
+   "date": "2022-09-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3bROn1g2z4cXFspP0J5DUl"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/353793167"
+    }
+   ]
+  },
+  {
+   "title": "杏里 - Night Tempo presents ザ・昭和グルーヴ",
+   "kind": "EP",
+   "date": "2019-07-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/77kXckOL5mwaVEeWTExyvz"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1472325565"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B07V3FFZBM"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/147313372"
+    },
+    {
+     "type": "bandcamp",
+     "url": "https://neoncityrecords.bandcamp.com/album/anri-night-tempo-presents-the-showa-groove"
+    }
+   ]
+  },
+  {
+   "title": "忘れられない贈りもの",
+   "kind": "Single",
+   "date": "2019-03-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2O0fOTPa5hMtjzjDHOP2iW"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1454604629"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.com/albums/B07P5ZJPP1"
+    }
+   ]
+  },
+  {
+   "title": "Duke’s Anthem〜星空のどこかで〜",
+   "kind": "Single",
+   "date": "2019-03-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6Q3UbXvdf33vUiS9QEJciP"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1454604403"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B07P82JXKF"
+    }
+   ]
+  },
+  {
+   "title": "Crescent Moon",
+   "kind": "Single",
+   "date": "2019-03-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5AB3FmeoQJQ3XVeJp5hkBl"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1454604699"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.com/albums/B07PBYZL9B"
+    }
+   ]
+  },
+  {
+   "title": "SMOOTH JAM -Quiet Storm-",
+   "kind": "EP",
+   "date": "2018-12-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0lXjgGbkFdSbLK9SgXjSzO"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1444298631"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.com/albums/B07KSH6ZH9"
+    }
+   ]
+  },
+  {
+   "title": "ANRI",
+   "kind": "Album",
+   "date": "2018-08-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/44rydkRpS0c3FwLrVVFBrd"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/anri/1420965723"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.com/albums/B07GC3P3WN"
+    }
+   ]
+  },
+  {
+   "title": "Precious One 〜かけがえのないストーリー",
+   "kind": "Single",
+   "date": "2017-11-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0fsmJwCPG3kmBXqT676vLM"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/precious-one-%E3%81%8B%E3%81%91%E3%81%8C%E3%81%88%E3%81%AE%E3%81%AA%E3%81%84%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AA%E3%83%BC-single/1298340709"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.com/albums/B076KTJM58"
+    }
+   ]
+  },
+  {
+   "title": "FUNTIME",
+   "kind": "Album",
+   "date": "2017-07-12",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0SC2EZWGiQiyvLjQdcyK9A"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/funtime/1707982619"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.com/albums/B074DBPVXB"
+    }
+   ]
+  },
+  {
+   "title": "ANRI MTV PREMIUM LIVE in duo",
+   "kind": "Album",
+   "date": "2016-12-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/anri-mtv-premium-live-in-duo/1184251385"
+    }
+   ]
+  },
+  {
+   "title": "Be with U -Single Ver.-  duet with SHIKATA",
+   "kind": "Single",
+   "date": "2015-11-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/be-with-u-single-ver-duet-with-shikata-single/1053861015"
+    }
+   ]
+  },
+  {
+   "title": "Be with U -Single Ver.-",
+   "kind": "Single",
+   "date": "2015-11-11",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5j7sJGOGAZgGN02MNmdUwe"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1053861015"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B017Z7E6X2"
+    }
+   ]
+  },
+  {
+   "title": "Smooth & Groove",
+   "kind": "Album",
+   "date": "2015-08-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/77Y8eCQUTgCsZRkiPs5iKY"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1027754580"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.com/albums/B073JPHN1M"
+    }
+   ]
+  },
+  {
+   "title": "Ready to Love",
+   "kind": "Single",
+   "date": "2014-12-03",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/61QzalYQOAS896smOhWm33"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/940384638"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.com/albums/B073K2GDBX"
+    }
+   ]
+  },
+  {
+   "title": "Surf & Tears",
+   "kind": "Album",
+   "date": "2014-06-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1JDZItXi1yIxOVXxQTf8af"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/888168934"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.com/albums/B073JKSYQ6"
+    }
+   ]
+  },
+  {
+   "title": "Surf City -Coool Breeze-",
+   "kind": "Album",
+   "date": "2013-07-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5wyfRjxpCbpxHS8ZE7kI93"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/666280376"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B00DOTATZU"
+    }
+   ]
+  },
+  {
+   "title": "Heart to Heart ～with you～",
+   "kind": "Album",
+   "date": "2011-07-06",
+   "links": []
+  },
+  {
+   "title": "With You",
+   "kind": "Single",
+   "date": "2011-06-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id441412027"
+    }
+   ]
+  },
+  {
+   "title": "Someday Somehow",
+   "kind": "Single",
+   "date": "2011-06-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id441412010"
+    }
+   ]
+  },
+  {
+   "title": "I Will Be There with You 〜 あふれる想い",
+   "kind": "Single",
+   "date": "2011-06-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id441411820"
+    }
+   ]
+  },
+  {
+   "title": "BOOGIE WOOGIE MAINLAND（ニューアレンジ 2011）",
+   "kind": "Single",
+   "date": "2011-06-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id441411943"
+    }
+   ]
+  },
+  {
+   "title": "THE WAVE OF LOVE",
+   "kind": "Single",
+   "date": "2010-07-21",
+   "links": []
+  },
+  {
+   "title": "ANRI AGAIN〜Best Of Myself〜",
+   "kind": "Album",
+   "date": "2009-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1443257329"
+    }
+   ]
+  },
+  {
+   "title": "tears of anri 2",
+   "kind": "Album",
+   "date": "2008-07-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1443157952"
+    }
+   ]
+  },
+  {
+   "title": "もう悲しくない〜anri 30th anniversary edition〜",
+   "kind": "EP",
+   "date": "2008-04-09",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/12J4MqicyY09kzegpXCiM7"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1444296447"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.com/albums/B07KSB45K6"
+    }
+   ]
+  },
+  {
+   "title": "tears of anri",
+   "kind": "Album",
+   "date": "2007-09-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1443290022"
+    }
+   ]
+  },
+  {
+   "title": "Sõl",
+   "kind": "Album",
+   "date": "2005-11-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5L2YW2LfDl4utjYxbaNnWR"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1444296686"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B07KSPJCR9"
+    }
+   ]
+  },
+  {
+   "title": "Sol",
+   "kind": "Album",
+   "date": "2005-11-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sol/1444296686"
+    }
+   ]
+  },
+  {
+   "title": "Return To The Silence",
+   "kind": "Single",
+   "date": "2004-07-21",
+   "links": []
+  },
+  {
+   "title": "R134 OCEAN DeLIGHTS",
+   "kind": "Album",
+   "date": "2003-07-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1mAvwwXP26upIQxb4Kr1mD"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1444295322"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B07KSM9J9S"
+    }
+   ]
+  },
+  {
+   "title": "SMOOTH JAM -Quiet Storm-",
+   "kind": "Album",
+   "date": "2002-11-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/smooth-jam-quiet-storm/1444295684"
+    }
+   ]
+  },
+  {
+   "title": "SMOOTH JAM -Aspasia-",
+   "kind": "EP",
+   "date": "2002-05-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3q1oAP0lNhXcwEfNAaJ0LL"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1444298548"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.com/albums/B07KSCPBWB"
+    }
+   ]
+  },
+  {
+   "title": "Tears in Crystal",
+   "kind": "Single",
+   "date": "2001-10-24",
+   "links": []
+  },
+  {
+   "title": "MY MUSIC",
+   "kind": "Album",
+   "date": "2001-10-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3tzjQ56Sr2n3YOhdI40JWD"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1444299034"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.com/albums/B07KSJPGPD"
+    }
+   ]
+  },
+  {
+   "title": "Sunset Beach Hotel",
+   "kind": "Single",
+   "date": "2001-08-22",
+   "links": []
+  },
+  {
+   "title": "The Beach House",
+   "kind": "Album",
+   "date": "2000-07-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1SSjwn7OM3lZyxWzepzIwq"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1444294081"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.com/albums/B07KSCD8PG"
+    }
+   ]
+  },
+  {
+   "title": "ANRI the BEST",
+   "kind": "Album",
+   "date": "2000-05-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2eMul9SRsrllJLhU1MKMzE"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id142508061"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B01N52E1BI"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/146544682"
+    }
+   ]
+  },
+  {
+   "title": "EVER BLUE",
+   "kind": "Album",
+   "date": "1999-06-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1EHJ2Vs2uLVWVZUEoqPX1Y"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1444304147"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.com/albums/B07KVQVKLL"
+    }
+   ]
+  },
+  {
+   "title": "逢えないせつなさと",
+   "kind": "Single",
+   "date": "1999-05-21",
+   "links": []
+  },
+  {
+   "title": "MOONLIT SUMMER TALES",
+   "kind": "Album",
+   "date": "1998-07-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/110QNHcbLifNIzmzzrOiz6"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1444292533"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B07KSS6NTV"
+    }
+   ]
+  },
+  {
+   "title": "夏の月",
+   "kind": "Single",
+   "date": "1998-06-10",
+   "links": []
+  },
+  {
+   "title": "Future for You",
+   "kind": "Single",
+   "date": "1997-11-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id142419020"
+    }
+   ]
+  },
+  {
+   "title": "TWIN SOUL",
+   "kind": "Album",
+   "date": "1997-10-08",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2mGiwkvxvMvtLXI2U9Vcta"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/840732634"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B01MXL8I8O"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/146538392"
+    }
+   ]
+  },
+  {
+   "title": "CAT’S EYE –2000–",
+   "kind": "Single",
+   "date": "1997-08-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id142418191"
+    }
+   ]
+  },
+  {
+   "title": "もうひとつのBirthday",
+   "kind": "Single",
+   "date": "1996-08-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id142421174"
+    }
+   ]
+  },
+  {
+   "title": "Angel Whisper",
+   "kind": "Album",
+   "date": "1996-07-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5qCgcYem4FpoebmGYgzpZB"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id824070692"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B01N1FA4F2"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/146569642"
+    }
+   ]
+  },
+  {
+   "title": "あの夏に戻りたい",
+   "kind": "Single",
+   "date": "1996-07-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id142420585"
+    }
+   ]
+  },
+  {
+   "title": "OPUS 21",
+   "kind": "Album",
+   "date": "1995-09-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/opus-21/1108390225"
+    }
+   ]
+  },
+  {
+   "title": "Legend of Love",
+   "kind": "Single",
+   "date": "1995-08-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id142419653"
+    }
+   ]
+  },
+  {
+   "title": "16th Summer Breeze",
+   "kind": "Album",
+   "date": "1994-07-08",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0f0RfK5NJsPQl5wOJLCht4"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id823531421"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B01MQIZLW3"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/146551912"
+    }
+   ]
+  },
+  {
+   "title": "ALL OF YOU",
+   "kind": "Single",
+   "date": "1994-06-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id144114673"
+    }
+   ]
+  },
+  {
+   "title": "SHARE  瞳の中のヒーロー Single",
+   "kind": "Single",
+   "date": "1994-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/share-%E7%9E%B3%E3%81%AE%E4%B8%AD%E3%81%AE%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC-single-single/142419747"
+    }
+   ]
+  },
+  {
+   "title": "½ & ½",
+   "kind": "Album",
+   "date": "1993-08-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5qs9EKQcraP3OWw2TYWiuZ"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id823518484"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B01MYMQGZH"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/146708322"
+    }
+   ]
+  },
+  {
+   "title": "ドルフィン・リング",
+   "kind": "Single",
+   "date": "1993-04-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id142421024"
+    }
+   ]
+  },
+  {
+   "title": "MOANA LANI",
+   "kind": "Album",
+   "date": "1992-06-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6xgn7Haeg44k9UCMFd4uiI"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id834255307"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B01N52DPR3"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/146574662"
+    }
+   ]
+  },
+  {
+   "title": "LANI 〜Heavenly Garden〜",
+   "kind": "Single",
+   "date": "1992-06-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id142419436"
+    }
+   ]
+  },
+  {
+   "title": "MY FAVORITE SONGS 2",
+   "kind": "Album",
+   "date": "1991-12-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1kZgZssTPTDinv1oNxOWx5"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id835658459"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B01MYMQXX6"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/146410262"
+    }
+   ]
+  },
+  {
+   "title": "ラスト ラブ",
+   "kind": "Single",
+   "date": "1991-11-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id142422022"
+    }
+   ]
+  },
+  {
+   "title": "嘘ならやさしく",
+   "kind": "Single",
+   "date": "1991-08-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id142425833"
+    }
+   ]
+  },
+  {
+   "title": "Back to the BASIC",
+   "kind": "Single",
+   "date": "1991-06-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id142417970"
+    }
+   ]
+  },
+  {
+   "title": "NEUTRAL",
+   "kind": "Album",
+   "date": "1991-06-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4l0Q7geSB1ltPVUdt5EApe"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id838128312"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B01N1FA6LJ"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/146554682"
+    }
+   ]
+  },
+  {
+   "title": "Sweet Emotion",
+   "kind": "Single",
+   "date": "1991-02-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id142420276"
+    }
+   ]
+  },
+  {
+   "title": "MIND CRUISIN’",
+   "kind": "Album",
+   "date": "1990-06-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/45VjsL2Fu4YF59BAdf2u24"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id844421874"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B01N74XA9O"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/146543852"
+    }
+   ]
+  },
+  {
+   "title": "ザ・杏里",
+   "kind": "Album",
+   "date": "1990-03-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7rJiCCTqfNGF0NHrnNTEsW"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/840719147"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B01N8RT5TN"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/146570512"
+    }
+   ]
+  },
+  {
+   "title": "CIRCUIT of RAINBOW",
+   "kind": "Album",
+   "date": "1989-01-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4BEartnCSBJ4zteI8CGME7"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id824126665"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B01N74WCUH"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/146541912"
+    }
+   ]
+  },
+  {
+   "title": "スノーフレイクの街角",
+   "kind": "Single",
+   "date": "1988-12-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id142420911"
+    }
+   ]
+  },
+  {
+   "title": "Love Songs",
+   "kind": "Album",
+   "date": "1988-10-21",
+   "links": []
+  },
+  {
+   "title": "SUMMER CANDLES",
+   "kind": "Single",
+   "date": "1988-07-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id142419808"
+    }
+   ]
+  },
+  {
+   "title": "BOOGIE WOOGIE MAINLAND",
+   "kind": "Album",
+   "date": "1988-01-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2CVKifr1Zri3kN93o3I4or"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id824109209"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B01N757Z8A"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/146548142"
+    }
+   ]
+  },
+  {
+   "title": "Surf & Tears",
+   "kind": "Single",
+   "date": "1987-06-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id142420044"
+    }
+   ]
+  },
+  {
+   "title": "Summer Farewells",
+   "kind": "Album",
+   "date": "1987-05-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7L8WnYhGBYdTZO8uP30SrL"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id838131696"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B01N52D0CB"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/146450022"
+    }
+   ]
+  },
+  {
+   "title": "HAPPY ENDでふられたい",
+   "kind": "Single",
+   "date": "1987-03-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id142419295"
+    }
+   ]
+  },
+  {
+   "title": "meditation",
+   "kind": "Album",
+   "date": "1987-01-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5ertAa4oY6eZSsDQW3h7j8"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id834253561"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B01MRKERET"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/146546262"
+    }
+   ]
+  },
+  {
+   "title": "MY FAVORITE SONGS",
+   "kind": "Album",
+   "date": "1987-01-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7zgw8ntFBLiJmamS7HtVyw"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id835670107"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B01MXL8C9C"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/146407262"
+    }
+   ]
+  },
+  {
+   "title": "モーニング スコール",
+   "kind": "Single",
+   "date": "1986-06-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id142421415"
+    }
+   ]
+  },
+  {
+   "title": "オリエンタル・ローズ",
+   "kind": "Single",
+   "date": "1986-02-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AA%E3%83%AA%E3%82%A8%E3%83%B3%E3%82%BF%E3%83%AB-%E3%83%AD%E3%83%BC%E3%82%BA-single/142420704"
+    }
+   ]
+  },
+  {
+   "title": "Oriental Rose",
+   "kind": "Single",
+   "date": "1986-02-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id142420704"
+    }
+   ]
+  },
+  {
+   "title": "TROUBLE IN PARADISE",
+   "kind": "Album",
+   "date": "1986-01-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/51er4xyR5vxWak8YYVBdAE"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id838846004"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B01N0DRO7K"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/146442882"
+    }
+   ]
+  },
+  {
+   "title": "MYSTIQUE",
+   "kind": "Album",
+   "date": "1986-01-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4v0TZeDYU12541bHhjMKUb"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id838117866"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B01N52CHD3"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/146462382"
+    }
+   ]
+  },
+  {
+   "title": "16 BEAT",
+   "kind": "Single",
+   "date": "1985-04-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id142417318"
+    }
+   ]
+  },
+  {
+   "title": "16 (Sixteen) Beat",
+   "kind": "Single",
+   "date": "1985-04-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/16-sixteen-beat-single/142417318"
+    }
+   ]
+  },
+  {
+   "title": "WAVE",
+   "kind": "Album",
+   "date": "1985-01-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6QcggrY3doQ2gzJF94JqVu"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id838841064"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B01N40CCYW"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/146548242"
+    }
+   ]
+  },
+  {
+   "title": "気ままにREFLECTION",
+   "kind": "Single",
+   "date": "1984-04-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id141997761"
+    }
+   ]
+  },
+  {
+   "title": "COOOL",
+   "kind": "Album",
+   "date": "1984-01-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2X9EFWmSWAYLjKm9y6llqL"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id283307146"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B01MRKF2TZ"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/146465212"
+    }
+   ]
+  },
+  {
+   "title": "TIMELY!!",
+   "kind": "Album",
+   "date": "1983-12-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3OvZYx7AAGplmJjwD29JiV"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/283306771"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B01N40WB9E"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000009/DISA-0624_F/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/146495172"
+    }
+   ]
+  },
+  {
+   "title": "CAT’S EYE",
+   "kind": "Single",
+   "date": "1983-08-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id141988984"
+    }
+   ]
+  },
+  {
+   "title": "Lady Sunshine",
+   "kind": "Single",
+   "date": "1983-06-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id141992761"
+    }
+   ]
+  },
+  {
+   "title": "Bi・Ki・Ni",
+   "kind": "Album",
+   "date": "1983-06-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2ygK2uxtgO5sTZFs3ye1GT"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/283306315"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B01N8S3VBG"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/146570472"
+    }
+   ]
+  },
+  {
+   "title": "杏里 夏盤",
+   "kind": "EP",
+   "date": "1983-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%9D%8F%E9%87%8C-%E5%A4%8F%E7%9B%A4-ep/1699358106"
+    }
+   ]
+  },
+  {
+   "title": "悲しみがとまらない",
+   "kind": "Single",
+   "date": "1983-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id142430530"
+    }
+   ]
+  },
+  {
+   "title": "Heaven Beach",
+   "kind": "Album",
+   "date": "1982-11-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/74XLaVRIeHY51nuXcC5RuS"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/834248212"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B01MRKF44F"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/146544752"
+    }
+   ]
+  },
+  {
+   "title": "Fly By Day",
+   "kind": "Single",
+   "date": "1982-11-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id141989819"
+    }
+   ]
+  },
+  {
+   "title": "思いきりアメリカン",
+   "kind": "Single",
+   "date": "1982-04-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id141998467"
+    }
+   ]
+  },
+  {
+   "title": "エスプレッソで眠れない",
+   "kind": "Single",
+   "date": "1982-02-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id142420688"
+    }
+   ]
+  },
+  {
+   "title": "思いきりアメリカン I Love Poping World, Anri",
+   "kind": "Album",
+   "date": "1982-01-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1xcLJ8OcSN6y18YvPltZnO"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id844393212"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B01N8S1K8U"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/146576092"
+    }
+   ]
+  },
+  {
+   "title": "異国の出来事",
+   "kind": "Single",
+   "date": "1981-09-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id141996965"
+    }
+   ]
+  },
+  {
+   "title": "コットン気分",
+   "kind": "Single",
+   "date": "1981-04-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id141995885"
+    }
+   ]
+  },
+  {
+   "title": "哀しみの孔雀",
+   "kind": "Album",
+   "date": "1981-01-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0mDkfoLFKnwC2vGogl2iLE"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id838837641"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B01N8ROZLS"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/147319062"
+    }
+   ]
+  },
+  {
+   "title": "可愛いポーリン",
+   "kind": "Single",
+   "date": "1980-09-05",
+   "links": []
+  },
+  {
+   "title": "風のジェラシー",
+   "kind": "Single",
+   "date": "1980-04-05",
+   "links": []
+  },
+  {
+   "title": "インスピレーション",
+   "kind": "Single",
+   "date": "1979-12-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id142433156"
+    }
+   ]
+  },
+  {
+   "title": "涙を海に返したい",
+   "kind": "Single",
+   "date": "1979-08-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id142431337"
+    }
+   ]
+  },
+  {
+   "title": "Feelin’",
+   "kind": "Album",
+   "date": "1979-06-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4fLIscNvJy9XFTFS0Eorqp"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id834247096"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B01N74YEPD"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/146401932"
+    }
+   ]
+  },
+  {
+   "title": "地中海ドリーム",
+   "kind": "Single",
+   "date": "1979-04-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id142430049"
+    }
+   ]
+  },
+  {
+   "title": "杏里",
+   "kind": "Album",
+   "date": "1978-01-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4E5s2HAXw9q2m8Hcs4qkoy"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id838835266"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B01N2GT882"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/146546092"
+    }
+   ]
+  },
+  {
+   "title": "オリビアを聴きながら",
+   "kind": "Single",
+   "date": "1978-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id142420728"
+    }
+   ]
+  },
+  {
+   "title": "ANRI Pure Best",
+   "kind": "Album",
+   "date": "1978-01-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5X50tdOqeEGFjoS4WOoNLO"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id824093798"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B01N758A1H"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/146573602"
+    }
+   ]
+  },
+  {
+   "title": "SHARE 瞳の中のヒーロー",
+   "kind": "Single",
+   "date": "",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id142419747"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02cfd93d36fe2365f9436587d1",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://anri-music.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/1105_anri"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/anri1105/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@anri_official.tiktok"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/anribox"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCJ3s5YZx4WE6CKr6cUeVo4g"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/0xGtOrmB2hnrNRLG3vhpSo"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/141989016"
+  },
+  {
+   "type": "amazon",
+   "url": "https://music.amazon.co.jp/artists/B005N7FR30"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/4552301"
+  },
+  {
+   "type": "tidal",
+   "url": "https://tidal.com/artist/18531100"
+  }
+ ],
+ "updated": "2026-12-16"
+}

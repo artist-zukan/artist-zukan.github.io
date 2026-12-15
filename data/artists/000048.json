@@ -1,0 +1,964 @@
+{
+ "id": 48,
+ "name": "Uru",
+ "kana": null,
+ "roma": "Uru",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q43305206",
+ "mbid": "6eb863a5-477d-4be1-9e10-b5d56446ed16",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "それなのに",
+   "kind": "Single",
+   "date": "2026-10-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6HHNNh9GDwBAGugWY0MfRB"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/6819946795"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/567823538"
+    }
+   ]
+  },
+  {
+   "title": "さすらいの唄",
+   "kind": "Single",
+   "date": "2026-05-08",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4EOcMepm5uUvoE7LrMaKVC"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1895692146"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/AIXX02906B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/970988341"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/519700065"
+    }
+   ]
+  },
+  {
+   "title": "tone (Special Edition)",
+   "kind": "Album",
+   "date": "2026-02-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tone-special-edition/1872968990"
+    }
+   ]
+  },
+  {
+   "title": "tone",
+   "kind": "Album",
+   "date": "2026-02-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2hlKSjcjfBda3i8YDDSlt9"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1872968990"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/AIXX02870B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/909875712"
+    }
+   ]
+  },
+  {
+   "title": "今日という日を",
+   "kind": "Single",
+   "date": "2026-02-09",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4BAoQY8BW3PTfjVUeH1Pfw"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1871116826"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/AIXX02864B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/902674952"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/492834156"
+    }
+   ]
+  },
+  {
+   "title": "傍らにて月夜",
+   "kind": "Single",
+   "date": "2026-01-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6Wxykt1HUiXg9UT438LVqJ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1866769920"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/AIXX02854B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/891581352"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/487449546"
+    }
+   ]
+  },
+  {
+   "title": "プラットフォーム",
+   "kind": "Single",
+   "date": "2025-10-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1fiO9LItKQZ6ZKnPnLBh12"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1843380733"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/AIXX02819B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/830693261"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/467033123"
+    }
+   ]
+  },
+  {
+   "title": "Never ends / 手紙",
+   "kind": "Single",
+   "date": "2025-08-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2rGsIAt9DjWmULVfqVpdJw"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/tw/album/1832656331"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_mWeml15l0nJUMGy2jRBT3MAt_OWJDDW8M"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/AIXX02798B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/803430471"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/453613076"
+    }
+   ]
+  },
+  {
+   "title": "手紙",
+   "kind": "Single",
+   "date": "2025-08-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%89%8B%E7%B4%99-single/1828857728"
+    }
+   ]
+  },
+  {
+   "title": "Never ends",
+   "kind": "Single",
+   "date": "2025-07-11",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0olJZDgEjssjTCslrVVK0f"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1823015556"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/AIXX02751B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/778784751"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/444473001"
+    }
+   ]
+  },
+  {
+   "title": "フィラメント",
+   "kind": "Single",
+   "date": "2025-04-04",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/22GBEBF4eH0uZuWhKuPF8e"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1803215166"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/AIXX02697B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "春 ～Destiny～",
+   "kind": "Single",
+   "date": "2025-03-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1Ixw2H8GfTJyqA4g9zdgOn"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1800684676"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/AIXX02694B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/723807941"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/422468767"
+    }
+   ]
+  },
+  {
+   "title": "奏(かなで)",
+   "kind": "Single",
+   "date": "2024-05-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A5%8F-%E3%81%8B%E3%81%AA%E3%81%A7-single/1747241508"
+    }
+   ]
+  },
+  {
+   "title": "アンビバレント",
+   "kind": "Single",
+   "date": "2024-01-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6Lr4JDbFIA9GFCsXd33Jkf"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1728415542"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0CTMPGJ6B"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2004165168/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/AICL04508B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/541930672"
+    }
+   ]
+  },
+  {
+   "title": "「君の幸せを」",
+   "kind": "Single",
+   "date": "2023-11-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6Nadvjub3KIbZ6hgVdwXBj"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1714727085"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/AIXX02457B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/509298911"
+    }
+   ]
+  },
+  {
+   "title": "振り子",
+   "kind": "Single",
+   "date": "2023-06-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2rts6YzY6k8UofKkKyDeEY"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1689537778"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/AIXX02351B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/445836125"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/296743253"
+    }
+   ]
+  },
+  {
+   "title": "心得 / 紙一重",
+   "kind": "Single",
+   "date": "2023-06-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4LDbN8Xp89Fm6sify3v2qi"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1689538237"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/AICL04373B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/445836175"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/296745098"
+    }
+   ]
+  },
+  {
+   "title": "それを愛と呼ぶなら",
+   "kind": "Single",
+   "date": "2023-06-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1ZqTtDIEGGlXbp17LIkbIG"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1689538198"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/AIXX02352B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/445836165"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/296743731"
+    }
+   ]
+  },
+  {
+   "title": "心得",
+   "kind": "Single",
+   "date": "2023-05-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6vVdLDovF993mCA4dBayHz"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1681691967"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/AIXX02334B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/428208367"
+    }
+   ]
+  },
+  {
+   "title": "紙一重",
+   "kind": "Single",
+   "date": "2023-04-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6aGEvo2LvTdDOwKxPtpdqN"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1679699225"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/AIXX02328B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/423169277"
+    }
+   ]
+  },
+  {
+   "title": "コントラスト(Cover Complete Edition)",
+   "kind": "Album",
+   "date": "2023-02-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B3%E3%83%B3%E3%83%88%E3%83%A9%E3%82%B9%E3%83%88-cover-complete-edition/1750631997"
+    }
+   ]
+  },
+  {
+   "title": "コントラスト(Special Edition)",
+   "kind": "Album",
+   "date": "2023-01-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B3%E3%83%B3%E3%83%88%E3%83%A9%E3%82%B9%E3%83%88-special-edition/1661512228"
+    }
+   ]
+  },
+  {
+   "title": "コントラスト",
+   "kind": "Album",
+   "date": "2023-01-30",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5M8td2xvD7Vg9FNAhEFJj1"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1661512228"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/AIXX02288B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/390324427"
+    }
+   ]
+  },
+  {
+   "title": "そばにいるよ",
+   "kind": "Single",
+   "date": "2022-11-04",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7lsz8Hv97ew87nz5wsPgHB"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1649893991"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/AIXX02245B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/366965607"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/254511179"
+    }
+   ]
+  },
+  {
+   "title": "それを愛と呼ぶなら",
+   "kind": "EP",
+   "date": "2022-05-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%9D%E3%82%8C%E3%82%92%E6%84%9B%E3%81%A8%E5%91%BC%E3%81%B6%E3%81%AA%E3%82%89-ep/1618736421"
+    }
+   ]
+  },
+  {
+   "title": "それを愛と呼ぶなら",
+   "kind": "Single",
+   "date": "2022-04-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5gdO6MiTK1Df7SGctJWtUs"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1618736421"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B09XMTKS1X"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/AIXX02184B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/309998387"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/229442085"
+    }
+   ]
+  },
+  {
+   "title": "Love Song",
+   "kind": "Single",
+   "date": "2021-08-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-song-ep/1577550965"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000100/AICL04085B00Z_96/"
+    }
+   ]
+  },
+  {
+   "title": "ファーストラヴ",
+   "kind": "Single",
+   "date": "2021-02-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%95%E3%82%A1%E3%83%BC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B4/1548846006"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000100/AIXX01952B00Z_96/"
+    }
+   ]
+  },
+  {
+   "title": "再会",
+   "kind": "Single",
+   "date": "2020-11-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1537406648"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366483383/"
+    }
+   ]
+  },
+  {
+   "title": "Break / Furiko",
+   "kind": "EP",
+   "date": "2020-10-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/break-furiko-ep/1534199321"
+    }
+   ]
+  },
+  {
+   "title": "Break / 振り子",
+   "kind": "Single",
+   "date": "2020-10-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1534199321"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/AIXX01877B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "オリオンブルー(Cover Complete Edition)",
+   "kind": "Album",
+   "date": "2020-03-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AA%E3%83%AA%E3%82%AA%E3%83%B3%E3%83%96%E3%83%AB%E3%83%BC-cover-complete-edition/1750632493"
+    }
+   ]
+  },
+  {
+   "title": "オリオンブルー (Special Edition)",
+   "kind": "Album",
+   "date": "2020-03-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AA%E3%83%AA%E3%82%AA%E3%83%B3%E3%83%96%E3%83%AB%E3%83%BC-special-edition/1538110016"
+    }
+   ]
+  },
+  {
+   "title": "オリオンブルー",
+   "kind": "Album",
+   "date": "2020-03-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0jPTHjhUTj4hGFxSfN4vXm"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1499788029"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366449211/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/597500122"
+    }
+   ]
+  },
+  {
+   "title": "あなたがいることで",
+   "kind": "Single",
+   "date": "2020-02-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%81%AA%E3%81%9F%E3%81%8C%E3%81%84%E3%82%8B%E3%81%93%E3%81%A8%E3%81%A7-single/1496892476?uo=4"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366446234/"
+    }
+   ]
+  },
+  {
+   "title": "願い",
+   "kind": "Single",
+   "date": "2019-09-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%A1%98%E3%81%84/1472340439?uo=4"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366422351/"
+    }
+   ]
+  },
+  {
+   "title": "プロローグ",
+   "kind": "Single",
+   "date": "2018-12-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%97%E3%83%AD%E3%83%AD%E3%83%BC%E3%82%B0/1538102602"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366383539/"
+    }
+   ]
+  },
+  {
+   "title": "remember",
+   "kind": "Single",
+   "date": "2018-09-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/remember/1535549716"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366382112/"
+    }
+   ]
+  },
+  {
+   "title": "モノクローム(Cover Complete Edition)",
+   "kind": "Album",
+   "date": "2017-12-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%A2%E3%83%8E%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%A0-cover-complete-edition/1750632278"
+    }
+   ]
+  },
+  {
+   "title": "モノクローム (Special Edition)",
+   "kind": "Album",
+   "date": "2017-12-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%A2%E3%83%8E%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%A0-special-edition/1538105840"
+    }
+   ]
+  },
+  {
+   "title": "モノクローム",
+   "kind": "Album",
+   "date": "2017-12-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4MSwMoJfcq1kGVjQAdWACD"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/cn/album/id1331819280"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366342796/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/54449362"
+    }
+   ]
+  },
+  {
+   "title": "奇蹟",
+   "kind": "Single",
+   "date": "2017-11-08",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5HtPhXbQUy8tYf0Nqx0swR"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/tw/album/id1300207295"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366336740/"
+    }
+   ]
+  },
+  {
+   "title": "しあわせの詩",
+   "kind": "Single",
+   "date": "2017-06-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5SZ5u19IpeSOnKZRyRY1gT"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1234831153"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366312058/"
+    }
+   ]
+  },
+  {
+   "title": "フリージア",
+   "kind": "Single",
+   "date": "2017-02-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3JXZN7HFx48cvq3PhDPMCk"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/tw/album/id1200376082"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366298611/"
+    }
+   ]
+  },
+  {
+   "title": "フリージア [TV size]",
+   "kind": "Single",
+   "date": "2017-01-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%95%E3%83%AA%E3%83%BC%E3%82%B8%E3%82%A2-tv-size-single/1535622891"
+    }
+   ]
+  },
+  {
+   "title": "The last rain",
+   "kind": "Single",
+   "date": "2016-10-26",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/74GJjojLlVutP48YbTFHTb"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1164854996"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366281002/"
+    }
+   ]
+  },
+  {
+   "title": "星の中の君",
+   "kind": "Single",
+   "date": "2016-06-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%98%9F%E3%81%AE%E4%B8%AD%E3%81%AE%E5%90%9B-ep/1535543641"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174f5f7ab0379a865ada1c15c24",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://uru-official.com/"
+  },
+  {
+   "type": "official",
+   "url": "http://www.sonymusic.co.jp/artist/uru/"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/uru-singer-diary/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/uru_super"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/uru.singer"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCdPCarwi28K5Z7s5l2nMiLw"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/6le80R1opKnTlP4o3KvA2k"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1124533435"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/1944035/"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/104800"
+  },
+  {
+   "type": "tidal",
+   "url": "https://tidal.com/artist/4930125"
+  }
+ ],
+ "updated": "2026-12-16"
+}

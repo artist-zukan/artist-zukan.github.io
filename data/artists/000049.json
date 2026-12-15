@@ -1,0 +1,832 @@
+{
+ "id": 49,
+ "name": "高橋幸宏",
+ "kana": "たかはし ゆきひろ",
+ "roma": "Yukihiro Takahashi",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "東京都",
+ "qid": "Q1750532",
+ "mbid": "e1410ddc-9745-4b5d-814d-77eb0cdfa6ad",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "WORLD HAPPINESS",
+   "kind": "Album",
+   "date": "2025-06-06",
+   "links": []
+  },
+  {
+   "title": "RADIO (FOLK VER.)",
+   "kind": "Single",
+   "date": "2023-02-28",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0KfgdpdQK4jFPWjNgXVRB9"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1674107294"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/411172517"
+    }
+   ]
+  },
+  {
+   "title": "IT'S GONNA WORK OUT 〜LIVE 82-84〜",
+   "kind": "Album",
+   "date": "2022-09-14",
+   "links": []
+  },
+  {
+   "title": "Saravah Saravah!",
+   "kind": "Album",
+   "date": "2018-10-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4HV6l2JYURqpTu30rWHFsV"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1439032056"
+    }
+   ]
+  },
+  {
+   "title": "Split Spirit",
+   "kind": "Single",
+   "date": "2014-09-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id911382841"
+    }
+   ]
+  },
+  {
+   "title": "TECHNO RECITAL",
+   "kind": "Album",
+   "date": "2014-07-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1443331726"
+    }
+   ]
+  },
+  {
+   "title": "Life Anew",
+   "kind": "Album",
+   "date": "2013-07-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/15HOZNBGnnxyvPARplhNCO"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1749945251"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602465811643/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/596218372"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/367071818"
+    }
+   ]
+  },
+  {
+   "title": "Turning The Pages Of Life THE BEST OF YUKIHIRO TAKAHASHI IN EMI YEARS 1988–1996",
+   "kind": "Album",
+   "date": "2013-07-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4ObpjnwZoX8Ij03osklLPV"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/720624372"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/05099969672453/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/53628392"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/199423991"
+    }
+   ]
+  },
+  {
+   "title": "One Fine Night ～60th Anniversary Live～",
+   "kind": "Album",
+   "date": "2013-06-26",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7bggI1Qat34dRtqsvjD5bW"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1448141566"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602577409561/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/84749422"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/199934670"
+    }
+   ]
+  },
+  {
+   "title": "Page by Page",
+   "kind": "Album",
+   "date": "2009-03-11",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/55r0QG12AuAExFp0aFODQx"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1749220792"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602465811636/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/594299312"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/366374048"
+    }
+   ]
+  },
+  {
+   "title": "Blue Moon Blue",
+   "kind": "Album",
+   "date": "2006-03-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1773K9q8yBx7xqCAWQ28Uj"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1749220772"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/594299242"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/366374026"
+    }
+   ]
+  },
+  {
+   "title": "The Dearest Fool",
+   "kind": "Album",
+   "date": "1999-10-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3W83NN0lRirPbbt5x7BvVn"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/720565731"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/53648782"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/199417786"
+    }
+   ]
+  },
+  {
+   "title": "A RAY OF HOPE",
+   "kind": "Album",
+   "date": "1998-03-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5yZ4Kp8kSjjLm4Ns6MQxc7"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1749220982"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/594299062"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/366373963"
+    }
+   ]
+  },
+  {
+   "title": "Yukihiro Takahashi Collection: SINGLES & MORE 1988–1996",
+   "kind": "Album",
+   "date": "1998-02-25",
+   "links": []
+  },
+  {
+   "title": "A Sigh of Ghost",
+   "kind": "Album",
+   "date": "1997-09-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3BtxA4xPVf8MRj0Vw19yFx"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1749220371"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602465811575/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/594298912"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/366373945"
+    }
+   ]
+  },
+  {
+   "title": "手をのばせば〜A touch of Love〜",
+   "kind": "Single",
+   "date": "1997-06-18",
+   "links": []
+  },
+  {
+   "title": "Portrait with No Name",
+   "kind": "Album",
+   "date": "1996-11-13",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5v8lrzDnLjU1sBgd66OMis"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1749220866"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602465811568/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/594298772"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/366373929"
+    }
+   ]
+  },
+  {
+   "title": "Fate of Gold",
+   "kind": "Album",
+   "date": "1995-10-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1nPkgxe3atbDAjGDbzzyTS"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1749220326"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/594298492"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/366373911"
+    }
+   ]
+  },
+  {
+   "title": "MR.YT",
+   "kind": "Album",
+   "date": "1994-11-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/23m5MzB4LcSQMFIo72teGZ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1749221029"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/594298362"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/366373889"
+    }
+   ]
+  },
+  {
+   "title": "Saravah! Remix",
+   "kind": "Album",
+   "date": "1994-07-25",
+   "links": []
+  },
+  {
+   "title": "あひるのうたがきこえてくるよ",
+   "kind": "Album",
+   "date": "1993-08-30",
+   "links": []
+  },
+  {
+   "title": "HEART OF HURT",
+   "kind": "Album",
+   "date": "1993-01-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5h8zGkijzVsyqGdES8I7FM"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1749944868"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602465811650/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/596218392"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/367071831"
+    }
+   ]
+  },
+  {
+   "title": "素敵な人",
+   "kind": "Single",
+   "date": "1992-03-18",
+   "links": []
+  },
+  {
+   "title": "Lifetime, Happy Time",
+   "kind": "Album",
+   "date": "1992-03-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6r1xQMQXXflTM42883ZB8v"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/720562231"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/199295368"
+    }
+   ]
+  },
+  {
+   "title": "うみ・そら・さんごのいいつたえ",
+   "kind": "Album",
+   "date": "1992-01-25",
+   "links": []
+  },
+  {
+   "title": "The Adventure Of Gaku",
+   "kind": "Album",
+   "date": "1991-08-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7oMv8Ffu3RYPAnEug5HB9L"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1671476946"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602455242846/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/407657607"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/276766467"
+    }
+   ]
+  },
+  {
+   "title": "A Night in the Next Life",
+   "kind": "Album",
+   "date": "1991-08-23",
+   "links": []
+  },
+  {
+   "title": "高橋幸宏 IN THE '90s: THE DAVID LORD REMIX WITH THE HIDDEN HAND OF PETER HAMMILL",
+   "kind": "Single",
+   "date": "1991-08-21",
+   "links": []
+  },
+  {
+   "title": "A Day in The Next Life",
+   "kind": "Album",
+   "date": "1991-03-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4kV1xuXphVMhkZZlgzGnR6"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1749220400"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602465811469/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/594298212"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/366373831"
+    }
+   ]
+  },
+  {
+   "title": "X’MAS DAY IN THE NEXT LIFE",
+   "kind": "Single",
+   "date": "1990-11-14",
+   "links": []
+  },
+  {
+   "title": "Broadcast From Heaven",
+   "kind": "Album",
+   "date": "1990-04-04",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7doyw7iDSR7IIOwkWxoa9V"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/720565314"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/53606272"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/199286054"
+    }
+   ]
+  },
+  {
+   "title": "EGO",
+   "kind": "Album",
+   "date": "1988-11-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/55GsfH85uqtPdC7QyWh5ND"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/720565596"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/05099969671357/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/53603912"
+    }
+   ]
+  },
+  {
+   "title": "La Pensée",
+   "kind": "Album",
+   "date": "1987-05-21",
+   "links": []
+  },
+  {
+   "title": "…Only When I Laugh",
+   "kind": "Album",
+   "date": "1986-08-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4n39kbWXErncxmeUHIl8SB"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1623962706"
+    }
+   ]
+  },
+  {
+   "title": "The Brand New Day",
+   "kind": "Album",
+   "date": "1985-11-28",
+   "links": []
+  },
+  {
+   "title": "ONCE A FOOL,…",
+   "kind": "Album",
+   "date": "1985-11-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5bSd2BgXn9xPBMOoetR4LV"
+    }
+   ]
+  },
+  {
+   "title": "四月の魚 サウンドトラック",
+   "kind": "Album",
+   "date": "1985-04-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/38ulSzsyNv00gHlBmcRv0j"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1624000677"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000188/MHCL10157B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/318431027"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/228885868"
+    }
+   ]
+  },
+  {
+   "title": "Wild & Moody",
+   "kind": "Album",
+   "date": "1984-11-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/55P8Y3lmOnrvbHy2pHqFsD"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1623809974"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/318127097"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/228621808"
+    }
+   ]
+  },
+  {
+   "title": "Time and Place",
+   "kind": "Album",
+   "date": "1984-01-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1536711415"
+    }
+   ]
+  },
+  {
+   "title": "薔薇色の明日",
+   "kind": "Album",
+   "date": "1983-08-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6nEUehxkOH6Q7f7C8Tis79"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1611547427"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/MHCL10155B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/298094272"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/218094623"
+    }
+   ]
+  },
+  {
+   "title": "ボク、大丈夫？",
+   "kind": "EP",
+   "date": "1982-07-21",
+   "links": []
+  },
+  {
+   "title": "What, Me Worry?",
+   "kind": "Album",
+   "date": "1982-06-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2k6TNspMJTapOnDZNgxnn4"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1611547356"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_k0qoH_Sevqe-LYbsNNYEwWTGb9ZfpdbDk"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/MHCL10154B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/298096042"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/218094703"
+    }
+   ]
+  },
+  {
+   "title": "NEUROMANTIC",
+   "kind": "Album",
+   "date": "1981-06-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3y3zDwE8BWfron6iRNSSiM"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1593817475"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/MHCL10139B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/270647062"
+    }
+   ]
+  },
+  {
+   "title": "Murdered by the Music",
+   "kind": "Album",
+   "date": "1980-06-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3rMkwQudG1pEqEmEVIU7iI"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1593594387"
+    }
+   ]
+  },
+  {
+   "title": "Saravah!",
+   "kind": "Album",
+   "date": "1978-08-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7zm4nIZF4qXakdPYBcJgba"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1479528721"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/110604782"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/117598398"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab6761610000517423001042ae35c8643477cf57",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://yukihirotakahashicollection.com/"
+  },
+  {
+   "type": "official",
+   "url": "https://www.universal-music.co.jp/takahashi-yukihiro/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/room66plus"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/room66_yukihiro/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/yt.hints"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UC305miSWLj6vXlEYliBaf4A"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/0pkyrLngibQ5r4jqB08mH4"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1479528726"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/52244/"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/215593"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E6%A9%8B%E5%B9%B8%E5%AE%8F"
+  }
+ ],
+ "updated": "2026-12-16"
+}

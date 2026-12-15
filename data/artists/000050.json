@@ -1,0 +1,245 @@
+{
+ "id": 50,
+ "name": "DAIGO",
+ "kana": "ないとう だいご",
+ "roma": "Daigo",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "東京都",
+ "qid": "Q921468",
+ "mbid": "700b2453-aefb-4048-a907-c62c3d908b98",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "Ka Kotsu Anzen",
+   "kind": "Single",
+   "date": "2026-08-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ka-kotsu-anzen-single/6801451856"
+    }
+   ]
+  },
+  {
+   "title": "Lama.wav",
+   "kind": "Single",
+   "date": "2025-01-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lama-wav-single/1794042753"
+    }
+   ]
+  },
+  {
+   "title": "¿FUE REAL?",
+   "kind": "Single",
+   "date": "2024-02-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fue-real-single/1731064813"
+    }
+   ]
+  },
+  {
+   "title": "Apartamento3.wav",
+   "kind": "Single",
+   "date": "2023-09-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/apartamento3-wav-single/1706781208"
+    }
+   ]
+  },
+  {
+   "title": "Deing",
+   "kind": "Album",
+   "date": "2018-12-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/deing/1441084403"
+    }
+   ]
+  },
+  {
+   "title": "真夏の残響 / 今夜、ノスタルジアで",
+   "kind": "Single",
+   "date": "2018-07-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%9C%9F%E5%A4%8F%E3%81%AE%E6%AE%8B%E9%9F%BF-%E4%BB%8A%E5%A4%9C-%E3%83%8E%E3%82%B9%E3%82%BF%E3%83%AB%E3%82%B8%E3%82%A2%E3%81%A7-single/1407722357"
+    }
+   ]
+  },
+  {
+   "title": "K S K",
+   "kind": "Single",
+   "date": "2016-06-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5I0DhZlvWtDvX7R38Jv3lw"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1121203768"
+    }
+   ]
+  },
+  {
+   "title": "CHANGE !!/心配症な彼女",
+   "kind": "Single",
+   "date": "2014-09-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/912815945"
+    }
+   ]
+  },
+  {
+   "title": "いつも抱きしめて/無限∞REBIRTH / DAIGO [初回限定盤A]",
+   "kind": "Single",
+   "date": "2014-07-31",
+   "links": []
+  },
+  {
+   "title": "DAIGOLD",
+   "kind": "Album",
+   "date": "2014-03-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/daigold/824801041"
+    }
+   ]
+  },
+  {
+   "title": "BUTTERFLY/いま逢いたくて…",
+   "kind": "Single",
+   "date": "2013-12-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/butterfly-%E3%81%84%E3%81%BE%E9%80%A2%E3%81%84%E3%81%9F%E3%81%8F%E3%81%A6-single/766265274"
+    }
+   ]
+  },
+  {
+   "title": "無限∞REBIRTH/いつも抱きしめて",
+   "kind": "Single",
+   "date": "2013-07-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%84%A1%E9%99%90-rebirth-%E3%81%84%E3%81%A4%E3%82%82%E6%8A%B1%E3%81%8D%E3%81%97%E3%82%81%E3%81%A6-single/671367980"
+    }
+   ]
+  },
+  {
+   "title": "いつも抱きしめて/無限∞REBIRTH",
+   "kind": "Single",
+   "date": "2013-07-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%84%E3%81%A4%E3%82%82%E6%8A%B1%E3%81%8D%E3%81%97%E3%82%81%E3%81%A6-%E7%84%A1%E9%99%90-rebirth-single/671358808"
+    }
+   ]
+  },
+  {
+   "title": "HELLO CRAZY GENTLEMAN",
+   "kind": "Album",
+   "date": "2005-11-23",
+   "links": []
+  },
+  {
+   "title": "デイジー / Summer Rose",
+   "kind": "Single",
+   "date": "2004-07-21",
+   "links": []
+  },
+  {
+   "title": "ROCK THE PLANET",
+   "kind": "Single",
+   "date": "2004-04-21",
+   "links": []
+  },
+  {
+   "title": "The space toy",
+   "kind": "Album",
+   "date": "2003-11-21",
+   "links": []
+  },
+  {
+   "title": "MARIA",
+   "kind": "Single",
+   "date": "2003-07-21",
+   "links": []
+  },
+  {
+   "title": "The space age",
+   "kind": "Single",
+   "date": "2002-06-21",
+   "links": []
+  },
+  {
+   "title": "The space kiss",
+   "kind": "Single",
+   "date": "2002-03-01",
+   "links": []
+  },
+  {
+   "title": "The space toy",
+   "kind": "Single",
+   "date": "2001-11-20",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02640610073e92a95ff6a998ea",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.jvcmusic.co.jp/daigo/"
+  },
+  {
+   "type": "official",
+   "url": "http://daigo-stardust.com/"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/daigoblog/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/Daigo19780408"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/daigo_breakerz_/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCgasxxZuB6tf-E3dbbKlWQg"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/7bjU4dopBKzstCtxnOppm4"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/256247779"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/DAIGO"
+  }
+ ],
+ "updated": "2026-12-16"
+}

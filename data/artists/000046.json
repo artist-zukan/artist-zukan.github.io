@@ -1,0 +1,940 @@
+{
+ "id": 46,
+ "name": "栗林みな実",
+ "kana": "くりばやし みなみ",
+ "roma": "Minami Kuribayashi",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "静岡県",
+ "qid": "Q1112083",
+ "mbid": "d7218666-b9e2-420f-b24f-378ba6a0e067",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "When a Little Star Descends (~Glowing Star Ver.~)",
+   "kind": "Single",
+   "date": "2026-08-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/when-a-little-star-descends-glowing-star-ver-single/6793068355"
+    }
+   ]
+  },
+  {
+   "title": "The Jewel of Truth",
+   "kind": "Single",
+   "date": "2026-08-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-jewel-of-truth-single/6793063150"
+    }
+   ]
+  },
+  {
+   "title": "ふたりのデスティネーション",
+   "kind": "Single",
+   "date": "2025-11-11",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5FKuGE8tetlfK4PpaveH9u"
+    }
+   ]
+  },
+  {
+   "title": "Hutarinodesutyine-Syon",
+   "kind": "Single",
+   "date": "2025-11-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hutarinodesutyine-syon-single/1841341806"
+    }
+   ]
+  },
+  {
+   "title": "Crystal Hourglass",
+   "kind": "Single",
+   "date": "2025-10-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/crystal-hourglass-single/1841035786"
+    }
+   ]
+  },
+  {
+   "title": "Last Lovers",
+   "kind": "Single",
+   "date": "2025-09-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/last-lovers-single/1834302885"
+    }
+   ]
+  },
+  {
+   "title": "トライアングラー from CrosSing",
+   "kind": "EP",
+   "date": "2024-03-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0vbhCFoqCqjTKhHVi0jgL9"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1733813406"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-05626/"
+    }
+   ]
+  },
+  {
+   "title": "トライアングラー",
+   "kind": "Single",
+   "date": "2024-03-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%88%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%B3%E3%82%B0%E3%83%A9%E3%83%BC-from-crossing-single/1733813406"
+    }
+   ]
+  },
+  {
+   "title": "LEAP",
+   "kind": "Album",
+   "date": "2023-08-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4GPIv8c9q6HRnaAQ2mJYqZ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/leap/1695527146"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0001044995/"
+    }
+   ]
+  },
+  {
+   "title": "夏のせいじゃない",
+   "kind": "Single",
+   "date": "2023-07-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6qRtLInI1ak5PZkh8cvUX7"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0001030123/"
+    }
+   ]
+  },
+  {
+   "title": "Natsunoseijanai",
+   "kind": "Single",
+   "date": "2023-07-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/natsunoseijanai-single/1693982670"
+    }
+   ]
+  },
+  {
+   "title": "シュガー・シュガー・スパイス",
+   "kind": "Single",
+   "date": "2022-10-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B7%E3%83%A5%E3%82%AC%E3%83%BC-%E3%82%B7%E3%83%A5%E3%82%AC%E3%83%BC-%E3%82%B9%E3%83%91%E3%82%A4%E3%82%B9-ep/1838892028"
+    }
+   ]
+  },
+  {
+   "title": "WITH",
+   "kind": "Single",
+   "date": "2022-07-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/with-ep/1838859328"
+    }
+   ]
+  },
+  {
+   "title": "Just the truth",
+   "kind": "EP",
+   "date": "2021-08-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1579639992"
+    }
+   ]
+  },
+  {
+   "title": "残酷な夢と眠れ",
+   "kind": "Single",
+   "date": "2021-01-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1548419405"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000152/LACM-34075/"
+    }
+   ]
+  },
+  {
+   "title": "aim",
+   "kind": "Single",
+   "date": "2020-10-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/aim-single/1533036847"
+    }
+   ]
+  },
+  {
+   "title": "Rumbling hearts ~far afield ver.~",
+   "kind": "Single",
+   "date": "2019-12-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rumbling-hearts-far-afield-ver-single/1497096574"
+    }
+   ]
+  },
+  {
+   "title": "Perfect Parallel Line",
+   "kind": "Album",
+   "date": "2018-11-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/perfect-parallel-line/1442178142"
+    }
+   ]
+  },
+  {
+   "title": "アニソンベストコレクション「Memories」",
+   "kind": "Album",
+   "date": "2018-10-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A2%E3%83%8B%E3%82%BD%E3%83%B3%E3%83%99%E3%82%B9%E3%83%88%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3-memories/1439166170"
+    }
+   ]
+  },
+  {
+   "title": "One Unit",
+   "kind": "Single",
+   "date": "2018-07-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/one-unit-single/1410170354"
+    }
+   ]
+  },
+  {
+   "title": "SWITCH",
+   "kind": "Single",
+   "date": "2018-04-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/switch-single/1370352643"
+    }
+   ]
+  },
+  {
+   "title": "Beautiful Soldier",
+   "kind": "Single",
+   "date": "2017-08-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/beautiful-soldier-single/1268504084"
+    }
+   ]
+  },
+  {
+   "title": "illuminate",
+   "kind": "Single",
+   "date": "2017-02-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/illuminate-single/1204118571"
+    }
+   ]
+  },
+  {
+   "title": "Patria",
+   "kind": "Single",
+   "date": "2016-08-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/patria-single/1141296582"
+    }
+   ]
+  },
+  {
+   "title": "moving soul",
+   "kind": "Single",
+   "date": "2014-07-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/moving-soul-single/900322723"
+    }
+   ]
+  },
+  {
+   "title": "PS3/Vita「IS＜インフィニット・ストラトス＞2 イグニッション・ハーツ」主題歌集",
+   "kind": "Single",
+   "date": "2014-03-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ps3-vita-is-%E3%82%A4%E3%83%B3%E3%83%95%E3%82%A3%E3%83%8B%E3%83%83%E3%83%88-%E3%82%B9%E3%83%88%E3%83%A9%E3%83%88%E3%82%B9-2-%E3%82%A4%E3%82%B0%E3%83%8B%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3-%E3%83%8F%E3%83%BC%E3%83%84-%E4%B8%BB%E9%A1%8C%E6%AD%8C%E9%9B%86-single/824198009"
+    }
+   ]
+  },
+  {
+   "title": "True Blue Traveler",
+   "kind": "Single",
+   "date": "2013-11-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/true-blue-traveler-single/730903331"
+    }
+   ]
+  },
+  {
+   "title": "TIGHT KNOT",
+   "kind": "Album",
+   "date": "2013-05-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tight-knot/1533359743"
+    }
+   ]
+  },
+  {
+   "title": "The Galaxy Express 999",
+   "kind": "Single",
+   "date": "2013-05-22",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000163/4589686437288_a/"
+    }
+   ]
+  },
+  {
+   "title": "ZERO!!",
+   "kind": "Single",
+   "date": "2013-04-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/zero-single/637426716"
+    }
+   ]
+  },
+  {
+   "title": "Doubt the World",
+   "kind": "Single",
+   "date": "2012-11-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/doubt-the-world-single/580496127"
+    }
+   ]
+  },
+  {
+   "title": "BELIEVE【アーティスト盤】",
+   "kind": "Single",
+   "date": "2012-10-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/believe-%E3%82%A2%E3%83%BC%E3%83%86%E3%82%A3%E3%82%B9%E3%83%88%E7%9B%A4-single/1533193789"
+    }
+   ]
+  },
+  {
+   "title": "BELIEVE",
+   "kind": "Single",
+   "date": "2012-10-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/believe-single/569432134"
+    }
+   ]
+  },
+  {
+   "title": "マブラヴ オルタネイティヴ トータル・イクリプス 第1巻 特典CD",
+   "kind": "Album",
+   "date": "2012-09-28",
+   "links": []
+  },
+  {
+   "title": "signs 〜朔月一夜〜",
+   "kind": "Single",
+   "date": "2012-08-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/signs-%E6%9C%94%E6%9C%88%E4%B8%80%E5%A4%9C-single/550946327"
+    }
+   ]
+  },
+  {
+   "title": "INFINITY 〜1000年の夢〜",
+   "kind": "Single",
+   "date": "2012-07-18",
+   "links": []
+  },
+  {
+   "title": "NEW GAME",
+   "kind": "Single",
+   "date": "2012-06-13",
+   "links": []
+  },
+  {
+   "title": "HAPPY CRAZY BOX【アーティスト盤】",
+   "kind": "Single",
+   "date": "2012-04-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/happy-crazy-box-%E3%82%A2%E3%83%BC%E3%83%86%E3%82%A3%E3%82%B9%E3%83%88%E7%9B%A4-single/1533193731"
+    }
+   ]
+  },
+  {
+   "title": "HAPPY CRAZY BOX",
+   "kind": "Single",
+   "date": "2012-04-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/happy-crazy-box-single/535695473"
+    }
+   ]
+  },
+  {
+   "title": "君の中の英雄",
+   "kind": "Single",
+   "date": "2011-11-09",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1K0PawyD00SgPUm6wYSJnW"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1690742659"
+    }
+   ]
+  },
+  {
+   "title": "stories",
+   "kind": "Album",
+   "date": "2011-08-03",
+   "links": []
+  },
+  {
+   "title": "10th Anniversary BEST ALBUM 「stories」",
+   "kind": "Album",
+   "date": "2011-08-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/10th-anniversary-best-album-stories/591760130"
+    }
+   ]
+  },
+  {
+   "title": "rainbow",
+   "kind": "Single",
+   "date": "2011-07-27",
+   "links": []
+  },
+  {
+   "title": "Choose my love! / 妄想少女A",
+   "kind": "Single",
+   "date": "2011-04-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/choose-my-love-%E5%A6%84%E6%83%B3%E5%B0%91%E5%A5%B3a-single/432054207"
+    }
+   ]
+  },
+  {
+   "title": "miracle fruit",
+   "kind": "Album",
+   "date": "2011-03-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/miracle-fruit/423739131"
+    }
+   ]
+  },
+  {
+   "title": "STRAIGHT JET",
+   "kind": "Single",
+   "date": "2011-01-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/straight-jet-single/416507461"
+    }
+   ]
+  },
+  {
+   "title": "evolution 〜for beloved one〜",
+   "kind": "Single",
+   "date": "2010-06-23",
+   "links": []
+  },
+  {
+   "title": "mind touch",
+   "kind": "Album",
+   "date": "2010-04-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mind-touch/368181685"
+    }
+   ]
+  },
+  {
+   "title": "冥夜花伝廊",
+   "kind": "Single",
+   "date": "2010-01-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%86%A5%E5%A4%9C%E8%8A%B1%E4%BC%9D%E5%BB%8A-single/352287597"
+    }
+   ]
+  },
+  {
+   "title": "あんりある♡パラダイス",
+   "kind": "Single",
+   "date": "2009-10-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%82%93%E3%82%8A%E3%81%82%E3%82%8B-%E3%83%91%E3%83%A9%E3%83%80%E3%82%A4%E3%82%B9-single/337867612"
+    }
+   ]
+  },
+  {
+   "title": "earth trip",
+   "kind": "Single",
+   "date": "2009-07-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/earth-trip-ep/325522735"
+    }
+   ]
+  },
+  {
+   "title": "RE:BRIDGE〜Return to oneself〜",
+   "kind": "Single",
+   "date": "2009-06-24",
+   "links": []
+  },
+  {
+   "title": "Miracle Fly",
+   "kind": "Single",
+   "date": "2009-04-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/miracle-fly-single/1533479758"
+    }
+   ]
+  },
+  {
+   "title": "sympathizer",
+   "kind": "Single",
+   "date": "2009-01-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sympathizer-single/1533474915"
+    }
+   ]
+  },
+  {
+   "title": "Finality blue",
+   "kind": "Single",
+   "date": "2008-10-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/finality-blue-single/1533476049"
+    }
+   ]
+  },
+  {
+   "title": "dream link",
+   "kind": "Album",
+   "date": "2008-08-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dream-link/315778892"
+    }
+   ]
+  },
+  {
+   "title": "unripe hero",
+   "kind": "Single",
+   "date": "2008-07-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/unripe-hero-single/1533194065"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000152/LACM-4514/"
+    }
+   ]
+  },
+  {
+   "title": "Love Jump",
+   "kind": "Single",
+   "date": "2008-04-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-jump-single/297284750"
+    }
+   ]
+  },
+  {
+   "title": "Next Season | sweet passion",
+   "kind": "Single",
+   "date": "2008-03-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/next-season-sweet-passion-single/297285150"
+    }
+   ]
+  },
+  {
+   "title": "BUT,metamorphosis",
+   "kind": "Single",
+   "date": "2007-12-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/but-metamorphosis-single/297285148"
+    }
+   ]
+  },
+  {
+   "title": "だってMUV-LUV(だいすき)なんだもんっ☆",
+   "kind": "Single",
+   "date": "2007-12-14",
+   "links": []
+  },
+  {
+   "title": "United Force",
+   "kind": "Single",
+   "date": "2007-05-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/united-force-single/266719647"
+    }
+   ]
+  },
+  {
+   "title": "fantastic arrow",
+   "kind": "Album",
+   "date": "2006-12-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fantastic-arrow/281756510"
+    }
+   ]
+  },
+  {
+   "title": "Yell!",
+   "kind": "Single",
+   "date": "2006-11-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yell-single/266718688"
+    }
+   ]
+  },
+  {
+   "title": "OUTRIDE",
+   "kind": "Single",
+   "date": "2006-06-09",
+   "links": []
+  },
+  {
+   "title": "栗林みな実 BEST ALBUMⅡ「passage」",
+   "kind": "Album",
+   "date": "2006-04-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%A0%97%E6%9E%97%E3%81%BF%E3%81%AA%E5%AE%9F-best-album-passage/1533360535"
+    }
+   ]
+  },
+  {
+   "title": "Best Album II - passage",
+   "kind": "Album",
+   "date": "2006-04-26",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5aEJ7p7Jb3iAnoN2jvDNNn"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1533360535"
+    }
+   ]
+  },
+  {
+   "title": "Crystal Energy",
+   "kind": "Single",
+   "date": "2006-02-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/crystal-energy-single/1533474259"
+    }
+   ]
+  },
+  {
+   "title": "Dream☆Wing",
+   "kind": "Single",
+   "date": "2005-11-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dream-wing-single/1533476598"
+    }
+   ]
+  },
+  {
+   "title": "Blue treasure",
+   "kind": "Single",
+   "date": "2005-08-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/blue-treasure-single/1532205469"
+    }
+   ]
+  },
+  {
+   "title": "マブラヴ ~オルタネイティヴ ver.~",
+   "kind": "Single",
+   "date": "2005-08-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%9E%E3%83%96%E3%83%A9%E3%83%B4-%E3%82%AA%E3%83%AB%E3%82%BF%E3%83%8D%E3%82%A4%E3%83%86%E3%82%A3%E3%83%B4-ver-single/1532205130"
+    }
+   ]
+  },
+  {
+   "title": "マブラヴ",
+   "kind": "Single",
+   "date": "2005-08-10",
+   "links": []
+  },
+  {
+   "title": "Shining☆Days Re-Product & Remix",
+   "kind": "Single",
+   "date": "2005-03-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shining-days-re-product-remix-single/1533476097"
+    }
+   ]
+  },
+  {
+   "title": "beginning",
+   "kind": "Single",
+   "date": "2005-02-23",
+   "links": []
+  },
+  {
+   "title": "栗林みな実 BEST ALBUM「Overture」",
+   "kind": "Album",
+   "date": "2004-12-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%A0%97%E6%9E%97%E3%81%BF%E3%81%AA%E5%AE%9F-best-album-overture/281756511"
+    }
+   ]
+  },
+  {
+   "title": "Overture",
+   "kind": "Album",
+   "date": "2004-12-01",
+   "links": []
+  },
+  {
+   "title": "Shining☆Days",
+   "kind": "Single",
+   "date": "2004-11-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shining-days-single/1533477710"
+    }
+   ]
+  },
+  {
+   "title": "Fight～ランブリングエンジェルのテーマ～",
+   "kind": "Single",
+   "date": "2004-05-07",
+   "links": []
+  },
+  {
+   "title": "翼はPleasure Line",
+   "kind": "Single",
+   "date": "2004-01-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%BF%BC%E3%81%AFpleasure-line-single/1532204184"
+    }
+   ]
+  },
+  {
+   "title": "君が望む永遠 Portrait.2 〜遙〜",
+   "kind": "Single",
+   "date": "2003-12-26",
+   "links": []
+  },
+  {
+   "title": "Precious Memories",
+   "kind": "Single",
+   "date": "2003-10-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/precious-memories-single/1533193823"
+    }
+   ]
+  },
+  {
+   "title": "君が望む永遠 〜DVD specification〜 挿入歌。「Blue tears」",
+   "kind": "EP",
+   "date": "2003-08-31",
+   "links": []
+  },
+  {
+   "title": "風のゆくえ／yours",
+   "kind": "Single",
+   "date": "2003-02-05",
+   "links": []
+  },
+  {
+   "title": "風のゆくえ",
+   "kind": "Single",
+   "date": "2003-02-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%A2%A8%E3%81%AE%E3%82%86%E3%81%8F%E3%81%88-single/1532202876"
+    }
+   ]
+  },
+  {
+   "title": "マブラヴ BASXI ver.",
+   "kind": "Single",
+   "date": "2002-07-26",
+   "links": []
+  },
+  {
+   "title": "マブラヴ",
+   "kind": "Single",
+   "date": "2002-04-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%9E%E3%83%96%E3%83%A9%E3%83%B4-single/1532201977"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174ec64e000771408e4e1649af8",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://kuribayashi-minami.jp/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/minamiracle6_6"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCFjeiguChOIIYzJTW8dREhA"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/4HqHuqNCbQAqxAzzDZwpvz"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/259027169"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E6%A0%97%E6%9E%97%E3%81%BF%E3%81%AA%E5%AE%9F"
+  }
+ ],
+ "updated": "2026-12-16"
+}

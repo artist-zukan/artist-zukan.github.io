@@ -1,0 +1,487 @@
+{
+ "id": 34,
+ "name": "tetsuya",
+ "kana": "てつや",
+ "roma": "Tetsuya",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "滋賀県",
+ "qid": "Q306277",
+ "mbid": "3d9ef373-3591-401d-96e3-13d13ce93826",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "Nani Ga Attemo",
+   "kind": "EP",
+   "date": "2026-07-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nani-ga-attemo-ep/6780770093"
+    }
+   ]
+  },
+  {
+   "title": "LIVE 2025 “THANK YOU”",
+   "kind": "Album",
+   "date": "2026-03-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6TfH21srAi95TvOl2qetRj"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1882732874"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/933314221"
+    }
+   ]
+  },
+  {
+   "title": "Suite November -Complete Edition-",
+   "kind": "Album",
+   "date": "2022-07-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/suite-november-complete-edition/1631822369"
+    }
+   ]
+  },
+  {
+   "title": "Stealth",
+   "kind": "Album",
+   "date": "2021-10-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2jz7BKXSgLqMVfpqrk086R"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1586765650"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/262041562"
+    }
+   ]
+  },
+  {
+   "title": "Shiroi Tulip",
+   "kind": "Single",
+   "date": "2021-09-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shiroi-tulip-single/1585906997"
+    }
+   ]
+  },
+  {
+   "title": "TETSUYA LIVE 2019 THANK YOU 4950",
+   "kind": "Album",
+   "date": "2020-08-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3ATRoJkI4Kz4p3CDHOL1eV"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1525644185"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/278462312"
+    }
+   ]
+  },
+  {
+   "title": "I Wanna Be With You",
+   "kind": "EP",
+   "date": "2018-07-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1DWgxi8UeGo4ssX6x5DoRD"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1407086195"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/68209881"
+    }
+   ]
+  },
+  {
+   "title": "Aisarenda I Surrender",
+   "kind": "Single",
+   "date": "2017-06-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/aisarenda-i-surrender-single/1445304850"
+    }
+   ]
+  },
+  {
+   "title": "lonely girl (Jazzin'park Remix)",
+   "kind": "Single",
+   "date": "2016-09-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1529958948"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366469752/"
+    }
+   ]
+  },
+  {
+   "title": "Time Goes On - Awano Yowni",
+   "kind": "Single",
+   "date": "2016-09-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/time-goes-on-awano-yowni-single/1445318904"
+    }
+   ]
+  },
+  {
+   "title": "Make a Wish",
+   "kind": "Single",
+   "date": "2016-09-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/make-a-wish-single/1445293284"
+    }
+   ]
+  },
+  {
+   "title": "lonely girl",
+   "kind": "Single",
+   "date": "2012-11-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lonely-girl-single/1536473387"
+    }
+   ]
+  },
+  {
+   "title": "LOOKING FOR LIGHT",
+   "kind": "Single",
+   "date": "2012-11-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/looking-for-light-single/1536473567"
+    }
+   ]
+  },
+  {
+   "title": "魔法の言葉 [Vocalless Ver.]",
+   "kind": "Single",
+   "date": "2011-02-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%AD%94%E6%B3%95%E3%81%AE%E8%A8%80%E8%91%89-vocalless-ver-single/1538453757"
+    }
+   ]
+  },
+  {
+   "title": "流れ星 [Vocalless Ver.]",
+   "kind": "Single",
+   "date": "2011-02-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B5%81%E3%82%8C%E6%98%9F-vocalless-ver-single/1538454441"
+    }
+   ]
+  },
+  {
+   "title": "流れ星 [Rhythmless Ver.]",
+   "kind": "Single",
+   "date": "2011-02-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B5%81%E3%82%8C%E6%98%9F-rhythmless-ver-single/1536471427"
+    }
+   ]
+  },
+  {
+   "title": "lonely girl [Vocalless Ver.]",
+   "kind": "Single",
+   "date": "2011-02-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lonely-girl-vocalless-ver-single/1538453998"
+    }
+   ]
+  },
+  {
+   "title": "guilty [Vocalless Ver.]",
+   "kind": "Single",
+   "date": "2011-02-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/guilty-vocalless-ver-single/1538453954"
+    }
+   ]
+  },
+  {
+   "title": "Roulette [Vocalless Ver.]",
+   "kind": "Single",
+   "date": "2011-02-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/roulette-vocalless-ver-single/1538453809"
+    }
+   ]
+  },
+  {
+   "title": "LOOKING FOR LIGHT [Vocalless Ver.]",
+   "kind": "Single",
+   "date": "2011-02-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/looking-for-light-vocalless-ver-single/1538453550"
+    }
+   ]
+  },
+  {
+   "title": "In My HEART [Vocalless Ver.]",
+   "kind": "Single",
+   "date": "2011-02-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/in-my-heart-vocalless-ver-single/1538454048"
+    }
+   ]
+  },
+  {
+   "title": "Fantastic Wonders [Vocalless Ver.]",
+   "kind": "Single",
+   "date": "2011-02-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fantastic-wonders-vocalless-ver-single/1538453576"
+    }
+   ]
+  },
+  {
+   "title": "EDEN [Vocalless Ver.]",
+   "kind": "Single",
+   "date": "2011-02-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/eden-vocalless-ver-single/1538453962"
+    }
+   ]
+  },
+  {
+   "title": "Can't stop believing [Vocalless Ver.]",
+   "kind": "Single",
+   "date": "2011-02-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cant-stop-believing-vocalless-ver-single/1538453852"
+    }
+   ]
+  },
+  {
+   "title": "Are you ready to ride? [Vocalless Ver.]",
+   "kind": "Single",
+   "date": "2011-02-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/are-you-ready-to-ride-vocalless-ver-single/1538454150"
+    }
+   ]
+  },
+  {
+   "title": "COME ON!",
+   "kind": "Album",
+   "date": "2011-01-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7CpGzyQ57j8SkrjqMctrL1"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1536385763"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/151880422"
+    }
+   ]
+  },
+  {
+   "title": "Roulette",
+   "kind": "Single",
+   "date": "2010-05-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/roulette-single/1536473770"
+    }
+   ]
+  },
+  {
+   "title": "lonely girl (DE DE MOUSE winter path mix)",
+   "kind": "Single",
+   "date": "2010-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1529958860"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366469745/"
+    }
+   ]
+  },
+  {
+   "title": "Can't stop believing",
+   "kind": "Single",
+   "date": "2007-03-14",
+   "links": []
+  },
+  {
+   "title": "WHITE OUT ~memory of a color~",
+   "kind": "Single",
+   "date": "2003-02-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/white-out-memory-of-a-color-ep/1631824352"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/330788127"
+    }
+   ]
+  },
+  {
+   "title": "Suite November",
+   "kind": "Album",
+   "date": "2002-11-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3xm73PpdNuiebhJ2z5YiXo"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1631822369"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/330784397"
+    }
+   ]
+  },
+  {
+   "title": "15 1/2 フィフティーンハーフ",
+   "kind": "EP",
+   "date": "2002-10-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/15-1-2-%E3%83%95%E3%82%A3%E3%83%95%E3%83%86%E3%82%A3%E3%83%BC%E3%83%B3%E3%83%8F%E3%83%BC%E3%83%95-ep/1631821952"
+    }
+   ]
+  },
+  {
+   "title": "15 1/2",
+   "kind": "Single",
+   "date": "2002-10-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3Hr6SIooVhNo0459lJu0PP"
+    }
+   ]
+  },
+  {
+   "title": "蜃気楼",
+   "kind": "Single",
+   "date": "2002-08-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%9C%83%E6%B0%97%E6%A5%BC-ep/1631825198"
+    }
+   ]
+  },
+  {
+   "title": "Shinkirou",
+   "kind": "Single",
+   "date": "2002-08-28",
+   "links": []
+  },
+  {
+   "title": "wonderful world/TIGHTROPE",
+   "kind": "Single",
+   "date": "2001-07-18",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.tetsuya.uk.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/TETSUYA_STAFF"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/tetsuya_official/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/TETSUYA.UK.OFFICIAL"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCVxQ5KMi8t1gxTIsezag3DA"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/256671013"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/Tetsuya"
+  }
+ ],
+ "updated": "2026-12-16"
+}

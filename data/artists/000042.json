@@ -1,0 +1,119 @@
+{
+ "id": 42,
+ "name": "小池徹平",
+ "kana": "こいけ てっぺい",
+ "roma": "Teppei Koike",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "大阪府",
+ "qid": "Q1342906",
+ "mbid": "172d9e1a-5979-4e2f-8ef4-80afe237c92e",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "Kimidake",
+   "kind": "Single",
+   "date": "2009-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kimidake-single/1444335093"
+    }
+   ]
+  },
+  {
+   "title": "Jack In the Box",
+   "kind": "Album",
+   "date": "2009-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/jack-in-the-box/1443234451"
+    }
+   ]
+  },
+  {
+   "title": "My Brand New Way / Awaking Emotion 8/5",
+   "kind": "EP",
+   "date": "2008-12-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/my-brand-new-way-awaking-emotion-8-5-ep/1444627898"
+    }
+   ]
+  },
+  {
+   "title": "Kimini Okuru Uta/Lucky De Happy",
+   "kind": "EP",
+   "date": "2008-12-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kimini-okuru-uta-lucky-de-happy-ep/1445002754"
+    }
+   ]
+  },
+  {
+   "title": "pieces",
+   "kind": "Album",
+   "date": "2007-06-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2L7uR3d5oKpN9VQdTFLSXX"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1734926684"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/562396801"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/352243122"
+    }
+   ]
+  },
+  {
+   "title": "君に贈る歌 / ラッキーでハッピー",
+   "kind": "Single",
+   "date": "2007-02-14",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.teppeifc.com/"
+  },
+  {
+   "type": "official",
+   "url": "https://teppei.fanmo.jp/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/ktpchannel_1102"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/teppei.koike_official/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCqWZoLKnk-o_fVpEzI9Qn8Q"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/299705563"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%B1%A0%E5%BE%B9%E5%B9%B3"
+  }
+ ],
+ "updated": "2026-12-16"
+}

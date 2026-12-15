@@ -1,0 +1,1231 @@
+{
+ "id": 43,
+ "name": "大貫妙子",
+ "kana": "おおぬき たえこ",
+ "roma": "Taeko Ōnuki",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "東京都",
+ "qid": "Q11439213",
+ "mbid": "8370abe0-dbe1-48f4-99d5-6646ff2d8264",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "4:00 A.M. (2025 re-edit version)",
+   "kind": "Single",
+   "date": "2025-08-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6gTevYGgfm69aVbEGravTi"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1828644914"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/793426201"
+    }
+   ]
+  },
+  {
+   "title": "Peter and Friends (Live)",
+   "kind": "Album",
+   "date": "2025-07-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/peter-and-friends-live/1822200505"
+    }
+   ]
+  },
+  {
+   "title": "Peter and Friends",
+   "kind": "Album",
+   "date": "2025-07-09",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5lFtkqbz5iV47hBk81pxpG"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1822200505"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/777823861"
+    }
+   ]
+  },
+  {
+   "title": "Taeko Onuki Concert 2023 (Live)",
+   "kind": "Album",
+   "date": "2024-05-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/taeko-onuki-concert-2023-live/1743933562"
+    }
+   ]
+  },
+  {
+   "title": "Taeko Onuki Concert 2023",
+   "kind": "Album",
+   "date": "2024-05-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0atJ1wuCNl7zwDX9TZEBS3"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/580996511"
+    }
+   ]
+  },
+  {
+   "title": "大貫妙子シンフォニックコンサート2020",
+   "kind": "Album",
+   "date": "2023-12-20",
+   "links": []
+  },
+  {
+   "title": "Taeko Onuki Concert 2022",
+   "kind": "Album",
+   "date": "2023-06-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3UsmsIUNJR0Xn7ykok2qyb"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1690532071"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/448219345"
+    }
+   ]
+  },
+  {
+   "title": "朝のパレット",
+   "kind": "Single",
+   "date": "2022-02-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6wLdh3sWXYo3D8uADIFC07"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1609056520"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/293939382"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/215746519"
+    }
+   ]
+  },
+  {
+   "title": "ふたりの星をさがそう",
+   "kind": "Single",
+   "date": "2022-02-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7HkHExfmLcOtoGyC2eaoYD"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1609060486"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/293939342"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/215733135"
+    }
+   ]
+  },
+  {
+   "title": "美しい人よ",
+   "kind": "Single",
+   "date": "2020-10-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6YIrgyiqMpRQSyzQtxCtID"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1532997766"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602435201887/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/176557912"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/156922827"
+    }
+   ]
+  },
+  {
+   "title": "魔法をおしえて",
+   "kind": "Single",
+   "date": "2020-08-08",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3gXfMgq5iHepePLb1hTsVl"
+    }
+   ]
+  },
+  {
+   "title": "Pure Acoustic 2018",
+   "kind": "Album",
+   "date": "2018-09-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3XO50vtdbtNZQ0izomdTJn"
+    }
+   ]
+  },
+  {
+   "title": "NHK土曜ドラマ「不惑のスクラム」",
+   "kind": "Album",
+   "date": "2018-09-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nhk%E5%9C%9F%E6%9B%9C%E3%83%89%E3%83%A9%E3%83%9E-%E4%B8%8D%E6%83%91%E3%81%AE%E3%82%B9%E3%82%AF%E3%83%A9%E3%83%A0/1435146346"
+    }
+   ]
+  },
+  {
+   "title": "Taeko Onuki Meets Akira Senju Symphonic Concert 2016",
+   "kind": "EP",
+   "date": "2016-12-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6ItBSjWJe3AIeTS1R4lpQ6"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/taeko-onuki-meets-akira-senju-symphonic-concert-2016-ep/1441733759"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/78446882"
+    }
+   ]
+  },
+  {
+   "title": "都会 / くすりをたくさん",
+   "kind": "Single",
+   "date": "2015-08-08",
+   "links": []
+  },
+  {
+   "title": "Tint",
+   "kind": "Album",
+   "date": "2015-06-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3MgbcabBAZaOTNtVtNFTKO"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1537311830"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366242713/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/151863122"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/144947530"
+    }
+   ]
+  },
+  {
+   "title": "愛しきあなたへ",
+   "kind": "Single",
+   "date": "2014-11-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0DnfMpl4agEOB4KNJRZR9P"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1537296276"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366229820/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/183076332"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/160423546"
+    }
+   ]
+  },
+  {
+   "title": "スライス ・オブ ・ライフ",
+   "kind": "Album",
+   "date": "2013-03-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B9%E3%83%A9%E3%82%A4%E3%82%B9-%E3%82%AA%E3%83%96-%E3%83%A9%E3%82%A4%E3%83%95/1436743739"
+    }
+   ]
+  },
+  {
+   "title": "コパン",
+   "kind": "Album",
+   "date": "2013-03-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B3%E3%83%91%E3%83%B3/1436734571"
+    }
+   ]
+  },
+  {
+   "title": "GOLDEN☆BEST THE BEST 80’S DIRECTOR’S EDITION",
+   "kind": "Album",
+   "date": "2011-12-07",
+   "links": []
+  },
+  {
+   "title": "東京オアシス",
+   "kind": "Album",
+   "date": "2011-10-12",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/03a9OpKAzOkgbyQ6NFPQRv"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/600377692"
+    }
+   ]
+  },
+  {
+   "title": "TOKYO OASIS Original Soundtrack",
+   "kind": "Album",
+   "date": "2011-10-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tokyo-oasis-original-soundtrack/468601401"
+    }
+   ]
+  },
+  {
+   "title": "UTAU",
+   "kind": "Album",
+   "date": "2010-11-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6mSXKYAQh59mF11BjUDVI0"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/400431557"
+    }
+   ]
+  },
+  {
+   "title": "Boucles d'oreilles",
+   "kind": "Album",
+   "date": "2007-03-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4Ye8eK3X5IEE3fjzWKfGmA"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/225917022"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/248383544"
+    }
+   ]
+  },
+  {
+   "title": "GOLDEN☆BEST 大貫妙子 〜RCA Years 1978–1984",
+   "kind": "Album",
+   "date": "2005-04-20",
+   "links": []
+  },
+  {
+   "title": "One Fine Day",
+   "kind": "Album",
+   "date": "2005-02-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1444191252"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/52296432"
+    }
+   ]
+  },
+  {
+   "title": "ゴールデン☆ベスト 大貫妙子〜RCA Years 1978-1984",
+   "kind": "Album",
+   "date": "2005-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B4%E3%83%BC%E3%83%AB%E3%83%87%E3%83%B3-%E3%83%99%E3%82%B9%E3%83%88-%E5%A4%A7%E8%B2%AB%E5%A6%99%E5%AD%90-rca-years-1978-1984/1537207134"
+    }
+   ]
+  },
+  {
+   "title": "Library -Anthology 1973-2003-",
+   "kind": "Album",
+   "date": "2003-10-29",
+   "links": []
+  },
+  {
+   "title": "裸のキリク （日本版）",
+   "kind": "Single",
+   "date": "2003-08-21",
+   "links": []
+  },
+  {
+   "title": "note",
+   "kind": "Album",
+   "date": "2002-02-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5O6JtzFeGpHFdnHcu7IuNL"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1444168064"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/52325042"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/200580983"
+    }
+   ]
+  },
+  {
+   "title": "ただ",
+   "kind": "Single",
+   "date": "2000-10-25",
+   "links": []
+  },
+  {
+   "title": "ensemble",
+   "kind": "Album",
+   "date": "2000-06-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5S3r2NcMHe426uCI2EkygW"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ensemble/1444165531"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/52301272"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/200577889"
+    }
+   ]
+  },
+  {
+   "title": "palette",
+   "kind": "Album",
+   "date": "2000-04-29",
+   "links": []
+  },
+  {
+   "title": "History 1978–1984",
+   "kind": "Album",
+   "date": "1999-06-23",
+   "links": []
+  },
+  {
+   "title": "Attraction",
+   "kind": "Album",
+   "date": "1999-02-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3PknhpzcPebzlzRGpEl4OX"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1444183867"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/52313192"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/200579933"
+    }
+   ]
+  },
+  {
+   "title": "東京日和",
+   "kind": "Album",
+   "date": "1997-10-08",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5HCvvJyynZbbQ0hCaPHAa1"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1444220688"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/52327112"
+    }
+   ]
+  },
+  {
+   "title": "Tokyo Biyori",
+   "kind": "Album",
+   "date": "1997-10-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tokyo-biyori/1444220688"
+    }
+   ]
+  },
+  {
+   "title": "Lucy",
+   "kind": "Album",
+   "date": "1997-06-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0N1zL99Endak0l1KFoWT18"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1444176394"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/52307002"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/200583217"
+    }
+   ]
+  },
+  {
+   "title": "Pure Acoustic 2018 (ライブ)",
+   "kind": "Album",
+   "date": "1996-11-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/pure-acoustic-2018-%E3%83%A9%E3%82%A4%E3%83%96/1436004433"
+    }
+   ]
+  },
+  {
+   "title": "LIVE ’93 Shooting star in the blue sky",
+   "kind": "Album",
+   "date": "1996-06-26",
+   "links": []
+  },
+  {
+   "title": "はるかなHOME TOWN",
+   "kind": "Single",
+   "date": "1996-06-05",
+   "links": []
+  },
+  {
+   "title": "Tchou",
+   "kind": "Album",
+   "date": "1995-04-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4ojrLLJGs6KbNCTSc7llVJ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1444163884"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/52301262"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/200578194"
+    }
+   ]
+  },
+  {
+   "title": "クラシックス",
+   "kind": "Album",
+   "date": "1995-03-24",
+   "links": []
+  },
+  {
+   "title": "Utsukushii Hito Yo",
+   "kind": "Single",
+   "date": "1994-08-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/utsukushii-hito-yo-single/1532997766"
+    }
+   ]
+  },
+  {
+   "title": "Shooting Star In The Blue Sky",
+   "kind": "Album",
+   "date": "1993-09-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/63HJLVxkmSfhJJkRnuqFGa"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1444179576"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/52328962"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/200427075"
+    }
+   ]
+  },
+  {
+   "title": "素直な気持",
+   "kind": "EP",
+   "date": "1993-04-14",
+   "links": []
+  },
+  {
+   "title": "DRAWING",
+   "kind": "Album",
+   "date": "1992-02-26",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1yLXjq2T0UZdk2iCY1Qor5"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1444177621"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00600406691705/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/52302862"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/200418432"
+    }
+   ]
+  },
+  {
+   "title": "PURE DROPS",
+   "kind": "Album",
+   "date": "1991-06-21",
+   "links": []
+  },
+  {
+   "title": "Grey Skies / Sunshower",
+   "kind": "Album",
+   "date": "1991-05-21",
+   "links": []
+  },
+  {
+   "title": "泳ぐ人",
+   "kind": "Single",
+   "date": "1990-06-21",
+   "links": []
+  },
+  {
+   "title": "NEW MOON",
+   "kind": "Album",
+   "date": "1990-06-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/02fqbS3tIZo1QON6fVhT9w"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1436834597"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B07HDLT6LW"
+    }
+   ]
+  },
+  {
+   "title": "PURISSIMA",
+   "kind": "Album",
+   "date": "1988-09-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2HvAPZ31DpZXlgqjyghx59"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1437234954"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B07HDLS7VC"
+    }
+   ]
+  },
+  {
+   "title": "A Slice of Life",
+   "kind": "Album",
+   "date": "1987-10-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/a-slice-of-life/1436272624"
+    }
+   ]
+  },
+  {
+   "title": "Africa Dobutsu Puzzle",
+   "kind": "Album",
+   "date": "1987-06-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/africa-dobutsu-puzzle/1436273038"
+    }
+   ]
+  },
+  {
+   "title": "pure acoustic",
+   "kind": "Album",
+   "date": "1987",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/04vfI4P1RiAcjrFwtvTAry"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1443348509"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/52318322"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/200579796"
+    }
+   ]
+  },
+  {
+   "title": "ひとり暮らしの妖精たち",
+   "kind": "Single",
+   "date": "1986-11-21",
+   "links": []
+  },
+  {
+   "title": "Comin’ Soon",
+   "kind": "Album",
+   "date": "1986-03-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/552f1ErEXwDKfPsfSOHMVw"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/6783215631"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000035/MDCL-5048/"
+    }
+   ]
+  },
+  {
+   "title": "恋人たちの時刻",
+   "kind": "Single",
+   "date": "1986-02-11",
+   "links": []
+  },
+  {
+   "title": "On The Beach",
+   "kind": "Album",
+   "date": "1985-08-21",
+   "links": []
+  },
+  {
+   "title": "copine.",
+   "kind": "Album",
+   "date": "1985-06-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5bBCfJWiZe2sC98S8Ge7OP"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1436272283"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B07HDLDXCH"
+    }
+   ]
+  },
+  {
+   "title": "アフリカ動物パズル",
+   "kind": "Album",
+   "date": "1985",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2GsqRiIxRHKQ9TZX6z9Af2"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1436837920"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B07HDLP8SH"
+    }
+   ]
+  },
+  {
+   "title": "カイエ (Mastered by Bernie Grundman)",
+   "kind": "Album",
+   "date": "1984-06-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AB%E3%82%A4%E3%82%A8-mastered-by-bernie-grundman/1597425667"
+    }
+   ]
+  },
+  {
+   "title": "カイエ",
+   "kind": "Album",
+   "date": "1984-06-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2IIEzEvksDtLXUR2MpYFyl"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1597425667"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.com/albums/B07Y2CBVZN"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/275621722"
+    }
+   ]
+  },
+  {
+   "title": "宇宙みつけた",
+   "kind": "Single",
+   "date": "1984-05-21",
+   "links": []
+  },
+  {
+   "title": "Signifie",
+   "kind": "Album",
+   "date": "1983-10-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4w3m1K7oaa1yvnCmW07m4M"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1597425520"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.com/albums/B07Y1S7KF3"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/275621692"
+    }
+   ]
+  },
+  {
+   "title": "SIGNIFIE (Mastered by Bernie Grundman)",
+   "kind": "Album",
+   "date": "1983-10-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/signifie-mastered-by-bernie-grundman/1597425520"
+    }
+   ]
+  },
+  {
+   "title": "夏に恋する女たち",
+   "kind": "Single",
+   "date": "1983-08-05",
+   "links": []
+  },
+  {
+   "title": "ピーターラビットとわたし",
+   "kind": "Single",
+   "date": "1982-09-21",
+   "links": []
+  },
+  {
+   "title": "cliche (Mastered by Bernie Grundman)",
+   "kind": "Album",
+   "date": "1982-09-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cliche-mastered-by-bernie-grundman/1597425468"
+    }
+   ]
+  },
+  {
+   "title": "Cliché",
+   "kind": "Album",
+   "date": "1982-09-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4al3d0A9Ial2N26xVMa2EM"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1597425468"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.com/albums/B07Y2FPRLT"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/275621712"
+    }
+   ]
+  },
+  {
+   "title": "チャンス",
+   "kind": "Single",
+   "date": "1981-07-21",
+   "links": []
+  },
+  {
+   "title": "恋人達の明日",
+   "kind": "Single",
+   "date": "1981-06-05",
+   "links": []
+  },
+  {
+   "title": "AVENTURE (Mastered by Bernie Grundman)",
+   "kind": "Album",
+   "date": "1981-05-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/aventure-mastered-by-bernie-grundman/1597425655"
+    }
+   ]
+  },
+  {
+   "title": "AVENTURE",
+   "kind": "Album",
+   "date": "1981-05-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1d26tc3DbvjrYQhrlVvZN8"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1597425655"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.com/albums/B07Y2F2T77"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/275621702"
+    }
+   ]
+  },
+  {
+   "title": "ふたり",
+   "kind": "Single",
+   "date": "1981",
+   "links": []
+  },
+  {
+   "title": "Carnaval",
+   "kind": "Single",
+   "date": "1980-08-21",
+   "links": []
+  },
+  {
+   "title": "ROMANTIQUE (Mastered by Bernie Grundman)",
+   "kind": "Album",
+   "date": "1980-07-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/romantique-mastered-by-bernie-grundman/1597424537"
+    }
+   ]
+  },
+  {
+   "title": "ROMANTIQUE",
+   "kind": "Album",
+   "date": "1980-07-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2iTBeZDMkRpegOcicZ12Bl"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1597424537"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.com/albums/B07Y1RNHRT"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/275620902"
+    }
+   ]
+  },
+  {
+   "title": "じゃじゃ馬娘",
+   "kind": "Single",
+   "date": "1978-09-21",
+   "links": []
+  },
+  {
+   "title": "Mignonne",
+   "kind": "Album",
+   "date": "1978-09-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0Y4RPWAZZui6gUL1kwgND6"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1597423751"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.com/albums/B07Y1S35JV"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000100/MHCL10148B00Z_96/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/275619132"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/206716345"
+    }
+   ]
+  },
+  {
+   "title": "MIGNONNE (Mastered by Bernie Grundman)",
+   "kind": "Album",
+   "date": "1978-09-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mignonne-mastered-by-bernie-grundman/1597423751"
+    }
+   ]
+  },
+  {
+   "title": "SUNSHOWER",
+   "kind": "Album",
+   "date": "1977-07-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1tirkouCp0ofWI1IADUvy2"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1481213369"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000028/4988007242943/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/830059601"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/463887065"
+    }
+   ]
+  },
+  {
+   "title": "サマー・コネクション",
+   "kind": "Single",
+   "date": "1977-07-05",
+   "links": []
+  },
+  {
+   "title": "明日から、ドラマ / Wander Lust",
+   "kind": "Single",
+   "date": "1977-03-05",
+   "links": []
+  },
+  {
+   "title": "Grey Skies",
+   "kind": "Album",
+   "date": "1976-09-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0zR9E4sPSBg7xbPIFqFY5z"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1481221224"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/830057551"
+    }
+   ]
+  },
+  {
+   "title": "愛は幻 / One's Love",
+   "kind": "Single",
+   "date": "1976",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174a8b286c88c6fe6054667b01e",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://onukitaeko.jp/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/onukitaeko"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/TaekoOnuki"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UC0vYeUJZ4qpvtZGS8h_2WYQ"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/5QeCklzEEYSSLWeUxuWeBy"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/74564428"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/1183018/"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/1507653"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E8%B2%AB%E5%A6%99%E5%AD%90"
+  }
+ ],
+ "updated": "2026-12-16"
+}

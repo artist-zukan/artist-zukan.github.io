@@ -1,0 +1,861 @@
+{
+ "id": 60,
+ "name": "大森靖子",
+ "kana": "おおもり せいこ",
+ "roma": "Oomori Seiko",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q16264863",
+ "mbid": "bcb49893-f5e0-48e4-b6fb-f4ef74b5463d",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "BABY! PINK! MUSIC!",
+   "kind": "Album",
+   "date": "2026-08-26",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0KJQH4HA27llgKLf0zYene"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/au/album/6800546801"
+    }
+   ]
+  },
+  {
+   "title": "PUNKTUARY",
+   "kind": "Single",
+   "date": "2026-07-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/6790985769"
+    }
+   ]
+  },
+  {
+   "title": "永住希望n♡iらんど",
+   "kind": "Single",
+   "date": "2026-02-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2LPXlM3CBLZudW5oNw8UAj"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0001669725/"
+    }
+   ]
+  },
+  {
+   "title": "THIS IS JAPANESE GIRL",
+   "kind": "Album",
+   "date": "2024-09-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1uOwGiCEqP2wzogsNBSsiS"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1767317822"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/ANTCD-A0000014498/"
+    }
+   ]
+  },
+  {
+   "title": "THIS IS JAPANESE GIRL",
+   "kind": "Single",
+   "date": "2024-05-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2f3N06aYmjaeAZAppZfsgJ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1745288911"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/ANTCD-A0000013492/"
+    }
+   ]
+  },
+  {
+   "title": "小悪魔的ッ☆相当キレてる feat. の子",
+   "kind": "Single",
+   "date": "2024-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%B0%8F%E6%82%AA%E9%AD%94%E7%9A%84%E3%83%83-%E7%9B%B8%E5%BD%93%E3%82%AD%E3%83%AC%E3%81%A6%E3%82%8B-feat-%E3%81%AE%E5%AD%90-single/1722252195"
+    }
+   ]
+  },
+  {
+   "title": "小悪魔的ッ☆相当キレてる",
+   "kind": "Single",
+   "date": "2024-01-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5Y57sDj7dR9W9jNBdarr86"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1722252195"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/ANTCD-A0000012266/"
+    }
+   ]
+  },
+  {
+   "title": "更衣室ディストピア",
+   "kind": "Single",
+   "date": "2023-10-11",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1lMcGC8tL5QEGIFCNrXexL"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1710324011"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/ANTCD-A0000011519/"
+    }
+   ]
+  },
+  {
+   "title": "ムゲンライセ",
+   "kind": "Single",
+   "date": "2022-12-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3UAY8qw0iGV52Jk2b1QvAG"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1658288998"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0BP9LPQ6Q"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/launch?target=album&item=mb0000000002ad6007&cc=JP&v=1"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/1f343173d91390911390?t=1670777467&lf=ae355e11167327668ebc2e8cc8a9b1ee"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A1024646988/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/ANTCD-A0000008973/"
+    }
+   ]
+  },
+  {
+   "title": "超天獄",
+   "kind": "Album",
+   "date": "2022-10-26",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1bQdf81b8Akd262qhyd1xo"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1646927716"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/ANTCD-A0000008162/"
+    }
+   ]
+  },
+  {
+   "title": "前説ADvance",
+   "kind": "Single",
+   "date": "2022-08-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%89%8D%E8%AA%ACadvance-single/1640253131"
+    }
+   ]
+  },
+  {
+   "title": "イマジナリーフレンド",
+   "kind": "Single",
+   "date": "2021-11-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7DC9iM0kRBRrS4ajjVu6Te"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1688348615"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/653fb7ac26d61b855f30"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/ANTCD-46499/"
+    }
+   ]
+  },
+  {
+   "title": "ひらいて",
+   "kind": "Single",
+   "date": "2021-10-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%B2%E3%82%89%E3%81%84%E3%81%A6-single/1589766044"
+    }
+   ]
+  },
+  {
+   "title": "アルティメット♡らぶ全部",
+   "kind": "Single",
+   "date": "2021-08-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A2%E3%83%AB%E3%83%86%E3%82%A3%E3%83%A1%E3%83%83%E3%83%88-%E3%82%89%E3%81%B6%E5%85%A8%E9%83%A8-single/1577112781"
+    }
+   ]
+  },
+  {
+   "title": "負けイベ実況プレイ",
+   "kind": "Single",
+   "date": "2021-08-04",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCCG-02057_F/"
+    }
+   ]
+  },
+  {
+   "title": "Persona #1",
+   "kind": "Album",
+   "date": "2021-07-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/persona-1/1573389610"
+    }
+   ]
+  },
+  {
+   "title": "GIRL ZONE",
+   "kind": "Single",
+   "date": "2021-06-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/girl-zone-single/1572384720"
+    }
+   ]
+  },
+  {
+   "title": "+゜*。:゜+(*´∀`*)+゜:。*+ぴかりんFUTURE+゜*。:゜+(*´∀`*)+゜:。*+",
+   "kind": "Single",
+   "date": "2021-06-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%B4%E3%81%8B%E3%82%8A%E3%82%93future-single/1571213620"
+    }
+   ]
+  },
+  {
+   "title": "EIGAをみてよ",
+   "kind": "Single",
+   "date": "2021-06-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/eiga%E3%82%92%E3%81%BF%E3%81%A6%E3%82%88-single/1570182687"
+    }
+   ]
+  },
+  {
+   "title": "夢幻クライマックス feat. MIKEY(東京ゲゲゲイ)",
+   "kind": "Single",
+   "date": "2021-06-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%A2%E5%B9%BB%E3%82%AF%E3%83%A9%E3%82%A4%E3%83%9E%E3%83%83%E3%82%AF%E3%82%B9-feat-mikey-%E6%9D%B1%E4%BA%AC%E3%82%B2%E3%82%B2%E3%82%B2%E3%82%A4-single/1569262709"
+    }
+   ]
+  },
+  {
+   "title": "瞬間最大me feat. の子(神聖かまってちゃん)",
+   "kind": "Single",
+   "date": "2021-06-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%9E%AC%E9%96%93%E6%9C%80%E5%A4%A7me-feat-%E3%81%AE%E5%AD%90-%E7%A5%9E%E8%81%96%E3%81%8B%E3%81%BE%E3%81%A3%E3%81%A6%E3%81%A1%E3%82%83%E3%82%93-single/1568047687"
+    }
+   ]
+  },
+  {
+   "title": "うんめー",
+   "kind": "Single",
+   "date": "2021-05-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%86%E3%82%93%E3%82%81%E3%83%BC-single/1567034282"
+    }
+   ]
+  },
+  {
+   "title": "Rude",
+   "kind": "Single",
+   "date": "2021-05-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rude-single/1565114416"
+    }
+   ]
+  },
+  {
+   "title": "Alchemy",
+   "kind": "Album",
+   "date": "2021-04-19",
+   "links": [
+    {
+     "type": "bandcamp",
+     "url": "https://specific.bandcamp.com/album/alchemy"
+    }
+   ]
+  },
+  {
+   "title": "stolen worID",
+   "kind": "Single",
+   "date": "2020-12-09",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1uGQTMsz6Ga1kb8ZSkcZpB"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1542209387"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/ANTCD-A0000003063/"
+    }
+   ]
+  },
+  {
+   "title": "Kintsugi",
+   "kind": "Album",
+   "date": "2020-12-09",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3ObMbpAH0Uy12sYNV5m3fb"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1539402292"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/ANTCD-A0000002898/"
+    }
+   ]
+  },
+  {
+   "title": "NIGHT ON THE PLANET -Broken World-",
+   "kind": "Single",
+   "date": "2020-10-28",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2eOskWw1Q2wt2FrbnIx6Qv"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1535786743"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/ANTCD-A0000002724/"
+    }
+   ]
+  },
+  {
+   "title": "KEKKON",
+   "kind": "Single",
+   "date": "2020-09-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kekkon-single/1532377233"
+    }
+   ]
+  },
+  {
+   "title": "counter culture",
+   "kind": "Single",
+   "date": "2020-08-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/counter-culture-single/1527351555"
+    }
+   ]
+  },
+  {
+   "title": "シンガーソングライター",
+   "kind": "Single",
+   "date": "2020-07-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/48nbjEgppgNFATk6ee55AW"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B7%E3%83%B3%E3%82%AC%E3%83%BC%E3%82%BD%E3%83%B3%E3%82%B0%E3%83%A9%E3%82%A4%E3%82%BF%E3%83%BC-single/1523821096"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/ANTCD-A0000002074_F/"
+    }
+   ]
+  },
+  {
+   "title": "大森靖子",
+   "kind": "Album",
+   "date": "2020-02-12",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2vLmARu8598Bhmdg9jvobY"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1497002314"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/ANTCD-A0000001044/"
+    }
+   ]
+  },
+  {
+   "title": "Re: Re: Love",
+   "kind": "Single",
+   "date": "2019-06-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/re-re-love-single/1466072894"
+    }
+   ]
+  },
+  {
+   "title": "JUSTadICE",
+   "kind": "Single",
+   "date": "2019-04-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5vtry7e8VNfajQeMQZt1tE"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/justadice-single/1456591729"
+    }
+   ]
+  },
+  {
+   "title": "絶対彼女 feat. 道重さゆみ",
+   "kind": "Single",
+   "date": "2019-03-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%B5%B6%E5%AF%BE%E5%BD%BC%E5%A5%B3-feat-%E9%81%93%E9%87%8D%E3%81%95%E3%82%86%E3%81%BF-single/1454618348"
+    }
+   ]
+  },
+  {
+   "title": "絶対彼女",
+   "kind": "Single",
+   "date": "2019-03-13",
+   "links": []
+  },
+  {
+   "title": "クソカワPARTY",
+   "kind": "Album",
+   "date": "2018-07-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AF%E3%82%BD%E3%82%AB%E3%83%AFparty/1405400339"
+    }
+   ]
+  },
+  {
+   "title": "死神",
+   "kind": "Single",
+   "date": "2018-06-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%AD%BB%E7%A5%9E-single/1390431383"
+    }
+   ]
+  },
+  {
+   "title": "MUTEKI",
+   "kind": "Album",
+   "date": "2017-09-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/album/id1281878540"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/AVCD-93735/"
+    }
+   ]
+  },
+  {
+   "title": "draw (A) drow",
+   "kind": "Single",
+   "date": "2017-08-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1268950497"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/AVCD-83889/"
+    }
+   ]
+  },
+  {
+   "title": "kitixxxgaia",
+   "kind": "Album",
+   "date": "2017-03-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kitixxxgaia/1208448327"
+    }
+   ]
+  },
+  {
+   "title": "オリオン座 / YABATAN伝説",
+   "kind": "Single",
+   "date": "2016-12-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AA%E3%83%AA%E3%82%AA%E3%83%B3%E5%BA%A7-yabatan%E4%BC%9D%E8%AA%AC-single/1181770073"
+    }
+   ]
+  },
+  {
+   "title": "POSITIVE STRESS",
+   "kind": "Single",
+   "date": "2016-10-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1164361796"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/AVCD-83691/"
+    }
+   ]
+  },
+  {
+   "title": "ピンクメトセラ／勹″ッと＜るSUMMER",
+   "kind": "Single",
+   "date": "2016-08-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6Sxuq5D0bZhuxBmmaZWyIy"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%94%E3%83%B3%E3%82%AF%E3%83%A1%E3%83%88%E3%82%BB%E3%83%A9-%E5%8B%B9-%E3%83%83%E3%81%A8-%E3%82%8Bsummer-single/1142087660"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/AVCD-83671/"
+    }
+   ]
+  },
+  {
+   "title": "TOKYO BLACK HOLE",
+   "kind": "Album",
+   "date": "2016-03-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5KiTNoAWYrA66KcRDxbGGA"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1091475997"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2000692254/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/AVCD-93391/"
+    }
+   ]
+  },
+  {
+   "title": "愛してる.com / 劇的JOY!ビフォーアフター",
+   "kind": "Single",
+   "date": "2016-02-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1080903994"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/AVCD-83444/"
+    }
+   ]
+  },
+  {
+   "title": "マジックミラー / さっちゃんのセクシーカレー",
+   "kind": "Single",
+   "date": "2015-07-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1014872200"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/AVCD-83266/"
+    }
+   ]
+  },
+  {
+   "title": "サンキュ.",
+   "kind": "Single",
+   "date": "2015-04-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B5%E3%83%B3%E3%82%AD%E3%83%A5-single/977541229"
+    }
+   ]
+  },
+  {
+   "title": "トカレフ",
+   "kind": "Album",
+   "date": "2015-03-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%88%E3%82%AB%E3%83%AC%E3%83%95/966104501"
+    }
+   ]
+  },
+  {
+   "title": "洗脳",
+   "kind": "Album",
+   "date": "2014-12-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/937655403"
+    }
+   ]
+  },
+  {
+   "title": "きゅるきゅる",
+   "kind": "Single",
+   "date": "2014-09-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%8D%E3%82%85%E3%82%8B%E3%81%8D%E3%82%85%E3%82%8B-single/914774823"
+    }
+   ]
+  },
+  {
+   "title": "ミッドナイト清純異性交遊",
+   "kind": "Single",
+   "date": "2014-07-31",
+   "links": []
+  },
+  {
+   "title": "絶対少女",
+   "kind": "Album",
+   "date": "2013-12-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%B5%B6%E5%AF%BE%E5%B0%91%E5%A5%B3/765473264"
+    }
+   ]
+  },
+  {
+   "title": "ポイドル",
+   "kind": "EP",
+   "date": "2013-11-09",
+   "links": []
+  },
+  {
+   "title": "Poidol",
+   "kind": "Album",
+   "date": "2013-11-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/poidol/1654812521"
+    }
+   ]
+  },
+  {
+   "title": "大森靖子 at 富士見丘教会",
+   "kind": "EP",
+   "date": "2013-09-18",
+   "links": []
+  },
+  {
+   "title": "大森靖子黒歴史",
+   "kind": "EP",
+   "date": "2013-08-16",
+   "links": []
+  },
+  {
+   "title": "魔法が使えないなら死にたい",
+   "kind": "Album",
+   "date": "2013-03-20",
+   "links": []
+  },
+  {
+   "title": "2012Live「音楽を捨てよ、そして音楽へ」",
+   "kind": "Album",
+   "date": "2013-01-16",
+   "links": []
+  },
+  {
+   "title": "2011 Live キラキラ",
+   "kind": "EP",
+   "date": "2012-05-08",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=LmogGNiTa9g"
+    }
+   ]
+  },
+  {
+   "title": "PINK",
+   "kind": "EP",
+   "date": "2012-04-15",
+   "links": []
+  },
+  {
+   "title": "サマーセール fuck movie, fuck him.....",
+   "kind": "Album",
+   "date": "2011-09-03",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab6761610000517472813f52c532960ca8a9eb2d",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://oomoriseiko.info/"
+  },
+  {
+   "type": "blog",
+   "url": "http://blog.livedoor.jp/omorimorimori"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/oomoriseiko"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/oomoriseiko24"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/omorimori/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@seikooomori"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/oomoriseiko"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCNOmXQPlJpFzLbe1Gymsy6w"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/24YRwiUM8Lj1bamuYNbeEr"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/731413735"
+  },
+  {
+   "type": "recochoku",
+   "url": "https://recochoku.jp/artist/2000169125/"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/429031/"
+  }
+ ],
+ "updated": "2026-12-16"
+}
