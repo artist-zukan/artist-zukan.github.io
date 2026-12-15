@@ -62,7 +62,7 @@ assert [common.row_of(x) for x in ("みほん", "ヴィ", "Goto", "Éric", "椎�
 assert common.classify("javascript:alert(1)", "official") is None
 assert not c.is_genre("見本はアメリカ合衆国のシンガーソングライター。", "シンガーソングライター")
 for k, n, r, want in [("まつもと ひでと", "Hide", "Hide", 0), ("いしはら たかまさ", "MIYAVI", "Miyavi", 0), ("てらだ みつお", "つんく♂", "Tsunku", 0),
-                      ("がくと", "GACKT", "GACKT", 1), ("よねづ けんし", "米津玄師", "Kenshi Yonezu", 1), ("しいな りんご", "椎名林檎", "Ringo Sheena", 1),
+                      ("がくと", "GACKT", "GACKT", 1), ("くらもち ゆき", "YUKI", "Yuki Isoya", 0), ("ゆき", "YUKI", "Yuki Isoya", 1), ("よねづ けんし", "米津玄師", "Kenshi Yonezu", 1), ("しいな りんご", "椎名林檎", "Ringo Sheena", 1),
                       ("つちや アンナ", "土屋アンナ", "Anna Tsuchiya", 1), ("あい", "AI", "Ai", 1), ("おおつか あい", "大塚愛", "Ai Otsuka", 1)]:
     assert common.kana_fits(k, n, r) == bool(want), (k, n)
 s = c.parse_issue("### アーティスト名\n\n見本\n\n### よみがな\n\n_No response_\n\n### リンク\n\nhttps://lit.link/a\nhttps://a.example/")

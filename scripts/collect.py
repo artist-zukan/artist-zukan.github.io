@@ -204,19 +204,23 @@ def spotify_icon(sid):
     return u if u and urlparse(u).hostname.endswith((".scdn.co", ".spotifycdn.com")) else None
 
 
+def plain_title(t):
+    """「夜鷹 - Yodaka」のように後ろに付いた英訳を外す。"""
+    m = re.fullmatch(r"(.*[ぁ-ヶ一-龠].*?)\s*-\s*[ -~]*[A-Za-z][ -~]*", t)
+    return m.group(1) if m else t
+
+
 def merge_releases(groups, links, apple):
     out = []
     for g in groups:
-        out.append({"title": g["title"], "kind": g.get("primary-type") or "Album",
+        out.append({"title": plain_title(g["title"]), "kind": g.get("primary-type") or "Album",
                     "date": g.get("first-release-date") or "", "links": list(links.get(g["id"], []))})
     for a in apple:
         title, kind = a["collectionName"], "Album"
         m = re.search(r"\s+-\s+(Single|EP)$", title)
         if m:
             title, kind = title[:m.start()], m.group(1)
-        m = re.fullmatch(r"(.*[ぁ-ヶ一-龠].*?)\s*-\s*[ -~]*[A-Za-z][ -~]*", title)     # 「夜鷹 - Yodaka」の英訳を外す
-        if m:
-            title = m.group(1)
+        title = plain_title(title)
         date = (a.get("releaseDate") or "")[:10]
         same = [r for r in out if norm(r["title"]) == norm(title)]
         hit = next((r for r in same if r["kind"] == kind), None)

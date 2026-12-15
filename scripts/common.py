@@ -163,9 +163,11 @@ def kana_fits(kana, name, roma):
     inname = [c for c in to_hira(name) if c in _ROMAN]
     if inname and sum(c in k for c in inname) < len(inname) * 0.7:
         return False
+    flat = lambda s: "".join(c for c in unicodedata.normalize("NFKD", s.lower()) if "a" <= c <= "z")
+    if name.isascii() and flat(name):       # 英字だけの芸名は、その綴りと直接くらべる
+        return SequenceMatcher(None, flat("".join(_ROMAN.get(c, "") for c in k)), flat(name)).ratio() >= 0.6
     if not roma:
         return bool(inname)
-    flat = lambda s: "".join(c for c in unicodedata.normalize("NFKD", s.lower()) if "a" <= c <= "z")
     a, ws = flat("".join(_ROMAN.get(c, "") for c in k)), roma.split()
     return max(SequenceMatcher(None, a, flat("".join(w))).ratio() for w in (ws, ws[::-1])) >= 0.5
 
