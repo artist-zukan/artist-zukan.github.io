@@ -98,6 +98,7 @@ export function Home({ data, hydrating }) {
           : <Empty icon="note" title="まだ登録がありません" text="最初の収集が終わると、ここに並びます。" />)}
         {total > show && <button type="button" className="btn wide" disabled={!list} onClick={more}>もっと見る</button>}
       </section>
+      {site.form && <section className="card join"><div className="grow"><h2>シンガーソングライターの方へ</h2><p>名前とリンクを送るだけで、無料で載せられます。</p></div><Out className="btn main" href={site.form}>登録を申し込む</Out></section>}
       {site.updated && <p className="note">{site.updated.replaceAll('-', '/')} 更新　毎日少しずつ増えています</p>}
     </main>
   )
@@ -125,7 +126,7 @@ export function Artist({ data: a }) {
   const subs = a.links.filter((l) => l.g === 'サブスク'), links = a.links.filter((l) => l.g !== 'サブスク')
   const twice = (t) => links.filter((l) => l.t === t).length > 1
   const rel = every ? a.releases : a.releases.slice(0, 12)
-  const fix = `https://github.com/${site.repo}/issues/new?template=fix.yml&title=${encodeURIComponent(`修正・削除: ${a.name}（${a.id}）`)}`
+  const fix = site.form || `https://github.com/${site.repo}/issues/new?template=fix.yml&title=${encodeURIComponent(`修正・削除: ${a.name}（${a.id}）`)}`
   const e = a.embed
   return (
     <main className="page">
@@ -178,13 +179,13 @@ export function Favorites() {
 }
 
 export function About() {
-  const { site } = useContext(Nav), issue = (t) => `https://github.com/${site.repo}/issues/new?template=${t}.yml`
+  const { site } = useContext(Nav), issue = (t) => site.form || `https://github.com/${site.repo}/issues/new?template=${t}.yml`
   return (
     <main className="page prose">
       <p>{site.name}は、日本のアーティストの公式サイト、SNS、YouTube、サブスクのリンクと、リリース作品をまとめる非公式のサイトです。いまはシンガーソングライターを中心に、毎日少しずつ追加しています。</p>
       <section><h2>情報の集め方</h2><p><Out href="https://www.wikidata.org/">Wikidata</Out>と<Out href="https://musicbrainz.org/">MusicBrainz</Out>という公開データベースと、Apple Musicの公開検索から自動で集めています。載せる人は、日本語版Wikipediaの紹介文などをもとに自動で選んでいます。誤りや抜けが含まれることがあります。画像は保存せず、各サービスが埋め込み用に公開しているものを表示しています。</p></section>
-      <section id="request"><h2>掲載・修正・削除の依頼</h2><p>ご本人からの依頼を優先して対応します。送信にはGitHubのアカウント（無料）が必要です。送った内容は公開されるので、電話番号などは書かないでください。</p>
-        <p className="lead"><Out className="btn main" href={issue('add')}>掲載を依頼する</Out><Out className="btn" href={issue('fix')}>修正・削除を依頼する</Out></p></section>
+      <section id="request"><h2>掲載・修正・削除の依頼</h2><p>{site.form ? 'アーティストご本人や事務所の方は、フォームから無料で登録できます。内容を確認してから載せるので、反映まで数日かかることがあります。連絡先は公開しません。' : 'ご本人からの依頼を優先して対応します。送信にはGitHubのアカウント（無料）が必要です。送った内容は公開されるので、電話番号などは書かないでください。'}</p>
+        <p className="lead"><Out className="btn main" href={issue('add')}>{site.form ? '登録・修正・削除のフォームを開く' : '掲載を依頼する'}</Out>{!site.form && <Out className="btn" href={issue('fix')}>修正・削除を依頼する</Out>}</p></section>
     </main>
   )
 }

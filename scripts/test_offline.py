@@ -58,6 +58,21 @@ with tempfile.TemporaryDirectory() as t:
     assert a["pref"] == "長野県" and a["icon"].endswith("abc")
     assert [(r["title"], r["date"], [l["type"] for l in r["links"]]) for r in a["releases"]] == [
         ("はじめの一枚", "2023-01-01", ["apple"]), ("夜明けの歌", "2021-04-01", ["linkcore", "apple"])], a["releases"]
+
+    # 申請フォーム: 新規、同じ行の再取り込み、修正、削除
+    row = lambda **k: {"依頼の種類": "新しく載せたい", "アーティスト名（必須）": "", "よみがな": "", "出身の都道府県": "", "リンク": "", "掲載ページのURL": "", **k}
+    rows = [row(**{"アーティスト名（必須）": "路上 歌", "よみがな": "ロジョウ ウタ", "出身の都道府県": "三重県", "リンク": "https://x.com/rojo\nhttps://lit.link/rojo"})]
+    c.CONFIG["approved_csv"] = "x"; c.fetch_approved = lambda url: rows
+    c.main(); c.main()
+    b = [x for x in c.load_artists() if x["id"] == 2]
+    assert len(c.load_artists()) == 2 and b[0]["name"] == "路上 歌" and b[0]["kana"] == "ろじょう うた" and b[0]["pref"] == "三重県", b
+    rows.append(row(**{"依頼の種類": "掲載内容を直したい", "アーティスト名（必須）": "見本 うた子", "よみがな": "みほん うたよ", "掲載ページのURL": "https://artist-zukan.github.io/artist/1/"}))
+    c.main()
+    assert next(x for x in c.load_artists() if x["id"] == 1)["kana"] == "みほん うたよ"
+    rows.append(row(**{"依頼の種類": "掲載を削除したい", "アーティスト名（必須）": "路上 歌", "掲載ページのURL": "https://artist-zukan.github.io/artist/2/"}))
+    rows.append(row(**{"アーティスト名（必須）": "次の人", "リンク": "https://x.com/next"}))
+    c.main()
+    assert sorted(x["id"] for x in c.load_artists()) == [1, 3], "消した番号を使い回さない"
 assert [common.row_of(x) for x in ("みほん", "ヴィ", "Goto", "Éric", "椎名")] == ["ま", "あ", "か", "あ", "他"]
 assert common.classify("javascript:alert(1)", "official") is None
 assert not c.is_genre("見本はアメリカ合衆国のシンガーソングライター。", "シンガーソングライター")

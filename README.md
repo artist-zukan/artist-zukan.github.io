@@ -6,7 +6,7 @@
 
 - **今すぐ集める**: Actions →「毎日の収集と公開」→ Run workflow
 - **1日の件数を変える**: `config.json` の `new_per_day`（手動実行のときは入力欄の数が優先）
-- **掲載依頼を受ける**: 届いたIssueを確認し、「掲載OK」ラベルを付けると次回の収集で載ります
+- **掲載依頼を受ける**: 申請フォームの回答スプレッドシートで「掲載OK」にチェックすると、次回の収集で載ります（`config.json` の `form_url` と `approved_csv` で設定。連絡先は公開用シートに入れません）。GitHubのIssueで届いた分は「掲載OK」ラベルを付けます
 - **掲載をやめる**: `data/blocklist.txt` に `site:番号`（ページURL末尾の番号）を1行足す
 - **ジャンルを増やす**: `config.json` の `genres` に1項目足す（`intro_word` は、日本語版Wikipediaの紹介文の冒頭にあるべき肩書き）
 - **独自ドメイン**: Settings → Pages で設定し、`config.json` の `custom_domain` にも書く。以前のURLは自動で転送されます

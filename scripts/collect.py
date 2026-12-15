@@ -1,6 +1,6 @@
 """毎日の収集。公開API（Wikidata / MusicBrainz / iTunes Search / Spotify oEmbed）だけを使う。
 APIキー不要。リットリンクとLinkCoreのページは読みに行かず、URLだけを扱う。"""
-import argparse, datetime as dt, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
+import argparse, csv, datetime as dt, hashlib, io, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 from common import *
 
 REPO = os.environ.get("GITHUB_REPOSITORY", "")
@@ -276,10 +276,12 @@ def enrich(a):
                 a["qid"] = u.rsplit("/", 1)[1]
             elif t not in ("wikidata", "wikipedia", "image", "lyrics", "other databases"):
                 add_link(links, u, {"official homepage": "official", "blog": "blog"}.get(t))
+    a["name"] = a.get("fixed", {}).get("name") or a.get("name")
     if not a.get("name"):
         return None
     if not a.get("kana") and re.fullmatch(r"[ぁ-ゖァ-ヶー・\s]+", a["name"]):
         a["kana"] = to_hira(a["name"]).replace("・", " ")
+    a.update(a.get("fixed", {}))       # ご本人の申請を優先する
     if not ent and not mb and not sub:
         return old if old.get("links") else None
 
@@ -336,6 +338,35 @@ def parse_issue(body):
             "kana": kana[0][:80] if kana else None, "submitted_links": links}
 
 
+def same_artist(artists, s, page_id=None):
+    """申請がどの掲載ページのことか。番号の指定が最優先。同名だけでは決めず、リンクの一致も見る。"""
+    if page_id:
+        return next((x for x in artists if x["id"] == page_id), None)
+    urls = {l["url"].rstrip("/").lower() for l in s["submitted_links"]}
+    return next((x for x in artists if norm(x["name"]) == norm(s["name"])
+                 and urls & {l["url"].rstrip("/").lower() for l in x["links"]}), None)
+
+
+def apply_submission(artists, s, next_id, page_id=None):
+    """承認済みの申請を1件反映し、新しく増えたら1を返す。"""
+    found = same_artist(artists, s, page_id)
+    a = dict(found) if found else {"id": next_id, "added": TODAY, "genres": [CONFIG["genres"][0]["key"]]}
+    links = list(s["submitted_links"])
+    for l in a.get("submitted_links", []):      # 前に送られたリンクも残す
+        add_link(links, l["url"], l["type"])
+    a["submitted_links"] = links
+    a["fixed"] = {**a.get("fixed", {}), **{k: s[k] for k in ("name", "kana", "pref") if s.get(k)}}
+    a = enrich(a)
+    if not a:
+        raise RuntimeError("申請の内容を反映できません")
+    save(a)
+    if found:
+        found.clear(); found.update(a)
+        return 0
+    artists.append(a)
+    return 1
+
+
 def submissions(artists, next_id):
     if not (REPO and os.environ.get("GITHUB_TOKEN")):
         return 0
@@ -344,20 +375,69 @@ def submissions(artists, next_id):
         s = parse_issue(i["body"])
         if not s["name"] or not s["submitted_links"]:
             continue
-        same = [x for x in artists if norm(x["name"]) == norm(s["name"])]
-        a = same[0] if len(same) == 1 else {"id": next_id + n, "added": TODAY, "genres": [CONFIG["genres"][0]["key"]]}
-        for l in a.get("submitted_links", []):      # 前に送られたリンクも残す
-            add_link(s["submitted_links"], l["url"], l["type"])
-        a.update({k: v for k, v in s.items() if v})
-        a = enrich(a)
-        if not a:
-            continue
-        save(a)
-        if not same:
-            artists.append(a)
-            n += 1
+        n += apply_submission(artists, s, next_id + n)
         gh("POST", f"/issues/{i['number']}/comments", {"body": "掲載しました。ありがとうございます。"})
         gh("PATCH", f"/issues/{i['number']}", {"state": "closed"})
+    return n
+
+
+# ---------- 申請フォーム（スプレッドシートで「掲載OK」にした行の、公開してよい列だけが届く） ----------
+def fetch_approved(url):
+    with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=60) as r:
+        return list(csv.DictReader(io.StringIO(r.read().decode("utf-8-sig"))))
+
+
+def parse_row(row):
+    """見出しは前方一致で読む（フォーム側で補足を書き足しても動くように）。"""
+    col = lambda k: next(((v or "").strip() for h, v in row.items() if h and h.strip().startswith(k)), "")
+    links = []
+    for u in re.findall(r"https?://[^\s<>\"'）)、,]+", col("リンク")):
+        add_link(links, u, "official")
+    pref = re.search(r"北海道|東京都|京都府|大阪府|[一-龠]{2,3}県", col("出身"))
+    page = re.search(r"/artist/(\d+)", col("掲載ページ"))
+    return {"name": col("アーティスト名").split("\n")[0][:80], "kana": to_hira(col("よみがな").split("\n")[0])[:80],
+            "pref": pref.group(0) if pref else "", "submitted_links": links}, col("依頼"), int(page.group(1)) if page else None
+
+
+def remove(artists, a):
+    with (DATA / "blocklist.txt").open("a", encoding="utf-8") as f:
+        f.write("".join(f"{x}\n" for x in (f"site:{a['id']}", a.get("qid"), a.get("mbid")) if x))
+    (ARTISTS / f"{a['id']:06d}.json").unlink(missing_ok=True)
+    artists.remove(a)
+
+
+def form_submissions(artists, next_id):
+    url = CONFIG.get("approved_csv")
+    if not url:
+        return 0
+    path = DATA / "form_done.json"      # 反映済みの行（中身ではなくハッシュだけを残す）
+    done = json.loads(path.read_text("utf-8")) if path.exists() else []
+    n = 0
+    for row in fetch_approved(url):
+        mark = hashlib.sha256(json.dumps(row, ensure_ascii=False, sort_keys=True).encode()).hexdigest()[:16]
+        s, kind, page_id = parse_row(row)
+        if mark in done or not s["name"]:
+            continue
+        try:
+            if "削除" in kind:
+                a = same_artist(artists, s, page_id)
+                if not a:
+                    print("  ! 削除依頼の対象ページが見つかりません")
+                    continue
+                remove(artists, a)
+            elif s["submitted_links"] or page_id:
+                if page_id and not same_artist(artists, s, page_id):
+                    print("  ! 修正依頼の対象ページが見つかりません")
+                    continue
+                n += apply_submission(artists, s, next_id + n, page_id)
+            else:
+                continue
+        except Exception as e:
+            print(f"  ! 申請の反映: {type(e).__name__}: {e}")      # 次回もう一度ためす
+            continue
+        done.append(mark)
+        path.write_text(json.dumps(done), "utf-8")
+    print(f"フォームからの申請: 新規 {n}")
     return n
 
 
@@ -381,8 +461,12 @@ def main():
     deadline = time.monotonic() + CONFIG["max_minutes"] * 60
     artists = load_artists()
     blocked = {l.split("#")[0].strip() for l in (DATA / "blocklist.txt").read_text("utf-8").splitlines()} - {""}
-    nid = max([a["id"] for a in artists], default=0) + 1
-    nid += attempt(submissions, artists, nid, default=0)
+    gone = [int(b[5:]) for b in blocked if re.fullmatch(r"site:\d+", b)]      # 消したページの番号は使い回さない
+    nid = max([a["id"] for a in artists] + gone, default=0) + 1
+    attempt(submissions, artists, nid, default=0)
+    attempt(form_submissions, artists, max([a["id"] for a in artists] + [nid - 1]) + 1, default=0)
+    nid = max([a["id"] for a in artists] + [nid - 1]) + 1
+    blocked = {l.split("#")[0].strip() for l in (DATA / "blocklist.txt").read_text("utf-8").splitlines()} - {""}
     qids, mbids = {a.get("qid") for a in artists} - {None}, {a.get("mbid") for a in artists} - {None}
     skip_path = DATA / "skipped.json"     # リンクも作品も無かった候補。毎日調べ直さない
     skipped = set(json.loads(skip_path.read_text("utf-8"))) if skip_path.exists() else set()
