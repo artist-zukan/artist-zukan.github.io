@@ -1,0 +1,1449 @@
+{
+ "id": 30,
+ "name": "布袋寅泰",
+ "kana": "ほてい ともやす",
+ "roma": "Tomoyasu Hotei",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "群馬県",
+ "qid": "Q699757",
+ "mbid": "5565ae4b-bb20-48a4-a8b0-dfdeb53b555a",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "Guitarhythm Vlll",
+   "kind": "Album",
+   "date": "2025-04-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/guitarhythm-vlll/1804480978"
+    }
+   ]
+  },
+  {
+   "title": "GUITARHYTHM VIII",
+   "kind": "Album",
+   "date": "2025-04-16",
+   "links": []
+  },
+  {
+   "title": "Side By Side (feat. Char)",
+   "kind": "Single",
+   "date": "2025-03-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/side-by-side-feat-char-single/1798940517"
+    }
+   ]
+  },
+  {
+   "title": "Another World",
+   "kind": "Single",
+   "date": "2024-07-26",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4p4DEIrZgiKQHHgTkNmGaK"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1757542874"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602465630985_L/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/617574751"
+    }
+   ]
+  },
+  {
+   "title": "GUITARHYTHM VII",
+   "kind": "Album",
+   "date": "2023-09-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1IKxkq05NRvtc990dCPpxl"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/guitarhythm-vii/1701571368"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602458296389/"
+    }
+   ]
+  },
+  {
+   "title": "Still Dreamin’",
+   "kind": "Album",
+   "date": "2022-02-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/still-dreamin/1602184328"
+    }
+   ]
+  },
+  {
+   "title": "Pegasus",
+   "kind": "EP",
+   "date": "2021-06-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/pegasus-ep/1570586196"
+    }
+   ]
+  },
+  {
+   "title": "To Hell With Poverty (feat. Gang of Four)",
+   "kind": "Single",
+   "date": "2021-06-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/to-hell-with-poverty-feat-gang-of-four-single/1781682604"
+    }
+   ]
+  },
+  {
+   "title": "Soul to Soul",
+   "kind": "Album",
+   "date": "2020-11-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/soul-to-soul/1537050282"
+    }
+   ]
+  },
+  {
+   "title": "GUITARHYTHM VI",
+   "kind": "Album",
+   "date": "2019-05-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/guitarhythm-vi/1459835509"
+    }
+   ]
+  },
+  {
+   "title": "UNBROKEN",
+   "kind": "Single",
+   "date": "2019-01-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1447922560"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/ESXX01988B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "クラシカロイド ベートーヴェン ムジーク (挿入歌)",
+   "kind": "Album",
+   "date": "2018-10-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AF%E3%83%A9%E3%82%B7%E3%82%AB%E3%83%AD%E3%82%A4%E3%83%89-%E3%83%99%E3%83%BC%E3%83%88%E3%83%BC%E3%83%B4%E3%82%A7%E3%83%B3-%E3%83%A0%E3%82%B8%E3%83%BC%E3%82%AF-%E6%8C%BF%E5%85%A5%E6%AD%8C/1654139539"
+    }
+   ]
+  },
+  {
+   "title": "202X",
+   "kind": "Single",
+   "date": "2018-09-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/202x-single/1435249408"
+    }
+   ]
+  },
+  {
+   "title": "Kill To Love You (feat. Matt Tuck)",
+   "kind": "Single",
+   "date": "2018-01-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kill-to-love-you-feat-matt-tuck-single/1444317578"
+    }
+   ]
+  },
+  {
+   "title": "Paradox",
+   "kind": "Album",
+   "date": "2017-10-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/paradox/1440916758"
+    }
+   ]
+  },
+  {
+   "title": "Climax Emotions - Live At Budokan",
+   "kind": "Album",
+   "date": "2017-07-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/climax-emotions-live-at-budokan/1440882318"
+    }
+   ]
+  },
+  {
+   "title": "Climax Emotions 〜Live at 武道館〜",
+   "kind": "Album",
+   "date": "2017-06-28",
+   "links": []
+  },
+  {
+   "title": "Music Day",
+   "kind": "Single",
+   "date": "2017-06-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4po0RFTypgP3eKCA20EMdo"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1444329026"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/43226821"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/75183946"
+    }
+   ]
+  },
+  {
+   "title": "Hotei Nonstop Beat Emotions Mixed By DJ Fumiya",
+   "kind": "Album",
+   "date": "2016-08-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hotei-nonstop-beat-emotions-mixed-by-dj-fumiya/1442978866"
+    }
+   ]
+  },
+  {
+   "title": "HOTEI Nonstop Beat Emotions Mixed by DJ Fumiya(RIP SLYME)",
+   "kind": "Album",
+   "date": "2016-08-31",
+   "links": []
+  },
+  {
+   "title": "51 Emotions -the best for the future-",
+   "kind": "Album",
+   "date": "2016-06-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/51-emotions-the-best-for-the-future/1440630346"
+    }
+   ]
+  },
+  {
+   "title": "Move It",
+   "kind": "Single",
+   "date": "2016-04-08",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5srITbc59cSdrL1wAjsQ8o"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1445162080"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/12810950"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/58940863"
+    }
+   ]
+  },
+  {
+   "title": "8 Beats' Silhouette",
+   "kind": "Single",
+   "date": "2016-04-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/8-beats-silhouette-single/1445165677"
+    }
+   ]
+  },
+  {
+   "title": "8 BEATのシルエット",
+   "kind": "Single",
+   "date": "2016-04-06",
+   "links": []
+  },
+  {
+   "title": "STRANGERS",
+   "kind": "Album",
+   "date": "2015-10-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/strangers/1443731902"
+    }
+   ]
+  },
+  {
+   "title": "New Beginnings",
+   "kind": "Album",
+   "date": "2014-10-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/new-beginnings/1485215821"
+    }
+   ]
+  },
+  {
+   "title": "Trick Attack - Theme of Lupin the Third",
+   "kind": "Single",
+   "date": "2014-08-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/trick-attack-theme-of-lupin-the-third-single/1445016645"
+    }
+   ]
+  },
+  {
+   "title": "Sports Rock Anthem",
+   "kind": "EP",
+   "date": "2014-05-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sports-rock-anthem-ep/1445043379"
+    }
+   ]
+  },
+  {
+   "title": "嵐が丘",
+   "kind": "Single",
+   "date": "2013-03-06",
+   "links": []
+  },
+  {
+   "title": "Arashigaoka",
+   "kind": "Album",
+   "date": "2013-03-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/arashigaoka/1443235106"
+    }
+   ]
+  },
+  {
+   "title": "COME RAIN COME SHINE",
+   "kind": "Album",
+   "date": "2013-02-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/come-rain-come-shine/1443588308"
+    }
+   ]
+  },
+  {
+   "title": "Back In Love Again",
+   "kind": "Single",
+   "date": "2012-12-19",
+   "links": []
+  },
+  {
+   "title": "The Best 3",
+   "kind": "Single",
+   "date": "2012-12-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-best-3-single/1445279671"
+    }
+   ]
+  },
+  {
+   "title": "Don't Give Up!",
+   "kind": "Single",
+   "date": "2012-12-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dont-give-up-ep/1443640319"
+    }
+   ]
+  },
+  {
+   "title": "Strangers 6 Theme",
+   "kind": "Single",
+   "date": "2012-02-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/strangers-6-theme-single/1445290193"
+    }
+   ]
+  },
+  {
+   "title": "30th Anniversary Special Package HOTEI MEMORIAL SUPER BOX",
+   "kind": "Album",
+   "date": "2012-02-01",
+   "links": []
+  },
+  {
+   "title": "Battle Without Honor Or Humanity (Cornelius Remix)",
+   "kind": "Single",
+   "date": "2011-08-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/battle-without-honor-or-humanity-cornelius-remix-single/1445288781"
+    }
+   ]
+  },
+  {
+   "title": "Bad Feeling (FPM Everlust Remix)",
+   "kind": "Single",
+   "date": "2011-08-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bad-feeling-fpm-everlust-remix-single/1445306756"
+    }
+   ]
+  },
+  {
+   "title": "BATTLE WITHOUT HONOR OR HUMANITY",
+   "kind": "Single",
+   "date": "2011-08-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0LbY2KlV8S9UXaAF9l5Ffa"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1445292267"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/52326782"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/199291188"
+    }
+   ]
+  },
+  {
+   "title": "ALL TIME SUPER GUEST",
+   "kind": "Album",
+   "date": "2011-08-17",
+   "links": []
+  },
+  {
+   "title": "Fly Into Your Dream",
+   "kind": "Single",
+   "date": "2011-08-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fly-into-your-dream-single/1445288079"
+    }
+   ]
+  },
+  {
+   "title": "Greatest Guitar Medley II",
+   "kind": "Single",
+   "date": "2011-05-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/greatest-guitar-medley-ii-single/1445313306"
+    }
+   ]
+  },
+  {
+   "title": "PROMISE",
+   "kind": "Single",
+   "date": "2011-05-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/promise-single/1445280619"
+    }
+   ]
+  },
+  {
+   "title": "Greatest Guitar Medley",
+   "kind": "Single",
+   "date": "2011-02-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/greatest-guitar-medley-single/1445286601"
+    }
+   ]
+  },
+  {
+   "title": "STILL ALIVE",
+   "kind": "Single",
+   "date": "2010-08-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/still-alive-single/1445307896"
+    }
+   ]
+  },
+  {
+   "title": "Modern Times Rock'n'Roll (Party Mix)",
+   "kind": "Single",
+   "date": "2009-12-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/modern-times-rocknroll-party-mix-single/1445291017"
+    }
+   ]
+  },
+  {
+   "title": "Modern Times Rock ’n’ Roll",
+   "kind": "Album",
+   "date": "2009-12-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/modern-times-rocknroll/1443723507"
+    }
+   ]
+  },
+  {
+   "title": "Guitarhythm 5",
+   "kind": "Album",
+   "date": "2009-02-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/guitarhythm-5/1443717101"
+    }
+   ]
+  },
+  {
+   "title": "GUITARHYTHM V",
+   "kind": "Album",
+   "date": "2009-02-18",
+   "links": []
+  },
+  {
+   "title": "GUITARHYTHM BOX",
+   "kind": "Album",
+   "date": "2008-12-24",
+   "links": []
+  },
+  {
+   "title": "Uragiri Gomen (Spin Off Hotei Version)",
+   "kind": "Single",
+   "date": "2008-05-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/uragiri-gomen-spin-off-hotei-version-single/1445280300"
+    }
+   ]
+  },
+  {
+   "title": "AMBIVALENT",
+   "kind": "Album",
+   "date": "2007-10-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ambivalent/1443588189"
+    }
+   ]
+  },
+  {
+   "title": "MTV UNPLUGGED",
+   "kind": "Album",
+   "date": "2007-06-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mtv-unplugged/1443734764"
+    }
+   ]
+  },
+  {
+   "title": "SOUL SESSIONS",
+   "kind": "Album",
+   "date": "2006-12-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/soul-sessions/1442211818"
+    }
+   ]
+  },
+  {
+   "title": "Stereocaster",
+   "kind": "Single",
+   "date": "2006-11-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/stereocaster-single/1445290854"
+    }
+   ]
+  },
+  {
+   "title": "Back Streets of Tokyo",
+   "kind": "Single",
+   "date": "2006-08-24",
+   "links": []
+  },
+  {
+   "title": "ALL TIME SUPER BEST",
+   "kind": "Album",
+   "date": "2005-12-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/all-time-super-best/1443716675"
+    }
+   ]
+  },
+  {
+   "title": "Monster Drive Party!!! (Live)",
+   "kind": "Album",
+   "date": "2005-09-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/monster-drive-party-live/1443610831"
+    }
+   ]
+  },
+  {
+   "title": "MONSTER DRIVE PARTY!!!",
+   "kind": "Album",
+   "date": "2005-09-13",
+   "links": []
+  },
+  {
+   "title": "MONSTER DRIVE",
+   "kind": "Album",
+   "date": "2005-06-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/monster-drive/1443587060"
+    }
+   ]
+  },
+  {
+   "title": "Liberty Wings",
+   "kind": "EP",
+   "date": "2005-04-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/liberty-wings-ep/1445280856"
+    }
+   ]
+  },
+  {
+   "title": "LIBERTY WINGS / PUSSY CAT",
+   "kind": "Single",
+   "date": "2005-04-27",
+   "links": []
+  },
+  {
+   "title": "IDENTITY",
+   "kind": "Single",
+   "date": "2005-02-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/identity-ep/1445283585"
+    }
+   ]
+  },
+  {
+   "title": "Battle Without Honor or Humanity",
+   "kind": "Single",
+   "date": "2004-06-30",
+   "links": []
+  },
+  {
+   "title": "Another Battle - Battle Without Honor Or Humanity",
+   "kind": "Single",
+   "date": "2004-06-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/another-battle-battle-without-honor-or-humanity-single/1445288179"
+    }
+   ]
+  },
+  {
+   "title": "Electric Samurai (The Noble Savage)",
+   "kind": "Album",
+   "date": "2004-03-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/electric-samurai-the-noble-savage/715600421"
+    }
+   ]
+  },
+  {
+   "title": "ELECTRIC SAMURAI",
+   "kind": "Album",
+   "date": "2004-03-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/electric-samurai/1443754962"
+    }
+   ]
+  },
+  {
+   "title": "DOBERMAN",
+   "kind": "Album",
+   "date": "2003-09-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/doberman/1443565293"
+    }
+   ]
+  },
+  {
+   "title": "Nocturne No.9",
+   "kind": "Single",
+   "date": "2003-08-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nocturne-no-9-ep/1445315598"
+    }
+   ]
+  },
+  {
+   "title": "布袋寅泰 ライブ in 武道館",
+   "kind": "Album",
+   "date": "2002-12-26",
+   "links": []
+  },
+  {
+   "title": "Hotei Live In Budoukan",
+   "kind": "Album",
+   "date": "2002-12-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hotei-live-in-budoukan/1443761918"
+    }
+   ]
+  },
+  {
+   "title": "DESTINY ROSE",
+   "kind": "Single",
+   "date": "2002-10-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/destiny-rose-single/1445284828"
+    }
+   ]
+  },
+  {
+   "title": "BATTLE FUNKASTIC",
+   "kind": "Single",
+   "date": "2002-08-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/battle-funkastic-single/1445291400"
+    }
+   ]
+  },
+  {
+   "title": "KT ORIGINAL MOTION PICTURE SOUNDTRACK",
+   "kind": "Album",
+   "date": "2002-05-22",
+   "links": []
+  },
+  {
+   "title": "鬼武者2 オリジナル・サウンドトラック",
+   "kind": "Album",
+   "date": "2002-03-20",
+   "links": []
+  },
+  {
+   "title": "SCORPIO RISING",
+   "kind": "Album",
+   "date": "2002-03-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/scorpio-rising/1443565238"
+    }
+   ]
+  },
+  {
+   "title": "RUSSIAN ROULETTE",
+   "kind": "Single",
+   "date": "2002-02-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/russian-roulette-ep/1445279775"
+    }
+   ]
+  },
+  {
+   "title": "Rock the Future Tour 2000-2001 (Live)",
+   "kind": "Album",
+   "date": "2001-03-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rock-the-future-tour-2000-2001-live/1443280292"
+    }
+   ]
+  },
+  {
+   "title": "ROCK THE FUTURE TOUR 2000-2001",
+   "kind": "Album",
+   "date": "2001-03-06",
+   "links": []
+  },
+  {
+   "title": "BORN TO BE FREE",
+   "kind": "Single",
+   "date": "2001-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/born-to-be-free-ep/1443638569"
+    }
+   ]
+  },
+  {
+   "title": "「新・仁義なき戦い。」そしてその映画音楽/布袋寅泰",
+   "kind": "Album",
+   "date": "2000-11-29",
+   "links": []
+  },
+  {
+   "title": "fetish",
+   "kind": "Album",
+   "date": "2000-11-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fetish/1443561432"
+    }
+   ]
+  },
+  {
+   "title": "Shin Jinginaki Tatakai Soshite Sono Eiga Ongaku (Original Motion Picture Soundtrack)",
+   "kind": "Album",
+   "date": "2000-11-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shin-jinginaki-tatakai-soshite-sono-eiga-ongaku-original/1443740040"
+    }
+   ]
+  },
+  {
+   "title": "LOVE JUNKIE",
+   "kind": "Single",
+   "date": "2000-10-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-junkie-ep/1445289464"
+    }
+   ]
+  },
+  {
+   "title": "VAMPIRE",
+   "kind": "Single",
+   "date": "2000-08-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/vampire-ep/1444270237"
+    }
+   ]
+  },
+  {
+   "title": "TONIGHT I’M YOURS / B‐SIDE RENDEZ‐VOUS",
+   "kind": "Album",
+   "date": "2000-01-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tonight-im-yours-b-side-rendez-vous/1443492494"
+    }
+   ]
+  },
+  {
+   "title": "B-SIDE RENDEZ-VOUS",
+   "kind": "Album",
+   "date": "2000-01-26",
+   "links": []
+  },
+  {
+   "title": "GREATEST HITS 1990-1999",
+   "kind": "Album",
+   "date": "1999-06-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/greatest-hits-1990-1999/1440547411"
+    }
+   ]
+  },
+  {
+   "title": "NOBODY IS PERFECT",
+   "kind": "Single",
+   "date": "1999-05-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nobody-is-perfect-ep/1445280918"
+    }
+   ]
+  },
+  {
+   "title": "バンビーナ",
+   "kind": "Single",
+   "date": "1999-04-16",
+   "links": []
+  },
+  {
+   "title": "Bambina",
+   "kind": "Single",
+   "date": "1999-04-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bambina-single/1445292374"
+    }
+   ]
+  },
+  {
+   "title": "The Motion Graphic Soundtracks For Samurai Fiction",
+   "kind": "Album",
+   "date": "1998-07-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-motion-graphic-soundtracks-for-samurai-fiction/1443588224"
+    }
+   ]
+  },
+  {
+   "title": "Samurai Fiction",
+   "kind": "Album",
+   "date": "1998-07-29",
+   "links": []
+  },
+  {
+   "title": "BATTLE ROYAL MIXES II",
+   "kind": "Album",
+   "date": "1998-06-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/battle-royal-mixes-ii/1443565302"
+    }
+   ]
+  },
+  {
+   "title": "SUPERSONIC GENERATION",
+   "kind": "Album",
+   "date": "1998-04-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/supersonic-generation/1443554897"
+    }
+   ]
+  },
+  {
+   "title": "THANK YOU & GOOD BYE",
+   "kind": "Single",
+   "date": "1998-01-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/thank-you-good-bye-single/1445286554"
+    }
+   ]
+  },
+  {
+   "title": "Kamen-Hotel: Guitar Concerto",
+   "kind": "Album",
+   "date": "1998-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kamen-hotel-guitar-concerto/1452258075"
+    }
+   ]
+  },
+  {
+   "title": "Guitar Concerto",
+   "kind": "Album",
+   "date": "1998",
+   "links": []
+  },
+  {
+   "title": "CHANGE YOURSELF!",
+   "kind": "Single",
+   "date": "1997-08-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/change-yourself-single/1445291561"
+    }
+   ]
+  },
+  {
+   "title": "Space Cowboy Show Encore (Live)",
+   "kind": "Album",
+   "date": "1997-04-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/space-cowboy-show-encore-live/1442852314"
+    }
+   ]
+  },
+  {
+   "title": "SPACE COWBOY SHOW ENCORE",
+   "kind": "Album",
+   "date": "1997-04-25",
+   "links": []
+  },
+  {
+   "title": "Space Cowboy Show (Live)",
+   "kind": "Album",
+   "date": "1997-03-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/space-cowboy-show-live/1443636660"
+    }
+   ]
+  },
+  {
+   "title": "SPACE COWBOY SHOW",
+   "kind": "Album",
+   "date": "1997-03-19",
+   "links": []
+  },
+  {
+   "title": "Battle Royal Mixes",
+   "kind": "Album",
+   "date": "1996-12-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/battle-royal-mixes/1443550364"
+    }
+   ]
+  },
+  {
+   "title": "CIRCUS",
+   "kind": "Single",
+   "date": "1996-10-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/circus-single/1445281434"
+    }
+   ]
+  },
+  {
+   "title": "Inochi Wa Moyashi Tsukusu Tame No Mono",
+   "kind": "Single",
+   "date": "1996-05-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/inochi-wa-moyashi-tsukusu-tame-no-mono-single/1445287751"
+    }
+   ]
+  },
+  {
+   "title": "King & Queen",
+   "kind": "Album",
+   "date": "1996-02-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/king-queen/1443569142"
+    }
+   ]
+  },
+  {
+   "title": "ラストシーン",
+   "kind": "Single",
+   "date": "1996-01-24",
+   "links": []
+  },
+  {
+   "title": "Last Scene",
+   "kind": "Single",
+   "date": "1996-01-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/last-scene-single/1445281340"
+    }
+   ]
+  },
+  {
+   "title": "命は燃やしつくすためのもの",
+   "kind": "Single",
+   "date": "1996-01-22",
+   "links": []
+  },
+  {
+   "title": "スリル",
+   "kind": "Single",
+   "date": "1995-10-18",
+   "links": []
+  },
+  {
+   "title": "Thrill",
+   "kind": "Single",
+   "date": "1995-10-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/thrill-single/1445288410"
+    }
+   ]
+  },
+  {
+   "title": "GUITARHYTHM FOREVER Vol.2",
+   "kind": "Album",
+   "date": "1995-02-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/guitarhythm-forever-vol-2/1443656829"
+    }
+   ]
+  },
+  {
+   "title": "GUITARHYTHM FOREVER Vol.1",
+   "kind": "Album",
+   "date": "1995-02-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/guitarhythm-forever-vol-1/1443742457"
+    }
+   ]
+  },
+  {
+   "title": "POISON",
+   "kind": "Single",
+   "date": "1995-01-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3XnFvVxGekBdO9p8tzMPbs"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1445289571"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00600406833921/"
+    }
+   ]
+  },
+  {
+   "title": "薔薇と雨",
+   "kind": "Single",
+   "date": "1994-12-14",
+   "links": []
+  },
+  {
+   "title": "A Rose In the Rain",
+   "kind": "Single",
+   "date": "1994-12-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/a-rose-in-the-rain-single/1445312530"
+    }
+   ]
+  },
+  {
+   "title": "GUITARHYTHM IV",
+   "kind": "Album",
+   "date": "1994-06-01",
+   "links": []
+  },
+  {
+   "title": "サレンダー",
+   "kind": "Single",
+   "date": "1994-03-30",
+   "links": []
+  },
+  {
+   "title": "Surrender",
+   "kind": "Single",
+   "date": "1994-03-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/surrender-single/1445280959"
+    }
+   ]
+  },
+  {
+   "title": "Guitarhythm 4",
+   "kind": "Album",
+   "date": "1994-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/guitarhythm-4/1443626090"
+    }
+   ]
+  },
+  {
+   "title": "さらば青春の光",
+   "kind": "Single",
+   "date": "1993-07-28",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5rPKpFoEhtTOEO1X30TJPK"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1445310898"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00600406833983/"
+    }
+   ]
+  },
+  {
+   "title": "Saraba Seishun No Hikari",
+   "kind": "Single",
+   "date": "1993-07-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/saraba-seishun-no-hikari-single/1445310898"
+    }
+   ]
+  },
+  {
+   "title": "Guitarhythm Wild (Live)",
+   "kind": "Album",
+   "date": "1993-04-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/guitarhythm-wild-live/1443746263"
+    }
+   ]
+  },
+  {
+   "title": "GUITARHYTHM WILD",
+   "kind": "Album",
+   "date": "1993-04-28",
+   "links": []
+  },
+  {
+   "title": "GUITARHYTHM III",
+   "kind": "Album",
+   "date": "1992-09-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/guitarhythm-iii/1443555190"
+    }
+   ]
+  },
+  {
+   "title": "LONELY★WILD",
+   "kind": "Single",
+   "date": "1992-07-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lonely-wild-single/1445311749"
+    }
+   ]
+  },
+  {
+   "title": "Guitarhythm Active Tour '91-'92 (Live)",
+   "kind": "Album",
+   "date": "1992-04-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/guitarhythm-active-tour-91-92-live/1443194869"
+    }
+   ]
+  },
+  {
+   "title": "GUITARHYTHM active tour ’91–’92",
+   "kind": "Album",
+   "date": "1992-04-08",
+   "links": []
+  },
+  {
+   "title": "YOU",
+   "kind": "Single",
+   "date": "1991-12-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/you-single/1445288066"
+    }
+   ]
+  },
+  {
+   "title": "GUITARHYTHM II",
+   "kind": "Album",
+   "date": "1991-09-27",
+   "links": []
+  },
+  {
+   "title": "Guitarhythm 2",
+   "kind": "Album",
+   "date": "1991-08-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/guitarhythm-2/1460116615"
+    }
+   ]
+  },
+  {
+   "title": "BEAT EMOTION",
+   "kind": "Single",
+   "date": "1991-06-29",
+   "links": []
+  },
+  {
+   "title": "Deja-vu",
+   "kind": "Single",
+   "date": "1990-12-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/deja-vu-single/1445319581"
+    }
+   ]
+  },
+  {
+   "title": "GUITARHYTHM",
+   "kind": "Album",
+   "date": "1988-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/guitarhythm/1443490059"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174c54f12361d578a7ab53a263d",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://jp.hotei.com/"
+  },
+  {
+   "type": "official",
+   "url": "https://www.hotei.com/en/"
+  },
+  {
+   "type": "blog",
+   "url": "http://www.hotei.com/blog/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/HOTEI_STAFF"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/HoteiOfficial"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/hotei_official/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/HOTEI.world"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCW7yCyi-5CguSJUvoqPm4qQ"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/4cShXyYZpvnVZYeE3Oukns"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/74567332"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B8%83%E8%A2%8B%E5%AF%85%E6%B3%B0"
+  }
+ ],
+ "updated": "2026-12-16"
+}

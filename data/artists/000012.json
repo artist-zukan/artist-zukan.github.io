@@ -1,0 +1,915 @@
+{
+ "id": 12,
+ "name": "YUKI",
+ "kana": "くらもち ゆき",
+ "roma": "YUKI",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q1342988",
+ "mbid": "c45f4716-448b-42ef-8e56-1d711672077b",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "Share",
+   "kind": "EP",
+   "date": "2025-12-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2UwvE18GEMsWdXyvs0HYfE"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1856973199"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/866267102"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/477999915"
+    }
+   ]
+  },
+  {
+   "title": "i know it's all my fault",
+   "kind": "Single",
+   "date": "2025-11-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-know-its-all-my-fault-single/1859150234"
+    }
+   ]
+  },
+  {
+   "title": "2 high",
+   "kind": "Single",
+   "date": "2025-10-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/2-high-single/1859136330"
+    }
+   ]
+  },
+  {
+   "title": "letting go",
+   "kind": "Single",
+   "date": "2025-10-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/letting-go-single/1859146517"
+    }
+   ]
+  },
+  {
+   "title": "everyone i luv",
+   "kind": "Single",
+   "date": "2025-09-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/everyone-i-luv-single/1859145391"
+    }
+   ]
+  },
+  {
+   "title": "anymore (feat. deathwish38)",
+   "kind": "Single",
+   "date": "2025-08-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/anymore-feat-deathwish38-single/1859150007"
+    }
+   ]
+  },
+  {
+   "title": "my life demo",
+   "kind": "Single",
+   "date": "2025-07-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/my-life-demo-single/1859150074"
+    }
+   ]
+  },
+  {
+   "title": "game over, u won!",
+   "kind": "Single",
+   "date": "2025-07-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/game-over-u-won-single/1859136116"
+    }
+   ]
+  },
+  {
+   "title": "fantasize",
+   "kind": "Single",
+   "date": "2025-06-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fantasize-single/1859145167"
+    }
+   ]
+  },
+  {
+   "title": "broken heart, bandaged body",
+   "kind": "Single",
+   "date": "2025-05-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/broken-heart-bandaged-body-single/1859149862"
+    }
+   ]
+  },
+  {
+   "title": "snow angel",
+   "kind": "Single",
+   "date": "2025-05-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/snow-angel-single/1859136638"
+    }
+   ]
+  },
+  {
+   "title": "right my wrongs (feat. moxii)",
+   "kind": "Single",
+   "date": "2025-04-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/right-my-wrongs-feat-moxii-single/1859136389"
+    }
+   ]
+  },
+  {
+   "title": "the party never ends",
+   "kind": "Single",
+   "date": "2025-03-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-party-never-ends-single/1860903612"
+    }
+   ]
+  },
+  {
+   "title": "u decide (feat. bloodsekai)",
+   "kind": "Single",
+   "date": "2025-03-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/u-decide-feat-bloodsekai-single/1859149593"
+    }
+   ]
+  },
+  {
+   "title": "wonder",
+   "kind": "Single",
+   "date": "2025-03-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/wonder-single/1860885328"
+    }
+   ]
+  },
+  {
+   "title": "hope ur doing well",
+   "kind": "Single",
+   "date": "2025-03-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hope-ur-doing-well-single/1859161405"
+    }
+   ]
+  },
+  {
+   "title": "erase u (feat. bloodsekai)",
+   "kind": "Single",
+   "date": "2025-02-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/erase-u-feat-bloodsekai-single/1859155636"
+    }
+   ]
+  },
+  {
+   "title": "i watched that elevator close (feat. bloodsekai)",
+   "kind": "Single",
+   "date": "2025-02-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-watched-that-elevator-close-feat-bloodsekai-single/1859155323"
+    }
+   ]
+  },
+  {
+   "title": "ur outta my league",
+   "kind": "Single",
+   "date": "2025-02-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ur-outta-my-league-single/1859161460"
+    }
+   ]
+  },
+  {
+   "title": "under the club lights (feat. kana)",
+   "kind": "Single",
+   "date": "2025-02-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/under-the-club-lights-feat-kana-single/1859155234"
+    }
+   ]
+  },
+  {
+   "title": "mess",
+   "kind": "Single",
+   "date": "2025-02-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mess-single/1859157269"
+    }
+   ]
+  },
+  {
+   "title": "rain (feat. bloodsekai)",
+   "kind": "Single",
+   "date": "2024-12-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rain-feat-bloodsekai-single/1859161500"
+    }
+   ]
+  },
+  {
+   "title": "whispers in the snow",
+   "kind": "Album",
+   "date": "2024-12-30",
+   "links": []
+  },
+  {
+   "title": "nothing without you",
+   "kind": "Single",
+   "date": "2024-12-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nothing-without-you-single/1859169978"
+    }
+   ]
+  },
+  {
+   "title": "trick",
+   "kind": "Single",
+   "date": "2024-11-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/trick-single/1859161427"
+    }
+   ]
+  },
+  {
+   "title": "poison",
+   "kind": "Single",
+   "date": "2024-11-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/poison-single/1859146322"
+    }
+   ]
+  },
+  {
+   "title": "i need change",
+   "kind": "Single",
+   "date": "2024-10-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-need-change-single/1859146048"
+    }
+   ]
+  },
+  {
+   "title": "passing time in the school bathroom (feat. bloodsekai)",
+   "kind": "Single",
+   "date": "2024-09-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/passing-time-in-the-school-bathroom-feat-bloodsekai-single/1859144564"
+    }
+   ]
+  },
+  {
+   "title": "can you see my lies (feat. bloodsekai)",
+   "kind": "Single",
+   "date": "2024-09-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/can-you-see-my-lies-feat-bloodsekai-single/1859135724"
+    }
+   ]
+  },
+  {
+   "title": "sore arms",
+   "kind": "Single",
+   "date": "2024-07-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sore-arms-single/1860924118"
+    }
+   ]
+  },
+  {
+   "title": "SLITS",
+   "kind": "Album",
+   "date": "2024-06-12",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2IPl9sPYjnqOXUsU9QmBvF"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1747949656"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0D4ZM5XQQ"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/ESCL05967B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/591194242"
+    }
+   ]
+  },
+  {
+   "title": "パレードが続くなら",
+   "kind": "Album",
+   "date": "2023-02-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7bUwvfdHUBdgXcMhczN4nJ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1664391091"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/ESCL05752B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "Bump & Grind",
+   "kind": "EP",
+   "date": "2022-11-02",
+   "links": []
+  },
+  {
+   "title": "YUKI 20th Anniversary Coupling + Remix Collection 2002–2022『Ode to JOY』",
+   "kind": "Album",
+   "date": "2022-10-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4RBaMRO1Qa3YUojTXL4P8N"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1648714791"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/ESXX02686B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "YUKI 20th Anniversary The Singles Collection 2002-2022『Tears of JOY』",
+   "kind": "Album",
+   "date": "2022-09-21",
+   "links": [
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2003072246/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/ESXX02666B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "Free & Fancy",
+   "kind": "EP",
+   "date": "2022-05-11",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5svpVe3zB8NCO8fpb1dEON"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1620103331"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/ESCL05655B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/312224107"
+    }
+   ]
+  },
+  {
+   "title": "鳴り響く限り",
+   "kind": "Single",
+   "date": "2022-04-13",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6NDdztWIUAsK2pbmDvWjND"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1617586794"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B09X5YN71G"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/ESXX02611B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "Terminal",
+   "kind": "Album",
+   "date": "2021-04-28",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1NCDebxxHejkBOfPURW8dg"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/ESCL05530B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "forme",
+   "kind": "Album",
+   "date": "2019-02-06",
+   "links": []
+  },
+  {
+   "title": "トロイメライ",
+   "kind": "Single",
+   "date": "2018-09-19",
+   "links": []
+  },
+  {
+   "title": "すてきな15才",
+   "kind": "Album",
+   "date": "2018-01-31",
+   "links": []
+  },
+  {
+   "title": "フラッグを立てろ",
+   "kind": "Single",
+   "date": "2017-11-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1295630161"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366334616/"
+    }
+   ]
+  },
+  {
+   "title": "まばたき",
+   "kind": "Album",
+   "date": "2017-03-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1208918566"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366303100/"
+    }
+   ]
+  },
+  {
+   "title": "さよならバイスタンダー",
+   "kind": "Single",
+   "date": "2017-02-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1195488161"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366296150/"
+    }
+   ]
+  },
+  {
+   "title": "漂流教室",
+   "kind": "Single",
+   "date": "2016-12-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1181767395"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366291384/"
+    }
+   ]
+  },
+  {
+   "title": "ポストに声を投げ入れて",
+   "kind": "Single",
+   "date": "2016-07-13",
+   "links": []
+  },
+  {
+   "title": "tonight",
+   "kind": "Single",
+   "date": "2015-11-04",
+   "links": []
+  },
+  {
+   "title": "好きってなんだろう…涙 / となりのメトロ",
+   "kind": "Single",
+   "date": "2015-07-29",
+   "links": []
+  },
+  {
+   "title": "FLY",
+   "kind": "Album",
+   "date": "2014-09-17",
+   "links": []
+  },
+  {
+   "title": "誰でもロンリー",
+   "kind": "Single",
+   "date": "2014-08-20",
+   "links": []
+  },
+  {
+   "title": "STARMANN",
+   "kind": "Single",
+   "date": "2013-08-21",
+   "links": []
+  },
+  {
+   "title": "BETWEEN THE TEN",
+   "kind": "Album",
+   "date": "2012-11-07",
+   "links": []
+  },
+  {
+   "title": "わたしの願い事",
+   "kind": "Single",
+   "date": "2012-08-29",
+   "links": []
+  },
+  {
+   "title": "プレイボール/坂道のメロディ",
+   "kind": "Single",
+   "date": "2012-05-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1536267137"
+    }
+   ]
+  },
+  {
+   "title": "POWERS OF TEN",
+   "kind": "Album",
+   "date": "2012-02-01",
+   "links": []
+  },
+  {
+   "title": "megaphonic",
+   "kind": "Album",
+   "date": "2011-08-24",
+   "links": []
+  },
+  {
+   "title": "Hello !",
+   "kind": "Single",
+   "date": "2011-07-27",
+   "links": []
+  },
+  {
+   "title": "ひみつ",
+   "kind": "Single",
+   "date": "2011-03-23",
+   "links": []
+  },
+  {
+   "title": "YUKI \"The Present\" 2010.6.14,15 Bunkamura Orchard Hall",
+   "kind": "Album",
+   "date": "2010-12-01",
+   "links": []
+  },
+  {
+   "title": "2人のストーリー",
+   "kind": "Single",
+   "date": "2010-09-15",
+   "links": []
+  },
+  {
+   "title": "うれしくって抱きあうよ",
+   "kind": "Album",
+   "date": "2010-03-10",
+   "links": []
+  },
+  {
+   "title": "うれしくって抱きあうよ",
+   "kind": "Single",
+   "date": "2010-02-17",
+   "links": []
+  },
+  {
+   "title": "COSMIC BOX",
+   "kind": "Single",
+   "date": "2009-11-18",
+   "links": []
+  },
+  {
+   "title": "ランデヴー",
+   "kind": "Single",
+   "date": "2009-03-04",
+   "links": []
+  },
+  {
+   "title": "メッセージ",
+   "kind": "Single",
+   "date": "2008-12-03",
+   "links": []
+  },
+  {
+   "title": "汽車に乗って",
+   "kind": "Single",
+   "date": "2008-04-16",
+   "links": []
+  },
+  {
+   "title": "ワンダーライン",
+   "kind": "Single",
+   "date": "2007-12-12",
+   "links": []
+  },
+  {
+   "title": "five-star",
+   "kind": "Album",
+   "date": "2007-10-03",
+   "links": []
+  },
+  {
+   "title": "星屑サンセット",
+   "kind": "Single",
+   "date": "2007-08-08",
+   "links": []
+  },
+  {
+   "title": "WAVE",
+   "kind": "Album",
+   "date": "2006-09-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/54lF2fXA9Zs9tYhHYvppj9"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1536230783"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/151876572"
+    }
+   ]
+  },
+  {
+   "title": "ふがいないや",
+   "kind": "Single",
+   "date": "2006-08-09",
+   "links": []
+  },
+  {
+   "title": "Melanchorinista",
+   "kind": "Single",
+   "date": "2006-01-25",
+   "links": []
+  },
+  {
+   "title": "歓びの種",
+   "kind": "Single",
+   "date": "2005-09-07",
+   "links": []
+  },
+  {
+   "title": "ドラマチック",
+   "kind": "Single",
+   "date": "2005-06-29",
+   "links": []
+  },
+  {
+   "title": "長い夢",
+   "kind": "Single",
+   "date": "2005-04-27",
+   "links": []
+  },
+  {
+   "title": "joy",
+   "kind": "Album",
+   "date": "2005-02-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/45U53bwHOkhwBOuZuMdV0O"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1536226217"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/151859512"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/144776606"
+    }
+   ]
+  },
+  {
+   "title": "JOY",
+   "kind": "Single",
+   "date": "2005-01-19",
+   "links": []
+  },
+  {
+   "title": "ハローグッバイ",
+   "kind": "Single",
+   "date": "2004-11-10",
+   "links": []
+  },
+  {
+   "title": "Home Sweet Home",
+   "kind": "Single",
+   "date": "2004-08-18",
+   "links": []
+  },
+  {
+   "title": "commune",
+   "kind": "Album",
+   "date": "2003-03-26",
+   "links": []
+  },
+  {
+   "title": "ハミングバード",
+   "kind": "Single",
+   "date": "2003-03-19",
+   "links": []
+  },
+  {
+   "title": "センチメンタルジャーニー",
+   "kind": "Single",
+   "date": "2003-02-19",
+   "links": []
+  },
+  {
+   "title": "スタンドアップ！シスター",
+   "kind": "Single",
+   "date": "2002-11-20",
+   "links": []
+  },
+  {
+   "title": "66db",
+   "kind": "Single",
+   "date": "2002-06-05",
+   "links": []
+  },
+  {
+   "title": "PRISMIC",
+   "kind": "Album",
+   "date": "2002-03-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5eNENmUO8xHgAPpn7Sq1eY"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1538887574"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/151874802"
+    }
+   ]
+  },
+  {
+   "title": "プリズム",
+   "kind": "Single",
+   "date": "2002-03-06",
+   "links": []
+  },
+  {
+   "title": "the end of shite",
+   "kind": "Single",
+   "date": "2002-02-06",
+   "links": []
+  },
+  {
+   "title": "EVE burst error ORIGINAL SOUNDTRACK",
+   "kind": "Album",
+   "date": "1998-11-27",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174c655f8d3d60b0e4562c9811d",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://www.sonymusic.co.jp/artist/YUKI/"
+  },
+  {
+   "type": "official",
+   "url": "https://www.yukiweb.net/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCwYZk061Aw91ZtIid0fmkQg"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/380DW51qbu5pSP8crFRIII"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1787784023"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/4066"
+  },
+  {
+   "type": "tidal",
+   "url": "https://tidal.com/artist/3787752"
+  }
+ ],
+ "updated": "2026-12-16"
+}

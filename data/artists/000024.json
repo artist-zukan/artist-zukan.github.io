@@ -1,0 +1,1246 @@
+{
+ "id": 24,
+ "name": "浜田麻里",
+ "kana": null,
+ "roma": "Hamada Mari",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q2750638",
+ "mbid": "f5968221-8e04-4c6d-94d3-9c8f5c7b6d6f",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "INCLINATION IV",
+   "kind": "Album",
+   "date": "2026-09-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/inclination-iv/6793001219"
+    }
+   ]
+  },
+  {
+   "title": "Soar",
+   "kind": "Album",
+   "date": "2023-04-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2nvKt8CVTBwyXI2gbhlZVB"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/soar/1678038586"
+    }
+   ]
+  },
+  {
+   "title": "Tomorrow Never Dies",
+   "kind": "Single",
+   "date": "2023-03-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tomorrow-never-dies-single/1671484532"
+    }
+   ]
+  },
+  {
+   "title": "Light For The Ages -35th Anniversary Best〜Fan’s Selection-",
+   "kind": "Album",
+   "date": "2019-01-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0EYcSGXgjqpKLncN7gUGnF"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B07P8MGGYG"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb00000000017dab62"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/229e9be0c68605d85405"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2001399649/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-65141/"
+    }
+   ]
+  },
+  {
+   "title": "Gracia",
+   "kind": "Album",
+   "date": "2018-08-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3jxxmvp4jEmv2EoNneXP5e"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1413148689"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B07FKSDMK4"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb00000000016bcef9"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/1f353271df1991911390"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2001305297/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-65011/"
+    }
+   ]
+  },
+  {
+   "title": "Mission",
+   "kind": "Album",
+   "date": "2016-01-13",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1xmI6z8w6uanlFk1F18Hdf"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1069284844"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/12102892"
+    }
+   ]
+  },
+  {
+   "title": "ゴールデン☆ベスト 浜田麻里",
+   "kind": "Album",
+   "date": "2015-06-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/61T2Jts7ixHFxF4Ywr4IK9"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1003705014"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B00ZPHVXSQ"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb000000000015e53a"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/f9c7e1e60cbcb4b17556"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2000556118/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-70182/"
+    }
+   ]
+  },
+  {
+   "title": "Golden Best Mari Hamada",
+   "kind": "Album",
+   "date": "2015-06-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/golden-best-mari-hamada/1003705014"
+    }
+   ]
+  },
+  {
+   "title": "Legenda",
+   "kind": "Album",
+   "date": "2012-02-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5rtOknzEHn3q8h3amFQAlv"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/676065683"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/8639220"
+    }
+   ]
+  },
+  {
+   "title": "ゴールデン☆ベスト 浜田麻里 Victor Years",
+   "kind": "Album",
+   "date": "2010-09-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0hIUSyoxaol5MRQUXZExM4"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/955699911"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B00RSUG2IE"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb000000000015b555"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2000492685/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-63572/"
+    }
+   ]
+  },
+  {
+   "title": "Golden Best Mari Hamada Victor Years",
+   "kind": "Album",
+   "date": "2010-09-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/golden-best-mari-hamada-victor-years/955699911"
+    }
+   ]
+  },
+  {
+   "title": "Aestetica",
+   "kind": "Album",
+   "date": "2010-02-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7dsVDmyI0IFkGeW3ysnmOA"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/677024732"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/8590474"
+    }
+   ]
+  },
+  {
+   "title": "RETURN TO MYSELF (Remastered)",
+   "kind": "Album",
+   "date": "2008-11-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/return-to-myself-remastered/293912981"
+    }
+   ]
+  },
+  {
+   "title": "PROMISE IN THE HISTORY (Remastered)",
+   "kind": "Album",
+   "date": "2008-11-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/promise-in-the-history-remastered/293923943"
+    }
+   ]
+  },
+  {
+   "title": "LOVE NEVER TURNS AGAINST (Remastered)",
+   "kind": "Album",
+   "date": "2008-11-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-never-turns-against-remastered/294103767"
+    }
+   ]
+  },
+  {
+   "title": "IN THE PRECIOUS AGE (Remastered)",
+   "kind": "Album",
+   "date": "2008-11-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/in-the-precious-age-remastered/293921235"
+    }
+   ]
+  },
+  {
+   "title": "Heart and Soul “The Singles” (Remastered)",
+   "kind": "Album",
+   "date": "2008-11-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/heart-and-soul-the-singles-remastered/293915981"
+    }
+   ]
+  },
+  {
+   "title": "COLORS (Remastered)",
+   "kind": "Album",
+   "date": "2008-11-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/colors-remastered/293909960"
+    }
+   ]
+  },
+  {
+   "title": "BLUE REVOLUTION (Remastered)",
+   "kind": "Album",
+   "date": "2008-11-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/blue-revolution-remastered/293910520"
+    }
+   ]
+  },
+  {
+   "title": "Reflection -axiom of the two wings-",
+   "kind": "Album",
+   "date": "2008-07-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id285778153"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000016/TKCA-73333/"
+    }
+   ]
+  },
+  {
+   "title": "Wish",
+   "kind": "Single",
+   "date": "2008-05-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id280622543"
+    }
+   ]
+  },
+  {
+   "title": "Eagle",
+   "kind": "Single",
+   "date": "2008-04-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id278703504"
+    }
+   ]
+  },
+  {
+   "title": "Sur lie",
+   "kind": "Album",
+   "date": "2007-03-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1rftEYAUMGg4FfNmV25ji7"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/217778831"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/8614278"
+    }
+   ]
+  },
+  {
+   "title": "elan",
+   "kind": "Album",
+   "date": "2005-10-26",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6juxIvsGVuzJ3JlwdbgKUi"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/219361383"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/8590476"
+    }
+   ]
+  },
+  {
+   "title": "Fly High / Moonlight Shadow",
+   "kind": "Single",
+   "date": "2005-09-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fly-high-moonlight-shadow-ep/82879860"
+    }
+   ]
+  },
+  {
+   "title": "シンシアリーⅡ",
+   "kind": "Album",
+   "date": "2005-02-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B7%E3%83%B3%E3%82%B7%E3%82%A2%E3%83%AA%E3%83%BC/1631248200"
+    }
+   ]
+  },
+  {
+   "title": "Sincerely II",
+   "kind": "Album",
+   "date": "2005-02-23",
+   "links": []
+  },
+  {
+   "title": "Sense Of Self",
+   "kind": "Album",
+   "date": "2003-08-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id82903295"
+    }
+   ]
+  },
+  {
+   "title": "Ash And Blue",
+   "kind": "Single",
+   "date": "2003-07-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ash-and-blue-single/1619736595"
+    }
+   ]
+  },
+  {
+   "title": "INCLINATION II",
+   "kind": "Album",
+   "date": "2003-06-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/inclination/1631248189"
+    }
+   ]
+  },
+  {
+   "title": "marigold",
+   "kind": "Album",
+   "date": "2002-03-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id219361482"
+    }
+   ]
+  },
+  {
+   "title": "Frozen Flower / Prayer",
+   "kind": "EP",
+   "date": "2002-02-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/frozen-flower-prayer-ep/83181109"
+    }
+   ]
+  },
+  {
+   "title": "Frozen Flower",
+   "kind": "Single",
+   "date": "2002-02-27",
+   "links": []
+  },
+  {
+   "title": "SUPER VALUE",
+   "kind": "Album",
+   "date": "2001-12-19",
+   "links": []
+  },
+  {
+   "title": "Millenia",
+   "kind": "Single",
+   "date": "2000-01-26",
+   "links": []
+  },
+  {
+   "title": "Greatest Hits",
+   "kind": "Album",
+   "date": "2000-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id457143287"
+    }
+   ]
+  },
+  {
+   "title": "Blanche",
+   "kind": "Album",
+   "date": "2000-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id785780751"
+    }
+   ]
+  },
+  {
+   "title": "Cats and Dogs the Very Best of Mari Hamada",
+   "kind": "Album",
+   "date": "1998-10-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cats-and-dogs-the-very-best-of-mari-hamada/1452803081"
+    }
+   ]
+  },
+  {
+   "title": "CATS AND DOGS",
+   "kind": "Album",
+   "date": "1998-10-07",
+   "links": []
+  },
+  {
+   "title": "Until the Dawn",
+   "kind": "Single",
+   "date": "1998-08-26",
+   "links": []
+  },
+  {
+   "title": "Philosophia",
+   "kind": "Album",
+   "date": "1998-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id76045186"
+    }
+   ]
+  },
+  {
+   "title": "Antique",
+   "kind": "Single",
+   "date": "1996-06-05",
+   "links": []
+  },
+  {
+   "title": "Persona",
+   "kind": "Album",
+   "date": "1996-03-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/persona/1727492037"
+    }
+   ]
+  },
+  {
+   "title": "Hey Mr. Broken Heart",
+   "kind": "Single",
+   "date": "1995",
+   "links": []
+  },
+  {
+   "title": "All My Heart",
+   "kind": "Album",
+   "date": "1994-08-04",
+   "links": []
+  },
+  {
+   "title": "Inclination",
+   "kind": "Album",
+   "date": "1994-03-24",
+   "links": []
+  },
+  {
+   "title": "INCLINATION III",
+   "kind": "Album",
+   "date": "1994-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id675476709"
+    }
+   ]
+  },
+  {
+   "title": "Company",
+   "kind": "Single",
+   "date": "1993-07-28",
+   "links": []
+  },
+  {
+   "title": "Introducing…",
+   "kind": "Album",
+   "date": "1993-05-20",
+   "links": []
+  },
+  {
+   "title": "Anti‐Heroine",
+   "kind": "Album",
+   "date": "1993-03-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0dpMnGuA8f7jAJS3pFlf7V"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/998454533"
+    }
+   ]
+  },
+  {
+   "title": "Cry For The Moon",
+   "kind": "Single",
+   "date": "1993-01-27",
+   "links": []
+  },
+  {
+   "title": "Tele-Control",
+   "kind": "Single",
+   "date": "1992-02-05",
+   "links": []
+  },
+  {
+   "title": "TOMORROW",
+   "kind": "Album",
+   "date": "1991-10-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/19aWcDJ10xmM2UCwWuyGk0"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/998452203"
+    }
+   ]
+  },
+  {
+   "title": "Paradox",
+   "kind": "Single",
+   "date": "1991-10-10",
+   "links": []
+  },
+  {
+   "title": "Bye-bye my little summer",
+   "kind": "Single",
+   "date": "1991",
+   "links": []
+  },
+  {
+   "title": "Nostalgia",
+   "kind": "Single",
+   "date": "1990-12-16",
+   "links": []
+  },
+  {
+   "title": "COLORS",
+   "kind": "Album",
+   "date": "1990-09-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5r6ofIodILXeMZtWpim2fS"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/293909960"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B01MS6I9WD"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb000000000015b1b7"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2000228414/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-63097/"
+    }
+   ]
+  },
+  {
+   "title": "Heaven Knows",
+   "kind": "Single",
+   "date": "1990-07-11",
+   "links": []
+  },
+  {
+   "title": "Sincerely",
+   "kind": "Album",
+   "date": "1989-12-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0KuYMMReaB2BSqLKc8KGX8"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/293912245"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B01MZ8UQLB"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb0000000000198e84"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2000228413/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-63096/"
+    }
+   ]
+  },
+  {
+   "title": "Open Your Heart",
+   "kind": "Single",
+   "date": "1989-11-08",
+   "links": []
+  },
+  {
+   "title": "Return to Myself",
+   "kind": "Album",
+   "date": "1989-06-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1TSiAI8B47thzBw7mMRzuQ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/293912981"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B01N4N4J1D"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb000000000015b17e"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2000228410/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-63095/"
+    }
+   ]
+  },
+  {
+   "title": "Return to Myself〜しない、しない、ナツ。",
+   "kind": "Single",
+   "date": "1989-04-19",
+   "links": []
+  },
+  {
+   "title": "Heart and Soul “The Singles”",
+   "kind": "Album",
+   "date": "1988-11-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7scnZZ37hN6OWUJFjvvt0x"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/293915981"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B00BW6E20U"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb000000000015b202"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2000213857/"
+    }
+   ]
+  },
+  {
+   "title": "Heart and Soul",
+   "kind": "Single",
+   "date": "1988-09-07",
+   "links": []
+  },
+  {
+   "title": "LOVE NEVER TURNS AGAINST",
+   "kind": "Album",
+   "date": "1988-06-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/42YUWE90tsFLBKbWiZZsU0"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/294103767"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B01N6PYIUY"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb0000000000198df3"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2000228412/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-63093/"
+    }
+   ]
+  },
+  {
+   "title": "CALL MY LUCK",
+   "kind": "Single",
+   "date": "1988-06-08",
+   "links": []
+  },
+  {
+   "title": "FOREVER",
+   "kind": "Single",
+   "date": "1988-03-21",
+   "links": []
+  },
+  {
+   "title": "ANTHOLOGY 1987",
+   "kind": "Album",
+   "date": "1987-12-01",
+   "links": []
+  },
+  {
+   "title": "IN THE PRECIOUS AGE",
+   "kind": "Album",
+   "date": "1987-09-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1svvm6nIL3K7GNhI9FbTa3"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/293921235"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B01N21F9YH"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb000000000019967b"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2000228415/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-63092/"
+    }
+   ]
+  },
+  {
+   "title": "999〜One More Reason〜",
+   "kind": "Single",
+   "date": "1987-08-21",
+   "links": []
+  },
+  {
+   "title": "MAGIC —Adventurous Heart—",
+   "kind": "Single",
+   "date": "1987-06-21",
+   "links": []
+  },
+  {
+   "title": "LOVE AND FREE",
+   "kind": "Single",
+   "date": "1986-12-16",
+   "links": []
+  },
+  {
+   "title": "NOW & THEN",
+   "kind": "Album",
+   "date": "1986-11-21",
+   "links": []
+  },
+  {
+   "title": "PROMISE IN THE HISTORY",
+   "kind": "Album",
+   "date": "1986-09-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5PzWxl84dKXPOvqKwYvgPm"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/293923943"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B00BW6G708"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb000000000015b0e8"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2000213860/"
+    }
+   ]
+  },
+  {
+   "title": "MARI’S COLLECTION 1983〜1985",
+   "kind": "Album",
+   "date": "1986-05-21",
+   "links": []
+  },
+  {
+   "title": "Crime of Love",
+   "kind": "Single",
+   "date": "1986-05-21",
+   "links": []
+  },
+  {
+   "title": "Blue Revolution",
+   "kind": "Album",
+   "date": "1986-01-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7oOUdzVbF4KYmsHRxbDiyT"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/293910520"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B00BW6EXAY"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb000000000015b149"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2000213858/"
+    }
+   ]
+  },
+  {
+   "title": "Magical Mystery Mari Mari Hamada Live 85",
+   "kind": "Album",
+   "date": "1986-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/magical-mystery-mari-mari-hamada-live-85/293922804"
+    }
+   ]
+  },
+  {
+   "title": "Blue Revolution",
+   "kind": "Single",
+   "date": "1985-10-21",
+   "links": []
+  },
+  {
+   "title": "MAGICAL MYSTERY “MARI” 浜田麻里 LIVE ’85",
+   "kind": "Album",
+   "date": "1985-07-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0wKLORirISY9Lrzk3RmJ5x"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/293922804"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B01MR4QMF8"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb000000000015b138"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2000228416/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-63098/"
+    }
+   ]
+  },
+  {
+   "title": "RAINBOW DREAM",
+   "kind": "Album",
+   "date": "1985-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4Rl8s1wsZUWOhIiHfjFnFG"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/293906739"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B00BW6GJ0G"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb000000000015b109"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2000213861/"
+    }
+   ]
+  },
+  {
+   "title": "MISTY LADY ~The First Period (Remastered)",
+   "kind": "Album",
+   "date": "1984-06-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/misty-lady-the-first-period-remastered/294102685"
+    }
+   ]
+  },
+  {
+   "title": "MISTY LADY",
+   "kind": "Album",
+   "date": "1984-06-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/14vdQjPkcA2ek74DBEQ75D"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/294102685"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B00BW6GBYK"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb000000000015b0ec"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2000213859/"
+    }
+   ]
+  },
+  {
+   "title": "FIRST PERIOD〜MARI’S BEST Vol.1",
+   "kind": "Album",
+   "date": "1984-03-05",
+   "links": []
+  },
+  {
+   "title": "RAINBOW DREAM (Remastered)",
+   "kind": "Album",
+   "date": "1984-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rainbow-dream-remastered/293906739"
+    }
+   ]
+  },
+  {
+   "title": "ROMANTIC NIGHT",
+   "kind": "Album",
+   "date": "1983-12-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1NzzaGF2IQh6vK2yxWjDTJ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/293913490"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B01N9QQZCR"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb000000000015b16f"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2000228409/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-63087/"
+    }
+   ]
+  },
+  {
+   "title": "LUNATIC DOLL",
+   "kind": "Album",
+   "date": "1983-04-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3H1otMIZdiCTyTjWXeQBDU"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/294105281"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B01N6PY98V"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb00000000001993ea"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2000228411/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-63086/"
+    }
+   ]
+  },
+  {
+   "title": "ROMANTIC NIGHT (Remastered)",
+   "kind": "Album",
+   "date": "1983-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/romantic-night-remastered/293913490"
+    }
+   ]
+  },
+  {
+   "title": "LUNATIC DOLL (Remastered)",
+   "kind": "Album",
+   "date": "1983-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lunatic-doll-remastered/294105281"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab6761610000517490e1d3c50760f11fcd66d066",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://mari-family.com/"
+  },
+  {
+   "type": "official",
+   "url": "https://www.jvcmusic.co.jp/-/Artist/A000243.html"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/marihd_official"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/2lQwmHGmTnEu1jjfAgUAcq"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/76045188"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/1678812"
+  }
+ ],
+ "updated": "2026-12-16"
+}

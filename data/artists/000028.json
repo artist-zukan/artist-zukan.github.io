@@ -1,0 +1,947 @@
+{
+ "id": 28,
+ "name": "奥井雅美",
+ "kana": "おくい まさみ",
+ "roma": "Okui Masami",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q926427",
+ "mbid": "7aa52f4c-0d13-4d45-94f1-9e84200b7496",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "Trinity Force",
+   "kind": "Single",
+   "date": "2026-06-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2GksNzOtFfEzRAZ9WApeql"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/6768159639"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_k77KXTx4EYde4XF_jAjuwfpm1HctsdCP8"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb000000000547703f"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/302cd03a24bf81719060"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A1047828047/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000011/4540774751297_HD/"
+    }
+   ]
+  },
+  {
+   "title": "Backlit world / Trinity Force",
+   "kind": "Single",
+   "date": "2026-06-07",
+   "links": []
+  },
+  {
+   "title": "Pas à paS",
+   "kind": "Single",
+   "date": "2026-04-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0l4IdDWLXxLsZ4fDpfHjdn"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1886334577"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/942975961"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/508294957"
+    }
+   ]
+  },
+  {
+   "title": "Butter-Fly - From THE FIRST TAKE",
+   "kind": "Single",
+   "date": "2025-09-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3vmlgAoH6zQfcwEZRyKNfM"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1835369291"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000100/VVXX01862B00Z_48/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/810284671"
+    }
+   ]
+  },
+  {
+   "title": "Baby Baby Baby",
+   "kind": "Single",
+   "date": "2025-04-03",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3OENtWucosMSdjlk3KUffG"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1803077793"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/729727811"
+    }
+   ]
+  },
+  {
+   "title": "マサミコブシ 〜歌謡曲編〜",
+   "kind": "Album",
+   "date": "2023-12-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3DqMu5cVczkv4uMoUTY2ug"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0001089637/"
+    }
+   ]
+  },
+  {
+   "title": "God knows... - from CrosSing",
+   "kind": "Single",
+   "date": "2023-11-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0VTZwCTbk92nPUnvXmJP3t"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1715605209"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-05438/"
+    }
+   ]
+  },
+  {
+   "title": "Prayer",
+   "kind": "Single",
+   "date": "2023-08-28",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6cN0sCQz5RcJhyPoPKJnBP"
+    }
+   ]
+  },
+  {
+   "title": "Mas“ami Okui”terpiece",
+   "kind": "Album",
+   "date": "2023-03-08",
+   "links": []
+  },
+  {
+   "title": "曖昧さ、幸福論",
+   "kind": "Single",
+   "date": "2022-07-04",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3YstONyN5CKjAxoDQbTfeJ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1632231696"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0B5F1S9Q2"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000011/4580789482434/"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/235745907"
+    }
+   ]
+  },
+  {
+   "title": "11-elevens-",
+   "kind": "Album",
+   "date": "2021-03-13",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0UP6XGkInqisGiv2tAgtNi"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B08XZQXTPK"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000152/LACA-15868/"
+    }
+   ]
+  },
+  {
+   "title": "Ave Maria",
+   "kind": "Single",
+   "date": "2020-09-01",
+   "links": []
+  },
+  {
+   "title": "Blood Blade -光と闇の彼方に-",
+   "kind": "Single",
+   "date": "2019-12-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0k5ESGRUXK78zgOLq1nDNs"
+    }
+   ]
+  },
+  {
+   "title": "HAPPY END",
+   "kind": "Album",
+   "date": "2018-08-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/10Wzd1BxTUHlZNtpqShZtR"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B07GC1J7FK"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000152/LACA-15740/"
+    }
+   ]
+  },
+  {
+   "title": "ソフィア",
+   "kind": "Single",
+   "date": "2017-11-12",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1nVzjlOmf3MAFtwpcfK9uV"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B077JXYHC4"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000152/LACM-14690/"
+    }
+   ]
+  },
+  {
+   "title": "イノセントバブル",
+   "kind": "Single",
+   "date": "2017-08-30",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7p25aksAOAnXneZTzR0jzG"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0753HKPNJ"
+    }
+   ]
+  },
+  {
+   "title": "SYMBOLIC BRIDE",
+   "kind": "Album",
+   "date": "2015-06-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1eI9Foe9WuBxIxF22lI3lZ"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B082WLB2XT"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000152/LACA-15487/"
+    }
+   ]
+  },
+  {
+   "title": "宝箱—TREASURE BOX— / プラチナジェット",
+   "kind": "Single",
+   "date": "2015-02-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7sA1YGDGTe9QUbxCsnp7qv"
+    }
+   ]
+  },
+  {
+   "title": "ソラノウタ",
+   "kind": "Single",
+   "date": "2012-08-08",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3FDl2DMpZ71830Cczbwbhl"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B082X8QPCJ"
+    }
+   ]
+  },
+  {
+   "title": "Love Axel",
+   "kind": "Album",
+   "date": "2012-07-04",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1Fr3JfeaPHy6TcBUYdABFO"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B082XDD8P4"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000152/LACA-15215/"
+    }
+   ]
+  },
+  {
+   "title": "Self Satisfaction II",
+   "kind": "Album",
+   "date": "2011-02-02",
+   "links": []
+  },
+  {
+   "title": "Hello,good-bye Opening theme & Ending theme",
+   "kind": "Single",
+   "date": "2010-12-17",
+   "links": []
+  },
+  {
+   "title": "evolution 〜for beloved one〜",
+   "kind": "Single",
+   "date": "2010-06-23",
+   "links": []
+  },
+  {
+   "title": "恋華大乱",
+   "kind": "Single",
+   "date": "2010-04-21",
+   "links": []
+  },
+  {
+   "title": "i-magination",
+   "kind": "Album",
+   "date": "2010-02-03",
+   "links": []
+  },
+  {
+   "title": "DreamParty メモリアルCD Vol.5",
+   "kind": "Single",
+   "date": "2009-10-25",
+   "links": []
+  },
+  {
+   "title": "ミラクル・アッパーWL",
+   "kind": "Single",
+   "date": "2009-08-21",
+   "links": []
+  },
+  {
+   "title": "Self Satisfaction",
+   "kind": "Album",
+   "date": "2009-08-21",
+   "links": []
+  },
+  {
+   "title": "RE:BRIDGE〜Return to oneself〜",
+   "kind": "Single",
+   "date": "2009-06-24",
+   "links": []
+  },
+  {
+   "title": "My resolution 〜あの時計の下で〜",
+   "kind": "Single",
+   "date": "2009-05-27",
+   "links": []
+  },
+  {
+   "title": "Starting Over",
+   "kind": "Single",
+   "date": "2009-05-13",
+   "links": []
+  },
+  {
+   "title": "Akasha",
+   "kind": "Album",
+   "date": "2009-02-25",
+   "links": []
+  },
+  {
+   "title": "Melted Snow",
+   "kind": "Single",
+   "date": "2008-11-05",
+   "links": []
+  },
+  {
+   "title": "冬のロンド ~Vocal Songs CD~",
+   "kind": "Album",
+   "date": "2008-10-31",
+   "links": []
+  },
+  {
+   "title": "大奥",
+   "kind": "Album",
+   "date": "2008-02-06",
+   "links": []
+  },
+  {
+   "title": "INSANITY",
+   "kind": "Single",
+   "date": "2007-11-21",
+   "links": []
+  },
+  {
+   "title": "Masami Life",
+   "kind": "Album",
+   "date": "2007-10-03",
+   "links": []
+  },
+  {
+   "title": "RING",
+   "kind": "Single",
+   "date": "2007-07-25",
+   "links": []
+  },
+  {
+   "title": "It’s my life",
+   "kind": "Single",
+   "date": "2007-07-04",
+   "links": []
+  },
+  {
+   "title": "Remote Viewing",
+   "kind": "Single",
+   "date": "2007-01-26",
+   "links": []
+  },
+  {
+   "title": "evolution",
+   "kind": "Album",
+   "date": "2006-10-04",
+   "links": []
+  },
+  {
+   "title": "WILD SPICE",
+   "kind": "Single",
+   "date": "2006-08-09",
+   "links": []
+  },
+  {
+   "title": "OUTRIDE",
+   "kind": "Single",
+   "date": "2006-06-09",
+   "links": []
+  },
+  {
+   "title": "zero-G-",
+   "kind": "Single",
+   "date": "2006-05-10",
+   "links": []
+  },
+  {
+   "title": "God Speed",
+   "kind": "Album",
+   "date": "2006-02-24",
+   "links": []
+  },
+  {
+   "title": "蜜-mitsu-",
+   "kind": "Single",
+   "date": "2006-01-25",
+   "links": []
+  },
+  {
+   "title": "TRUST",
+   "kind": "Single",
+   "date": "2005-05-11",
+   "links": []
+  },
+  {
+   "title": "S‐mode #3",
+   "kind": "Album",
+   "date": "2005-02-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7Iby7jigoPbXE7wlEoDa9m"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1673669121"
+    }
+   ]
+  },
+  {
+   "title": "Dragonfly",
+   "kind": "Album",
+   "date": "2005-02-02",
+   "links": []
+  },
+  {
+   "title": "Olive",
+   "kind": "Single",
+   "date": "2004-12-08",
+   "links": []
+  },
+  {
+   "title": "S‐mode #2",
+   "kind": "Album",
+   "date": "2004-02-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4uFzIM8eYTxeCkdhMkYB3b"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1673668052"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0BWJXKSRK"
+    }
+   ]
+  },
+  {
+   "title": "ReBirth",
+   "kind": "Album",
+   "date": "2004-02-04",
+   "links": []
+  },
+  {
+   "title": "SECOND IMPACT",
+   "kind": "Single",
+   "date": "2003-11-27",
+   "links": []
+  },
+  {
+   "title": "マサミコブシ",
+   "kind": "Album",
+   "date": "2003-05-01",
+   "links": []
+  },
+  {
+   "title": "Little Wing / In the Chaos",
+   "kind": "Single",
+   "date": "2003-04-23",
+   "links": []
+  },
+  {
+   "title": "ANGEL'S VOICE",
+   "kind": "EP",
+   "date": "2002-11-22",
+   "links": []
+  },
+  {
+   "title": "crossroad",
+   "kind": "Album",
+   "date": "2002-09-04",
+   "links": []
+  },
+  {
+   "title": "HAPPY PLACE",
+   "kind": "Single",
+   "date": "2002-08-22",
+   "links": []
+  },
+  {
+   "title": "DEVOTION",
+   "kind": "Album",
+   "date": "2001-08-29",
+   "links": []
+  },
+  {
+   "title": "DEPORTATION ~but, never too late~",
+   "kind": "Single",
+   "date": "2001-07-25",
+   "links": []
+  },
+  {
+   "title": "Shuffle / あの日の午後",
+   "kind": "Single",
+   "date": "2001-04-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0jJu9oVzRLDLyGI4DslBBq"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/6810161077"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000014/NOPA-9141/"
+    }
+   ]
+  },
+  {
+   "title": "女神になりたい ～for a yours～",
+   "kind": "Single",
+   "date": "2001-03-21",
+   "links": []
+  },
+  {
+   "title": "S‐mode #1",
+   "kind": "Album",
+   "date": "2001-03-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2C3W3rmdmGKuvy2PNm5IXa"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1673668336"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0BWJZ98HJ"
+    }
+   ]
+  },
+  {
+   "title": "空にかける橋",
+   "kind": "Single",
+   "date": "2001-02-07",
+   "links": []
+  },
+  {
+   "title": "Li-Book 2000",
+   "kind": "Album",
+   "date": "2000-11-22",
+   "links": []
+  },
+  {
+   "title": "NEEI",
+   "kind": "Album",
+   "date": "2000-08-23",
+   "links": []
+  },
+  {
+   "title": "Just do it",
+   "kind": "Single",
+   "date": "2000-08-03",
+   "links": []
+  },
+  {
+   "title": "TURNING POINT",
+   "kind": "Single",
+   "date": "2000-07-21",
+   "links": []
+  },
+  {
+   "title": "CUTIE",
+   "kind": "Single",
+   "date": "2000-07-21",
+   "links": []
+  },
+  {
+   "title": "OVER THE END",
+   "kind": "Single",
+   "date": "2000-04-26",
+   "links": []
+  },
+  {
+   "title": "only one, No.1",
+   "kind": "Single",
+   "date": "1999-12-03",
+   "links": []
+  },
+  {
+   "title": "それは突然やってくる",
+   "kind": "Single",
+   "date": "1999-11-26",
+   "links": []
+  },
+  {
+   "title": "Her-Day",
+   "kind": "Album",
+   "date": "1999-08-27",
+   "links": []
+  },
+  {
+   "title": "魔法使いTai! ボーカルコレクション 魔法使いTai!と千億の愛とき ゅーきょくのうた",
+   "kind": "Album",
+   "date": "1999-08-25",
+   "links": []
+  },
+  {
+   "title": "labyrinth",
+   "kind": "Single",
+   "date": "1999-07-02",
+   "links": []
+  },
+  {
+   "title": "BEST-EST",
+   "kind": "Album",
+   "date": "1999-06-04",
+   "links": []
+  },
+  {
+   "title": "天使の休息",
+   "kind": "Single",
+   "date": "1999-05-08",
+   "links": []
+  },
+  {
+   "title": "Key",
+   "kind": "Single",
+   "date": "1999-03-13",
+   "links": []
+  },
+  {
+   "title": "Never die",
+   "kind": "Single",
+   "date": "1998-11-27",
+   "links": []
+  },
+  {
+   "title": "Do-can",
+   "kind": "Album",
+   "date": "1998-09-23",
+   "links": []
+  },
+  {
+   "title": "朱 -AKA-",
+   "kind": "Single",
+   "date": "1998-08-07",
+   "links": []
+  },
+  {
+   "title": "Birth",
+   "kind": "Single",
+   "date": "1998-05-22",
+   "links": []
+  },
+  {
+   "title": "Ma-KING",
+   "kind": "Album",
+   "date": "1997-09-26",
+   "links": []
+  },
+  {
+   "title": "そうだ、ぜったい。",
+   "kind": "Single",
+   "date": "1997-06-21",
+   "links": []
+  },
+  {
+   "title": "輪舞-revolution / truth",
+   "kind": "Single",
+   "date": "1997-05-21",
+   "links": []
+  },
+  {
+   "title": "輪舞-revolution",
+   "kind": "Single",
+   "date": "1997-05-21",
+   "links": []
+  },
+  {
+   "title": "J",
+   "kind": "Single",
+   "date": "1997-03-05",
+   "links": []
+  },
+  {
+   "title": "naked mind",
+   "kind": "Single",
+   "date": "1996-12-05",
+   "links": []
+  },
+  {
+   "title": "V‐SIT",
+   "kind": "Album",
+   "date": "1996-09-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1n8tIg0fht44l4Fgwtv5eA"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1673664981"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0BWJWSDSD"
+    }
+   ]
+  },
+  {
+   "title": "Give a reason",
+   "kind": "Single",
+   "date": "1996-04-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2H7Lek4KmwdzVgdDgV0CkU"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/337959690"
+    }
+   ]
+  },
+  {
+   "title": "Shake it",
+   "kind": "Single",
+   "date": "1996-01-24",
+   "links": []
+  },
+  {
+   "title": "MASK",
+   "kind": "Single",
+   "date": "1995-11-03",
+   "links": []
+  },
+  {
+   "title": "Get along",
+   "kind": "Single",
+   "date": "1995-05-24",
+   "links": []
+  },
+  {
+   "title": "Gyuu",
+   "kind": "Album",
+   "date": "1995-04-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1wi7bWyrr0zpAfe6de3WUo"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1673662902"
+    }
+   ]
+  },
+  {
+   "title": "It's DESTINY -やっと巡り会えた-",
+   "kind": "Single",
+   "date": "1994-12-21",
+   "links": []
+  },
+  {
+   "title": "My Jolly Days",
+   "kind": "Single",
+   "date": "1994-08-05",
+   "links": []
+  },
+  {
+   "title": "REINCARNATION",
+   "kind": "Single",
+   "date": "1994-03-05",
+   "links": []
+  },
+  {
+   "title": "I WAS BORN TO FALL IN LOVE",
+   "kind": "Single",
+   "date": "1994-01-21",
+   "links": []
+  },
+  {
+   "title": "夢にこんにちわ",
+   "kind": "Single",
+   "date": "1993-11-26",
+   "links": []
+  },
+  {
+   "title": "誰よりもずっと…",
+   "kind": "Single",
+   "date": "1993-08-21",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174e751f5d25c4aa9e31fbd6036",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.makusonia.com/"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/okui-masami/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/lovelovedragon"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/masamiokui/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/masami.okui.9"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/4Ii7UojF0YlO2h2dIhdWfU"
+  },
+  {
+   "type": "amazon",
+   "url": "https://music.amazon.co.jp/artists/B0044WH1NY"
+  },
+  {
+   "type": "tidal",
+   "url": "https://tidal.com/artist/25077846"
+  }
+ ],
+ "updated": "2026-12-16"
+}

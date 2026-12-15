@@ -1,0 +1,1406 @@
+{
+ "id": 20,
+ "name": "miwa",
+ "kana": null,
+ "roma": "miwa",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q306665",
+ "mbid": "a83e47fb-d486-4c15-9919-ed8351cc395c",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "暑すぎて笑っちゃうね",
+   "kind": "Single",
+   "date": "2026-07-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4DG3V7krCpDlHML7YSRjLR"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/6791414268"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000100/SRXX05774B00Z_48/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/1030363082"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/543554193"
+    }
+   ]
+  },
+  {
+   "title": "片想い - From THE FIRST TAKE",
+   "kind": "Single",
+   "date": "2026-03-25",
+   "links": []
+  },
+  {
+   "title": "桜みたいな恋なんだ",
+   "kind": "Single",
+   "date": "2026-03-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%A1%9C%E3%81%BF%E3%81%9F%E3%81%84%E3%81%AA%E6%81%8B%E3%81%AA%E3%82%93%E3%81%A0-single/1877843783"
+    }
+   ]
+  },
+  {
+   "title": "wa",
+   "kind": "Album",
+   "date": "2025-03-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/wa/1802569724"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000100/SRCL13242B00Z_96/"
+    }
+   ]
+  },
+  {
+   "title": "mi",
+   "kind": "Album",
+   "date": "2025-03-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mi/1802569867"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000100/SRCL13240B00Z_96/"
+    }
+   ]
+  },
+  {
+   "title": "リアル",
+   "kind": "Single",
+   "date": "2025-01-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/605ZnJGDiVlsFnfD7jpKt4"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1787114702"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRXX05164B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "7th",
+   "kind": "Album",
+   "date": "2024-05-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/00wA6kFOPnuzdRPzWrnAG0"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1744424614"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0D3G39NNL"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2004468827/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRCL12805B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/583078212"
+    }
+   ]
+  },
+  {
+   "title": "GIRL CRUSH",
+   "kind": "Single",
+   "date": "2024-05-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1XJ1iNhSMsUGUe1uOE7iiv"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0D35YYTT4"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1023849385/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRXX04974B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/581080001"
+    }
+   ]
+  },
+  {
+   "title": "それでもただ",
+   "kind": "Single",
+   "date": "2024-02-11",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6PwiTeUdUpUNFq9FpEsWEP"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1727526322"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_myggB26XidQNflhHVvPzivBiE57BkzskE"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0CT8XX3RN"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/653cb7ac2fd718855f30"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A1032766804/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRXX04895B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/550265082"
+    }
+   ]
+  },
+  {
+   "title": "Mahalo",
+   "kind": "Single",
+   "date": "2023-12-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5EWNfjFJwQ5rvcd7fRC2z0"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1717571629"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRXX04831B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/515046632"
+    }
+   ]
+  },
+  {
+   "title": "月に願いを",
+   "kind": "EP",
+   "date": "2023-11-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1CEyvsauQDz4qRB9lrYGqX"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1712607080"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2003851030/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRCL12669B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/506532971"
+    }
+   ]
+  },
+  {
+   "title": "月が綺麗ですね",
+   "kind": "Single",
+   "date": "2023-11-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/160P3dx2O45xmdBRzOaqiR"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0CLCRCHPW"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRXX04795B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/502109991"
+    }
+   ]
+  },
+  {
+   "title": "片想い - With ensemble",
+   "kind": "Single",
+   "date": "2023-08-02",
+   "links": []
+  },
+  {
+   "title": "ハルノオト - With ensemble",
+   "kind": "Single",
+   "date": "2023-08-02",
+   "links": []
+  },
+  {
+   "title": "空っぽ",
+   "kind": "Single",
+   "date": "2023-07-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/634h0kPrtxtHGWWFISuNEh"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1692504291"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0C81437LG"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRXX04692B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/453228515"
+    }
+   ]
+  },
+  {
+   "title": "ハルノオト",
+   "kind": "Single",
+   "date": "2023-04-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2PE60h7LyJAT5Gr94RKXOQ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1685611480"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0C4KS3B51"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2003486917/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRCL12518B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/438723127"
+    }
+   ]
+  },
+  {
+   "title": "バレンタインが今年もやってくる",
+   "kind": "EP",
+   "date": "2023-02-08",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0IDNLAeCw38HIxSrzmZ7jk"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1666494087"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0BSTZFTB2"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2003266703/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRCL12344B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/399454947"
+    }
+   ]
+  },
+  {
+   "title": "2月14日 (feat. 川崎鷹也)",
+   "kind": "Single",
+   "date": "2023-01-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/2%E6%9C%8814%E6%97%A5-feat-%E5%B7%9D%E5%B4%8E%E9%B7%B9%E4%B9%9F-single/1661512452"
+    }
+   ]
+  },
+  {
+   "title": "2月14日",
+   "kind": "Single",
+   "date": "2023-01-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2dW4i7VCGkfrBbv4YL7Fnu"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1661512452"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0BR3QCRKW"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRXX04548B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/390327097"
+    }
+   ]
+  },
+  {
+   "title": "君に恋したときから",
+   "kind": "EP",
+   "date": "2022-08-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2OrUINaAaH0sC179JThYch"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1638669275"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRCL12228B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/344285697"
+    }
+   ]
+  },
+  {
+   "title": "あたりまえに",
+   "kind": "Single",
+   "date": "2022-08-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%81%9F%E3%82%8A%E3%81%BE%E3%81%88%E3%81%AB-single/1634393360"
+    }
+   ]
+  },
+  {
+   "title": "君が好きです",
+   "kind": "Single",
+   "date": "2022-07-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0ki7vdb78C0gGUfsJhdKaR"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1630084300"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000100/SRXX04381B00Z_96/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/327876457"
+    }
+   ]
+  },
+  {
+   "title": "Bloom",
+   "kind": "Single",
+   "date": "2022-06-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5ZkZOSUTwVRWrYh3JArLNv"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1625032794"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0B1PY31VZ"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRXX04364B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "Sparkle",
+   "kind": "Album",
+   "date": "2022-02-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1aPjndG3oYfYTeun4OeFFu"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1607226607"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/293617752"
+    }
+   ]
+  },
+  {
+   "title": "ヒカリヘ - From THE FIRST TAKE",
+   "kind": "Single",
+   "date": "2021-11-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/21ICjfye8nOoGkgGC47WPf"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1592221255"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000100/SRXX04192B00Z_96/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/268339862"
+    }
+   ]
+  },
+  {
+   "title": "神無-KANNA- - From THE FIRST TAKE",
+   "kind": "Single",
+   "date": "2021-09-22",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000100/SRXX04131B00Z_96/"
+    }
+   ]
+  },
+  {
+   "title": "アイヲトウ",
+   "kind": "Single",
+   "date": "2021-09-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/13z8fRk4s806Q2AhTqnTLK"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1584295549"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRCL11896B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/256804292"
+    }
+   ]
+  },
+  {
+   "title": "神無-KANNA-",
+   "kind": "Single",
+   "date": "2021-08-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4ZAK5FW3YAFebcSuYVN3vB"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1574302173"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRCL11866B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/240695742"
+    }
+   ]
+  },
+  {
+   "title": "神無",
+   "kind": "EP",
+   "date": "2021-08-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%A5%9E%E7%84%A1-kanna-ep/1574302173"
+    }
+   ]
+  },
+  {
+   "title": "don’t cry anymore - From THE FIRST TAKE",
+   "kind": "Single",
+   "date": "2020-12-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1543153334"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366490398/"
+    }
+   ]
+  },
+  {
+   "title": "DAITAN!",
+   "kind": "Single",
+   "date": "2020-08-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0gK7Btbk4nS55OxcRZ6Kqg"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1526088733"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366468946/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/169536062"
+    }
+   ]
+  },
+  {
+   "title": "Who I Am",
+   "kind": "Single",
+   "date": "2020-03-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0PwReLST5qWC5ivhQgpizd"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1537782257"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/161482202"
+    }
+   ]
+  },
+  {
+   "title": "Look At Me Now",
+   "kind": "Single",
+   "date": "2020-03-08",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2i6kp3PJo5wYNAVKBPffFD"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/gb/album/id1502966070"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRXX03430B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/136510462"
+    }
+   ]
+  },
+  {
+   "title": "ティーンエイジドリーム",
+   "kind": "Single",
+   "date": "2019-12-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%86%E3%82%A3%E3%83%BC%E3%83%B3%E3%82%A8%E3%82%A4%E3%82%B8%E3%83%89%E3%83%AA%E3%83%BC%E3%83%A0-single/1537779039"
+    }
+   ]
+  },
+  {
+   "title": "Storyteller / ティーンエイジドリーム",
+   "kind": "Single",
+   "date": "2019-12-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/storyteller-%E3%83%86%E3%82%A3%E3%83%BC%E3%83%B3%E3%82%A8%E3%82%A4%E3%82%B8%E3%83%89%E3%83%AA%E3%83%BC%E3%83%A0-ep/1537503597"
+    }
+   ]
+  },
+  {
+   "title": "リブート",
+   "kind": "Single",
+   "date": "2019-08-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%AA%E3%83%96%E3%83%BC%E3%83%88-ep/1538283564"
+    }
+   ]
+  },
+  {
+   "title": "A Red Ray",
+   "kind": "Single",
+   "date": "2019-06-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0boBm3WHOOHGZSOMCIfjxl"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1469510089"
+    }
+   ]
+  },
+  {
+   "title": "RUN FUN RUN",
+   "kind": "Single",
+   "date": "2019-02-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1449823581"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366396416/"
+    }
+   ]
+  },
+  {
+   "title": "タイトル",
+   "kind": "Single",
+   "date": "2018-11-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1438841836"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366383195/"
+    }
+   ]
+  },
+  {
+   "title": "miwa THE BEST",
+   "kind": "Album",
+   "date": "2018-07-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/miwa-the-best/1538283414"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366367379/"
+    }
+   ]
+  },
+  {
+   "title": "Unchained Love",
+   "kind": "Single",
+   "date": "2018-05-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/unchained-love-single/1537757275"
+    }
+   ]
+  },
+  {
+   "title": "アップデート",
+   "kind": "Single",
+   "date": "2018-05-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A2%E3%83%83%E3%83%97%E3%83%87%E3%83%BC%E3%83%88-ep/1537757791"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4988027910884/"
+    }
+   ]
+  },
+  {
+   "title": "夢で逢えたら",
+   "kind": "Single",
+   "date": "2018-03-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%A2%E3%81%A7%E9%80%A2%E3%81%88%E3%81%9F%E3%82%89-single/1537755548"
+    }
+   ]
+  },
+  {
+   "title": "Live Fast Die Young",
+   "kind": "Single",
+   "date": "2018-01-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1326734919"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366346244/"
+    }
+   ]
+  },
+  {
+   "title": "We are the light",
+   "kind": "Single",
+   "date": "2017-10-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/we-are-the-light-ep/1538899359"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366335477/"
+    }
+   ]
+  },
+  {
+   "title": "アンダー・ザ・シー",
+   "kind": "Single",
+   "date": "2017-08-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1261735182"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366323825/"
+    }
+   ]
+  },
+  {
+   "title": "シャイニー",
+   "kind": "Single",
+   "date": "2017-05-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1232097259"
+    }
+   ]
+  },
+  {
+   "title": "変わらぬ想い",
+   "kind": "Single",
+   "date": "2017-03-17",
+   "links": []
+  },
+  {
+   "title": "SPLASH☆WORLD",
+   "kind": "Album",
+   "date": "2017-02-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1200343828"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366299274/"
+    }
+   ]
+  },
+  {
+   "title": "結 -ゆい-",
+   "kind": "Single",
+   "date": "2016-10-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1156333104"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366277517/"
+    }
+   ]
+  },
+  {
+   "title": "シャンランラン 〜アニメver.〜 (feat. Kuroneko)",
+   "kind": "Single",
+   "date": "2016-06-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B7%E3%83%A3%E3%83%B3%E3%83%A9%E3%83%B3%E3%83%A9%E3%83%B3-%E3%82%A2%E3%83%8B%E3%83%A1ver-feat-kuroneko-single/1537562938"
+    }
+   ]
+  },
+  {
+   "title": "Princess / シャンランラン",
+   "kind": "Single",
+   "date": "2016-06-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1122918655"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4988009131207/?fmid=newRelease_all_0001"
+    }
+   ]
+  },
+  {
+   "title": "Princess",
+   "kind": "EP",
+   "date": "2016-06-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/princess-ep/1537564649"
+    }
+   ]
+  },
+  {
+   "title": "シャンランラン 〜アニメver.〜",
+   "kind": "Single",
+   "date": "2016-04-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1097462574"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4988009128283/"
+    }
+   ]
+  },
+  {
+   "title": "miwa ballad collection 〜graduation〜",
+   "kind": "Album",
+   "date": "2016-01-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1076502700"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4988009125114/"
+    }
+   ]
+  },
+  {
+   "title": "あなたがここにいて抱きしめることができるなら",
+   "kind": "Single",
+   "date": "2015-11-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1053002588"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4988009121499/"
+    }
+   ]
+  },
+  {
+   "title": "miwa live at 武道館～acoguissimo～",
+   "kind": "Album",
+   "date": "2015-09-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/miwa-live-at-%E6%AD%A6%E9%81%93%E9%A4%A8-acoguissimo/1707112929"
+    }
+   ]
+  },
+  {
+   "title": "夜空。/ストレスフリー (feat. Hazzie)",
+   "kind": "Single",
+   "date": "2015-08-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%9C%E7%A9%BA-%E3%82%B9%E3%83%88%E3%83%AC%E3%82%B9%E3%83%95%E3%83%AA%E3%83%BC-feat-hazzie-single/1537537837"
+    }
+   ]
+  },
+  {
+   "title": "夜空。feat.ハジ→ / ストレスフリー",
+   "kind": "Single",
+   "date": "2015-08-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1027719704"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4988009116549/"
+    }
+   ]
+  },
+  {
+   "title": "ONENESS",
+   "kind": "Album",
+   "date": "2015-04-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id979092593"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4988009108315/"
+    }
+   ]
+  },
+  {
+   "title": "360°",
+   "kind": "Single",
+   "date": "2015-02-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1537452314"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRCL08777B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "fighting-Φ-girls",
+   "kind": "Single",
+   "date": "2015-01-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fighting-%CF%86-girls-ep/1537452581"
+    }
+   ]
+  },
+  {
+   "title": "希望の環(WA) / 月食 〜winter moon〜",
+   "kind": "Single",
+   "date": "2014-11-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%B8%8C%E6%9C%9B%E3%81%AE%E7%92%B0-wa-%E6%9C%88%E9%A3%9F-winter-moon-ep/1537465956"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4988009099569/"
+    }
+   ]
+  },
+  {
+   "title": "君に出会えたから",
+   "kind": "Single",
+   "date": "2014-07-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%90%9B%E3%81%AB%E5%87%BA%E4%BC%9A%E3%81%88%E3%81%9F%E3%81%8B%E3%82%89-ep/1538274594"
+    }
+   ]
+  },
+  {
+   "title": "LOVE LOVE LOVE",
+   "kind": "Single",
+   "date": "2014-03-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-love-love-single/1536311347"
+    }
+   ]
+  },
+  {
+   "title": "Faith",
+   "kind": "Single",
+   "date": "2014-02-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id805448408"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4988009092157/"
+    }
+   ]
+  },
+  {
+   "title": "Faraway / Kiss you",
+   "kind": "Single",
+   "date": "2013-09-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/faraway-kiss-you-ep/1537448959"
+    }
+   ]
+  },
+  {
+   "title": "Kiss you アニメバージョン",
+   "kind": "Single",
+   "date": "2013-08-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kiss-you-%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3-single/1537523524"
+    }
+   ]
+  },
+  {
+   "title": "Delight",
+   "kind": "Album",
+   "date": "2013-05-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/delight/1538277026"
+    }
+   ]
+  },
+  {
+   "title": "ミラクル",
+   "kind": "Single",
+   "date": "2013-04-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%9F%E3%83%A9%E3%82%AF%E3%83%AB-ep/1537446749"
+    }
+   ]
+  },
+  {
+   "title": "ホイッスル〜君と過ごした日々〜(初回B)",
+   "kind": "EP",
+   "date": "2013-01-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%9B%E3%82%A4%E3%83%83%E3%82%B9%E3%83%AB-%E5%90%9B%E3%81%A8%E9%81%8E%E3%81%94%E3%81%97%E3%81%9F%E6%97%A5%E3%80%85-%E5%88%9D%E5%9B%9Eb-ep/1537521308"
+    }
+   ]
+  },
+  {
+   "title": "ホイッスル〜君と過ごした日々〜(初回A)",
+   "kind": "EP",
+   "date": "2013-01-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%9B%E3%82%A4%E3%83%83%E3%82%B9%E3%83%AB-%E5%90%9B%E3%81%A8%E9%81%8E%E3%81%94%E3%81%97%E3%81%9F%E6%97%A5%E3%80%85-%E5%88%9D%E5%9B%9Ea-ep/1537521029"
+    }
+   ]
+  },
+  {
+   "title": "ホイッスル〜君と過ごした日々〜",
+   "kind": "Single",
+   "date": "2013-01-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id589344807"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4988009081052/"
+    }
+   ]
+  },
+  {
+   "title": "ヒカリヘ instrumental 〜piano version〜",
+   "kind": "Single",
+   "date": "2012-08-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%92%E3%82%AB%E3%83%AA%E3%83%98-instrumental-piano-version-single/1537512452"
+    }
+   ]
+  },
+  {
+   "title": "ヒカリヘ instrumental 〜acoustic guitar version〜",
+   "kind": "Single",
+   "date": "2012-08-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%92%E3%82%AB%E3%83%AA%E3%83%98-instrumental-acoustic-guitar-version-single/1537512417"
+    }
+   ]
+  },
+  {
+   "title": "ヒカリヘ",
+   "kind": "Single",
+   "date": "2012-08-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%92%E3%82%AB%E3%83%AA%E3%83%98-from-the-first-take-single/1592221255"
+    }
+   ]
+  },
+  {
+   "title": "guitarium",
+   "kind": "Album",
+   "date": "2012-03-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/guitarium/1537437899"
+    }
+   ]
+  },
+  {
+   "title": "片想い",
+   "kind": "Single",
+   "date": "2012-02-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%89%87%E6%83%B3%E3%81%84-with-ensemble-single/1698140103"
+    }
+   ]
+  },
+  {
+   "title": "FRiDAY-MA-MAGiC",
+   "kind": "Single",
+   "date": "2011-09-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/friday-ma-magic-ep/1537512996"
+    }
+   ]
+  },
+  {
+   "title": "441",
+   "kind": "Single",
+   "date": "2011-06-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/441-ep/1537512635"
+    }
+   ]
+  },
+  {
+   "title": "guitarissimo",
+   "kind": "Album",
+   "date": "2011-04-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/guitarissimo/1537431823"
+    }
+   ]
+  },
+  {
+   "title": "春になったら",
+   "kind": "Single",
+   "date": "2011-02-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%98%A5%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%9F%E3%82%89-single/1537428626"
+    }
+   ]
+  },
+  {
+   "title": "オトシモノ",
+   "kind": "Single",
+   "date": "2010-12-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AA%E3%83%88%E3%82%B7%E3%83%A2%E3%83%8E-ep/1537424211"
+    }
+   ]
+  },
+  {
+   "title": "chAngE",
+   "kind": "Single",
+   "date": "2010-09-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/change-ep/1537419723"
+    }
+   ]
+  },
+  {
+   "title": "僕が僕であるために",
+   "kind": "Single",
+   "date": "2010-08-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%83%95%E3%81%8C%E5%83%95%E3%81%A7%E3%81%82%E3%82%8B%E3%81%9F%E3%82%81%E3%81%AB-single/1538458090"
+    }
+   ]
+  },
+  {
+   "title": "リトルガール",
+   "kind": "Single",
+   "date": "2010-06-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%AA%E3%83%88%E3%83%AB%E3%82%AC%E3%83%BC%E3%83%AB-ep/1537417410"
+    }
+   ]
+  },
+  {
+   "title": "don't cry anymore",
+   "kind": "Single",
+   "date": "2010-03-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dont-cry-anymore-ep/1537414675"
+    }
+   ]
+  },
+  {
+   "title": "Vol. 1 White Angel '07",
+   "kind": "Single",
+   "date": "2008-11-10",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174201af6bf265849b54d2e6e26",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.miwa-web.com/"
+  },
+  {
+   "type": "official",
+   "url": "http://www.sonymusic.co.jp/artist/miwa/"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/miwa-guitar/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/miwastaff"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/miwa_official_38/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UC9cz0t8P3VkTHY7xjbS8zHA"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/3R3WEsfL1WC1zLiz3XG9K5"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/410547012"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/1118254"
+  },
+  {
+   "type": "tidal",
+   "url": "https://tidal.com/artist/82139731"
+  }
+ ],
+ "updated": "2026-12-16"
+}

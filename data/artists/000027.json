@@ -1,0 +1,274 @@
+{
+ "id": 27,
+ "name": "Origa",
+ "kana": "オリガ",
+ "roma": "Origa",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q259884",
+ "mbid": "b5536488-a4da-4e87-9779-d5351c00729d",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "My Way",
+   "kind": "Single",
+   "date": "2016-01-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/my-way/1088508462"
+    }
+   ]
+  },
+  {
+   "title": "all about ORIGA 1994 - 2014",
+   "kind": "Album",
+   "date": "2015-10-21",
+   "links": []
+  },
+  {
+   "title": "Lost and Found",
+   "kind": "Album",
+   "date": "2015-10-21",
+   "links": []
+  },
+  {
+   "title": "Amon Ra",
+   "kind": "Album",
+   "date": "2013-10-04",
+   "links": []
+  },
+  {
+   "title": "THE SONGWREATH",
+   "kind": "Album",
+   "date": "2008-10-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-songwreath/1719978420"
+    }
+   ]
+  },
+  {
+   "title": "花曇り",
+   "kind": "Single",
+   "date": "2007-09-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id263642854"
+    }
+   ]
+  },
+  {
+   "title": "Fantastic Children  Ending Theme \"Mizu No Madoromi\"",
+   "kind": "Single",
+   "date": "2006-12-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fantastic-children-ending-theme-mizu-no-madoromi-single/208198125"
+    }
+   ]
+  },
+  {
+   "title": "SPIRAL",
+   "kind": "Single",
+   "date": "2006-08-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id173357065"
+    }
+   ]
+  },
+  {
+   "title": "Land of Love",
+   "kind": "Single",
+   "date": "2006-08-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id174138869"
+    }
+   ]
+  },
+  {
+   "title": "LELEYALA",
+   "kind": "Single",
+   "date": "2006-08-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id174023933"
+    }
+   ]
+  },
+  {
+   "title": "水のまどろみ",
+   "kind": "Single",
+   "date": "2004-11-21",
+   "links": []
+  },
+  {
+   "title": "AURORA",
+   "kind": "Album",
+   "date": "2003-11-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/aurora/256050491"
+    }
+   ]
+  },
+  {
+   "title": "Era of Queens",
+   "kind": "Album",
+   "date": "2003-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/era-of-queens/256036441"
+    }
+   ]
+  },
+  {
+   "title": "The Best of ORIGA",
+   "kind": "Album",
+   "date": "1999-10-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-best-of-origa/720415051"
+    }
+   ]
+  },
+  {
+   "title": "永遠。",
+   "kind": "Album",
+   "date": "1998-09-23",
+   "links": []
+  },
+  {
+   "title": "ポーリュシカ・ポーレ",
+   "kind": "Single",
+   "date": "1998-07-23",
+   "links": []
+  },
+  {
+   "title": "リラからの風",
+   "kind": "Album",
+   "date": "1996-09-11",
+   "links": []
+  },
+  {
+   "title": "Lilas Kara No Kaze",
+   "kind": "Album",
+   "date": "1996-09-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lilas-kara-no-kaze/720365491"
+    }
+   ]
+  },
+  {
+   "title": "aria",
+   "kind": "EP",
+   "date": "1996-07-03",
+   "links": []
+  },
+  {
+   "title": "Origa/Aria",
+   "kind": "EP",
+   "date": "1996-06-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/origa-aria-ep/720333391"
+    }
+   ]
+  },
+  {
+   "title": "風の中のソリテア",
+   "kind": "Single",
+   "date": "1995-06-07",
+   "links": []
+  },
+  {
+   "title": "illusia",
+   "kind": "Album",
+   "date": "1995-01-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/illusia/720365729"
+    }
+   ]
+  },
+  {
+   "title": "Crystal Winter",
+   "kind": "EP",
+   "date": "1994-11-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/crystal-winter-ep/720386910"
+    }
+   ]
+  },
+  {
+   "title": "ORIGA",
+   "kind": "Album",
+   "date": "1994-05-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/origa/720368719"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f30730553dc20913a94d8c5d",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://origamusic.com/"
+  },
+  {
+   "type": "official",
+   "url": "http://www.r-s.co.jp/origa/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/OrigaMusic"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/08pXfHf1e4hLeDz1BgmOqL"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/74584535"
+  },
+  {
+   "type": "ytmusic",
+   "url": "https://music.youtube.com/channel/UCnS0soCwkqJEMxzELigM67w"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/1842"
+  },
+  {
+   "type": "tidal",
+   "url": "https://tidal.com/artist/4366863"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/Origa"
+  }
+ ],
+ "updated": "2026-12-16"
+}

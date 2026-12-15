@@ -1,0 +1,1519 @@
+{
+ "id": 29,
+ "name": "中島みゆき",
+ "kana": "なかじま みゆき",
+ "roma": "Miyuki Nakajima",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "北海道",
+ "qid": "Q1323453",
+ "mbid": "75312493-4d98-498e-8d75-62f88ceaf55c",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "一樹",
+   "kind": "Single",
+   "date": "2025-11-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%B8%80%E6%A8%B9-single/1852395883"
+    }
+   ]
+  },
+  {
+   "title": "中島みゆき コンサート「歌会 VOL.1」",
+   "kind": "Album",
+   "date": "2025-03-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%B8%AD%E5%B3%B6%E3%81%BF%E3%82%86%E3%81%8D-%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%BC%E3%83%88-%E6%AD%8C%E4%BC%9A-vol-1-live-selection/1797455160"
+    }
+   ]
+  },
+  {
+   "title": "心音(しんおん)",
+   "kind": "Single",
+   "date": "2023-09-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%BF%83%E9%9F%B3-%E3%81%97%E3%82%93%E3%81%8A%E3%82%93-single/1705355994"
+    }
+   ]
+  },
+  {
+   "title": "世界が違って見える日",
+   "kind": "Album",
+   "date": "2023-03-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%B8%96%E7%95%8C%E3%81%8C%E9%81%95%E3%81%A3%E3%81%A6%E8%A6%8B%E3%81%88%E3%82%8B%E6%97%A5/1671723786"
+    }
+   ]
+  },
+  {
+   "title": "倶に/銀の龍の背に乗って",
+   "kind": "Single",
+   "date": "2022-12-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1654654112"
+    }
+   ]
+  },
+  {
+   "title": "倶(とも)に/銀の龍の背に乗って",
+   "kind": "Single",
+   "date": "2022-12-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%80%B6-%E3%81%A8%E3%82%82-%E3%81%AB-%E9%8A%80%E3%81%AE%E9%BE%8D%E3%81%AE%E8%83%8C%E3%81%AB%E4%B9%97%E3%81%A3%E3%81%A6-single/1654654112"
+    }
+   ]
+  },
+  {
+   "title": "２０２０ラスト・ツアー「結果オーライ」",
+   "kind": "Album",
+   "date": "2022-02-02",
+   "links": []
+  },
+  {
+   "title": "中島みゆき 2020ラスト・ツアー「結果オーライ」 (LIVE)",
+   "kind": "Album",
+   "date": "2022-02-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%B8%AD%E5%B3%B6%E3%81%BF%E3%82%86%E3%81%8D-2020%E3%83%A9%E3%82%B9%E3%83%88-%E3%83%84%E3%82%A2%E3%83%BC-%E7%B5%90%E6%9E%9C%E3%82%AA%E3%83%BC%E3%83%A9%E3%82%A4-live/1605723116"
+    }
+   ]
+  },
+  {
+   "title": "ここにいるよ",
+   "kind": "Album",
+   "date": "2020-12-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%93%E3%81%93%E3%81%AB%E3%81%84%E3%82%8B%E3%82%88/1539136575"
+    }
+   ]
+  },
+  {
+   "title": "CONTRALTO",
+   "kind": "Album",
+   "date": "2020-01-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/contralto/1491872953"
+    }
+   ]
+  },
+  {
+   "title": "離郷の歌/進化樹",
+   "kind": "Single",
+   "date": "2019-09-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%9B%A2%E9%83%B7%E3%81%AE%E6%AD%8C-%E9%80%B2%E5%8C%96%E6%A8%B9-single/1479853764"
+    }
+   ]
+  },
+  {
+   "title": "中島みゆき ライブ リクエスト ‐歌旅・縁会・一会‐",
+   "kind": "Album",
+   "date": "2018-12-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%B8%AD%E5%B3%B6%E3%81%BF%E3%82%86%E3%81%8D-%E3%83%A9%E3%82%A4%E3%83%96-%E3%83%AA%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88-%E6%AD%8C%E6%97%85-%E7%B8%81%E4%BC%9A-%E4%B8%80%E4%BC%9A/1445988326"
+    }
+   ]
+  },
+  {
+   "title": "夜を往け(リマスター)",
+   "kind": "Album",
+   "date": "2018-05-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%9C%E3%82%92%E5%BE%80%E3%81%91-%E3%83%AA%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC/1371215274"
+    }
+   ]
+  },
+  {
+   "title": "中島みゆき(リマスター)",
+   "kind": "Album",
+   "date": "2018-05-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%B8%AD%E5%B3%B6%E3%81%BF%E3%82%86%E3%81%8D-%E3%83%AA%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC/1370778750"
+    }
+   ]
+  },
+  {
+   "title": "御色なおし(リマスター)",
+   "kind": "Album",
+   "date": "2018-04-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%BE%A1%E8%89%B2%E3%81%AA%E3%81%8A%E3%81%97-%E3%83%AA%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC/1362966283"
+    }
+   ]
+  },
+  {
+   "title": "寒水魚(リマスター)",
+   "kind": "Album",
+   "date": "2018-04-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%AF%92%E6%B0%B4%E9%AD%9A-%E3%83%AA%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC/1362936477"
+    }
+   ]
+  },
+  {
+   "title": "予感(リマスター)",
+   "kind": "Album",
+   "date": "2018-04-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%BA%88%E6%84%9F-%E3%83%AA%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC/1362952155"
+    }
+   ]
+  },
+  {
+   "title": "親愛なる者へ(リマスター)",
+   "kind": "Album",
+   "date": "2018-03-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%A6%AA%E6%84%9B%E3%81%AA%E3%82%8B%E8%80%85%E3%81%B8-%E3%83%AA%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC/1352149577"
+    }
+   ]
+  },
+  {
+   "title": "私の声が聞こえますか(リマスター)",
+   "kind": "Album",
+   "date": "2018-03-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%A7%81%E3%81%AE%E5%A3%B0%E3%81%8C%E8%81%9E%E3%81%93%E3%81%88%E3%81%BE%E3%81%99%E3%81%8B-%E3%83%AA%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC/1351714287"
+    }
+   ]
+  },
+  {
+   "title": "生きていてもいいですか(リマスター)",
+   "kind": "Album",
+   "date": "2018-03-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%94%9F%E3%81%8D%E3%81%A6%E3%81%84%E3%81%A6%E3%82%82%E3%81%84%E3%81%84%E3%81%A7%E3%81%99%E3%81%8B-%E3%83%AA%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC/1352154500"
+    }
+   ]
+  },
+  {
+   "title": "愛していると云ってくれ(リマスター)",
+   "kind": "Album",
+   "date": "2018-03-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%84%9B%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E3%81%A8%E4%BA%91%E3%81%A3%E3%81%A6%E3%81%8F%E3%82%8C-%E3%83%AA%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC/1351745803"
+    }
+   ]
+  },
+  {
+   "title": "みんな去(い)ってしまった(リマスター)",
+   "kind": "Album",
+   "date": "2018-03-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%BF%E3%82%93%E3%81%AA%E5%8E%BB-%E3%81%84-%E3%81%A3%E3%81%A6%E3%81%97%E3%81%BE%E3%81%A3%E3%81%9F-%E3%83%AA%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC/1351738053"
+    }
+   ]
+  },
+  {
+   "title": "おかえりなさい(リマスター)",
+   "kind": "Album",
+   "date": "2018-03-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%8A%E3%81%8B%E3%81%88%E3%82%8A%E3%81%AA%E3%81%95%E3%81%84-%E3%83%AA%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC/1352151169"
+    }
+   ]
+  },
+  {
+   "title": "あ・り・が・と・う(リマスター)",
+   "kind": "Album",
+   "date": "2018-03-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82-%E3%82%8A-%E3%81%8C-%E3%81%A8-%E3%81%86-%E3%83%AA%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC/1351739545"
+    }
+   ]
+  },
+  {
+   "title": "相聞",
+   "kind": "Album",
+   "date": "2017-11-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%9B%B8%E8%81%9E/1311082115"
+    }
+   ]
+  },
+  {
+   "title": "慕情",
+   "kind": "Single",
+   "date": "2017-08-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%85%95%E6%83%85-single/1269048892"
+    }
+   ]
+  },
+  {
+   "title": "中島みゆき・21世紀ベストセレクション『前途』",
+   "kind": "Album",
+   "date": "2016-11-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%B8%AD%E5%B3%B6%E3%81%BF%E3%82%86%E3%81%8D-21%E4%B8%96%E7%B4%80%E3%83%99%E3%82%B9%E3%83%88%E3%82%BB%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3-%E5%89%8D%E9%80%94/1170392456"
+    }
+   ]
+  },
+  {
+   "title": "中島みゆき Concert 「一会」(いちえ)2015~2016 ‐ LIVE SELECTION ‐",
+   "kind": "Album",
+   "date": "2016-11-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%B8%AD%E5%B3%B6%E3%81%BF%E3%82%86%E3%81%8D-concert-%E4%B8%80%E4%BC%9A-%E3%81%84%E3%81%A1%E3%81%88-2015-2016-live-selection/1170395603"
+    }
+   ]
+  },
+  {
+   "title": "組曲 (Suite)",
+   "kind": "Album",
+   "date": "2015-11-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%B5%84%E6%9B%B2-suite/1053090644"
+    }
+   ]
+  },
+  {
+   "title": "問題集",
+   "kind": "Album",
+   "date": "2014-11-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%95%8F%E9%A1%8C%E9%9B%86/934250421"
+    }
+   ]
+  },
+  {
+   "title": "麦の唄",
+   "kind": "Single",
+   "date": "2014-10-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%BA%A6%E3%81%AE%E5%94%84-single/929416926"
+    }
+   ]
+  },
+  {
+   "title": "縁会 2012〜3 -LIVE SELECTION-",
+   "kind": "Album",
+   "date": "2014-10-29",
+   "links": []
+  },
+  {
+   "title": "中島みゆき「縁会」2012~3",
+   "kind": "Album",
+   "date": "2014-10-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%B8%AD%E5%B3%B6%E3%81%BF%E3%82%86%E3%81%8D-%E7%B8%81%E4%BC%9A-2012-3-live-selection/929417464"
+    }
+   ]
+  },
+  {
+   "title": "十二単〜Singles 4〜",
+   "kind": "Album",
+   "date": "2013-11-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/738992694"
+    }
+   ]
+  },
+  {
+   "title": "常夜灯",
+   "kind": "Album",
+   "date": "2012-10-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%B8%B8%E5%A4%9C%E7%81%AF/569752231"
+    }
+   ]
+  },
+  {
+   "title": "恩知らず",
+   "kind": "Single",
+   "date": "2012-10-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%81%A9%E7%9F%A5%E3%82%89%E3%81%9A-single/1654007963"
+    }
+   ]
+  },
+  {
+   "title": "荒野より",
+   "kind": "Album",
+   "date": "2011-11-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%8D%92%E9%87%8E%E3%82%88%E3%82%8A/474729116"
+    }
+   ]
+  },
+  {
+   "title": "荒野より",
+   "kind": "Single",
+   "date": "2011-10-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%8D%92%E9%87%8E%E3%82%88%E3%82%8A-single/1654006901"
+    }
+   ]
+  },
+  {
+   "title": "真夜中の動物園",
+   "kind": "Album",
+   "date": "2010-10-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%9C%9F%E5%A4%9C%E4%B8%AD%E3%81%AE%E5%8B%95%E7%89%A9%E5%9C%92/395458483"
+    }
+   ]
+  },
+  {
+   "title": "DRAMA!",
+   "kind": "Album",
+   "date": "2009-11-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/drama/335126015"
+    }
+   ]
+  },
+  {
+   "title": "愛だけを残せ",
+   "kind": "Single",
+   "date": "2009-11-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%84%9B%E3%81%A0%E3%81%91%E3%82%92%E6%AE%8B%E3%81%9B-single/335118748"
+    }
+   ]
+  },
+  {
+   "title": "歌旅─中島みゆきコンサートツアー2007─",
+   "kind": "Album",
+   "date": "2008-06-11",
+   "links": []
+  },
+  {
+   "title": "歌旅 ー中島みゆきコンサートツアー2007ー",
+   "kind": "Album",
+   "date": "2008-06-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%AD%8C%E6%97%85-%E3%83%BC%E4%B8%AD%E5%B3%B6%E3%81%BF%E3%82%86%E3%81%8D%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%BC%E3%83%88%E3%83%84%E3%82%A2%E3%83%BC2007%E3%83%BC/295715304"
+    }
+   ]
+  },
+  {
+   "title": "I Love You, 答えてくれ",
+   "kind": "Album",
+   "date": "2007-10-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-love-you-%E7%AD%94%E3%81%88%E3%81%A6%E3%81%8F%E3%82%8C/266279818"
+    }
+   ]
+  },
+  {
+   "title": "本日、未熟者",
+   "kind": "Single",
+   "date": "2007-09-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%9C%AC%E6%97%A5-%E6%9C%AA%E7%86%9F%E8%80%85-single/263217326"
+    }
+   ]
+  },
+  {
+   "title": "一期一会",
+   "kind": "Single",
+   "date": "2007-07-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%B8%80%E6%9C%9F%E4%B8%80%E4%BC%9A-single/260253401"
+    }
+   ]
+  },
+  {
+   "title": "ララバイSINGER",
+   "kind": "Album",
+   "date": "2006-11-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%A9%E3%83%A9%E3%83%90%E3%82%A4singer/206640196"
+    }
+   ]
+  },
+  {
+   "title": "元気ですか",
+   "kind": "Album",
+   "date": "2006-06-14",
+   "links": []
+  },
+  {
+   "title": "帰れない者たちへ",
+   "kind": "Single",
+   "date": "2006-02-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%B8%B0%E3%82%8C%E3%81%AA%E3%81%84%E8%80%85%E3%81%9F%E3%81%A1%E3%81%B8-single/121926371"
+    }
+   ]
+  },
+  {
+   "title": "転生",
+   "kind": "Album",
+   "date": "2005-11-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%BB%A2%E7%94%9F/118596162"
+    }
+   ]
+  },
+  {
+   "title": "中島みゆきライヴ! Live At Sony Pictures Studios In L.A.",
+   "kind": "Album",
+   "date": "2005-03-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%B8%AD%E5%B3%B6%E3%81%BF%E3%82%86%E3%81%8D%E3%83%A9%E3%82%A4%E3%83%B4-live-at-sony-pictures-studios-in-l-a/118989417"
+    }
+   ]
+  },
+  {
+   "title": "中島みゆきライブ！ Live at Sony Pictures Studios in L.A.",
+   "kind": "Album",
+   "date": "2005-03-23",
+   "links": []
+  },
+  {
+   "title": "いまのきもち",
+   "kind": "Album",
+   "date": "2004-11-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%84%E3%81%BE%E3%81%AE%E3%81%8D%E3%82%82%E3%81%A1/118554005"
+    }
+   ]
+  },
+  {
+   "title": "恋文",
+   "kind": "Album",
+   "date": "2003-11-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%81%8B%E6%96%87/118548864"
+    }
+   ]
+  },
+  {
+   "title": "Dr. コトー診療所",
+   "kind": "Album",
+   "date": "2003-08-20",
+   "links": []
+  },
+  {
+   "title": "銀の龍の背に乗って",
+   "kind": "Single",
+   "date": "2003-07-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6tRmNJDPYqrTdCVakff4YK"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1654002740"
+    }
+   ]
+  },
+  {
+   "title": "おとぎばなし-Fairy Ring-",
+   "kind": "Album",
+   "date": "2002-10-23",
+   "links": []
+  },
+  {
+   "title": "おとぎばなし",
+   "kind": "Album",
+   "date": "2002-10-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%8A%E3%81%A8%E3%81%8E%E3%81%B0%E3%81%AA%E3%81%97-fairy-ring/118542969"
+    }
+   ]
+  },
+  {
+   "title": "中島みゆき的アジアン・カバーズ",
+   "kind": "Album",
+   "date": "2002-10-02",
+   "links": []
+  },
+  {
+   "title": "Singles 2000",
+   "kind": "Album",
+   "date": "2002-04-17",
+   "links": []
+  },
+  {
+   "title": "Singles 2000 (リマスター 2025)",
+   "kind": "Album",
+   "date": "2002-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/singles-2000-%E3%83%AA%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC-2025/1858129460"
+    }
+   ]
+  },
+  {
+   "title": "月",
+   "kind": "Album",
+   "date": "2001-11-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%9C%88-wings/118537889"
+    }
+   ]
+  },
+  {
+   "title": "日",
+   "kind": "Album",
+   "date": "2001-11-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%97%A5-wings/118476642"
+    }
+   ]
+  },
+  {
+   "title": "心守歌",
+   "kind": "Album",
+   "date": "2001-09-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%BF%83%E5%AE%88%E6%AD%8C/118986020"
+    }
+   ]
+  },
+  {
+   "title": "miss M.(リマスター)",
+   "kind": "Album",
+   "date": "2001-04-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/miss-m-%E3%83%AA%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC/1363012475"
+    }
+   ]
+  },
+  {
+   "title": "短篇集",
+   "kind": "Album",
+   "date": "2000-10-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%9F%AD%E7%AF%87%E9%9B%86/118978547"
+    }
+   ]
+  },
+  {
+   "title": "地上の星 / ヘッドライト・テールライト",
+   "kind": "Single",
+   "date": "2000-07-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%9C%B0%E4%B8%8A%E3%81%AE%E6%98%9F-%E3%83%98%E3%83%83%E3%83%89%E3%83%A9%E3%82%A4%E3%83%88-%E3%83%86%E3%83%BC%E3%83%AB%E3%83%A9%E3%82%A4%E3%83%88-single/107233730"
+    }
+   ]
+  },
+  {
+   "title": "地上の星",
+   "kind": "Single",
+   "date": "2000-07-19",
+   "links": []
+  },
+  {
+   "title": "月-WINGS",
+   "kind": "Album",
+   "date": "1999-11-03",
+   "links": []
+  },
+  {
+   "title": "日-WINGS",
+   "kind": "Album",
+   "date": "1999-11-03",
+   "links": []
+  },
+  {
+   "title": "大銀幕",
+   "kind": "Album",
+   "date": "1998-11-06",
+   "links": []
+  },
+  {
+   "title": "瞬きもせず",
+   "kind": "Single",
+   "date": "1998-10-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%9E%AC%E3%81%8D%E3%82%82%E3%81%9B%E3%81%9A-single/1654001496"
+    }
+   ]
+  },
+  {
+   "title": "命の別名",
+   "kind": "Single",
+   "date": "1998-02-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%91%BD%E3%81%AE%E5%88%A5%E5%90%8D-single/1654000186"
+    }
+   ]
+  },
+  {
+   "title": "わたしの子供になりなさい",
+   "kind": "Album",
+   "date": "1998-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%8F%E3%81%9F%E3%81%97%E3%81%AE%E5%AD%90%E4%BE%9B%E3%81%AB%E3%81%AA%E3%82%8A%E3%81%AA%E3%81%95%E3%81%84/118335042"
+    }
+   ]
+  },
+  {
+   "title": "中島みゆき SONG LIBRARY 2",
+   "kind": "Album",
+   "date": "1997-11-19",
+   "links": []
+  },
+  {
+   "title": "愛情物語",
+   "kind": "Single",
+   "date": "1997-11-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%84%9B%E6%83%85%E7%89%A9%E8%AA%9E-single/1653998466"
+    }
+   ]
+  },
+  {
+   "title": "たかが愛",
+   "kind": "Single",
+   "date": "1996-11-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%9F%E3%81%8B%E3%81%8C%E6%84%9B-single/1653997944"
+    }
+   ]
+  },
+  {
+   "title": "大吟醸",
+   "kind": "Album",
+   "date": "1996-03-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%A7%E5%90%9F%E9%86%B8/738998559"
+    }
+   ]
+  },
+  {
+   "title": "パラダイス・カフェ",
+   "kind": "Album",
+   "date": "1996-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%91%E3%83%A9%E3%83%80%E3%82%A4%E3%82%B9-%E3%82%AB%E3%83%95%E3%82%A7/118470999"
+    }
+   ]
+  },
+  {
+   "title": "旅人のうた",
+   "kind": "Single",
+   "date": "1995-05-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%97%85%E4%BA%BA%E3%81%AE%E3%81%86%E3%81%9F-single/1653996466"
+    }
+   ]
+  },
+  {
+   "title": "10 WINGS",
+   "kind": "Album",
+   "date": "1995-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/10-wings/118465778"
+    }
+   ]
+  },
+  {
+   "title": "空と君のあいだに/ファイト!",
+   "kind": "Single",
+   "date": "1994-05-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%A9%BA%E3%81%A8%E5%90%9B%E3%81%AE%E3%81%82%E3%81%84%E3%81%A0%E3%81%AB-%E3%83%95%E3%82%A1%E3%82%A4%E3%83%88-single/1653993348"
+    }
+   ]
+  },
+  {
+   "title": "空と君のあいだに",
+   "kind": "Single",
+   "date": "1994-05-14",
+   "links": []
+  },
+  {
+   "title": "Singles II",
+   "kind": "Album",
+   "date": "1994-04-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/singles-ii/642692820"
+    }
+   ]
+  },
+  {
+   "title": "LOVE OR NOTHING",
+   "kind": "Album",
+   "date": "1994-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-or-nothing/118464161"
+    }
+   ]
+  },
+  {
+   "title": "美雪集II －原曲流行極品－",
+   "kind": "Album",
+   "date": "1994",
+   "links": []
+  },
+  {
+   "title": "時代／最後の女神",
+   "kind": "Single",
+   "date": "1993-12-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%99%82%E4%BB%A3-%E6%9C%80%E5%BE%8C%E3%81%AE%E5%A5%B3%E7%A5%9E-single/1653991583"
+    }
+   ]
+  },
+  {
+   "title": "時代-Time goes around-",
+   "kind": "Album",
+   "date": "1993-10-21",
+   "links": []
+  },
+  {
+   "title": "ジェラシー・ジェラシー",
+   "kind": "Single",
+   "date": "1993-04-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B8%E3%82%A7%E3%83%A9%E3%82%B7%E3%83%BC-%E3%82%B8%E3%82%A7%E3%83%A9%E3%82%B7%E3%83%BC-single/1653989738"
+    }
+   ]
+  },
+  {
+   "title": "美雪集 －原曲流行極品－",
+   "kind": "Album",
+   "date": "1993-02-15",
+   "links": []
+  },
+  {
+   "title": "時代",
+   "kind": "Album",
+   "date": "1993-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%99%82%E4%BB%A3-time-goes-around/118446782"
+    }
+   ]
+  },
+  {
+   "title": "EAST ASIA",
+   "kind": "Album",
+   "date": "1992-10-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/east-asia/118407750"
+    }
+   ]
+  },
+  {
+   "title": "浅い眠り",
+   "kind": "Single",
+   "date": "1992-07-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B5%85%E3%81%84%E7%9C%A0%E3%82%8A-single/1653986185"
+    }
+   ]
+  },
+  {
+   "title": "Best Selection Ⅱ",
+   "kind": "Album",
+   "date": "1992-04-01",
+   "links": []
+  },
+  {
+   "title": "誕生／Maybe",
+   "kind": "Single",
+   "date": "1992-03-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%AA%95%E7%94%9F-maybe-single/1653984312"
+    }
+   ]
+  },
+  {
+   "title": "トーキョー迷子",
+   "kind": "Single",
+   "date": "1991-06-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%88%E3%83%BC%E3%82%AD%E3%83%A7%E3%83%BC%E8%BF%B7%E5%AD%90-single/1653982052"
+    }
+   ]
+  },
+  {
+   "title": "歌でしか言えない",
+   "kind": "Album",
+   "date": "1991-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%AD%8C%E3%81%A7%E3%81%97%E3%81%8B%E8%A8%80%E3%81%88%E3%81%AA%E3%81%84/118376870"
+    }
+   ]
+  },
+  {
+   "title": "With",
+   "kind": "Single",
+   "date": "1990-08-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/with-single/1653980717"
+    }
+   ]
+  },
+  {
+   "title": "夜を往け",
+   "kind": "Album",
+   "date": "1990-06-13",
+   "links": []
+  },
+  {
+   "title": "回帰熱(リマスター)",
+   "kind": "Album",
+   "date": "1989-11-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%9B%9E%E5%B8%B0%E7%86%B1-%E3%83%AA%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC/1371206909"
+    }
+   ]
+  },
+  {
+   "title": "回帰熱",
+   "kind": "Album",
+   "date": "1989-11-15",
+   "links": []
+  },
+  {
+   "title": "中島みゆき PRESENTS BEST SELECTION 16",
+   "kind": "Album",
+   "date": "1989-03-21",
+   "links": []
+  },
+  {
+   "title": "あした",
+   "kind": "Single",
+   "date": "1989-03-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%81%97%E3%81%9F-single/1653978550"
+    }
+   ]
+  },
+  {
+   "title": "グッバイ ガール(リマスター)",
+   "kind": "Album",
+   "date": "1988-11-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B0%E3%83%83%E3%83%90%E3%82%A4-%E3%82%AC%E3%83%BC%E3%83%AB-%E3%83%AA%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC/1370795244"
+    }
+   ]
+  },
+  {
+   "title": "グッバイ ガール",
+   "kind": "Album",
+   "date": "1988-11-16",
+   "links": []
+  },
+  {
+   "title": "涙—Made in tears—",
+   "kind": "Single",
+   "date": "1988-10-21",
+   "links": []
+  },
+  {
+   "title": "涙",
+   "kind": "Single",
+   "date": "1988-10-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B6%99-made-in-tears-single/1653977311"
+    }
+   ]
+  },
+  {
+   "title": "中島みゆき",
+   "kind": "Album",
+   "date": "1988-03-16",
+   "links": []
+  },
+  {
+   "title": "仮面",
+   "kind": "Single",
+   "date": "1988-02-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%BB%AE%E9%9D%A2-single/1653976151"
+    }
+   ]
+  },
+  {
+   "title": "御機嫌如何",
+   "kind": "Single",
+   "date": "1987-10-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%BE%A1%E6%A9%9F%E5%AB%8C%E5%A6%82%E4%BD%95-single/1653974121"
+    }
+   ]
+  },
+  {
+   "title": "Singles (リマスター 2024)",
+   "kind": "Album",
+   "date": "1987-08-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/singles-%E3%83%AA%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC-2024/1722183503"
+    }
+   ]
+  },
+  {
+   "title": "Singles",
+   "kind": "Album",
+   "date": "1987-08-21",
+   "links": []
+  },
+  {
+   "title": "歌暦",
+   "kind": "Album",
+   "date": "1987-02-21",
+   "links": []
+  },
+  {
+   "title": "36.5℃(リマスター)",
+   "kind": "Album",
+   "date": "1986-12-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/36-5-%E3%83%AA%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC/1370749549"
+    }
+   ]
+  },
+  {
+   "title": "やまねこ",
+   "kind": "Single",
+   "date": "1986-11-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%84%E3%81%BE%E3%81%AD%E3%81%93-single/1653971831"
+    }
+   ]
+  },
+  {
+   "title": "36.5℃",
+   "kind": "Album",
+   "date": "1986-11-12",
+   "links": []
+  },
+  {
+   "title": "見返り美人",
+   "kind": "Single",
+   "date": "1986-09-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%A6%8B%E8%BF%94%E3%82%8A%E7%BE%8E%E4%BA%BA-single/1653970067"
+    }
+   ]
+  },
+  {
+   "title": "COLD FAREWELL",
+   "kind": "Album",
+   "date": "1986-08",
+   "links": []
+  },
+  {
+   "title": "あたいの夏休み",
+   "kind": "Single",
+   "date": "1986-06-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%81%9F%E3%81%84%E3%81%AE%E5%A4%8F%E4%BC%91%E3%81%BF-single/1653968730"
+    }
+   ]
+  },
+  {
+   "title": "中島みゆき THE BEST",
+   "kind": "Album",
+   "date": "1986-01-05",
+   "links": []
+  },
+  {
+   "title": "つめたい別れ",
+   "kind": "Single",
+   "date": "1985-12-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%A4%E3%82%81%E3%81%9F%E3%81%84%E5%88%A5%E3%82%8C-single/1653965544"
+    }
+   ]
+  },
+  {
+   "title": "miss M.",
+   "kind": "Album",
+   "date": "1985-11-07",
+   "links": []
+  },
+  {
+   "title": "孤独の肖像",
+   "kind": "Single",
+   "date": "1985-09-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%AD%A4%E7%8B%AC%E3%81%AE%E8%82%96%E5%83%8F-single/1653964016"
+    }
+   ]
+  },
+  {
+   "title": "御色なおし",
+   "kind": "Album",
+   "date": "1985-04-17",
+   "links": []
+  },
+  {
+   "title": "はじめまして(リマスター)",
+   "kind": "Album",
+   "date": "1984-10-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%AF%E3%81%98%E3%82%81%E3%81%BE%E3%81%97%E3%81%A6-%E3%83%AA%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC/1362957812"
+    }
+   ]
+  },
+  {
+   "title": "はじめまして",
+   "kind": "Album",
+   "date": "1984-10-24",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000019/YCCW-10339/"
+    }
+   ]
+  },
+  {
+   "title": "ひとり",
+   "kind": "Single",
+   "date": "1984-03-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%B2%E3%81%A8%E3%82%8A-single/1653963106"
+    }
+   ]
+  },
+  {
+   "title": "あの娘",
+   "kind": "Single",
+   "date": "1983-10-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%81%AE%E5%A8%98-single/1653956081"
+    }
+   ]
+  },
+  {
+   "title": "予感",
+   "kind": "Album",
+   "date": "1983-03-05",
+   "links": []
+  },
+  {
+   "title": "横恋慕",
+   "kind": "Single",
+   "date": "1982-09-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%A8%AA%E6%81%8B%E6%85%95-single/1653954193"
+    }
+   ]
+  },
+  {
+   "title": "誘惑",
+   "kind": "Single",
+   "date": "1982-04-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%AA%98%E6%83%91-single/1653953352"
+    }
+   ]
+  },
+  {
+   "title": "寒水魚",
+   "kind": "Album",
+   "date": "1982-03-21",
+   "links": []
+  },
+  {
+   "title": "悪女",
+   "kind": "Single",
+   "date": "1981-10-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%82%AA%E5%A5%B3-single/1653952522"
+    }
+   ]
+  },
+  {
+   "title": "あした天気になれ",
+   "kind": "Single",
+   "date": "1981-03-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%81%97%E3%81%9F%E5%A4%A9%E6%B0%97%E3%81%AB%E3%81%AA%E3%82%8C-single/1653950864"
+    }
+   ]
+  },
+  {
+   "title": "臨月(リマスター)",
+   "kind": "Album",
+   "date": "1981-03-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%87%A8%E6%9C%88-%E3%83%AA%E3%83%9E%E3%82%B9%E3%82%BF%E3%83%BC/1352157753"
+    }
+   ]
+  },
+  {
+   "title": "臨月",
+   "kind": "Album",
+   "date": "1981-03-05",
+   "links": []
+  },
+  {
+   "title": "ひとり上手",
+   "kind": "Single",
+   "date": "1980-10-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%B2%E3%81%A8%E3%82%8A%E4%B8%8A%E6%89%8B-single/1653949912"
+    }
+   ]
+  },
+  {
+   "title": "生きていてもいいですか",
+   "kind": "Album",
+   "date": "1980-04-05",
+   "links": []
+  },
+  {
+   "title": "かなしみ笑い",
+   "kind": "Single",
+   "date": "1980-02-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%8B%E3%81%AA%E3%81%97%E3%81%BF%E7%AC%91%E3%81%84-single/1653947716"
+    }
+   ]
+  },
+  {
+   "title": "おかえりなさい",
+   "kind": "Album",
+   "date": "1979-11-21",
+   "links": []
+  },
+  {
+   "title": "りばいばる",
+   "kind": "Single",
+   "date": "1979-09-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%8A%E3%81%B0%E3%81%84%E3%81%B0%E3%82%8B-single/1653946781"
+    }
+   ]
+  },
+  {
+   "title": "親愛なる者へ",
+   "kind": "Album",
+   "date": "1979-03-21",
+   "links": []
+  },
+  {
+   "title": "おもいで河",
+   "kind": "Single",
+   "date": "1978-08-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%8A%E3%82%82%E3%81%84%E3%81%A7%E6%B2%B3-single/1653945731"
+    }
+   ]
+  },
+  {
+   "title": "愛していると云ってくれ",
+   "kind": "Album",
+   "date": "1978-04-10",
+   "links": []
+  },
+  {
+   "title": "わかれうた",
+   "kind": "Single",
+   "date": "1977-09-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%8F%E3%81%8B%E3%82%8C%E3%81%86%E3%81%9F-single/1653944656"
+    }
+   ]
+  },
+  {
+   "title": "あ・り・が・と・う",
+   "kind": "Album",
+   "date": "1977-06-25",
+   "links": []
+  },
+  {
+   "title": "みんな去ってしまった",
+   "kind": "Album",
+   "date": "1976-10-25",
+   "links": []
+  },
+  {
+   "title": "夜風の中から",
+   "kind": "Single",
+   "date": "1976-07-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%9C%E9%A2%A8%E3%81%AE%E4%B8%AD%E3%81%8B%E3%82%89-single/1653917658"
+    }
+   ]
+  },
+  {
+   "title": "私の声が聞こえますか",
+   "kind": "Album",
+   "date": "1976-04-25",
+   "links": []
+  },
+  {
+   "title": "こんばんわ",
+   "kind": "Single",
+   "date": "1976-03-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%93%E3%82%93%E3%81%B0%E3%82%93%E3%82%8F-single/1653913948"
+    }
+   ]
+  },
+  {
+   "title": "時代",
+   "kind": "Single",
+   "date": "1975-12-21",
+   "links": []
+  },
+  {
+   "title": "傷ついた翼",
+   "kind": "Single",
+   "date": "1975-12-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%82%B7%E3%81%A4%E3%81%84%E3%81%9F%E7%BF%BC-single/1653912450"
+    }
+   ]
+  },
+  {
+   "title": "アザミ嬢のララバイ",
+   "kind": "Single",
+   "date": "1975-09-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A2%E3%82%B6%E3%83%9F%E5%AC%A2%E3%81%AE%E3%83%A9%E3%83%A9%E3%83%90%E3%82%A4-single/1653909074"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174df198b8c6f14f8d540b19720",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://www.miyuki.jp/"
+  },
+  {
+   "type": "official",
+   "url": "https://www.yah.ne.jp/nakajima/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/miyuki_staff"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UChmEixJeXYHpboT5ZuXzP-A"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/5wtqqj6bdvig0K8re8kZ3O"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/41759082"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%B3%B6%E3%81%BF%E3%82%86%E3%81%8D"
+  }
+ ],
+ "updated": "2026-12-16"
+}

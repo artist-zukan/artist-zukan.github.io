@@ -1,0 +1,1685 @@
+{
+ "id": 7,
+ "name": "福山雅治",
+ "kana": "ふくやま まさはる",
+ "roma": "Masaharu Fukuyama",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "長崎県",
+ "qid": "Q1141809",
+ "mbid": "77d17c8b-4614-4a07-b399-b13411fc2c25",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "超新星",
+   "kind": "Album",
+   "date": "2026-09-09",
+   "links": []
+  },
+  {
+   "title": "Supernova",
+   "kind": "Album",
+   "date": "2026-09-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/supernova/6808205768"
+    }
+   ]
+  },
+  {
+   "title": "Kaikou",
+   "kind": "Single",
+   "date": "2026-08-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kaikou-single/6793765847"
+    }
+   ]
+  },
+  {
+   "title": "木星",
+   "kind": "Single",
+   "date": "2025-12-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2OjSBvd09ypC6hplC75ThE"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1861447468"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/482496976"
+    }
+   ]
+  },
+  {
+   "title": "Jupiter (feat. Koshi Inaba)",
+   "kind": "Single",
+   "date": "2025-12-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/jupiter-feat-koshi-inaba-single/1861447468"
+    }
+   ]
+  },
+  {
+   "title": "龍",
+   "kind": "Single",
+   "date": "2025-11-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5CTQfbFE6YMIS2rr87bv84"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1854649055"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/475906114"
+    }
+   ]
+  },
+  {
+   "title": "Ryu",
+   "kind": "Single",
+   "date": "2025-11-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ryu-single/1854649055"
+    }
+   ]
+  },
+  {
+   "title": "万有引力",
+   "kind": "Single",
+   "date": "2025-09-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1837879647"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/461354728"
+    }
+   ]
+  },
+  {
+   "title": "Banyuinryoku",
+   "kind": "Single",
+   "date": "2025-09-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/banyuinryoku-single/1837879647"
+    }
+   ]
+  },
+  {
+   "title": "Genkai",
+   "kind": "Single",
+   "date": "2025-09-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/genkai-single/1835579171"
+    }
+   ]
+  },
+  {
+   "title": "Kusunoki-Blowing in the wind of 500 years-",
+   "kind": "Single",
+   "date": "2025-06-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kusunoki-blowing-in-the-wind-of-500-years-single/1820884575"
+    }
+   ]
+  },
+  {
+   "title": "桜坂 2024",
+   "kind": "Single",
+   "date": "2024-06-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1752037775"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/370187034"
+    }
+   ]
+  },
+  {
+   "title": "Sakurazaka 2024",
+   "kind": "Single",
+   "date": "2024-04-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sakurazaka-2024-single/1752037775"
+    }
+   ]
+  },
+  {
+   "title": "ひとみ",
+   "kind": "Single",
+   "date": "2024-02-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6re9xEtwNApBhotTyMPPyZ"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602465099447/"
+    }
+   ]
+  },
+  {
+   "title": "Hitomi",
+   "kind": "Single",
+   "date": "2024-02-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hitomi-single/1729294530"
+    }
+   ]
+  },
+  {
+   "title": "想望",
+   "kind": "Single",
+   "date": "2023-12-04",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5FximYjhARhnGEDF1A6fWZ"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602458599886/"
+    }
+   ]
+  },
+  {
+   "title": "Soubou",
+   "kind": "Single",
+   "date": "2023-12-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/soubou-single/1717721686"
+    }
+   ]
+  },
+  {
+   "title": "妖",
+   "kind": "Single",
+   "date": "2022-12-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1656337491"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602448897435/"
+    }
+   ]
+  },
+  {
+   "title": "Ayakashi",
+   "kind": "Single",
+   "date": "2022-12-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ayakashi-single/1656337491"
+    }
+   ]
+  },
+  {
+   "title": "道標 2022",
+   "kind": "Single",
+   "date": "2022-02-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2X70BUrzD0lpsRYXx1YqzD"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602445478798/"
+    }
+   ]
+  },
+  {
+   "title": "Michi Shirube 2022",
+   "kind": "Single",
+   "date": "2022-02-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/michi-shirube-2022-single/1607264596"
+    }
+   ]
+  },
+  {
+   "title": "AKIRA",
+   "kind": "Album",
+   "date": "2020-12-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1541809584"
+    }
+   ]
+  },
+  {
+   "title": "心音",
+   "kind": "Single",
+   "date": "2020-11-09",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2QECREialvBc1gxHWt5IKA"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1537750068"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602435402208/"
+    }
+   ]
+  },
+  {
+   "title": "Shinon",
+   "kind": "Single",
+   "date": "2020-11-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shinon-single/1537750068"
+    }
+   ]
+  },
+  {
+   "title": "Shounen (Live At Tokyo Dome May 27, 2018)",
+   "kind": "Single",
+   "date": "2019-02-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shounen-live-at-tokyo-dome-may-27-2018-single/1452826721"
+    }
+   ]
+  },
+  {
+   "title": "Himawari (Live At Marine Messe Fukuoka Apr. 27, 2018)",
+   "kind": "Single",
+   "date": "2019-02-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/himawari-live-at-marine-messe-fukuoka-apr-27-2018-single/1452780920"
+    }
+   ]
+  },
+  {
+   "title": "Good Night (Live At Aichi Nippongaishi Hall Mar. 14, 2018)",
+   "kind": "Single",
+   "date": "2019-02-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/good-night-live-at-aichi-nippongaishi-hall-mar-14-2018/1452780400"
+    }
+   ]
+  },
+  {
+   "title": "Double Encore (Live)",
+   "kind": "Album",
+   "date": "2019-02-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/double-encore-live/1450771575"
+    }
+   ]
+  },
+  {
+   "title": "DOUBLE ENCORE",
+   "kind": "Album",
+   "date": "2019-02-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1450771575"
+    }
+   ]
+  },
+  {
+   "title": "Ashita No Show (Live At Tokyo Dome May 26, 2018)",
+   "kind": "Single",
+   "date": "2019-02-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ashita-no-show-live-at-tokyo-dome-may-26-2018-single/1452807543"
+    }
+   ]
+  },
+  {
+   "title": "18 - Eighteen - (Live At Osaka-jo Hall Jan. 28, 2018)",
+   "kind": "Single",
+   "date": "2019-02-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/18-eighteen-live-at-osaka-jo-hall-jan-28-2018-single/1452780165"
+    }
+   ]
+  },
+  {
+   "title": "甲子園",
+   "kind": "Single",
+   "date": "2018-08-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/63lRyJcoezcLujUmtUx3IJ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1426254601"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602567981312/"
+    }
+   ]
+  },
+  {
+   "title": "Koshien",
+   "kind": "Single",
+   "date": "2018-08-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/koshien-single/1426254601"
+    }
+   ]
+  },
+  {
+   "title": "零 -ZERO-",
+   "kind": "Single",
+   "date": "2018-04-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6kNsz8bh9y5PTEm27hPXnp"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1365325092"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1006611419/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602567685036/"
+    }
+   ]
+  },
+  {
+   "title": "Zero",
+   "kind": "Single",
+   "date": "2018-04-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/zero-single/1365325092"
+    }
+   ]
+  },
+  {
+   "title": "トモエ学園",
+   "kind": "Single",
+   "date": "2017-12-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tomoe-gakuen-single/1444887574"
+    }
+   ]
+  },
+  {
+   "title": "Tomoe Gakuen",
+   "kind": "Single",
+   "date": "2017-12-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tomoe-gakuen-single/1444887574"
+    }
+   ]
+  },
+  {
+   "title": "聖域",
+   "kind": "Single",
+   "date": "2017-09-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1279201406"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602557993899/"
+    }
+   ]
+  },
+  {
+   "title": "Seiiki",
+   "kind": "EP",
+   "date": "2017-09-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/seiiki-ep/1440902373"
+    }
+   ]
+  },
+  {
+   "title": "1461 Days",
+   "kind": "Single",
+   "date": "2016-08-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1461-days-single/1444871433"
+    }
+   ]
+  },
+  {
+   "title": "1461日",
+   "kind": "Single",
+   "date": "2016-08-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1461-days-single/1444871433"
+    }
+   ]
+  },
+  {
+   "title": "福の音",
+   "kind": "Album",
+   "date": "2015-12-23",
+   "links": []
+  },
+  {
+   "title": "Fukuno Oto",
+   "kind": "Album",
+   "date": "2015-12-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fukuno-oto/1452812070"
+    }
+   ]
+  },
+  {
+   "title": "I am a HERO",
+   "kind": "Single",
+   "date": "2015-08-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-am-a-hero/1445056777"
+    }
+   ]
+  },
+  {
+   "title": "「魂リク」",
+   "kind": "Album",
+   "date": "2015-04-08",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6KnGShU4tL8tCYF9HNDHi9"
+    }
+   ]
+  },
+  {
+   "title": "Tamariku",
+   "kind": "Album",
+   "date": "2015-04-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tamariku/985898116"
+    }
+   ]
+  },
+  {
+   "title": "Nandodemohanagasakuyouni Watashiwoikiyou",
+   "kind": "Single",
+   "date": "2015-03-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nandodemohanagasakuyouni-watashiwoikiyou-single/1444999950"
+    }
+   ]
+  },
+  {
+   "title": "何度でも花が咲くように私を生きよう",
+   "kind": "Single",
+   "date": "2015-03-25",
+   "links": []
+  },
+  {
+   "title": "暁 (中国語 Ver.)",
+   "kind": "Single",
+   "date": "2014-06-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/akatsuki-chinese-ver-single/1444860784"
+    }
+   ]
+  },
+  {
+   "title": "Akatsuki (Chinese Ver.)",
+   "kind": "Single",
+   "date": "2014-06-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/akatsuki-chinese-ver-single/1444860784"
+    }
+   ]
+  },
+  {
+   "title": "HUMAN",
+   "kind": "Album",
+   "date": "2014-04-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/human/1443281804"
+    }
+   ]
+  },
+  {
+   "title": "99",
+   "kind": "Single",
+   "date": "2013-06-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/99-single/1445155111"
+    }
+   ]
+  },
+  {
+   "title": "Vs.2013 - Chikaku To Kairaku No Rasen",
+   "kind": "Single",
+   "date": "2013-06-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/vs-2013-chikaku-to-kairaku-no-rasen-single/1445129657"
+    }
+   ]
+  },
+  {
+   "title": "Galileo+",
+   "kind": "Album",
+   "date": "2013-06-26",
+   "links": []
+  },
+  {
+   "title": "誕生日には真白な百合を/Get the groove",
+   "kind": "Single",
+   "date": "2013-04-10",
+   "links": []
+  },
+  {
+   "title": "Tanjyoubiniwamashironayuriwo / Get the Groove",
+   "kind": "EP",
+   "date": "2013-04-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tanjyoubiniwamashironayuriwo-get-the-groove-ep/1445038310"
+    }
+   ]
+  },
+  {
+   "title": "Beautiful life / GAME",
+   "kind": "Single",
+   "date": "2012-10-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/beautiful-life-game/1444897731"
+    }
+   ]
+  },
+  {
+   "title": "you",
+   "kind": "Single",
+   "date": "2012-10-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/you-single/1536007740"
+    }
+   ]
+  },
+  {
+   "title": "HEAVEN",
+   "kind": "Single",
+   "date": "2012-10-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/heaven-single/1536007748"
+    }
+   ]
+  },
+  {
+   "title": "生きてる生きてく",
+   "kind": "Single",
+   "date": "2012-03-28",
+   "links": []
+  },
+  {
+   "title": "Ikiteru Ikiteku",
+   "kind": "EP",
+   "date": "2012-03-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ikiteru-ikiteku-ep/1445042243"
+    }
+   ]
+  },
+  {
+   "title": "家族になろうよ/fighting pose",
+   "kind": "Single",
+   "date": "2011-08-31",
+   "links": []
+  },
+  {
+   "title": "Kazokuninarouyo / Fighting Pose",
+   "kind": "Album",
+   "date": "2011-08-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kazokuninarouyo-fighting-pose/1444861312"
+    }
+   ]
+  },
+  {
+   "title": "THE BEST BANG!!",
+   "kind": "Album",
+   "date": "2010-11-17",
+   "links": []
+  },
+  {
+   "title": "Michishirube 2010",
+   "kind": "Single",
+   "date": "2010-11-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/michishirube-2010-single/1445137508"
+    }
+   ]
+  },
+  {
+   "title": "Kokoro Color - A Song For the Wonderful Year",
+   "kind": "Single",
+   "date": "2010-11-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kokoro-color-a-song-for-the-wonderful-year-single/1445156249"
+    }
+   ]
+  },
+  {
+   "title": "Ishikure No Pride",
+   "kind": "Single",
+   "date": "2010-11-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ishikure-no-pride-single/1445131451"
+    }
+   ]
+  },
+  {
+   "title": "蛍/少年",
+   "kind": "Single",
+   "date": "2010-08-11",
+   "links": []
+  },
+  {
+   "title": "Shonen",
+   "kind": "Single",
+   "date": "2010-08-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shonen-single/1445054059"
+    }
+   ]
+  },
+  {
+   "title": "Hotaru / Shonen",
+   "kind": "EP",
+   "date": "2010-08-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hotaru-shonen-ep/1444866262"
+    }
+   ]
+  },
+  {
+   "title": "Hotaru",
+   "kind": "Single",
+   "date": "2010-08-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hotaru-single/1445041690"
+    }
+   ]
+  },
+  {
+   "title": "はつ恋",
+   "kind": "Single",
+   "date": "2009-12-16",
+   "links": []
+  },
+  {
+   "title": "Hatsukoi",
+   "kind": "Single",
+   "date": "2009-12-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hatsukoi-single/1445030432"
+    }
+   ]
+  },
+  {
+   "title": "残響",
+   "kind": "Album",
+   "date": "2009-06-30",
+   "links": []
+  },
+  {
+   "title": "Zankyou",
+   "kind": "Album",
+   "date": "2009-06-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/zankyou/1443130791"
+    }
+   ]
+  },
+  {
+   "title": "Saiai",
+   "kind": "Single",
+   "date": "2009-06-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/saiai-single/1444886605"
+    }
+   ]
+  },
+  {
+   "title": "Gunjyou - Ultramarine",
+   "kind": "Single",
+   "date": "2009-06-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/gunjyou-ultramarine-single/1445049612"
+    }
+   ]
+  },
+  {
+   "title": "化身",
+   "kind": "Single",
+   "date": "2009-05-20",
+   "links": []
+  },
+  {
+   "title": "Keshin",
+   "kind": "Single",
+   "date": "2009-05-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/keshin-single/1445021799"
+    }
+   ]
+  },
+  {
+   "title": "想 -new love new world-",
+   "kind": "Single",
+   "date": "2008-10-22",
+   "links": []
+  },
+  {
+   "title": "So - New Love New World",
+   "kind": "EP",
+   "date": "2008-10-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/so-new-love-new-world-ep/1444891072"
+    }
+   ]
+  },
+  {
+   "title": "Ashitano Show",
+   "kind": "Single",
+   "date": "2008-10-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ashitano-show-single/1445052048"
+    }
+   ]
+  },
+  {
+   "title": "「ガリレオ」オリジナル・サウンドトラック",
+   "kind": "Album",
+   "date": "2007-11-21",
+   "links": []
+  },
+  {
+   "title": "Vs. - Chikaku To Kairaku No Rasen",
+   "kind": "Single",
+   "date": "2007-11-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/vs-chikaku-to-kairaku-no-rasen-single/1445137645"
+    }
+   ]
+  },
+  {
+   "title": "Kiss Shite",
+   "kind": "Single",
+   "date": "2007-11-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kiss-shite-single/1445128522"
+    }
+   ]
+  },
+  {
+   "title": "Kakusei Moment",
+   "kind": "Single",
+   "date": "2007-11-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kakusei-moment-single/1445129683"
+    }
+   ]
+  },
+  {
+   "title": "東京にもあったんだ/無敵のキミ",
+   "kind": "Single",
+   "date": "2007-04-11",
+   "links": []
+  },
+  {
+   "title": "Tokyonimo Attanda / Mutekino Kimi",
+   "kind": "EP",
+   "date": "2007-04-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tokyonimo-attanda-mutekino-kimi-ep/1444877762"
+    }
+   ]
+  },
+  {
+   "title": "Tokyo Nimo Attannda",
+   "kind": "Single",
+   "date": "2007-04-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tokyo-nimo-attannda-single/1444887877"
+    }
+   ]
+  },
+  {
+   "title": "The Edge of Chaos - Ai No Ichigeki",
+   "kind": "Single",
+   "date": "2006-12-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-edge-of-chaos-ai-no-ichigeki-single/1445136755"
+    }
+   ]
+  },
+  {
+   "title": "Gonen Mono",
+   "kind": "Album",
+   "date": "2006-12-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/gonen-mono/1443214989"
+    }
+   ]
+  },
+  {
+   "title": "5年モノ",
+   "kind": "Album",
+   "date": "2006-12-06",
+   "links": []
+  },
+  {
+   "title": "milk tea/美しき花",
+   "kind": "Single",
+   "date": "2006-05-24",
+   "links": []
+  },
+  {
+   "title": "Milk Tea / Utsukushiki Hana",
+   "kind": "Album",
+   "date": "2006-05-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/milk-tea-utsukushiki-hana/1445041362"
+    }
+   ]
+  },
+  {
+   "title": "Milk Tea",
+   "kind": "Single",
+   "date": "2006-05-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/milk-tea-single/1444856835"
+    }
+   ]
+  },
+  {
+   "title": "Ano Natsu Mo Sora Mo Umi Mo",
+   "kind": "Single",
+   "date": "2006-05-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ano-natsu-mo-sora-mo-umi-mo-single/1445054333"
+    }
+   ]
+  },
+  {
+   "title": "東京",
+   "kind": "Single",
+   "date": "2005-08-17",
+   "links": []
+  },
+  {
+   "title": "Tokyo",
+   "kind": "EP",
+   "date": "2005-08-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tokyo-ep/1445040767"
+    }
+   ]
+  },
+  {
+   "title": "たまには自分を褒めてやろう",
+   "kind": "Single",
+   "date": "2005-06-08",
+   "links": []
+  },
+  {
+   "title": "泣いたりしないで/RED×BLUE",
+   "kind": "Single",
+   "date": "2004-12-01",
+   "links": []
+  },
+  {
+   "title": "Red X Blue",
+   "kind": "Single",
+   "date": "2004-12-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/red-x-blue-single/1445154973"
+    }
+   ]
+  },
+  {
+   "title": "Naitarishinaide",
+   "kind": "Single",
+   "date": "2004-12-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/naitarishinaide-single/1445156780"
+    }
+   ]
+  },
+  {
+   "title": "Naitari Shinaide / Red X Blue",
+   "kind": "EP",
+   "date": "2004-12-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/naitari-shinaide-red-x-blue-ep/1444886681"
+    }
+   ]
+  },
+  {
+   "title": "虹 / ひまわり / それがすべてさ",
+   "kind": "Single",
+   "date": "2003-08-27",
+   "links": []
+  },
+  {
+   "title": "fukuyama masaharu MAGNUM COLLECTION “SLOW”",
+   "kind": "Album",
+   "date": "2003-08-27",
+   "links": []
+  },
+  {
+   "title": "Sorega Subetesa",
+   "kind": "Single",
+   "date": "2003-08-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sorega-subetesa-single/1444886507"
+    }
+   ]
+  },
+  {
+   "title": "Niji / Himawari / Sorega Subetesa",
+   "kind": "Album",
+   "date": "2003-08-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/niji-himawari-sorega-subetesa/1445039751"
+    }
+   ]
+  },
+  {
+   "title": "Niji",
+   "kind": "Single",
+   "date": "2003-08-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/niji-single/1445020629"
+    }
+   ]
+  },
+  {
+   "title": "Himawari",
+   "kind": "Single",
+   "date": "2003-08-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/himawari-single/1445046287"
+    }
+   ]
+  },
+  {
+   "title": "acoustic live best selection \"Live Fukuyamania\"",
+   "kind": "Album",
+   "date": "2001-06-27",
+   "links": []
+  },
+  {
+   "title": "f",
+   "kind": "Album",
+   "date": "2001-04-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/f/1443062464"
+    }
+   ]
+  },
+  {
+   "title": "Mikaniro No Natsuyasumi",
+   "kind": "Single",
+   "date": "2001-04-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mikaniro-no-natsuyasumi-single/1445133412"
+    }
+   ]
+  },
+  {
+   "title": "Gang★",
+   "kind": "Single",
+   "date": "2001-03-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/gang-single/1445048991"
+    }
+   ]
+  },
+  {
+   "title": "fukuyama presents MAGNUM CLASSICS 〜Kissin’ in the holy night〜",
+   "kind": "Album",
+   "date": "2000-12-06",
+   "links": []
+  },
+  {
+   "title": "HEY!",
+   "kind": "Single",
+   "date": "2000-10-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hey-ep/1444890048"
+    }
+   ]
+  },
+  {
+   "title": "桜坂",
+   "kind": "Single",
+   "date": "2000-04-26",
+   "links": []
+  },
+  {
+   "title": "Sakurazaka",
+   "kind": "Single",
+   "date": "2000-04-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sakurazaka-single/1445048910"
+    }
+   ]
+  },
+  {
+   "title": "MAGNUM COLLECTION 1999 “Dear”",
+   "kind": "Album",
+   "date": "1999-12-08",
+   "links": []
+  },
+  {
+   "title": "Squall",
+   "kind": "Single",
+   "date": "1999-11-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/squall-single/1536007138"
+    }
+   ]
+  },
+  {
+   "title": "HEAVEN / Squall",
+   "kind": "Single",
+   "date": "1999-11-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/heaven-squall-ep/1535999984"
+    }
+   ]
+  },
+  {
+   "title": "Peach!! / Heart of Xmas",
+   "kind": "Single",
+   "date": "1998-11-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/peach-heart-of-xmas-ep/1536003762"
+    }
+   ]
+  },
+  {
+   "title": "Peach!!",
+   "kind": "Single",
+   "date": "1998-11-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/peach-single/1536007608"
+    }
+   ]
+  },
+  {
+   "title": "SING A SONG",
+   "kind": "Album",
+   "date": "1998-06-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sing-a-song/1535988863"
+    }
+   ]
+  },
+  {
+   "title": "Heart / you",
+   "kind": "Single",
+   "date": "1998-04-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/heart-you-ep/1535988713"
+    }
+   ]
+  },
+  {
+   "title": "Heart",
+   "kind": "Single",
+   "date": "1998-04-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/heart-single/1536007551"
+    }
+   ]
+  },
+  {
+   "title": "Message/今 このひとときが 遠い夢のように",
+   "kind": "EP",
+   "date": "1995-10-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/message-%E4%BB%8A-%E3%81%93%E3%81%AE%E3%81%B2%E3%81%A8%E3%81%A8%E3%81%8D%E3%81%8C-%E9%81%A0%E3%81%84%E5%A4%A2%E3%81%AE%E3%82%88%E3%81%86%E3%81%AB-ep/1535989261"
+    }
+   ]
+  },
+  {
+   "title": "Message",
+   "kind": "Single",
+   "date": "1995-10-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/message-single/1536008055"
+    }
+   ]
+  },
+  {
+   "title": "M Collection 風をさがしてる",
+   "kind": "Album",
+   "date": "1995-06-09",
+   "links": []
+  },
+  {
+   "title": "HELLO",
+   "kind": "Single",
+   "date": "1995-02-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hello-single/1536007564"
+    }
+   ]
+  },
+  {
+   "title": "ON AND ON",
+   "kind": "Album",
+   "date": "1994-06-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/on-and-on/1535988786"
+    }
+   ]
+  },
+  {
+   "title": "IT’S ONLY LOVE / SORRY BABY",
+   "kind": "Single",
+   "date": "1994-03-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/its-only-love-sorry-baby-ep/1536004503"
+    }
+   ]
+  },
+  {
+   "title": "IT'S ONLY LOVE",
+   "kind": "Single",
+   "date": "1994-03-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/its-only-love-single/1536006271"
+    }
+   ]
+  },
+  {
+   "title": "遠くへ",
+   "kind": "Single",
+   "date": "1993-10-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%81%A0%E3%81%8F%E3%81%B8-single/1536007284"
+    }
+   ]
+  },
+  {
+   "title": "Marcy's Song",
+   "kind": "Single",
+   "date": "1993-10-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/marcys-song-single/1536007407"
+    }
+   ]
+  },
+  {
+   "title": "Good Luck",
+   "kind": "Single",
+   "date": "1993-10-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/good-luck-single/1536007236"
+    }
+   ]
+  },
+  {
+   "title": "Calling",
+   "kind": "Album",
+   "date": "1993-10-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/calling/1535988822"
+    }
+   ]
+  },
+  {
+   "title": "恋人",
+   "kind": "Single",
+   "date": "1993-09-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%81%8B%E4%BA%BA-single/1536007076"
+    }
+   ]
+  },
+  {
+   "title": "All My Loving / 恋人",
+   "kind": "Single",
+   "date": "1993-09-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/all-my-loving-%E6%81%8B%E4%BA%BA-ep/1536004468"
+    }
+   ]
+  },
+  {
+   "title": "All My Loving",
+   "kind": "Single",
+   "date": "1993-09-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/all-my-loving-single/1536007088"
+    }
+   ]
+  },
+  {
+   "title": "MELODY / BABY BABY",
+   "kind": "Single",
+   "date": "1993-06-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/melody-baby-baby-single/1536003843"
+    }
+   ]
+  },
+  {
+   "title": "MELODY",
+   "kind": "Single",
+   "date": "1993-06-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/melody-single/1536008136"
+    }
+   ]
+  },
+  {
+   "title": "HARD RAIN",
+   "kind": "Single",
+   "date": "1992-11-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hard-rain-single/1536007595"
+    }
+   ]
+  },
+  {
+   "title": "BOOTS",
+   "kind": "Album",
+   "date": "1992-11-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/boots/1528933986"
+    }
+   ]
+  },
+  {
+   "title": "約束の丘",
+   "kind": "Single",
+   "date": "1992-10-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%B4%84%E6%9D%9F%E3%81%AE%E4%B8%98-single/1536008011"
+    }
+   ]
+  },
+  {
+   "title": "Good night",
+   "kind": "Single",
+   "date": "1992-05-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/good-night-single/1536007070"
+    }
+   ]
+  },
+  {
+   "title": "BROS.",
+   "kind": "Album",
+   "date": "1991-11-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bros/1535988641"
+    }
+   ]
+  },
+  {
+   "title": "WOH WOW / ただ僕がかわった",
+   "kind": "Single",
+   "date": "1991-10-21",
+   "links": []
+  },
+  {
+   "title": "WOH WOW",
+   "kind": "Single",
+   "date": "1991-10-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/woh-wow-single/1536003889"
+    }
+   ]
+  },
+  {
+   "title": "LION",
+   "kind": "Album",
+   "date": "1991-03-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lion/1535988206"
+    }
+   ]
+  },
+  {
+   "title": "風をさがしてる",
+   "kind": "Single",
+   "date": "1991-02-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%A2%A8%E3%82%92%E3%81%95%E3%81%8C%E3%81%97%E3%81%A6%E3%82%8B-single/1536003879"
+    }
+   ]
+  },
+  {
+   "title": "逃げられない",
+   "kind": "Single",
+   "date": "1991-02-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%80%83%E3%81%92%E3%82%89%E3%82%8C%E3%81%AA%E3%81%84-single/1536007461"
+    }
+   ]
+  },
+  {
+   "title": "アクセス",
+   "kind": "Single",
+   "date": "1990-11-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9-single/1536003596"
+    }
+   ]
+  },
+  {
+   "title": "伝言",
+   "kind": "Album",
+   "date": "1990-04-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%BC%9D%E8%A8%80/1535988007"
+    }
+   ]
+  },
+  {
+   "title": "追憶の雨の中",
+   "kind": "Single",
+   "date": "1990-03-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%BF%BD%E6%86%B6%E3%81%AE%E9%9B%A8%E3%81%AE%E4%B8%AD-single/1536007341"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174e91439edd535a7c6e9dbdfb1",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.fukuyamamasaharu.com/"
+  },
+  {
+   "type": "official",
+   "url": "http://artist.amuse.co.jp/artist/fukuyama_masaharu/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/BROS_1991"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/masaharu_fukuyama_official/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@masaharu_fukuyama"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/fukuyamamasaharu.official"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCPzNj3UR5Sa8UDNL5j7_rOQ"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/5FGlhIQqewJRV8fx24toG0"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/120889904"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%B1%B1%E9%9B%85%E6%B2%BB"
+  }
+ ],
+ "updated": "2026-12-16"
+}

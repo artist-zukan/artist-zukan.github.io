@@ -1,0 +1,83 @@
+{
+ "id": 22,
+ "name": "錦戸亮",
+ "kana": "にしきど りょう",
+ "roma": "Ryo Nishikido",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "大阪府",
+ "qid": "Q1154184",
+ "mbid": "f1a5534d-ffe6-4953-a1c5-60615b8b9fb7",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "Nocturnal",
+   "kind": "Album",
+   "date": "2022-11-30",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2HfCHXtKwUDBfGMq2FZSxt"
+    }
+   ]
+  },
+  {
+   "title": "Note",
+   "kind": "Album",
+   "date": "2021-01-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6CG6YftLl19VVHjgZ1KsY2"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000717132/"
+    }
+   ]
+  },
+  {
+   "title": "NOMAD",
+   "kind": "Album",
+   "date": "2019-12-11",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4bycImD8uy3bbHLOheQO9R"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000567801/"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "https://www.ryonishikido.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/RyoNishikido_JP"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/ryonishikido_official/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@ryonishikido_official"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCRrWJhf76B88FpXsxxl4Jwg"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E9%8C%A6%E6%88%B8%E4%BA%AE"
+  }
+ ],
+ "updated": "2026-12-16"
+}

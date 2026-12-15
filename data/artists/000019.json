@@ -1,0 +1,566 @@
+{
+ "id": 19,
+ "name": "桃井はるこ",
+ "kana": "ももい はるこ",
+ "roma": "Haruko Momoi",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "東京都",
+ "qid": "Q264989",
+ "mbid": "894b0559-6100-4cb2-97f9-b528344cf903",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "NewGame+",
+   "kind": "Single",
+   "date": "2025-10-14",
+   "links": []
+  },
+  {
+   "title": "(TT)プレシャスワード",
+   "kind": "Single",
+   "date": "2024-05-03",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7ny1J7obF2sf4X1hFHrGfI"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1742480186"
+    }
+   ]
+  },
+  {
+   "title": "TVアニメ『ファンタシースターオンライン2 エピソード・オラクル』主題歌 Vol.2 UniVerse/それいゆ -Dear Destiny-",
+   "kind": "EP",
+   "date": "2020-03-04",
+   "links": []
+  },
+  {
+   "title": "D.C. ～ダ・カーポ～ Super Live II Theme Song 桜並木ストーリー",
+   "kind": "Single",
+   "date": "2020-02",
+   "links": []
+  },
+  {
+   "title": "OTAKUNAJIMI",
+   "kind": "Single",
+   "date": "2019-08-11",
+   "links": []
+  },
+  {
+   "title": "pearl",
+   "kind": "Album",
+   "date": "2018-08-08",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2ye4LZXuZeFy91IuyA5CDE"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1533394808"
+    }
+   ]
+  },
+  {
+   "title": "松・鈴・桃 ―初号盤―",
+   "kind": "Album",
+   "date": "2018-02-14",
+   "links": []
+  },
+  {
+   "title": "星空ダンシング",
+   "kind": "Single",
+   "date": "2017-11-08",
+   "links": []
+  },
+  {
+   "title": "純愛マリオネット",
+   "kind": "Single",
+   "date": "2017-06-07",
+   "links": []
+  },
+  {
+   "title": "Pink Hippo Album 〜セルフカバー・ベスト〜",
+   "kind": "Album",
+   "date": "2016-07-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1533404263"
+    }
+   ]
+  },
+  {
+   "title": "\"PSO\" Series 15th Anniversary Concert \"Sympathy 2015\" Live Memorial Album",
+   "kind": "Album",
+   "date": "2016-02-25",
+   "links": []
+  },
+  {
+   "title": "STAY GOLD",
+   "kind": "Album",
+   "date": "2015-10-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1062241984"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00600406672131/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/175701732"
+    }
+   ]
+  },
+  {
+   "title": "LIVE A HAPPY LIFE!",
+   "kind": "EP",
+   "date": "2014-12-28",
+   "links": []
+  },
+  {
+   "title": "非公認戦隊アキバレンジャー シーズン痛! 主題歌CD",
+   "kind": "Single",
+   "date": "2013-05-22",
+   "links": []
+  },
+  {
+   "title": "あんぎゃ 〜モモーイ世界の旅〜",
+   "kind": "Album",
+   "date": "2012-09-26",
+   "links": []
+  },
+  {
+   "title": "非公認戦隊アキバレンジャー / Machineイタッシャー!",
+   "kind": "Single",
+   "date": "2012-05-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/621240130"
+    }
+   ]
+  },
+  {
+   "title": "DreamParty メモリアルCD Vol.1",
+   "kind": "Single",
+   "date": "2012",
+   "links": []
+  },
+  {
+   "title": "しょうわ",
+   "kind": "Album",
+   "date": "2011-08-24",
+   "links": []
+  },
+  {
+   "title": "STEINS;GATE Future Gadget Compact Disc 3 Character Song",
+   "kind": "Single",
+   "date": "2011-08-24",
+   "links": []
+  },
+  {
+   "title": "がんばれ…それは、I LOVE YOU",
+   "kind": "Single",
+   "date": "2011-06-22",
+   "links": []
+  },
+  {
+   "title": "STEINS;GATE Future Gadget Compact Disc 1 Radio Drama",
+   "kind": "Album",
+   "date": "2011-06-22",
+   "links": []
+  },
+  {
+   "title": "夜明けのサンバ",
+   "kind": "Single",
+   "date": "2011-03-02",
+   "links": []
+  },
+  {
+   "title": "IVY 〜アイビー〜",
+   "kind": "Album",
+   "date": "2010-09-15",
+   "links": []
+  },
+  {
+   "title": "桃井はるこ スペシャルCD 〜アニサマ2010 LIMITED EDITION(笑)〜",
+   "kind": "Single",
+   "date": "2010-08-28",
+   "links": []
+  },
+  {
+   "title": "MOECOM LYNX 2010-E.P.",
+   "kind": "EP",
+   "date": "2010-08-14",
+   "links": []
+  },
+  {
+   "title": "MOMO-i REMIXES AKIHABA LOVE",
+   "kind": "Album",
+   "date": "2010-07-07",
+   "links": []
+  },
+  {
+   "title": "evolution 〜for beloved one〜",
+   "kind": "Single",
+   "date": "2010-06-23",
+   "links": []
+  },
+  {
+   "title": "Friendship/Girls be ambitious!!",
+   "kind": "Single",
+   "date": "2010-04-10",
+   "links": []
+  },
+  {
+   "title": "STEINS;GATE ラジオ 未来ガジェット電波局 コミケ特別編",
+   "kind": "Single",
+   "date": "2009-12-29",
+   "links": []
+  },
+  {
+   "title": "へんじがない、ただのしつれんのようだ。",
+   "kind": "Album",
+   "date": "2009-09-30",
+   "links": []
+  },
+  {
+   "title": "愛のメディスン〜アニサマバージョン〜",
+   "kind": "Single",
+   "date": "2009-08-22",
+   "links": []
+  },
+  {
+   "title": "RE:BRIDGE〜Return to oneself〜",
+   "kind": "Single",
+   "date": "2009-06-24",
+   "links": []
+  },
+  {
+   "title": "☆自演乙☆ソング",
+   "kind": "Single",
+   "date": "2009-06-17",
+   "links": []
+  },
+  {
+   "title": "るーじー・ぐーじー",
+   "kind": "Single",
+   "date": "2009-04-29",
+   "links": []
+  },
+  {
+   "title": "Cue!",
+   "kind": "Single",
+   "date": "2009-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/299764047"
+    }
+   ]
+  },
+  {
+   "title": "ちっちゃなぼうけん",
+   "kind": "Single",
+   "date": "2008-12-28",
+   "links": []
+  },
+  {
+   "title": "more&more quality WHITE 〜Self song cover〜",
+   "kind": "Album",
+   "date": "2008-12-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/296497496"
+    }
+   ]
+  },
+  {
+   "title": "more&more quality RED 〜Anime song cover〜",
+   "kind": "Album",
+   "date": "2008-12-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/296497543"
+    }
+   ]
+  },
+  {
+   "title": "Feel so Easy!",
+   "kind": "Single",
+   "date": "2008-08-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5bmhNvufINrXVURkAcGCPq"
+    }
+   ]
+  },
+  {
+   "title": "Sunday early morning",
+   "kind": "Album",
+   "date": "2008-03-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0VtwXAYHlCo9NJr5NZNyHZ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/274531108"
+    }
+   ]
+  },
+  {
+   "title": "21st Century",
+   "kind": "Single",
+   "date": "2008",
+   "links": []
+  },
+  {
+   "title": "PRISM ARK PRIVATE SONG Vol.7 フィーリア (cv.桃井はるこ)",
+   "kind": "EP",
+   "date": "2007-12-21",
+   "links": []
+  },
+  {
+   "title": "ルミカ",
+   "kind": "Single",
+   "date": "2007-11-14",
+   "links": []
+  },
+  {
+   "title": "ハイ・エナジー",
+   "kind": "Single",
+   "date": "2007-11-14",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1tPqYX0PMyu2dkVloOpOTy"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/267523076"
+    }
+   ]
+  },
+  {
+   "title": "Party!",
+   "kind": "Single",
+   "date": "2007-10-10",
+   "links": []
+  },
+  {
+   "title": "桃井はるこ COVER BEST カバー電車",
+   "kind": "Album",
+   "date": "2007-06-20",
+   "links": []
+  },
+  {
+   "title": "Romantic summer",
+   "kind": "Single",
+   "date": "2007-04-25",
+   "links": []
+  },
+  {
+   "title": "21世紀",
+   "kind": "Single",
+   "date": "2007-03-28",
+   "links": []
+  },
+  {
+   "title": "らぶドル VARIETY CD 3 「らぶり〜できゅ〜となのだぁ」 舞 編",
+   "kind": "Single",
+   "date": "2007-03-14",
+   "links": []
+  },
+  {
+   "title": "「はるこ☆UP DATE」SONGS BEST",
+   "kind": "Album",
+   "date": "2007-02-21",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/AVCA-26118/"
+    }
+   ]
+  },
+  {
+   "title": "Enter!",
+   "kind": "Single",
+   "date": "2006-12-27",
+   "links": []
+  },
+  {
+   "title": "エスパー魔美 トリビュートCD 2006 〜HALKO MOMOI〜",
+   "kind": "Single",
+   "date": "2006-12-08",
+   "links": []
+  },
+  {
+   "title": "ゆめのばとん",
+   "kind": "Single",
+   "date": "2006-12-06",
+   "links": []
+  },
+  {
+   "title": "らぶドル CHARACTER SONG CD 3",
+   "kind": "Single",
+   "date": "2006-11-22",
+   "links": []
+  },
+  {
+   "title": "さいごのろっく",
+   "kind": "Single",
+   "date": "2006-11-08",
+   "links": []
+  },
+  {
+   "title": "momo-i quality 〜ベスト・オブ・モモーイ〜",
+   "kind": "Album",
+   "date": "2006-08-09",
+   "links": []
+  },
+  {
+   "title": "メビウス・リング",
+   "kind": "Single",
+   "date": "2006",
+   "links": []
+  },
+  {
+   "title": "WONDER MOMO-i ~New Recording~",
+   "kind": "Single",
+   "date": "2005-10-19",
+   "links": []
+  },
+  {
+   "title": "熱唱!!らぶげナイトフィーバー",
+   "kind": "Single",
+   "date": "2005-07-27",
+   "links": []
+  },
+  {
+   "title": "㌧㌦ベイビー",
+   "kind": "Single",
+   "date": "2005-07-27",
+   "links": []
+  },
+  {
+   "title": "Hide and seek",
+   "kind": "Single",
+   "date": "2005-05-04",
+   "links": []
+  },
+  {
+   "title": "LOVE.EXE",
+   "kind": "Single",
+   "date": "2005-04-10",
+   "links": []
+  },
+  {
+   "title": "贖罪のラプソディー / エンジェル・レェス",
+   "kind": "Single",
+   "date": "2004-12-29",
+   "links": []
+  },
+  {
+   "title": "しゅーてぃんすたー☆ / おやすみ",
+   "kind": "Single",
+   "date": "2004-08-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1718696745"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000186/4988102368227/"
+    }
+   ]
+  },
+  {
+   "title": "新キャラ\"萌野命\"イメージソング MOECOM LYNX",
+   "kind": "Single",
+   "date": "2004-02-05",
+   "links": []
+  },
+  {
+   "title": "Mail Me",
+   "kind": "Single",
+   "date": "2000-05-24",
+   "links": []
+  },
+  {
+   "title": "電脳少女バーチャリアンコ",
+   "kind": "EP",
+   "date": "1997-12-14",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024cd2e7188b83eecdf991e743",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.momoi.com"
+  },
+  {
+   "type": "official",
+   "url": "http://rg-music.com/momoi/"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/momoi-ktkr/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/momoiktkr"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/momoiktkr/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@momoiktkr"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/momoiktkr"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCXj0jSJlESVIMOCvq-4q-uQ"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/2QEql0795irlepNvWlZUb9"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/385347293"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/177594/"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/1365601"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E6%A1%83%E4%BA%95%E3%81%AF%E3%82%8B%E3%81%93"
+  }
+ ],
+ "updated": "2026-12-16"
+}

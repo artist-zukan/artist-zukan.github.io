@@ -1,0 +1,677 @@
+{
+ "id": 18,
+ "name": "平沢進",
+ "kana": "ひらさわ すすむ",
+ "roma": "Susumu Hirasawa",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "東京都",
+ "qid": "Q930143",
+ "mbid": "31e7b30b-f960-408f-908b-c8e277308eab",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "BEHELIT",
+   "kind": "Single",
+   "date": "2026-01-12",
+   "links": []
+  },
+  {
+   "title": "植物電子の本",
+   "kind": "Album",
+   "date": "2024-09-17",
+   "links": [
+    {
+     "type": "bandcamp",
+     "url": "https://susumuhirasawa.bandcamp.com/album/the-book-of-phytoelectron"
+    }
+   ]
+  },
+  {
+   "title": "「HYBRID PHONON 2566 東京公演」メモリアルパッケージカード",
+   "kind": "EP",
+   "date": "2024-04-02",
+   "links": []
+  },
+  {
+   "title": "「HYBRID PHONON 2566 大阪公演」メモリアルパッケージカード",
+   "kind": "EP",
+   "date": "2024-03-11",
+   "links": []
+  },
+  {
+   "title": "遠征",
+   "kind": "Single",
+   "date": "2023-05-06",
+   "links": [
+    {
+     "type": "bandcamp",
+     "url": "https://susumuhirasawa.bandcamp.com/album/the-expedition"
+    }
+   ]
+  },
+  {
+   "title": "RUBEDO/ALBEDO -Songs for FUJI ROCK FESTIVAL 2019, 2021-",
+   "kind": "Album",
+   "date": "2023-02-03",
+   "links": [
+    {
+     "type": "bandcamp",
+     "url": "https://susumuhirasawa.bandcamp.com/album/rubedo-albedo-songs-for-fuji-rock-festival-2019-2021"
+    }
+   ]
+  },
+  {
+   "title": "ZCONメモリアル・パッケージカード",
+   "kind": "EP",
+   "date": "2022-07-22",
+   "links": []
+  },
+  {
+   "title": "架空のソプラノ Interactive Live Show SIREN",
+   "kind": "Album",
+   "date": "2021-11-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1OaXGbhREVm7l95HTdr7tH"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1596344623"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000013/COKM-43422/"
+    }
+   ]
+  },
+  {
+   "title": "Interactive Live Show SIREN (Live)",
+   "kind": "Album",
+   "date": "2021-11-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/interactive-live-show-siren-live/1596344623"
+    }
+   ]
+  },
+  {
+   "title": "BEACON",
+   "kind": "Album",
+   "date": "2021-07-28",
+   "links": [
+    {
+     "type": "bandcamp",
+     "url": "https://susumuhirasawa.bandcamp.com/album/beacon"
+    }
+   ]
+  },
+  {
+   "title": "「会然TREK2K20▼04 GHOST VENUE」メモリアルパッケージカード",
+   "kind": "EP",
+   "date": "2020-12-01",
+   "links": []
+  },
+  {
+   "title": "「会然TREK2K20▲03」メモリアルパッケージカード",
+   "kind": "EP",
+   "date": "2020-11-10",
+   "links": []
+  },
+  {
+   "title": "「会然TREK2K20▼02」メモリアルパッケージカード",
+   "kind": "EP",
+   "date": "2020-06-10",
+   "links": []
+  },
+  {
+   "title": "TOWN‐0 PHASE‐5/庭師KING",
+   "kind": "Single",
+   "date": "2019-11-03",
+   "links": []
+  },
+  {
+   "title": "第6フォルマント",
+   "kind": "EP",
+   "date": "2017-12-21",
+   "links": []
+  },
+  {
+   "title": "第9曼荼羅東京公演メモリアル・パッケージカード",
+   "kind": "EP",
+   "date": "2017-12-01",
+   "links": []
+  },
+  {
+   "title": "第9曼荼羅大阪公演メモリアル・パッケージカード",
+   "kind": "EP",
+   "date": "2017-09-01",
+   "links": []
+  },
+  {
+   "title": "Ash Crow",
+   "kind": "Album",
+   "date": "2016-09-14",
+   "links": [
+    {
+     "type": "bandcamp",
+     "url": "https://susumuhirasawa.bandcamp.com/album/ash-crow-ash-crow-susumu-hirasawa-soundtracks-for-berserk"
+    }
+   ]
+  },
+  {
+   "title": "WORLD CELL 2015 メモリアル・パッケージカード",
+   "kind": "Album",
+   "date": "2016-01-15",
+   "links": []
+  },
+  {
+   "title": "ホログラムを登る男",
+   "kind": "Album",
+   "date": "2015-11-18",
+   "links": [
+    {
+     "type": "bandcamp",
+     "url": "https://susumuhirasawa.bandcamp.com/album/the-man-climbing-the-hologram"
+    }
+   ]
+  },
+  {
+   "title": "アフリカのクリスマス",
+   "kind": "Single",
+   "date": "2014-12-25",
+   "links": []
+  },
+  {
+   "title": "error CD+DVD",
+   "kind": "Album",
+   "date": "2014-11-05",
+   "links": []
+  },
+  {
+   "title": "Symphonic Code | Susumu Hirasawa Instrumental Music: The Polydor years",
+   "kind": "Album",
+   "date": "2014-11-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/symphonic-code-susumu-hirasawa-instrumental-music-the/1443391168"
+    }
+   ]
+  },
+  {
+   "title": "Archetype | 1989-1995 Polydor years of Hirasawa",
+   "kind": "Album",
+   "date": "2014-09-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/archetype-1989-1995-polydor-years-of-hirasawa/1443285958"
+    }
+   ]
+  },
+  {
+   "title": "LIVEの方法２『導入のマジック』",
+   "kind": "Album",
+   "date": "2014-05-21",
+   "links": []
+  },
+  {
+   "title": "P-0 Gazio Mix CD",
+   "kind": "EP",
+   "date": "2013-06-08",
+   "links": []
+  },
+  {
+   "title": "現象の花の秘密",
+   "kind": "Album",
+   "date": "2012-11-22",
+   "links": [
+    {
+     "type": "bandcamp",
+     "url": "https://susumuhirasawa.bandcamp.com/album/the-secret-of-the-flowers-of-phenomenon"
+    }
+   ]
+  },
+  {
+   "title": "HALDYN DOME",
+   "kind": "Album",
+   "date": "2012-02-29",
+   "links": []
+  },
+  {
+   "title": "Aria",
+   "kind": "Single",
+   "date": "2012-02-04",
+   "links": []
+  },
+  {
+   "title": "変弦自在",
+   "kind": "Album",
+   "date": "2010-11-10",
+   "links": []
+  },
+  {
+   "title": "突弦変異",
+   "kind": "Album",
+   "date": "2010-06-23",
+   "links": []
+  },
+  {
+   "title": "緋色のCrew",
+   "kind": "Single",
+   "date": "2009-10-28",
+   "links": []
+  },
+  {
+   "title": "Kyuusai No Gihou",
+   "kind": "Album",
+   "date": "2009-03-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kyuusai-no-gihou/495941490"
+    }
+   ]
+  },
+  {
+   "title": "点呼する惑星",
+   "kind": "Album",
+   "date": "2009-02-18",
+   "links": []
+  },
+  {
+   "title": "Tetragrammaton",
+   "kind": "EP",
+   "date": "2008-06-25",
+   "links": []
+  },
+  {
+   "title": "PHONON2550 LIVE",
+   "kind": "Album",
+   "date": "2008-04-23",
+   "links": []
+  },
+  {
+   "title": "映像のための音楽",
+   "kind": "Album",
+   "date": "2007-06-07",
+   "links": []
+  },
+  {
+   "title": "パプリカ オリジナルサウンドトラック",
+   "kind": "Album",
+   "date": "2006-11-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7rqgfNzxlm0VsWpJYT0XW7"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/gb/album/id217605700"
+    }
+   ]
+  },
+  {
+   "title": "LIVE白虎野記念パッケージ",
+   "kind": "Album",
+   "date": "2006-07-19",
+   "links": []
+  },
+  {
+   "title": "Aurora 3",
+   "kind": "Single",
+   "date": "2006-07-19",
+   "links": []
+  },
+  {
+   "title": "白虎野",
+   "kind": "Album",
+   "date": "2006-02-02",
+   "links": []
+  },
+  {
+   "title": "ICE-9",
+   "kind": "EP",
+   "date": "2005-08-30",
+   "links": []
+  },
+  {
+   "title": "ベルセルク 〜千年帝国の鷹篇 聖魔戦記の章〜 テーマ曲集",
+   "kind": "Single",
+   "date": "2004-12-20",
+   "links": []
+  },
+  {
+   "title": "妄想代理人 オリジナルサウンドトラック",
+   "kind": "Album",
+   "date": "2004-05-12",
+   "links": []
+  },
+  {
+   "title": "Switched‐On Lotus",
+   "kind": "Album",
+   "date": "2004-01-10",
+   "links": []
+  },
+  {
+   "title": "ナノ重複記念曲集",
+   "kind": "Album",
+   "date": "2003-07-26",
+   "links": []
+  },
+  {
+   "title": "BLUE LIMBO",
+   "kind": "Album",
+   "date": "2003-02-13",
+   "links": []
+  },
+  {
+   "title": "千年女優",
+   "kind": "Album",
+   "date": "2002-09-06",
+   "links": []
+  },
+  {
+   "title": "Hirasawa Energy Works",
+   "kind": "Single",
+   "date": "2001-12-27",
+   "links": []
+  },
+  {
+   "title": "Solar Ray",
+   "kind": "Album",
+   "date": "2001-10-11",
+   "links": []
+  },
+  {
+   "title": "賢者のプロペラ",
+   "kind": "Album",
+   "date": "2000-10-05",
+   "links": []
+  },
+  {
+   "title": "ベルセルク 千年帝国の鷹篇 喪失花の章 オリジナルゲームサウンドトラック",
+   "kind": "Album",
+   "date": "1999-12-15",
+   "links": []
+  },
+  {
+   "title": "ロストレジェンド〜失われた伝説の大陸",
+   "kind": "Album",
+   "date": "1999-04-25",
+   "links": []
+  },
+  {
+   "title": "救済の技法",
+   "kind": "Album",
+   "date": "1998-08-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6uoOO45XoUdGYJ3nRddfBQ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/495941490"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/484104415"
+    }
+   ]
+  },
+  {
+   "title": "BERSERK Original Soundtrack",
+   "kind": "Album",
+   "date": "1997-11-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/berserk-original-soundtrack/1652625970"
+    }
+   ]
+  },
+  {
+   "title": "BERSERK",
+   "kind": "Album",
+   "date": "1997-11-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6sABcXJUztOii5oEYbaw2S"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/548679082"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/504160949"
+    }
+   ]
+  },
+  {
+   "title": "BERSERK-Forces-",
+   "kind": "Single",
+   "date": "1997-11-01",
+   "links": []
+  },
+  {
+   "title": "サイレン *Siren*",
+   "kind": "Single",
+   "date": "1996-08-01",
+   "links": []
+  },
+  {
+   "title": "SIREN",
+   "kind": "Album",
+   "date": "1996-08-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/siren/495899800"
+    }
+   ]
+  },
+  {
+   "title": "Sim City",
+   "kind": "Album",
+   "date": "1995-08-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sim-city/1442459592"
+    }
+   ]
+  },
+  {
+   "title": "配線上のアリア",
+   "kind": "Album",
+   "date": "1994-10-22",
+   "links": []
+  },
+  {
+   "title": "Aurora",
+   "kind": "Album",
+   "date": "1994-02-25",
+   "links": []
+  },
+  {
+   "title": "オーロラ",
+   "kind": "Album",
+   "date": "1994-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AA%E3%83%BC%E3%83%AD%E3%83%A9/1446018876"
+    }
+   ]
+  },
+  {
+   "title": "Glory Wars",
+   "kind": "Album",
+   "date": "1993-01-25",
+   "links": []
+  },
+  {
+   "title": "魂のふる里 ESSENCE OF HIRASAWA SOLO WORKS",
+   "kind": "Album",
+   "date": "1992-05-02",
+   "links": []
+  },
+  {
+   "title": "魂のふる里",
+   "kind": "Single",
+   "date": "1992-04-10",
+   "links": []
+  },
+  {
+   "title": "DETONATOR ORGUN 3",
+   "kind": "Album",
+   "date": "1992-03-25",
+   "links": []
+  },
+  {
+   "title": "魂のふる里",
+   "kind": "Album",
+   "date": "1992-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%AD%82%E3%81%AE%E3%81%B5%E3%82%8B%E9%87%8C/1442942640"
+    }
+   ]
+  },
+  {
+   "title": "DETONATOR ORGUN 2",
+   "kind": "Album",
+   "date": "1991-10-25",
+   "links": []
+  },
+  {
+   "title": "DETONATOR ORGUN 1",
+   "kind": "Album",
+   "date": "1991-07-25",
+   "links": []
+  },
+  {
+   "title": "バンディリア旅行団",
+   "kind": "Single",
+   "date": "1991-06-25",
+   "links": []
+  },
+  {
+   "title": "Virtual Rabbit",
+   "kind": "Album",
+   "date": "1991-05-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/virtual-rabbit/1445880073"
+    }
+   ]
+  },
+  {
+   "title": "世界タービン",
+   "kind": "Single",
+   "date": "1990-05-25",
+   "links": []
+  },
+  {
+   "title": "サイエンスの幽霊",
+   "kind": "Album",
+   "date": "1990-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B5%E3%82%A4%E3%82%A8%E3%83%B3%E3%82%B9%E3%81%AE%E5%B9%BD%E9%9C%8A/1442445160"
+    }
+   ]
+  },
+  {
+   "title": "error CD",
+   "kind": "Album",
+   "date": "1990-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/error-cd/1443311255"
+    }
+   ]
+  },
+  {
+   "title": "時空の水",
+   "kind": "Album",
+   "date": "1989-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%99%82%E7%A9%BA%E3%81%AE%E6%B0%B4/1442446801"
+    }
+   ]
+  },
+  {
+   "title": "魂のふる里",
+   "kind": "EP",
+   "date": "1988-04-10",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174f0a9a67d18a96b163d395984",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://susumuhirasawa.com"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/hirasawa"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/Hirasawa_Info"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/susumuhirasawa/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCVMc49AXwvxmOCiaUH5djRA"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/6kaueP97pX7WZoOwF8XsI2"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/76056888"
+  },
+  {
+   "type": "amazon",
+   "url": "https://music.amazon.com/artists/B009S8NXLI"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/266024"
+  },
+  {
+   "type": "tidal",
+   "url": "https://tidal.com/artist/4334246"
+  },
+  {
+   "type": "bandcamp",
+   "url": "https://susumuhirasawa.bandcamp.com/"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E6%B2%A2%E9%80%B2"
+  }
+ ],
+ "updated": "2026-12-16"
+}

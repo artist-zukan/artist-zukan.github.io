@@ -1,0 +1,939 @@
+{
+ "id": 26,
+ "name": "絢香",
+ "kana": "あやか",
+ "roma": "Ayaka",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "大阪府",
+ "qid": "Q239348",
+ "mbid": "a3396621-f15d-49d2-8ac5-5fe574204375",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "20 Lights – The Collection –",
+   "kind": "Album",
+   "date": "2026-09-09",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7h3Hmks9TLWS6qAsvBxKN0"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/6799790450"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/ANTCD-A0000020536/"
+    }
+   ]
+  },
+  {
+   "title": "OK! GO!",
+   "kind": "Single",
+   "date": "2026-05-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1cXPneXLMQLpz1ScS3VQmY"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1891026040"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/957577521"
+    }
+   ]
+  },
+  {
+   "title": "Funtale Tour 2023(Live at 東京国際フォーラムホールA 2023.9.16)",
+   "kind": "Album",
+   "date": "2025-09-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/funtale-tour-2023-live-at-%E6%9D%B1%E4%BA%AC%E5%9B%BD%E9%9A%9B%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A9%E3%83%A0%E3%83%9B%E3%83%BC%E3%83%ABa-2023-9-16/1851904232"
+    }
+   ]
+  },
+  {
+   "title": "Wonder!",
+   "kind": "Album",
+   "date": "2025-09-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/14lqQSxRw57mrcK2Powuld"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1829434199"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/ANTCD-A0000017374/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/795697031"
+    }
+   ]
+  },
+  {
+   "title": "Versailles - ベルサイユ -",
+   "kind": "Single",
+   "date": "2025-01-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7FnCOyGrE9Oe8hfWuRPi2U"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1790367030"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/698441971"
+    }
+   ]
+  },
+  {
+   "title": "ずっとキミと",
+   "kind": "Single",
+   "date": "2024-05-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%9A%E3%81%A3%E3%81%A8%E3%82%AD%E3%83%9F%E3%81%A8-single/1747254249"
+    }
+   ]
+  },
+  {
+   "title": "Funtale",
+   "kind": "Album",
+   "date": "2023-06-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7Bm9pJkJp4uiNGBjgRsshB"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1689564521"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/ANTCD-A0000010193/"
+    }
+   ]
+  },
+  {
+   "title": "15th Anniversary Tour 2021 〜もっといい日に〜(Live at 国立代々木競技場 第一体育館 2021.11.23)",
+   "kind": "Album",
+   "date": "2023-06-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/15th-anniversary-tour-2021-%E3%82%82%E3%81%A3%E3%81%A8%E3%81%84%E3%81%84%E6%97%A5%E3%81%AB-live-at-%E5%9B%BD%E7%AB%8B%E4%BB%A3%E3%80%85%E6%9C%A8%E7%AB%B6%E6%8A%80%E5%A0%B4/1691108100"
+    }
+   ]
+  },
+  {
+   "title": "三日月 - From THE FIRST TAKE",
+   "kind": "Single",
+   "date": "2023-03-08",
+   "links": []
+  },
+  {
+   "title": "未来へ",
+   "kind": "Single",
+   "date": "2022-07-26",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4ej1pwN7ieUkZ62u5RxZQD"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1635492241"
+    }
+   ]
+  },
+  {
+   "title": "LOVE CYCLE -Room session-",
+   "kind": "Album",
+   "date": "2022-02-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-cycle-room-session/1604318818"
+    }
+   ]
+  },
+  {
+   "title": "LOVE CYCLE",
+   "kind": "Album",
+   "date": "2022-02-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-cycle/1604312151"
+    }
+   ]
+  },
+  {
+   "title": "キンモクセイ",
+   "kind": "Single",
+   "date": "2021-11-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AD%E3%83%B3%E3%83%A2%E3%82%AF%E3%82%BB%E3%82%A4-single/1596183668"
+    }
+   ]
+  },
+  {
+   "title": "Blue Moon / Hello,Again～昔からある場所～",
+   "kind": "Single",
+   "date": "2021-09-09",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3iS6txHPz4IrIaetfxrGup"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1583745985"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/504152821"
+    }
+   ]
+  },
+  {
+   "title": "Blue Moon",
+   "kind": "Single",
+   "date": "2021-08-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/blue-moon-single/1582150066"
+    }
+   ]
+  },
+  {
+   "title": "Tender Love",
+   "kind": "Single",
+   "date": "2021-04-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7hOsjfhrUvbz2pXiM2SV9R"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1560834908"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/ANTCD-A0000003975/"
+    }
+   ]
+  },
+  {
+   "title": "もっといい日に",
+   "kind": "Single",
+   "date": "2021-04-11",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1EewAO0tPFv7ETl1ELjHul"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1560642153"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/ANTCD-A0000003973/"
+    }
+   ]
+  },
+  {
+   "title": "Xmas Santa",
+   "kind": "Single",
+   "date": "2020-11-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/xmas-santa-single/1540559952"
+    }
+   ]
+  },
+  {
+   "title": "ねがいぼし",
+   "kind": "Single",
+   "date": "2020-07-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1ZDuGDrbH6ccmB9dMoHv5A"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/us/album/id1520333729"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1009491815/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/ANTCD-A0000001945/"
+    }
+   ]
+  },
+  {
+   "title": "遊音倶楽部〜2nd grade〜",
+   "kind": "Album",
+   "date": "2020-05-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%81%8A%E9%9F%B3%E5%80%B6%E6%A5%BD%E9%83%A8-2nd-grade/1506218771"
+    }
+   ]
+  },
+  {
+   "title": "道しるべ",
+   "kind": "Single",
+   "date": "2020-03-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%81%93%E3%81%97%E3%82%8B%E3%81%B9-single/1500543655"
+    }
+   ]
+  },
+  {
+   "title": "30 y/o",
+   "kind": "Album",
+   "date": "2018-11-13",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4KbyyWoP5zeBNWNA4KSNIO"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1439767575"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2001354793/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/AKCO-90060/"
+    }
+   ]
+  },
+  {
+   "title": "Glory",
+   "kind": "Single",
+   "date": "2018-08-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/glory-single/1423065751"
+    }
+   ]
+  },
+  {
+   "title": "ハートアップ",
+   "kind": "Single",
+   "date": "2018-02-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1342027579"
+    }
+   ]
+  },
+  {
+   "title": "サクラ",
+   "kind": "Single",
+   "date": "2017-10-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B5%E3%82%AF%E3%83%A9-single/1339121940"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/ANTCD-26267_F/"
+    }
+   ]
+  },
+  {
+   "title": "コトノハ",
+   "kind": "Single",
+   "date": "2017-05-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6gl8AlFHgJpSCZpuDf3JtA"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1226407172"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/ANTCD-22404_F/"
+    }
+   ]
+  },
+  {
+   "title": "THIS IS ME～絢香 10th anniversary BEST～",
+   "kind": "Album",
+   "date": "2016-07-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/this-is-me-%E7%B5%A2%E9%A6%99-10th-anniversary-best/1129628022"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/ANTCD-18517_F/"
+    }
+   ]
+  },
+  {
+   "title": "I believe 2016 ver.(from「THIS IS ME~絢香 10th anniversary BEST~」)",
+   "kind": "Single",
+   "date": "2016-04-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-believe-2016-ver-from-this-is-me-%E7%B5%A2%E9%A6%99-10th-anniversary/1103133736"
+    }
+   ]
+  },
+  {
+   "title": "I believe 2016 ver.",
+   "kind": "Single",
+   "date": "2016-04-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1103133736"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/ANTCD-17898/"
+    }
+   ]
+  },
+  {
+   "title": "A Song For You",
+   "kind": "Single",
+   "date": "2015-11-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1057114146"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/ANTCD-16661_F/"
+    }
+   ]
+  },
+  {
+   "title": "iTunes Session",
+   "kind": "EP",
+   "date": "2015-03-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id969348660"
+    }
+   ]
+  },
+  {
+   "title": "にじいろ(Acoustic Live Tour 2014 ~3",
+   "kind": "Single",
+   "date": "2014-12-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%AB%E3%81%98%E3%81%84%E3%82%8D-acoustic-live-tour-2014-3-star-raw-ver-single/952952338"
+    }
+   ]
+  },
+  {
+   "title": "にじいろ",
+   "kind": "Single",
+   "date": "2014-04-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%AB%E3%81%98%E3%81%84%E3%82%8D-single/865760539"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/ANTCD-13086_F/"
+    }
+   ]
+  },
+  {
+   "title": "レインボーロード",
+   "kind": "Album",
+   "date": "2014-04-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%AC%E3%82%A4%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%AD%E3%83%BC%E3%83%89/975415385"
+    }
+   ]
+  },
+  {
+   "title": "LIVE TOUR 2013 Fortune Cookie〜なにが出るかな!?〜",
+   "kind": "Album",
+   "date": "2014-03-12",
+   "links": []
+  },
+  {
+   "title": "number one",
+   "kind": "Single",
+   "date": "2014-02-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/number-one-single/808676138"
+    }
+   ]
+  },
+  {
+   "title": "ありがとうの輪",
+   "kind": "Single",
+   "date": "2013-10-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%AE%E8%BC%AA-single/715445858"
+    }
+   ]
+  },
+  {
+   "title": "遊音倶楽部 〜1st grade〜",
+   "kind": "Album",
+   "date": "2013-09-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%81%8A%E9%9F%B3%E5%80%B6%E6%A5%BD%E9%83%A8-1st-grade/683020848"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/ANTCD-17081_F/"
+    }
+   ]
+  },
+  {
+   "title": "遊音倶楽部 〜1st grade〜 (Video Album)",
+   "kind": "Album",
+   "date": "2013-08-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%81%8A%E9%9F%B3%E5%80%B6%E6%A5%BD%E9%83%A8-1st-grade-video-album/686418166"
+    }
+   ]
+  },
+  {
+   "title": "空と君のあいだに",
+   "kind": "Single",
+   "date": "2013-08-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%A9%BA%E3%81%A8%E5%90%9B%E3%81%AE%E3%81%82%E3%81%84%E3%81%A0%E3%81%AB-single/679472980"
+    }
+   ]
+  },
+  {
+   "title": "瞳をとじて",
+   "kind": "Single",
+   "date": "2013-08-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%9E%B3%E3%82%92%E3%81%A8%E3%81%98%E3%81%A6-single/679472858"
+    }
+   ]
+  },
+  {
+   "title": "LA・LA・LA LOVE SONG",
+   "kind": "Single",
+   "date": "2013-08-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/la-la-la-love-song-single/679473022"
+    }
+   ]
+  },
+  {
+   "title": "はじまりのとき English ver.",
+   "kind": "Single",
+   "date": "2013-02-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%AF%E3%81%98%E3%81%BE%E3%82%8A%E3%81%AE%E3%81%A8%E3%81%8D-english-ver-single/732578250"
+    }
+   ]
+  },
+  {
+   "title": "beautiful／ちいさな足跡",
+   "kind": "Single",
+   "date": "2013-02-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/beautiful-%E3%81%A1%E3%81%84%E3%81%95%E3%81%AA%E8%B6%B3%E8%B7%A1-single/599885597"
+    }
+   ]
+  },
+  {
+   "title": "ツヨク想う",
+   "kind": "Single",
+   "date": "2012-12-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%84%E3%83%A8%E3%82%AF%E6%83%B3%E3%81%86-single/582234625"
+    }
+   ]
+  },
+  {
+   "title": "ayaka’s BEST -Ballad Collection-",
+   "kind": "Album",
+   "date": "2012-09-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ayakas-best-ballad-collection/561054583"
+    }
+   ]
+  },
+  {
+   "title": "Mikazuki (2005 English Ver.)",
+   "kind": "Single",
+   "date": "2012-09-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mikazuki-2005-english-ver-single/561037824"
+    }
+   ]
+  },
+  {
+   "title": "The beginning",
+   "kind": "Album",
+   "date": "2012-02-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-beginning/495882261"
+    }
+   ]
+  },
+  {
+   "title": "MTV Unplugged ayaka",
+   "kind": "Album",
+   "date": "2010-01-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mtv-unplugged-ayaka-ep/347939550"
+    }
+   ]
+  },
+  {
+   "title": "ayaka’s History 2006–2009",
+   "kind": "Album",
+   "date": "2009-09-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ayakas-history-2006-2009/330402422"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/825646162581/"
+    }
+   ]
+  },
+  {
+   "title": "みんな空の下",
+   "kind": "Single",
+   "date": "2009-07-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%BF%E3%82%93%E3%81%AA%E7%A9%BA%E3%81%AE%E4%B8%8B-single/320457602"
+    }
+   ]
+  },
+  {
+   "title": "夢を味方に／恋焦がれて見た夢",
+   "kind": "Single",
+   "date": "2009-04-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%A2%E3%82%92%E5%91%B3%E6%96%B9%E3%81%AB-%E6%81%8B%E7%84%A6%E3%81%8C%E3%82%8C%E3%81%A6%E8%A6%8B%E3%81%9F%E5%A4%A2-ep/310524603"
+    }
+   ]
+  },
+  {
+   "title": "あなたと",
+   "kind": "Single",
+   "date": "2008-09-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%81%AA%E3%81%9F%E3%81%A8-single/292491520"
+    }
+   ]
+  },
+  {
+   "title": "Sing to the Sky",
+   "kind": "Album",
+   "date": "2008-06-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sing-to-the-sky/283971206"
+    }
+   ]
+  },
+  {
+   "title": "おかえり",
+   "kind": "Single",
+   "date": "2008-05-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%8A%E3%81%8B%E3%81%88%E3%82%8A-single/279691820"
+    }
+   ]
+  },
+  {
+   "title": "手をつなごう／愛を歌おう",
+   "kind": "Single",
+   "date": "2008-03-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%89%8B%E3%82%92%E3%81%A4%E3%81%AA%E3%81%94%E3%81%86-%E6%84%9B%E3%82%92%E6%AD%8C%E3%81%8A%E3%81%86-ep/274564951"
+    }
+   ]
+  },
+  {
+   "title": "For today",
+   "kind": "Single",
+   "date": "2007-11-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id267556978"
+    }
+   ]
+  },
+  {
+   "title": "Why",
+   "kind": "Single",
+   "date": "2007-09-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/why-single/263059721"
+    }
+   ]
+  },
+  {
+   "title": "CLAP & LOVE / Why",
+   "kind": "Single",
+   "date": "2007-09-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/clap-love-why-single/263048947"
+    }
+   ]
+  },
+  {
+   "title": "CLAP & LOVE",
+   "kind": "Single",
+   "date": "2007-09-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/clap-love-single/262077237"
+    }
+   ]
+  },
+  {
+   "title": "Jewelry day",
+   "kind": "Single",
+   "date": "2007-07-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/jewelry-day-ep/259320275"
+    }
+   ]
+  },
+  {
+   "title": "WINDING ROAD",
+   "kind": "Single",
+   "date": "2007-02-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/winding-road-single/255910561"
+    }
+   ]
+  },
+  {
+   "title": "First Message",
+   "kind": "Album",
+   "date": "2006-11-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/first-message/255910984"
+    }
+   ]
+  },
+  {
+   "title": "三日月",
+   "kind": "Single",
+   "date": "2006-09-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%B8%89%E6%97%A5%E6%9C%88-single/193412323"
+    }
+   ]
+  },
+  {
+   "title": "Real voice",
+   "kind": "Single",
+   "date": "2006-07-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/real-voice-single/168693402"
+    }
+   ]
+  },
+  {
+   "title": "Peace loving people",
+   "kind": "Single",
+   "date": "2006-07-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/peace-loving-people-single/211132143"
+    }
+   ]
+  },
+  {
+   "title": "melody 〜SOUNDS REAL〜",
+   "kind": "Single",
+   "date": "2006-05-10",
+   "links": []
+  },
+  {
+   "title": "melody",
+   "kind": "Single",
+   "date": "2006-05-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/melody-single/255921902"
+    }
+   ]
+  },
+  {
+   "title": "I believe",
+   "kind": "Single",
+   "date": "2006-02-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-believe-single/121061671"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051740e011642cc34a156de69141b",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://room-ayaka.jp/"
+  },
+  {
+   "type": "official",
+   "url": "http://wmg.jp/artist/ayaka/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/Ayaka_1218"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/ayaka_official_jp/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/AyakaAstAtion"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCb5YVDJl41lahWzv0B7e1hA"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/22FsmLO3ZyvgWBy5QbfcQi"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/121061666"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/182122/"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/16285"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E7%B5%A2%E9%A6%99"
+  }
+ ],
+ "updated": "2026-12-16"
+}
