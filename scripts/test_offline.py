@@ -18,7 +18,11 @@ def fake(url, params=None, headers=None):
     if "sparql" in url:
         if "P131" in p["query"]:
             return {"results": {"bindings": [{"l": {"value": "長野県"}}]}}
-        return {"results": {"bindings": [{"item": {"value": "http://www.wikidata.org/entity/Q1"}}]}}
+        e = lambda q, t: {"item": {"value": "http://www.wikidata.org/entity/" + q}, "title": {"value": t}}
+        return {"results": {"bindings": [e("Q1", "見本うた子"), e("Q2", "女優見本")]}}
+    if "extracts" in str(p):
+        return {"query": {"pages": [{"title": "見本うた子", "extract": "見本 うた子（みほん うたこ、1990年 - ）は、日本のシンガー・ソングライター、俳優。長野県出身。"},
+                                    {"title": "女優見本", "extract": "女優見本（じょゆう）は、日本の女優、歌手、モデル、シンガーソングライター。"}]}}
     if "wbgetentities" in str(p):
         return {"entities": {"Q1": WD}}
     if url.endswith("/ws/2/artist"):
@@ -33,7 +37,7 @@ def fake(url, params=None, headers=None):
     if "itunes" in url:
         al = lambda t, d: {"wrapperType": "collection", "artistId": 123456789, "collectionName": t, "releaseDate": d,
                            "collectionViewUrl": "https://music.apple.com/jp/album/x/987654321?uo=4"}
-        return {"results": [al("夜明けの歌 - Single", "2021-04-02T07:00:00Z"), al("はじめの一枚", "2023-01-01T08:00:00Z")]}
+        return {"results": [al("夜明けの歌 - Song of Dawn - Single", "2021-04-02T07:00:00Z"), al("はじめの一枚", "2023-01-01T08:00:00Z")]}
     if "oembed" in url:
         return {"thumbnail_url": "https://i.scdn.co/image/abc"}
     raise AssertionError(url)
@@ -56,6 +60,11 @@ with tempfile.TemporaryDirectory() as t:
         ("はじめの一枚", "2023-01-01", ["apple"]), ("夜明けの歌", "2021-04-01", ["linkcore", "apple"])], a["releases"]
 assert [common.row_of(x) for x in ("みほん", "ヴィ", "Goto", "Éric", "椎名")] == ["ま", "あ", "か", "あ", "他"]
 assert common.classify("javascript:alert(1)", "official") is None
+assert not c.is_genre("見本はアメリカ合衆国のシンガーソングライター。", "シンガーソングライター")
+for k, n, r, want in [("まつもと ひでと", "Hide", "Hide", 0), ("いしはら たかまさ", "MIYAVI", "Miyavi", 0), ("てらだ みつお", "つんく♂", "Tsunku", 0),
+                      ("がくと", "GACKT", "GACKT", 1), ("よねづ けんし", "米津玄師", "Kenshi Yonezu", 1), ("しいな りんご", "椎名林檎", "Ringo Sheena", 1),
+                      ("つちや アンナ", "土屋アンナ", "Anna Tsuchiya", 1), ("あい", "AI", "Ai", 1), ("おおつか あい", "大塚愛", "Ai Otsuka", 1)]:
+    assert common.kana_fits(k, n, r) == bool(want), (k, n)
 s = c.parse_issue("### アーティスト名\n\n見本\n\n### よみがな\n\n_No response_\n\n### リンク\n\nhttps://lit.link/a\nhttps://a.example/")
 assert s["name"] == "見本" and s["kana"] is None and [l["type"] for l in s["submitted_links"]] == ["litlink", "official"], s
 print("テストOK")

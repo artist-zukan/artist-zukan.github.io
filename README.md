@@ -8,7 +8,7 @@
 - **1日の件数を変える**: `config.json` の `new_per_day`（手動実行のときは入力欄の数が優先）
 - **掲載依頼を受ける**: 届いたIssueを確認し、「掲載OK」ラベルを付けると次回の収集で載ります
 - **掲載をやめる**: `data/blocklist.txt` に `site:番号`（ページURL末尾の番号）を1行足す
-- **ジャンルを増やす**: `config.json` の `genres` に1項目足す
+- **ジャンルを増やす**: `config.json` の `genres` に1項目足す（`intro_word` は、日本語版Wikipediaの紹介文の冒頭にあるべき肩書き）
 - **独自ドメイン**: Settings → Pages で設定し、`config.json` の `custom_domain` にも書く。以前のURLは自動で転送されます
 
 ## しくみ
@@ -21,7 +21,7 @@
 
 ## データ
 
-Wikidata、MusicBrainz、iTunes Search APIから取得しています。Spotifyのアイコンは画像を保存せず、埋め込み用に公開されたURLを参照します。リットリンクやLinkCoreなどのまとめページは、サイトに載せず、自動での読み取りもしません（リットリンクは規約で他ユーザーの情報収集や競合事業を禁じています）。
+Wikidata、MusicBrainz、iTunes Search APIから取得し、人選には日本語版Wikipediaの紹介文を使っています（本文は保存しません）。Spotifyのアイコンは画像を保存せず、埋め込み用に公開されたURLを参照します。リットリンクやLinkCoreなどのまとめページは、サイトに載せず、自動での読み取りもしません（リットリンクは規約で他ユーザーの情報収集や競合事業を禁じています）。
 
 ## 足りないリンクを補う
 

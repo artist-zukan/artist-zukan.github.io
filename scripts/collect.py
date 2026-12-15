@@ -6,7 +6,7 @@ from common import *
 REPO = os.environ.get("GITHUB_REPOSITORY", "")
 UA = f"ArtistZukan/1.0 (https://github.com/{REPO or 'example/artist-zukan'})"
 WAIT = {"musicbrainz.org": 1.2, "itunes.apple.com": 3.5, "open.spotify.com": 1.0,
-        "query.wikidata.org": 2.0, "www.wikidata.org": 1.0}
+        "query.wikidata.org": 2.0, "www.wikidata.org": 1.0, "ja.wikipedia.org": 1.0}
 _last, errors = {}, []
 TODAY = dt.datetime.now(dt.timezone(dt.timedelta(hours=9))).date().isoformat()
 
@@ -15,7 +15,8 @@ def get(url, params=None, headers=None):
     if params:
         url += "?" + urllib.parse.urlencode(params)
     host = urllib.parse.urlparse(url).hostname
-    for attempt in range(3):
+    tries = 5 if host == "musicbrainz.org" else 3
+    for attempt in range(tries):
         gap = WAIT.get(host, 0.5) - (time.monotonic() - _last.get(host, -99))
         if gap > 0:
             time.sleep(gap)
@@ -31,7 +32,8 @@ def get(url, params=None, headers=None):
             err = f"{host}: {type(e).__name__}"
         finally:
             _last[host] = time.monotonic()
-        time.sleep(5 * (attempt + 1) ** 2)
+        if attempt < tries - 1:
+            time.sleep(min(5 * (attempt + 1) ** 2, 45))
     errors.append(err)
     raise RuntimeError(err)
 
@@ -52,10 +54,39 @@ def sparql(q):
 
 
 def wikidata_candidates(genre):
-    rows = sparql("SELECT ?item (SAMPLE(?m) AS ?mbid) (MAX(?s) AS ?n) WHERE { " + genre["wikidata_where"] +
-                  " ?item wikibase:sitelinks ?s. OPTIONAL { ?item wdt:P434 ?m } } GROUP BY ?item ORDER BY DESC(?n)")
-    return [{"qid": r["item"]["value"].rsplit("/", 1)[1], "mbid": r.get("mbid", {}).get("value"),
-             "genre": genre["key"]} for r in rows]
+    """(採用, 見送り)。Wikidataの職業欄は広すぎるので、紹介文の冒頭でそう名乗っている人だけを採る。"""
+    rows = sparql("SELECT ?item (SAMPLE(?m) AS ?mbid) (MAX(?s) AS ?n) (SAMPLE(?t) AS ?title) (SAMPLE(?d) AS ?desc) WHERE { " +
+                  genre["wikidata_where"] + " ?item wikibase:sitelinks ?s. OPTIONAL { ?item wdt:P434 ?m } "
+                  "OPTIONAL { ?a schema:about ?item; schema:isPartOf <https://ja.wikipedia.org/>; schema:name ?t } "
+                  "OPTIONAL { ?item schema:description ?d FILTER(LANG(?d)='ja') } } GROUP BY ?item ORDER BY DESC(?n)")
+    val = lambda r, k: r.get(k, {}).get("value")
+    titles = [val(r, "title") for r in rows if val(r, "title")]
+    intro = {}
+    for i in range(0, len(titles), 20):
+        intro.update(attempt(wikipedia_intros, titles[i:i + 20], default={}))
+    ok, ng = [], []
+    for r in rows:
+        c = {"qid": val(r, "item").rsplit("/", 1)[1], "mbid": val(r, "mbid"), "genre": genre["key"]}
+        text = intro.get(val(r, "title"))
+        good = is_genre(text, genre["intro_word"]) if text else genre["intro_word"] in (val(r, "desc") or "")
+        (ok if good else ng).append(c)
+    return ok, ng
+
+
+def wikipedia_intros(titles):
+    r = get("https://ja.wikipedia.org/w/api.php", {"action": "query", "format": "json", "formatversion": 2, "prop": "extracts",
+            "exintro": 1, "explaintext": 1, "exlimit": 20, "titles": "|".join(titles)})
+    return {p["title"]: p.get("extract", "") for p in (r or {}).get("query", {}).get("pages", [])}
+
+
+def is_genre(text, word):
+    """「〇〇は、日本のシンガーソングライター、俳優。」の肩書きの3番目までに word があるか。"""
+    text = re.sub(r"[（(][^（()）]*[）)]", "", re.sub(r"[（(][^（()）]*[）)]", "", text))
+    first = re.split(r"。|\n", text.strip())[0].replace("シンガー・ソングライター", "シンガーソングライター")
+    roles = first.split("は、", 1)[-1]
+    if "日本" not in roles and re.search(r"アメリカ|イギリス|韓国|中国|台湾|カナダ|フランス|ブラジル|オーストラリア", roles):
+        return False
+    return any(word in x for x in re.split(r"[、，・／/]|および|兼", roles)[:3])
 
 
 def musicbrainz_candidates(genre):
@@ -76,17 +107,20 @@ def load_queue():
     q = json.loads(path.read_text("utf-8")) if path.exists() else {"updated": "", "items": []}
     age = (dt.date.fromisoformat(TODAY) - dt.date.fromisoformat(q["updated"])).days if q["updated"] else 999
     if age >= 7 or not q["items"]:
-        items = []
+        items, whole = [], True
         for g in CONFIG["genres"]:
-            wd = attempt(wikidata_candidates, g, default=[])
-            seen = {c["mbid"] for c in wd}
-            mb = [c for c in attempt(musicbrainz_candidates, g, default=[]) if c["mbid"] not in seen]
-            print(f"候補 {g['label']}: Wikidata {len(wd)} / MusicBrainzのみ {len(mb)}")
+            wd, ng = attempt(wikidata_candidates, g, default=([], []))
+            seen = {c["mbid"] for c in wd + ng}
+            found = attempt(musicbrainz_candidates, g, default=None)
+            mb = [c for c in found or [] if c["mbid"] not in seen]
+            whole = whole and bool(wd) and found is not None
+            print(f"候補 {g['label']}: Wikidata {len(wd)} / 見送り {len(ng)} / MusicBrainzのみ {len(mb)}")
             while wd or mb:          # 有名どころ3組につき、掘り下げ枠を1組まぜる
                 items += wd[:3] + mb[:1]
                 wd, mb = wd[3:], mb[1:]
         if items:
-            q = {"updated": TODAY, "items": items}
+            # 片方の取得に失敗した日は、翌日もう一度つくり直す
+            q = {"updated": TODAY if whole else (dt.date.fromisoformat(TODAY) - dt.timedelta(days=6)).isoformat(), "items": items}
             path.write_text(json.dumps(q, ensure_ascii=False, separators=(",", ":")), "utf-8")
     return q["items"]
 
@@ -180,6 +214,9 @@ def merge_releases(groups, links, apple):
         m = re.search(r"\s+-\s+(Single|EP)$", title)
         if m:
             title, kind = title[:m.start()], m.group(1)
+        m = re.fullmatch(r"(.*[ぁ-ヶ一-龠].*?)\s*-\s*[ -~]*[A-Za-z][ -~]*", title)     # 「夜鷹 - Yodaka」の英訳を外す
+        if m:
+            title = m.group(1)
         date = (a.get("releaseDate") or "")[:10]
         same = [r for r in out if norm(r["title"]) == norm(title)]
         hit = next((r for r in same if r["kind"] == kind), None)
@@ -207,8 +244,8 @@ def enrich(a):
         a["mbid"] = a.get("mbid") or next(iter(claims(ent, "P434")), None)
         lab = ent.get("labels", {})
         a["name"] = (lab.get("ja") or lab.get("en") or {}).get("value") or a.get("name")
-        a["kana"] = next(iter(claims(ent, "P1814")), None) or a.get("kana")
         a["roma"] = lab.get("en", {}).get("value") or a.get("roma")
+        a["kana"] = next((k for k in claims(ent, "P1814") if kana_fits(k, a["name"], a["roma"])), None) or a.get("kana")
         for pid, tpl in WD_LINKS.items():
             for v in claims(ent, pid)[:2]:
                 add_link(links, tpl.format(v), "official" if pid == "P856" else None)
@@ -237,6 +274,8 @@ def enrich(a):
                 add_link(links, u, {"official homepage": "official", "blog": "blog"}.get(t))
     if not a.get("name"):
         return None
+    if not a.get("kana") and re.fullmatch(r"[ぁ-ゖァ-ヶー・\s]+", a["name"]):
+        a["kana"] = to_hira(a["name"]).replace("・", " ")
     if not ent and not mb and not sub:
         return old if old.get("links") else None
 
@@ -269,6 +308,16 @@ def gh(method, path, body=None):
         return json.loads(r.read() or "null")
 
 
+def gh_retry(path):
+    for wait in (5, 20, None):
+        try:
+            return gh("GET", path)
+        except urllib.error.HTTPError as e:
+            if e.code < 500 or wait is None:
+                raise
+            time.sleep(wait)
+
+
 def parse_issue(body):
     f = {}
     for part in re.split(r"(?m)^### ", body or "")[1:]:
@@ -287,7 +336,7 @@ def submissions(artists, next_id):
     if not (REPO and os.environ.get("GITHUB_TOKEN")):
         return 0
     n = 0
-    for i in gh("GET", "/issues?state=open&per_page=20&labels=" + urllib.parse.quote("掲載OK")):
+    for i in gh_retry("/issues?state=open&per_page=20&labels=" + urllib.parse.quote("掲載OK")):
         s = parse_issue(i["body"])
         if not s["name"] or not s["submitted_links"]:
             continue

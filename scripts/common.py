@@ -1,5 +1,6 @@
 """共通処理: 設定、リンクの分類、読みの行分け。"""
 import json, re, unicodedata
+from difflib import SequenceMatcher
 from pathlib import Path
 from urllib.parse import urlparse, parse_qs
 
@@ -105,13 +106,13 @@ def youtube_channel(url):
 
 def add_link(links, url, default=None):
     c = classify(url, default)
-    if not c:
-        return
+    if not c or re.search(r"(^|\.)(lineblog\.me|plus\.google\.com|vine\.co|ustream\.tv)$", urlparse(url).hostname.lower()):
+        return      # 分類できないもの、終了したサービス
     key, u = c
     canon = lambda s: re.sub(r"^https?://(www\.)?", "", s).rstrip("/").lower()
     if any(canon(x["url"]) == canon(u) for x in links):
         return
-    if sum(x["type"] == key for x in links) >= 2:   # 同じサービスは2件まで
+    if sum(x["type"] == key for x in links) >= (2 if key in ("official", "x", "instagram") else 1):
         return
     links.append({"type": key, "url": u})
 
@@ -150,6 +151,23 @@ def row_of(*names):
             if c.isalnum():
                 break       # 漢字・数字始まりは次の候補へ
     return "他"
+
+
+_ROMAN = dict(zip("あいうえおかきくけこさしすせそたちつてとなにぬねのはひふへほまみむめもやゆよらりるれろわをんがぎぐげござじずぜぞだぢづでどばびぶべぼぱぴぷぺぽゃゅょぁぃぅぇぉゔ",
+    "a i u e o ka ki ku ke ko sa shi su se so ta chi tsu te to na ni nu ne no ha hi fu he ho ma mi mu me mo ya yu yo ra ri ru re ro wa o n ga gi gu ge go za ji zu ze zo da ji zu de do ba bi bu be bo pa pi pu pe po ya yu yo a i u e o vu".split()))
+
+
+def kana_fits(kana, name, roma):
+    """よみが芸名のものか。Wikidataのよみは本名のことがあるので、名前やローマ字と比べる。"""
+    k = norm(to_hira(kana))
+    inname = [c for c in to_hira(name) if c in _ROMAN]
+    if inname and sum(c in k for c in inname) < len(inname) * 0.7:
+        return False
+    if not roma:
+        return bool(inname)
+    flat = lambda s: "".join(c for c in unicodedata.normalize("NFKD", s.lower()) if "a" <= c <= "z")
+    a, ws = flat("".join(_ROMAN.get(c, "") for c in k)), roma.split()
+    return max(SequenceMatcher(None, a, flat("".join(w))).ratio() for w in (ws, ws[::-1])) >= 0.5
 
 
 def load_artists():

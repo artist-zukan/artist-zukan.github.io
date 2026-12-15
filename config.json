@@ -9,6 +9,7 @@
     {
       "key": "ssw",
       "label": "シンガーソングライター",
+      "intro_word": "シンガーソングライター",
       "wikidata_where": "?item wdt:P106 wd:Q488205; wdt:P27 wd:Q17.",
       "musicbrainz_query": "tag:\"singer-songwriter\" AND country:JP"
     }

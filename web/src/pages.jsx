@@ -182,7 +182,7 @@ export function About() {
   return (
     <main className="page prose">
       <p>{site.name}は、日本のアーティストの公式サイト、SNS、YouTube、サブスクのリンクと、リリース作品をまとめる非公式のサイトです。いまはシンガーソングライターを中心に、毎日少しずつ追加しています。</p>
-      <section><h2>情報の集め方</h2><p><Out href="https://www.wikidata.org/">Wikidata</Out>と<Out href="https://musicbrainz.org/">MusicBrainz</Out>という公開データベースと、Apple Musicの公開検索から自動で集めています。誤りや抜けが含まれることがあります。画像は保存せず、各サービスが埋め込み用に公開しているものを表示しています。</p></section>
+      <section><h2>情報の集め方</h2><p><Out href="https://www.wikidata.org/">Wikidata</Out>と<Out href="https://musicbrainz.org/">MusicBrainz</Out>という公開データベースと、Apple Musicの公開検索から自動で集めています。載せる人は、日本語版Wikipediaの紹介文などをもとに自動で選んでいます。誤りや抜けが含まれることがあります。画像は保存せず、各サービスが埋め込み用に公開しているものを表示しています。</p></section>
       <section id="request"><h2>掲載・修正・削除の依頼</h2><p>ご本人からの依頼を優先して対応します。送信にはGitHubのアカウント（無料）が必要です。送った内容は公開されるので、電話番号などは書かないでください。</p>
         <p className="lead"><Out className="btn main" href={issue('add')}>掲載を依頼する</Out><Out className="btn" href={issue('fix')}>修正・削除を依頼する</Out></p></section>
     </main>
