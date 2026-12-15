@@ -1,0 +1,365 @@
+"""毎日の収集。公開API（Wikidata / MusicBrainz / iTunes Search / Spotify oEmbed）だけを使う。
+APIキー不要。リットリンクとLinkCoreのページは読みに行かず、URLだけを扱う。"""
+import argparse, datetime as dt, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
+from common import *
+
+REPO = os.environ.get("GITHUB_REPOSITORY", "")
+UA = f"ArtistZukan/1.0 (https://github.com/{REPO or 'example/artist-zukan'})"
+WAIT = {"musicbrainz.org": 1.2, "itunes.apple.com": 3.5, "open.spotify.com": 1.0,
+        "query.wikidata.org": 2.0, "www.wikidata.org": 1.0}
+_last, errors = {}, []
+TODAY = dt.datetime.now(dt.timezone(dt.timedelta(hours=9))).date().isoformat()
+
+
+def get(url, params=None, headers=None):
+    if params:
+        url += "?" + urllib.parse.urlencode(params)
+    host = urllib.parse.urlparse(url).hostname
+    for attempt in range(3):
+        gap = WAIT.get(host, 0.5) - (time.monotonic() - _last.get(host, -99))
+        if gap > 0:
+            time.sleep(gap)
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json", **(headers or {})})
+            with urllib.request.urlopen(req, timeout=70) as r:
+                return json.loads(r.read().decode("utf-8"))
+        except urllib.error.HTTPError as e:
+            if e.code in (400, 401, 404, 410):
+                return None
+            err = f"{host}: HTTP {e.code}"
+        except Exception as e:
+            err = f"{host}: {type(e).__name__}"
+        finally:
+            _last[host] = time.monotonic()
+        time.sleep(5 * (attempt + 1) ** 2)
+    errors.append(err)
+    raise RuntimeError(err)
+
+
+def attempt(fn, *a, default=None):
+    try:
+        r = fn(*a)
+        return default if r is None else r
+    except Exception as e:
+        print(f"  ! {fn.__name__}: {type(e).__name__}: {e}")
+        return default
+
+
+# ---------- 候補リスト ----------
+def sparql(q):
+    r = get("https://query.wikidata.org/sparql", {"query": q, "format": "json"})
+    return r["results"]["bindings"] if r else []
+
+
+def wikidata_candidates(genre):
+    rows = sparql("SELECT ?item (SAMPLE(?m) AS ?mbid) (MAX(?s) AS ?n) WHERE { " + genre["wikidata_where"] +
+                  " ?item wikibase:sitelinks ?s. OPTIONAL { ?item wdt:P434 ?m } } GROUP BY ?item ORDER BY DESC(?n)")
+    return [{"qid": r["item"]["value"].rsplit("/", 1)[1], "mbid": r.get("mbid", {}).get("value"),
+             "genre": genre["key"]} for r in rows]
+
+
+def musicbrainz_candidates(genre):
+    out, off = [], 0
+    while off < 3000:
+        r = get("https://musicbrainz.org/ws/2/artist",
+                {"query": genre["musicbrainz_query"], "fmt": "json", "limit": 100, "offset": off})
+        got = (r or {}).get("artists", [])
+        out += [{"qid": None, "mbid": a["id"], "genre": genre["key"]} for a in got]
+        off += 100
+        if not got or off >= r.get("count", 0):
+            break
+    return out
+
+
+def load_queue():
+    path = DATA / "queue.json"
+    q = json.loads(path.read_text("utf-8")) if path.exists() else {"updated": "", "items": []}
+    age = (dt.date.fromisoformat(TODAY) - dt.date.fromisoformat(q["updated"])).days if q["updated"] else 999
+    if age >= 7 or not q["items"]:
+        items = []
+        for g in CONFIG["genres"]:
+            wd = attempt(wikidata_candidates, g, default=[])
+            seen = {c["mbid"] for c in wd}
+            mb = [c for c in attempt(musicbrainz_candidates, g, default=[]) if c["mbid"] not in seen]
+            print(f"候補 {g['label']}: Wikidata {len(wd)} / MusicBrainzのみ {len(mb)}")
+            while wd or mb:          # 有名どころ3組につき、掘り下げ枠を1組まぜる
+                items += wd[:3] + mb[:1]
+                wd, mb = wd[3:], mb[1:]
+        if items:
+            q = {"updated": TODAY, "items": items}
+            path.write_text(json.dumps(q, ensure_ascii=False, separators=(",", ":")), "utf-8")
+    return q["items"]
+
+
+# ---------- 1組ぶんの情報 ----------
+WD_LINKS = {"P856": "{}", "P2002": "https://x.com/{}", "P2003": "https://www.instagram.com/{}/",
+            "P2397": "https://www.youtube.com/channel/{}", "P7085": "https://www.tiktok.com/@{}",
+            "P2013": "https://www.facebook.com/{}", "P3040": "https://soundcloud.com/{}",
+            "P1902": "https://open.spotify.com/artist/{}", "P2850": "https://music.apple.com/jp/artist/{}"}
+
+
+def claims(ent, pid):
+    cs = [c for c in ent.get("claims", {}).get(pid, [])
+          if c.get("rank") != "deprecated" and "P582" not in c.get("qualifiers", {})
+          and c["mainsnak"].get("snaktype") == "value"]
+    cs.sort(key=lambda c: c["rank"] != "preferred")
+    return [c["mainsnak"]["datavalue"]["value"] for c in cs]
+
+
+def wikidata_entity(qid):
+    r = get("https://www.wikidata.org/w/api.php", {"action": "wbgetentities", "ids": qid, "format": "json",
+            "props": "labels|claims|sitelinks", "languages": "ja|en", "sitefilter": "jawiki"})
+    ent = (r or {}).get("entities", {}).get(qid)
+    return ent if ent and "missing" not in ent else None
+
+
+def prefecture(qid):
+    rows = sparql("SELECT ?l WHERE { wd:%s wdt:P19/wdt:P131* ?p. { ?p wdt:P31 wd:Q50337 } UNION "
+                  "{ VALUES ?p { wd:Q1490 } } ?p rdfs:label ?l. FILTER(LANG(?l)='ja') } LIMIT 1" % qid)
+    return rows[0]["l"]["value"] if rows else None
+
+
+def mb_artist(mbid):
+    return get(f"https://musicbrainz.org/ws/2/artist/{mbid}", {"inc": "url-rels+aliases", "fmt": "json"})
+
+
+def mb_release_groups(mbid):
+    out, off = [], 0
+    while off < 300:
+        p = {"artist": mbid, "type": "album|ep|single", "release-group-status": "website-default",
+             "limit": 100, "offset": off, "fmt": "json"}
+        r = get("https://musicbrainz.org/ws/2/release-group", p)
+        if r is None:
+            p.pop("release-group-status")
+            r = get("https://musicbrainz.org/ws/2/release-group", p) or {}
+        got = r.get("release-groups", [])
+        out += got
+        off += 100
+        if not got or off >= r.get("release-group-count", 0):
+            break
+    return out
+
+
+def mb_release_links(mbid):
+    """作品(release-group)ごとの配信リンク。"""
+    out, off = {}, 0
+    while off < 300:
+        r = get("https://musicbrainz.org/ws/2/release", {"artist": mbid, "inc": "url-rels+release-groups",
+                "limit": 100, "offset": off, "fmt": "json"}) or {}
+        for rel in r.get("releases", []):
+            rg = (rel.get("release-group") or {}).get("id")
+            for x in rel.get("relations", []):
+                if rg and not x.get("ended") and x.get("type") in ("streaming", "free streaming", "purchase for download"):
+                    add_link(out.setdefault(rg, []), x["url"]["resource"])
+        off += 100
+        if not r.get("releases") or off >= r.get("release-count", 0):
+            break
+    return out
+
+
+def itunes_albums(aid):
+    r = get("https://itunes.apple.com/lookup", {"id": aid, "entity": "album", "country": "jp", "lang": "ja_jp", "limit": 200})
+    return [x for x in (r or {}).get("results", [])
+            if x.get("wrapperType") == "collection" and str(x.get("artistId")) == str(aid)]
+
+
+def spotify_icon(sid):
+    """画像そのものは保存せず、Spotifyが埋め込み用に公開しているサムネイルのURLだけ控える。"""
+    r = get("https://open.spotify.com/oembed", {"url": f"https://open.spotify.com/artist/{sid}"})
+    u = safe_url((r or {}).get("thumbnail_url"))
+    return u if u and urlparse(u).hostname.endswith((".scdn.co", ".spotifycdn.com")) else None
+
+
+def merge_releases(groups, links, apple):
+    out = []
+    for g in groups:
+        out.append({"title": g["title"], "kind": g.get("primary-type") or "Album",
+                    "date": g.get("first-release-date") or "", "links": list(links.get(g["id"], []))})
+    for a in apple:
+        title, kind = a["collectionName"], "Album"
+        m = re.search(r"\s+-\s+(Single|EP)$", title)
+        if m:
+            title, kind = title[:m.start()], m.group(1)
+        date = (a.get("releaseDate") or "")[:10]
+        same = [r for r in out if norm(r["title"]) == norm(title)]
+        hit = next((r for r in same if r["kind"] == kind), None)
+        if not hit and len(same) == 1 and same[0]["date"][:4] == date[:4]:
+            hit = same[0]
+        if not hit:
+            hit = {"title": title, "kind": kind, "date": date, "links": []}
+            out.append(hit)
+        if not hit["date"] or (date and date < hit["date"] and len(hit["date"]) >= 4):
+            hit["date"] = date
+        if not any(l["type"] == "apple" for l in hit["links"]):
+            add_link(hit["links"], a["collectionViewUrl"].split("?")[0])
+    for r in out:
+        r["links"].sort(key=lambda l: ORDER[l["type"]])
+    return sorted(out, key=lambda r: (r["date"], r["title"]), reverse=True)
+
+
+def enrich(a):
+    """レコードaを最新の情報で作り直す。取れなかった項目は前の値を残す。"""
+    old, links, sub = dict(a), [], list(a.get("submitted_links", []))
+    for l in sub:
+        add_link(links, l["url"], l["type"])
+    ent = wikidata_entity(a["qid"]) if a.get("qid") else None
+    if ent:
+        a["mbid"] = a.get("mbid") or next(iter(claims(ent, "P434")), None)
+        lab = ent.get("labels", {})
+        a["name"] = (lab.get("ja") or lab.get("en") or {}).get("value") or a.get("name")
+        a["kana"] = next(iter(claims(ent, "P1814")), None) or a.get("kana")
+        a["roma"] = lab.get("en", {}).get("value") or a.get("roma")
+        for pid, tpl in WD_LINKS.items():
+            for v in claims(ent, pid)[:2]:
+                add_link(links, tpl.format(v), "official" if pid == "P856" else None)
+        jw = ent.get("sitelinks", {}).get("jawiki", {}).get("title")
+        if jw:
+            add_link(links, "https://ja.wikipedia.org/wiki/" + urllib.parse.quote(jw.replace(" ", "_")))
+        if not a.get("pref"):
+            a["pref"] = attempt(prefecture, a["qid"])
+    mb = mb_artist(a["mbid"]) if a.get("mbid") else None
+    if mb:
+        a["name"] = a.get("name") or mb["name"]
+        if not a.get("kana"):
+            for al in mb.get("aliases", []):
+                if re.fullmatch(r"[ぁ-ゖァ-ヶー・,、\s]+", al.get("sort-name") or ""):
+                    a["kana"] = to_hira(al["sort-name"].replace(",", ""))
+                    break
+        if not a.get("roma") and re.search("[A-Za-z]", mb.get("sort-name", "")):
+            a["roma"] = mb["sort-name"].replace(",", "")
+        for x in mb.get("relations", []):
+            if x.get("ended") or "url" not in x:
+                continue
+            u, t = x["url"]["resource"], x.get("type")
+            if t == "wikidata" and not a.get("qid"):
+                a["qid"] = u.rsplit("/", 1)[1]
+            elif t not in ("wikidata", "wikipedia", "image", "lyrics", "other databases"):
+                add_link(links, u, {"official homepage": "official", "blog": "blog"}.get(t))
+    if not a.get("name"):
+        return None
+    if not ent and not mb and not sub:
+        return old if old.get("links") else None
+
+    groups = attempt(mb_release_groups, a["mbid"], default=[]) if a.get("mbid") else []
+    rlinks = attempt(mb_release_links, a["mbid"], default={}) if a.get("mbid") else {}
+    aid = next((apple_id(l["url"]) for l in links if l["type"] == "apple" and apple_id(l["url"])), None)
+    apple = attempt(itunes_albums, aid, default=[]) if aid else []
+    rel = merge_releases(groups, rlinks, apple)
+    a["releases"] = rel if len(rel) >= len(old.get("releases", [])) * 0.7 else old["releases"]
+    sid = next((spotify_id(l["url"]) for l in links if l["type"] == "spotify" and spotify_id(l["url"])), None)
+    if sid:
+        a["icon"] = attempt(spotify_icon, sid) or a.get("icon")
+    a["links"] = sorted(links, key=lambda l: ORDER[l["type"]])
+    a["updated"] = TODAY
+    return a
+
+
+def save(a):
+    ARTISTS.mkdir(parents=True, exist_ok=True)
+    (ARTISTS / f"{a['id']:06d}.json").write_text(json.dumps(a, ensure_ascii=False, indent=1) + "\n", "utf-8")
+
+
+# ---------- 掲載依頼（GitHubのIssueで「掲載OK」ラベルが付いたものだけ） ----------
+def gh(method, path, body=None):
+    req = urllib.request.Request(f"https://api.github.com/repos/{REPO}{path}", method=method,
+        data=json.dumps(body).encode() if body else None,
+        headers={"Authorization": "Bearer " + os.environ["GITHUB_TOKEN"], "User-Agent": UA,
+                 "Accept": "application/vnd.github+json"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return json.loads(r.read() or "null")
+
+
+def parse_issue(body):
+    f = {}
+    for part in re.split(r"(?m)^### ", body or "")[1:]:
+        k, _, v = part.partition("\n")
+        v = v.strip()
+        f[k.strip()] = "" if v == "_No response_" else v
+    links = []
+    for u in re.findall(r"https?://[^\s<>\"'）)]+", f.get("リンク", "")):
+        add_link(links, u, "official")
+    kana = f.get("よみがな", "").splitlines()
+    return {"name": (f.get("アーティスト名", "").splitlines() or [""])[0][:80],
+            "kana": kana[0][:80] if kana else None, "submitted_links": links}
+
+
+def submissions(artists, next_id):
+    if not (REPO and os.environ.get("GITHUB_TOKEN")):
+        return 0
+    n = 0
+    for i in gh("GET", "/issues?state=open&per_page=20&labels=" + urllib.parse.quote("掲載OK")):
+        s = parse_issue(i["body"])
+        if not s["name"] or not s["submitted_links"]:
+            continue
+        same = [x for x in artists if norm(x["name"]) == norm(s["name"])]
+        a = same[0] if len(same) == 1 else {"id": next_id + n, "added": TODAY, "genres": [CONFIG["genres"][0]["key"]]}
+        a.update({k: v for k, v in s.items() if v})
+        a = enrich(a)
+        if not a:
+            continue
+        save(a)
+        if not same:
+            artists.append(a)
+            n += 1
+        gh("POST", f"/issues/{i['number']}/comments", {"body": "掲載しました。ありがとうございます。"})
+        gh("PATCH", f"/issues/{i['number']}", {"state": "closed"})
+    return n
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--new", type=int, default=CONFIG["new_per_day"])
+    ap.add_argument("--refresh", type=int, default=CONFIG["refresh_per_day"])
+    o = ap.parse_args()
+    deadline = time.monotonic() + CONFIG["max_minutes"] * 60
+    artists = load_artists()
+    blocked = {l.split("#")[0].strip() for l in (DATA / "blocklist.txt").read_text("utf-8").splitlines()} - {""}
+    nid = max([a["id"] for a in artists], default=0) + 1
+    nid += attempt(submissions, artists, nid, default=0)
+    qids, mbids = {a.get("qid") for a in artists} - {None}, {a.get("mbid") for a in artists} - {None}
+    skip_path = DATA / "skipped.json"     # リンクも作品も無かった候補。毎日調べ直さない
+    skipped = set(json.loads(skip_path.read_text("utf-8"))) if skip_path.exists() else set()
+    added = fails = 0
+    for c in load_queue():
+        if added >= o.new or fails >= 5 or time.monotonic() > deadline:
+            break
+        key = c["qid"] or c["mbid"]
+        if {c["qid"], c["mbid"]} & (blocked | skipped) or c["qid"] in qids or c["mbid"] in mbids:
+            continue
+        a = {"id": nid, "name": None, "kana": None, "roma": None, "genres": [c["genre"]],
+             "pref": None, "qid": c["qid"], "mbid": c["mbid"], "added": TODAY}
+        try:
+            a = enrich(a)
+        except Exception as e:
+            print(f"  ! {key}: {type(e).__name__}: {e}")
+            fails += 1
+            continue
+        fails = 0
+        dup = a and ((a.get("qid") in qids) or (a.get("mbid") in mbids) or {a.get("qid"), a.get("mbid")} & blocked)
+        useful = a and ([l for l in a["links"] if l["type"] != "wikipedia"] or a["releases"])
+        if dup or not useful:
+            skipped.add(key)
+            continue
+        save(a)
+        artists.append(a)
+        qids.add(a.get("qid")); mbids.add(a.get("mbid"))
+        qids.discard(None); mbids.discard(None)
+        nid += 1; added += 1
+        print(f"+ {a['id']} {a['name']}（リンク{len(a['links'])} / 作品{len(a['releases'])}）")
+    refreshed = 0
+    for a in sorted((x for x in artists if x["updated"] < TODAY), key=lambda x: x["updated"])[:o.refresh]:
+        if time.monotonic() > deadline:
+            break
+        r = attempt(enrich, a)
+        if r:
+            save(r); refreshed += 1
+    skip_path.write_text(json.dumps(sorted(skipped)), "utf-8")
+    print(f"完了: 追加 {added} / 更新 {refreshed} / 合計 {len(artists)} / 通信エラー {len(errors)}")
+    (DATA / "status.json").write_text(json.dumps({"date": TODAY, "added": added, "refreshed": refreshed,
+        "total": len(artists), "errors": len(errors)}, ensure_ascii=False), "utf-8")
+    if added == refreshed == 0 and errors:
+        sys.exit("1件も取得できませんでした: " + ", ".join(sorted(set(errors))))
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,12 @@
+name: 掲載を依頼する
+description: アーティストの名前とリンクを送る
+title: "掲載: "
+body:
+  - type: input
+    attributes: {label: アーティスト名}
+    validations: {required: true}
+  - type: input
+    attributes: {label: よみがな}
+  - type: textarea
+    attributes: {label: リンク, description: 公式サイト、SNS、YouTube、サブスク、リットリンク、LinkCoreなどのURLを1行に1つ}
+    validations: {required: true}

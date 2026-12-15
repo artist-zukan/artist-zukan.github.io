@@ -1,0 +1,10 @@
+name: 修正・削除を依頼する
+description: 掲載内容の誤りや、掲載の取り下げ
+title: "修正・削除: "
+body:
+  - type: input
+    attributes: {label: ページのURL}
+    validations: {required: true}
+  - type: textarea
+    attributes: {label: 内容, description: 直したいところ、または取り下げの希望}
+    validations: {required: true}

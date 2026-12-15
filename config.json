@@ -1,0 +1,16 @@
+{
+  "site_name": "アーティスト図鑑",
+  "tagline": "日本のシンガーソングライターの公式リンクと作品を、1か所で。",
+  "custom_domain": "",
+  "new_per_day": 30,
+  "refresh_per_day": 15,
+  "max_minutes": 40,
+  "genres": [
+    {
+      "key": "ssw",
+      "label": "シンガーソングライター",
+      "wikidata_where": "?item wdt:P106 wd:Q488205; wdt:P27 wd:Q17.",
+      "musicbrainz_query": "tag:\"singer-songwriter\" AND country:JP"
+    }
+  ]
+}

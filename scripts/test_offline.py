@@ -1,0 +1,59 @@
+"""通信なしの動作確認。架空のアーティストで収集から書き出しの手前までを通す。"""
+import sys, tempfile
+from pathlib import Path
+import common, collect as c
+
+WD = {"labels": {"ja": {"value": "見本 うた子"}, "en": {"value": "Utako Mihon"}}, "sitelinks": {},
+      "claims": {p: [{"rank": "normal", "mainsnak": {"snaktype": "value", "datavalue": {"value": v}}}] for p, v in {
+          "P1814": "みほん うたこ", "P856": "https://example.com/", "P2002": "mihon", "P434": "mb-1", "P2850": "123456789",
+          "P2397": "UC" + "a" * 22, "P1902": "A" * 22}.items()}}
+MB = {"name": "見本 うた子", "relations": [
+    {"type": "social network", "url": {"resource": "https://twitter.com/mihon"}},
+    {"type": "social network", "url": {"resource": "https://lit.link/mihon"}},
+    {"type": "official homepage", "ended": True, "url": {"resource": "https://old.example.com/"}}]}
+
+
+def fake(url, params=None, headers=None):
+    p = params or {}
+    if "sparql" in url:
+        if "P131" in p["query"]:
+            return {"results": {"bindings": [{"l": {"value": "長野県"}}]}}
+        return {"results": {"bindings": [{"item": {"value": "http://www.wikidata.org/entity/Q1"}}]}}
+    if "wbgetentities" in str(p):
+        return {"entities": {"Q1": WD}}
+    if url.endswith("/ws/2/artist"):
+        return {"count": 0, "artists": []}
+    if "/ws/2/artist/" in url:
+        return MB
+    if url.endswith("release-group"):
+        return {"release-group-count": 1, "release-groups": [{"id": "g1", "title": "夜明けの歌", "primary-type": "Single", "first-release-date": "2021-04-01"}]}
+    if url.endswith("/release"):
+        return {"release-count": 1, "releases": [{"release-group": {"id": "g1"}, "relations": [
+            {"type": "free streaming", "url": {"resource": "https://linkco.re/abc"}}]}]}
+    if "itunes" in url:
+        al = lambda t, d: {"wrapperType": "collection", "artistId": 123456789, "collectionName": t, "releaseDate": d,
+                           "collectionViewUrl": "https://music.apple.com/jp/album/x/987654321?uo=4"}
+        return {"results": [al("夜明けの歌 - Single", "2021-04-02T07:00:00Z"), al("はじめの一枚", "2023-01-01T08:00:00Z")]}
+    if "oembed" in url:
+        return {"thumbnail_url": "https://i.scdn.co/image/abc"}
+    raise AssertionError(url)
+
+
+c.get = fake
+with tempfile.TemporaryDirectory() as t:
+    c.DATA = Path(t); c.ARTISTS = c.DATA / "artists"; c.REPO = ""
+    c.ARTISTS.mkdir(); (c.DATA / "blocklist.txt").write_text("")
+    c.load_artists = lambda: [c.json.loads(p.read_text("utf-8")) for p in c.ARTISTS.glob("*.json")]
+    sys.argv = ["collect.py", "--new", "5"]
+    c.main(); c.main()      # 2回目で重複しないこと
+    (a,) = c.load_artists()
+    types = [l["type"] for l in a["links"]]
+    assert types == ["official", "litlink", "x", "youtube", "spotify", "apple"], types
+    assert a["pref"] == "長野県" and a["icon"].endswith("abc")
+    assert [(r["title"], r["date"], [l["type"] for l in r["links"]]) for r in a["releases"]] == [
+        ("はじめの一枚", "2023-01-01", ["apple"]), ("夜明けの歌", "2021-04-01", ["linkcore", "apple"])], a["releases"]
+assert [common.row_of(x) for x in ("みほん", "ヴィ", "Goto", "Éric", "椎名")] == ["ま", "あ", "か", "あ", "他"]
+assert common.classify("javascript:alert(1)", "official") is None
+s = c.parse_issue("### アーティスト名\n\n見本\n\n### よみがな\n\n_No response_\n\n### リンク\n\nhttps://lit.link/a\nhttps://a.example/")
+assert s["name"] == "見本" and s["kana"] is None and [l["type"] for l in s["submitted_links"]] == ["litlink", "official"], s
+print("テストOK")
