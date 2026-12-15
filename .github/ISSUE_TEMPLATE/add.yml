@@ -8,5 +8,5 @@ body:
   - type: input
     attributes: {label: よみがな}
   - type: textarea
-    attributes: {label: リンク, description: 公式サイト、SNS、YouTube、サブスク、リットリンク、LinkCoreなどのURLを1行に1つ}
+    attributes: {label: リンク, description: 公式サイト、SNS、YouTube、サブスクなどのURLを1行に1つ（リットリンクなどのまとめページは、その中のリンク先を貼ってください）}
     validations: {required: true}

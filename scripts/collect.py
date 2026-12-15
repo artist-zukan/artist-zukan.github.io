@@ -293,6 +293,8 @@ def submissions(artists, next_id):
             continue
         same = [x for x in artists if norm(x["name"]) == norm(s["name"])]
         a = same[0] if len(same) == 1 else {"id": next_id + n, "added": TODAY, "genres": [CONFIG["genres"][0]["key"]]}
+        for l in a.get("submitted_links", []):      # 前に送られたリンクも残す
+            add_link(s["submitted_links"], l["url"], l["type"])
         a.update({k: v for k, v in s.items() if v})
         a = enrich(a)
         if not a:
@@ -304,6 +306,18 @@ def submissions(artists, next_id):
         gh("POST", f"/issues/{i['number']}/comments", {"body": "掲載しました。ありがとうございます。"})
         gh("PATCH", f"/issues/{i['number']}", {"state": "closed"})
     return n
+
+
+def write_checklist(artists):
+    """まとめページはあるのに主要リンクが足りない人の一覧。人が開いて確かめ、掲載フォームから補う。"""
+    rows = []
+    for a in artists:
+        have = {l["type"] for l in a["links"]}
+        hubs = [l["url"] for l in a["links"] if GROUP[l["type"]] == "リンクまとめ"]
+        lack = [LABEL[k] for k in ("official", "x", "instagram", "youtube", "spotify", "apple") if k not in have]
+        if hubs and lack:
+            rows.append(f"- {a['name']}（{a['id']}）: {' '.join(hubs)} — 未登録: {'、'.join(lack)}")
+    (DATA / "check.md").write_text("# 手で確かめるとリンクを補える人\n\n" + ("\n".join(rows) or "いまは居ません。") + "\n", "utf-8")
 
 
 def main():
@@ -336,7 +350,7 @@ def main():
             continue
         fails = 0
         dup = a and ((a.get("qid") in qids) or (a.get("mbid") in mbids) or {a.get("qid"), a.get("mbid")} & blocked)
-        useful = a and ([l for l in a["links"] if l["type"] != "wikipedia"] or a["releases"])
+        useful = a and ([l for l in shown(a["links"]) if l["type"] != "wikipedia"] or a["releases"])
         if dup or not useful:
             skipped.add(key)
             continue
@@ -353,6 +367,7 @@ def main():
         r = attempt(enrich, a)
         if r:
             save(r); refreshed += 1
+    write_checklist(load_artists())
     skip_path.write_text(json.dumps(sorted(skipped)), "utf-8")
     print(f"完了: 追加 {added} / 更新 {refreshed} / 合計 {len(artists)} / 通信エラー {len(errors)}")
     (DATA / "status.json").write_text(json.dumps({"date": TODAY, "added": added, "refreshed": refreshed,

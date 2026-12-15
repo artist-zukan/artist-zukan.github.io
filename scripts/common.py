@@ -45,7 +45,12 @@ PLATFORMS = [
 LABEL = {k: l for k, l, _, _ in PLATFORMS}
 GROUP = {k: g for k, _, g, _ in PLATFORMS}
 ORDER = {k: i for i, (k, *_ ) in enumerate(PLATFORMS)}
-GROUP_ORDER = ["公式", "SNS", "動画", "サブスク", "リンクまとめ", "資料"]
+GROUP_ORDER = ["公式", "SNS", "動画", "サブスク", "資料"]
+
+
+def shown(links):
+    """サイトに載せるリンク。リットリンクやLinkCoreなどのまとめサービスは控えるだけで載せない。"""
+    return [l for l in links if GROUP[l["type"]] != "リンクまとめ"]
 
 
 def safe_url(u):

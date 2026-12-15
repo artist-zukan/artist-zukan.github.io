@@ -116,11 +116,16 @@ def artist_page(a):
                 body, "../../", f"artist/{a['id']}/", ld)
 
 
+def visible(a):
+    return {**a, "links": shown(a["links"]),
+            "releases": [{**r, "links": shown(r["links"])} for r in a["releases"]]}
+
+
 def main():
     shutil.rmtree(OUT, ignore_errors=True)
     shutil.copytree(ROOT / "site", OUT)
     blocked = {l.split("#")[0].strip() for l in (DATA / "blocklist.txt").read_text("utf-8").splitlines()}
-    arts = [a for a in load_artists() if not {f"site:{a['id']}", a.get("qid"), a.get("mbid")} & (blocked - {""})]
+    arts = [visible(a) for a in load_artists() if not {f"site:{a['id']}", a.get("qid"), a.get("mbid")} & (blocked - {""})]
     idx = []
     for a in arts:
         write(f"artist/{a['id']}/index.html", artist_page(a))

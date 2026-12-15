@@ -49,6 +49,8 @@ with tempfile.TemporaryDirectory() as t:
     (a,) = c.load_artists()
     types = [l["type"] for l in a["links"]]
     assert types == ["official", "litlink", "x", "youtube", "spotify", "apple"], types
+    assert "litlink" not in [l["type"] for l in common.shown(a["links"])]
+    assert "lit.link/mihon — 未登録: Instagram" in (c.DATA / "check.md").read_text("utf-8")
     assert a["pref"] == "長野県" and a["icon"].endswith("abc")
     assert [(r["title"], r["date"], [l["type"] for l in r["links"]]) for r in a["releases"]] == [
         ("はじめの一枚", "2023-01-01", ["apple"]), ("夜明けの歌", "2021-04-01", ["linkcore", "apple"])], a["releases"]
