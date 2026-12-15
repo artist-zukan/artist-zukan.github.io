@@ -1,0 +1,456 @@
+{
+ "id": 23,
+ "name": "アンジェラ・アキ",
+ "kana": null,
+ "roma": "Angela Aki",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "徳島県",
+ "qid": "Q235203",
+ "mbid": "d5eb154a-8768-4ee8-91db-9c2467b4e0f0",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "SHADOW WORK",
+   "kind": "Album",
+   "date": "2026-02-11",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2IdM3we2u6vwMQpeETtHPi"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1867378810"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000100/MHXX04722B00Z_96/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000188/MHXX04722B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "Floating Planets",
+   "kind": "Single",
+   "date": "2025-11-26",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2oHGZaX56ilMXKswVdwlSo"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1852481723"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/855025172"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/473389435"
+    }
+   ]
+  },
+  {
+   "title": "Pledge",
+   "kind": "Single",
+   "date": "2025-05-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1813199373"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000188/MHXX04626B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "アンジェラ・アキ sings 『この世界の片隅に』",
+   "kind": "Album",
+   "date": "2024-04-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A2%E3%83%B3%E3%82%B8%E3%82%A7%E3%83%A9-%E3%82%A2%E3%82%AD-sings-%E3%81%93%E3%81%AE%E4%B8%96%E7%95%8C%E3%81%AE%E7%89%87%E9%9A%85%E3%81%AB/1729546612"
+    }
+   ]
+  },
+  {
+   "title": "この世界のあちこちに",
+   "kind": "Single",
+   "date": "2024-02-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1727504663"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/MHXX04386B00Z/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000100/MHXX04386B00Z_96/"
+    }
+   ]
+  },
+  {
+   "title": "TAPESTRY OF SONGS -THE BEST OF ANGELA AKI(Deluxe Edition)",
+   "kind": "Album",
+   "date": "2014-08-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tapestry-of-songs-the-best-of-angela-aki-deluxe-edition/1569463135"
+    }
+   ]
+  },
+  {
+   "title": "TAPESTRY OF SONGS -THE BEST OF ANGELA AKI",
+   "kind": "Album",
+   "date": "2014-03-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id878485890"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4988010061579/"
+    }
+   ]
+  },
+  {
+   "title": "夢の終わり 愛の始まり",
+   "kind": "Single",
+   "date": "2013-06-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%A2%E3%81%AE%E7%B5%82%E3%82%8F%E3%82%8A-%E6%84%9B%E3%81%AE%E5%A7%8B%E3%81%BE%E3%82%8A-single/1536267441"
+    }
+   ]
+  },
+  {
+   "title": "BLUE",
+   "kind": "Album",
+   "date": "2012-07-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/blue/1536267604"
+    }
+   ]
+  },
+  {
+   "title": "告白",
+   "kind": "Single",
+   "date": "2012-07-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%91%8A%E7%99%BD-single/1536267699"
+    }
+   ]
+  },
+  {
+   "title": "SONGBOOK",
+   "kind": "Album",
+   "date": "2012-01-11",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/59dC2fJMfwq0EAXfbKwDnS"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/songbook/1536266446"
+    }
+   ]
+  },
+  {
+   "title": "WHITE",
+   "kind": "Album",
+   "date": "2011-09-28",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6wkx1tAdbCx5bFOhlkkixM"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1536265524"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/182695452"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/160163547"
+    }
+   ]
+  },
+  {
+   "title": "始まりのバラード",
+   "kind": "Single",
+   "date": "2011-06-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A7%8B%E3%81%BE%E3%82%8A%E3%81%AE%E3%83%90%E3%83%A9%E3%83%BC%E3%83%89-single/1536264578"
+    }
+   ]
+  },
+  {
+   "title": "LIFE",
+   "kind": "Album",
+   "date": "2010-09-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/life/1536262605"
+    }
+   ]
+  },
+  {
+   "title": "輝く人",
+   "kind": "Single",
+   "date": "2010-04-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%BC%9D%E3%81%8F%E4%BA%BA-ep/1536260755"
+    }
+   ]
+  },
+  {
+   "title": "愛の季節",
+   "kind": "Single",
+   "date": "2009-09-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%84%9B%E3%81%AE%E5%AD%A3%E7%AF%80-single/1536257924"
+    }
+   ]
+  },
+  {
+   "title": "ANSWER",
+   "kind": "Album",
+   "date": "2009-02-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1OKIJZzyZbkASmuKeEu9j2"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1536257129"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4988010067311/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/151844852"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/144541328"
+    }
+   ]
+  },
+  {
+   "title": "手紙 〜拝啓 十五の君へ〜",
+   "kind": "Single",
+   "date": "2008-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%89%8B%E7%B4%99-%E6%8B%9D%E5%95%93-%E5%8D%81%E4%BA%94%E3%81%AE%E5%90%9B%E3%81%B8-ep/1536256363"
+    }
+   ]
+  },
+  {
+   "title": "TODAY",
+   "kind": "Album",
+   "date": "2007-09-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1lARlG7k8yZxr22KwSejL1"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1536255356"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/151848002"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/144776888"
+    }
+   ]
+  },
+  {
+   "title": "孤独のカケラ",
+   "kind": "Single",
+   "date": "2007-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%AD%A4%E7%8B%AC%E3%81%AE%E3%82%AB%E3%82%B1%E3%83%A9-single/1536308997"
+    }
+   ]
+  },
+  {
+   "title": "サクラ色",
+   "kind": "Single",
+   "date": "2007-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B5%E3%82%AF%E3%83%A9%E8%89%B2-ep/1536232082"
+    }
+   ]
+  },
+  {
+   "title": "たしかに",
+   "kind": "Single",
+   "date": "2007-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%9F%E3%81%97%E3%81%8B%E3%81%AB-single/1536254703"
+    }
+   ]
+  },
+  {
+   "title": "Home",
+   "kind": "Album",
+   "date": "2006-06-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/home/1536230553"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366274318/"
+    }
+   ]
+  },
+  {
+   "title": "This Love",
+   "kind": "Single",
+   "date": "2006-05-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/this-love-single/1536230383"
+    }
+   ]
+  },
+  {
+   "title": "Kiss Me Good-Bye",
+   "kind": "Single",
+   "date": "2006-03-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kiss-me-good-bye-ep/1536229628"
+    }
+   ]
+  },
+  {
+   "title": "心の戦士",
+   "kind": "Single",
+   "date": "2006-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%BF%83%E3%81%AE%E6%88%A6%E5%A3%AB-ep/1536228630"
+    }
+   ]
+  },
+  {
+   "title": "ONE",
+   "kind": "Album",
+   "date": "2005-06-20",
+   "links": []
+  },
+  {
+   "title": "HOME",
+   "kind": "Single",
+   "date": "2005-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/home-single/1536227619"
+    }
+   ]
+  },
+  {
+   "title": "These Words",
+   "kind": "Album",
+   "date": "2000-01-04",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174c3fa9060613b44846b276013",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.angela-aki.com/"
+  },
+  {
+   "type": "official",
+   "url": "https://www.sonymusic.co.jp/artist/AngelaAki/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/angelaaki_k"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/angelaakiusa/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/AngelaAkiOfficial"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCS3xG6qAAqXxwDZdAfa1NXA"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/7if7UQ2RpiPgIvUkgomgR7"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/255053150"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/204/"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%B3%E3%82%B8%E3%82%A7%E3%83%A9%E3%83%BB%E3%82%A2%E3%82%AD"
+  }
+ ],
+ "updated": "2026-12-16"
+}

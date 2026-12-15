@@ -1,0 +1,298 @@
+{
+ "id": 3,
+ "name": "ショーン・レノン",
+ "kana": "ショーン・レノン",
+ "roma": "Sean Lennon",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q311238",
+ "mbid": "722c6718-0c61-4db2-a8bc-993a8c5d2baf",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "Asterisms",
+   "kind": "Album",
+   "date": "2024-02-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3ShpWpMEpCnFG7z7vcF4nN"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1721931634"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/525207372"
+    }
+   ]
+  },
+  {
+   "title": "Zelensky: The Man With the Iron Balls",
+   "kind": "Single",
+   "date": "2022-04-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/ru/album/1620014475"
+    }
+   ]
+  },
+  {
+   "title": "Happy Xmas (War Is Over)",
+   "kind": "Single",
+   "date": "2018-12-04",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3jy7BUlxTsFNPVZGvawAD0"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/us/album/id1446774403"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1446774403"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/81885672"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/101014470"
+    }
+   ]
+  },
+  {
+   "title": "Big Yellow Taxi",
+   "kind": "Single",
+   "date": "2018-06-18",
+   "links": [
+    {
+     "type": "bandcamp",
+     "url": "https://amandapalmer.bandcamp.com/track/big-yellow-taxi"
+    }
+   ]
+  },
+  {
+   "title": "Ava’s Possessions",
+   "kind": "Album",
+   "date": "2016-03-04",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3cWH2gnxivlo61US9g1bDQ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1087292522"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/12486562"
+    }
+   ]
+  },
+  {
+   "title": "Alter Egos",
+   "kind": "Album",
+   "date": "2012-11-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1fNRYOzTvJoKO3pm7Rde7r"
+    },
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1FUlRnsE0kDcSCZHTeAGvv"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/573209222"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1454443319"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/6081717"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/6065393"
+    }
+   ]
+  },
+  {
+   "title": "Rosencrantz & Guildenstern Are Undead",
+   "kind": "Album",
+   "date": "2009-10-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/67UbgEJNbJWAMJWo2zTILz"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1454441451"
+    }
+   ]
+  },
+  {
+   "title": "Parachute (L’Eclipse)",
+   "kind": "Single",
+   "date": "2007-04-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3ItWFKtLRKQ0SaYGY0e9Sc"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/715968424"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/312904"
+    }
+   ]
+  },
+  {
+   "title": "Dead Meat",
+   "kind": "Single",
+   "date": "2006-10-09",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1if3zDmvvxxMndbEXcBo66"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/716627380"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/312897"
+    }
+   ]
+  },
+  {
+   "title": "Friendly Fire",
+   "kind": "Album",
+   "date": "2006-09-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5XFRKvpWx2DX5VrEtukNqN"
+    },
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3ITNL0pBY3LcZ5WzCD5UgW"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/716346603"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/6371235"
+    }
+   ]
+  },
+  {
+   "title": "Into the Sun",
+   "kind": "Album",
+   "date": "1998-03-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6Lw7fLr5I0USUXrPCCop0T"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1454441901"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/12720066"
+    }
+   ]
+  },
+  {
+   "title": "Home / 5/8",
+   "kind": "Single",
+   "date": "1998",
+   "links": []
+  },
+  {
+   "title": "Half Horse Half Musician",
+   "kind": "EP",
+   "date": "1998",
+   "links": []
+  },
+  {
+   "title": "Happy Birthday, John",
+   "kind": "EP",
+   "date": "1990-12-21",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67726900008f74b04da15291d5a32192c360ab",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.seanonolennon.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/seanonolennon"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/sean_ono_lennon/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/seanlennon"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/100044471377963"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UC2aBFYs2msdlP3YmHX3YrFw"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/5JUYSPkis2Mk6HUbmMqk1m"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/3ImDjKykbZkZlfUWKAWdMe"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/4494367"
+  },
+  {
+   "type": "tidal",
+   "url": "https://tidal.com/artist/8910958"
+  },
+  {
+   "type": "soundcloud",
+   "url": "https://soundcloud.com/sean-lennon-official"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%A7%E3%83%BC%E3%83%B3%E3%83%BB%E3%83%AC%E3%83%8E%E3%83%B3"
+  }
+ ],
+ "updated": "2026-12-16"
+}

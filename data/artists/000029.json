@@ -1,0 +1,394 @@
+{
+ "id": 29,
+ "name": "神田沙也加",
+ "kana": "かんだ さやか",
+ "roma": "Sayaka Kanda",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "東京都",
+ "qid": "Q430602",
+ "mbid": "fabd81f5-3be8-4890-9932-05852d933ccf",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "MUSICALOID #38 Curtain Call!",
+   "kind": "Album",
+   "date": "2022-12-14",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7LsjsjsOKPHgAOQm7dstyT"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1656901787"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2003192946/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCCA-06172/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCCA-06172_F/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/381657927"
+    }
+   ]
+  },
+  {
+   "title": "LIBERTY 〜memorial〜",
+   "kind": "Album",
+   "date": "2022-12-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/liberty-memorial/1657121580"
+    }
+   ]
+  },
+  {
+   "title": "MUSICALOID #38 Act.3",
+   "kind": "Album",
+   "date": "2021-05-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2lPB8I9GF0wO5qjEAumXcm"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1564235495"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-03571/"
+    }
+   ]
+  },
+  {
+   "title": "First Step",
+   "kind": "Single",
+   "date": "2021-03-03",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4kiEJz7vEKSmfbjp4zr3UA"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1553896309"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_ldVrC3UawJw7P9M_c37hLJp_DgfUhw2gs"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000100/SMXX00578B00Z_96/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SMXX00571B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "どりーみんチュチュ",
+   "kind": "Single",
+   "date": "2021-02-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%A9%E3%82%8A%E3%83%BC%E3%81%BF%E3%82%93%E3%83%81%E3%83%A5%E3%83%81%E3%83%A5-single/1550924317"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-03274/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-03274_L/"
+    }
+   ]
+  },
+  {
+   "title": "ジターバグ (feat. 蜂屋ななし)",
+   "kind": "Single",
+   "date": "2020-12-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B8%E3%82%BF%E3%83%BC%E3%83%90%E3%82%B0-feat-%E8%9C%82%E5%B1%8B%E3%81%AA%E3%81%AA%E3%81%97-single/1543859026"
+    }
+   ]
+  },
+  {
+   "title": "ジターバグ",
+   "kind": "Single",
+   "date": "2020-12-23",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-03273/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-03273_L/"
+    }
+   ]
+  },
+  {
+   "title": "ラストリゾート",
+   "kind": "Single",
+   "date": "2020-11-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%A9%E3%82%B9%E3%83%88%E3%83%AA%E3%82%BE%E3%83%BC%E3%83%88-single/1536708725"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-03185/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-03185_L/"
+    }
+   ]
+  },
+  {
+   "title": "星の海の記憶",
+   "kind": "Single",
+   "date": "2020-11-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4u1KDXNv3LV7k0GVCfAhtL"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1537523948"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_mZNQVNrh0Xg1ew7tcAAPOLhhODcPlH8lI"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SMXX00535B00Z/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000188/SMXX00535B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/182176802"
+    }
+   ]
+  },
+  {
+   "title": "First Step",
+   "kind": "Single",
+   "date": "2020-11-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3ummmbljMTmAukTxxCVpsH"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1537527721"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_lYUHvmh7SBF3-5ddXhZcMempzVphrPDbc"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4580074473741/"
+    }
+   ]
+  },
+  {
+   "title": "MUSICALOID #38 Act.2 此方乃サヤ盤",
+   "kind": "Album",
+   "date": "2019-08-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/musicaloid-38-act-2-%E6%AD%A4%E6%96%B9%E4%B9%83%E3%82%B5%E3%83%A4%E7%9B%A4/1474196191"
+    }
+   ]
+  },
+  {
+   "title": "MUSICALOID #38 Act.2 彼方乃サヤ盤",
+   "kind": "Album",
+   "date": "2019-08-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/musicaloid-38-act-2-%E5%BD%BC%E6%96%B9%E4%B9%83%E3%82%B5%E3%83%A4%E7%9B%A4/1474196662"
+    }
+   ]
+  },
+  {
+   "title": "MUSICALOID #38 Act.2",
+   "kind": "Album",
+   "date": "2019-08-07",
+   "links": []
+  },
+  {
+   "title": "Good Morning,Polar Night",
+   "kind": "Single",
+   "date": "2019-06-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/good-morning-polar-night-single/1466906255"
+    }
+   ]
+  },
+  {
+   "title": "MUSICALOID #38 彼方乃サヤ盤",
+   "kind": "Album",
+   "date": "2018-03-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/musicaloid-38-%E5%BD%BC%E6%96%B9%E4%B9%83%E3%82%B5%E3%83%A4%E7%9B%A4/1350691791"
+    }
+   ]
+  },
+  {
+   "title": "MUSICALOID #38",
+   "kind": "Album",
+   "date": "2018-03-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1350691791"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2001175377/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/QWCE-00675/"
+    }
+   ]
+  },
+  {
+   "title": "月の鏡",
+   "kind": "Single",
+   "date": "2017-10-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1289610264"
+    }
+   ]
+  },
+  {
+   "title": "LIBERTY",
+   "kind": "Album",
+   "date": "2011-04-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/liberty/430790559"
+    }
+   ]
+  },
+  {
+   "title": "Doll",
+   "kind": "Album",
+   "date": "2005-02-23",
+   "links": []
+  },
+  {
+   "title": "上弦の月",
+   "kind": "Single",
+   "date": "2005-01-19",
+   "links": []
+  },
+  {
+   "title": "水色",
+   "kind": "Single",
+   "date": "2004-09-29",
+   "links": []
+  },
+  {
+   "title": "garden",
+   "kind": "Single",
+   "date": "2003-08-20",
+   "links": []
+  },
+  {
+   "title": "ever since",
+   "kind": "Single",
+   "date": "2002-05-09",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029962329a72e15dd1a5e8037a",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://sayaka-kanda.net/"
+  },
+  {
+   "type": "official",
+   "url": "https://www.sonymusic.co.jp/artist/sayaka/"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/sayaka-kanda/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/sayakakanda"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/channelsSAYA"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/sayakakanda/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UC41WtPkx7MEBWKyWri1yVMA"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UC3J8Cdztqg7YYE-7jpl5AGg"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/0FYmss7VDzi6m3UATQMyab"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/428876281"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/51853172"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E7%94%B0%E6%B2%99%E4%B9%9F%E5%8A%A0"
+  }
+ ],
+ "updated": "2026-12-16"
+}

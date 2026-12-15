@@ -1,0 +1,2424 @@
+{
+ "id": 2,
+ "name": "浜崎あゆみ",
+ "kana": "はまさき あゆみ",
+ "roma": "Ayumi Hamasaki",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "福岡県",
+ "qid": "Q188111",
+ "mbid": "2b615bcf-baa0-4657-b9a5-1a5f34c386c4",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "SEASONS",
+   "kind": "Single",
+   "date": "2026-10-09",
+   "links": []
+  },
+  {
+   "title": "mimosa",
+   "kind": "Single",
+   "date": "2025-04-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mimosa-single/1801114373"
+    }
+   ]
+  },
+  {
+   "title": "Aurora",
+   "kind": "Single",
+   "date": "2024-06-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/aurora-single/1746493786"
+    }
+   ]
+  },
+  {
+   "title": "BYE-BYE",
+   "kind": "Single",
+   "date": "2024-04-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bye-bye-single/1738168978"
+    }
+   ]
+  },
+  {
+   "title": "時代",
+   "kind": "Single",
+   "date": "2024-03-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%99%82%E4%BB%A3-single/1736666968"
+    }
+   ]
+  },
+  {
+   "title": "Remember you",
+   "kind": "Album",
+   "date": "2023-01-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/remember-you/1660493950"
+    }
+   ]
+  },
+  {
+   "title": "MASK",
+   "kind": "Single",
+   "date": "2022-11-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mask-single/1652429646"
+    }
+   ]
+  },
+  {
+   "title": "SUMMER AGAIN",
+   "kind": "Single",
+   "date": "2022-07-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/summer-again-single/1629388816"
+    }
+   ]
+  },
+  {
+   "title": "Nonfiction",
+   "kind": "Single",
+   "date": "2022-04-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nonfiction-single/1617640967"
+    }
+   ]
+  },
+  {
+   "title": "Cyber TRANCE presents ayu trance 2 (COMPLETE EDITION)",
+   "kind": "Album",
+   "date": "2021-11-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cyber-trance-presents-ayu-trance-2-complete-edition/1593710942"
+    }
+   ]
+  },
+  {
+   "title": "Cyber TRANCE presents ayu trance -COMPLETE EDITION-",
+   "kind": "Album",
+   "date": "2021-10-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cyber-trance-presents-ayu-trance-complete-edition/1587877601"
+    }
+   ]
+  },
+  {
+   "title": "MUSIC for LIFE –return–",
+   "kind": "Album",
+   "date": "2021-09-08",
+   "links": []
+  },
+  {
+   "title": "A BALLADS 2",
+   "kind": "Album",
+   "date": "2021-04-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/a-ballads-2/1559845742"
+    }
+   ]
+  },
+  {
+   "title": "23rd Monster",
+   "kind": "Single",
+   "date": "2021-04-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/23rd-monster-single/1561566496"
+    }
+   ]
+  },
+  {
+   "title": "春よ、来い",
+   "kind": "Single",
+   "date": "2021-03-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%98%A5%E3%82%88-%E6%9D%A5%E3%81%84-single/1556546084"
+    }
+   ]
+  },
+  {
+   "title": "COUNTDOWN LIVE 2019–2020 〜Promised Land〜 A",
+   "kind": "Album",
+   "date": "2020-08-26",
+   "links": []
+  },
+  {
+   "title": "MY ALL (Chinese version)",
+   "kind": "Single",
+   "date": "2020-08-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/my-all-chinese-version-single/1525349190"
+    }
+   ]
+  },
+  {
+   "title": "Dreamed a Dream",
+   "kind": "Single",
+   "date": "2020-07-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dreamed-a-dream-single/1525349469"
+    }
+   ]
+  },
+  {
+   "title": "オヒアの木",
+   "kind": "Single",
+   "date": "2020-07-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AA%E3%83%92%E3%82%A2%E3%81%AE%E6%9C%A8-single/1521611915"
+    }
+   ]
+  },
+  {
+   "title": "LOVEppears / appears -20th Anniversary Edition- (1)",
+   "kind": "Album",
+   "date": "2019-11-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/loveppears-appears-20th-anniversary-edition-1/1482326329"
+    }
+   ]
+  },
+  {
+   "title": "LOVEppears / appears –20th Anniversary Edition–",
+   "kind": "Album",
+   "date": "2019-11-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/loveppears-appears-20th-anniversary-edition/1485275950"
+    }
+   ]
+  },
+  {
+   "title": "ayumi hamasaki TROUBLE TOUR 2019-2020 A -misunderstood-",
+   "kind": "Album",
+   "date": "2019-09-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ayumi-hamasaki-trouble-tour-2019-2020-a-misunderstood/1478740562"
+    }
+   ]
+  },
+  {
+   "title": "21st anniversary –POWER of A^3–",
+   "kind": "Album",
+   "date": "2019-09-04",
+   "links": []
+  },
+  {
+   "title": "ANIME & GAME SELECTION",
+   "kind": "Album",
+   "date": "2019-08-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/anime-game-selection/1474934617"
+    }
+   ]
+  },
+  {
+   "title": "RAINY SEASON SELECTION",
+   "kind": "Album",
+   "date": "2019-06-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rainy-season-selection/1468690817"
+    }
+   ]
+  },
+  {
+   "title": "ayumi hamasaki 21st anniversary -POWER of A^3- SET LIST",
+   "kind": "Album",
+   "date": "2019-04-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ayumi-hamasaki-21st-anniversary-power-of-a-3-set-list/1459679689"
+    }
+   ]
+  },
+  {
+   "title": "ayumi hamasaki LIVE TOUR -TROUBLE- 2018-2019 A SET LIST",
+   "kind": "Album",
+   "date": "2019-02-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ayumi-hamasaki-live-tour-trouble-2018-2019-a-set-list/1453958450"
+    }
+   ]
+  },
+  {
+   "title": "TROUBLE (Instrumental)",
+   "kind": "EP",
+   "date": "2018-08-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/trouble-instrumental-ep/1420487814"
+    }
+   ]
+  },
+  {
+   "title": "TROUBLE",
+   "kind": "EP",
+   "date": "2018-08-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/trouble-ep/1413180345"
+    }
+   ]
+  },
+  {
+   "title": "ARENA TOUR 2016 A 〜M(A)DE IN JAPAN〜",
+   "kind": "Album",
+   "date": "2016-12-21",
+   "links": []
+  },
+  {
+   "title": "We are the QUEENS",
+   "kind": "Single",
+   "date": "2016-09-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/we-are-the-queens-single/1156750809"
+    }
+   ]
+  },
+  {
+   "title": "M(A)DE IN JAPAN",
+   "kind": "Album",
+   "date": "2016-06-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/m-a-de-in-japan/1124884672"
+    }
+   ]
+  },
+  {
+   "title": "A BEST -15th Anniversary Edition-",
+   "kind": "Album",
+   "date": "2016-03-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/a-best-15th-anniversary-edition/1094144042"
+    }
+   ]
+  },
+  {
+   "title": "Winter diary 〜A7 Classical〜",
+   "kind": "Album",
+   "date": "2015-12-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/winter-diary-a7-classical/1066656732"
+    }
+   ]
+  },
+  {
+   "title": "ARENA TOUR 2015 A Cirque de Minuit 〜真夜中のサーカス〜 The FINAL",
+   "kind": "Album",
+   "date": "2015-10-28",
+   "links": []
+  },
+  {
+   "title": "sixxxxxx",
+   "kind": "EP",
+   "date": "2015-08-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sixxxxxx-ep/1021896582"
+    }
+   ]
+  },
+  {
+   "title": "Step by step",
+   "kind": "Single",
+   "date": "2015-07-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/step-by-step-single/1007831932"
+    }
+   ]
+  },
+  {
+   "title": "COUNTDOWN LIVE 2014–2015 A Cirque de Minuit 〜真夜中のサーカス〜",
+   "kind": "Album",
+   "date": "2015-04-08",
+   "links": []
+  },
+  {
+   "title": "A ONE",
+   "kind": "Album",
+   "date": "2015-04-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/a-one/979457267"
+    }
+   ]
+  },
+  {
+   "title": "A THEME SONGS -Drama edition-",
+   "kind": "Album",
+   "date": "2015-03-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/a-theme-songs-drama-edition/973377621"
+    }
+   ]
+  },
+  {
+   "title": "LOVE CLASSICS",
+   "kind": "Album",
+   "date": "2015-01-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-classics/958003816"
+    }
+   ]
+  },
+  {
+   "title": "Zutto… / Last minute / Walk",
+   "kind": "Single",
+   "date": "2014-12-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/zutto-last-minute-walk-single/948126715"
+    }
+   ]
+  },
+  {
+   "title": "Movin' on without you",
+   "kind": "Single",
+   "date": "2014-12-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/movin-on-without-you-single/940399398"
+    }
+   ]
+  },
+  {
+   "title": "WINTER BALLAD SELECTION",
+   "kind": "Album",
+   "date": "2014-11-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/us/album/id939521889"
+    }
+   ]
+  },
+  {
+   "title": "PREMIUM SHOWCASE 〜Feel the love〜",
+   "kind": "Album",
+   "date": "2014-10-22",
+   "links": []
+  },
+  {
+   "title": "Terminal",
+   "kind": "Single",
+   "date": "2014-10-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/terminal-single/979453831"
+    }
+   ]
+  },
+  {
+   "title": "EDMA",
+   "kind": "EP",
+   "date": "2014-06-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/34yLxihpXmsbobdu2nCwRs"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/edma-ep/888205209"
+    }
+   ]
+  },
+  {
+   "title": "Colours",
+   "kind": "Album",
+   "date": "2014-06-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id886573248"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/ANTCD-13011_F/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/ANTCD-11832/"
+    }
+   ]
+  },
+  {
+   "title": "Hello new me",
+   "kind": "Single",
+   "date": "2014-05-14",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1rJoIuA0BN2UWBjnGLhtty"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/872420594"
+    }
+   ]
+  },
+  {
+   "title": "COUNTDOWN LIVE 2013–2014 A",
+   "kind": "Album",
+   "date": "2014-04-30",
+   "links": []
+  },
+  {
+   "title": "ayumi hamasaki COUNTDOWN LIVE 2013-2014 A ~setlist original ver. vol.2~",
+   "kind": "Album",
+   "date": "2014-04-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ayumi-hamasaki-countdown-live-2013-2014-a-setlist/828251818"
+    }
+   ]
+  },
+  {
+   "title": "ayumi hamasaki COUNTDOWN LIVE 2013-2014 A ~setlist original ver. vol.1~",
+   "kind": "Album",
+   "date": "2014-04-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ayumi-hamasaki-countdown-live-2013-2014-a-setlist/828251978"
+    }
+   ]
+  },
+  {
+   "title": "Pray",
+   "kind": "Single",
+   "date": "2014-01-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/pray-single/799212884"
+    }
+   ]
+  },
+  {
+   "title": "Feel the love / Merry‐go‐round",
+   "kind": "Single",
+   "date": "2013-12-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/feel-the-love-merry-go-round/771754141"
+    }
+   ]
+  },
+  {
+   "title": "Feel the Love (Blasterjaxx Remix)",
+   "kind": "Single",
+   "date": "2013-12-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/feel-the-love-blasterjaxx-remix-single/785214349"
+    }
+   ]
+  },
+  {
+   "title": "Feel the love (DJ Hello Kitty remix)",
+   "kind": "Single",
+   "date": "2013-12-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/feel-the-love-dj-hello-kitty-remix-single/771754286"
+    }
+   ]
+  },
+  {
+   "title": "15th Anniversary TOUR 〜A BEST LIVE〜",
+   "kind": "Album",
+   "date": "2013-10-30",
+   "links": []
+  },
+  {
+   "title": "Ayumi Hamasaki 15th Anniversary Tour - A Best Live",
+   "kind": "Album",
+   "date": "2013-09-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ayumi-hamasaki-15th-anniversary-tour-a-best-live/698552757"
+    }
+   ]
+  },
+  {
+   "title": "15th Anniversary TOUR 〜A BEST LIVE〜",
+   "kind": "Album",
+   "date": "2013-09-18",
+   "links": []
+  },
+  {
+   "title": "LOVE again",
+   "kind": "Album",
+   "date": "2013-02-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-again/1144883439"
+    }
+   ]
+  },
+  {
+   "title": "A Classical",
+   "kind": "Album",
+   "date": "2013-01-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/a-classical/1144874935"
+    }
+   ]
+  },
+  {
+   "title": "again",
+   "kind": "EP",
+   "date": "2012-12-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/again/580499989"
+    }
+   ]
+  },
+  {
+   "title": "LOVE",
+   "kind": "EP",
+   "date": "2012-11-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love/572796568"
+    }
+   ]
+  },
+  {
+   "title": "「集中したい時ソング」メドレー",
+   "kind": "Single",
+   "date": "2012-09-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%9B%86%E4%B8%AD%E3%81%97%E3%81%9F%E3%81%84%E6%99%82%E3%82%BD%E3%83%B3%E3%82%B0-%E3%83%A1%E3%83%89%E3%83%AC%E3%83%BC-single/570604888"
+    }
+   ]
+  },
+  {
+   "title": "「秋ソング」メドレー",
+   "kind": "Single",
+   "date": "2012-09-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%A7%8B%E3%82%BD%E3%83%B3%E3%82%B0-%E3%83%A1%E3%83%89%E3%83%AC%E3%83%BC-single/570605252"
+    }
+   ]
+  },
+  {
+   "title": "「泣きたい時ソング」メドレー",
+   "kind": "Single",
+   "date": "2012-09-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B3%A3%E3%81%8D%E3%81%9F%E3%81%84%E6%99%82%E3%82%BD%E3%83%B3%E3%82%B0-%E3%83%A1%E3%83%89%E3%83%AC%E3%83%BC-single/570604982"
+    }
+   ]
+  },
+  {
+   "title": "「気分をアゲたい時ソング」メドレー",
+   "kind": "Single",
+   "date": "2012-09-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B0%97%E5%88%86%E3%82%92%E3%82%A2%E3%82%B2%E3%81%9F%E3%81%84%E6%99%82%E3%82%BD%E3%83%B3%E3%82%B0-%E3%83%A1%E3%83%89%E3%83%AC%E3%83%BC-single/570604697"
+    }
+   ]
+  },
+  {
+   "title": "「春ソング」メドレー",
+   "kind": "Single",
+   "date": "2012-09-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%98%A5%E3%82%BD%E3%83%B3%E3%82%B0-%E3%83%A1%E3%83%89%E3%83%AC%E3%83%BC-single/570605227"
+    }
+   ]
+  },
+  {
+   "title": "「夏ソング」メドレー",
+   "kind": "Single",
+   "date": "2012-09-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%8F%E3%82%BD%E3%83%B3%E3%82%B0-%E3%83%A1%E3%83%89%E3%83%AC%E3%83%BC-single/570605247"
+    }
+   ]
+  },
+  {
+   "title": "「冬ソング」メドレー",
+   "kind": "Single",
+   "date": "2012-09-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%86%AC%E3%82%BD%E3%83%B3%E3%82%B0-%E3%83%A1%E3%83%89%E3%83%AC%E3%83%BC-single/570605329"
+    }
+   ]
+  },
+  {
+   "title": "「リラックスしたい時ソング」メドレー",
+   "kind": "Single",
+   "date": "2012-09-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%AA%E3%83%A9%E3%83%83%E3%82%AF%E3%82%B9%E3%81%97%E3%81%9F%E3%81%84%E6%99%82%E3%82%BD%E3%83%B3%E3%82%B0-%E3%83%A1%E3%83%89%E3%83%AC%E3%83%BC-single/570604916"
+    }
+   ]
+  },
+  {
+   "title": "Song 4 u (XILLIA2 ver.)",
+   "kind": "Single",
+   "date": "2012-09-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/song-4-u-xillia2-ver-single/558741109"
+    }
+   ]
+  },
+  {
+   "title": "You & Me (SHINICHI OSAWA remix)",
+   "kind": "Single",
+   "date": "2012-09-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/you-me-shinichi-osawa-remix-single/556511267"
+    }
+   ]
+  },
+  {
+   "title": "You & Me (SHINICHI OSAWA remix Instrumental)",
+   "kind": "Single",
+   "date": "2012-09-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/you-me-shinichi-osawa-remix-instrumental-single/556511502"
+    }
+   ]
+  },
+  {
+   "title": "You & Me (Remo-con rmx - Instrumental)",
+   "kind": "Single",
+   "date": "2012-09-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/you-me-remo-con-rmx-instrumental-single/556511161"
+    }
+   ]
+  },
+  {
+   "title": "You & Me (Remo-con rmx - Extended)",
+   "kind": "Single",
+   "date": "2012-09-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/you-me-remo-con-rmx-extended-single/556511142"
+    }
+   ]
+  },
+  {
+   "title": "A SUMMER BEST",
+   "kind": "Album",
+   "date": "2012-08-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/a-summer-best/1144872948"
+    }
+   ]
+  },
+  {
+   "title": "ayumi hamasaki ~POWER of MUSIC~ 2011 A LIMITED EDITION (オーディオヴァージョン)",
+   "kind": "Album",
+   "date": "2012-03-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ayumi-hamasaki-power-of-music-2011-a-limited/510289108"
+    }
+   ]
+  },
+  {
+   "title": "〜POWER of MUSIC〜 2011 A LIMITED EDITION",
+   "kind": "Album",
+   "date": "2012-03-21",
+   "links": []
+  },
+  {
+   "title": "Party Queen",
+   "kind": "Album",
+   "date": "2012-03-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/party-queen/505456338"
+    }
+   ]
+  },
+  {
+   "title": "how beautiful you are",
+   "kind": "Single",
+   "date": "2012-02-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/how-beautiful-you-are-single/499832454"
+    }
+   ]
+  },
+  {
+   "title": "A CLIP BOX 1998-2011 (vol.5)",
+   "kind": "Album",
+   "date": "2012-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/a-clip-box-1998-2011-vol-5/655737396"
+    }
+   ]
+  },
+  {
+   "title": "A CLIP BOX 1998-2011 (vol.4)",
+   "kind": "Album",
+   "date": "2012-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/a-clip-box-1998-2011-vol-4/655663943"
+    }
+   ]
+  },
+  {
+   "title": "A CLIP BOX 1998-2011 (vol.3)",
+   "kind": "Album",
+   "date": "2012-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/a-clip-box-1998-2011-vol-3/655610350"
+    }
+   ]
+  },
+  {
+   "title": "A CLIP BOX 1998-2011 (vol.2)",
+   "kind": "Album",
+   "date": "2012-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/a-clip-box-1998-2011-vol-2/655522476"
+    }
+   ]
+  },
+  {
+   "title": "A CLIP BOX 1998-2011 (vol.1)",
+   "kind": "Album",
+   "date": "2012-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/a-clip-box-1998-2011-vol-1/655484415"
+    }
+   ]
+  },
+  {
+   "title": "Happening Here",
+   "kind": "Single",
+   "date": "2011-12-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/happening-here-single/486788644"
+    }
+   ]
+  },
+  {
+   "title": "FIVE",
+   "kind": "Album",
+   "date": "2011-08-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/five-ep/456199389"
+    }
+   ]
+  },
+  {
+   "title": "ayu‐mi‐x 7 –version HOUSE–",
+   "kind": "Album",
+   "date": "2011-04-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/430512959"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/AVCD-38296/"
+    }
+   ]
+  },
+  {
+   "title": "ayu‐mi‐x 7 –version Acoustic Orchestra–",
+   "kind": "Album",
+   "date": "2011-04-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ayu-mi-x-7-version-acoustic-orchestra/430515617"
+    }
+   ]
+  },
+  {
+   "title": "ayu‐mi‐x 7 –LIMITED COMPLETE BOX SET–",
+   "kind": "Album",
+   "date": "2011-04-20",
+   "links": []
+  },
+  {
+   "title": "ayu‐mi‐x 7 presents ayu‐ro mix 4",
+   "kind": "Album",
+   "date": "2011-04-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/430516374"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/AVCD-38299/"
+    }
+   ]
+  },
+  {
+   "title": "ayu‐mi‐x 7 presents ayu trance 4",
+   "kind": "Album",
+   "date": "2011-04-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/430530086"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/AVCD-38298/"
+    }
+   ]
+  },
+  {
+   "title": "Ayu-mi-x 7 Presents Ayu Trance 4 (Instrumental)",
+   "kind": "Album",
+   "date": "2011-04-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ayu-mi-x-7-presents-ayu-trance-4-instrumental/430516267"
+    }
+   ]
+  },
+  {
+   "title": "Ayu-mi-x 7 (Version House) [Instrumental]",
+   "kind": "Album",
+   "date": "2011-04-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ayu-mi-x-7-version-house-instrumental/430516017"
+    }
+   ]
+  },
+  {
+   "title": "Love songs",
+   "kind": "Album",
+   "date": "2010-12-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-songs/1144895713"
+    }
+   ]
+  },
+  {
+   "title": "Dream ON",
+   "kind": "Single",
+   "date": "2010-12-22",
+   "links": []
+  },
+  {
+   "title": "L",
+   "kind": "Single",
+   "date": "2010-09-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/l-ep/393073080"
+    }
+   ]
+  },
+  {
+   "title": "crossroad",
+   "kind": "Single",
+   "date": "2010-09-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/crossroad-ep/391464832"
+    }
+   ]
+  },
+  {
+   "title": "blossom / MOON",
+   "kind": "EP",
+   "date": "2010-07-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/blossom-moon-ep/380074284"
+    }
+   ]
+  },
+  {
+   "title": "MOON / blossom",
+   "kind": "Single",
+   "date": "2010-07-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/moon-blossom-ep/380073511"
+    }
+   ]
+  },
+  {
+   "title": "Rock’n’Roll Circus",
+   "kind": "Album",
+   "date": "2010-04-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rocknroll-circus/1144886067"
+    }
+   ]
+  },
+  {
+   "title": "You were… / BALLAD",
+   "kind": "Single",
+   "date": "2009-12-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/you-were-ballad-ep/346762873"
+    }
+   ]
+  },
+  {
+   "title": "Sunrise / Sunset 〜Love Is All〜",
+   "kind": "Single",
+   "date": "2009-08-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sunrise-sunset-love-is-all-ep/325528436"
+    }
+   ]
+  },
+  {
+   "title": "NEXT LEVEL",
+   "kind": "Album",
+   "date": "2009-03-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/next-level/1144881155"
+    }
+   ]
+  },
+  {
+   "title": "Rule / Sparkle",
+   "kind": "Single",
+   "date": "2009-02-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rule-sparkle/305029231"
+    }
+   ]
+  },
+  {
+   "title": "GREEN / Days",
+   "kind": "EP",
+   "date": "2008-12-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/green-days-ep/299036720"
+    }
+   ]
+  },
+  {
+   "title": "Days/GREEN",
+   "kind": "Single",
+   "date": "2008-12-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/days-green-ep/298913142"
+    }
+   ]
+  },
+  {
+   "title": "A COMPLETE 〜ALL SINGLES〜",
+   "kind": "Album",
+   "date": "2008-09-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/a-complete-all-singles/289394939"
+    }
+   ]
+  },
+  {
+   "title": "Mirrorcle World",
+   "kind": "Single",
+   "date": "2008-04-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mirrorcle-world-ep/276539742"
+    }
+   ]
+  },
+  {
+   "title": "『ayu-mi-x 6』配信限定(CD未収録ver.)アルバム2",
+   "kind": "Album",
+   "date": "2008-03-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id276215526"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/276215526"
+    }
+   ]
+  },
+  {
+   "title": "ayu-mi-x 6 Silver",
+   "kind": "Album",
+   "date": "2008-03-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ayu-mi-x-6-silver/276181140"
+    }
+   ]
+  },
+  {
+   "title": "『ayu-mi-x 6』(CD未収録ver.)アルバム1",
+   "kind": "Album",
+   "date": "2008-03-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ayu-mi-x-6-cd%E6%9C%AA%E5%8F%8E%E9%8C%B2ver-%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A01/275572438"
+    }
+   ]
+  },
+  {
+   "title": "ayu‐mi‐x 6 配信限定(CD未収録ver.)アルバム1",
+   "kind": "Album",
+   "date": "2008-03-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id275572438"
+    }
+   ]
+  },
+  {
+   "title": "ayu-mi-x 6 Gold",
+   "kind": "Album",
+   "date": "2008-03-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/06FoTy3qLLE8OfQgsqkchp"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/276174874"
+    }
+   ]
+  },
+  {
+   "title": "GUILTY",
+   "kind": "Album",
+   "date": "2008-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/guilty/1144889646"
+    }
+   ]
+  },
+  {
+   "title": "Together When…",
+   "kind": "Single",
+   "date": "2007-12-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/together-when-single/268934759"
+    }
+   ]
+  },
+  {
+   "title": "talkin’ 2 myself",
+   "kind": "Single",
+   "date": "2007-09-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/talkin-2-myself-ep/1001905935"
+    }
+   ]
+  },
+  {
+   "title": "glitter / fated",
+   "kind": "Single",
+   "date": "2007-07-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/glitter-fated-single/259527779"
+    }
+   ]
+  },
+  {
+   "title": "A BEST 2 –WHITE–",
+   "kind": "Album",
+   "date": "2007-02-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/a-best-2-white/1144902275"
+    }
+   ]
+  },
+  {
+   "title": "A BEST 2 –BLACK–",
+   "kind": "Album",
+   "date": "2007-02-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/a-best-2-black/1144906400"
+    }
+   ]
+  },
+  {
+   "title": "Secret",
+   "kind": "Album",
+   "date": "2006-11-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/secret/1144892835"
+    }
+   ]
+  },
+  {
+   "title": "BLUE BIRD",
+   "kind": "Single",
+   "date": "2006-06-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/blue-bird-ep/1004242593"
+    }
+   ]
+  },
+  {
+   "title": "Startin’ / Born To Be…",
+   "kind": "Single",
+   "date": "2006-03-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/startin-born-to-be-single/128915413"
+    }
+   ]
+  },
+  {
+   "title": "(miss)understood",
+   "kind": "Album",
+   "date": "2006-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/miss-understood/1144917078"
+    }
+   ]
+  },
+  {
+   "title": "Bold and Delicious / Pride",
+   "kind": "EP",
+   "date": "2005-11-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bold-and-delicious-pride-ep/96113784"
+    }
+   ]
+  },
+  {
+   "title": "Bold & Delicious / Pride",
+   "kind": "Single",
+   "date": "2005-11-30",
+   "links": []
+  },
+  {
+   "title": "UNITE!",
+   "kind": "Single",
+   "date": "2005-10-24",
+   "links": []
+  },
+  {
+   "title": "appears (Part 2)",
+   "kind": "EP",
+   "date": "2005-10-04",
+   "links": []
+  },
+  {
+   "title": "HEAVEN",
+   "kind": "Single",
+   "date": "2005-09-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/heaven-ep/1004243801"
+    }
+   ]
+  },
+  {
+   "title": "ARENA TOUR 2005 A 〜My Story〜",
+   "kind": "Album",
+   "date": "2005-08-24",
+   "links": []
+  },
+  {
+   "title": "fairyland",
+   "kind": "Single",
+   "date": "2005-08-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fairyland-ep/76980918"
+    }
+   ]
+  },
+  {
+   "title": "STEP you / is this LOVE?",
+   "kind": "Single",
+   "date": "2005-04-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/step-you-is-this-love-ep/1004250153"
+    }
+   ]
+  },
+  {
+   "title": "appears",
+   "kind": "Single",
+   "date": "2005-03-28",
+   "links": []
+  },
+  {
+   "title": "MY STORY Classical",
+   "kind": "Album",
+   "date": "2005-03-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/my-story-classical/292538527"
+    }
+   ]
+  },
+  {
+   "title": "MY STORY",
+   "kind": "Album",
+   "date": "2004-12-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/my-story/1144898453"
+    }
+   ]
+  },
+  {
+   "title": "CAROLS",
+   "kind": "Single",
+   "date": "2004-09-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/carols-single/76683655"
+    }
+   ]
+  },
+  {
+   "title": "ARENA TOUR 2003〜2004 A",
+   "kind": "Album",
+   "date": "2004-09-29",
+   "links": []
+  },
+  {
+   "title": "Naturally (Wippenberg Remix)",
+   "kind": "Single",
+   "date": "2004-09",
+   "links": []
+  },
+  {
+   "title": "INSPIRE",
+   "kind": "Single",
+   "date": "2004-07-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/inspire-single/76682837"
+    }
+   ]
+  },
+  {
+   "title": "Moments",
+   "kind": "Single",
+   "date": "2004-03-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/moments-single/76648832"
+    }
+   ]
+  },
+  {
+   "title": "Depend on you",
+   "kind": "EP",
+   "date": "2004-03-08",
+   "links": []
+  },
+  {
+   "title": "Memorial address",
+   "kind": "Album",
+   "date": "2003-12-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/memorial-address/1144918637"
+    }
+   ]
+  },
+  {
+   "title": "No way to say",
+   "kind": "Single",
+   "date": "2003-11-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/no-way-to-say/1004245717"
+    }
+   ]
+  },
+  {
+   "title": "ayumi hamasaki RMX WORKS from ayu-mi-x 5 non stop mega mix",
+   "kind": "Album",
+   "date": "2003-09-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ayumi-hamasaki-rmx-works-from-ayu-mi-x-5-non-stop-mega-mix/292536239"
+    }
+   ]
+  },
+  {
+   "title": "ayumi hamasaki RMX WORKS from SUPER EUROBEAT presents ayu-ro mix 3",
+   "kind": "Album",
+   "date": "2003-09-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ayumi-hamasaki-rmx-works-from-super-eurobeat-presents/293736217"
+    }
+   ]
+  },
+  {
+   "title": "RMX WORKS from ayu-mi-x 5 Non-Stop Mega Mix",
+   "kind": "Album",
+   "date": "2003-09-25",
+   "links": []
+  },
+  {
+   "title": "RMX WORKS from SUPER EUROBEAT presents ayu-ro mix 3",
+   "kind": "Album",
+   "date": "2003-09-25",
+   "links": []
+  },
+  {
+   "title": "RMX WORKS from Cyber TRANCE presents ayu trance 3",
+   "kind": "Album",
+   "date": "2003-09-25",
+   "links": []
+  },
+  {
+   "title": "Ayumi Hamasaki Remix Works from Cyber Trance Presents Ayu Trance 3",
+   "kind": "Album",
+   "date": "2003-09-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ayumi-hamasaki-remix-works-from-cyber-trance-presents/293126560"
+    }
+   ]
+  },
+  {
+   "title": "forgiveness",
+   "kind": "Single",
+   "date": "2003-08-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/forgiveness-ep/1004241514"
+    }
+   ]
+  },
+  {
+   "title": "&",
+   "kind": "Single",
+   "date": "2003-07-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ep/77269330"
+    }
+   ]
+  },
+  {
+   "title": "A BALLADS",
+   "kind": "Album",
+   "date": "2003-03-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/a-ballads/292536238"
+    }
+   ]
+  },
+  {
+   "title": "RAINBOW",
+   "kind": "Album",
+   "date": "2002-12-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rainbow/1140795448"
+    }
+   ]
+  },
+  {
+   "title": "Connected",
+   "kind": "Single",
+   "date": "2002-12-06",
+   "links": []
+  },
+  {
+   "title": "Voyage",
+   "kind": "Single",
+   "date": "2002-09-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/voyage-ep/1004237225"
+    }
+   ]
+  },
+  {
+   "title": "Cyber TRANCE presents ayu trance 2",
+   "kind": "Album",
+   "date": "2002-09-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cyber-trance-presents-ayu-trance-2/292536244"
+    }
+   ]
+  },
+  {
+   "title": "H",
+   "kind": "Single",
+   "date": "2002-07-24",
+   "links": []
+  },
+  {
+   "title": "Free & Easy",
+   "kind": "Single",
+   "date": "2002-04-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/free-easy-ep/1004234751"
+    }
+   ]
+  },
+  {
+   "title": "ayu-mi-x 4+selection Non-Stop Mega Mix Version",
+   "kind": "Album",
+   "date": "2002-03-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ayu-mi-x-4-selection-non-stop-mega-mix-version/291847452"
+    }
+   ]
+  },
+  {
+   "title": "ayu-mi-x 4 + selection Acoustic Orchestra Version",
+   "kind": "Album",
+   "date": "2002-03-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ayu-mi-x-4-selection-acoustic-orchestra-version/291847381"
+    }
+   ]
+  },
+  {
+   "title": "Daybreak",
+   "kind": "Single",
+   "date": "2002-03-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/daybreak/1001890773"
+    }
+   ]
+  },
+  {
+   "title": "I am…",
+   "kind": "Album",
+   "date": "2002-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-am/1144913122"
+    }
+   ]
+  },
+  {
+   "title": "excerpts from ayu-mi-x III CD006",
+   "kind": "Single",
+   "date": "2001-12-26",
+   "links": []
+  },
+  {
+   "title": "excerpts from ayu-mi-x III CD005",
+   "kind": "Single",
+   "date": "2001-12-26",
+   "links": []
+  },
+  {
+   "title": "excerpts from ayu-mi-x III CD004",
+   "kind": "Single",
+   "date": "2001-12-13",
+   "links": []
+  },
+  {
+   "title": "excerpts from ayu-mi-x III CD003",
+   "kind": "Single",
+   "date": "2001-12-13",
+   "links": []
+  },
+  {
+   "title": "excerpts from ayu-mi-x III CD002",
+   "kind": "Single",
+   "date": "2001-12-13",
+   "links": []
+  },
+  {
+   "title": "a song is born",
+   "kind": "Single",
+   "date": "2001-12-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/a-song-is-born-single/1049626053"
+    }
+   ]
+  },
+  {
+   "title": "excerpts from ayu-mi-x III CD001",
+   "kind": "Single",
+   "date": "2001-11-21",
+   "links": []
+  },
+  {
+   "title": "SUPER EUROBEAT presents ayu‐ro mix 2",
+   "kind": "Album",
+   "date": "2001-09-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/super-eurobeat-presents-ayu-ro-mix-2/286788908"
+    }
+   ]
+  },
+  {
+   "title": "Dearest",
+   "kind": "Single",
+   "date": "2001-09-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dearest/77268970"
+    }
+   ]
+  },
+  {
+   "title": "Cyber TRANCE presents ayu trance",
+   "kind": "Album",
+   "date": "2001-09-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cyber-trance-presents-ayu-trance/291847073"
+    }
+   ]
+  },
+  {
+   "title": "Monochrome",
+   "kind": "Single",
+   "date": "2001-07-21",
+   "links": []
+  },
+  {
+   "title": "Unite!",
+   "kind": "Album",
+   "date": "2001-07-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/unite/76131141"
+    }
+   ]
+  },
+  {
+   "title": "UNITE!",
+   "kind": "Single",
+   "date": "2001-07-11",
+   "links": []
+  },
+  {
+   "title": "A BEST",
+   "kind": "Album",
+   "date": "2001-03-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/a-best/1144922455"
+    }
+   ]
+  },
+  {
+   "title": "NEVER EVER",
+   "kind": "Single",
+   "date": "2001-03-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/never-ever/1001887990"
+    }
+   ]
+  },
+  {
+   "title": "Endless sorrow",
+   "kind": "Single",
+   "date": "2001-03-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/endless-sorrow/1001889118"
+    }
+   ]
+  },
+  {
+   "title": "poker face",
+   "kind": "Album",
+   "date": "2001-02-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/poker-face/1001916130"
+    }
+   ]
+  },
+  {
+   "title": "ayu‐mi‐x III Non‐Stop Mega Mix Version",
+   "kind": "Album",
+   "date": "2001-02-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ayu-mi-x-iii-non-stop-mega-mix-version/1053326719"
+    }
+   ]
+  },
+  {
+   "title": "ayu-mi-x III Acoustic Orchestra Version",
+   "kind": "Album",
+   "date": "2001-02-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ayu-mi-x-iii-acoustic-orchestra-version/291496103"
+    }
+   ]
+  },
+  {
+   "title": "YOU",
+   "kind": "Album",
+   "date": "2001-02-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/you/1001897530"
+    }
+   ]
+  },
+  {
+   "title": "WHATEVER",
+   "kind": "Album",
+   "date": "2001-02-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/whatever/1001907683"
+    }
+   ]
+  },
+  {
+   "title": "Trust",
+   "kind": "Album",
+   "date": "2001-02-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/trust/1001898280"
+    }
+   ]
+  },
+  {
+   "title": "TO BE",
+   "kind": "Album",
+   "date": "2001-02-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/to-be/1001910776"
+    }
+   ]
+  },
+  {
+   "title": "LOVE~Destiny~",
+   "kind": "Album",
+   "date": "2001-02-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-destiny/1001908556"
+    }
+   ]
+  },
+  {
+   "title": "Depend on you",
+   "kind": "Album",
+   "date": "2001-02-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/depend-on-you/1001902944"
+    }
+   ]
+  },
+  {
+   "title": "evolution",
+   "kind": "Single",
+   "date": "2001-01-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/evolution/75662105"
+    }
+   ]
+  },
+  {
+   "title": "Previously Unreleased Version, The Other Side Two: Junior Vasquez",
+   "kind": "EP",
+   "date": "2001-01-31",
+   "links": []
+  },
+  {
+   "title": "Previously Unreleased Version, The Other Side Three: Thunderpuss / Soul Solution",
+   "kind": "EP",
+   "date": "2001-01-31",
+   "links": []
+  },
+  {
+   "title": "Previously Unreleased Version, The Other Side One: Hex Hector",
+   "kind": "EP",
+   "date": "2001-01-31",
+   "links": []
+  },
+  {
+   "title": "Previously Unreleased Version, The Other Side Four: System F / Vincent De Moor",
+   "kind": "EP",
+   "date": "2001-01-31",
+   "links": []
+  },
+  {
+   "title": "ℳ",
+   "kind": "EP",
+   "date": "2001",
+   "links": []
+  },
+  {
+   "title": "Teddy Bear",
+   "kind": "Single",
+   "date": "2001",
+   "links": []
+  },
+  {
+   "title": "ℳ",
+   "kind": "Single",
+   "date": "2000-12-13",
+   "links": []
+  },
+  {
+   "title": "M",
+   "kind": "Album",
+   "date": "2000-12-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/m/1001878392"
+    }
+   ]
+  },
+  {
+   "title": "AUDIENCE",
+   "kind": "Single",
+   "date": "2000-11-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/audience/75657478"
+    }
+   ]
+  },
+  {
+   "title": "SURREAL",
+   "kind": "Single",
+   "date": "2000-09-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/surreal/998780693"
+    }
+   ]
+  },
+  {
+   "title": "Duty",
+   "kind": "Album",
+   "date": "2000-09-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5B6QkFE1Nn9C580ZD5KREM"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/75456296"
+    }
+   ]
+  },
+  {
+   "title": "SEASONS",
+   "kind": "Single",
+   "date": "2000-06-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7nJsdKCQrE6bzDBZHgv2py"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1001887117"
+    }
+   ]
+  },
+  {
+   "title": "SEASONS",
+   "kind": "Album",
+   "date": "2000-06-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/seasons/1001887117"
+    }
+   ]
+  },
+  {
+   "title": "Far away",
+   "kind": "Single",
+   "date": "2000-05-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/far-away/75646265"
+    }
+   ]
+  },
+  {
+   "title": "vogue",
+   "kind": "Single",
+   "date": "2000-04-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/vogue/998779662"
+    }
+   ]
+  },
+  {
+   "title": "ayu‐mi‐x II version Non‐Stop Mega Mix",
+   "kind": "Album",
+   "date": "2000-03-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ayu-mi-x-ii-version-non-stop-mega-mix/288252267"
+    }
+   ]
+  },
+  {
+   "title": "HAMASAKI AYUMI",
+   "kind": "Album",
+   "date": "2000-03-29",
+   "links": []
+  },
+  {
+   "title": "ayu‐mi‐x Ⅱ version JPN",
+   "kind": "Album",
+   "date": "2000-03-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ayu-mi-x-ii-version-jpn/286787236"
+    }
+   ]
+  },
+  {
+   "title": "ayu‐mi‐x Ⅱ version Acoustic Orchestra",
+   "kind": "Album",
+   "date": "2000-03-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ayu-mi-x-ii-version-acoustic-orchestra/286787237"
+    }
+   ]
+  },
+  {
+   "title": "ayu‐mi‐x II version US+EU",
+   "kind": "Album",
+   "date": "2000-03-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ayu-mi-x-ii-version-us-eu/286787235"
+    }
+   ]
+  },
+  {
+   "title": "SUPER EUROBEAT presents ayu-ro mix",
+   "kind": "Album",
+   "date": "2000-02-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/super-eurobeat-presents-ayu-ro-mix/285669418"
+    }
+   ]
+  },
+  {
+   "title": "Fly high",
+   "kind": "Single",
+   "date": "2000-02-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fly-high/1001894533"
+    }
+   ]
+  },
+  {
+   "title": "kanariya",
+   "kind": "Single",
+   "date": "1999-12-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kanariya/76110864"
+    }
+   ]
+  },
+  {
+   "title": "appears",
+   "kind": "Single",
+   "date": "1999-11-10",
+   "links": []
+  },
+  {
+   "title": "LOVEppears",
+   "kind": "Album",
+   "date": "1999-11-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/loveppears/1144927226"
+    }
+   ]
+  },
+  {
+   "title": "Appears",
+   "kind": "Album",
+   "date": "1999-11-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/appears/76110477"
+    }
+   ]
+  },
+  {
+   "title": "A",
+   "kind": "Single",
+   "date": "1999-08-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/a/998778365"
+    }
+   ]
+  },
+  {
+   "title": "Boys & Girls",
+   "kind": "Single",
+   "date": "1999-07-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/boys-girls/75642898"
+    }
+   ]
+  },
+  {
+   "title": "TO BE",
+   "kind": "Single",
+   "date": "1999-05-12",
+   "links": []
+  },
+  {
+   "title": "LOVE 〜Destiny〜",
+   "kind": "Single",
+   "date": "1999-04-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-destiny-ep/1001916463"
+    }
+   ]
+  },
+  {
+   "title": "ayu‐mi‐x",
+   "kind": "Album",
+   "date": "1999-03-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/282750078"
+    }
+   ]
+  },
+  {
+   "title": "WHATEVER",
+   "kind": "Single",
+   "date": "1999-02-10",
+   "links": []
+  },
+  {
+   "title": "WHATEVER",
+   "kind": "EP",
+   "date": "1999-02-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/whatever-ep/1001904785"
+    }
+   ]
+  },
+  {
+   "title": "A Song for ××",
+   "kind": "Album",
+   "date": "1999-01-01",
+   "links": []
+  },
+  {
+   "title": "A Song for XX",
+   "kind": "Album",
+   "date": "1999-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/a-song-for-xx/75161889"
+    }
+   ]
+  },
+  {
+   "title": "Depend on you",
+   "kind": "Single",
+   "date": "1998-12-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/depend-on-you-single/1001901437"
+    }
+   ]
+  },
+  {
+   "title": "For My Dear…",
+   "kind": "Single",
+   "date": "1998-10-07",
+   "links": []
+  },
+  {
+   "title": "Trust",
+   "kind": "Single",
+   "date": "1998-08-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/trust-single/1001899171"
+    }
+   ]
+  },
+  {
+   "title": "YOU",
+   "kind": "Single",
+   "date": "1998-06-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/you-single/1001896050"
+    }
+   ]
+  },
+  {
+   "title": "poker face",
+   "kind": "Single",
+   "date": "1998-04-08",
+   "links": []
+  },
+  {
+   "title": "Porker Face",
+   "kind": "Single",
+   "date": "1998-04-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/porker-face-single/76680284"
+    }
+   ]
+  },
+  {
+   "title": "NOTHING FROM NOTHING",
+   "kind": "EP",
+   "date": "1995-12-01",
+   "links": []
+  },
+  {
+   "title": "NOTHING FROM NOTHING",
+   "kind": "Single",
+   "date": "1995-09-21",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051743535e13e30ad5d6aa1609ef8",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://avex.jp/ayu/"
+  },
+  {
+   "type": "official",
+   "url": "https://teamayu.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/ayu_19980408"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/a.you/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@ayu_19980408"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/ayu.official"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UC7eXWU3oN-w5tNtP7sgeeNg"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/3Mvc8kRgr8LRYYgvFmlZqn"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/7HF7JMvXXQFblGwMUYb8lP"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/73951471"
+  },
+  {
+   "type": "recochoku",
+   "url": "https://recochoku.jp/artist/2000159556/"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/11369/"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/143784842"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/5250597"
+  },
+  {
+   "type": "tidal",
+   "url": "https://tidal.com/artist/10702460"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E6%B5%9C%E5%B4%8E%E3%81%82%E3%82%86%E3%81%BF"
+  }
+ ],
+ "updated": "2026-12-16"
+}

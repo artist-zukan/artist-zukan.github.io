@@ -1,0 +1,1330 @@
+{
+ "id": 5,
+ "name": "GACKT",
+ "kana": "がくと",
+ "roma": "GACKT",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "沖縄県",
+ "qid": "Q44606",
+ "mbid": "e7a8e086-16df-44a7-91e4-640986bcff72",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "Stand Alone",
+   "kind": "Single",
+   "date": "2026-09-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/stand-alone-single/6811493703"
+    }
+   ]
+  },
+  {
+   "title": "FALL AGAIN",
+   "kind": "Single",
+   "date": "2026-09-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/12Y2h6TKRLlNdkelVfvzBm"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fall-again-single/6814701318"
+    }
+   ]
+  },
+  {
+   "title": "野に咲く花のように [LAST SONGS LIVE ver.]",
+   "kind": "Single",
+   "date": "2026-03-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1883688793"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/935886141"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/505538585"
+    }
+   ]
+  },
+  {
+   "title": "Nonisaku Hana No Youni (feat. K) [Last Songs Live Ver.]",
+   "kind": "Single",
+   "date": "2026-03-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nonisaku-hana-no-youni-feat-k-last-songs-live-ver-single/1883688793"
+    }
+   ]
+  },
+  {
+   "title": "GACKT PHILHARMONIC 2025 - 魔王シンフォニー",
+   "kind": "Album",
+   "date": "2025-07-04",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4SmJEt8fxHcSyNhSFzJGaZ"
+    }
+   ]
+  },
+  {
+   "title": "GACKT PHILHARMONIC 2025 - DEMONIC PHILHARMONY (Live at Sumida Trifony Hall, Tokyo 2025)",
+   "kind": "Album",
+   "date": "2025-07-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/gackt-philharmonic-2025-demonic-philharmony-live-at/1819688753"
+    }
+   ]
+  },
+  {
+   "title": "Sakura Falling (feat. K) [Last Songs 2024 Live Ver.]",
+   "kind": "EP",
+   "date": "2025-03-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sakura-falling-feat-k-last-songs-2024-live-ver-ep/1800411931"
+    }
+   ]
+  },
+  {
+   "title": "サヨナラのかわりに",
+   "kind": "Single",
+   "date": "2024-02-28",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4cqqn7Brso27C68PzJZNcY"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1731308616"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/AIXX02536B00Z/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000100/AIXX02536B00Z_96/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/548657452"
+    }
+   ]
+  },
+  {
+   "title": "機動戦士Ζガンダム ～A New Translation Review～",
+   "kind": "EP",
+   "date": "2019-09-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7laLSYuob12Sitp81ChzOE"
+    }
+   ]
+  },
+  {
+   "title": "GACKT's -45th Birthday Concert- Last Songs",
+   "kind": "Album",
+   "date": "2018-12-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/gackts-45th-birthday-concert-last-songs/1445497932"
+    }
+   ]
+  },
+  {
+   "title": "罪の継承 〜ORIGINAL SIN〜",
+   "kind": "Single",
+   "date": "2017-03-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6VYM4m8aRWmIlpvqq2EaAm"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%BD%AA%E3%81%AE%E7%B6%99%E6%89%BF-original-sin-single/1205843185"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/278653502"
+    }
+   ]
+  },
+  {
+   "title": "キミだけのボクでいるから",
+   "kind": "Single",
+   "date": "2016-11-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AD%E3%83%9F%E3%81%A0%E3%81%91%E3%81%AE%E3%83%9C%E3%82%AF%E3%81%A7%E3%81%84%E3%82%8B%E3%81%8B%E3%82%89-single/1171680489"
+    }
+   ]
+  },
+  {
+   "title": "LAST MOON",
+   "kind": "Album",
+   "date": "2016-04-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2iBcn6YNcq4RUZaT7UEXRQ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/last-moon/1103545871"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/277601382"
+    }
+   ]
+  },
+  {
+   "title": "ARROW",
+   "kind": "Single",
+   "date": "2015-09-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/arrow-ep/1041396273"
+    }
+   ]
+  },
+  {
+   "title": "GACKTRACKS -ULTRA DJ ReMIX-",
+   "kind": "Album",
+   "date": "2015-06-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0gzM6FaYrmUFXuEJ7qeIIZ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/gacktracks-ultra-dj-remix/1005027290"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/278575682"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/316483228"
+    }
+   ]
+  },
+  {
+   "title": "GACKT×東京フィルハーモニー交響楽団 「華麗なるクラシックの夕べ」(Live)",
+   "kind": "Album",
+   "date": "2014-10-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/gackt-%E6%9D%B1%E4%BA%AC%E3%83%95%E3%82%A3%E3%83%AB%E3%83%8F%E3%83%BC%E3%83%A2%E3%83%8B%E3%83%BC%E4%BA%A4%E9%9F%BF%E6%A5%BD%E5%9B%A3-%E8%8F%AF%E9%BA%97%E3%81%AA%E3%82%8B%E3%82%AF%E3%83%A9%E3%82%B7%E3%83%83%E3%82%AF%E3%81%AE%E5%A4%95%E3%81%B9-live/923381409"
+    }
+   ]
+  },
+  {
+   "title": "暁月夜 -DAY BREAKERS-",
+   "kind": "Single",
+   "date": "2014-10-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%9A%81%E6%9C%88%E5%A4%9C-day-breakers-ep/918489919"
+    }
+   ]
+  },
+  {
+   "title": "Moon Saga 義経秘伝 I & II -PREMIUM SOUNDTRACKS-",
+   "kind": "Album",
+   "date": "2014-09-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/moon-saga-%E7%BE%A9%E7%B5%8C%E7%A7%98%E4%BC%9D-i-ii-premium-soundtracks/917659675"
+    }
+   ]
+  },
+  {
+   "title": "P.S. I LOVE U",
+   "kind": "Single",
+   "date": "2014-02-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/p-s-i-love-u-ep/808036990"
+    }
+   ]
+  },
+  {
+   "title": "サクラ、散ル・・・",
+   "kind": "Album",
+   "date": "2013-07-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B5%E3%82%AF%E3%83%A9-%E6%95%A3%E3%83%AB/663211815"
+    }
+   ]
+  },
+  {
+   "title": "CLAYMORE",
+   "kind": "Album",
+   "date": "2013-07-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/claymore/663213722"
+    }
+   ]
+  },
+  {
+   "title": "BEST OF THE BEST vol.1 -WILD- (12 songs)",
+   "kind": "Album",
+   "date": "2013-07-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/best-of-the-best-vol-1-wild-12-songs/668946244"
+    }
+   ]
+  },
+  {
+   "title": "BEST OF THE BEST vol.1 -WILD-",
+   "kind": "Album",
+   "date": "2013-07-03",
+   "links": []
+  },
+  {
+   "title": "BEST OF THE BEST vol.1 -MILD- (12 songs)",
+   "kind": "Album",
+   "date": "2013-07-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/best-of-the-best-vol-1-mild-12-songs/668942610"
+    }
+   ]
+  },
+  {
+   "title": "BEST OF THE BEST vol.1 -MILD-",
+   "kind": "Album",
+   "date": "2013-07-03",
+   "links": []
+  },
+  {
+   "title": "BEST OF THE BEST vol.1 -M / W-",
+   "kind": "Album",
+   "date": "2013-07-03",
+   "links": []
+  },
+  {
+   "title": "WHITE LOVERS -幸せなトキ-",
+   "kind": "Single",
+   "date": "2012-12-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/white-lovers-%E5%B9%B8%E3%81%9B%E3%81%AA%E3%83%88%E3%82%AD-single/583834270"
+    }
+   ]
+  },
+  {
+   "title": "白露-HAKURO-",
+   "kind": "Single",
+   "date": "2012-10-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%99%BD%E9%9C%B2-hakuro-single/564720943"
+    }
+   ]
+  },
+  {
+   "title": "UNTIL THE LAST DAY",
+   "kind": "Single",
+   "date": "2012-02-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/until-the-last-day-single/502791156"
+    }
+   ]
+  },
+  {
+   "title": "Graffiti",
+   "kind": "Single",
+   "date": "2011-11-30",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6URVj7JcwuHLpJsf0eY9ve"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/graffiti-ep/480100579"
+    }
+   ]
+  },
+  {
+   "title": "Episode.0",
+   "kind": "Single",
+   "date": "2011-07-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/episode-0-ep/447055647"
+    }
+   ]
+  },
+  {
+   "title": "ATTACK OF THE “YELLOW FRIED CHICKENz” IN EUROPE 2010",
+   "kind": "Album",
+   "date": "2011-04-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/attack-of-the-yellow-fried-chickenz-in-europe-2010/441233051"
+    }
+   ]
+  },
+  {
+   "title": "EVER",
+   "kind": "Single",
+   "date": "2010-07-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ever-ep/382229250"
+    }
+   ]
+  },
+  {
+   "title": "THE ELEVENTH DAY ～SINGLE COLLECTION～",
+   "kind": "Album",
+   "date": "2010-07-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3yDsDlT4LeIZvPfbXgeYl7"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1799109386"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/724575811"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/422810127"
+    }
+   ]
+  },
+  {
+   "title": "Are You \"Fried Chickenz\"??",
+   "kind": "Album",
+   "date": "2010-06-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/are-you-fried-chickenz/1799109418"
+    }
+   ]
+  },
+  {
+   "title": "Stay the Ride Alive",
+   "kind": "Single",
+   "date": "2010-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/stay-the-ride-alive-ep/345293309"
+    }
+   ]
+  },
+  {
+   "title": "雪月花 -The end of silence- / 斬~ZAN~ EP",
+   "kind": "Album",
+   "date": "2009-12-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%9B%AA%E6%9C%88%E8%8A%B1-the-end-of-silence-%E6%96%AC-zan-ep/342626838"
+    }
+   ]
+  },
+  {
+   "title": "雪月花 -The end of silence- / 斬 ～ZAN～",
+   "kind": "Single",
+   "date": "2009-12-09",
+   "links": []
+  },
+  {
+   "title": "RE:BORN",
+   "kind": "Album",
+   "date": "2009-12-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/re-born/346153645"
+    }
+   ]
+  },
+  {
+   "title": "The Next Decade",
+   "kind": "Single",
+   "date": "2009-08-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-next-decade-ep/324688112"
+    }
+   ]
+  },
+  {
+   "title": "Flower",
+   "kind": "Single",
+   "date": "2009-07-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/flower-ep/320604624"
+    }
+   ]
+  },
+  {
+   "title": "Lost Angels",
+   "kind": "Single",
+   "date": "2009-06-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lost-angels-ep/320601632"
+    }
+   ]
+  },
+  {
+   "title": "Faraway ～星に願いを～",
+   "kind": "Single",
+   "date": "2009-06-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/faraway-%E6%98%9F%E3%81%AB%E9%A1%98%E3%81%84%E3%82%92-ep/320598576"
+    }
+   ]
+  },
+  {
+   "title": "小悪魔ヘヴン",
+   "kind": "Single",
+   "date": "2009-06-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%B0%8F%E6%82%AA%E9%AD%94%E3%83%98%E3%83%B4%E3%83%B3-ep/320607558"
+    }
+   ]
+  },
+  {
+   "title": "Journey through the Decade",
+   "kind": "Single",
+   "date": "2009-03-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/journey-through-the-decade-ep/307908053"
+    }
+   ]
+  },
+  {
+   "title": "SLO-PACHINKO GLADIATOR EVOLUTION ORIGINAL SOUND TRACK",
+   "kind": "Album",
+   "date": "2009-03-09",
+   "links": []
+  },
+  {
+   "title": "GHOST",
+   "kind": "Single",
+   "date": "2009-01-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ghost-ep/301788357"
+    }
+   ]
+  },
+  {
+   "title": "Jesus",
+   "kind": "Single",
+   "date": "2008-12-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/jesus-ep/300187147"
+    }
+   ]
+  },
+  {
+   "title": "nine*nine(Gackt Live Tour 2005 DIABOLOS～哀婉の詩と聖夜の涙～)",
+   "kind": "Album",
+   "date": "2008-10-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1800117657"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0DYPHS45P"
+    }
+   ]
+  },
+  {
+   "title": "nine*nine(Gackt Live Tour 2004 THE SIXTH DAY & SEVENTH NIGHT ～FINAL～)",
+   "kind": "Album",
+   "date": "2008-10-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1799122431"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0DYPDR2FY"
+    }
+   ]
+  },
+  {
+   "title": "nine*nine(Gackt Live Tour 2003 上弦の月～最終章～)",
+   "kind": "Album",
+   "date": "2008-10-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1799119361"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0DYPD2QJH"
+    }
+   ]
+  },
+  {
+   "title": "nine*nine (Gackt TRAINING DAYS 2006 DRUG PARTY)",
+   "kind": "Album",
+   "date": "2008-10-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1799112204"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0DYPF883S"
+    }
+   ]
+  },
+  {
+   "title": "nine*nine (Gackt Live Tour 2002 下弦の月～聖夜の調べ～)",
+   "kind": "Album",
+   "date": "2008-10-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1799108580"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0DYPF7J7L"
+    }
+   ]
+  },
+  {
+   "title": "nine*nine (Gackt Live Tour 2001 Requiem et Reminiscence ～終焉と静寂～)",
+   "kind": "Album",
+   "date": "2008-10-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1799115673"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0DYPDFC5F"
+    }
+   ]
+  },
+  {
+   "title": "nine*nine (Gackt Live Tour 2000 MARS 空からの訪問者～回想～)",
+   "kind": "Album",
+   "date": "2008-10-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1799119789"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0DYPFNX43"
+    }
+   ]
+  },
+  {
+   "title": "nine*nine",
+   "kind": "Album",
+   "date": "2008-10-29",
+   "links": []
+  },
+  {
+   "title": "0079-0088",
+   "kind": "Album",
+   "date": "2007-12-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/0079-0088/269858977"
+    }
+   ]
+  },
+  {
+   "title": "GACKT TRAINING DAYS 2006 DRUG PARTY",
+   "kind": "Album",
+   "date": "2007-08-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/gackt-training-days-2006-drug-party/257558884"
+    }
+   ]
+  },
+  {
+   "title": "Gackt Training Days 2006 Drug Party (Drug I version) [live]",
+   "kind": "Album",
+   "date": "2007-07-04",
+   "links": []
+  },
+  {
+   "title": "RETURNER～闇の終焉～",
+   "kind": "Single",
+   "date": "2007-06-20",
+   "links": []
+  },
+  {
+   "title": "RETURNER~闇の終焉~ EP",
+   "kind": "Album",
+   "date": "2007-06-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/returner-%E9%97%87%E3%81%AE%E7%B5%82%E7%84%89-ep/257554277"
+    }
+   ]
+  },
+  {
+   "title": "野に咲く花のように",
+   "kind": "Single",
+   "date": "2007-02-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%87%8E%E3%81%AB%E5%92%B2%E3%81%8F%E8%8A%B1%E3%81%AE%E3%82%88%E3%81%86%E3%81%AB-ep/1801095681"
+    }
+   ]
+  },
+  {
+   "title": "12月のLove songs〜COMPLETE BOX〜",
+   "kind": "Single",
+   "date": "2006-12-13",
+   "links": []
+  },
+  {
+   "title": "Love Letter",
+   "kind": "Single",
+   "date": "2006-03-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-letter-single/265765330"
+    }
+   ]
+  },
+  {
+   "title": "REDEMPTION",
+   "kind": "Single",
+   "date": "2006-01-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/75MgjivfhhZ0OieO8sn5cc"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/265720488"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/724553541"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/422802736"
+    }
+   ]
+  },
+  {
+   "title": "DIABOLOS",
+   "kind": "Album",
+   "date": "2005-09-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2uCJ2J2IK9PhFo0pA1HuMV"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/265768135"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/724803621"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/422887370"
+    }
+   ]
+  },
+  {
+   "title": "届カナイ愛ト知ッテイタノニ抑エキレズニ愛シ続ケタ・・・",
+   "kind": "Single",
+   "date": "2005-08-10",
+   "links": []
+  },
+  {
+   "title": "届カナイ愛ト知ッテイタノニ、抑エキレズニ愛シ続ケタ・・・ EP",
+   "kind": "Album",
+   "date": "2005-08-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%B1%8A%E3%82%AB%E3%83%8A%E3%82%A4%E6%84%9B%E3%83%88%E7%9F%A5%E3%83%83%E3%83%86%E3%82%A4%E3%82%BF%E3%83%8E%E3%83%8B-%E6%8A%91%E3%82%A8%E3%82%AD%E3%83%AC%E3%82%BA%E3%83%8B%E6%84%9B%E3%82%B7%E7%B6%9A%E3%82%B1%E3%82%BF-ep/265768785"
+    }
+   ]
+  },
+  {
+   "title": "Metamorphoze~メタモルフォーゼ~ EP",
+   "kind": "Album",
+   "date": "2005-05-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/metamorphoze-%E3%83%A1%E3%82%BF%E3%83%A2%E3%83%AB%E3%83%95%E3%82%A9%E3%83%BC%E3%82%BC-ep/265827998"
+    }
+   ]
+  },
+  {
+   "title": "Metamorphoze 〜メタモルフォーゼ〜",
+   "kind": "Single",
+   "date": "2005-05-25",
+   "links": []
+  },
+  {
+   "title": "BLACK STONE",
+   "kind": "Single",
+   "date": "2005-04-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/black-stone-ep/265827742"
+    }
+   ]
+  },
+  {
+   "title": "Love Letter",
+   "kind": "Album",
+   "date": "2005-02-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-letter/265785235"
+    }
+   ]
+  },
+  {
+   "title": "ありったけの愛で",
+   "kind": "Single",
+   "date": "2005-01-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%82%8A%E3%81%A3%E3%81%9F%E3%81%91%E3%81%AE%E6%84%9B%E3%81%A7-ep/265827549"
+    }
+   ]
+  },
+  {
+   "title": "君に逢いたくて",
+   "kind": "Single",
+   "date": "2004-10-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%90%9B%E3%81%AB%E9%80%A2%E3%81%84%E3%81%9F%E3%81%8F%E3%81%A6-ep/265827075"
+    }
+   ]
+  },
+  {
+   "title": "THE SEVENTH NIGHT ~UNPLUGGED~",
+   "kind": "Album",
+   "date": "2004-05-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-seventh-night-unplugged/265829580"
+    }
+   ]
+  },
+  {
+   "title": "THE SIXTH DAY ~SINGLE COLLECTION~",
+   "kind": "Album",
+   "date": "2004-02-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-sixth-day-single-collection/265772986"
+    }
+   ]
+  },
+  {
+   "title": "Crescent",
+   "kind": "Album",
+   "date": "2003-12-03",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2RVTGVA1CiK115UxRcEGZn"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/265775410"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/724575751"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/422809943"
+    }
+   ]
+  },
+  {
+   "title": "Last Song",
+   "kind": "Single",
+   "date": "2003-11-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/last-song-ep/265777455"
+    }
+   ]
+  },
+  {
+   "title": "Lu:na / OASIS",
+   "kind": "Single",
+   "date": "2003-06-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lu-na-oasis-ep/265746356"
+    }
+   ]
+  },
+  {
+   "title": "月の詩",
+   "kind": "Single",
+   "date": "2003-06-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%9C%88%E3%81%AE%E8%A9%A9-ep/1799153761"
+    }
+   ]
+  },
+  {
+   "title": "君が追いかけた夢/birdcage",
+   "kind": "EP",
+   "date": "2003-03-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%90%9B%E3%81%8C%E8%BF%BD%E3%81%84%E3%81%8B%E3%81%91%E3%81%9F%E5%A4%A2-birdcage-ep/265826768"
+    }
+   ]
+  },
+  {
+   "title": "君が追いかけた夢",
+   "kind": "Single",
+   "date": "2003-03-19",
+   "links": []
+  },
+  {
+   "title": "Platinum Box III",
+   "kind": "Album",
+   "date": "2002-12-21",
+   "links": []
+  },
+  {
+   "title": "12月のLove song",
+   "kind": "EP",
+   "date": "2002-11-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/12%E6%9C%88%E3%81%AElove-song-ep/265728805"
+    }
+   ]
+  },
+  {
+   "title": "MOON",
+   "kind": "Album",
+   "date": "2002-06-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/moon/265735489"
+    }
+   ]
+  },
+  {
+   "title": "忘れないから",
+   "kind": "Single",
+   "date": "2002-04-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%BF%98%E3%82%8C%E3%81%AA%E3%81%84%E3%81%8B%E3%82%89-ep/265736632"
+    }
+   ]
+  },
+  {
+   "title": "Platinum Box II",
+   "kind": "Album",
+   "date": "2001-12-21",
+   "links": []
+  },
+  {
+   "title": "12月のLove song",
+   "kind": "Single",
+   "date": "2001-12-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/12%E6%9C%88%E3%81%AElove-song-single/265739733"
+    }
+   ]
+  },
+  {
+   "title": "ANOTHER WORLD",
+   "kind": "Single",
+   "date": "2001-09-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/another-world-ep/265740915"
+    }
+   ]
+  },
+  {
+   "title": "Rebirth",
+   "kind": "Album",
+   "date": "2001-04-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7nQNxPxtyC3lqsX5Og2zBR"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/265763772"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/724575771"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/422809988"
+    }
+   ]
+  },
+  {
+   "title": "君のためにできること/Cube",
+   "kind": "EP",
+   "date": "2001-03-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%90%9B%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AB%E3%81%A7%E3%81%8D%E3%82%8B%E3%81%93%E3%81%A8-cube-ep/265744329"
+    }
+   ]
+  },
+  {
+   "title": "君のためにできること",
+   "kind": "Single",
+   "date": "2001-03-14",
+   "links": []
+  },
+  {
+   "title": "PLATINUM BOX~I~",
+   "kind": "Album",
+   "date": "2000-12-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/platinum-box-i/265782536"
+    }
+   ]
+  },
+  {
+   "title": "MARS 空からの訪問者～回想～",
+   "kind": "Album",
+   "date": "2000-11-22",
+   "links": []
+  },
+  {
+   "title": "Secret Garden / NINE SPIRAL",
+   "kind": "EP",
+   "date": "2000-11-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/secret-garden-nine-spiral-ep/265726661"
+    }
+   ]
+  },
+  {
+   "title": "Secret Garden",
+   "kind": "Single",
+   "date": "2000-11-16",
+   "links": []
+  },
+  {
+   "title": "再会~Story~ EP",
+   "kind": "Album",
+   "date": "2000-08-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%86%8D%E4%BC%9A-story-ep/265747940"
+    }
+   ]
+  },
+  {
+   "title": "再会~Story~",
+   "kind": "Single",
+   "date": "2000-08-30",
+   "links": []
+  },
+  {
+   "title": "MARS",
+   "kind": "Album",
+   "date": "2000-04-26",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7skM9moZS8HRlfBPbUiyNO"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/265754889"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/724575711"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/422809720"
+    }
+   ]
+  },
+  {
+   "title": "鶺鴒~seki-ray~ EP",
+   "kind": "Album",
+   "date": "2000-03-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%B6%BA%E9%B4%92-seki-ray-ep/265756116"
+    }
+   ]
+  },
+  {
+   "title": "鶺鴒~seki-ray~",
+   "kind": "Single",
+   "date": "2000-03-08",
+   "links": []
+  },
+  {
+   "title": "OASIS",
+   "kind": "Single",
+   "date": "2000-02-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/oasis-ep/265757683"
+    }
+   ]
+  },
+  {
+   "title": "Mirror",
+   "kind": "Single",
+   "date": "2000-02-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mirror-ep/265834170"
+    }
+   ]
+  },
+  {
+   "title": "Remix of Gackt",
+   "kind": "Single",
+   "date": "1999-11-03",
+   "links": []
+  },
+  {
+   "title": "Vanilla",
+   "kind": "Single",
+   "date": "1999-08-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/vanilla-ep/265759302"
+    }
+   ]
+  },
+  {
+   "title": "Mizérable",
+   "kind": "Single",
+   "date": "1999-06-30",
+   "links": []
+  },
+  {
+   "title": "Mizérable",
+   "kind": "EP",
+   "date": "1999-05-12",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1yv7SpaILZGgxKleR9OW6W"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/265743140"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/724575761"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/422809705"
+    }
+   ]
+  },
+  {
+   "title": "Mizerable",
+   "kind": "EP",
+   "date": "1999-05-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mizerable-ep/265743140"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab6761610000517467ef40a2e9b5360a0b8e3c89",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://www.gackt.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/GACKT"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/gackt/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@gackt"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/GACKTOfficialpage"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCNGBRcUwu5IyvFsIr2P-q3w"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UC4Zyu8fXoss8fnCraoqVprA"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/0MebO9MFNvedjUBsPGo0YN"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/257553898"
+  },
+  {
+   "type": "recochoku",
+   "url": "https://recochoku.jp/artist/2000001534/"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/11367/"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/968"
+  },
+  {
+   "type": "tidal",
+   "url": "https://tidal.com/artist/5158278"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/GACKT"
+  }
+ ],
+ "updated": "2026-12-16"
+}

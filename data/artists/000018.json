@@ -1,0 +1,1390 @@
+{
+ "id": 18,
+ "name": "米津玄師",
+ "kana": "よねづ けんし",
+ "roma": "Kenshi Yonezu",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "徳島県",
+ "qid": "Q11604296",
+ "mbid": "09d4a85c-4916-4b4e-bc96-c4cfcf371046",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "春が灯り - When Spring Glows",
+   "kind": "Single",
+   "date": "2026-12-14",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5UfGCgXzoPFzDMMTmPwDMs"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/6843904842"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0HV42VRXM"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SEXX03403B00Z/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000100/SEXX03403B00Z_48/"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/585645426"
+    }
+   ]
+  },
+  {
+   "title": "夜鷹 - Yodaka",
+   "kind": "Single",
+   "date": "2026-07-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%9C%E9%B7%B9-yodaka-single/6785367850"
+    }
+   ]
+  },
+  {
+   "title": "夜鷹",
+   "kind": "Single",
+   "date": "2026-07-13",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0xbgE5GJtzcQbYwkGNu01T"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/6785367850"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/6785367850"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_ll4QFJSqk1HNmVr88_oAWfc3ULrFj4vEg"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0H6WK6QTR"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SEXX03234B00Z/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000100/SEXX03234B00Z_48/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/1016858521"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/538097382"
+    }
+   ]
+  },
+  {
+   "title": "烏 - Raven",
+   "kind": "Single",
+   "date": "2026-06-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%83%8F-raven-single/6774039193"
+    }
+   ]
+  },
+  {
+   "title": "烏",
+   "kind": "Single",
+   "date": "2026-06-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/77lHr1rXYAkLjOVkcSXLGH"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/6774039193"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_kM-GjcZ4fsNA6qZc1RxJC92y_U0mtnV6Y"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_mCigZsXHbGMn2VOeTBRGH3uAyVh0Chzl4"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.com/albums/B0H365MBRP"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0H35XW1VM"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/a25990632b4f683ed217"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SEXX03192B00Z/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000100/SEXX03192B00Z_48/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/992943291"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/529626583"
+    }
+   ]
+  },
+  {
+   "title": "KICK BACK (Tomggg Remix)",
+   "kind": "Single",
+   "date": "2025-10-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/13F31MkNUBk5KAaQ0Qfcrw"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1847431437"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/468283642"
+    }
+   ]
+  },
+  {
+   "title": "KICK BACK (Hudson Mohawke Remix)",
+   "kind": "Single",
+   "date": "2025-10-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5kjW5xyDf2mEtLKVxGSTwF"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1847431389"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/468283418"
+    }
+   ]
+  },
+  {
+   "title": "1991",
+   "kind": "Single",
+   "date": "2025-10-13",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/67OQ5OiQG8TpuxUWvsvytA"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1844274882"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0FTYWKM5B"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1028728104/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SEXX03071B00Z/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000100/SEXX03071B00Z_48/"
+    }
+   ]
+  },
+  {
+   "title": "JANE DOE",
+   "kind": "Single",
+   "date": "2025-09-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/jane-doe-single/1840081735"
+    }
+   ]
+  },
+  {
+   "title": "IRIS OUT / JANE DOE",
+   "kind": "Single",
+   "date": "2025-09-15",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=LmZD-TU96q4"
+    },
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/06re45NBDCPah74jnVOISQ"
+    },
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/381FouVeKunSg1WZTnmryL"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1837658528"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1837658528"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_l06aN51PGW7TW5uXLjSAjE9GgKAJ_leQ8"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.com/albums/B0FPRCP635"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0FR8TLVDK"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SEXX03051B00Z/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000100/SEXX03051B00Z_48/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/816004231"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/822077741"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/458404970"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/460870592"
+    }
+   ]
+  },
+  {
+   "title": "IRIS OUT",
+   "kind": "Single",
+   "date": "2025-09-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/iris-out-single/1837658528"
+    }
+   ]
+  },
+  {
+   "title": "KICK BACK (Frost Children Remix)",
+   "kind": "Single",
+   "date": "2025-09-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3osCW6kofsU9dIlILmL46l"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1836825782"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/457506733"
+    }
+   ]
+  },
+  {
+   "title": "BOW AND ARROW",
+   "kind": "Single",
+   "date": "2025-01-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bow-and-arrow-single/1790607805"
+    }
+   ]
+  },
+  {
+   "title": "Plazma / BOW AND ARROW",
+   "kind": "Single",
+   "date": "2025-01-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4iCLx6HHi8QSfeMloqtsPh"
+    },
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3fEm98bR4ojbm2GBqzhTGp"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1790607805"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1789465886"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_k9AOQwYBI3EFqmGJkBQKj94jOxlDANLyU"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_kflW-pJvNUUZa2WO27kZ72e9lA-KdyV08"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0DT441DQG"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.com/albums/B0DT47CWBN"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1026841651/"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1026829537/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SEXX02775B00Z/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000100/SEXX02775B00Z_48/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/697817081"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/694801371"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/411715619"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/410427419"
+    }
+   ]
+  },
+  {
+   "title": "Plazma",
+   "kind": "Single",
+   "date": "2025-01-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/plazma-single/1789465886"
+    }
+   ]
+  },
+  {
+   "title": "Azalea",
+   "kind": "Single",
+   "date": "2024-11-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6YzdMduoJRWor9B5xqGKUm"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1776984409"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0DLG5GLPY"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1025910825/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SEXX02748B00Z/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000100/SEXX02748B00Z_48/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/663421071"
+    }
+   ]
+  },
+  {
+   "title": "LOST CORNER",
+   "kind": "Album",
+   "date": "2024-08-08",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3wIUPMiiPL8foXfJjddZvP"
+    },
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3MlijbqKEwSmWHdNIfrdQY"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1759899363"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1759899363"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_lbD-fjLxnIfY2ePkQXB7sqJQmNyX4vxGk"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0DB88YTZS"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0DB8851SB"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1024572673/"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1024572662/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SEXX02686B00Z/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000100/SEXX02686B00Z_48/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/620735871"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/620736281"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/379292678"
+    }
+   ]
+  },
+  {
+   "title": "毎日 - Every Day",
+   "kind": "Single",
+   "date": "2024-05-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%AF%8E%E6%97%A5-every-day-single/1746214379"
+    }
+   ]
+  },
+  {
+   "title": "毎日",
+   "kind": "Single",
+   "date": "2024-05-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/12lsaS3L0KUVHrEjJRP978"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1746214379"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0D43X76RB"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1023894407/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SEXX02649B00Z/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000100/SEXX02649B00Z_48/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/586313002"
+    }
+   ]
+  },
+  {
+   "title": "さよーならまたいつか！",
+   "kind": "Single",
+   "date": "2024-04-08",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3c9L5LsKV4lIK14pxGu0SG"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1737134871"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0CYP9LRGQ"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1023419158/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SEXX02630B00Z/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000100/SEXX02630B00Z_48/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/562925192"
+    }
+   ]
+  },
+  {
+   "title": "さよーならまたいつか!- Sayonara",
+   "kind": "Single",
+   "date": "2024-04-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%95%E3%82%88%E3%83%BC%E3%81%AA%E3%82%89%E3%81%BE%E3%81%9F%E3%81%84%E3%81%A4%E3%81%8B-sayonara-single/1737134871"
+    }
+   ]
+  },
+  {
+   "title": "地球儀 - Spinning Globe",
+   "kind": "Single",
+   "date": "2023-07-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%9C%B0%E7%90%83%E5%84%80-spinning-globe-single/1695666889"
+    }
+   ]
+  },
+  {
+   "title": "地球儀",
+   "kind": "Single",
+   "date": "2023-07-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2FoCAlugem3yJk6lFxXP0W"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1695666889"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0CB2KYDN8"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/704d23d642d9033c4450"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A1028319693/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SEXX02534B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "月を見ていた - Moongazing",
+   "kind": "Single",
+   "date": "2023-06-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%9C%88%E3%82%92%E8%A6%8B%E3%81%A6%E3%81%84%E3%81%9F-moongazing-single/1691843901"
+    }
+   ]
+  },
+  {
+   "title": "月を見ていた",
+   "kind": "Single",
+   "date": "2023-06-26",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1vRP9NcPzsS14TroLaywor"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1691843901"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0C7KPZKTW"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/dece9461ba8d31faef02"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A1027740189/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SEXX02525B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "LADY",
+   "kind": "Single",
+   "date": "2023-03-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3VuokauXicAVtmjIhMCXeW"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1676871797"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1017390174/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SEXX02487B00Z/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000100/SEXX02487B00Z_48/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/416813207"
+    }
+   ]
+  },
+  {
+   "title": "KICK BACK",
+   "kind": "Single",
+   "date": "2022-10-12",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6RH1fEIz8HVXregzz5Xp2B"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1648272179"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1648272179"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_mdU271-MNcrOoRN2Y5xu2QraoN63DDXm0"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1016277073/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SEXX02423B00Z/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000100/SEXX02423B00Z_48/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/363015357"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/252167039"
+    }
+   ]
+  },
+  {
+   "title": "M八七",
+   "kind": "Single",
+   "date": "2022-05-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6KgGPCceeIHDFldBzttiBu"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1621463789"
+    }
+   ]
+  },
+  {
+   "title": "POP SONG",
+   "kind": "Single",
+   "date": "2022-02-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0pok5Oa8DgsXdZpsnpAbqX"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1606890884"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B09R4SRFD7"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SEXX02313B00Z/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000100/SEXX02313B00Z_48/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/290301372"
+    }
+   ]
+  },
+  {
+   "title": "ゆめうつつ - Daydream",
+   "kind": "Single",
+   "date": "2021-06-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%86%E3%82%81%E3%81%86%E3%81%A4%E3%81%A4-daydream-single/1570398976"
+    }
+   ]
+  },
+  {
+   "title": "ゆめうつつ",
+   "kind": "Single",
+   "date": "2021-06-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1570398976"
+    }
+   ]
+  },
+  {
+   "title": "Pale Blue",
+   "kind": "Single",
+   "date": "2021-06-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/18UoCkfQKlMVnAcZXbiBz8"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1568993234"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1568993234"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SECL02674B00Z/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000100/SECL02674B00Z_48/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/235556052"
+    }
+   ]
+  },
+  {
+   "title": "STRAY SHEEP",
+   "kind": "Album",
+   "date": "2020-08-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/052EiTRYh35MuDVJN9Emdh"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1538265733"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_lF6H8umI3oBJ82sO4Rx3_iTdCDa19F7Kg"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.com/albums/B09BDYBZ4J"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366467345/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/177754422"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/211879013"
+    }
+   ]
+  },
+  {
+   "title": "パプリカ",
+   "kind": "Single",
+   "date": "2020-02-03",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4m6OUbJcCX2UaNgskf0n1J"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%91%E3%83%97%E3%83%AA%E3%82%AB-single/1537279370"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SEXX01955B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/225968492"
+    }
+   ]
+  },
+  {
+   "title": "馬と鹿",
+   "kind": "Single",
+   "date": "2019-08-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1537258547"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SECL02497B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "海の幽霊",
+   "kind": "Single",
+   "date": "2019-06-03",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5q7BahG233shMW6B5qPACm"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1537776613"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRXX03141B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/225955952"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/192749933"
+    }
+   ]
+  },
+  {
+   "title": "Flamingo / TEENAGE RIOT",
+   "kind": "Single",
+   "date": "2018-10-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1439392774"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366382341/"
+    }
+   ]
+  },
+  {
+   "title": "Lemon",
+   "kind": "Single",
+   "date": "2018-03-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lemon-single/1537460610"
+    }
+   ]
+  },
+  {
+   "title": "BOOTLEG",
+   "kind": "Album",
+   "date": "2017-11-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5ztm773WXmGJDkzGWH0YXT"
+    },
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1mvoieMR8Dwiy7S052ihoC"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/album/id1296957591"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1538275115"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_lsxmNNuF91TkS_BbZgZRhbRB4Zz-Yoaiw"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.com/albums/B076P9YVX7"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366335286/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000100/SEXX02044B00Z_96/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/225933832"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/192157848"
+    }
+   ]
+  },
+  {
+   "title": "ピースサイン - Peace Sign",
+   "kind": "EP",
+   "date": "2017-06-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%94%E3%83%BC%E3%82%B9%E3%82%B5%E3%82%A4%E3%83%B3-peace-sign-ep/1537458309"
+    }
+   ]
+  },
+  {
+   "title": "ピースサイン",
+   "kind": "Single",
+   "date": "2017-06-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2p58xu7Y1gvdALDqLeBZ4C"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1243379450"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366315998/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/225904582"
+    }
+   ]
+  },
+  {
+   "title": "ピースサイン (TV edit.)",
+   "kind": "Single",
+   "date": "2017-04-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1226327253"
+    }
+   ]
+  },
+  {
+   "title": "orion",
+   "kind": "Single",
+   "date": "2017-02-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1SMxCc3Rv1DGrF6svhgJQz"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1200707042"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/tw/album/id1200375949"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366297997/"
+    }
+   ]
+  },
+  {
+   "title": "LOSER / ナンバーナイン",
+   "kind": "Single",
+   "date": "2016-09-28",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5OJxgCmKEej1GJNSL02EnA"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1154388500"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/tw/album/id1161724149"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366276749/"
+    }
+   ]
+  },
+  {
+   "title": "Bremen",
+   "kind": "Album",
+   "date": "2015-10-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2NntpzUApyESbWpuylSP31"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1440740509"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_lucWP3f8HJZePynxpKA3fb-qk2fOGOTuk"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/51463311"
+    }
+   ]
+  },
+  {
+   "title": "アンビリーバーズ",
+   "kind": "Single",
+   "date": "2015-09-02",
+   "links": []
+  },
+  {
+   "title": "Unbelievers",
+   "kind": "Single",
+   "date": "2015-09-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/unbelievers-single/1445057246"
+    }
+   ]
+  },
+  {
+   "title": "Flowerwall",
+   "kind": "Single",
+   "date": "2015-01-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/flowerwall-single/1445022054"
+    }
+   ]
+  },
+  {
+   "title": "YANKEE",
+   "kind": "Album",
+   "date": "2014-04-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/64SAjax288grKsmuLDfA6G"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1440791809"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1440791809"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_lviMPh30cOC0O2bDh0OvHLbf2dysSU1LU"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.com/albums/B076W4GT6Z"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/28029559"
+    }
+   ]
+  },
+  {
+   "title": "MAD HEAD LOVE / ポッピンアパシー",
+   "kind": "Single",
+   "date": "2013-10-23",
+   "links": []
+  },
+  {
+   "title": "MAD HEAD LOVE / POPPIN' APATHY",
+   "kind": "Single",
+   "date": "2013-10-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mad-head-love-poppin-apathy-single/1440648404"
+    }
+   ]
+  },
+  {
+   "title": "サンタマリア",
+   "kind": "Single",
+   "date": "2013-05-29",
+   "links": []
+  },
+  {
+   "title": "Santa Maria",
+   "kind": "Single",
+   "date": "2013-05-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/santa-maria-single/1445023275"
+    }
+   ]
+  },
+  {
+   "title": "diorama",
+   "kind": "Album",
+   "date": "2012-05-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/75VDsskmdLJZWqbHYpKcKK"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1238071672"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1238071672"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_lJ_Isi3Cq2ovURLx56OH5ojU77mLy3wvw"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.com/albums/B079KVNQGW"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/75472582"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174a4a9363977b11c0bac989717",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://reissuerecords.net/"
+  },
+  {
+   "type": "official",
+   "url": "http://www.sonymusic.co.jp/artist/kenshiyonezu/"
+  },
+  {
+   "type": "blog",
+   "url": "http://lineblog.me/yonezu_kenshi/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/hachi_08"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/hachi_08/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@kenshiyonezu_08"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCUCeZaZeJbEYAAzvMgrKOPQ"
+  },
+  {
+   "type": "niconico",
+   "url": "https://www.nicovideo.jp/user/380847"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/1snhtMLeb2DYoMOcVbb8iB"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/6ptdMFoqgQZRoccAYK9Opd"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/530814268"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1623628876"
+  },
+  {
+   "type": "amazon",
+   "url": "https://music.amazon.co.jp/artists/B00CIQM8BI"
+  },
+  {
+   "type": "line",
+   "url": "https://music.line.me/artist/mi000000000ab9cecf"
+  },
+  {
+   "type": "line",
+   "url": "https://music.line.me/webapp/artist/mi000000000ab9cecf"
+  },
+  {
+   "type": "awa",
+   "url": "https://s.awa.fm/artist/3a82a7c1cac33813a863"
+  },
+  {
+   "type": "recochoku",
+   "url": "https://recochoku.jp/artist/2000101201/"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/718981/"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/5289039"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/7232650"
+  },
+  {
+   "type": "tidal",
+   "url": "https://tidal.com/artist/5527993"
+  },
+  {
+   "type": "tidal",
+   "url": "https://tidal.com/browse/5527993"
+  },
+  {
+   "type": "soundcloud",
+   "url": "https://soundcloud.com/hachihachihachi"
+  },
+  {
+   "type": "soundcloud",
+   "url": "https://soundcloud.com/kenshi-yonezu"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E7%B1%B3%E6%B4%A5%E7%8E%84%E5%B8%AB"
+  }
+ ],
+ "updated": "2026-12-16"
+}
