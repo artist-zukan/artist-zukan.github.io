@@ -1,0 +1,193 @@
+import { useContext, useEffect, useMemo, useState } from 'react'
+import { getIndex, indexNow } from './router.js'
+import { Avatar, Icon, ICON, Link, Nav, Out, Sheet, morph, toggleFav, useFavs } from './ui.jsx'
+
+const ROWS = ['あ', 'か', 'さ', 'た', 'な', 'は', 'ま', 'や', 'ら', 'わ', '他']
+const hira = (s) => s.normalize('NFKC').toLowerCase().replace(/[ァ-ヶ]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 96)).replace(/[\s・,.'’-]/g, '')
+const hay = (a) => (a.h ??= [a.n, a.k, a.r, a.r.split(' ').reverse().join(' ')].map(hira).join('|'))
+const key = (a) => (a.o ??= hira(a.k || a.r || a.n))
+const kana = (a, b) => ROWS.indexOf(a.w) - ROWS.indexOf(b.w) || key(a).localeCompare(key(b), 'ja')
+const SORTS = { new: (a, b) => b.d.localeCompare(a.d) || b.i - a.i, rel: (a, b) => b.y.localeCompare(a.y) || kana(a, b), kana }
+const BLANK = { q: '', row: '', pref: '', genre: '', sort: 'new' }
+const fromURL = () => {
+  const p = new URLSearchParams(location.search), f = { ...BLANK }
+  for (const k in f) if (p.get(k)) f[k] = p.get(k)
+  if (!SORTS[f.sort]) f.sort = 'new'
+  return f
+}
+const sub = (a) => [a.p, a.y && `最新作 ${a.y.slice(0, 4)}年`].filter(Boolean).join(' ・ ')
+
+const Row = ({ a }) => (
+  <li><Link to={`artist/${a.i}/`} className="card row" onOpen={morph}>
+    <Avatar id={a.i} name={a.n} icon={a.v} />
+    <span className="grow"><b>{a.n}</b><small>{sub(a)}</small></span><Icon name="next" />
+  </Link></li>
+)
+const Empty = ({ icon, title, text, children }) => (
+  <div className="card empty"><span className="av av-m plain"><Icon name={icon} size={26} /></span><h3>{title}</h3><p>{text}</p>{children}</div>
+)
+
+function useIndex() {
+  const [all, setAll] = useState(null), [failed, setFailed] = useState(false)
+  useEffect(() => { let on = true; getIndex().then((v) => on && setAll(v), () => on && setFailed(true)); return () => { on = false } }, [])
+  return [all ?? null, failed]
+}
+
+export function Home({ data, hydrating }) {
+  const { site } = useContext(Nav)
+  const [loaded, failed] = useIndex()
+  const all = loaded ?? (hydrating ? null : indexNow() ?? null)
+  const [f, setF] = useState(() => (hydrating ? BLANK : fromURL()))
+  const [show, setShow] = useState(() => (hydrating ? 40 : history.state?.show ?? 40))
+  useEffect(() => { if (hydrating) { setF(fromURL()); setShow(history.state?.show ?? 40) } }, [])
+  const set = (patch) => {
+    const n = { ...f, ...patch }, u = new URLSearchParams()
+    for (const k in n) if (n[k] && n[k] !== BLANK[k]) u.set(k, n[k])
+    const s = u.toString()
+    history.replaceState({ ...history.state, show: 40 }, '', location.pathname + (s ? '?' + s : ''))
+    setShow(40); setF(n)
+  }
+  const more = () => { history.replaceState({ ...history.state, show: show + 40 }, ''); setShow(show + 40) }
+  const filtering = !!(f.q || f.row || f.pref || f.genre)
+  const list = useMemo(() => {
+    if (!all) return null
+    const q = hira(f.q)
+    return all.filter((a) => (!f.row || a.w === f.row) && (!f.pref || a.p === f.pref) && (!f.genre || a.g.includes(f.genre)) && (!q || hay(a).includes(q))).sort(SORTS[f.sort])
+  }, [all, f])
+  const rows = list ?? (filtering || f.sort !== 'new' ? [] : data.list)
+  const total = list ? list.length : data.total
+  return (
+    <main className="page">
+      <form role="search" className="searchbar" onSubmit={(e) => { e.preventDefault(); document.activeElement?.blur() }}>
+        <input type="search" aria-label="名前・よみ・ローマ字で検索" placeholder="名前・よみ・ローマ字で検索" autoComplete="off" enterKeyHint="search"
+          value={f.q} onChange={(e) => set({ q: e.target.value })} />
+        <button type="submit" className="round main" aria-label="検索する"><Icon name="search" /></button>
+      </form>
+      <section aria-label="絞り込み" className="filters">
+        <div className="chips" role="group" aria-label="五十音">
+          {['', ...ROWS].map((r) => (
+            <button key={r} type="button" className="chip" aria-pressed={f.row === r} onClick={() => set({ row: r })}>{r === '' ? 'すべて' : r === '他' ? 'その他' : r + '行'}</button>
+          ))}
+        </div>
+        <div className="selects">
+          {site.genres.length > 1 && <select aria-label="ジャンル" value={f.genre} onChange={(e) => set({ genre: e.target.value })}>
+            <option value="">ジャンル：すべて</option>{site.genres.map((g) => <option key={g.key} value={g.key}>{g.label}</option>)}</select>}
+          <select aria-label="出身地" value={f.pref} onChange={(e) => set({ pref: e.target.value })}>
+            <option value="">出身地：全国</option>{data.prefs.map(([p, n]) => <option key={p} value={p}>{p}（{n}）</option>)}</select>
+          <select aria-label="並び順" value={f.sort} onChange={(e) => set({ sort: e.target.value })}>
+            <option value="new">並び：新着順</option><option value="rel">並び：最新作順</option><option value="kana">並び：五十音順</option></select>
+        </div>
+      </section>
+      {!filtering && data.total > 0 && <>
+        <section><h2>新しく追加された人</h2>
+          <ul className="rail">{data.recent.map((a) => (
+            <li key={a.i}><Link to={`artist/${a.i}/`} className="card tile" onOpen={morph}><Avatar id={a.i} name={a.n} icon={a.v} size="l" />
+              <b>{a.n}</b><small>{[a.p, a.y.slice(0, 4)].filter(Boolean).join(' ・ ')}</small></Link></li>))}</ul></section>
+        {data.released.length > 0 && <section><h2>最近リリースした人</h2>
+          <ul className="grid2">{data.released.map((a) => (
+            <li key={a.i}><Link to={`artist/${a.i}/`} className="card mini" onOpen={morph}><Avatar id={a.i} name={a.n} icon={a.v} size="s" />
+              <span className="grow"><b>{a.n}</b><small className="mono">{a.y.slice(0, 4)}年{a.y.length > 6 ? `${+a.y.slice(5, 7)}月` : ''}</small></span></Link></li>))}</ul></section>}
+      </>}
+      <section aria-label="アーティスト一覧">
+        <div className="head"><h2>{filtering ? '見つかった人' : 'アーティスト一覧'}</h2><span className="count" aria-live="polite">{total}組</span></div>
+        <ul className="list">{rows.slice(0, show).map((a) => <Row key={a.i} a={a} />)}</ul>
+        {!list && !rows.length && data.total > 0 && <p className="note">{failed ? '一覧を読み込めませんでした。通信を確認して、ページを開き直してください。' : '読み込んでいます…'}</p>}
+        {list && !list.length && (filtering
+          ? <Empty icon="search" title="見つかりませんでした" text="ひらがなやローマ字に変えるか、名前の一部だけで探してみてください。">
+              <button type="button" className="btn main" onClick={() => set(BLANK)}>条件をリセット</button></Empty>
+          : <Empty icon="note" title="まだ登録がありません" text="最初の収集が終わると、ここに並びます。" />)}
+        {total > show && <button type="button" className="btn wide" disabled={!list} onClick={more}>もっと見る</button>}
+      </section>
+      {site.updated && <p className="note">{site.updated.replaceAll('-', '/')} 更新　毎日少しずつ増えています</p>}
+    </main>
+  )
+}
+
+const KIND = { Album: 'アルバム', EP: 'EP', Single: 'シングル' }
+const SEARCH = [['spotify', 'Spotify', 'https://open.spotify.com/search/'], ['apple', 'Apple Music', 'https://music.apple.com/jp/search?term='],
+  ['ytmusic', 'YouTube Music', 'https://music.youtube.com/search?q='], ['amazon', 'Amazon Music', 'https://music.amazon.co.jp/search/']]
+
+function Listen({ title, query, links, onClose }) {
+  const have = new Set(links.map((l) => l.t)), rest = SEARCH.filter(([t]) => !have.has(t))
+  return (
+    <Sheet title={title} onClose={onClose}>
+      {links.length > 0 && <ul className="stack">{links.map((l) => <li key={l.u}><Out href={l.u} className="btn main wide">{l.l}で開く</Out></li>)}</ul>}
+      {rest.length > 0 && <><p className="note">{links.length ? 'ほかのサブスクは検索結果を開きます' : '直接のリンクはまだありません。検索結果を開きます'}</p>
+        <ul className="stack two">{rest.map(([t, l, u]) => <li key={t}><Out href={u + encodeURIComponent(query)} className="btn wide">{l}</Out></li>)}</ul></>}
+    </Sheet>
+  )
+}
+
+export function Artist({ data: a }) {
+  const { site } = useContext(Nav)
+  const [sheet, setSheet] = useState(null), [insta, setInsta] = useState(false), [every, setEvery] = useState(false)
+  const fav = useFavs().includes(a.id)
+  const subs = a.links.filter((l) => l.g === 'サブスク'), links = a.links.filter((l) => l.g !== 'サブスク')
+  const twice = (t) => links.filter((l) => l.t === t).length > 1
+  const rel = every ? a.releases : a.releases.slice(0, 12)
+  const fix = `https://github.com/${site.repo}/issues/new?template=fix.yml&title=${encodeURIComponent(`修正・削除: ${a.name}（${a.id}）`)}`
+  const e = a.embed
+  return (
+    <main className="page">
+      <section aria-label="プロフィール" className="profile">
+        <Avatar id={a.id} name={a.name} icon={a.icon} size="xl" style={{ viewTransitionName: 'hero' }} />
+        {a.kana && <p className="yomi">{a.kana}</p>}
+        <h1>{a.name}</h1>
+        <p className="tags">{a.pref && <span><Icon name="pin" size={15} />{a.pref}出身</span>}{a.genres.map((g) => <span key={g}>{g}</span>)}</p>
+      </section>
+      <section aria-label="公式リンクとサブスク" className="actions">
+        <div className="lead">
+          <button type="button" className="btn main big" onClick={() => setSheet({ title: 'サブスクで聴く', query: a.name, links: subs })}><Icon name="phones" size={22} />サブスクで聴く</button>
+          <button type="button" className="round big" aria-pressed={fav} aria-label={fav ? 'お気に入りから外す' : 'お気に入りに追加'} onClick={() => toggleFav(a.id)}><Icon name="heart" size={22} fill={fav} /></button>
+        </div>
+        <ul className="linkgrid">{links.map((l) => (
+          <li key={l.u}><Out href={l.u} className="card linkbtn"><Icon name={ICON[l.t] ?? 'globe'} /><span><b>{l.l}</b>{(twice(l.t) || l.s[0] === '@') && <small>{l.s}</small>}</span></Out></li>))}</ul>
+      </section>
+      {(e.spotify || e.youtube || e.instagram) && <section><h2>まずは聴いてみる</h2>
+        <div className="embeds">
+          {e.spotify && <iframe title="Spotifyプレーヤー" loading="lazy" height="352" src={`https://open.spotify.com/embed/artist/${e.spotify}`} allow="encrypted-media; fullscreen" />}
+          {e.youtube && <iframe className="yt" title="YouTubeの最新動画" loading="lazy" src={`https://www.youtube-nocookie.com/embed/videoseries?list=UU${e.youtube.slice(2)}`}
+            allow="encrypted-media; fullscreen; picture-in-picture" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen />}
+          {e.instagram && (insta ? <iframe title="Instagram" height="480" src={`https://www.instagram.com/${e.instagram}/embed/`} />
+            : <button type="button" className="btn wide" onClick={() => setInsta(true)}><Icon name="camera" />Instagramをここに表示</button>)}
+        </div></section>}
+      <section><div className="head"><h2>作品一覧</h2>{a.releases.length > 0 && <span className="count">{a.releases.length}作品</span>}</div>
+        {a.releases.length ? <ul className="list">{rel.map((r, i) => (
+          <li key={i} className="card work"><div className="grow"><p><span className="mono">{r.y || '年不明'}</span><small>{KIND[r.k] ?? r.k}</small></p><h3>{r.t}</h3></div>
+            <button type="button" className={'btn small' + (r.l.length ? ' main' : '')} aria-label={`${r.t}をサブスクで聴く`} onClick={() => setSheet({ title: r.t, query: `${a.name} ${r.t}`, links: r.l })}>{r.l.length ? 'サブスク' : '探す'}</button></li>))}</ul>
+          : <p className="note">リリース情報はまだ集まっていません。</p>}
+        {rel.length < a.releases.length && <button type="button" className="btn wide" onClick={() => setEvery(true)}>残り{a.releases.length - rel.length}作品を見る</button>}
+      </section>
+      <p className="note">{a.updated.replaceAll('-', '/')} 確認　<Out href={fix}>この情報を直す・消す</Out></p>
+      {sheet && <Listen {...sheet} onClose={() => setSheet(null)} />}
+    </main>
+  )
+}
+
+export function Favorites() {
+  const [all, failed] = useIndex(), ids = useFavs()
+  const list = all && ids.map((i) => all.find((a) => a.i === i)).filter(Boolean)
+  return (
+    <main className="page"><section>
+      {failed ? <p className="note">一覧を読み込めませんでした。通信を確認して、ページを開き直してください。</p>
+        : !list ? <p className="note">読み込んでいます…</p>
+        : list.length ? <ul className="list">{list.map((a) => <Row key={a.i} a={a} />)}</ul>
+        : <Empty icon="heart" title="まだありません" text="アーティストのページでハートを押すと、ここに並びます。"><Link to="" className="btn main">さがしに行く</Link></Empty>}
+      <p className="note">お気に入りは、この端末のブラウザにだけ保存されます。</p></section></main>
+  )
+}
+
+export function About() {
+  const { site } = useContext(Nav), issue = (t) => `https://github.com/${site.repo}/issues/new?template=${t}.yml`
+  return (
+    <main className="page prose">
+      <p>{site.name}は、日本のアーティストの公式サイト、SNS、YouTube、サブスクのリンクと、リリース作品をまとめる非公式のサイトです。いまはシンガーソングライターを中心に、毎日少しずつ追加しています。</p>
+      <section><h2>情報の集め方</h2><p><Out href="https://www.wikidata.org/">Wikidata</Out>と<Out href="https://musicbrainz.org/">MusicBrainz</Out>という公開データベースと、Apple Musicの公開検索から自動で集めています。誤りや抜けが含まれることがあります。画像は保存せず、各サービスが埋め込み用に公開しているものを表示しています。</p></section>
+      <section id="request"><h2>掲載・修正・削除の依頼</h2><p>ご本人からの依頼を優先して対応します。送信にはGitHubのアカウント（無料）が必要です。送った内容は公開されるので、電話番号などは書かないでください。</p>
+        <p className="lead"><Out className="btn main" href={issue('add')}>掲載を依頼する</Out><Out className="btn" href={issue('fix')}>修正・削除を依頼する</Out></p></section>
+    </main>
+  )
+}
+export const Missing = () => (
+  <main className="page"><Empty icon="search" title="ページが見つかりません" text="移動したか、掲載を終えた可能性があります。"><Link to="" className="btn main">名前でさがす</Link></Empty></main>
+)

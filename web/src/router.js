@@ -1,0 +1,31 @@
+// 小さなルーター。どのURLも静的HTMLとして存在し、2ページ目以降はデータだけを読んで切り替える。
+export const BASE = import.meta.env.BASE_URL
+const cache = new Map()
+
+const getJSON = (path) => {
+  if (!cache.has(path)) {
+    const p = fetch(BASE + path).then((r) => { if (!r.ok) throw new Error(r.status); return r.json() })
+    p.then((v) => { p.value = v }, () => cache.delete(path))
+    cache.set(path, p)
+  }
+  return cache.get(path)
+}
+export const getIndex = () => getJSON('index.json')
+export const indexNow = () => cache.get('index.json')?.value
+
+export function parse(pathname) {
+  const p = pathname.startsWith(BASE) ? pathname.slice(BASE.length) : pathname.replace(/^\//, '')
+  const m = p.match(/^artist\/(\d+)\/?$/)
+  if (m) return { page: 'artist', id: m[1] }
+  if (/^favorites\/?$/.test(p)) return { page: 'favorites' }
+  if (/^about\/?$/.test(p)) return { page: 'about' }
+  return p === '' || p === 'index.html' ? { page: 'home' } : { page: '404' }
+}
+export const load = (route) =>
+  route.page === 'artist' ? getJSON(`artist/${route.id}/data.json`)
+    : route.page === 'home' ? getJSON('home.json') : Promise.resolve(null)
+export const titleOf = (route, data, site) =>
+  ({ artist: () => `${data.name}のSNS・サブスク・作品リンク | ${site.name}`,
+     favorites: () => `お気に入り | ${site.name}`, about: () => `このサイトについて | ${site.name}`,
+     404: () => `ページが見つかりません | ${site.name}` }[route.page]
+    || (() => `${site.name} | シンガーソングライターのSNS・サブスクリンク集`))()

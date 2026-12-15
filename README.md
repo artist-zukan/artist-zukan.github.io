@@ -11,6 +11,14 @@
 - **ジャンルを増やす**: `config.json` の `genres` に1項目足す
 - **独自ドメイン**: Settings → Pages で設定し、`config.json` の `custom_domain` にも書く。以前のURLは自動で転送されます
 
+## しくみ
+
+1. `scripts/collect.py` が公開APIから集め、`data/artists/` に1人1ファイルで保存
+2. `scripts/export.py` が画面用にまとめる
+3. `web/`（React + Vite）が全ページを静的HTMLにして `dist/` に書き出す
+
+デザインの色・文字・余白は `web/src/style.css` の先頭にまとめています。手元で確かめるには `python scripts/export.py && cd web && npm ci && npm run build`。
+
 ## データ
 
 Wikidata、MusicBrainz、iTunes Search APIから取得しています。Spotifyのアイコンは画像を保存せず、埋め込み用に公開されたURLを参照します。リットリンクやLinkCoreなどのまとめページは、サイトに載せず、自動での読み取りもしません（リットリンクは規約で他ユーザーの情報収集や競合事業を禁じています）。

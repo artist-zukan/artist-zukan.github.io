@@ -1,0 +1,56 @@
+"""data/ を、Reactの画面づくり（web/）が読む web/.data/site.json にまとめる。"""
+import os
+from urllib.parse import unquote
+from common import *
+
+S = CONFIG
+REPO = os.environ.get("GITHUB_REPOSITORY", "artist-zukan/artist-zukan.github.io")
+owner, name = REPO.split("/")
+host = f"{owner.lower()}.github.io"
+if S["custom_domain"]:
+    ORIGIN, BASE = f"https://{S['custom_domain']}", "/"
+else:
+    ORIGIN, BASE = f"https://{host}", "/" if name.lower() == host else f"/{name}/"
+
+
+def short(url):
+    s = unquote(re.sub(r"^https?://(www\.)?", "", url)).rstrip("/")
+    m = re.match(r"(?:x|instagram|tiktok|youtube)\.com/@?([^/]+)$", s)
+    return "@" + m.group(1) if m else s.split("/")[0]
+
+
+def slim(links):
+    ls = [l for l in shown(links) if safe_url(l["url"])]
+    ls.sort(key=lambda l: (GROUP_ORDER.index(GROUP[l["type"]]), ORDER[l["type"]]))
+    return [{"t": l["type"], "l": LABEL[l["type"]], "g": GROUP[l["type"]], "u": l["url"], "s": short(l["url"])} for l in ls]
+
+
+def detail(a):
+    first = lambda fn: next((fn(l["url"]) for l in a["links"] if fn(l["url"])), None)
+    ig = first(lambda u: (re.fullmatch(r"https://www\.instagram\.com/([\w.]+)/?", u) or [None, None])[1])
+    return {"id": a["id"], "name": a["name"], "kana": a.get("kana") or a.get("roma") or "", "pref": a.get("pref") or "",
+            "genres": [g["label"] for g in S["genres"] if g["key"] in a["genres"]], "updated": a["updated"],
+            "icon": safe_url(a.get("icon")) or "", "links": slim(a["links"]),
+            "embed": {"spotify": first(spotify_id), "youtube": first(youtube_channel), "instagram": ig},
+            "releases": [{"t": r["title"], "k": r["kind"], "y": r["date"][:4], "l": slim(r["links"])} for r in a["releases"]]}
+
+
+def main():
+    blocked = {l.split("#")[0].strip() for l in (DATA / "blocklist.txt").read_text("utf-8").splitlines()} - {""}
+    arts = [a for a in load_artists() if not {f"site:{a['id']}", a.get("qid"), a.get("mbid")} & blocked]
+    index = [{"i": a["id"], "n": a["name"], "k": a.get("kana") or "", "r": a.get("roma") or "",
+              "w": row_of(a.get("kana"), a["name"], a.get("roma")), "p": a.get("pref") or "", "g": a["genres"],
+              "v": safe_url(a.get("icon")) or "", "y": max([r["date"] for r in a["releases"]], default=""), "d": a["added"]}
+             for a in arts]
+    st = DATA / "status.json"
+    out = ROOT / "web" / ".data" / "site.json"
+    out.parent.mkdir(exist_ok=True)
+    out.write_text(json.dumps({"site": {"name": S["site_name"], "tagline": S["tagline"], "origin": ORIGIN, "base": BASE, "repo": REPO,
+        "genres": [{"key": g["key"], "label": g["label"]} for g in S["genres"]],
+        "updated": json.loads(st.read_text("utf-8"))["date"] if st.exists() else ""},
+        "index": index, "artists": [detail(a) for a in arts]}, ensure_ascii=False), "utf-8")
+    print(f"{len(arts)}組 → {ORIGIN}{BASE}")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,10 @@
+{
+  "name": "artist-zukan-web",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build --outDir .client && vite build --ssr src/server.jsx --outDir .server && node prerender.mjs"
+  },
+  "dependencies": { "react": "^19.0.0", "react-dom": "^19.0.0" },
+  "devDependencies": { "@vitejs/plugin-react": "latest", "vite": "^8.0.0" }
+}
