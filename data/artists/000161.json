@@ -1,0 +1,666 @@
+{
+ "id": 161,
+ "name": "清木場俊介",
+ "kana": "きよきば しゅんすけ",
+ "roma": "Shunsuke Kiyokiba",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "山口県",
+ "qid": "Q1070589",
+ "mbid": "751d785c-02d2-4380-a02e-2770fa376851",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "Kimi no Iku Michi",
+   "kind": "Single",
+   "date": "2024-07-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kimi-no-iku-michi-single/1753635141"
+    }
+   ]
+  },
+  {
+   "title": "Result",
+   "kind": "Album",
+   "date": "2024-04-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1740040547"
+    }
+   ]
+  },
+  {
+   "title": "Butterfly",
+   "kind": "Single",
+   "date": "2024-03-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/butterfly-single/1732986102"
+    }
+   ]
+  },
+  {
+   "title": "Rain",
+   "kind": "Single",
+   "date": "2024-02-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rain-single/1729981318"
+    }
+   ]
+  },
+  {
+   "title": "Hangout",
+   "kind": "Single",
+   "date": "2024-01-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hangout-single/1724876671"
+    }
+   ]
+  },
+  {
+   "title": "UTAIYA BEST Vol. 4 Rerecording 2023",
+   "kind": "Album",
+   "date": "2023-12-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/utaiya-best-vol-4-rerecording-2023/1866476280"
+    }
+   ]
+  },
+  {
+   "title": "UTAIYA BEST Vol. 3 Rerecording 2022",
+   "kind": "Album",
+   "date": "2023-03-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/utaiya-best-vol-3-rerecording-2022/1866476521"
+    }
+   ]
+  },
+  {
+   "title": "UTAIYA BEST Vol. 2 Rerecording 2022",
+   "kind": "Album",
+   "date": "2022-11-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/utaiya-best-vol-2-rerecording-2022/1866475177"
+    }
+   ]
+  },
+  {
+   "title": "Change",
+   "kind": "Album",
+   "date": "2019-10-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/change/1485346338"
+    }
+   ]
+  },
+  {
+   "title": "Elegy",
+   "kind": "Single",
+   "date": "2018-11-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/elegy-single/1440468505"
+    }
+   ]
+  },
+  {
+   "title": "TOKYO",
+   "kind": "Single",
+   "date": "2018-09-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tokyo-single/1434389725"
+    }
+   ]
+  },
+  {
+   "title": "Reborn",
+   "kind": "Album",
+   "date": "2017-03-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/reborn/1215576463"
+    }
+   ]
+  },
+  {
+   "title": "友へ",
+   "kind": "Single",
+   "date": "2017-02-08",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2kCddgpF9buzXpE0z2UJqs"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1199293371"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-37244/"
+    }
+   ]
+  },
+  {
+   "title": "Tomoe",
+   "kind": "EP",
+   "date": "2017-02-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tomoe-ep/1199293371"
+    }
+   ]
+  },
+  {
+   "title": "Tomoe",
+   "kind": "Single",
+   "date": "2016-12-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tomoe-single/1179991215"
+    }
+   ]
+  },
+  {
+   "title": "Fact",
+   "kind": "Album",
+   "date": "2015-09-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1036184530"
+    }
+   ]
+  },
+  {
+   "title": "蜉蝣 ~カゲロウ",
+   "kind": "Single",
+   "date": "2015-08-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1027229301"
+    }
+   ]
+  },
+  {
+   "title": "Kagero",
+   "kind": "EP",
+   "date": "2015-08-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kagero-ep/1027229301"
+    }
+   ]
+  },
+  {
+   "title": "軌跡",
+   "kind": "Single",
+   "date": "2015-06-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1003781216"
+    }
+   ]
+  },
+  {
+   "title": "Kiseki",
+   "kind": "Single",
+   "date": "2015-06-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kiseki-single/1003781216"
+    }
+   ]
+  },
+  {
+   "title": "Shining",
+   "kind": "Single",
+   "date": "2015-03-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shining-single/971967728"
+    }
+   ]
+  },
+  {
+   "title": "Utaiya Remixes Vol. 1",
+   "kind": "Album",
+   "date": "2014-12-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/945342016"
+    }
+   ]
+  },
+  {
+   "title": "My Sounds",
+   "kind": "Album",
+   "date": "2014-09-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/904923561"
+    }
+   ]
+  },
+  {
+   "title": "Rock Star",
+   "kind": "Single",
+   "date": "2014-07-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rock-star-single/891158035"
+    }
+   ]
+  },
+  {
+   "title": "Shiawase Na Hibi O Kimi To",
+   "kind": "Single",
+   "date": "2014-05-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shiawase-na-hibi-o-kimi-to-single/860459232"
+    }
+   ]
+  },
+  {
+   "title": "Utaiya Best Vol. 1 (NEW RECORDING)",
+   "kind": "Album",
+   "date": "2014-03-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/823477424"
+    }
+   ]
+  },
+  {
+   "title": "Hane Nibun No Ichi",
+   "kind": "Single",
+   "date": "2014-02-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hane-nibun-no-ichi-single/820185143"
+    }
+   ]
+  },
+  {
+   "title": "Ima. (New Recording)",
+   "kind": "Single",
+   "date": "2014-02-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ima-new-recording-single/808174719"
+    }
+   ]
+  },
+  {
+   "title": "Ai No Katachi (New Recording)",
+   "kind": "Single",
+   "date": "2014-02-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ai-no-katachi-new-recording-single/808175403"
+    }
+   ]
+  },
+  {
+   "title": "Honey",
+   "kind": "Single",
+   "date": "2013-12-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/honey-single/763202430"
+    }
+   ]
+  },
+  {
+   "title": "Fighting Men",
+   "kind": "Album",
+   "date": "2013-02-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/594718688"
+    }
+   ]
+  },
+  {
+   "title": "Again",
+   "kind": "Single",
+   "date": "2012-11-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/again-single/575760612"
+    }
+   ]
+  },
+  {
+   "title": "Fighting Man",
+   "kind": "Single",
+   "date": "2012-08-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fighting-man-single/550053512"
+    }
+   ]
+  },
+  {
+   "title": "Love Songs -Ballad Selection-",
+   "kind": "Album",
+   "date": "2011-12-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-songs-ballad-selection/481514964"
+    }
+   ]
+  },
+  {
+   "title": "Sakurairo Mau Koro",
+   "kind": "Single",
+   "date": "2011-11-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sakurairo-mau-koro-single/479163514"
+    }
+   ]
+  },
+  {
+   "title": "Rock&Soul",
+   "kind": "Album",
+   "date": "2010-11-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/401875714"
+    }
+   ]
+  },
+  {
+   "title": "Maho No Kotoba",
+   "kind": "Single",
+   "date": "2010-09-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/maho-no-kotoba-single/396047732"
+    }
+   ]
+  },
+  {
+   "title": "Flying Jet",
+   "kind": "Album",
+   "date": "2009-09-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/330944812"
+    }
+   ]
+  },
+  {
+   "title": "Rockin' The Door",
+   "kind": "Album",
+   "date": "2009-07-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rockin-the-door/318929199"
+    }
+   ]
+  },
+  {
+   "title": "清木場俊介 SONGS 2005-2008",
+   "kind": "Album",
+   "date": "2009-03-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B8%85%E6%9C%A8%E5%A0%B4%E4%BF%8A%E4%BB%8B-songs-2005-2008/307365624"
+    }
+   ]
+  },
+  {
+   "title": "清木場祭2007",
+   "kind": "Album",
+   "date": "2008-04-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B8%85%E6%9C%A8%E5%A0%B4%E7%A5%AD2007/278719933"
+    }
+   ]
+  },
+  {
+   "title": "今。",
+   "kind": "Single",
+   "date": "2008-04-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%BB%8A-single/278177961"
+    }
+   ]
+  },
+  {
+   "title": "愛のかたち",
+   "kind": "EP",
+   "date": "2008-02-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%84%9B%E3%81%AE%E3%81%8B%E3%81%9F%E3%81%A1-ep/272550004"
+    }
+   ]
+  },
+  {
+   "title": "Sakura",
+   "kind": "Single",
+   "date": "2007-12-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sakura-single/269783718"
+    }
+   ]
+  },
+  {
+   "title": "最後の夜",
+   "kind": "Single",
+   "date": "2007-12-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%9C%80%E5%BE%8C%E3%81%AE%E5%A4%9C-single/268977532"
+    }
+   ]
+  },
+  {
+   "title": "Image",
+   "kind": "Album",
+   "date": "2007-12-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/image/268980478"
+    }
+   ]
+  },
+  {
+   "title": "五日間・・・・・・バックレよう",
+   "kind": "Single",
+   "date": "2007-07-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%BA%94%E6%97%A5%E9%96%93-%E3%83%90%E3%83%83%E3%82%AF%E3%83%AC%E3%82%88%E3%81%86-single/268977252"
+    }
+   ]
+  },
+  {
+   "title": "清木場俊介 LIVE “祭”",
+   "kind": "Album",
+   "date": "2007-02-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B8%85%E6%9C%A8%E5%A0%B4%E4%BF%8A%E4%BB%8B-live-%E7%A5%AD/215614613"
+    }
+   ]
+  },
+  {
+   "title": "人間じゃろうが! / さよならの唄…。",
+   "kind": "Album",
+   "date": "2007-02-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%BA%BA%E9%96%93%E3%81%98%E3%82%83%E3%82%8D%E3%81%86%E3%81%8C-%E3%81%95%E3%82%88%E3%81%AA%E3%82%89%E3%81%AE%E5%94%84-single/215598733"
+    }
+   ]
+  },
+  {
+   "title": "天国は待ってくれる",
+   "kind": "Single",
+   "date": "2007-02-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%A9%E5%9B%BD%E3%81%AF%E5%BE%85%E3%81%A3%E3%81%A6%E3%81%8F%E3%82%8C%E3%82%8B-single/214489126"
+    }
+   ]
+  },
+  {
+   "title": "believe／僕の毎日",
+   "kind": "Single",
+   "date": "2006-08-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/believe-%E5%83%95%E3%81%AE%E6%AF%8E%E6%97%A5-single/215602301"
+    }
+   ]
+  },
+  {
+   "title": "人間じゃろうが!／さよならの唄…。",
+   "kind": "Single",
+   "date": "2006-03-29",
+   "links": []
+  },
+  {
+   "title": "清木場俊介",
+   "kind": "Album",
+   "date": "2005-10-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B8%85%E6%9C%A8%E5%A0%B4%E4%BF%8A%E4%BB%8B/215598219"
+    }
+   ]
+  },
+  {
+   "title": "さよなら愛しい人よ…",
+   "kind": "Single",
+   "date": "2005-08-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%95%E3%82%88%E3%81%AA%E3%82%89%E6%84%9B%E3%81%97%E3%81%84%E4%BA%BA%E3%82%88-single/215594603"
+    }
+   ]
+  },
+  {
+   "title": "いつか…",
+   "kind": "Single",
+   "date": "2005-01-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%84%E3%81%A4%E3%81%8B-single/215605690"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "https://kiyokiba.jp/"
+  },
+  {
+   "type": "official",
+   "url": "https://kiyokiba.net/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/KIYOKIBA_STAFF"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/utaiya10th"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/utaiya10th/"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/kiyokiba_shunsuke/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/Kiyokiba.Official"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UC4qOr66wVdSG7RgPogC2bYg"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/206066059"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%9C%A8%E5%A0%B4%E4%BF%8A%E4%BB%8B"
+  }
+ ],
+ "updated": "2026-12-16"
+}

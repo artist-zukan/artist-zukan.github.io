@@ -1,0 +1,178 @@
+{
+ "id": 162,
+ "name": "riya",
+ "kana": null,
+ "roma": "Riya",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "福岡県",
+ "qid": "Q455662",
+ "mbid": "eae3c517-9faf-4ac4-bde7-5bd4edf56023",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "逆境☆不惑☆フラクション / レッツゴー・マイ・ハウス!!!",
+   "kind": "Single",
+   "date": "2023-02-15",
+   "links": []
+  },
+  {
+   "title": "逆境☆不惑☆フラクション",
+   "kind": "Single",
+   "date": "2023-01-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6cBUpRvwJfyJSw4z0Kqjgz"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1659366427"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1016709978/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000014/NOPA-4086/"
+    }
+   ]
+  },
+  {
+   "title": "one of a kind acoustic version one chorus",
+   "kind": "Single",
+   "date": "2021-12-30",
+   "links": []
+  },
+  {
+   "title": "グリザイア:ファントムトリガー Vol.7 エンディングテーマソング 黎明のエリュシオン",
+   "kind": "Single",
+   "date": "2020-07-22",
+   "links": []
+  },
+  {
+   "title": "From now on ～勇気の向こうに～",
+   "kind": "Single",
+   "date": "2018-07-27",
+   "links": []
+  },
+  {
+   "title": "one of a kind 1chorus ver.",
+   "kind": "Single",
+   "date": "2017-08-11",
+   "links": []
+  },
+  {
+   "title": "amairo",
+   "kind": "Single",
+   "date": "2015-08-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/amairo-single/1023255813"
+    }
+   ]
+  },
+  {
+   "title": "Love Song",
+   "kind": "Album",
+   "date": "2005-08-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-song/870404014"
+    }
+   ]
+  },
+  {
+   "title": "時の向こう側",
+   "kind": "Single",
+   "date": "2005-03-24",
+   "links": []
+  },
+  {
+   "title": "ソララドアペンド",
+   "kind": "EP",
+   "date": "2004-12-28",
+   "links": []
+  },
+  {
+   "title": "CLANNAD イメージボーカルアルバム 'ソララド'",
+   "kind": "Album",
+   "date": "2004-06-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/clannad-%E3%82%A4%E3%83%A1%E3%83%BC%E3%82%B8%E3%83%9C%E3%83%BC%E3%82%AB%E3%83%AB%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0-%E3%82%BD%E3%83%A9%E3%83%A9%E3%83%89/823459551"
+    }
+   ]
+  },
+  {
+   "title": "ソララド",
+   "kind": "Album",
+   "date": "2003-12-28",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6wFsd4IpPNypDZY6GhriCs"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/823459551"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/746949141"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/431859308"
+    }
+   ]
+  },
+  {
+   "title": "Kanon AIR Piano Arrange Album Re-feel",
+   "kind": "Album",
+   "date": "2003-12-28",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e025423d553d0cdc74ec64f9e8f",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.eufonius.net/archives/48"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/riya_eufonius"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/riya_eufonius/"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/4fD4iPJrq4eCvWL9dlPVk3"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1047905627"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/164946517"
+  },
+  {
+   "type": "tidal",
+   "url": "https://tidal.com/artist/3783915"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/Riya"
+  }
+ ],
+ "updated": "2026-12-16"
+}

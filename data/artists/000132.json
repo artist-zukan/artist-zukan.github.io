@@ -1,0 +1,339 @@
+{
+ "id": 132,
+ "added": "2026-12-16",
+ "genres": [
+  "ssw"
+ ],
+ "aka": [
+  "中村舞子"
+ ],
+ "works": [
+  "ブルーオンブルー",
+  "くりかえし",
+  "やだ",
+  "Answer"
+ ],
+ "submitted_links": [
+  {
+   "type": "x",
+   "url": "https://x.com/mame_no_yomi"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/mame_no_yomi/"
+  }
+ ],
+ "fixed": {
+  "name": "豆ノ詠",
+  "kana": "まめのよみ"
+ },
+ "name": "豆ノ詠",
+ "kana": "まめのよみ",
+ "apple_ids": [
+  1615257146,
+  290769282
+ ],
+ "releases": [
+  {
+   "title": "Repeat",
+   "kind": "Single",
+   "date": "2023-03-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/repeat-single/1672033452"
+    }
+   ]
+  },
+  {
+   "title": "Common Roses",
+   "kind": "Single",
+   "date": "2023-02-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/common-roses-single/1667884224"
+    }
+   ]
+  },
+  {
+   "title": "便箋とフィンセント",
+   "kind": "Single",
+   "date": "2022-07-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%BE%BF%E7%AE%8B%E3%81%A8%E3%83%95%E3%82%A3%E3%83%B3%E3%82%BB%E3%83%B3%E3%83%88-single/1630357610"
+    }
+   ]
+  },
+  {
+   "title": "ブルーオンブルー",
+   "kind": "EP",
+   "date": "2022-04-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%96%E3%83%AB%E3%83%BC%E3%82%AA%E3%83%B3%E3%83%96%E3%83%AB%E3%83%BC-ep/1615259439"
+    }
+   ]
+  },
+  {
+   "title": "ゆらりらりら",
+   "kind": "Single",
+   "date": "2020-07-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%86%E3%82%89%E3%82%8A%E3%82%89%E3%82%8A%E3%82%89-single/1520174041"
+    }
+   ]
+  },
+  {
+   "title": "ツヨガリメロディー",
+   "kind": "Single",
+   "date": "2020-05-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%84%E3%83%A8%E3%82%AC%E3%83%AA%E3%83%A1%E3%83%AD%E3%83%87%E3%82%A3%E3%83%BC-single/1510930615"
+    }
+   ]
+  },
+  {
+   "title": "Love Covers",
+   "kind": "EP",
+   "date": "2017-12-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-covers-ep/1315596828"
+    }
+   ]
+  },
+  {
+   "title": "Fragile (Duo Ver.)",
+   "kind": "Single",
+   "date": "2017-11-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fragile-duo-ver-single/1303427557"
+    }
+   ]
+  },
+  {
+   "title": "Katakoi Nikki",
+   "kind": "Single",
+   "date": "2017-07-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/katakoi-nikki-single/1258385484"
+    }
+   ]
+  },
+  {
+   "title": "Yada",
+   "kind": "Single",
+   "date": "2017-05-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yada-single/1234847987"
+    }
+   ]
+  },
+  {
+   "title": "涙のち晴れ",
+   "kind": "Single",
+   "date": "2016-10-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B6%99%E3%81%AE%E3%81%A1%E6%99%B4%E3%82%8C-single/1516248230"
+    }
+   ]
+  },
+  {
+   "title": "言えない気持ち",
+   "kind": "Single",
+   "date": "2016-04-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%A8%80%E3%81%88%E3%81%AA%E3%81%84%E6%B0%97%E6%8C%81%E3%81%A1-single/1516415205"
+    }
+   ]
+  },
+  {
+   "title": "ユートピア",
+   "kind": "Single",
+   "date": "2016-03-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%A6%E3%83%BC%E3%83%88%E3%83%94%E3%82%A2-single/1516415112"
+    }
+   ]
+  },
+  {
+   "title": "春色COVERS",
+   "kind": "Album",
+   "date": "2014-02-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%98%A5%E8%89%B2covers/810905021"
+    }
+   ]
+  },
+  {
+   "title": "7→9",
+   "kind": "Album",
+   "date": "2012-08-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/7-9/551927854"
+    }
+   ]
+  },
+  {
+   "title": "まだ、そばにいたい",
+   "kind": "Single",
+   "date": "2012-08-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%BE%E3%81%A0-%E3%81%9D%E3%81%B0%E3%81%AB%E3%81%84%E3%81%9F%E3%81%84-single/549788330"
+    }
+   ]
+  },
+  {
+   "title": "End Roll",
+   "kind": "Single",
+   "date": "2012-07-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/end-roll-single/540666180"
+    }
+   ]
+  },
+  {
+   "title": "忘れないで… with BREAK IT DOWN",
+   "kind": "Single",
+   "date": "2012-03-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%BF%98%E3%82%8C%E3%81%AA%E3%81%84%E3%81%A7-with-break-it-down-single/510903062"
+    }
+   ]
+  },
+  {
+   "title": "何度目の恋でも calling 童子",
+   "kind": "Single",
+   "date": "2012-01-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%BD%95%E5%BA%A6%E7%9B%AE%E3%81%AE%E6%81%8B%E3%81%A7%E3%82%82-calling-%E7%AB%A5%E5%AD%90-t-single/494824164"
+    }
+   ]
+  },
+  {
+   "title": "HEART",
+   "kind": "Album",
+   "date": "2012-01-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/heart/494829315"
+    }
+   ]
+  },
+  {
+   "title": "Color of Beauty",
+   "kind": "Single",
+   "date": "2011-12-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/color-of-beauty-single/487149875"
+    }
+   ]
+  },
+  {
+   "title": "届きそうな距離で…。",
+   "kind": "Single",
+   "date": "2011-12-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%B1%8A%E3%81%8D%E3%81%9D%E3%81%86%E3%81%AA%E8%B7%9D%E9%9B%A2%E3%81%A7-single/485203174"
+    }
+   ]
+  },
+  {
+   "title": "Never Let Me Go",
+   "kind": "Single",
+   "date": "2011-11-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/never-let-me-go-single/475963794"
+    }
+   ]
+  },
+  {
+   "title": "MOMENT",
+   "kind": "EP",
+   "date": "2011-06-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/moment-ep/1700386518"
+    }
+   ]
+  },
+  {
+   "title": "Answer",
+   "kind": "Album",
+   "date": "2011-01-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/answer/1675301248"
+    }
+   ]
+  },
+  {
+   "title": "CURE",
+   "kind": "Album",
+   "date": "2009-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cure/1480896079"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "x",
+   "url": "https://x.com/mame_no_yomi"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/mame_no_yomi/"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1615257146"
+  }
+ ],
+ "updated": "2026-12-16"
+}

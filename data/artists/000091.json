@@ -26,7 +26,19 @@
  "name": "木下直子",
  "kana": "きのした なおこ",
  "pref": "神奈川県",
- "releases": [],
+ "releases": [
+  {
+   "title": "あなたのとなりと隠しごと",
+   "kind": "Single",
+   "date": "2016-04-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%81%AA%E3%81%9F%E3%81%AE%E3%81%A8%E3%81%AA%E3%82%8A%E3%81%A8%E9%9A%A0%E3%81%97%E3%81%94%E3%81%A8-single/1103062037"
+    }
+   ]
+  }
+ ],
  "links": [
   {
    "type": "official",
@@ -37,9 +49,19 @@
    "url": "https://x.com/kinonao"
   },
   {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/344077868"
+  },
+  {
    "type": "eggs",
    "url": "https://eggs.mu/artist/ss1600238"
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-16",
+ "works": [
+  "あなたのとなりと隠しごと"
+ ],
+ "apple_ids": [
+  344077868
+ ]
 }

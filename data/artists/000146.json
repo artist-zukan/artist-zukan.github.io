@@ -1,0 +1,1305 @@
+{
+ "id": 146,
+ "name": "あいみょん",
+ "kana": "あいみょん",
+ "roma": "Aimyon",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "兵庫県",
+ "qid": "Q20038377",
+ "mbid": "908d9ac2-5187-4b9e-b281-601c6afb0791",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "Smile Week",
+   "kind": "Album",
+   "date": "2027-01-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/smile-week/6841847154"
+    }
+   ]
+  },
+  {
+   "title": "さながらロンリ",
+   "kind": "Single",
+   "date": "2026-10-12",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/250LpstRy6HPHxPaABRjUm"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/6817154167"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/1119389272"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/565129744"
+    }
+   ]
+  },
+  {
+   "title": "Almost Lonely",
+   "kind": "Single",
+   "date": "2026-10-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/almost-lonely-single/6817154167"
+    }
+   ]
+  },
+  {
+   "title": "なごり雪",
+   "kind": "Single",
+   "date": "2026-10-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6w87m6AzjxlsbLF01WuXcE"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/1112064672"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/566509117"
+    }
+   ]
+  },
+  {
+   "title": "AIMYON BEST ALBUM - 唇を追え！ -",
+   "kind": "Album",
+   "date": "2026-09-09",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4C2vn5FkxCTZTxR5S0ZHnz"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/6798303682"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/1047002092"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/550750213"
+    }
+   ]
+  },
+  {
+   "title": "AIMYON BEST ALBUM - Chase the Lips! -",
+   "kind": "Album",
+   "date": "2026-09-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/aimyon-best-album-chase-the-lips/6798303682"
+    }
+   ]
+  },
+  {
+   "title": "AIMYON B-SIDE COLLECTION ALBUM",
+   "kind": "Album",
+   "date": "2026-09-09",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4WKt80A739OPyF22LJ6LpS"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/6797516678"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/1045084762"
+    }
+   ]
+  },
+  {
+   "title": "Sleepy",
+   "kind": "Single",
+   "date": "2026-08-26",
+   "links": [
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/373367548"
+    }
+   ]
+  },
+  {
+   "title": "ビーナスベルト",
+   "kind": "Single",
+   "date": "2025-10-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3cbM4knD7S1dO4byazrVFB"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1838374869"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/817788721"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/459175626"
+    }
+   ]
+  },
+  {
+   "title": "Belt of Venus",
+   "kind": "EP",
+   "date": "2025-10-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/belt-of-venus-ep/1838374869"
+    }
+   ]
+  },
+  {
+   "title": "いちについて",
+   "kind": "Single",
+   "date": "2025-07-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/12EuI81Qrwh0JEQ8g6Z9xw"
+    }
+   ]
+  },
+  {
+   "title": "On Your Marks",
+   "kind": "Single",
+   "date": "2025-07-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/on-your-marks-single/1825036626"
+    }
+   ]
+  },
+  {
+   "title": "スケッチ / 君の夢を聞きながら、僕は笑えるアイデアを!",
+   "kind": "Single",
+   "date": "2025-03-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/18IiAJ8iKo5e2nlv7voDgD"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1790853707"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/705247021"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/420668984"
+    }
+   ]
+  },
+  {
+   "title": "Sketch / While listening to your dreams, I'm weaving funny ideas!",
+   "kind": "EP",
+   "date": "2025-03-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sketch-while-listening-to-your-dreams-im-weaving-funny/1790853707"
+    }
+   ]
+  },
+  {
+   "title": "スケッチ",
+   "kind": "Single",
+   "date": "2025-02-14",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1Dbxuuvd9UGmd6JGZCq9Qb"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/698505421"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/414814396"
+    }
+   ]
+  },
+  {
+   "title": "猫にジェラシー",
+   "kind": "Album",
+   "date": "2024-09-11",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1DhGRLzRbKuEC02l4rwZTS"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1753269545"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0D7PWGF8C"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2004613162/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/A10302B0010303514U/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/613687822"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/374870563"
+    }
+   ]
+  },
+  {
+   "title": "Jealous of Cats",
+   "kind": "Album",
+   "date": "2024-09-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/jealous-of-cats/1753269545"
+    }
+   ]
+  },
+  {
+   "title": "ざらめ",
+   "kind": "Single",
+   "date": "2024-07-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4HT3Yf8OgUAtfCK7TfyjZB"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0D7Q6SF2L"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1024353139/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/A10302B0010304989A/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/604827342"
+    }
+   ]
+  },
+  {
+   "title": "ラッキーカラー",
+   "kind": "Single",
+   "date": "2024-07-05",
+   "links": []
+  },
+  {
+   "title": "Wish I could see you, but",
+   "kind": "Single",
+   "date": "2024-05-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/wish-i-could-see-you-but-single/1740111911"
+    }
+   ]
+  },
+  {
+   "title": "会いに行くのに",
+   "kind": "Single",
+   "date": "2024-05-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7kh1MNyGoEAmUpW3mcb13N"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1740111911"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/570766651"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/356470060"
+    }
+   ]
+  },
+  {
+   "title": "リズム64",
+   "kind": "Single",
+   "date": "2024-02-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0dqofszfjI1qN76jWqFiyp"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1725138059"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/533317752"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/340187936"
+    }
+   ]
+  },
+  {
+   "title": "rhythm 64",
+   "kind": "Single",
+   "date": "2024-02-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rhythm-64-single/1725138059"
+    }
+   ]
+  },
+  {
+   "title": "Anone",
+   "kind": "Single",
+   "date": "2023-11-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1714294182"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/509685511"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/327336515"
+    }
+   ]
+  },
+  {
+   "title": "NOT OK",
+   "kind": "Single",
+   "date": "2023-10-03",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=kwBX8dEOCFc"
+    },
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0L4T0uAWSFgIPZ0Y3JVKoC"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1708580021"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.com/albums/B0CJM63C1Q"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/491282405"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/318176625"
+    }
+   ]
+  },
+  {
+   "title": "AIMYON 弾き語りLIVE 2022 -サーチライト- in 阪神甲子園球場",
+   "kind": "Album",
+   "date": "2023-07-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/01mT3XBos1ps8P1ELSTJYe"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1693783063"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0C8VL961X"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2003596049/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000174/A10302B0008973183K_48/"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/322953181"
+    }
+   ]
+  },
+  {
+   "title": "AIMYON HIKIGATARI LIVE 2022 -Searchlight- in Hanshin Koshien Stadium",
+   "kind": "Album",
+   "date": "2023-07-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/aimyon-hikigatari-live-2022-searchlight-in-hanshin/1693783063"
+    }
+   ]
+  },
+  {
+   "title": "ai no hana",
+   "kind": "EP",
+   "date": "2023-06-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ai-no-hana-ep/1677103150"
+    }
+   ]
+  },
+  {
+   "title": "愛の花",
+   "kind": "Single",
+   "date": "2023-04-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6TmiRpJSwhfRXyp0u2yKmH"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1677103150"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/A10302B00086155497/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/438766777"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/282413129"
+    }
+   ]
+  },
+  {
+   "title": "瞳へ落ちるよレコード",
+   "kind": "Album",
+   "date": "2022-08-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7yqN9LY6txINrErO79WNge"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1634772798"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000174/A10302B0007769307J_48/"
+    }
+   ]
+  },
+  {
+   "title": "Falling into your eyes Record",
+   "kind": "Album",
+   "date": "2022-08-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/falling-into-your-eyes-record/1634772798"
+    }
+   ]
+  },
+  {
+   "title": "初恋が泣いている",
+   "kind": "Single",
+   "date": "2022-06-08",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5ojxoUisAMA5Mon0amRHCE"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1619202952"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/A10302B0007495870M/"
+    }
+   ]
+  },
+  {
+   "title": "My First Love is Crying",
+   "kind": "EP",
+   "date": "2022-06-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/my-first-love-is-crying-ep/1619202952"
+    }
+   ]
+  },
+  {
+   "title": "双葉",
+   "kind": "Single",
+   "date": "2022-03-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1613179145"
+    }
+   ]
+  },
+  {
+   "title": "Futaba",
+   "kind": "Single",
+   "date": "2022-03-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/futaba-single/1613179145"
+    }
+   ]
+  },
+  {
+   "title": "ハート",
+   "kind": "Single",
+   "date": "2021-11-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2xfv7D7i4tVUMY6d4Zhev7"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1588742424"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/190296415074/"
+    }
+   ]
+  },
+  {
+   "title": "Heart",
+   "kind": "EP",
+   "date": "2021-11-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/heart-ep/1588742424"
+    }
+   ]
+  },
+  {
+   "title": "愛を知るまでは / 桜が降る夜は",
+   "kind": "Single",
+   "date": "2021-05-26",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2KLRCuk72ProjU8lmOugSJ"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1562163449"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000174/190296669859_48/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/222985202"
+    }
+   ]
+  },
+  {
+   "title": "Till I Know What Love Is (I'm Never Gonna Die) / On a Cherry Blossom Night",
+   "kind": "EP",
+   "date": "2021-05-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/till-i-know-what-love-is-im-never-gonna-die-on-a/1562163449"
+    }
+   ]
+  },
+  {
+   "title": "愛を知るまでは",
+   "kind": "Single",
+   "date": "2021-05-07",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000174/190296698743_48/"
+    }
+   ]
+  },
+  {
+   "title": "スーパーガール",
+   "kind": "Single",
+   "date": "2021-03-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3MCbzwHTet0y5eN6ANf8Qz"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/music-video/6802962804"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000174/190296757815_48/"
+    }
+   ]
+  },
+  {
+   "title": "桜が降る夜は",
+   "kind": "Single",
+   "date": "2021-02-17",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000174/190295005375_96/"
+    }
+   ]
+  },
+  {
+   "title": "On a Cherry Blossom Night",
+   "kind": "Single",
+   "date": "2021-02-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/on-a-cherry-blossom-night-single/1551663869"
+    }
+   ]
+  },
+  {
+   "title": "Super Girl",
+   "kind": "Single",
+   "date": "2020-12-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/super-girl-single/1555490506"
+    }
+   ]
+  },
+  {
+   "title": "おいしいパスタがあると聞いて",
+   "kind": "Album",
+   "date": "2020-09-09",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4r59WawogtpQYeO8tcBBcA"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000174/190295167448_48/"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/534184189"
+    }
+   ]
+  },
+  {
+   "title": "Heard That There's Good Pasta",
+   "kind": "Album",
+   "date": "2020-09-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/heard-that-theres-good-pasta/1525539754"
+    }
+   ]
+  },
+  {
+   "title": "朝陽",
+   "kind": "Single",
+   "date": "2020-08-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1S4u40CeSH36pJLEyGKCM3"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/167814442"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/150901842"
+    }
+   ]
+  },
+  {
+   "title": "裸の心",
+   "kind": "Single",
+   "date": "2020-06-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7kLiMvaG0yZcODgnXHkMPz"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1508133094"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/190295235017/"
+    }
+   ]
+  },
+  {
+   "title": "Naked Heart",
+   "kind": "Single",
+   "date": "2020-06-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/naked-heart-single/1508133094"
+    }
+   ]
+  },
+  {
+   "title": "Naked Heart (Karaoke Version)",
+   "kind": "Single",
+   "date": "2020-05-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/naked-heart-karaoke-version-single/1513618089"
+    }
+   ]
+  },
+  {
+   "title": "怪物さん",
+   "kind": "Single",
+   "date": "2020-03-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/54ir2RJnF8r6aujkpFtE0l"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1536031030"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/225974612"
+    }
+   ]
+  },
+  {
+   "title": "さよならの今日に",
+   "kind": "Single",
+   "date": "2020-02-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/on-this-day-we-say-goodbye-single/1496933734?ign-mpt=uo%3D4"
+    }
+   ]
+  },
+  {
+   "title": "On This Day We Say Goodbye",
+   "kind": "Single",
+   "date": "2020-02-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/on-this-day-we-say-goodbye-single/1496933734"
+    }
+   ]
+  },
+  {
+   "title": "空の青さを知る人よ",
+   "kind": "Single",
+   "date": "2019-10-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/her-blue-sky-ep/1478290250?uo=4"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000174/190295348052_48/"
+    }
+   ]
+  },
+  {
+   "title": "Her Blue Sky",
+   "kind": "EP",
+   "date": "2019-10-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/her-blue-sky-ep/1478290250"
+    }
+   ]
+  },
+  {
+   "title": "真夏の夜の匂いがする",
+   "kind": "Single",
+   "date": "2019-07-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-smell-of-a-midsummer-night-single/1469386891"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000174/190295383794_48/"
+    }
+   ]
+  },
+  {
+   "title": "The Smell of a Midsummer Night",
+   "kind": "Single",
+   "date": "2019-07-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-smell-of-a-midsummer-night-single/1469386891"
+    }
+   ]
+  },
+  {
+   "title": "ハルノヒ",
+   "kind": "Single",
+   "date": "2019-04-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1455340999"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000174/190295445201/"
+    }
+   ]
+  },
+  {
+   "title": "Harunohi",
+   "kind": "Single",
+   "date": "2019-04-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/harunohi-single/1455340999"
+    }
+   ]
+  },
+  {
+   "title": "瞬間的シックスセンス",
+   "kind": "Album",
+   "date": "2019-02-13",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/190295489595/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/87000632"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/524259369"
+    }
+   ]
+  },
+  {
+   "title": "Momentary Sixth Sense",
+   "kind": "Album",
+   "date": "2019-02-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/momentary-sixth-sense/1446781785"
+    }
+   ]
+  },
+  {
+   "title": "今夜このまま",
+   "kind": "Single",
+   "date": "2018-11-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/let-the-night-ep/1438144187"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000174/190295517250_48/"
+    }
+   ]
+  },
+  {
+   "title": "Let the Night",
+   "kind": "EP",
+   "date": "2018-11-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/let-the-night-ep/1438144187"
+    }
+   ]
+  },
+  {
+   "title": "マリーゴールド",
+   "kind": "Single",
+   "date": "2018-08-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/marigold-single/1402042886"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000174/190295517267_48/"
+    }
+   ]
+  },
+  {
+   "title": "Marigold",
+   "kind": "Single",
+   "date": "2018-08-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/marigold-single/1402042886"
+    }
+   ]
+  },
+  {
+   "title": "Ai Wo Tsutaetaidatoka (Remix)",
+   "kind": "Single",
+   "date": "2018-05-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ai-wo-tsutaetaidatoka-remix-single/1380708314"
+    }
+   ]
+  },
+  {
+   "title": "愛を伝えたいだとか (Remix)",
+   "kind": "Single",
+   "date": "2018-05-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/67joIDGDBYTfyhY7xHDoah"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1380708314"
+    }
+   ]
+  },
+  {
+   "title": "満月の夜なら",
+   "kind": "Single",
+   "date": "2018-04-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1369102278"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000174/190295639341_48/"
+    }
+   ]
+  },
+  {
+   "title": "Only Under the Full Moon",
+   "kind": "Single",
+   "date": "2018-04-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/only-under-the-full-moon-single/1369102278"
+    }
+   ]
+  },
+  {
+   "title": "Excitement of Youth",
+   "kind": "Album",
+   "date": "2017-09-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/excitement-of-youth/1273709789"
+    }
+   ]
+  },
+  {
+   "title": "青春のエキサイトメント",
+   "kind": "Album",
+   "date": "2017-09-12",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0ct8ESCAYEpDGYJOndCfft"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1273709789"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/190295747138/"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/518142646"
+    }
+   ]
+  },
+  {
+   "title": "Kimi Wa Rock Wo Kikanai",
+   "kind": "EP",
+   "date": "2017-08-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kimi-wa-rock-wo-kikanai-ep/1261937427"
+    }
+   ]
+  },
+  {
+   "title": "君はロックを聴かない",
+   "kind": "Single",
+   "date": "2017-08-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1261937427"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000174/190295517281_48/"
+    }
+   ]
+  },
+  {
+   "title": "愛を伝えたいだとか",
+   "kind": "Single",
+   "date": "2017-05-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ai-wo-tsutaetaidatoka-ep/1218860381"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000174/190295517298_48/"
+    }
+   ]
+  },
+  {
+   "title": "Ai wo Tsutaetaidatoka",
+   "kind": "EP",
+   "date": "2017-05-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ai-wo-tsutaetaidatoka-ep/1218860381"
+    }
+   ]
+  },
+  {
+   "title": "生きていたんだよな",
+   "kind": "Single",
+   "date": "2016-11-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1165017596"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000174/190295517304_48/"
+    }
+   ]
+  },
+  {
+   "title": "Ikiteitandayona",
+   "kind": "EP",
+   "date": "2016-11-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ikiteitandayona-ep/1165017596"
+    }
+   ]
+  },
+  {
+   "title": "憎まれっ子世に憚る",
+   "kind": "EP",
+   "date": "2015-12-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%86%8E%E3%81%BE%E3%82%8C%E3%81%A3%E5%AD%90%E4%B8%96%E3%81%AB%E6%86%9A%E3%82%8B/1061037955"
+    }
+   ]
+  },
+  {
+   "title": "tamago",
+   "kind": "EP",
+   "date": "2015-05-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2QDPEpzxtuvLuE21DtGTBh"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1023311576"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000033/A67740/"
+    }
+   ]
+  },
+  {
+   "title": "貴方解剖純愛歌～死ね～",
+   "kind": "Single",
+   "date": "2015-02-22",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051745178636604f6a8b11af4276c",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.aimyong.net/"
+  },
+  {
+   "type": "official",
+   "url": "https://wmg.jp/aimyon/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/aimyonGtter"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/AimyongStaff"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/aimyon36/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@aimyon_official"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/aimyong"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCQVhrypJhw1HxuRV4gX6hoQ"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/5kVZa4lFUmAQlBogl1fkd6"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1165017710"
+  },
+  {
+   "type": "ytmusic",
+   "url": "https://music.youtube.com/channel/UCQG5sjqWWe4MRhYM_OAEIyw"
+  },
+  {
+   "type": "amazon",
+   "url": "https://music.amazon.co.jp/artists/B01MCSV87O"
+  },
+  {
+   "type": "line",
+   "url": "https://music.line.me/webapp/artist/mi000000000ac4f218"
+  },
+  {
+   "type": "awa",
+   "url": "https://s.awa.fm/artist/99fb02d385632a099e06"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/725563/"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/12003534"
+  },
+  {
+   "type": "tidal",
+   "url": "https://tidal.com/artist/8525866"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%81%82%E3%81%84%E3%81%BF%E3%82%87%E3%82%93"
+  }
+ ],
+ "updated": "2026-12-16"
+}

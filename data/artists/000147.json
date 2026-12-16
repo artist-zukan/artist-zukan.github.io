@@ -1,0 +1,90 @@
+{
+ "id": 147,
+ "name": "宮沢和史",
+ "kana": "みやざわ かずふみ",
+ "roma": "Kazufumi Miyazawa",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "山梨県",
+ "qid": "Q11455006",
+ "mbid": "a09b4ae3-c9d2-4dd8-8236-3771b2d2205f",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "Tokyo Story",
+   "kind": "Album",
+   "date": "2004",
+   "links": []
+  },
+  {
+   "title": "からたち野道/朱鷺-トキ",
+   "kind": "Single",
+   "date": "2003-03-19",
+   "links": []
+  },
+  {
+   "title": "MIYAZAWA-SICK",
+   "kind": "Album",
+   "date": "2003-01-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6zMKEoLvbah7m14XbpblkQ"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/53580352"
+    }
+   ]
+  },
+  {
+   "title": "ひとりぼっちじゃない",
+   "kind": "Single",
+   "date": "2002-07-10",
+   "links": []
+  },
+  {
+   "title": "Sixteenth Moon",
+   "kind": "Album",
+   "date": "1998-03-18",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab6761610000517410d3be46604c6b312b0ec7c8",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://miyazawa-kazufumi.jp/"
+  },
+  {
+   "type": "official",
+   "url": "http://www.five-d.co.jp/miyazawa/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/miyazawa_info"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/miyanchi_studioandcoffee/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCH0RL07h1_aFUnhKbwZcYQQ"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/7HaWXasm9fXjoXKBLPheFx"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/4663272"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E6%B2%A2%E5%92%8C%E5%8F%B2"
+  }
+ ],
+ "updated": "2026-12-16"
+}

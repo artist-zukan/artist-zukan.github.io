@@ -20,7 +20,85 @@
  },
  "name": "ハルノ雨",
  "kana": "はるのあめ",
- "releases": [],
+ "releases": [
+  {
+   "title": "Hanabira",
+   "kind": "Single",
+   "date": "2026-04-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hanabira-single/1894769487"
+    }
+   ]
+  },
+  {
+   "title": "Sobane",
+   "kind": "Album",
+   "date": "2024-08-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sobane/1757096345"
+    }
+   ]
+  },
+  {
+   "title": "Little Runnaway",
+   "kind": "Single",
+   "date": "2022-09-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/little-runnaway-single/1641926960"
+    }
+   ]
+  },
+  {
+   "title": "青の世界",
+   "kind": "Single",
+   "date": "2021-11-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%9D%92%E3%81%AE%E4%B8%96%E7%95%8C-single/1594311173"
+    }
+   ]
+  },
+  {
+   "title": "向日葵",
+   "kind": "Single",
+   "date": "2021-09-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%90%91%E6%97%A5%E8%91%B5-single/1583386360"
+    }
+   ]
+  },
+  {
+   "title": "エンドロールの先へ",
+   "kind": "Single",
+   "date": "2021-05-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A8%E3%83%B3%E3%83%89%E3%83%AD%E3%83%BC%E3%83%AB%E3%81%AE%E5%85%88%E3%81%B8-single/1565728800"
+    }
+   ]
+  },
+  {
+   "title": "君がいない世界",
+   "kind": "Single",
+   "date": "2021-02-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%90%9B%E3%81%8C%E3%81%84%E3%81%AA%E3%81%84%E4%B8%96%E7%95%8C-single/1549339014"
+    }
+   ]
+  }
+ ],
  "links": [
   {
    "type": "x",
@@ -29,7 +107,17 @@
   {
    "type": "instagram",
    "url": "https://www.instagram.com/harunoame_official/"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1549336123"
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-16",
+ "works": [
+  "君がいない世界"
+ ],
+ "apple_ids": [
+  1549336123
+ ]
 }

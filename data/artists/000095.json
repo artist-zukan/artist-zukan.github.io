@@ -30,7 +30,107 @@
  "name": "ざらめ",
  "kana": "ざらめ",
  "pref": "福島県",
- "releases": [],
+ "releases": [
+  {
+   "title": "Heart beat",
+   "kind": "Single",
+   "date": "2026-10-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/heart-beat-single/6813638085"
+    }
+   ]
+  },
+  {
+   "title": "ただひとつ",
+   "kind": "Single",
+   "date": "2025-01-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%9F%E3%81%A0%E3%81%B2%E3%81%A8%E3%81%A4-single/1787160901"
+    }
+   ]
+  },
+  {
+   "title": "まずは今日から",
+   "kind": "Single",
+   "date": "2024-11-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%BE%E3%81%9A%E3%81%AF%E4%BB%8A%E6%97%A5%E3%81%8B%E3%82%89-single/1775669066"
+    }
+   ]
+  },
+  {
+   "title": "六等星",
+   "kind": "Single",
+   "date": "2024-07-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%85%AD%E7%AD%89%E6%98%9F-single/1754900276"
+    }
+   ]
+  },
+  {
+   "title": "オブラート",
+   "kind": "Album",
+   "date": "2023-12-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AA%E3%83%96%E3%83%A9%E3%83%BC%E3%83%88-wafer-sheet/1720902329"
+    }
+   ]
+  },
+  {
+   "title": "+1",
+   "kind": "Single",
+   "date": "2023-09-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1-single/1692534755"
+    }
+   ]
+  },
+  {
+   "title": "心が星になった夜",
+   "kind": "Album",
+   "date": "2023-07-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%BF%83%E3%81%8C%E6%98%9F%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%9F%E5%A4%9C-the-night-when-my-heart-became-a-star/1691864575"
+    }
+   ]
+  },
+  {
+   "title": "キライキライ",
+   "kind": "Album",
+   "date": "2023-05-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AD%E3%83%A9%E3%82%A4%E3%82%AD%E3%83%A9%E3%82%A4-i-dislike-both-you-and-myself/1683500968"
+    }
+   ]
+  },
+  {
+   "title": "スイミー",
+   "kind": "Album",
+   "date": "2023-04-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B9%E3%82%A4%E3%83%9F%E3%83%BC-swimmy/1680484980"
+    }
+   ]
+  }
+ ],
  "links": [
   {
    "type": "x",
@@ -47,7 +147,17 @@
   {
    "type": "youtube",
    "url": "https://www.youtube.com/@zarame_official"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1681741156"
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-16",
+ "works": [
+  "スイミー"
+ ],
+ "apple_ids": [
+  1681741156
+ ]
 }

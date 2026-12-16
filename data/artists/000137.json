@@ -1,0 +1,454 @@
+{
+ "id": 137,
+ "name": "Ceui",
+ "kana": "せい",
+ "roma": "Ceui",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "千葉県",
+ "qid": "Q260027",
+ "mbid": "a8ca0432-6b91-4ffe-b43b-736b12089e9e",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "False Love",
+   "kind": "Single",
+   "date": "2026-10-05",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/bigup14567743/"
+    }
+   ]
+  },
+  {
+   "title": "Fly To Parallel",
+   "kind": "Single",
+   "date": "2026-04-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3B08t1pkYtfvcw8CnYr8Fr"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1893221918"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/953782441"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/512850442"
+    }
+   ]
+  },
+  {
+   "title": "姫と艶欲のインペリウム 主題歌「Imperium」",
+   "kind": "Single",
+   "date": "2025-12-19",
+   "links": []
+  },
+  {
+   "title": "ネコぱら After OP / ED",
+   "kind": "Single",
+   "date": "2025-06-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0bYs4ROQt0gonwxQzxEc0d"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1821113564"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/773808651"
+    }
+   ]
+  },
+  {
+   "title": "上原一之龍 Vocal Collection 2015～2018",
+   "kind": "Album",
+   "date": "2019-04-28",
+   "links": []
+  },
+  {
+   "title": "シンパティア",
+   "kind": "Album",
+   "date": "2018-08-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B7%E3%83%B3%E3%83%91%E3%83%86%E3%82%A3%E3%82%A2/1741922683"
+    }
+   ]
+  },
+  {
+   "title": "ハッピートゥモロー Ceui Version",
+   "kind": "Single",
+   "date": "2017-12-29",
+   "links": []
+  },
+  {
+   "title": "アカシックレコード〜サファイア〜",
+   "kind": "Album",
+   "date": "2017-08-25",
+   "links": []
+  },
+  {
+   "title": "アカシックレコード 〜ルビー〜",
+   "kind": "Album",
+   "date": "2017-06-21",
+   "links": []
+  },
+  {
+   "title": "10th Anniversary Album - Anime - アカシックレコード ~ ルビー ~",
+   "kind": "Album",
+   "date": "2017-06-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/10th-anniversary-album-anime-%E3%82%A2%E3%82%AB%E3%82%B7%E3%83%83%E3%82%AF%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%89-%E3%83%AB%E3%83%93%E3%83%BC/1246161731"
+    }
+   ]
+  },
+  {
+   "title": "Twinkle Starlight / Worlds Pain",
+   "kind": "Single",
+   "date": "2016-07-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1146701512"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000321041/"
+    }
+   ]
+  },
+  {
+   "title": "パステル エデン",
+   "kind": "Album",
+   "date": "2015-05-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%8F-%E3%82%B9%E3%83%86%E3%83%AB%E3%82%A8%E3%83%86-%E3%83%B3-ep/1064851008"
+    }
+   ]
+  },
+  {
+   "title": "Pandora",
+   "kind": "Single",
+   "date": "2014-11-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/pandora-single/933725469"
+    }
+   ]
+  },
+  {
+   "title": "パンドラ・コード～希望篇～",
+   "kind": "Album",
+   "date": "2014-09-10",
+   "links": []
+  },
+  {
+   "title": "パンドラ・コード ～絶望篇～",
+   "kind": "Album",
+   "date": "2014-09-10",
+   "links": []
+  },
+  {
+   "title": "MeltyMoment オープニングテーママキシシングル",
+   "kind": "Single",
+   "date": "2014-01-31",
+   "links": []
+  },
+  {
+   "title": "ガブリエル・コード ～エデンへ導く光の楽譜～",
+   "kind": "Album",
+   "date": "2013-11-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AC%E3%83%96%E3%83%AA%E3%82%A8%E3%83%AB-%E3%82%B3%E3%83%BC%E3%83%89-%E3%82%A8%E3%83%87%E3%83%B3%E3%81%B8%E5%B0%8E%E3%81%8F%E5%85%89%E3%81%AE%E6%A5%BD%E8%AD%9C/738952170"
+    }
+   ]
+  },
+  {
+   "title": "奏愛カレンデュラ",
+   "kind": "Single",
+   "date": "2013-07-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A5%8F%E6%84%9B%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%87%E3%83%A5%E3%83%A9-ep/672146485"
+    }
+   ]
+  },
+  {
+   "title": "明日への栞／Dear Smile",
+   "kind": "Single",
+   "date": "2013-01-25",
+   "links": []
+  },
+  {
+   "title": "ファンタスマゴリア / シャル ウヰ ダンス",
+   "kind": "Single",
+   "date": "2013-01-23",
+   "links": []
+  },
+  {
+   "title": "Rapsodia",
+   "kind": "Album",
+   "date": "2012-12-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rapsodia/584634163"
+    }
+   ]
+  },
+  {
+   "title": "ストレイトシープ (Kirin Hardcore Remix)",
+   "kind": "Single",
+   "date": "2012-11-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B9%E3%83%88%E3%83%AC%E3%82%A4%E3%83%88%E3%82%B7%E3%83%BC%E3%83%97-kirin-hardcore-remix-single/1008744620"
+    }
+   ]
+  },
+  {
+   "title": "イメージアルバム穢翼のユースティア 夢想曲~Seeking Asphodelus~",
+   "kind": "Album",
+   "date": "2012-10-24",
+   "links": []
+  },
+  {
+   "title": "ストレイトシープ／夢飼い日和",
+   "kind": "Single",
+   "date": "2012-08-24",
+   "links": []
+  },
+  {
+   "title": "風のなかのプリムローズ",
+   "kind": "Single",
+   "date": "2012-08-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%A2%A8%E3%81%AE%E3%81%AA%E3%81%8B%E3%81%AE%E3%83%97%E3%83%AA%E3%83%A0%E3%83%AD%E3%83%BC%E3%82%BA-single/549755628"
+    }
+   ]
+  },
+  {
+   "title": "Labyrinthus",
+   "kind": "Album",
+   "date": "2012-06-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/labyrinthus/541859060"
+    }
+   ]
+  },
+  {
+   "title": "Asphodelus (Liquid Bass Mix)",
+   "kind": "Single",
+   "date": "2012-01-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/asphodelus-liquid-bass-mix-single/1008736540"
+    }
+   ]
+  },
+  {
+   "title": "Stardust Melodia",
+   "kind": "Single",
+   "date": "2011-11-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/stardust-melodia-single/478242287"
+    }
+   ]
+  },
+  {
+   "title": "First Eden",
+   "kind": "Album",
+   "date": "2011-05-03",
+   "links": []
+  },
+  {
+   "title": "親愛なる世界へ",
+   "kind": "Single",
+   "date": "2011-04-28",
+   "links": []
+  },
+  {
+   "title": "Asphodelus",
+   "kind": "Single",
+   "date": "2011-04-28",
+   "links": []
+  },
+  {
+   "title": "Last Inferno",
+   "kind": "Single",
+   "date": "2010-10-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/last-inferno-single/404731595"
+    }
+   ]
+  },
+  {
+   "title": "Truth Of My Destiny",
+   "kind": "Single",
+   "date": "2010-08-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/truth-of-my-destiny-single/388385316"
+    }
+   ]
+  },
+  {
+   "title": "プリズム",
+   "kind": "Single",
+   "date": "2009-08-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%97%E3%83%AA%E3%82%BA%E3%83%A0-ep/330972986"
+    }
+   ]
+  },
+  {
+   "title": "センティフォリア",
+   "kind": "Single",
+   "date": "2009-08-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%BB%E3%83%B3%E3%83%86%E3%82%A3%E3%83%95%E3%82%A9%E3%83%AA%E3%82%A2-single/326269051"
+    }
+   ]
+  },
+  {
+   "title": "Glassy Heaven",
+   "kind": "Album",
+   "date": "2009-07-22",
+   "links": []
+  },
+  {
+   "title": "聖戦スペクタル",
+   "kind": "Single",
+   "date": "2009-05-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%81%96%E6%88%A6%E3%82%B9%E3%83%9A%E3%82%AF%E3%82%BF%E3%83%AB-single/318782697"
+    }
+   ]
+  },
+  {
+   "title": "espacio",
+   "kind": "Single",
+   "date": "2009-05-13",
+   "links": []
+  },
+  {
+   "title": "光と闇と時の果て",
+   "kind": "Single",
+   "date": "2009-02-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%85%89%E3%81%A8%E9%97%87%E3%81%A8%E6%99%82%E3%81%AE%E6%9E%9C%E3%81%A6-single/321330609"
+    }
+   ]
+  },
+  {
+   "title": "brilliant world",
+   "kind": "Album",
+   "date": "2009-01-07",
+   "links": []
+  },
+  {
+   "title": "神々の詩",
+   "kind": "Single",
+   "date": "2008-11-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%A5%9E%E3%80%85%E3%81%AE%E8%A9%A9-ep/312762520"
+    }
+   ]
+  },
+  {
+   "title": "mellow melody",
+   "kind": "Single",
+   "date": "2007-05-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mellow-melody-single/266719669"
+    }
+   ]
+  },
+  {
+   "title": "微睡みの楽園",
+   "kind": "Single",
+   "date": "2007-02-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%BE%AE%E7%9D%A1%E3%81%BF%E3%81%AE%E6%A5%BD%E5%9C%92-single/266710470"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174da0d5ce9179efe533825523b",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.ceui.jp/"
+  },
+  {
+   "type": "official",
+   "url": "http://ceuiceui.com/"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/ceui/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/Ceui0131"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/0wrwiYTRgGggFMRqRPJLIp"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/266646112"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/Ceui"
+  }
+ ],
+ "updated": "2026-12-16"
+}

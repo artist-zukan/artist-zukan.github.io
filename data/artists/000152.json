@@ -1,0 +1,36 @@
+{
+ "id": 152,
+ "name": "岡本仁志",
+ "kana": "おかもと ひとし",
+ "roma": "Hitoshi Okamoto",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "京都府",
+ "qid": "Q1053239",
+ "mbid": "fdc1d175-6739-4be3-b23d-e436299d2c45",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "a first fine day",
+   "kind": "Album",
+   "date": "2002-03-20",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.giza.co.jp/superlight/"
+  },
+  {
+   "type": "official",
+   "url": "http://www.giza.co.jp/okamoto/"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B2%A1%E6%9C%AC%E4%BB%81%E5%BF%97"
+  }
+ ],
+ "updated": "2026-12-16"
+}

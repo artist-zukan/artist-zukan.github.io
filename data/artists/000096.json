@@ -34,7 +34,173 @@
  "name": "パクユナ",
  "kana": "ぱくゆな",
  "pref": "三重県",
- "releases": [],
+ "releases": [
+  {
+   "title": "Sunflower",
+   "kind": "Single",
+   "date": "2026-07-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sunflower-single/6789895986"
+    }
+   ]
+  },
+  {
+   "title": "Butterfly",
+   "kind": "Single",
+   "date": "2026-05-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/butterfly-single/6769319691"
+    }
+   ]
+  },
+  {
+   "title": "Love letter",
+   "kind": "Single",
+   "date": "2026-01-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-letter-single/1864149296"
+    }
+   ]
+  },
+  {
+   "title": "miss u",
+   "kind": "Single",
+   "date": "2025-11-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/miss-u-single/1850663730"
+    }
+   ]
+  },
+  {
+   "title": "TT/You are special",
+   "kind": "Single",
+   "date": "2025-10-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tt-you-are-special-single/1839504030"
+    }
+   ]
+  },
+  {
+   "title": "薄明",
+   "kind": "Single",
+   "date": "2024-10-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%96%84%E6%98%8E-single/1767317046"
+    }
+   ]
+  },
+  {
+   "title": "招待状",
+   "kind": "Single",
+   "date": "2024-05-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%8B%9B%E5%BE%85%E7%8A%B6-single/1743344422"
+    }
+   ]
+  },
+  {
+   "title": "Eden.",
+   "kind": "Single",
+   "date": "2024-02-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/eden-single/1732728346"
+    }
+   ]
+  },
+  {
+   "title": "Adventure",
+   "kind": "Single",
+   "date": "2024-01-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/adventure-single/1726347344"
+    }
+   ]
+  },
+  {
+   "title": "Huyunomahou",
+   "kind": "Single",
+   "date": "2023-12-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/huyunomahou-single/1721417695"
+    }
+   ]
+  },
+  {
+   "title": "Maple.",
+   "kind": "EP",
+   "date": "2023-11-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/maple-ep/1715997222"
+    }
+   ]
+  },
+  {
+   "title": "Kakurenbo",
+   "kind": "Single",
+   "date": "2023-07-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kakurenbo-single/1698948917"
+    }
+   ]
+  },
+  {
+   "title": "Looking for Something",
+   "kind": "Single",
+   "date": "2023-06-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/looking-for-something-single/1691489282"
+    }
+   ]
+  },
+  {
+   "title": "おとぎ話",
+   "kind": "Single",
+   "date": "2022-08-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%8A%E3%81%A8%E3%81%8E%E8%A9%B1-single/1635103988"
+    }
+   ]
+  },
+  {
+   "title": "歩み",
+   "kind": "Single",
+   "date": "2022-01-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%AD%A9%E3%81%BF-single/1601097490"
+    }
+   ]
+  }
+ ],
  "links": [
   {
    "type": "official",
@@ -55,7 +221,18 @@
   {
    "type": "youtube",
    "url": "https://www.youtube.com/@yuna_sing12"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1601020540"
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-16",
+ "works": [
+  "歩み",
+  "おとぎ話"
+ ],
+ "apple_ids": [
+  1601020540
+ ]
 }

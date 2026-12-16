@@ -1,0 +1,925 @@
+{
+ "id": 145,
+ "name": "天野月",
+ "kana": "あまの つきこ",
+ "roma": "Tsuki Amano",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "東京都",
+ "qid": "Q779289",
+ "mbid": "9895f6c7-410b-4a8f-9f2b-82f35b193a08",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "25",
+   "kind": "Album",
+   "date": "2026-10",
+   "links": []
+  },
+  {
+   "title": "Heavenly",
+   "kind": "EP",
+   "date": "2023-11-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3Waesx1zn375NGt45YlDg9"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0001119415/"
+    }
+   ]
+  },
+  {
+   "title": "水族館",
+   "kind": "Album",
+   "date": "2023-04-01",
+   "links": []
+  },
+  {
+   "title": "20周年記念EP『二十歳』",
+   "kind": "EP",
+   "date": "2021-12-01",
+   "links": []
+  },
+  {
+   "title": "19BOX",
+   "kind": "Album",
+   "date": "2020-08-05",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-03135/"
+    }
+   ]
+  },
+  {
+   "title": "キラーエイプ",
+   "kind": "Single",
+   "date": "2020-04-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2bQPZkcSAN2gMbYz5Vrft0"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1503463471"
+    }
+   ]
+  },
+  {
+   "title": "ジュビリー",
+   "kind": "Single",
+   "date": "2019-09-26",
+   "links": []
+  },
+  {
+   "title": "Five Rings",
+   "kind": "Album",
+   "date": "2019-04-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5hDAZhJRLal7tEcMfrdIrt"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1468040065"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-02694/"
+    }
+   ]
+  },
+  {
+   "title": "ビューティフル・デイズ -完全版-",
+   "kind": "Album",
+   "date": "2019-01-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1h8mcopp5DX8Wh4pN3WTeE"
+    }
+   ]
+  },
+  {
+   "title": "植物園",
+   "kind": "Album",
+   "date": "2017-09-10",
+   "links": []
+  },
+  {
+   "title": "動物園",
+   "kind": "Album",
+   "date": "2017-09-10",
+   "links": []
+  },
+  {
+   "title": "ビューティフル・デイズ -後編-",
+   "kind": "Album",
+   "date": "2017-04-26",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6jbjafdQlJnNXG65Xt5OYG"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1226902838"
+    }
+   ]
+  },
+  {
+   "title": "帰り路",
+   "kind": "Single",
+   "date": "2017-03-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3LktUtol8eP79c9QTX5n99"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1216644909"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-02217/"
+    }
+   ]
+  },
+  {
+   "title": "LET IT DIE ~Wandervogel~",
+   "kind": "Single",
+   "date": "2017-03-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6JwCHOfLL0mUsYVOGu52bf"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1216645005"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-02231/"
+    }
+   ]
+  },
+  {
+   "title": "FIVE SINGLES",
+   "kind": "Album",
+   "date": "2017-03-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0SorbOaIlPXPD0eeYpwiEC"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1207181471"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-02195/"
+    }
+   ]
+  },
+  {
+   "title": "ビューティフル・デイズ -前編-",
+   "kind": "Album",
+   "date": "2016-11-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1h8mcopp5DX8Wh4pN3WTeE"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1167949047"
+    }
+   ]
+  },
+  {
+   "title": "インビジブル/静寂",
+   "kind": "Single",
+   "date": "2016-07-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5bcAK6kK3WpB65AVmb5heN"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1147947127"
+    }
+   ]
+  },
+  {
+   "title": "元服",
+   "kind": "Album",
+   "date": "2015-11-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5kpq86ynIu7CQfG3FkzMMv"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1053744308"
+    }
+   ]
+  },
+  {
+   "title": "BLACK BEAUTY",
+   "kind": "Single",
+   "date": "2015-11-18",
+   "links": []
+  },
+  {
+   "title": "帰省ラッシュ",
+   "kind": "Album",
+   "date": "2015-06-10",
+   "links": []
+  },
+  {
+   "title": "柚子の木",
+   "kind": "Single",
+   "date": "2015-05-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id994473556"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000193857/"
+    }
+   ]
+  },
+  {
+   "title": "サカナ",
+   "kind": "Single",
+   "date": "2015-01-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id955069151"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000166286/"
+    }
+   ]
+  },
+  {
+   "title": "凛々と",
+   "kind": "Single",
+   "date": "2014-12-24",
+   "links": []
+  },
+  {
+   "title": "ごもくならべ",
+   "kind": "Album",
+   "date": "2014-10-01",
+   "links": []
+  },
+  {
+   "title": "鳥籠",
+   "kind": "Single",
+   "date": "2014-09-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/917998894"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000049/2635-AAA/"
+    }
+   ]
+  },
+  {
+   "title": "CATALOG Z",
+   "kind": "Album",
+   "date": "2014-06-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/02NbTJldSONLR5BDJDUNMU"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1150304954"
+    }
+   ]
+  },
+  {
+   "title": "無限",
+   "kind": "Single",
+   "date": "2014-02-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id947326454"
+    }
+   ]
+  },
+  {
+   "title": "Daisy",
+   "kind": "Album",
+   "date": "2013-09-25",
+   "links": []
+  },
+  {
+   "title": "静かの海",
+   "kind": "Album",
+   "date": "2012-11-07",
+   "links": []
+  },
+  {
+   "title": "天の樹",
+   "kind": "Album",
+   "date": "2012-07-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id545608216"
+    }
+   ]
+  },
+  {
+   "title": "薔薇と真珠",
+   "kind": "Album",
+   "date": "2011-11-09",
+   "links": []
+  },
+  {
+   "title": "林檎の木",
+   "kind": "Single",
+   "date": "2011-05-11",
+   "links": []
+  },
+  {
+   "title": "DECADE",
+   "kind": "Album",
+   "date": "2011-04-06",
+   "links": []
+  },
+  {
+   "title": "CHELSEA",
+   "kind": "Album",
+   "date": "2011-02-14",
+   "links": []
+  },
+  {
+   "title": "天晴",
+   "kind": "Album",
+   "date": "2011-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id942977336"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000163916/"
+    }
+   ]
+  },
+  {
+   "title": "CORE",
+   "kind": "Single",
+   "date": "2011-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id960190866"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000169558/"
+    }
+   ]
+  },
+  {
+   "title": "BLACK HOLE",
+   "kind": "Single",
+   "date": "2011-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/black-hole-single/1003386934"
+    }
+   ]
+  },
+  {
+   "title": "Licht",
+   "kind": "Album",
+   "date": "2010-07-07",
+   "links": []
+  },
+  {
+   "title": "PEEK A BOO",
+   "kind": "Album",
+   "date": "2010-05-05",
+   "links": []
+  },
+  {
+   "title": "NOISE",
+   "kind": "Album",
+   "date": "2008-11-24",
+   "links": []
+  },
+  {
+   "title": "ZERO",
+   "kind": "Album",
+   "date": "2008-09-03",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3quYmQ8Sfr9D89L3qRX20v"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id922378331"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/201982142"
+    }
+   ]
+  },
+  {
+   "title": "ゼロの調律",
+   "kind": "Single",
+   "date": "2008-07-30",
+   "links": []
+  },
+  {
+   "title": "アマフェスリポート2007",
+   "kind": "Album",
+   "date": "2008-04-25",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000193257/"
+    }
+   ]
+  },
+  {
+   "title": "HEAVEN’S GATE",
+   "kind": "Single",
+   "date": "2008-01-23",
+   "links": []
+  },
+  {
+   "title": "ウマサーモン",
+   "kind": "Album",
+   "date": "2007-07-23",
+   "links": []
+  },
+  {
+   "title": "Howling",
+   "kind": "Single",
+   "date": "2007-04-11",
+   "links": []
+  },
+  {
+   "title": "デラックスカタログ",
+   "kind": "Album",
+   "date": "2006-11-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6OeEI0sZ6Blcqeu4t1iCwA"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id275940777"
+    }
+   ]
+  },
+  {
+   "title": "風船",
+   "kind": "Single",
+   "date": "2006-05-31",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3Pbqqq08sUVIPM07XmnbFa"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id275822224"
+    }
+   ]
+  },
+  {
+   "title": "烏",
+   "kind": "Single",
+   "date": "2006-05-31",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2mAaDGsvn9S34fVle3CMyr"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id275821680"
+    }
+   ]
+  },
+  {
+   "title": "混沌",
+   "kind": "Single",
+   "date": "2006-05-31",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6xGqhaA5GB07goyBIykfl0"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id275822438"
+    }
+   ]
+  },
+  {
+   "title": "梟",
+   "kind": "Single",
+   "date": "2006-05-31",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/57PqZX8tucsjvXbdx4lzE1"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id275821774"
+    }
+   ]
+  },
+  {
+   "title": "ウタカタ",
+   "kind": "Single",
+   "date": "2006-05-31",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3kqMfvbiOU44BT6B2iNkTc"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id275822026"
+    }
+   ]
+  },
+  {
+   "title": "カタログ",
+   "kind": "Album",
+   "date": "2006-02-27",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCCA-02358/"
+    }
+   ]
+  },
+  {
+   "title": "A Moon Child in the Sky",
+   "kind": "Album",
+   "date": "2005-09-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3hgcxp1XxW1NXB8zKJMkGi"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1204075004"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-02194/"
+    }
+   ]
+  },
+  {
+   "title": "聲",
+   "kind": "Single",
+   "date": "2005-07-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7DYCNEaDkCxFtSjTwtwd6R"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/275821429"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/195940202"
+    }
+   ]
+  },
+  {
+   "title": "翡翠",
+   "kind": "Single",
+   "date": "2005-02-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5aj8JHFmG3HWnsIoOCDWOV"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id275939436"
+    }
+   ]
+  },
+  {
+   "title": "イデア",
+   "kind": "Single",
+   "date": "2004-11-03",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7aKxSRoTkeshcYN1FETpZe"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id275941700"
+    }
+   ]
+  },
+  {
+   "title": "月",
+   "kind": "Single",
+   "date": "2004-07-14",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4V3B8y43IkN3tz7UIZkZGg"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id275941544"
+    }
+   ]
+  },
+  {
+   "title": "Winona Riders〜月の裏側〜",
+   "kind": "Album",
+   "date": "2004-03-03",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6pKrF9823cFqE9DgZBv90U"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id295902583"
+    }
+   ]
+  },
+  {
+   "title": "天龍",
+   "kind": "Album",
+   "date": "2004-01-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5SmT9R6DhPyAssvXuqMBIy"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1207181054"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-02193/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/195528072"
+    }
+   ]
+  },
+  {
+   "title": "蝶",
+   "kind": "Single",
+   "date": "2003-11-12",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/455igZZqUG6OP4FS7nRWZS"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id275821066"
+    }
+   ]
+  },
+  {
+   "title": "鮫",
+   "kind": "Single",
+   "date": "2003-07-30",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0VHI2KxiSYVZmPLBvRIO71"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id275820875"
+    }
+   ]
+  },
+  {
+   "title": "Meg & Lion",
+   "kind": "Album",
+   "date": "2002-12-04",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4Du0ZqXVNjGzstZM6Y5785"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id295899972"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-02192/"
+    }
+   ]
+  },
+  {
+   "title": "人形",
+   "kind": "Single",
+   "date": "2002-11-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2dSM26Hy29vGJXz8uW6czT"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id275941393"
+    }
+   ]
+  },
+  {
+   "title": "HONEY?",
+   "kind": "Single",
+   "date": "2002-06-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5qjEdIQgkIw6xAuSTiFNGy"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id275822491"
+    }
+   ]
+  },
+  {
+   "title": "Sharon Stones",
+   "kind": "Album",
+   "date": "2002-06-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0rU10kFiL4TNHlL2WEbf8G"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id295875863"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-02191/"
+    }
+   ]
+  },
+  {
+   "title": "Treasure",
+   "kind": "Single",
+   "date": "2002-04-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6fxAPDoBOzpqSl2Yzu1Rhx"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id275816842"
+    }
+   ]
+  },
+  {
+   "title": "スナイパー",
+   "kind": "Single",
+   "date": "2002-02-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2PMXGHrbOh1mtP8QJ2nWGH"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id275891838"
+    }
+   ]
+  },
+  {
+   "title": "菩提樹",
+   "kind": "Single",
+   "date": "2001-11-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0vQaENd0FRmJa8lENt9LdP"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id275813520"
+    }
+   ]
+  },
+  {
+   "title": "B.G.",
+   "kind": "Single",
+   "date": "2001-09-01",
+   "links": []
+  },
+  {
+   "title": "Love Dealer",
+   "kind": "Single",
+   "date": "2001-06-01",
+   "links": []
+  },
+  {
+   "title": "箱庭",
+   "kind": "Single",
+   "date": "2001-04-01",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02dc88b0608d927c08f816ab41",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.tsuki-amano.com/"
+  },
+  {
+   "type": "official",
+   "url": "https://amatsuki.ponycanyon.co.jp/"
+  },
+  {
+   "type": "blog",
+   "url": "http://tsuki-amano.weblogs.jp/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/Tsuki_Amano"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/tsuki_amano_official/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCdjOZ2fB1nRpXb6-eUQ44hg"
+  },
+  {
+   "type": "niconico",
+   "url": "http://com.nicovideo.jp/community/co1686670"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/0BFjmwTaZOQD7KM2STt4rq"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1005070174"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/191400/"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E9%87%8E%E6%9C%88"
+  }
+ ],
+ "updated": "2026-12-16"
+}

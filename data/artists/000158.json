@@ -1,0 +1,890 @@
+{
+ "id": 158,
+ "name": "矢井田瞳",
+ "kana": "やいだ ひとみ",
+ "roma": "Hitomi Yaida",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "大阪府",
+ "qid": "Q272316",
+ "mbid": "eee58210-1dca-4c05-8cb8-5ea51e3edc07",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "DOORS",
+   "kind": "Album",
+   "date": "2025-08-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6ycZ1ETyqO3aWdT5QZ1GKE"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/doors/1829882437"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/795787111"
+    }
+   ]
+  },
+  {
+   "title": "Lie",
+   "kind": "Single",
+   "date": "2025-07-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lie-single/1822200613"
+    }
+   ]
+  },
+  {
+   "title": "AINOROI",
+   "kind": "Single",
+   "date": "2023-10-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ainoroi-single/1709904567"
+    }
+   ]
+  },
+  {
+   "title": "オールライト",
+   "kind": "Album",
+   "date": "2022-09-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7Hirw8RFBkBw1MGwnQxNOz"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1636243931"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0B7J1FMKT"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2002991647/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000013/COCP-41813/"
+    }
+   ]
+  },
+  {
+   "title": "Alright",
+   "kind": "Album",
+   "date": "2022-09-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/alright/1636243931"
+    }
+   ]
+  },
+  {
+   "title": "Sarari-sara",
+   "kind": "Single",
+   "date": "2022-07-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sarari-sara-single/1629369518"
+    }
+   ]
+  },
+  {
+   "title": "Everybody Needs a Smile",
+   "kind": "Single",
+   "date": "2022-03-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/everybody-needs-a-smile-single/1614377581"
+    }
+   ]
+  },
+  {
+   "title": "ずっとそばで見守っているよ",
+   "kind": "Single",
+   "date": "2021-06-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%9A%E3%81%A3%E3%81%A8%E3%81%9D%E3%81%B0%E3%81%A7%E8%A6%8B%E5%AE%88%E3%81%A3%E3%81%A6%E3%81%84%E3%82%8B%E3%82%88-single/1569790797"
+    }
+   ]
+  },
+  {
+   "title": "あなたのSTORY(Yaiko Band ver.)",
+   "kind": "Single",
+   "date": "2020-10-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%81%AA%E3%81%9F%E3%81%AEstory-yaiko-band-ver-single/1543373728"
+    }
+   ]
+  },
+  {
+   "title": "Sharing",
+   "kind": "Album",
+   "date": "2020-10-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sharing/1527225494"
+    }
+   ]
+  },
+  {
+   "title": "ネオンの朝",
+   "kind": "Single",
+   "date": "2020-06-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%8D%E3%82%AA%E3%83%B3%E3%81%AE%E6%9C%9D-single/1514718475"
+    }
+   ]
+  },
+  {
+   "title": "あなたのSTORY",
+   "kind": "Single",
+   "date": "2020-05-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%81%AA%E3%81%9F%E3%81%AEstory-single/1515422692"
+    }
+   ]
+  },
+  {
+   "title": "Keep Going",
+   "kind": "Album",
+   "date": "2020-02-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/keep-going/1494428841"
+    }
+   ]
+  },
+  {
+   "title": "B’coz I Love You (yaiko x takataka ver.)",
+   "kind": "Single",
+   "date": "2019-12-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bcoz-i-love-you-yaiko-x-takataka-ver-single/1490554574"
+    }
+   ]
+  },
+  {
+   "title": "Beginning",
+   "kind": "EP",
+   "date": "2019-08-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/beginning-ep/1474206454"
+    }
+   ]
+  },
+  {
+   "title": "My Sweet Darlin’ (yaiko x takataka ver.)",
+   "kind": "Single",
+   "date": "2019-07-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/my-sweet-darlin-yaiko-x-takataka-ver-single/1473223017"
+    }
+   ]
+  },
+  {
+   "title": "涙色ランジェリー",
+   "kind": "Single",
+   "date": "2018-11-28",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2NbYnnNrI7fZ1zwFgdnh7w"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1441267628"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000015/4582114164848/"
+    }
+   ]
+  },
+  {
+   "title": "TIME CLIP",
+   "kind": "Album",
+   "date": "2016-03-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1076876267"
+    }
+   ]
+  },
+  {
+   "title": "ベストセレクション\"WHITE\"",
+   "kind": "Album",
+   "date": "2014-01-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%99%E3%82%B9%E3%83%88%E3%82%BB%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3-white/798514357"
+    }
+   ]
+  },
+  {
+   "title": "ベストセレクション\"BLACK\"",
+   "kind": "Album",
+   "date": "2014-01-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%99%E3%82%B9%E3%83%88%E3%82%BB%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3-black/797938039"
+    }
+   ]
+  },
+  {
+   "title": "123456",
+   "kind": "Album",
+   "date": "2013-09-18",
+   "links": []
+  },
+  {
+   "title": "123456 - Ep",
+   "kind": "Album",
+   "date": "2013-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/123456-ep/1443224639"
+    }
+   ]
+  },
+  {
+   "title": "パノドラマ",
+   "kind": "Album",
+   "date": "2012-09-26",
+   "links": []
+  },
+  {
+   "title": "Panodrama (Deluxe Edition)",
+   "kind": "Album",
+   "date": "2012-09-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/panodrama-deluxe-edition/1445864958"
+    }
+   ]
+  },
+  {
+   "title": "もぎたての憂鬱",
+   "kind": "Single",
+   "date": "2012-07-11",
+   "links": []
+  },
+  {
+   "title": "Panodrama",
+   "kind": "Album",
+   "date": "2012-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/panodrama/1443062294"
+    }
+   ]
+  },
+  {
+   "title": "Mogitateno Yuuutsu",
+   "kind": "EP",
+   "date": "2012-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mogitateno-yuuutsu-ep/1444611421"
+    }
+   ]
+  },
+  {
+   "title": "間違いだらけのダイアリー",
+   "kind": "Single",
+   "date": "2011-11-30",
+   "links": []
+  },
+  {
+   "title": "ゴールデン☆ベスト 矢井田瞳",
+   "kind": "Album",
+   "date": "2011-08-10",
+   "links": []
+  },
+  {
+   "title": "同情みたいなLOVE",
+   "kind": "Single",
+   "date": "2011-04-20",
+   "links": []
+  },
+  {
+   "title": "VIVID MOMENTS",
+   "kind": "Album",
+   "date": "2011-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/vivid-moments/1443321281"
+    }
+   ]
+  },
+  {
+   "title": "Simple is Best",
+   "kind": "Single",
+   "date": "2011-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/simple-is-best-ep/1445116595"
+    }
+   ]
+  },
+  {
+   "title": "Machigaidarakeno Diary",
+   "kind": "EP",
+   "date": "2011-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/machigaidarakeno-diary-ep/1445116802"
+    }
+   ]
+  },
+  {
+   "title": "Doujyou Mitaina Love",
+   "kind": "EP",
+   "date": "2011-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/doujyou-mitaina-love-ep/1445116574"
+    }
+   ]
+  },
+  {
+   "title": "THE BEST OF HITOMI YAIDA",
+   "kind": "Album",
+   "date": "2009-02-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-best-of-hitomi-yaida/797945706"
+    }
+   ]
+  },
+  {
+   "title": "キャンプファイヤ",
+   "kind": "Single",
+   "date": "2009-01-28",
+   "links": []
+  },
+  {
+   "title": "Hitomi Yaida COLOROCK LIVE 2008",
+   "kind": "Album",
+   "date": "2008-12-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hitomi-yaida-colorock-live-2008/304522992"
+    }
+   ]
+  },
+  {
+   "title": "恋バス",
+   "kind": "Album",
+   "date": "2008-12-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%81%8B%E3%83%90%E3%82%B9-ep-with-kazumasa-oda/296378599"
+    }
+   ]
+  },
+  {
+   "title": "恋バス ~矢井田瞳 album ver.~",
+   "kind": "Single",
+   "date": "2008-03-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%81%8B%E3%83%90%E3%82%B9-%E7%9F%A2%E4%BA%95%E7%94%B0%E7%9E%B3-album-ver-single/273372835"
+    }
+   ]
+  },
+  {
+   "title": "colorhythm",
+   "kind": "Album",
+   "date": "2008-03-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/colorhythm/274839512"
+    }
+   ]
+  },
+  {
+   "title": "I Love Youの形",
+   "kind": "Single",
+   "date": "2007-10-10",
+   "links": []
+  },
+  {
+   "title": "I Love You の 形/ハネユメ",
+   "kind": "EP",
+   "date": "2007-10-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-love-you-%E3%81%AE-%E5%BD%A2-%E3%83%8F%E3%83%8D%E3%83%A6%E3%83%A1-ep/265076707"
+    }
+   ]
+  },
+  {
+   "title": "初恋 ~Exclusive~",
+   "kind": "Single",
+   "date": "2006-12-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%88%9D%E6%81%8B-exclusive-single/205850905"
+    }
+   ]
+  },
+  {
+   "title": "御堂筋PLANET",
+   "kind": "Single",
+   "date": "2006-11-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%BE%A1%E5%A0%82%E7%AD%8Bplanet-single/203453703"
+    }
+   ]
+  },
+  {
+   "title": "IT’S A NEW DAY",
+   "kind": "Album",
+   "date": "2006-11-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/its-a-new-day/203654746"
+    }
+   ]
+  },
+  {
+   "title": "初恋",
+   "kind": "Single",
+   "date": "2006-11-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%88%9D%E6%81%8B-single/202966769"
+    }
+   ]
+  },
+  {
+   "title": "STARTLiNE",
+   "kind": "Single",
+   "date": "2006-06-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/startline-single/159879713"
+    }
+   ]
+  },
+  {
+   "title": "Go my way",
+   "kind": "Single",
+   "date": "2006-03-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/go-my-way-single/138045214"
+    }
+   ]
+  },
+  {
+   "title": "Sound drop 〜MTV Unplugged＋Acoustic live 2005〜",
+   "kind": "Album",
+   "date": "2005-12-07",
+   "links": []
+  },
+  {
+   "title": "Here today−gone tomorrow",
+   "kind": "Album",
+   "date": "2005-08-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/here-today-gone-tomorrow/138042346"
+    }
+   ]
+  },
+  {
+   "title": "マワルソラ",
+   "kind": "Single",
+   "date": "2005-07-06",
+   "links": []
+  },
+  {
+   "title": "Mawaru Sora",
+   "kind": "Single",
+   "date": "2005-07-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mawaru-sora-single/1683065397"
+    }
+   ]
+  },
+  {
+   "title": "Yaiko's selection",
+   "kind": "Album",
+   "date": "2004-12-01",
+   "links": []
+  },
+  {
+   "title": "Yaiko's Selection (Remastered 2004)",
+   "kind": "Album",
+   "date": "2004-12-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yaikos-selection-remastered-2004/1697255621"
+    }
+   ]
+  },
+  {
+   "title": "モノクロレター",
+   "kind": "Single",
+   "date": "2004-10-27",
+   "links": []
+  },
+  {
+   "title": "Monochro Letter",
+   "kind": "Single",
+   "date": "2004-10-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/monochro-letter-single/1683065601"
+    }
+   ]
+  },
+  {
+   "title": "Single collection / Yaiko's selection",
+   "kind": "Album",
+   "date": "2004-07-28",
+   "links": []
+  },
+  {
+   "title": "Single Collection (Remastered 2004)",
+   "kind": "Album",
+   "date": "2004-07-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/single-collection-remastered-2004/1697254921"
+    }
+   ]
+  },
+  {
+   "title": "Single Collection",
+   "kind": "Album",
+   "date": "2004-07-28",
+   "links": []
+  },
+  {
+   "title": "Chapter01 / マーブル色の日",
+   "kind": "Single",
+   "date": "2004-03-17",
+   "links": []
+  },
+  {
+   "title": "Chapter01 / Marble Iro No Hi",
+   "kind": "EP",
+   "date": "2004-03-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/chapter01-marble-iro-no-hi-ep/1683065053"
+    }
+   ]
+  },
+  {
+   "title": "Air/Cook/Sky",
+   "kind": "Album",
+   "date": "2003-10-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/air-cook-sky/140791399"
+    }
+   ]
+  },
+  {
+   "title": "一人ジェンガ",
+   "kind": "Single",
+   "date": "2003-09-10",
+   "links": []
+  },
+  {
+   "title": "孤独なカウボーイ",
+   "kind": "Single",
+   "date": "2003-04-23",
+   "links": []
+  },
+  {
+   "title": "Kodoku Na Cowboy",
+   "kind": "Single",
+   "date": "2003-04-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kodoku-na-cowboy-single/1683267437"
+    }
+   ]
+  },
+  {
+   "title": "Music Pool 2002",
+   "kind": "Album",
+   "date": "2003-02-19",
+   "links": []
+  },
+  {
+   "title": "未完成のメロディ",
+   "kind": "Single",
+   "date": "2002-12-04",
+   "links": []
+  },
+  {
+   "title": "i/flancy",
+   "kind": "Album",
+   "date": "2002-10-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-flancy/720302817"
+    }
+   ]
+  },
+  {
+   "title": "アンダンテ",
+   "kind": "Single",
+   "date": "2002-07-10",
+   "links": []
+  },
+  {
+   "title": "Ring my bell",
+   "kind": "Single",
+   "date": "2002-03-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ring-my-bell-single/1682433103"
+    }
+   ]
+  },
+  {
+   "title": "U.K. Completion",
+   "kind": "Album",
+   "date": "2002-01-23",
+   "links": []
+  },
+  {
+   "title": "Golden Best Hitomi Yaida",
+   "kind": "Album",
+   "date": "2002-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/golden-best-hitomi-yaida/731590237"
+    }
+   ]
+  },
+  {
+   "title": "Candlize",
+   "kind": "Album",
+   "date": "2001-10-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/candlize/715974115"
+    }
+   ]
+  },
+  {
+   "title": "Buzzstyle",
+   "kind": "Single",
+   "date": "2001-09-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/buzzstyle-single/1682432966"
+    }
+   ]
+  },
+  {
+   "title": "Look Back Again / Over The Distance",
+   "kind": "Single",
+   "date": "2001-06-27",
+   "links": []
+  },
+  {
+   "title": "Look Back Again",
+   "kind": "Single",
+   "date": "2001-03-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/look-back-again-single/1682430202"
+    }
+   ]
+  },
+  {
+   "title": "I’m here saying nothing",
+   "kind": "Single",
+   "date": "2001-01-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/im-here-saying-nothing-single/1683269014"
+    }
+   ]
+  },
+  {
+   "title": "The world of Yaiko's UK",
+   "kind": "Album",
+   "date": "2001-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-world-of-yaikos-uk/261708338"
+    }
+   ]
+  },
+  {
+   "title": "Darling Darling",
+   "kind": "Single",
+   "date": "2001-01-01",
+   "links": []
+  },
+  {
+   "title": "daiya-monde",
+   "kind": "Album",
+   "date": "2000-10-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/daiya-monde/720286590"
+    }
+   ]
+  },
+  {
+   "title": "My Sweet Darlin'",
+   "kind": "Single",
+   "date": "2000-10-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/my-sweet-darlin-single/1681937458"
+    }
+   ]
+  },
+  {
+   "title": "I Like 2",
+   "kind": "Single",
+   "date": "2000-09-15",
+   "links": []
+  },
+  {
+   "title": "B’coz I Love You",
+   "kind": "Single",
+   "date": "2000-07-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bcoz-i-love-you-single/1683065072"
+    }
+   ]
+  },
+  {
+   "title": "Howling",
+   "kind": "Single",
+   "date": "2000-05-03",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051741f47653e4fa2f1c2658cde98",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.aozorarecords.com/yaiko/"
+  },
+  {
+   "type": "official",
+   "url": "https://yaiko.jp/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/yaiko_official"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/yaiko.official"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/4Xho9HlopbIH2VpxfDkVXn"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/74562267"
+  },
+  {
+   "type": "amazon",
+   "url": "https://music.amazon.co.jp/artists/B004BKNZRA"
+  },
+  {
+   "type": "recochoku",
+   "url": "https://recochoku.jp/artist/2000000621/"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/1555773/all"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E7%9F%A2%E4%BA%95%E7%94%B0%E7%9E%B3"
+  }
+ ],
+ "updated": "2026-12-16"
+}

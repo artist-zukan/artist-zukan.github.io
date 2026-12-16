@@ -1,0 +1,105 @@
+{
+ "id": 148,
+ "name": "菅井えり",
+ "kana": "すがいえり",
+ "roma": "Sugai Eri",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q5385912",
+ "mbid": "50724fa4-d8cb-4992-b98b-0e018399baf0",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "Erital Pops",
+   "kind": "Album",
+   "date": "2016-08-05",
+   "links": []
+  },
+  {
+   "title": "Stẽlla Mirus II",
+   "kind": "Album",
+   "date": "2006-09-20",
+   "links": []
+  },
+  {
+   "title": "Kaori",
+   "kind": "Album",
+   "date": "2005-04-12",
+   "links": []
+  },
+  {
+   "title": "Mai",
+   "kind": "Album",
+   "date": "2001-01-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/us/album/id98309976"
+    }
+   ]
+  },
+  {
+   "title": "Silent Wind",
+   "kind": "Single",
+   "date": "2000-11-22",
+   "links": []
+  },
+  {
+   "title": "Lady Stalker ～過去からの挑戦～",
+   "kind": "Album",
+   "date": "1995-04-26",
+   "links": []
+  },
+  {
+   "title": "晴れわたる町で",
+   "kind": "Single",
+   "date": "1995-02-01",
+   "links": []
+  },
+  {
+   "title": "結婚するなら!",
+   "kind": "Single",
+   "date": "1994-11-02",
+   "links": []
+  },
+  {
+   "title": "もっと恋したい",
+   "kind": "Single",
+   "date": "1994-06-01",
+   "links": []
+  },
+  {
+   "title": "Ring My Bell",
+   "kind": "Album",
+   "date": "1987",
+   "links": []
+  },
+  {
+   "title": "Skip!",
+   "kind": "Album",
+   "date": "1986-05-25",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://home.m07.itscom.net/erital/"
+  },
+  {
+   "type": "official",
+   "url": "http://home.m07.itscom.net/erital/index.html"
+  },
+  {
+   "type": "blog",
+   "url": "http://blog.livedoor.jp/eri_sugai/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/eri.sugai"
+  }
+ ],
+ "updated": "2026-12-16"
+}

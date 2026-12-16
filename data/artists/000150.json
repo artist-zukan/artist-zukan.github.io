@@ -1,0 +1,795 @@
+{
+ "id": 150,
+ "name": "氷室京介",
+ "kana": "ひむろ きょうすけ",
+ "roma": "Kyōsuke Himuro",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "群馬県",
+ "qid": "Q932240",
+ "mbid": "0ef1081f-2d91-463e-b717-d4f23ebf70bf",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "L'ÉPILOGUE",
+   "kind": "Album",
+   "date": "2016-04-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/l%C3%A9pilogue/1097124380"
+    }
+   ]
+  },
+  {
+   "title": "L'EPILOGUE",
+   "kind": "Album",
+   "date": "2016-04-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lepilogue/6836279466"
+    }
+   ]
+  },
+  {
+   "title": "ONE LIFE",
+   "kind": "Single",
+   "date": "2014-07-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/one-life-single/895148695"
+    }
+   ]
+  },
+  {
+   "title": "KYOSUKE HIMURO 25th Anniversary BEST ALBUM: GREATEST ANTHOLOGY",
+   "kind": "Album",
+   "date": "2013-08-21",
+   "links": []
+  },
+  {
+   "title": "25th Anniversary Best Album \"Greatest Anthology\"",
+   "kind": "Album",
+   "date": "2013-08-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/25th-anniversary-best-album-greatest-anthology/6836297427"
+    }
+   ]
+  },
+  {
+   "title": "NORTH OF EDEN",
+   "kind": "Single",
+   "date": "2013-04-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/north-of-eden-single/629954550"
+    }
+   ]
+  },
+  {
+   "title": "WARRIORS",
+   "kind": "Single",
+   "date": "2012-09-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/warriors-single/937199360"
+    }
+   ]
+  },
+  {
+   "title": "IF YOU WANT",
+   "kind": "Single",
+   "date": "2012-03-14",
+   "links": []
+  },
+  {
+   "title": "IF YOU WANT",
+   "kind": "Single",
+   "date": "2011-12-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id484625215"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/825646621767/"
+    }
+   ]
+  },
+  {
+   "title": "\"B\"ORDERLESS",
+   "kind": "Album",
+   "date": "2010-09-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/b-orderless/6839583159"
+    }
+   ]
+  },
+  {
+   "title": "Bang the Beat",
+   "kind": "Single",
+   "date": "2010-07-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bang-the-beat-single/6836304226"
+    }
+   ]
+  },
+  {
+   "title": "BANG THE BEAT / Safe And Sound",
+   "kind": "Single",
+   "date": "2010-07-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/381045217"
+    }
+   ]
+  },
+  {
+   "title": "Safe Safe and Sound (feat. GERARD WAY)",
+   "kind": "Single",
+   "date": "2009-04-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/safe-safe-and-sound-feat-gerard-way-single/6839872177"
+    }
+   ]
+  },
+  {
+   "title": "Just Movin' On: All the -S-Hit",
+   "kind": "Album",
+   "date": "2008-06-11",
+   "links": []
+  },
+  {
+   "title": "20th Anniversary All Singles Complete Best Just Movin' On All the -S-Hit",
+   "kind": "Album",
+   "date": "2008-06-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/20th-anniversary-all-singles-complete-best-just-movin/6836292818"
+    }
+   ]
+  },
+  {
+   "title": "IN THE MOOD",
+   "kind": "Album",
+   "date": "2006-12-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/in-the-mood/6836756707"
+    }
+   ]
+  },
+  {
+   "title": "Sweet Revolution",
+   "kind": "Single",
+   "date": "2006-10-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sweet-revolution-single/6836304863"
+    }
+   ]
+  },
+  {
+   "title": "SWEET REVOLUTION / IN THE NUDE ~Even not in the mood~",
+   "kind": "Single",
+   "date": "2006-10-04",
+   "links": []
+  },
+  {
+   "title": "Answer",
+   "kind": "Single",
+   "date": "2006-08-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/answer-single/6836301153"
+    }
+   ]
+  },
+  {
+   "title": "Easy Love",
+   "kind": "Single",
+   "date": "2006-02-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/easy-love-single/6836300144"
+    }
+   ]
+  },
+  {
+   "title": "EASY LOVE / BITCH AS WITCH",
+   "kind": "Single",
+   "date": "2006-02-08",
+   "links": []
+  },
+  {
+   "title": "21st Century Boøwys vs Himuro ~An Attempt to Discover New Truths~",
+   "kind": "Album",
+   "date": "2004-12-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/21st-century-bo%C3%B8wys-vs-himuro-an-attempt-to-discover/6839518226"
+    }
+   ]
+  },
+  {
+   "title": "WILD ROMANCE",
+   "kind": "Single",
+   "date": "2004-09-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/wild-romance-single/6836304360"
+    }
+   ]
+  },
+  {
+   "title": "FOLLOW THE WIND",
+   "kind": "Album",
+   "date": "2003-08-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/follow-the-wind/6836758542"
+    }
+   ]
+  },
+  {
+   "title": "クラウディア",
+   "kind": "Single",
+   "date": "2003-07-21",
+   "links": []
+  },
+  {
+   "title": "Claudia",
+   "kind": "Single",
+   "date": "2003-07-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/claudia-single/6836301747"
+    }
+   ]
+  },
+  {
+   "title": "Case of HIMURO",
+   "kind": "Album",
+   "date": "2003-03-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/case-of-himuro/6836309068"
+    }
+   ]
+  },
+  {
+   "title": "Ballad ～ La Pluie",
+   "kind": "Album",
+   "date": "2001-09-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id681826143"
+    }
+   ]
+  },
+  {
+   "title": "Girls Be Glamorous",
+   "kind": "Single",
+   "date": "2001-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/girls-be-glamorous-single/6836304928"
+    }
+   ]
+  },
+  {
+   "title": "beat haze odyssey",
+   "kind": "Album",
+   "date": "2000-10-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/beat-haze-odyssey/6836760485"
+    }
+   ]
+  },
+  {
+   "title": "炎の化石/永遠〜Eternity〜",
+   "kind": "Single",
+   "date": "2000-06-28",
+   "links": []
+  },
+  {
+   "title": "Honoo No Kaseki",
+   "kind": "Single",
+   "date": "2000-06-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/honoo-no-kaseki-single/6836303890"
+    }
+   ]
+  },
+  {
+   "title": "MELLOW",
+   "kind": "Album",
+   "date": "2000-02-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id409097085"
+    }
+   ]
+  },
+  {
+   "title": "永遠 ～Eternity～",
+   "kind": "Single",
+   "date": "2000-01-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id409098368"
+    }
+   ]
+  },
+  {
+   "title": "Eternity",
+   "kind": "Single",
+   "date": "2000-01-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/eternity-single/6836300077"
+    }
+   ]
+  },
+  {
+   "title": "ダイヤモンド・ダスト",
+   "kind": "Single",
+   "date": "1999-10-27",
+   "links": []
+  },
+  {
+   "title": "Diamond Dust",
+   "kind": "Single",
+   "date": "1999-10-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/diamond-dust-single/6836300503"
+    }
+   ]
+  },
+  {
+   "title": "Sleepless Night",
+   "kind": "Single",
+   "date": "1999-08-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sleepless-night-single/6836305783"
+    }
+   ]
+  },
+  {
+   "title": "SLEEPLESS NIGHT 〜眠れない夜のために〜",
+   "kind": "Single",
+   "date": "1999-08-18",
+   "links": []
+  },
+  {
+   "title": "LOVER’S DAY II",
+   "kind": "Album",
+   "date": "1999-01-27",
+   "links": []
+  },
+  {
+   "title": "The One Night Stands 〜TOUR \"COLLECTIVE SOULS\" 1998〜",
+   "kind": "Album",
+   "date": "1998-12-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-one-night-stands-tour-collective-souls-1998/6836296052"
+    }
+   ]
+  },
+  {
+   "title": "Collective SOULS ～THE BEST OF BEST～",
+   "kind": "Album",
+   "date": "1998-06-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/us/album/id681796858"
+    }
+   ]
+  },
+  {
+   "title": "I・DÉ・A",
+   "kind": "Album",
+   "date": "1997-12-10",
+   "links": []
+  },
+  {
+   "title": "I.De.A",
+   "kind": "Album",
+   "date": "1997-12-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-de-a/6836758679"
+    }
+   ]
+  },
+  {
+   "title": "ヒート",
+   "kind": "Single",
+   "date": "1997-10-29",
+   "links": []
+  },
+  {
+   "title": "Heat",
+   "kind": "Single",
+   "date": "1997-10-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/heat-single/6836324698"
+    }
+   ]
+  },
+  {
+   "title": "ネイティヴ・ストレンジャー",
+   "kind": "Single",
+   "date": "1997-06-04",
+   "links": []
+  },
+  {
+   "title": "Native Stranger",
+   "kind": "Single",
+   "date": "1997-06-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/native-stranger-single/6836740810"
+    }
+   ]
+  },
+  {
+   "title": "WALTZ",
+   "kind": "Single",
+   "date": "1997-01-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/waltz-single/6836737746"
+    }
+   ]
+  },
+  {
+   "title": "MISSING PIECE",
+   "kind": "Album",
+   "date": "1996-09-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/missing-piece/6836756546"
+    }
+   ]
+  },
+  {
+   "title": "Squall",
+   "kind": "Single",
+   "date": "1996-08-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/squall-single/6836747156"
+    }
+   ]
+  },
+  {
+   "title": "ステイ",
+   "kind": "Single",
+   "date": "1996-06-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id681156537"
+    }
+   ]
+  },
+  {
+   "title": "Stay",
+   "kind": "Single",
+   "date": "1996-06-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/stay-single/6836749197"
+    }
+   ]
+  },
+  {
+   "title": "魂を抱いてくれ",
+   "kind": "Single",
+   "date": "1995-10-25",
+   "links": []
+  },
+  {
+   "title": "Tamashii Wo Daitekure",
+   "kind": "Single",
+   "date": "1995-10-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tamashii-wo-daitekure-single/6836746505"
+    }
+   ]
+  },
+  {
+   "title": "SINGLES",
+   "kind": "Album",
+   "date": "1995-07-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/singles/6836307763"
+    }
+   ]
+  },
+  {
+   "title": "SHAKE THE FAKE",
+   "kind": "Album",
+   "date": "1994-09-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/us/album/id681659940"
+    }
+   ]
+  },
+  {
+   "title": "Virgin Beat",
+   "kind": "Single",
+   "date": "1994-08-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/virgin-beat-single/6836745355"
+    }
+   ]
+  },
+  {
+   "title": "Memories Of Blue",
+   "kind": "Album",
+   "date": "1993-01-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/memories-of-blue/6836756419"
+    }
+   ]
+  },
+  {
+   "title": "Kiss Me",
+   "kind": "Single",
+   "date": "1992-12-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kiss-me-single/6836745323"
+    }
+   ]
+  },
+  {
+   "title": "Good Luck My Love",
+   "kind": "Single",
+   "date": "1992-11-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/good-luck-my-love-single/6836751448"
+    }
+   ]
+  },
+  {
+   "title": "masterpiece #12",
+   "kind": "Album",
+   "date": "1992-04-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/masterpiece-12/6836305357"
+    }
+   ]
+  },
+  {
+   "title": "Urban Dance",
+   "kind": "Single",
+   "date": "1992-02-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/urban-dance-single/6836746561"
+    }
+   ]
+  },
+  {
+   "title": "LOVER’S DAY 〜double happiness〜",
+   "kind": "Album",
+   "date": "1991-08-21",
+   "links": []
+  },
+  {
+   "title": "Higher Self",
+   "kind": "Album",
+   "date": "1991-04-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/higher-self/6836759548"
+    }
+   ]
+  },
+  {
+   "title": "Crime of Love",
+   "kind": "Single",
+   "date": "1991-02-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/crime-of-love-single/6836751808"
+    }
+   ]
+  },
+  {
+   "title": "Jealousy",
+   "kind": "Single",
+   "date": "1990-05-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/jealousy-single/6836746475"
+    }
+   ]
+  },
+  {
+   "title": "NEO FASCIO",
+   "kind": "Album",
+   "date": "1989-09-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/neo-fascio/6836760821"
+    }
+   ]
+  },
+  {
+   "title": "Misty",
+   "kind": "Single",
+   "date": "1989-09-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/misty-single/6836746472"
+    }
+   ]
+  },
+  {
+   "title": "Summer Game",
+   "kind": "Single",
+   "date": "1989-07-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/summer-game-single/6836749120"
+    }
+   ]
+  },
+  {
+   "title": "Dear Algernon",
+   "kind": "Single",
+   "date": "1988-10-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dear-algernon-single/6836749429"
+    }
+   ]
+  },
+  {
+   "title": "FLOWERS for ALGERNON",
+   "kind": "Album",
+   "date": "1988-09-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/flowers-for-algernon/6836758673"
+    }
+   ]
+  },
+  {
+   "title": "Angel",
+   "kind": "Single",
+   "date": "1988-07-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/angel-single/6836746512"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab6761610000517432fc1716dbc361363751ee2b",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://himuro.com/"
+  },
+  {
+   "type": "official",
+   "url": "https://kingswing.jp/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/HIMURO_COM"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/HimuroShop"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/himuro_com/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/himurocom"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCxhEMv7GDpJqeSW1VbOEqDQ"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/0ZSqL5iXTuBWy7ur7vT2lP"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/74366433"
+  },
+  {
+   "type": "soundcloud",
+   "url": "https://soundcloud.com/himurocom"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E6%B0%B7%E5%AE%A4%E4%BA%AC%E4%BB%8B"
+  }
+ ],
+ "updated": "2026-12-16"
+}

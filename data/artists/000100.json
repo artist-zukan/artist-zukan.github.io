@@ -26,7 +26,129 @@
  "name": "栞寧",
  "kana": "しおね",
  "pref": "北海道",
- "releases": [],
+ "releases": [
+  {
+   "title": "Namida No Hako",
+   "kind": "Single",
+   "date": "2026-04-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/namida-no-hako-single/1891690365"
+    }
+   ]
+  },
+  {
+   "title": "Shiawase no kuki",
+   "kind": "Single",
+   "date": "2025-01-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shiawase-no-kuki-single/1786519278"
+    }
+   ]
+  },
+  {
+   "title": "Kyo mo",
+   "kind": "Single",
+   "date": "2024-11-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kyo-mo-single/1775107267"
+    }
+   ]
+  },
+  {
+   "title": "光",
+   "kind": "Single",
+   "date": "2023-09-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%85%89-single/1705831338"
+    }
+   ]
+  },
+  {
+   "title": "絵本",
+   "kind": "Single",
+   "date": "2023-02-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%B5%B5%E6%9C%AC-single/1667216597"
+    }
+   ]
+  },
+  {
+   "title": "白昼夢",
+   "kind": "Single",
+   "date": "2022-09-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%99%BD%E6%98%BC%E5%A4%A2-single/1643491430"
+    }
+   ]
+  },
+  {
+   "title": "yadokari",
+   "kind": "EP",
+   "date": "2022-02-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yadokari-ep/1608320618"
+    }
+   ]
+  },
+  {
+   "title": "桜風",
+   "kind": "Single",
+   "date": "2021-04-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%A1%9C%E9%A2%A8-single/1561707562"
+    }
+   ]
+  },
+  {
+   "title": "大人になると",
+   "kind": "Single",
+   "date": "2021-03-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%A7%E4%BA%BA%E3%81%AB%E3%81%AA%E3%82%8B%E3%81%A8-single/1558999535"
+    }
+   ]
+  },
+  {
+   "title": "maru。",
+   "kind": "Single",
+   "date": "2020-12-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/maru-single/1544923806"
+    }
+   ]
+  },
+  {
+   "title": "Honest",
+   "kind": "EP",
+   "date": "2017-10-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/honest-ep/1299508439"
+    }
+   ]
+  }
+ ],
  "links": [
   {
    "type": "x",
@@ -37,9 +159,20 @@
    "url": "https://www.instagram.com/1019shione/"
   },
   {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1546205506"
+  },
+  {
    "type": "awa",
    "url": "https://s.awa.fm/artist/b10dec9499ba04335652"
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-16",
+ "works": [
+  "maru。",
+  "涙の箱"
+ ],
+ "apple_ids": [
+  1546205506
+ ]
 }

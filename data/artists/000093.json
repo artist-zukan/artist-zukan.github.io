@@ -32,7 +32,41 @@
  },
  "name": "斉藤麻里",
  "kana": "さいとう まり",
- "releases": [],
+ "releases": [
+  {
+   "title": "Colorful",
+   "kind": "EP",
+   "date": "2023-06-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/colorful-ep/1693756180"
+    }
+   ]
+  },
+  {
+   "title": "あなたをありのまま愛して",
+   "kind": "EP",
+   "date": "2020-04-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%81%AA%E3%81%9F%E3%82%92%E3%81%82%E3%82%8A%E3%81%AE%E3%81%BE%E3%81%BE%E6%84%9B%E3%81%97%E3%81%A6-ep/1503726066"
+    }
+   ]
+  },
+  {
+   "title": "KIBOU",
+   "kind": "EP",
+   "date": "2019-04-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kibou-ep/1459839342"
+    }
+   ]
+  }
+ ],
  "links": [
   {
    "type": "official",
@@ -53,7 +87,18 @@
   {
    "type": "youtube",
    "url": "https://www.youtube.com/channel/UCF4TDKYVuawQABHVsF1DdCA"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/303634560"
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-16",
+ "works": [
+  "Colorful",
+  "あなたをありのまま愛して"
+ ],
+ "apple_ids": [
+  303634560
+ ]
 }

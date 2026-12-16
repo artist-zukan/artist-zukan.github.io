@@ -1,0 +1,298 @@
+{
+ "id": 135,
+ "name": "五輪真弓",
+ "kana": "いつわ まゆみ",
+ "roma": "Mayumi Itsuwa",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "東京都",
+ "qid": "Q3084936",
+ "mbid": "6da364fa-08c2-4755-a68a-ee519acd1664",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "Premium Best -HISTORY-",
+   "kind": "Album",
+   "date": "2022-10-21",
+   "links": []
+  },
+  {
+   "title": "GOLDEN☆BEST五輪真弓-スペシャルセレクション-",
+   "kind": "Album",
+   "date": "2017-08-30",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4560427439099/"
+    }
+   ]
+  },
+  {
+   "title": "五輪真弓ライブ ～心の友～ AFTER DECADES",
+   "kind": "Album",
+   "date": "2016-10-19",
+   "links": []
+  },
+  {
+   "title": "THE BEST ENCORE",
+   "kind": "Album",
+   "date": "2015-09-30",
+   "links": []
+  },
+  {
+   "title": "好時代珍藏系列 回憶錄… 五輪真弓",
+   "kind": "Album",
+   "date": "2014-06-23",
+   "links": []
+  },
+  {
+   "title": "マリオネット",
+   "kind": "Album",
+   "date": "2014",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4chSiErxcVyzuNyUzXXyJq"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4560427403816/"
+    }
+   ]
+  },
+  {
+   "title": "Lovers & Friends",
+   "kind": "Album",
+   "date": "2013-10-23",
+   "links": []
+  },
+  {
+   "title": "時の流れに",
+   "kind": "Album",
+   "date": "2013-07-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6JrO5qafyEZLHNEDXEcFEc"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1535476208"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/151869842"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/144911183"
+    }
+   ]
+  },
+  {
+   "title": "GOLDEN☆BEST deluxe -コンプリート・シングルコレクション-",
+   "kind": "Album",
+   "date": "2009-06-10",
+   "links": []
+  },
+  {
+   "title": "MAYUMI THE BEST ～ KOKORO NO TOMO",
+   "kind": "Album",
+   "date": "2005-12-21",
+   "links": []
+  },
+  {
+   "title": "MAYUMI CLASSICS",
+   "kind": "Album",
+   "date": "2002-02-20",
+   "links": []
+  },
+  {
+   "title": "真弓傳 THE LEGENDARY COLLECTION",
+   "kind": "Album",
+   "date": "2000",
+   "links": []
+  },
+  {
+   "title": "時は過ぎて",
+   "kind": "Single",
+   "date": "1997-01-22",
+   "links": []
+  },
+  {
+   "title": "Now & Forever",
+   "kind": "Album",
+   "date": "1996-02-01",
+   "links": []
+  },
+  {
+   "title": "Anthology, Volume 2",
+   "kind": "Album",
+   "date": "1993-06-21",
+   "links": []
+  },
+  {
+   "title": "Anthology, Volume 1",
+   "kind": "Album",
+   "date": "1993-06-21",
+   "links": []
+  },
+  {
+   "title": "おまえ",
+   "kind": "Single",
+   "date": "1990-10-21",
+   "links": []
+  },
+  {
+   "title": "NEW BEST SELECTION",
+   "kind": "Album",
+   "date": "1989-11-22",
+   "links": []
+  },
+  {
+   "title": "ノスタルジー",
+   "kind": "Album",
+   "date": "1988-09-30",
+   "links": []
+  },
+  {
+   "title": "ハロー、マイ・フレンド",
+   "kind": "Single",
+   "date": "1988-09-21",
+   "links": []
+  },
+  {
+   "title": "風の詩",
+   "kind": "Album",
+   "date": "1985-12-05",
+   "links": []
+  },
+  {
+   "title": "五輪真弓全集~フェイバリット・ソングス",
+   "kind": "Album",
+   "date": "1985-11-10",
+   "links": []
+  },
+  {
+   "title": "潮騒",
+   "kind": "Album",
+   "date": "1982-10-21",
+   "links": []
+  },
+  {
+   "title": "恋人よ",
+   "kind": "Album",
+   "date": "1982-10-21",
+   "links": []
+  },
+  {
+   "title": "抱きしめて（愛は夢のように）",
+   "kind": "Single",
+   "date": "1982-09-22",
+   "links": []
+  },
+  {
+   "title": "恋人よ",
+   "kind": "Single",
+   "date": "1980-08-21",
+   "links": []
+  },
+  {
+   "title": "岐路",
+   "kind": "Album",
+   "date": "1979-11-21",
+   "links": []
+  },
+  {
+   "title": "残り火",
+   "kind": "Album",
+   "date": "1978-12-05",
+   "links": []
+  },
+  {
+   "title": "さよならだけは言わないで",
+   "kind": "Single",
+   "date": "1978-03-21",
+   "links": []
+  },
+  {
+   "title": "Mayumi",
+   "kind": "Album",
+   "date": "1977",
+   "links": []
+  },
+  {
+   "title": "L’Étranger",
+   "kind": "Album",
+   "date": "1977",
+   "links": []
+  },
+  {
+   "title": "Mayumity うつろな愛",
+   "kind": "Album",
+   "date": "1975-10-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7Lrk5lVqNFwD3Tju9o3EQ5"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1664647235"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/395741487"
+    }
+   ]
+  },
+  {
+   "title": "本当のことを言えば",
+   "kind": "Album",
+   "date": "1975-03-21",
+   "links": []
+  },
+  {
+   "title": "冬ざれた街/五輪真弓 ライブ",
+   "kind": "Album",
+   "date": "1974-03-21",
+   "links": []
+  },
+  {
+   "title": "少女",
+   "kind": "Album",
+   "date": "1972-10-21",
+   "links": []
+  },
+  {
+   "title": "時の流れに〜鳥になれ〜",
+   "kind": "Single",
+   "date": "",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.itsuwamayumi.com"
+  },
+  {
+   "type": "official",
+   "url": "http://www.sonymusic.co.jp/Music/Arch/SR/MayumiItsuwa/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/itsuwamayumi.official"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCRWwxVE0LcQ9xtFIDAqvAGw"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E4%BA%94%E8%BC%AA%E7%9C%9F%E5%BC%93"
+  }
+ ],
+ "updated": "2026-12-16"
+}

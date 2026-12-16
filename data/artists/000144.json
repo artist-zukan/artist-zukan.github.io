@@ -1,0 +1,408 @@
+{
+ "id": 144,
+ "name": "佐野元春",
+ "kana": "さの もとはる",
+ "roma": "Sano Motoharu",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q6918007",
+ "mbid": "013509c5-7444-4982-88ce-e0f60c6a3fab",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "時代遅れのRock’n’Roll Band",
+   "kind": "Single",
+   "date": "2022-05-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/34880OhTzI2pjzQW05ooka"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1624649640"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0B1JDJXNM"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1014704189/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VE3WA-19766/"
+    }
+   ]
+  },
+  {
+   "title": "ENTERTAINMENT!",
+   "kind": "Album",
+   "date": "2022-04-08",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4gSTAHiTJ88bQs08VFXBET"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1615751646"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/MYXX00034B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/305202677"
+    }
+   ]
+  },
+  {
+   "title": "MOTOHARU SANO THE COMPLETE ALBUM COLLECTION 1980-2004",
+   "kind": "Album",
+   "date": "2021-06-16",
+   "links": []
+  },
+  {
+   "title": "或る秋の日",
+   "kind": "Album",
+   "date": "2019-10-09",
+   "links": []
+  },
+  {
+   "title": "MANIJU",
+   "kind": "Album",
+   "date": "2017-07-19",
+   "links": []
+  },
+  {
+   "title": "月と専制君主",
+   "kind": "Album",
+   "date": "2011-01-26",
+   "links": []
+  },
+  {
+   "title": "The Very Best of Motoharu Sano A Message To Soul Boy",
+   "kind": "Album",
+   "date": "2010-09-29",
+   "links": []
+  },
+  {
+   "title": "Coyote",
+   "kind": "Album",
+   "date": "2007-06-13",
+   "links": []
+  },
+  {
+   "title": "THE SINGLES EPIC YEARS 1980-2004",
+   "kind": "Album",
+   "date": "2006-07-12",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4HWmardTHa76pSNDWMAS9b"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1536889711"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/151904552"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/145182177"
+    }
+   ]
+  },
+  {
+   "title": "星の下 路の上",
+   "kind": "EP",
+   "date": "2005-12-07",
+   "links": []
+  },
+  {
+   "title": "THE SUN STUDIO EDITION",
+   "kind": "Album",
+   "date": "2005-12-07",
+   "links": []
+  },
+  {
+   "title": "THE SUN LIVE AT NHK HALL",
+   "kind": "Album",
+   "date": "2005-12-07",
+   "links": []
+  },
+  {
+   "title": "THE SUN",
+   "kind": "Album",
+   "date": "2004-07-21",
+   "links": []
+  },
+  {
+   "title": "月夜を往け",
+   "kind": "Single",
+   "date": "2004-05-19",
+   "links": []
+  },
+  {
+   "title": "君の魂 大事な魂",
+   "kind": "Single",
+   "date": "2003-12-17",
+   "links": []
+  },
+  {
+   "title": "Motoharu Sano featuring Akira Inoue Foundation/In Motion 2001-植民地の夜は更けて",
+   "kind": "Album",
+   "date": "2002-01-16",
+   "links": []
+  },
+  {
+   "title": "GRASS〜The 20th Anniversary Edition's 2nd",
+   "kind": "Album",
+   "date": "2000-11-22",
+   "links": []
+  },
+  {
+   "title": "The 20th Anniversary Edition",
+   "kind": "Album",
+   "date": "2000-01-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1536307180"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/ESXX00432B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "INNOCENT",
+   "kind": "Single",
+   "date": "1999-12-20",
+   "links": []
+  },
+  {
+   "title": "Stones and Eggs",
+   "kind": "Album",
+   "date": "1999-08-25",
+   "links": []
+  },
+  {
+   "title": "だいじょうぶ,と彼女は言った",
+   "kind": "Single",
+   "date": "1999-07-23",
+   "links": []
+  },
+  {
+   "title": "僕は愚かな人類の子供だった",
+   "kind": "Single",
+   "date": "1999-03-01",
+   "links": []
+  },
+  {
+   "title": "FRUITS",
+   "kind": "Album",
+   "date": "1996-07-01",
+   "links": []
+  },
+  {
+   "title": "The Golden Ring: Live 1983-1994",
+   "kind": "Album",
+   "date": "1994-08-26",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4988010029746/"
+    }
+   ]
+  },
+  {
+   "title": "THE CIRCLE",
+   "kind": "Album",
+   "date": "1993-11-10",
+   "links": []
+  },
+  {
+   "title": "No Damage, Volume 2: Greatest Hits 84-92",
+   "kind": "Album",
+   "date": "1992-12-09",
+   "links": []
+  },
+  {
+   "title": "スウィート16",
+   "kind": "Album",
+   "date": "1992-07-22",
+   "links": []
+  },
+  {
+   "title": "誰かが君のドアを叩いている",
+   "kind": "Single",
+   "date": "1992-04-08",
+   "links": []
+  },
+  {
+   "title": "Slow Songs",
+   "kind": "Album",
+   "date": "1991-08-28",
+   "links": []
+  },
+  {
+   "title": "HEARTLAND",
+   "kind": "Album",
+   "date": "1991-07-01",
+   "links": []
+  },
+  {
+   "title": "Happy Birthday, John",
+   "kind": "EP",
+   "date": "1990-12-21",
+   "links": []
+  },
+  {
+   "title": "Time Out!",
+   "kind": "Album",
+   "date": "1990-11-09",
+   "links": []
+  },
+  {
+   "title": "Home Planet—地球こそ私の家",
+   "kind": "Single",
+   "date": "1990-08-22",
+   "links": []
+  },
+  {
+   "title": "Moto Singles 1980〜1989",
+   "kind": "Album",
+   "date": "1990-05-12",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7FcKVelLzsg0nkkSv553U0"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1536874829"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/151891132"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/145132610"
+    }
+   ]
+  },
+  {
+   "title": "ナポレオンフィッシュと泳ぐ日",
+   "kind": "Album",
+   "date": "1989-06-01",
+   "links": []
+  },
+  {
+   "title": "約束の橋",
+   "kind": "Single",
+   "date": "1989-04-21",
+   "links": []
+  },
+  {
+   "title": "Café Bohemia",
+   "kind": "Album",
+   "date": "1986-12-01",
+   "links": []
+  },
+  {
+   "title": "CHRISTMAS TIME IN BLUE -聖なる夜に口笛吹いて-",
+   "kind": "EP",
+   "date": "1985-11-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1536907207"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/MHXX00964B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "Electric Garden",
+   "kind": "Album",
+   "date": "1985-05-25",
+   "links": []
+  },
+  {
+   "title": "Young Bloods",
+   "kind": "Single",
+   "date": "1985-02-01",
+   "links": []
+  },
+  {
+   "title": "Complication Shakedown",
+   "kind": "Single",
+   "date": "1984-06-21",
+   "links": []
+  },
+  {
+   "title": "VISITORS",
+   "kind": "Album",
+   "date": "1984-05-21",
+   "links": []
+  },
+  {
+   "title": "No Damage (14のありふれたチャイム達)",
+   "kind": "Album",
+   "date": "1983-04-21",
+   "links": []
+  },
+  {
+   "title": "SOMEDAY",
+   "kind": "Album",
+   "date": "1982-05-21",
+   "links": []
+  },
+  {
+   "title": "SOMEDAY / Bye Bye Handy Love",
+   "kind": "Single",
+   "date": "1981-06-21",
+   "links": []
+  },
+  {
+   "title": "Heart Beat",
+   "kind": "Album",
+   "date": "1981-02-25",
+   "links": []
+  },
+  {
+   "title": "BACK TO THE STREET",
+   "kind": "Album",
+   "date": "1980-04-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1536973642"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000100/MHXX01170B00Z_96/"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.moto.co.jp/"
+  }
+ ],
+ "updated": "2026-12-16"
+}

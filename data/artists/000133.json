@@ -1,0 +1,751 @@
+{
+ "id": 133,
+ "name": "玉置浩二",
+ "kana": "たまき こうじ",
+ "roma": "Kōji Tamaki",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "北海道",
+ "qid": "Q1041749",
+ "mbid": "e4ef627b-42b3-4081-a7c0-bf5ed8548399",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "音銀河",
+   "kind": "Single",
+   "date": "2026-09-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%9F%B3%E9%8A%80%E6%B2%B3-single/6806149403"
+    }
+   ]
+  },
+  {
+   "title": "Denen (Suntory No Monozukuri TV CM Orchestra Version) [Live]",
+   "kind": "Single",
+   "date": "2026-07-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/denen-suntory-no-monozukuri-tv-cm-orchestra-version/6785713577"
+    }
+   ]
+  },
+  {
+   "title": "玉置浩二の音楽世界IV",
+   "kind": "Album",
+   "date": "2025-12-10",
+   "links": []
+  },
+  {
+   "title": "ファンファーレ",
+   "kind": "Single",
+   "date": "2025-10-13",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/59e5bf9rKTEJkr6wsAccQE"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1844327941"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/833135321"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/465100051"
+    }
+   ]
+  },
+  {
+   "title": "玉置浩二の音楽世界III",
+   "kind": "Album",
+   "date": "2025-08-06",
+   "links": []
+  },
+  {
+   "title": "玉置浩二の音楽世界II",
+   "kind": "Album",
+   "date": "2025-04-16",
+   "links": []
+  },
+  {
+   "title": "玉置浩二の音楽世界",
+   "kind": "Album",
+   "date": "2024-12-18",
+   "links": []
+  },
+  {
+   "title": "Koji Tamaki Concert Tour 2022 Kokyou Gakudan 35th Anniversary \"Michi\" in Sendai (Live)",
+   "kind": "Album",
+   "date": "2024-02-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/koji-tamaki-concert-tour-2022-kokyou-gakudan-35th-anniversary/1729104407"
+    }
+   ]
+  },
+  {
+   "title": "Beautiful World (feat. Ayaka)",
+   "kind": "Single",
+   "date": "2022-10-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/beautiful-world-feat-ayaka-single/1648820914"
+    }
+   ]
+  },
+  {
+   "title": "THE BEST ALBUM 35th ANNIVERSARY〜メロディー〜",
+   "kind": "Album",
+   "date": "2022-07-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-best-album-35th-anniversary-%E3%83%A1%E3%83%AD%E3%83%87%E3%82%A3%E3%83%BC/1654083974"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/MHXX04123B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "星路(みち)",
+   "kind": "Single",
+   "date": "2022-05-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1MIlkgZssg2rgkqbGUY8sx"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1620856302"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000013/COCA-17997/"
+    }
+   ]
+  },
+  {
+   "title": "Michi",
+   "kind": "Single",
+   "date": "2022-05-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/michi-single/1620856302"
+    }
+   ]
+  },
+  {
+   "title": "Chocolate cosmos 〜恋の思い出、切ない恋心",
+   "kind": "Album",
+   "date": "2021-08-18",
+   "links": []
+  },
+  {
+   "title": "Chocolate Cosmos: Koi No Omoide, Setsunai Koigokoro (Live) [Audio Version]",
+   "kind": "Album",
+   "date": "2021-08-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/chocolate-cosmos-koi-no-omoide-setsunai-koigokoro-live/1580917985"
+    }
+   ]
+  },
+  {
+   "title": "Chocolate Cosmos",
+   "kind": "Album",
+   "date": "2020-12-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/chocolate-cosmos/1545282333"
+    }
+   ]
+  },
+  {
+   "title": "ニセモノ",
+   "kind": "Album",
+   "date": "2018-08-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%8B%E3%82%BB%E3%83%A2%E3%83%8E/1576149813"
+    }
+   ]
+  },
+  {
+   "title": "ALL TIME BEST",
+   "kind": "Album",
+   "date": "2017-05-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/all-time-best/1536794049"
+    }
+   ]
+  },
+  {
+   "title": "玉置浩二 LIVE 旭川市公会堂",
+   "kind": "Album",
+   "date": "2015-12-16",
+   "links": []
+  },
+  {
+   "title": "Koji Tamaki Live in Asahisi-Koukaido",
+   "kind": "Album",
+   "date": "2015-12-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/koji-tamaki-live-in-asahisi-koukaido/1062715178"
+    }
+   ]
+  },
+  {
+   "title": "やっぱ好きやねん",
+   "kind": "Single",
+   "date": "2014-12-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%84%E3%81%A3%E3%81%B1%E5%A5%BD%E3%81%8D%E3%82%84%E3%81%AD%E3%82%93-single/907352293"
+    }
+   ]
+  },
+  {
+   "title": "群像の星(通常盤)",
+   "kind": "Album",
+   "date": "2014-11-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%BE%A4%E5%83%8F%E3%81%AE%E6%98%9F-%E9%80%9A%E5%B8%B8%E7%9B%A4/933666712"
+    }
+   ]
+  },
+  {
+   "title": "Gold",
+   "kind": "Album",
+   "date": "2014-03-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/gold/1538288332"
+    }
+   ]
+  },
+  {
+   "title": "サーチライト",
+   "kind": "Single",
+   "date": "2013-11-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B5%E3%83%BC%E3%83%81%E3%83%A9%E3%82%A4%E3%83%88-single/1537925694"
+    }
+   ]
+  },
+  {
+   "title": "純情",
+   "kind": "EP",
+   "date": "2013-04-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%B4%94%E6%83%85-ep/1537925499"
+    }
+   ]
+  },
+  {
+   "title": "OFFER MUSIC BOX",
+   "kind": "Album",
+   "date": "2012-10-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/offer-music-box/1538928153"
+    }
+   ]
+  },
+  {
+   "title": "GOLDEN☆BEST 玉置浩二 1993-2007",
+   "kind": "Album",
+   "date": "2011-12-21",
+   "links": []
+  },
+  {
+   "title": "KOJI TAMAKI '07 LIVE ☆惑星☆",
+   "kind": "Album",
+   "date": "2008-03-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/koji-tamaki-07-live-%E6%83%91%E6%98%9F/1537395150"
+    }
+   ]
+  },
+  {
+   "title": "惑星",
+   "kind": "Single",
+   "date": "2007-06-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1194331668"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4988009079103/"
+    }
+   ]
+  },
+  {
+   "title": "'06 PRESENT TOUR LIVE \"発散だー!!\"",
+   "kind": "Album",
+   "date": "2006-08-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/06-present-tour-live-%E7%99%BA%E6%95%A3%E3%81%A0%E3%83%BC/1537389685"
+    }
+   ]
+  },
+  {
+   "title": "PRESENT",
+   "kind": "Album",
+   "date": "2006-04-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/present/1537387043"
+    }
+   ]
+  },
+  {
+   "title": "Lion",
+   "kind": "Single",
+   "date": "2006-03-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lion-ep/1537518037"
+    }
+   ]
+  },
+  {
+   "title": "プレゼント",
+   "kind": "Single",
+   "date": "2005-11-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88-ep/1537517903"
+    }
+   ]
+  },
+  {
+   "title": "いつもどこかで",
+   "kind": "Single",
+   "date": "2005-10-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%84%E3%81%A4%E3%82%82%E3%81%A9%E3%81%93%E3%81%8B%E3%81%A7-ep/1537517703"
+    }
+   ]
+  },
+  {
+   "title": "LIVE!!「今日というこの日を生きていこう」",
+   "kind": "Album",
+   "date": "2005-07-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0fEMGbYL30GaUXcDhy9cRJ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1537382481"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/225957532"
+    }
+   ]
+  },
+  {
+   "title": "今日というこの日を生きていこう",
+   "kind": "Album",
+   "date": "2005-02-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%BB%8A%E6%97%A5%E3%81%A8%E3%81%84%E3%81%86%E3%81%93%E3%81%AE%E6%97%A5%E3%82%92%E7%94%9F%E3%81%8D%E3%81%A6%E3%81%84%E3%81%93%E3%81%86/1538304132"
+    }
+   ]
+  },
+  {
+   "title": "愛されたいだけさ",
+   "kind": "Single",
+   "date": "2005-01-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%84%9B%E3%81%95%E3%82%8C%E3%81%9F%E3%81%84%E3%81%A0%E3%81%91%E3%81%95-ep/1537517729"
+    }
+   ]
+  },
+  {
+   "title": "しあわせのランプ",
+   "kind": "Single",
+   "date": "2004-06-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%97%E3%81%82%E3%82%8F%E3%81%9B%E3%81%AE%E3%83%A9%E3%83%B3%E3%83%97-ep/1537385816"
+    }
+   ]
+  },
+  {
+   "title": "GOLDEN☆BEST Early Times Plus",
+   "kind": "Album",
+   "date": "2003-11-26",
+   "links": []
+  },
+  {
+   "title": "Best Harvest",
+   "kind": "Album",
+   "date": "2003-05-21",
+   "links": []
+  },
+  {
+   "title": "スペード",
+   "kind": "Album",
+   "date": "2001-03-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B9%E3%83%9A%E3%83%BC%E3%83%89/1576150091"
+    }
+   ]
+  },
+  {
+   "title": "ワインレッドの心",
+   "kind": "Album",
+   "date": "1999-02-24",
+   "links": []
+  },
+  {
+   "title": "田園 KOJI TAMAKI BEST",
+   "kind": "Album",
+   "date": "1998-12-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%94%B0%E5%9C%92-koji-tamaki-best/1537349143"
+    }
+   ]
+  },
+  {
+   "title": "ルーキー",
+   "kind": "Single",
+   "date": "1998-05-21",
+   "links": []
+  },
+  {
+   "title": "GRAND LOVE",
+   "kind": "Album",
+   "date": "1998-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/grand-love/1576150059"
+    }
+   ]
+  },
+  {
+   "title": "JUNK LAND",
+   "kind": "Album",
+   "date": "1997-09-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/junk-land/1537347925"
+    }
+   ]
+  },
+  {
+   "title": "MR.LONELY",
+   "kind": "Single",
+   "date": "1997-08-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mr-lonely-single/1537516964"
+    }
+   ]
+  },
+  {
+   "title": "CAFE JAPAN",
+   "kind": "Album",
+   "date": "1996-09-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cafe-japan/1537345040"
+    }
+   ]
+  },
+  {
+   "title": "田園",
+   "kind": "Single",
+   "date": "1996-07-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%94%B0%E5%9C%92-single/1537519036"
+    }
+   ]
+  },
+  {
+   "title": "メロディー",
+   "kind": "Single",
+   "date": "1996-05-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%A1%E3%83%AD%E3%83%87%E3%82%A3%E3%83%BC-single/1536905489"
+    }
+   ]
+  },
+  {
+   "title": "T (LIVE)",
+   "kind": "Album",
+   "date": "1995-09-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/t-live/1537345187"
+    }
+   ]
+  },
+  {
+   "title": "T",
+   "kind": "Album",
+   "date": "1995-09-21",
+   "links": []
+  },
+  {
+   "title": "STAR",
+   "kind": "Single",
+   "date": "1995-06-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/star-single/1537516656"
+    }
+   ]
+  },
+  {
+   "title": "Love Song Blue",
+   "kind": "Album",
+   "date": "1994-12-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-song-blue/1537344136"
+    }
+   ]
+  },
+  {
+   "title": "LOVE SONG",
+   "kind": "Single",
+   "date": "1994-11-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-song-single/1537516474"
+    }
+   ]
+  },
+  {
+   "title": "カリント工場の煙突の上に",
+   "kind": "Album",
+   "date": "1993-09-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AB%E3%83%AA%E3%83%B3%E3%83%88%E5%B7%A5%E5%A0%B4%E3%81%AE%E7%85%99%E7%AA%81%E3%81%AE%E4%B8%8A%E3%81%AB/1537341870"
+    }
+   ]
+  },
+  {
+   "title": "元気な町",
+   "kind": "Single",
+   "date": "1993-08-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%85%83%E6%B0%97%E3%81%AA%E7%94%BA-single/1537518045"
+    }
+   ]
+  },
+  {
+   "title": "あこがれ",
+   "kind": "Album",
+   "date": "1993-03-24",
+   "links": []
+  },
+  {
+   "title": "Akogare",
+   "kind": "Album",
+   "date": "1993-03-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/akogare/1420297292"
+    }
+   ]
+  },
+  {
+   "title": "Call",
+   "kind": "Single",
+   "date": "1993-01-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/call-single/1444330960"
+    }
+   ]
+  },
+  {
+   "title": "行かないで",
+   "kind": "Single",
+   "date": "1989-11-20",
+   "links": []
+  },
+  {
+   "title": "Ikanaide",
+   "kind": "Single",
+   "date": "1989-11-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ikanaide-single/1444611914"
+    }
+   ]
+  },
+  {
+   "title": "I'm Dandy",
+   "kind": "Single",
+   "date": "1989-07-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/im-dandy-single/1444276531"
+    }
+   ]
+  },
+  {
+   "title": "氷点",
+   "kind": "Single",
+   "date": "1989-03-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3PLdLUr7PBZba3imWYaubh"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1444586009"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602557805390/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/52342422"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/198999446"
+    }
+   ]
+  },
+  {
+   "title": "Hyoten",
+   "kind": "Single",
+   "date": "1989-03-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hyoten-single/1444586009"
+    }
+   ]
+  },
+  {
+   "title": "Kitsui",
+   "kind": "Single",
+   "date": "1989-01-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kitsui-single/1444325788"
+    }
+   ]
+  },
+  {
+   "title": "All I Do",
+   "kind": "Album",
+   "date": "1987-07-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/all-i-do/1420309851"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174551fe6fe3f6a90466a11f561",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://saltmoderate.com"
+  },
+  {
+   "type": "official",
+   "url": "http://www.tamakikoji.jp/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UC5cN28RtvGgmDQj46HcV3Tw"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/5KLvrcsAUwqMOqxErwSJmD"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/220147092"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E7%8E%89%E7%BD%AE%E6%B5%A9%E4%BA%8C"
+  }
+ ],
+ "updated": "2026-12-16"
+}

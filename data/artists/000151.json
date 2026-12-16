@@ -1,0 +1,414 @@
+{
+ "id": 151,
+ "name": "さユり",
+ "kana": "さゆり",
+ "roma": "Sayuri",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q21015390",
+ "mbid": "efc787f0-046f-4a60-beff-77b398c8cdf4",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "アクマノウタ feat. さユり",
+   "kind": "Single",
+   "date": "2023-10-31",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=mKnqqp-Ipm4"
+    },
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2QUHmrQrNZG87vMJYh92nd"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1711548170"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0CKXFMMH1"
+    }
+   ]
+  },
+  {
+   "title": "酸欠少女",
+   "kind": "Album",
+   "date": "2022-08-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7wULgwMQk3K8FdcYqCKVlO"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1637394374"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_mcw5D6s5E4kHT6RZb8brSK8GR129pIzqo"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/BVCL01190B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/341777197"
+    }
+   ]
+  },
+  {
+   "title": "花の塔",
+   "kind": "Single",
+   "date": "2022-07-03",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=Rwzy6Qt8gq8"
+    },
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5N4WUOp0F0eUngAyPXJico"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1630061089"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_lfJ5F7wfyOQtJqMMofNxxcTCg3PPbku98"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1015092080/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/BVXX01674B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/327861837"
+    }
+   ]
+  },
+  {
+   "title": "世界の秘密",
+   "kind": "Single",
+   "date": "2021-09-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%B8%96%E7%95%8C%E3%81%AE%E7%A7%98%E5%AF%86-single/1583042750"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/254501552"
+    }
+   ]
+  },
+  {
+   "title": "あたしとかみさま",
+   "kind": "Single",
+   "date": "2021-06-12",
+   "links": []
+  },
+  {
+   "title": "かみさま",
+   "kind": "Single",
+   "date": "2021-03-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%8B%E3%81%BF%E3%81%95%E3%81%BE-single/1553396288"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/BVXX01496B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "summer bug",
+   "kind": "Single",
+   "date": "2020-08-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4thSWRY2JSdxsK5pDxracm"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1538123375"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/BVXX01351B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "め",
+   "kind": "Album",
+   "date": "2020-06-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1538123969"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/216411802"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/149301921"
+    }
+   ]
+  },
+  {
+   "title": "葵橋",
+   "kind": "Single",
+   "date": "2020-05-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%91%B5%E6%A9%8B-single/1536031579"
+    }
+   ]
+  },
+  {
+   "title": "ねじこ",
+   "kind": "Single",
+   "date": "2020-04-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%AD%E3%81%98%E3%81%93-single/1503118095?uo=4"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366452600/"
+    }
+   ]
+  },
+  {
+   "title": "航海の唄",
+   "kind": "Single",
+   "date": "2019-11-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6RJpk9d7aZWVij0NnSVYbl"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1487444448"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/BVXX01274B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/118481842"
+    }
+   ]
+  },
+  {
+   "title": "レイメイ",
+   "kind": "Single",
+   "date": "2018-12-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7hdGjytOu9ziptlaNwbtwK"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1443995128"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366389432/"
+    }
+   ]
+  },
+  {
+   "title": "月と花束",
+   "kind": "Single",
+   "date": "2018-02-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%9C%88%E3%81%A8%E8%8A%B1%E6%9D%9F-single/1535979944"
+    }
+   ]
+  },
+  {
+   "title": "ミカヅキの航海",
+   "kind": "Album",
+   "date": "2017-05-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7M4iQd14mTjGn5f0CQuNLx"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1223329872"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366308051/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/151876322"
+    }
+   ]
+  },
+  {
+   "title": "平行線",
+   "kind": "Single",
+   "date": "2017-03-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1535820678"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366301533/"
+    }
+   ]
+  },
+  {
+   "title": "フラレガイガール",
+   "kind": "Single",
+   "date": "2016-12-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1168876871"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366285291/"
+    }
+   ]
+  },
+  {
+   "title": "るーららるーらーるららるーらー",
+   "kind": "Single",
+   "date": "2016-06-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1569641685"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4988017698617/"
+    }
+   ]
+  },
+  {
+   "title": "それは小さな光のような",
+   "kind": "Single",
+   "date": "2016-01-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7A9FxCZBXJNqtcv7HPHnR8"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1082928427"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4988017696934/"
+    }
+   ]
+  },
+  {
+   "title": "それは小さな光のような-「僕だけがいない街」EDver.-",
+   "kind": "Single",
+   "date": "2016-01-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%9D%E3%82%8C%E3%81%AF%E5%B0%8F%E3%81%95%E3%81%AA%E5%85%89%E3%81%AE%E3%82%88%E3%81%86%E3%81%AA-%E5%83%95%E3%81%A0%E3%81%91%E3%81%8C%E3%81%84%E3%81%AA%E3%81%84%E8%A1%97-edver-single/1536016571"
+    }
+   ]
+  },
+  {
+   "title": "ミカヅキ",
+   "kind": "Single",
+   "date": "2015-08-26",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6ylbJsno7qjlQOOmHI75aQ"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/us/album/id1090387203"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4988017694473/"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174b1f57cab1a62f826a54dc887",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://www.sayuri-official.com/"
+  },
+  {
+   "type": "official",
+   "url": "https://www.sonymusic.co.jp/artist/sayuri/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/taltalasuka"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/staff_sayuri"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/sayuri149cm/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UC1wLdD1RVGp_rLH1NRJnD0A"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/1YLxQZIGsaZq9rvFu8zeRz"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1025773252"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/518565/"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/4496484"
+  }
+ ],
+ "updated": "2026-12-16"
+}

@@ -1,0 +1,528 @@
+{
+ "id": 141,
+ "name": "福原みほ",
+ "kana": "ふくはら みほ",
+ "roma": "Miho Fukuhara",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "北海道",
+ "qid": "Q442984",
+ "mbid": "54d69c70-dc39-4efd-b303-23de50dc72e2",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "My Summer Blue",
+   "kind": "Single",
+   "date": "2026-08-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4V1nEcAWWzLwHL6Nn5NPu3"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/6791856949"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/543926336"
+    }
+   ]
+  },
+  {
+   "title": "Endless Ride",
+   "kind": "Single",
+   "date": "2026-03-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/endless-ride-single/1882277958"
+    }
+   ]
+  },
+  {
+   "title": "Rocafellas feat. K",
+   "kind": "Single",
+   "date": "2025-02-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rocafellas-feat-k-single/1793489816"
+    }
+   ]
+  },
+  {
+   "title": "15th Anniversary Soul Extreme Live",
+   "kind": "Album",
+   "date": "2024-11-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/15th-anniversary-soul-extreme-live/1783225873"
+    }
+   ]
+  },
+  {
+   "title": "Christmas Spirit &Sweet Harmony",
+   "kind": "Single",
+   "date": "2023-11-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/christmas-spirit-sweet-harmony-single/1719387305"
+    }
+   ]
+  },
+  {
+   "title": "ODORO!",
+   "kind": "Single",
+   "date": "2022-08-03",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6rZjtBvAUd2AS6Hzks3vYc"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1633058301"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/333117107"
+    }
+   ]
+  },
+  {
+   "title": "Mother",
+   "kind": "Single",
+   "date": "2021-12-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mother-single/1598835469"
+    }
+   ]
+  },
+  {
+   "title": "Sun On My Wings",
+   "kind": "Single",
+   "date": "2021-01-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sun-on-my-wings-single/1547605299"
+    }
+   ]
+  },
+  {
+   "title": "Ashes",
+   "kind": "Single",
+   "date": "2020-10-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ashes-single/1535163157"
+    }
+   ]
+  },
+  {
+   "title": "Love Don't Come Easy",
+   "kind": "EP",
+   "date": "2019-07-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-dont-come-easy-ep/1470357121"
+    }
+   ]
+  },
+  {
+   "title": "JOY",
+   "kind": "Single",
+   "date": "2018-06-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/joy-single/1390498020"
+    }
+   ]
+  },
+  {
+   "title": "GRACE",
+   "kind": "EP",
+   "date": "2017-12-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/grace-ep/1305634121"
+    }
+   ]
+  },
+  {
+   "title": "MIHO FUKUHARA Symphonic Concert 2016",
+   "kind": "Album",
+   "date": "2016-12-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/miho-fukuhara-symphonic-concert-2016/1180035036"
+    }
+   ]
+  },
+  {
+   "title": "Live in Music from Tour \"Live in Music Vol.6\"",
+   "kind": "Album",
+   "date": "2015-12-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/live-in-music-from-tour-live-in-music-vol-6/1089225169"
+    }
+   ]
+  },
+  {
+   "title": "Something New",
+   "kind": "EP",
+   "date": "2015-12-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/something-new-ep/1066151170"
+    }
+   ]
+  },
+  {
+   "title": "A Gift for You",
+   "kind": "Album",
+   "date": "2014-03-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0gxDaBNkMRvxZGP4vGg3gn"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/836551521"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRCL08495B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "ライジング・ハート / BEYOND",
+   "kind": "Single",
+   "date": "2013-06-05",
+   "links": []
+  },
+  {
+   "title": "ライジング・ハート/BEYOND Deluxe Edition",
+   "kind": "EP",
+   "date": "2013-05-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%A9%E3%82%A4%E3%82%B8%E3%83%B3%E3%82%B0-%E3%83%8F%E3%83%BC%E3%83%88-beyond-deluxe-edition-ep/1538277068"
+    }
+   ]
+  },
+  {
+   "title": "ライジング・ハート",
+   "kind": "Single",
+   "date": "2013-05-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%A9%E3%82%A4%E3%82%B8%E3%83%B3%E3%82%B0-%E3%83%8F%E3%83%BC%E3%83%88-single/1537522427"
+    }
+   ]
+  },
+  {
+   "title": "Surely Someday",
+   "kind": "Single",
+   "date": "2013-02-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3XSgMteeG3XslYlx6XvD7m"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1539174694"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_nr7ce_X__iLY56TfyUE4LGysDRWKpQSf4"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRXX01028B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/151775862"
+    }
+   ]
+  },
+  {
+   "title": "Regrets of Love",
+   "kind": "Album",
+   "date": "2012-11-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/regrets-of-love/1537427872"
+    }
+   ]
+  },
+  {
+   "title": "OH HAPPY DAY",
+   "kind": "Single",
+   "date": "2012-09-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/oh-happy-day-single/1537512681"
+    }
+   ]
+  },
+  {
+   "title": "AMAZING GRACE",
+   "kind": "Single",
+   "date": "2012-09-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/amazing-grace-single/1537512646"
+    }
+   ]
+  },
+  {
+   "title": "The Best of Soul Extreme",
+   "kind": "Album",
+   "date": "2012-06-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-best-of-soul-extreme/1537440766"
+    }
+   ]
+  },
+  {
+   "title": "Dream On (feat. Daichi Miura)",
+   "kind": "EP",
+   "date": "2012-05-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dream-on-feat-daichi-miura-ep/1537439107"
+    }
+   ]
+  },
+  {
+   "title": "Dream On",
+   "kind": "Single",
+   "date": "2012-05-16",
+   "links": []
+  },
+  {
+   "title": "The Soul Extreme EP II",
+   "kind": "EP",
+   "date": "2011-10-12",
+   "links": []
+  },
+  {
+   "title": "The Soul Extreme EP 2",
+   "kind": "Album",
+   "date": "2011-10-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-soul-extreme-ep-2/1537437005"
+    }
+   ]
+  },
+  {
+   "title": "The Soul Extreme EP",
+   "kind": "EP",
+   "date": "2011-05-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-soul-extreme-ep/1537433846"
+    }
+   ]
+  },
+  {
+   "title": "Regrets of Love",
+   "kind": "EP",
+   "date": "2010-12-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/regrets-of-love-ep/1537429987"
+    }
+   ]
+  },
+  {
+   "title": "Music is My Life",
+   "kind": "Album",
+   "date": "2010-06-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/music-is-my-life/1537417515"
+    }
+   ]
+  },
+  {
+   "title": "未来 -ミライ- / もしかして",
+   "kind": "Single",
+   "date": "2010-05-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%9C%AA%E6%9D%A5-%E3%83%9F%E3%83%A9%E3%82%A4-%E3%82%82%E3%81%97%E3%81%8B%E3%81%97%E3%81%A6-ep/1537416585"
+    }
+   ]
+  },
+  {
+   "title": "LET IT OUT",
+   "kind": "Single",
+   "date": "2009-09-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/let-it-out-ep/1537410336"
+    }
+   ]
+  },
+  {
+   "title": "HANABI SKY",
+   "kind": "Single",
+   "date": "2009-06-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hanabi-sky-ep/1537403886"
+    }
+   ]
+  },
+  {
+   "title": "RAINBOW",
+   "kind": "Album",
+   "date": "2009-01-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rainbow/1537400755"
+    }
+   ]
+  },
+  {
+   "title": "なんで泣きたくなっちゃうんだろう",
+   "kind": "Single",
+   "date": "2009-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%AA%E3%82%93%E3%81%A7%E6%B3%A3%E3%81%8D%E3%81%9F%E3%81%8F%E3%81%AA%E3%81%A3%E3%81%A1%E3%82%83%E3%81%86%E3%82%93%E3%81%A0%E3%82%8D%E3%81%86-ep/1537517393"
+    }
+   ]
+  },
+  {
+   "title": "優しい赤",
+   "kind": "Single",
+   "date": "2008-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%84%AA%E3%81%97%E3%81%84%E8%B5%A4-ep/1537398616"
+    }
+   ]
+  },
+  {
+   "title": "ひまわり",
+   "kind": "Single",
+   "date": "2008-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%B2%E3%81%BE%E3%82%8F%E3%82%8A-ep/1537517511"
+    }
+   ]
+  },
+  {
+   "title": "LOVE～winter song～",
+   "kind": "Single",
+   "date": "2008-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-winter-song-ep/1537522824"
+    }
+   ]
+  },
+  {
+   "title": "CHANGE",
+   "kind": "Single",
+   "date": "2008-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/change-single/1537396242"
+    }
+   ]
+  },
+  {
+   "title": "Step☆Out EP",
+   "kind": "EP",
+   "date": "2006-10-11",
+   "links": []
+  },
+  {
+   "title": "The Roots",
+   "kind": "Single",
+   "date": "2006-05-24",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174551ad4702be5314b41ad86b9",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.fukuharamiho.com/"
+  },
+  {
+   "type": "blog",
+   "url": "http://playlog.jp/fukuharamiho/blog/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/FukuharaMiho"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/MihoFukuharaOfficial"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/7CM9T52YxOcACiOK2sqHqe"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/436754923"
+  },
+  {
+   "type": "ytmusic",
+   "url": "https://music.youtube.com/channel/UC71ef6mxNVZNkyoLoIUu0kw"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%8E%9F%E3%81%BF%E3%81%BB"
+  }
+ ],
+ "updated": "2026-12-16"
+}
