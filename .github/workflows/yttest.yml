@@ -1,0 +1,10 @@
+name: 調べもの（一時）
+on: {push: {branches: [probe]}}
+permissions: {contents: read}
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - run: pip install -q pykakasi==2.3.0 && python tmp/probe.py
