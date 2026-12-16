@@ -12,6 +12,28 @@
  "added": "2026-12-16",
  "releases": [
   {
+   "title": "Even the Smallest Step",
+   "kind": "Single",
+   "date": "2026-08-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/even-the-smallest-step-single/6805028609"
+    }
+   ]
+  },
+  {
+   "title": "それでいい",
+   "kind": "Album",
+   "date": "2021-05-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%9D%E3%82%8C%E3%81%A7%E3%81%84%E3%81%84/1566496404"
+    }
+   ]
+  },
+  {
    "title": "愛のかたち",
    "kind": "EP",
    "date": "2016-05-11",
@@ -30,67 +52,122 @@
    "title": "The Best Songs",
    "kind": "Album",
    "date": "2015-09-30",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-best-songs/1039236002"
+    }
+   ]
   },
   {
    "title": "The Covers 〜60’s to 70’s〜",
    "kind": "Album",
    "date": "2014-08-27",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-covers-60s-to-70s/905155640"
+    }
+   ]
   },
   {
    "title": "輝く時間の中で",
    "kind": "Single",
    "date": "2014-01-29",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%BC%9D%E3%81%8F%E6%99%82%E9%96%93%E3%81%AE%E4%B8%AD%E3%81%A7-single/796825914"
+    }
+   ]
   },
   {
    "title": "Steps",
    "kind": "Album",
    "date": "2013-03-13",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/steps/605684751"
+    }
+   ]
   },
   {
    "title": "メッセージ",
    "kind": "Single",
    "date": "2013-01-04",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8-single/485233729"
+    }
+   ]
   },
   {
    "title": "手と手",
    "kind": "Album",
    "date": "2012-01-25",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%89%8B%E3%81%A8%E6%89%8B/493169841"
+    }
+   ]
   },
   {
    "title": "My Favorite Songs/世界一ごはん",
    "kind": "Single",
    "date": "2011-09-07",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/my-favorite-songs-%E4%B8%96%E7%95%8C%E4%B8%80%E3%81%94%E3%81%AF%E3%82%93-single/458033104"
+    }
+   ]
   },
   {
    "title": "トイレの神様",
    "kind": "Single",
    "date": "2010-11-24",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%88%E3%82%A4%E3%83%AC%E3%81%AE%E7%A5%9E%E6%A7%98-single/454392238"
+    }
+   ]
   },
   {
    "title": "花菜 ～My Favorite Things～",
    "kind": "Album",
    "date": "2010-09-15",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%8A%B1%E8%8F%9C-my-favorite-things/454394833"
+    }
+   ]
   },
   {
    "title": "わたしのかけらたち",
    "kind": "EP",
    "date": "2010-03-10",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%8F%E3%81%9F%E3%81%97%E3%81%AE%E3%81%8B%E3%81%91%E3%82%89%E3%81%9F%E3%81%A1-ep/386978420"
+    }
+   ]
   },
   {
    "title": "春の空",
    "kind": "EP",
    "date": "2009-03-25",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%98%A5%E3%81%AE%E7%A9%BA/307762010"
+    }
+   ]
   },
   {
    "title": "BLESS / 春にして君を想う",
@@ -102,73 +179,144 @@
    "title": "シャララ",
    "kind": "Single",
    "date": "2008-08-20",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B7%E3%83%A3%E3%83%A9%E3%83%A9-ep/287772062"
+    }
+   ]
   },
   {
    "title": "愛と太陽",
    "kind": "Album",
    "date": "2007-11-07",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%84%9B%E3%81%A8%E5%A4%AA%E9%99%BD/267195516"
+    }
+   ]
   },
   {
    "title": "あなたのその笑顔はいいヒントになる",
    "kind": "Single",
    "date": "2007-09-26",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%81%AA%E3%81%9F%E3%81%AE%E3%81%9D%E3%81%AE%E7%AC%91%E9%A1%94%E3%81%AF%E3%81%84%E3%81%84%E3%83%92%E3%83%B3%E3%83%88%E3%81%AB%E3%81%AA%E3%82%8B-ep/264106864"
+    }
+   ]
+  },
+  {
+   "title": "Only You",
+   "kind": "Single",
+   "date": "2007-07-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/only-you-single/258572003"
+    }
+   ]
   },
   {
    "title": "しあわせの箱を開くカギ",
    "kind": "Album",
    "date": "2007-01-04",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%97%E3%81%82%E3%82%8F%E3%81%9B%E3%81%AE%E7%AE%B1%E3%82%92%E9%96%8B%E3%81%8F%E3%82%AB%E3%82%AE/208316494"
+    }
+   ]
   },
   {
    "title": "光と影",
    "kind": "Single",
    "date": "2006-12-06",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%85%89%E3%81%A8%E5%BD%B1-single/206341339"
+    }
+   ]
   },
   {
    "title": "紙ヒコーキ",
    "kind": "Single",
    "date": "2006-08-23",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%B4%99%E3%83%92%E3%82%B3%E3%83%BC%E3%82%AD-single/169715078"
+    }
+   ]
   },
   {
    "title": "やさしさに包まれたなら",
    "kind": "Single",
    "date": "2006-03-29",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%84%E3%81%95%E3%81%97%E3%81%95%E3%81%AB%E5%8C%85%E3%81%BE%E3%82%8C%E3%81%9F%E3%81%AA%E3%82%89-ep/151756387"
+    }
+   ]
   },
   {
    "title": "いつも笑っていられるように",
    "kind": "Album",
    "date": "2006-01-04",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%84%E3%81%A4%E3%82%82%E7%AC%91%E3%81%A3%E3%81%A6%E3%81%84%E3%82%89%E3%82%8C%E3%82%8B%E3%82%88%E3%81%86%E3%81%AB/151351000"
+    }
+   ]
   },
   {
    "title": "キセキ／恋の魔法",
    "kind": "Single",
    "date": "2005-11-23",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AD%E3%82%BB%E3%82%AD-%E6%81%8B%E3%81%AE%E9%AD%94%E6%B3%95-ep/458305736"
+    }
+   ]
   },
   {
    "title": "ミルクティー",
    "kind": "Single",
    "date": "2005-09-07",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%9F%E3%83%AB%E3%82%AF%E3%83%86%E3%82%A3%E3%83%BC-ep/287770296"
+    }
+   ]
   },
   {
    "title": "大切な人",
    "kind": "Single",
    "date": "2005-05-11",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%A7%E5%88%87%E3%81%AA%E4%BA%BA-ep/287769533"
+    }
+   ]
   },
   {
    "title": "花菜",
    "kind": "Single",
    "date": "2004-06-30",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%8A%B1%E8%8F%9C-ep/287768779"
+    }
+   ]
   }
  ],
  "links": [
@@ -193,6 +341,10 @@
    "url": "https://www.instagram.com/kanajpop/"
   },
   {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/151351003"
+  },
+  {
    "type": "deezer",
    "url": "https://www.deezer.com/artist/4898332"
   },
@@ -204,5 +356,238 @@
  "updated": "2026-12-16",
  "icon_tried": "2026-12-16",
  "deezer_id": 4898332,
- "icon": "https://cdn-images.dzcdn.net/images/artist/ff444fed0104f7b2fb56da0c84304e0b/250x250-000000-80-0-0.jpg"
+ "icon": "https://cdn-images.dzcdn.net/images/artist/ff444fed0104f7b2fb56da0c84304e0b/250x250-000000-80-0-0.jpg",
+ "apple_tried": "2026-12-17",
+ "apple_ids": [
+  151351003
+ ],
+ "tracks": {
+  "6805028609": [
+   "ほんの小さな一歩でも"
+  ],
+  "1566496404": [
+   "それでいい",
+   "Perspective",
+   "Life",
+   "パンク",
+   "Space",
+   "ふわふわぽろろ",
+   "Remind Me"
+  ],
+  "1104166179": [
+   "なんてことない日々 (album ver.)",
+   "ただいま。",
+   "輝く時間の中で",
+   "ママ",
+   "マウナケアの流れ星",
+   "愛のかたち",
+   "Contigo"
+  ],
+  "1039236002": [
+   "メッセージ",
+   "ミルクティー",
+   "世界一ごはん",
+   "輝く時間の中で",
+   "光と影",
+   "紙ヒコーキ",
+   "My Favorite Songs",
+   "あなたのその笑顔はいいヒントになる",
+   "シャララ",
+   "やさしさに包まれたなら",
+   "大切な人",
+   "恋の魔法",
+   "キセキ (game version)",
+   "トイレの神様",
+   "でこぼこ",
+   "手と手",
+   "新しい世界",
+   "伝えたいこと",
+   "光",
+   "きみとぼく",
+   "わたしはじめ",
+   "迷悩焦ワルツ",
+   "猪名川",
+   "タイムマシン",
+   "ラストランゲージ",
+   "リグレット",
+   "すばらしい日々",
+   "LOVE",
+   "いつも笑っていられるように",
+   "花",
+   "腹ぺコブギウギ",
+   "なんてことない日々"
+  ],
+  "905155640": [
+   "So Far Away",
+   "Here、There and Everywhere",
+   "Never Can Say Goodbye",
+   "Isn’t She Lovely",
+   "Heart of Gold",
+   "Rainy Days and Mondays",
+   "Raindrops Keep Falling on My Head",
+   "Feelings",
+   "Alone Again(Naturally)",
+   "Daydream Believer",
+   "Jailhouse Rock",
+   "Alfie"
+  ],
+  "796825914": [
+   "輝く時間の中で",
+   "気にThrough、気にしNight",
+   "Wonder of Wonders"
+  ],
+  "605684751": [
+   "新しい世界",
+   "でこぼこ",
+   "迷悩焦ワルツ",
+   "めがね",
+   "リグレット",
+   "Oh! New Orleans",
+   "LOVE"
+  ],
+  "485233729": [
+   "メッセージ",
+   "メッセージ (Instrumental)"
+  ],
+  "493169841": [
+   "世界一ごはん",
+   "メッセージ",
+   "My Favorite Songs",
+   "手と手",
+   "ひまわり",
+   "Being in Nashville",
+   "きみとぼく",
+   "ごめんね。",
+   "ちむぐくる",
+   "タイムマシン",
+   "O・B・A・C・H・A・N",
+   "光"
+  ],
+  "458033104": [
+   "My Favorite Songs",
+   "世界一ごはん"
+  ],
+  "454392238": [
+   "トイレの神様",
+   "トイレの神様 (カラオケ)"
+  ],
+  "454394833": [
+   "ミルクティー(アルバムver.)",
+   "紙ヒコーキ with TOKU",
+   "光と影 with DEPAPEPE",
+   "伝えたいこと",
+   "恋の魔法 with 小沼ようすけ",
+   "すばらしい日々 with 山本潤子",
+   "あなたのその笑顔はいいヒントになる with 塩谷哲",
+   "Only You(アルバムver.)",
+   "キセキ with 大橋卓弥(from スキマスイッチ)",
+   "花 with おおはた雄一",
+   "トイレの神様 with 押尾コータロー"
+  ],
+  "386978420": [
+   "猪名川",
+   "忘れないよ",
+   "わたしはじめ",
+   "マスカラ",
+   "サンシャインストーリー",
+   "トイレの神様"
+  ],
+  "307762010": [
+   "ありがと。",
+   "Darlin'",
+   "春にして君を想う",
+   "一番星と三日月",
+   "シャララ",
+   "BLESS ~Album Mix~",
+   "神様につながる時"
+  ],
+  "287772062": [
+   "シャララ",
+   "sky high",
+   "Only You <Live ver.> ~Bonus Track~"
+  ],
+  "267195516": [
+   "太陽さえ孤独",
+   "あなたのその笑顔はいいヒントになる",
+   "Only You",
+   "孤独なソルジャー",
+   "太陽",
+   "ラストランゲージ",
+   "最後のKiss",
+   "タペストリー",
+   "Welcome Back Home",
+   "もっともっと",
+   "この手のひらで",
+   "すばらしい日々"
+  ],
+  "264106864": [
+   "あなたのその笑顔はいいヒントになる",
+   "太陽",
+   "虹色の風"
+  ],
+  "258572003": [
+   "Only You"
+  ],
+  "208316494": [
+   "紙ヒコーキ",
+   "物語",
+   "私でよければ",
+   "やさしさに包まれたなら",
+   "ホントの気持ち",
+   "プカプカ",
+   "想い",
+   "冷たい雨",
+   "しあわせのカギ",
+   "光と影",
+   "花"
+  ],
+  "206341339": [
+   "光と影",
+   "月のない夜"
+  ],
+  "169715078": [
+   "紙ヒコーキ",
+   "ねっ!"
+  ],
+  "151756387": [
+   "やさしさに包まれたなら",
+   "トゲと花",
+   "やさしさに包まれたなら Inst.",
+   "トゲと花 Inst."
+  ],
+  "151351000": [
+   "ミルクティー",
+   "そばにあるもの",
+   "コールが5回鳴る前に",
+   "キセキ(album version)",
+   "Melody (Album Version)",
+   "泣いてもいいよ",
+   "会いたい",
+   "恋の魔法",
+   "大切な人",
+   "歌いたいから歌うだけ",
+   "いつも笑っていられるように"
+  ],
+  "458305736": [
+   "キセキ",
+   "恋の魔法",
+   "キセキ instrumental",
+   "恋の魔法 instrumental"
+  ],
+  "287770296": [
+   "ミルクティー",
+   "melody",
+   "会いたい"
+  ],
+  "287769533": [
+   "大切な人",
+   "その先の想い",
+   "あしおと"
+  ],
+  "287768779": [
+   "トゲと花",
+   "テネシーワルツ",
+   "虹色の風"
+  ]
+ }
 }

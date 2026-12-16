@@ -12,22 +12,159 @@
  "added": "2026-12-16",
  "releases": [
   {
+   "title": "BULGARI",
+   "kind": "Single",
+   "date": "2021-05-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bulgari-single/1568309350"
+    }
+   ]
+  },
+  {
+   "title": "Kasanaru Kiseki",
+   "kind": "Single",
+   "date": "2021-04-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kasanaru-kiseki-single/1561959070"
+    }
+   ]
+  },
+  {
+   "title": "23歳",
+   "kind": "Album",
+   "date": "2020-11-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/23%E6%AD%B3/1539124283"
+    }
+   ]
+  },
+  {
+   "title": "ポップミュージック",
+   "kind": "EP",
+   "date": "2020-02-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%9B-%E3%83%83%E3%83%95-%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B7-%E3%83%83%E3%82%AF-ep/1497991309"
+    }
+   ]
+  },
+  {
+   "title": "Утону",
+   "kind": "Single",
+   "date": "2018-12-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%D1%83%D1%82%D0%BE%D0%BD%D1%83-single/1570493484"
+    }
+   ]
+  },
+  {
+   "title": "la RiSCOPERTA",
+   "kind": "Album",
+   "date": "2018-10-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/la-riscoperta/1437353066"
+    }
+   ]
+  },
+  {
    "title": "SSKB ALL STARS Anniversary Live 【百十四の執念】",
    "kind": "Album",
    "date": "2017-10-25",
    "links": []
   },
   {
+   "title": "la RINASCENTE",
+   "kind": "Album",
+   "date": "2017-03-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/la-rinascente/1210288173"
+    }
+   ]
+  },
+  {
    "title": "弾き語りばったり #19 今ここでエンジンさえ掛かれば",
    "kind": "Album",
    "date": "2016-06-22",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%BC%BE%E3%81%8D%E8%AA%9E%E3%82%8A%E3%81%B0%E3%81%A3%E3%81%9F%E3%82%8A-19-%E4%BB%8A%E3%81%93%E3%81%93%E3%81%A7%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%B3%E3%81%95%E3%81%88%E6%8E%9B%E3%81%8B%E3%82%8C%E3%81%B0/1122412010"
+    }
+   ]
+  },
+  {
+   "title": "6×9=53",
+   "kind": "Album",
+   "date": "2016-02-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/6-9-53/1074238870"
+    }
+   ]
   },
   {
    "title": "6 X 9 = 53",
    "kind": "Album",
    "date": "2016-02-03",
    "links": []
+  },
+  {
+   "title": "桜ナイトフィーバー",
+   "kind": "EP",
+   "date": "2015-02-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%A1%9C%E3%83%8A%E3%82%A4%E3%83%88%E3%83%95%E3%82%A3%E3%83%BC%E3%83%90%E3%83%BC-ep/966121931"
+    }
+   ]
+  },
+  {
+   "title": "The Best 3",
+   "kind": "Single",
+   "date": "2013-06-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-best-3-single/1444855162"
+    }
+   ]
+  },
+  {
+   "title": "YEAH! YEAH! YEAH!〜100万人でつくろう元気のうた〜",
+   "kind": "Single",
+   "date": "2012-12-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yeah-yeah-yeah-100%E4%B8%87%E4%BA%BA%E3%81%A7%E3%81%A4%E3%81%8F%E3%82%8D%E3%81%86%E5%85%83%E6%B0%97%E3%81%AE%E3%81%86%E3%81%9F-single/567393710"
+    }
+   ]
+  },
+  {
+   "title": "Listen to the Music",
+   "kind": "EP",
+   "date": "2011-12-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/listen-to-the-music-ep/482856261"
+    }
+   ]
   },
   {
    "title": "Songs Out of Bounds",
@@ -39,19 +176,40 @@
    "title": "カンチガイもハナハダしい私の人生",
    "kind": "Album",
    "date": "2010-03-10",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AB%E3%83%B3%E3%83%81%E3%82%AC%E3%82%A4%E3%82%82%E3%83%8F%E3%83%8A%E3%83%8F%E3%83%80%E3%81%97%E3%81%84%E7%A7%81%E3%81%AE%E4%BA%BA%E7%94%9F/358079759"
+    }
+   ]
   },
   {
    "title": "よければ一緒に",
    "kind": "Single",
    "date": "2010-02-10",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%88%E3%81%91%E3%82%8C%E3%81%B0%E4%B8%80%E7%B7%92%E3%81%AB-single/350516170"
+    }
+   ]
   },
   {
    "title": "ザ・プレミアム・ベスト KAN",
    "kind": "Album",
    "date": "2009-03-18",
    "links": []
+  },
+  {
+   "title": "Live Hikigatari Battari #7 ~Ultra Tabun~ Zenkaijou Kara Zenkyoku Shuuroku",
+   "kind": "Album",
+   "date": "2008-11-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/live-hikigatari-battari-7-ultra-tabun-zenkaijou-kara/296778743"
+    }
+   ]
   },
   {
    "title": "LIVE 弾き語りばったり #7 〜ウルトラタブン〜 全会場から全曲収録",
@@ -63,7 +221,12 @@
    "title": "IDEAS〜the very best of KAN〜",
    "kind": "Album",
    "date": "2007-11-28",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ideas-the-very-best-of-kan/269212579"
+    }
+   ]
   },
   {
    "title": "世界でいちばん好きな人",
@@ -72,16 +235,49 @@
    "links": []
   },
   {
+   "title": "Sekaide Ichiban Sukinahito",
+   "kind": "EP",
+   "date": "2006-11-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sekaide-ichiban-sukinahito-ep/268590828"
+    }
+   ]
+  },
+  {
    "title": "遥かなるまわり道の向こうで",
    "kind": "Album",
    "date": "2006-08-30",
    "links": []
   },
   {
+   "title": "Harukanaru Mawarimichino Mukoude",
+   "kind": "Album",
+   "date": "2006-08-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/harukanaru-mawarimichino-mukoude/268831330"
+    }
+   ]
+  },
+  {
    "title": "カレーライス",
    "kind": "Single",
    "date": "2006-02-22",
    "links": []
+  },
+  {
+   "title": "Curry Rice",
+   "kind": "EP",
+   "date": "2006-02-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/curry-rice-ep/268590651"
+    }
+   ]
   },
   {
    "title": "KAN ベスト10",
@@ -102,6 +298,17 @@
    "links": []
   },
   {
+   "title": "Gleam & Squeeze",
+   "kind": "Album",
+   "date": "2001-09-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/gleam-squeeze/1721155631"
+    }
+   ]
+  },
+  {
    "title": "Gleam & Squeese",
    "kind": "Album",
    "date": "2001-09-26",
@@ -120,6 +327,17 @@
    "links": []
   },
   {
+   "title": "Kotoshi Mo Koshite Futari De Christmas O Iwau",
+   "kind": "Single",
+   "date": "1999-11-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kotoshi-mo-koshite-futari-de-christmas-o-iwau-single/1715699880"
+    }
+   ]
+  },
+  {
    "title": "TREASURE COLLECTION〜KAN BEST",
    "kind": "Album",
    "date": "1999-06-30",
@@ -132,16 +350,65 @@
    "links": []
   },
   {
+   "title": "Kremlinman (2010 Remaster)",
+   "kind": "Album",
+   "date": "1999-04-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kremlinman-2010-remaster/1715646884"
+    }
+   ]
+  },
+  {
    "title": "Happy Time Happy Song",
    "kind": "Single",
    "date": "1999-02-05",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/happy-time-happy-song-single/1715698747"
+    }
+   ]
   },
   {
    "title": "英語でゴメン",
    "kind": "Single",
    "date": "1998-09-25",
    "links": []
+  },
+  {
+   "title": "Eigo De Gomen",
+   "kind": "Single",
+   "date": "1998-09-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/eigo-de-gomen-single/1715640922"
+    }
+   ]
+  },
+  {
+   "title": "Tigersongwriter (International Version) [2010 Remaster]",
+   "kind": "Album",
+   "date": "1998-03-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tigersongwriter-international-version-2010-remaster/1718263951"
+    }
+   ]
+  },
+  {
+   "title": "Tigersongwriter (2010 Remaster)",
+   "kind": "Album",
+   "date": "1998-03-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tigersongwriter-2010-remaster/1715704177"
+    }
+   ]
   },
   {
    "title": "TIGERSONGWRITER",
@@ -156,10 +423,43 @@
    "links": []
   },
   {
+   "title": "Sankt Peterburg",
+   "kind": "Single",
+   "date": "1998-02-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sankt-peterburg-single/1715701372"
+    }
+   ]
+  },
+  {
    "title": "ドラ・ドラ・ドライブ大作戦",
    "kind": "Single",
    "date": "1997-12-25",
    "links": []
+  },
+  {
+   "title": "Dora Dora Drive Dai Sakusen",
+   "kind": "Single",
+   "date": "1997-12-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dora-dora-drive-dai-sakusen-single/1715700346"
+    }
+   ]
+  },
+  {
+   "title": "The Best Singles First Decade",
+   "kind": "Album",
+   "date": "1997-09-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-best-singles-first-decade/1720101159"
+    }
+   ]
   },
   {
    "title": "Best Singles FIRST DECADE",
@@ -171,13 +471,56 @@
    "title": "Songwriter",
    "kind": "Single",
    "date": "1997-08-27",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/songwriter-single/1720101254"
+    }
+   ]
+  },
+  {
+   "title": "Namidano Yuuyake",
+   "kind": "Single",
+   "date": "1996-08-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/namidano-yuuyake-single/1720100938"
+    }
+   ]
   },
   {
    "title": "MAN",
    "kind": "Album",
    "date": "1996-05-27",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/man/1720099723"
+    }
+   ]
+  },
+  {
+   "title": "Tokyo Ni Koi",
+   "kind": "Single",
+   "date": "1995-05-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tokyo-ni-koi-single/1720101084"
+    }
+   ]
+  },
+  {
+   "title": "Subeteno Kanashimini Sayonara Surutameni",
+   "kind": "Single",
+   "date": "1995-01-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/subeteno-kanashimini-sayonara-surutameni-single/1720101047"
+    }
+   ]
   },
   {
    "title": "東雲 SHINONOME",
@@ -186,16 +529,87 @@
    "links": []
   },
   {
+   "title": "Sunshine Of My Heart",
+   "kind": "Single",
+   "date": "1994-11-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sunshine-of-my-heart-single/1720101085"
+    }
+   ]
+  },
+  {
+   "title": "Shinonome",
+   "kind": "Album",
+   "date": "1994-11-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shinonome/1720099832"
+    }
+   ]
+  },
+  {
    "title": "弱い男の固い意志",
    "kind": "Album",
    "date": "1993-12-10",
    "links": []
   },
   {
+   "title": "Yowai Otokono Katai Ishi",
+   "kind": "Album",
+   "date": "1993-12-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yowai-otokono-katai-ishi/1720099765"
+    }
+   ]
+  },
+  {
+   "title": "Itsumo Majimeni Kiminokoto",
+   "kind": "Single",
+   "date": "1993-11-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/itsumo-majimeni-kiminokoto-single/1720100819"
+    }
+   ]
+  },
+  {
+   "title": "Mayumi",
+   "kind": "Single",
+   "date": "1993-04-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mayumi-single/1720101101"
+    }
+   ]
+  },
+  {
    "title": "TOKYOMAN",
    "kind": "Album",
    "date": "1993-02-25",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tokyoman/1720099892"
+    }
+   ]
+  },
+  {
+   "title": "Marui Oshiriga Yurusenai",
+   "kind": "Single",
+   "date": "1993-01-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/marui-oshiriga-yurusenai-single/1720101053"
+    }
+   ]
   },
   {
    "title": "死ぬまで君を離さない",
@@ -204,10 +618,65 @@
    "links": []
   },
   {
+   "title": "Shinumade Kimiwo Hanasanai",
+   "kind": "Single",
+   "date": "1992-10-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shinumade-kimiwo-hanasanai-single/1720090096"
+    }
+   ]
+  },
+  {
+   "title": "Iezuno I Love You",
+   "kind": "Single",
+   "date": "1992-03-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/iezuno-i-love-you-single/1720101056"
+    }
+   ]
+  },
+  {
    "title": "めずらしい人生",
    "kind": "Album",
    "date": "1992-02-28",
    "links": []
+  },
+  {
+   "title": "Mezurashii Jinsei",
+   "kind": "Album",
+   "date": "1992-02-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mezurashii-jinsei/1720099915"
+    }
+   ]
+  },
+  {
+   "title": "Koppa Mijikai Koi",
+   "kind": "Single",
+   "date": "1992-01-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/koppa-mijikai-koi-single/1720100827"
+    }
+   ]
+  },
+  {
+   "title": "Propose",
+   "kind": "Single",
+   "date": "1991-07-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/propose-single/1720100850"
+    }
+   ]
   },
   {
    "title": "ゆっくり風呂につかりたい",
@@ -216,10 +685,43 @@
    "links": []
   },
   {
+   "title": "Yukkuri Furoni Tsukaritai",
+   "kind": "Album",
+   "date": "1991-05-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yukkuri-furoni-tsukaritai/1720099879"
+    }
+   ]
+  },
+  {
+   "title": "In The Name Of Love",
+   "kind": "Single",
+   "date": "1991-04-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/in-the-name-of-love-single/1720100960"
+    }
+   ]
+  },
+  {
    "title": "愛は勝つ",
    "kind": "Single",
    "date": "1990-09-01",
    "links": []
+  },
+  {
+   "title": "Aiwa Katsu",
+   "kind": "Single",
+   "date": "1990-09-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/aiwa-katsu-single/1720139482"
+    }
+   ]
   },
   {
    "title": "野球選手が夢だった。",
@@ -228,28 +730,137 @@
    "links": []
   },
   {
+   "title": "Yakyusenshuga Yumedatta",
+   "kind": "Album",
+   "date": "1990-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yakyusenshuga-yumedatta/1443308031"
+    }
+   ]
+  },
+  {
+   "title": "Kenzen Anzen Kouseinen",
+   "kind": "Single",
+   "date": "1990-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kenzen-anzen-kouseinen-single/1445293000"
+    }
+   ]
+  },
+  {
    "title": "HAPPY TITLE〜幸福選手権",
    "kind": "Album",
    "date": "1989-06-21",
    "links": []
   },
   {
+   "title": "Tokyo Life",
+   "kind": "Single",
+   "date": "1989-05-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tokyo-life-single/1720137984"
+    }
+   ]
+  },
+  {
+   "title": "Regrets",
+   "kind": "Single",
+   "date": "1989-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/regrets-single/1445320409"
+    }
+   ]
+  },
+  {
+   "title": "Happy Tytle",
+   "kind": "Album",
+   "date": "1989-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/happy-tytle/1444155656"
+    }
+   ]
+  },
+  {
    "title": "GIRL TO LOVE",
    "kind": "Album",
    "date": "1988-06-25",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/girl-to-love/1444128518"
+    }
+   ]
+  },
+  {
+   "title": "Over You",
+   "kind": "Single",
+   "date": "1988-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/over-you-single/1445294217"
+    }
+   ]
+  },
+  {
+   "title": "Daijoubu I'm All Right",
+   "kind": "Single",
+   "date": "1988-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/daijoubu-im-all-right-single/1445293413"
+    }
+   ]
   },
   {
    "title": "NO‐NO‐YESMAN",
    "kind": "Album",
    "date": "1987-10-25",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/no-no-yesman/1444145013"
+    }
+   ]
   },
   {
    "title": "テレビの中に",
    "kind": "Album",
    "date": "1987-04-25",
    "links": []
+  },
+  {
+   "title": "Televi No Nakani",
+   "kind": "Album",
+   "date": "1987-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/televi-no-nakani/1444121773"
+    }
+   ]
+  },
+  {
+   "title": "Bracket",
+   "kind": "Single",
+   "date": "1987-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bracket-single/1445292477"
+    }
+   ]
   }
  ],
  "links": [
@@ -266,6 +877,10 @@
    "url": "https://www.youtube.com/channel/UCSylVuUY-dqbINq-KBZmjKA"
   },
   {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/193503514"
+  },
+  {
    "type": "deezer",
    "url": "https://www.deezer.com/artist/51869092"
   },
@@ -277,5 +892,9 @@
  "updated": "2026-12-16",
  "icon_tried": "2026-12-16",
  "deezer_id": 51869092,
- "icon": "https://cdn-images.dzcdn.net/images/artist/56ce7b38bc68f645c01e99ffb1cc6a73/250x250-000000-80-0-0.jpg"
+ "icon": "https://cdn-images.dzcdn.net/images/artist/56ce7b38bc68f645c01e99ffb1cc6a73/250x250-000000-80-0-0.jpg",
+ "apple_tried": "2026-12-17",
+ "apple_ids": [
+  193503514
+ ]
 }

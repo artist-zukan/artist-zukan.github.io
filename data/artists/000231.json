@@ -12,6 +12,72 @@
  "added": "2026-12-16",
  "releases": [
   {
+   "title": "twelve",
+   "kind": "Album",
+   "date": "2026-12-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/twelve/6837322175"
+    }
+   ]
+  },
+  {
+   "title": "Woven City",
+   "kind": "Single",
+   "date": "2026-08-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/woven-city-single/6793473042"
+    }
+   ]
+  },
+  {
+   "title": "Come With Us",
+   "kind": "Single",
+   "date": "2026-06-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/come-with-us-single/6771243473"
+    }
+   ]
+  },
+  {
+   "title": "REBOOT",
+   "kind": "Album",
+   "date": "2026-02-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/reboot/1869615782"
+    }
+   ]
+  },
+  {
+   "title": "Takaramono - Konokoega Nakunarumade - (REBOOT ver.)",
+   "kind": "Single",
+   "date": "2025-12-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/takaramono-konokoega-nakunarumade-reboot-ver-single/1857606166"
+    }
+   ]
+  },
+  {
+   "title": "A Beautiful love story",
+   "kind": "Single",
+   "date": "2025-08-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/a-beautiful-love-story-single/1830395426"
+    }
+   ]
+  },
+  {
    "title": "だぅと",
    "kind": "Single",
    "date": "2025-07-16",
@@ -31,10 +97,131 @@
    ]
   },
   {
+   "title": "Doubt",
+   "kind": "Single",
+   "date": "2025-07-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/doubt-single/1823918179"
+    }
+   ]
+  },
+  {
+   "title": "The Distance",
+   "kind": "Single",
+   "date": "2025-05-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-distance-single/1811516207"
+    }
+   ]
+  },
+  {
    "title": "インターセクション",
    "kind": "Album",
    "date": "2025-04-07",
    "links": []
+  },
+  {
+   "title": "Intersection",
+   "kind": "Album",
+   "date": "2025-04-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/intersection/1802780887"
+    }
+   ]
+  },
+  {
+   "title": "Bolero",
+   "kind": "Single",
+   "date": "2025-01-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bolero-single/1791087416"
+    }
+   ]
+  },
+  {
+   "title": "Believer",
+   "kind": "Single",
+   "date": "2024-10-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/believer-single/1774522623"
+    }
+   ]
+  },
+  {
+   "title": "Buena Gente",
+   "kind": "Single",
+   "date": "2024-08-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/buena-gente-single/1761462607"
+    }
+   ]
+  },
+  {
+   "title": "Fantasista",
+   "kind": "Album",
+   "date": "2024-04-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fantasista/1738391343"
+    }
+   ]
+  },
+  {
+   "title": "Two of a kind",
+   "kind": "Single",
+   "date": "2024-02-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/two-of-a-kind-single/1731776300"
+    }
+   ]
+  },
+  {
+   "title": "MoonLight",
+   "kind": "Single",
+   "date": "2023-12-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/moonlight-single/1720089374"
+    }
+   ]
+  },
+  {
+   "title": "First Christmas",
+   "kind": "Single",
+   "date": "2023-11-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/first-christmas-single/1716128222"
+    }
+   ]
+  },
+  {
+   "title": "Sunset Nostalgia",
+   "kind": "Single",
+   "date": "2023-10-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sunset-nostalgia-single/1709912358"
+    }
+   ]
   },
   {
    "title": "やんなっちゃうよな",
@@ -68,6 +255,105 @@
    ]
   },
   {
+   "title": "Fed Up (with. meiyo)",
+   "kind": "Single",
+   "date": "2023-09-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fed-up-with-meiyo-single/1707114414"
+    }
+   ]
+  },
+  {
+   "title": "Level 44",
+   "kind": "Single",
+   "date": "2023-08-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/level-44-single/1699396339"
+    }
+   ]
+  },
+  {
+   "title": "Add9th",
+   "kind": "Album",
+   "date": "2023-07-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/add9th/1696266597"
+    }
+   ]
+  },
+  {
+   "title": "Hisoka Ni Zekkouchou (feat. wacci)",
+   "kind": "Single",
+   "date": "2023-06-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hisoka-ni-zekkouchou-feat-wacci-single/1691465139"
+    }
+   ]
+  },
+  {
+   "title": "memo",
+   "kind": "Single",
+   "date": "2023-06-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/memo-single/1689323625"
+    }
+   ]
+  },
+  {
+   "title": "Aishiteta (feat. Ren)",
+   "kind": "Single",
+   "date": "2023-05-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/aishiteta-feat-ren-single/1686007587"
+    }
+   ]
+  },
+  {
+   "title": "With",
+   "kind": "Single",
+   "date": "2023-04-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/with-single/1680463030"
+    }
+   ]
+  },
+  {
+   "title": "Sakura Girl (feat. KANKAN)",
+   "kind": "Single",
+   "date": "2023-03-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sakura-girl-feat-kankan-single/1677239062"
+    }
+   ]
+  },
+  {
+   "title": "EQ (feat. Rinne)",
+   "kind": "Single",
+   "date": "2023-02-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/eq-feat-rinne-single/1671933191"
+    }
+   ]
+  },
+  {
    "title": "Secret",
    "kind": "Single",
    "date": "2023-02-08",
@@ -79,6 +365,17 @@
     {
      "type": "mora",
      "url": "https://mora.jp/package/43000006/00602455198327/"
+    }
+   ]
+  },
+  {
+   "title": "pas camarade",
+   "kind": "Single",
+   "date": "2023-01-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/pas-camarade-single/1661385838"
     }
    ]
   },
@@ -98,10 +395,32 @@
    ]
   },
   {
+   "title": "Arittakeno Love Song (feat. banbanzai)",
+   "kind": "Single",
+   "date": "2022-12-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/arittakeno-love-song-feat-banbanzai-single/1658468918"
+    }
+   ]
+  },
+  {
    "title": "虹色∞オクターブ",
    "kind": "Album",
    "date": "2022-11-30",
    "links": []
+  },
+  {
+   "title": "NIJIIRO OCTAVE",
+   "kind": "Album",
+   "date": "2022-11-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nijiiro-octave/1652793967"
+    }
+   ]
   },
   {
    "title": "何度だってLalala",
@@ -115,10 +434,175 @@
    ]
   },
   {
+   "title": "Rule",
+   "kind": "Single",
+   "date": "2022-10-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rule-single/1650346457"
+    }
+   ]
+  },
+  {
+   "title": "The Best -10th Anniversary-",
+   "kind": "Album",
+   "date": "2021-09-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-best-10th-anniversary/1586324116"
+    }
+   ]
+  },
+  {
+   "title": "Tokyo Summer",
+   "kind": "Single",
+   "date": "2021-09-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tokyo-summer-single/1585808565"
+    }
+   ]
+  },
+  {
+   "title": "Naitetatte",
+   "kind": "Single",
+   "date": "2021-08-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/naitetatte-single/1445158695"
+    }
+   ]
+  },
+  {
+   "title": "Taisetsuna",
+   "kind": "Single",
+   "date": "2021-07-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/taisetsuna-single/1574269709"
+    }
+   ]
+  },
+  {
+   "title": "Arara Rerere Rururira",
+   "kind": "Single",
+   "date": "2021-07-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/arara-rerere-rururira-single/1574269706"
+    }
+   ]
+  },
+  {
+   "title": "Omowakudori",
+   "kind": "Album",
+   "date": "2020-10-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/omowakudori/1531070201"
+    }
+   ]
+  },
+  {
+   "title": "El Japonés",
+   "kind": "Single",
+   "date": "2019-09-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/el-japon%C3%A9s-single/1480620033"
+    }
+   ]
+  },
+  {
+   "title": "Mangetsuno Yoru",
+   "kind": "EP",
+   "date": "2019-08-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mangetsuno-yoru-ep/1474915382"
+    }
+   ]
+  },
+  {
+   "title": "Hana",
+   "kind": "Single",
+   "date": "2019-06-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hana-single/1467301434"
+    }
+   ]
+  },
+  {
+   "title": "7",
+   "kind": "Album",
+   "date": "2018-12-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/7/1444811791"
+    }
+   ]
+  },
+  {
+   "title": "Start To Rain",
+   "kind": "Single",
+   "date": "2018-09-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/start-to-rain-single/1435550070"
+    }
+   ]
+  },
+  {
+   "title": "Hibiscus / Shiori",
+   "kind": "Single",
+   "date": "2018-07-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hibiscus-shiori-single/1403612738"
+    }
+   ]
+  },
+  {
    "title": "旅歌ダイアリー2",
    "kind": "Album",
    "date": "2017-11-22",
    "links": []
+  },
+  {
+   "title": "Tabi-uta Diary 2",
+   "kind": "Album",
+   "date": "2017-11-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tabi-uta-diary-2/1443489927"
+    }
+   ]
+  },
+  {
+   "title": "Naoto Inti Raymi Hall Tour - At Hall De, At Home Na Caravan 2016",
+   "kind": "Album",
+   "date": "2017-02-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/naoto-inti-raymi-hall-tour-at-hall-de-at-home-na-caravan-2016/1443091204"
+    }
+   ]
   },
   {
    "title": "夢のありか",
@@ -136,6 +620,28 @@
    ]
   },
   {
+   "title": "Yumeno Arika",
+   "kind": "Single",
+   "date": "2016-11-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yumeno-arika-single/1445280168"
+    }
+   ]
+  },
+  {
+   "title": "Sixth Sense (Deluxe Edition)",
+   "kind": "Album",
+   "date": "2016-09-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sixth-sense-deluxe-edition/1445315434"
+    }
+   ]
+  },
+  {
    "title": "Sixth Sense",
    "kind": "Album",
    "date": "2016-09-14",
@@ -147,6 +653,17 @@
     {
      "type": "mora",
      "url": "https://mora.jp/package/43000006/00600406798275/"
+    }
+   ]
+  },
+  {
+   "title": "Overflows - Kotobani Dekinakute",
+   "kind": "EP",
+   "date": "2016-07-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/overflows-kotobani-dekinakute-ep/1445158325"
     }
    ]
   },
@@ -196,10 +713,37 @@
    ]
   },
   {
+   "title": "Miraie",
+   "kind": "Single",
+   "date": "2016-01-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/miraie-single/1445170376"
+    }
+   ]
+  },
+  {
    "title": "THE BEST!",
    "kind": "Album",
    "date": "2015-06-10",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-best/1440745693"
+    }
+   ]
+  },
+  {
+   "title": "Itsuka Kitto",
+   "kind": "Single",
+   "date": "2015-04-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/itsuka-kitto-single/1445176423"
+    }
+   ]
   },
   {
    "title": "いつかきっと",
@@ -213,6 +757,28 @@
     {
      "type": "mora",
      "url": "https://mora.jp/package/43000006/00600406572837/"
+    }
+   ]
+  },
+  {
+   "title": "Viva the World!",
+   "kind": "Album",
+   "date": "2014-10-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/viva-the-world/1443549744"
+    }
+   ]
+  },
+  {
+   "title": "Life",
+   "kind": "EP",
+   "date": "2014-09-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/life-ep/1445160673"
     }
    ]
   },
@@ -232,10 +798,153 @@
    ]
   },
   {
+   "title": "Tegami",
+   "kind": "EP",
+   "date": "2013-11-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tegami-ep/1445135446"
+    }
+   ]
+  },
+  {
+   "title": "Tabiuta Diary",
+   "kind": "Album",
+   "date": "2013-09-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tabiuta-diary/1443203185"
+    }
+   ]
+  },
+  {
+   "title": "Nice Catch the Moment !",
+   "kind": "Album",
+   "date": "2013-05-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nice-catch-the-moment/1446735473"
+    }
+   ]
+  },
+  {
+   "title": "Koisuru Kisetsu",
+   "kind": "Single",
+   "date": "2013-04-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/koisuru-kisetsu-single/1445145456"
+    }
+   ]
+  },
+  {
+   "title": "Life Pallet",
+   "kind": "Single",
+   "date": "2012-12-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/life-pallet-single/1445162604"
+    }
+   ]
+  },
+  {
+   "title": "Shiawaseni Narutameni",
+   "kind": "Single",
+   "date": "2012-11-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shiawaseni-narutameni-single/1445152266"
+    }
+   ]
+  },
+  {
+   "title": "Naitetatte",
+   "kind": "EP",
+   "date": "2012-08-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/naitetatte-ep/1445149254"
+    }
+   ]
+  },
+  {
    "title": "風歌キャラバン",
    "kind": "Album",
    "date": "2012-04-18",
    "links": []
+  },
+  {
+   "title": "Kazauta Caravan",
+   "kind": "Album",
+   "date": "2012-04-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kazauta-caravan/1443413279"
+    }
+   ]
+  },
+  {
+   "title": "Aishiteta",
+   "kind": "EP",
+   "date": "2012-03-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/aishiteta-ep/1445134002"
+    }
+   ]
+  },
+  {
+   "title": "Kimini Aitakatta",
+   "kind": "EP",
+   "date": "2012-02-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kimini-aitakatta-ep/1445137223"
+    }
+   ]
+  },
+  {
+   "title": "Message",
+   "kind": "Single",
+   "date": "2011-12-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/message-single/1445125372"
+    }
+   ]
+  },
+  {
+   "title": "Hello",
+   "kind": "Single",
+   "date": "2011-08-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hello-single/1445119464"
+    }
+   ]
+  },
+  {
+   "title": "Adventure",
+   "kind": "Album",
+   "date": "2011-05-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/adventure/1443095127"
+    }
+   ]
   },
   {
    "title": "Brave",
@@ -259,16 +968,87 @@
    "links": []
   },
   {
+   "title": "Imano Kimio Wasurenai",
+   "kind": "EP",
+   "date": "2011-02-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/imano-kimio-wasurenai-ep/1445276765"
+    }
+   ]
+  },
+  {
+   "title": "Adventure",
+   "kind": "Single",
+   "date": "2010-12-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/adventure-single/1445279258"
+    }
+   ]
+  },
+  {
+   "title": "Arittakeno Love Song",
+   "kind": "EP",
+   "date": "2010-09-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/arittakeno-love-song-ep/1445276788"
+    }
+   ]
+  },
+  {
    "title": "Shall we travel ??",
    "kind": "Album",
    "date": "2010-07-07",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shall-we-travel/1443711066"
+    }
+   ]
+  },
+  {
+   "title": "Takaramono - Kono Koega Nakunarumade",
+   "kind": "Single",
+   "date": "2010-05-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/takaramono-kono-koega-nakunarumade-single/1445299454"
+    }
+   ]
   },
   {
    "title": "カーニバる?",
    "kind": "Single",
    "date": "2010-04-07",
    "links": []
+  },
+  {
+   "title": "Carnival ?",
+   "kind": "EP",
+   "date": "2010-04-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/carnival-ep/1445278473"
+    }
+   ]
+  },
+  {
+   "title": "ウルトラC",
+   "kind": "EP",
+   "date": "2009-05-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A6%E3%83%AB%E3%83%88%E3%83%A9c-ep/1221411156"
+    }
+   ]
   }
  ],
  "icon": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051748db56741db4b65c90492d68b",
@@ -310,6 +1090,10 @@
    "url": "https://open.spotify.com/artist/77SZmOd2zA3L3n9x697iWb"
   },
   {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/315618232"
+  },
+  {
    "type": "line",
    "url": "https://music.line.me/webapp/artist/mi0000000000154fe7"
   },
@@ -326,5 +1110,12 @@
    "url": "https://ja.wikipedia.org/wiki/%E3%83%8A%E3%82%AA%E3%83%88%E3%83%BB%E3%82%A4%E3%83%B3%E3%83%86%E3%82%A3%E3%83%A9%E3%82%A4%E3%83%9F"
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-16",
+ "apple_tried": "2026-12-17",
+ "apple_ids": [
+  315618232
+ ],
+ "deezer_tried": "2026-12-17",
+ "deezer_id": 4616604,
+ "jp_titles": {}
 }

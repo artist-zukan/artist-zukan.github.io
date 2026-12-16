@@ -12,22 +12,263 @@
  "added": "2026-12-16",
  "releases": [
   {
+   "title": "Golden Best Shigeru Izumiya Warner Works",
+   "kind": "Album",
+   "date": "2025-07-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/golden-best-shigeru-izumiya-warner-works/1825049064"
+    }
+   ]
+  },
+  {
+   "title": "シン・セルフカヴァーズ 怪物",
+   "kind": "Album",
+   "date": "2025-02-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B7%E3%83%B3-%E3%82%BB%E3%83%AB%E3%83%95%E3%82%AB%E3%83%B4%E3%82%A1%E3%83%BC%E3%82%BA-%E6%80%AA%E7%89%A9/1785810327"
+    }
+   ]
+  },
+  {
+   "title": "風の時代 (with ワハハ本舗)",
+   "kind": "Single",
+   "date": "2021-11-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%A2%A8%E3%81%AE%E6%99%82%E4%BB%A3-with-%E3%83%AF%E3%83%8F%E3%83%8F%E6%9C%AC%E8%88%97-single/1591188622"
+    }
+   ]
+  },
+  {
+   "title": "Maioriru Take No Yoni",
+   "kind": "Album",
+   "date": "2017-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/maioriru-take-no-yoni/1547204687"
+    }
+   ]
+  },
+  {
+   "title": "漢(オトコ)ありて (TVサイズ)",
+   "kind": "Single",
+   "date": "2015-01-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%BC%A2-%E3%82%AA%E3%83%88%E3%82%B3-%E3%81%82%E3%82%8A%E3%81%A6-tv%E3%82%B5%E3%82%A4%E3%82%BA-single/956026041"
+    }
+   ]
+  },
+  {
+   "title": "漢(オトコ)ありて",
+   "kind": "Single",
+   "date": "2015-01-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%BC%A2-%E3%82%AA%E3%83%88%E3%82%B3-%E3%81%82%E3%82%8A%E3%81%A6-single/956023334"
+    }
+   ]
+  },
+  {
+   "title": "突然炎のように!",
+   "kind": "Album",
+   "date": "2014-01-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%AA%81%E7%84%B6%E7%82%8E%E3%81%AE%E3%82%88%E3%81%86%E3%81%AB/793042629"
+    }
+   ]
+  },
+  {
    "title": "昭和の歌よ、ありがとう",
    "kind": "Album",
    "date": "2013-08-07",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%98%AD%E5%92%8C%E3%81%AE%E6%AD%8C%E3%82%88-%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86/858333075"
+    }
+   ]
+  },
+  {
+   "title": "Zenshin Zenrei -Life To Soul-",
+   "kind": "Album",
+   "date": "2010-03-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/zenshin-zenrei-life-to-soul/359651192"
+    }
+   ]
+  },
+  {
+   "title": "Wild Blood",
+   "kind": "Album",
+   "date": "2010-03-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/wild-blood/359651814"
+    }
+   ]
+  },
+  {
+   "title": "Tsuioku No Eight Beat",
+   "kind": "Album",
+   "date": "2010-03-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tsuioku-no-eight-beat/359599791"
+    }
+   ]
+  },
+  {
+   "title": "Shigeru Izumiya Best Ban",
+   "kind": "Album",
+   "date": "2010-03-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shigeru-izumiya-best-ban/359705690"
+    }
+   ]
+  },
+  {
+   "title": "Sakebu Hito Sasayaku",
+   "kind": "Album",
+   "date": "2010-03-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sakebu-hito-sasayaku/359649027"
+    }
+   ]
+  },
+  {
+   "title": "Message Songs",
+   "kind": "Album",
+   "date": "2010-03-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/message-songs/359649884"
+    }
+   ]
+  },
+  {
+   "title": "Jiga Jisan",
+   "kind": "Album",
+   "date": "2010-03-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/jiga-jisan/359604633"
+    }
+   ]
+  },
+  {
+   "title": "Hoeru Ballad",
+   "kind": "Album",
+   "date": "2010-03-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hoeru-ballad/359650849"
+    }
+   ]
+  },
+  {
+   "title": "Case By Case 1987-1991",
+   "kind": "Album",
+   "date": "2010-03-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/case-by-case-1987-1991/359653817"
+    }
+   ]
+  },
+  {
+   "title": "90's Ballad",
+   "kind": "Album",
+   "date": "2010-03-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/90s-ballad/359650676"
+    }
+   ]
+  },
+  {
+   "title": "愛と憎しみのバラッド",
+   "kind": "Album",
+   "date": "2009-12-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%84%9B%E3%81%A8%E6%86%8E%E3%81%97%E3%81%BF%E3%81%AE%E3%83%90%E3%83%A9%E3%83%83%E3%83%89/340322365"
+    }
+   ]
+  },
+  {
+   "title": "生まれ落ちた者へ / BIG BOY!!",
+   "kind": "Single",
+   "date": "2009-06-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%94%9F%E3%81%BE%E3%82%8C%E8%90%BD%E3%81%A1%E3%81%9F%E8%80%85%E3%81%B8-big-boy-single/317987017"
+    }
+   ]
   },
   {
    "title": "すべて時代のせいにして",
    "kind": "Album",
    "date": "2008-10-01",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%99%E3%81%B9%E3%81%A6%E6%99%82%E4%BB%A3%E3%81%AE%E3%81%9B%E3%81%84%E3%81%AB%E3%81%97%E3%81%A6/291330648"
+    }
+   ]
   },
   {
    "title": "ゴールデン☆ベスト 〜Early Days Selection〜",
    "kind": "Album",
    "date": "2002-11-20",
    "links": []
+  },
+  {
+   "title": "GOLDEN☆BEST〜Early Days Selection〜",
+   "kind": "Album",
+   "date": "2002-11-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/golden-best-early-days-selection/774651614"
+    }
+   ]
+  },
+  {
+   "title": "IRA",
+   "kind": "Album",
+   "date": "2000-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ira/1443608653"
+    }
+   ]
   },
   {
    "title": "泉谷しげる ベスト盤",
@@ -42,6 +283,17 @@
    "links": []
   },
   {
+   "title": "私には夢がある",
+   "kind": "Album",
+   "date": "1998-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%A7%81%E3%81%AB%E3%81%AF%E5%A4%A2%E3%81%8C%E3%81%82%E3%82%8B/1443611211"
+    }
+   ]
+  },
+  {
    "title": "全身全霊",
    "kind": "Album",
    "date": "1996-07-24",
@@ -51,7 +303,12 @@
    "title": "IZUMIYA・SELF COVERS",
    "kind": "Album",
    "date": "1988-12-07",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/izumiya-self-covers/359649696"
+    }
+   ]
   },
   {
    "title": "HOWLING LIVE",
@@ -75,10 +332,175 @@
    "links": []
   },
   {
+   "title": "Eejanaika (2025 Remaster)",
+   "kind": "Single",
+   "date": "1981-02-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/eejanaika-2025-remaster-single/1825047981"
+    }
+   ]
+  },
+  {
+   "title": "Shigeru Izumiya All Nitght Live (2025 Remaster)",
+   "kind": "Album",
+   "date": "1980-10-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shigeru-izumiya-all-nitght-live-2025-remaster/1825048660"
+    }
+   ]
+  },
+  {
+   "title": "Lay. Lay. Lay (2025 Remaster)",
+   "kind": "Single",
+   "date": "1980-03-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lay-lay-lay-2025-remaster-single/1825047406"
+    }
+   ]
+  },
+  {
+   "title": "Ore No Onna (2025 Remaster)",
+   "kind": "Single",
+   "date": "1979-10-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ore-no-onna-2025-remaster-single/1825047631"
+    }
+   ]
+  },
+  {
+   "title": "Tokai No Runner (2025 Remaster)",
+   "kind": "Album",
+   "date": "1979-09-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tokai-no-runner-2025-remaster/1825048263"
+    }
+   ]
+  },
+  {
+   "title": "Detroit Poker (2025 Remaster)",
+   "kind": "Single",
+   "date": "1979-02-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/detroit-poker-2025-remaster-single/1825047796"
+    }
+   ]
+  },
+  {
+   "title": "Shigeu Izumiya Live SubTotal",
+   "kind": "Album",
+   "date": "1978-12-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shigeu-izumiya-live-subtotal/1712186251"
+    }
+   ]
+  },
+  {
+   "title": "Hadaka No Machi (2025 Remaster)",
+   "kind": "Single",
+   "date": "1978-10-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hadaka-no-machi-2025-remaster-single/1825047870"
+    }
+   ]
+  },
+  {
+   "title": "80 Ballad (2025 Remaster)",
+   "kind": "Album",
+   "date": "1978-10-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/80-ballad-2025-remaster/1825048171"
+    }
+   ]
+  },
+  {
+   "title": "「光石の巨人」～COSMIC SPIRIT GIANT～ (2025 Remaster)",
+   "kind": "Album",
+   "date": "1977-06-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%85%89%E7%9F%B3%E3%81%AE%E5%B7%A8%E4%BA%BA-cosmic-spirit-giant-2025-remaster/1814549472"
+    }
+   ]
+  },
+  {
    "title": "クリスマス",
    "kind": "Album",
    "date": "1976-11-10",
    "links": []
+  },
+  {
+   "title": "HOT TYPHOON FROM EAST SHIGERU IN TROUBADOUR (2025 Remaster)",
+   "kind": "Album",
+   "date": "1976-10-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hot-typhoon-from-east-shigeru-in-troubadour-2025-remaster/1814554140"
+    }
+   ]
+  },
+  {
+   "title": "家族 (2025 Remaster)",
+   "kind": "Album",
+   "date": "1976-04-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%AE%B6%E6%97%8F-2025-remaster/1814540751"
+    }
+   ]
+  },
+  {
+   "title": "寒い国から来た手紙 (2025 Remaster)",
+   "kind": "Single",
+   "date": "1975-08-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%AF%92%E3%81%84%E5%9B%BD%E3%81%8B%E3%82%89%E6%9D%A5%E3%81%9F%E6%89%8B%E7%B4%99-2025-remaster-single/1814535584"
+    }
+   ]
+  },
+  {
+   "title": "ライブ!!泉谷～王様たちの夜～ (2025 Remaster)",
+   "kind": "Album",
+   "date": "1975-08-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%A9%E3%82%A4%E3%83%96-%E6%B3%89%E8%B0%B7-%E7%8E%8B%E6%A7%98%E3%81%9F%E3%81%A1%E3%81%AE%E5%A4%9C-2025-remaster/1814541796"
+    }
+   ]
+  },
+  {
+   "title": "黄金狂時代 (2025 Remaster)",
+   "kind": "Album",
+   "date": "1974-10-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%BB%84%E9%87%91%E7%8B%82%E6%99%82%E4%BB%A3-2025-remaster/1807903398"
+    }
+   ]
   },
   {
    "title": "黄金狂時代",
@@ -87,10 +509,59 @@
    "links": []
   },
   {
+   "title": "光と影 (2025 Remaster)",
+   "kind": "Album",
+   "date": "1973-09-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%85%89%E3%81%A8%E5%BD%B1-2025-remaster/1823836640"
+    }
+   ]
+  },
+  {
+   "title": "地球はお祭りさわぎ (2025 Remaster)",
+   "kind": "Album",
+   "date": "1972-11-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%9C%B0%E7%90%83%E3%81%AF%E3%81%8A%E7%A5%AD%E3%82%8A%E3%81%95%E3%82%8F%E3%81%8E-2025-remaster/1807900722"
+    }
+   ]
+  },
+  {
+   "title": "春夏秋冬 (2025 Remaster)",
+   "kind": "Album",
+   "date": "1972-04-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC-2025-remaster/1807899819"
+    }
+   ]
+  },
+  {
    "title": "春夏秋冬",
    "kind": "Album",
    "date": "1972-04-25",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC/774643133"
+    }
+   ]
+  },
+  {
+   "title": "泉谷しげる登場 (2025 Remaster)",
+   "kind": "Album",
+   "date": "1971-11-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B3%89%E8%B0%B7%E3%81%97%E3%81%92%E3%82%8B%E7%99%BB%E5%A0%B4-2025-remaster/1807898081"
+    }
+   ]
   }
  ],
  "links": [
@@ -127,6 +598,10 @@
    "url": "https://www.youtube.com/channel/UCo0hOxb3MKL8VYNZfh8rIfQ"
   },
   {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/289240833"
+  },
+  {
    "type": "deezer",
    "url": "https://www.deezer.com/artist/7166718"
   },
@@ -139,5 +614,9 @@
  "deezer_tried": "2026-12-16",
  "deezer_id": 7166718,
  "jp_titles": {},
- "icon": "https://cdn-images.dzcdn.net/images/artist/3629db8906d6e8cca5c7988b34ececbd/250x250-000000-80-0-0.jpg"
+ "icon": "https://cdn-images.dzcdn.net/images/artist/3629db8906d6e8cca5c7988b34ececbd/250x250-000000-80-0-0.jpg",
+ "apple_tried": "2026-12-17",
+ "apple_ids": [
+  289240833
+ ]
 }

@@ -12,6 +12,17 @@
  "added": "2026-12-16",
  "releases": [
   {
+   "title": "Joker",
+   "kind": "Single",
+   "date": "2024-10-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/joker-single/1771762812"
+    }
+   ]
+  },
+  {
    "title": "6 Knot",
    "kind": "EP",
    "date": "2022-12-07",
@@ -27,6 +38,50 @@
    ]
   },
   {
+   "title": "レプリカント(絶滅危惧種)",
+   "kind": "Single",
+   "date": "2022-07-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%AC%E3%83%97%E3%83%AA%E3%82%AB%E3%83%B3%E3%83%88-%E7%B5%B6%E6%BB%85%E5%8D%B1%E6%83%A7%E7%A8%AE-single/1629573117"
+    }
+   ]
+  },
+  {
+   "title": "HERO",
+   "kind": "Single",
+   "date": "2021-08-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hero-single/1579528750"
+    }
+   ]
+  },
+  {
+   "title": "Over The Pain",
+   "kind": "Single",
+   "date": "2021-03-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/over-the-pain-single/1558053201"
+    }
+   ]
+  },
+  {
+   "title": "Junction",
+   "kind": "Single",
+   "date": "2021-02-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/junction-single/1552871855"
+    }
+   ]
+  },
+  {
    "title": "Emergence",
    "kind": "Album",
    "date": "2020-10-07",
@@ -38,6 +93,65 @@
     {
      "type": "mora",
      "url": "https://mora.jp/package/43000074/TCJPR0000693062/"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/emergence/1534275359"
+    }
+   ]
+  },
+  {
+   "title": "Red Burn",
+   "kind": "Single",
+   "date": "2020-07-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/red-burn-single/1522026571"
+    }
+   ]
+  },
+  {
+   "title": "ヌード / sNow letteR",
+   "kind": "EP",
+   "date": "2019-11-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%8C%E3%83%BC%E3%83%89-snow-letter-ep/1487604824"
+    }
+   ]
+  },
+  {
+   "title": "TRAJECTORY -キセキ-",
+   "kind": "Single",
+   "date": "2019-07-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/trajectory-%E3%82%AD%E3%82%BB%E3%82%AD-single/1471407371"
+    }
+   ]
+  },
+  {
+   "title": "Red Burn/TRAJECTORY-キセキ-",
+   "kind": "EP",
+   "date": "2019-07-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/red-burn-trajectory-%E3%82%AD%E3%82%BB%E3%82%AD-ep/1528148345"
+    }
+   ]
+  },
+  {
+   "title": "re:life / ユートピア",
+   "kind": "EP",
+   "date": "2019-05-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/re-life-%E3%83%A6%E3%83%BC%E3%83%88%E3%83%94%E3%82%A2-ep/1463167937"
     }
    ]
   },
@@ -45,7 +159,12 @@
    "title": "I AM Ready!",
    "kind": "Album",
    "date": "2018-11-28",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-am-ready/1441868922"
+    }
+   ]
   },
   {
    "title": "tribute to ...",
@@ -104,6 +223,10 @@
    "url": "https://www.youtube.com/channel/UCQmHrrshM_ubfC8fHKqQc_A"
   },
   {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/518930641"
+  },
+  {
    "type": "mora",
    "url": "https://mora.jp/artist/1080993/"
   },
@@ -116,5 +239,9 @@
  "deezer_id": 53962302,
  "icon": "https://cdn-images.dzcdn.net/images/artist/2e3b41c4a5c2888f8ecd44dcaf6ccb4e/250x250-000000-80-0-0.jpg",
  "deezer_tried": "2026-12-16",
- "jp_titles": {}
+ "jp_titles": {},
+ "apple_tried": "2026-12-17",
+ "apple_ids": [
+  518930641
+ ]
 }

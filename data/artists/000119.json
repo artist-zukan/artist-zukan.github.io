@@ -12,28 +12,180 @@
  "added": "2026-12-16",
  "releases": [
   {
+   "title": "Before the Shooting Star Disappears",
+   "kind": "Single",
+   "date": "2025-07-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/before-the-shooting-star-disappears-single/1824351037"
+    }
+   ]
+  },
+  {
+   "title": "The True Nature of Youth",
+   "kind": "Single",
+   "date": "2025-03-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-true-nature-of-youth-single/1800416640"
+    }
+   ]
+  },
+  {
+   "title": "Summer Again and Again (Studio Ver.)",
+   "kind": "Single",
+   "date": "2024-07-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/summer-again-and-again-studio-ver-single/1755568575"
+    }
+   ]
+  },
+  {
+   "title": "紙とペン",
+   "kind": "Single",
+   "date": "2022-08-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%B4%99%E3%81%A8%E3%83%9A%E3%83%B3-single/1636469841"
+    }
+   ]
+  },
+  {
+   "title": "凪を探す (feat. 倉井夏樹)",
+   "kind": "Single",
+   "date": "2022-07-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%87%AA%E3%82%92%E6%8E%A2%E3%81%99-feat-%E5%80%89%E4%BA%95%E5%A4%8F%E6%A8%B9-single/1630148087"
+    }
+   ]
+  },
+  {
+   "title": "NIGHT SONGS",
+   "kind": "Album",
+   "date": "2022-06-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/night-songs/1627685004"
+    }
+   ]
+  },
+  {
+   "title": "Minimal",
+   "kind": "Single",
+   "date": "2022-06-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/minimal-single/1627951174"
+    }
+   ]
+  },
+  {
+   "title": "SIREN",
+   "kind": "Album",
+   "date": "2017-07-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/siren/1281383741"
+    }
+   ]
+  },
+  {
+   "title": "真夜中の散歩",
+   "kind": "Album",
+   "date": "2016-10-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%9C%9F%E5%A4%9C%E4%B8%AD%E3%81%AE%E6%95%A3%E6%AD%A9/1161284081"
+    }
+   ]
+  },
+  {
+   "title": "月の指揮者",
+   "kind": "Album",
+   "date": "2014-10-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%9C%88%E3%81%AE%E6%8C%87%E6%8F%AE%E8%80%85/923886029"
+    }
+   ]
+  },
+  {
    "title": "birth",
    "kind": "Album",
    "date": "2013-06-05",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/birth-ep/648918668"
+    }
+   ]
+  },
+  {
+   "title": "Hirosawa Tadashi Trio Live  - echo chamber -",
+   "kind": "Album",
+   "date": "2012-11-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hirosawa-tadashi-trio-live-echo-chamber/578604340"
+    }
+   ]
   },
   {
    "title": "ジャメヴ",
    "kind": "Album",
    "date": "2011-09-28",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B8%E3%83%A3%E3%83%A1%E3%83%B4/463684382"
+    }
+   ]
+  },
+  {
+   "title": "Hikari",
+   "kind": "Single",
+   "date": "2011-08-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hikari-single/455862032"
+    }
+   ]
   },
   {
    "title": "雷鳴",
    "kind": "Album",
    "date": "2010-10-06",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%9B%B7%E9%B3%B4/394096094"
+    }
+   ]
   },
   {
    "title": "Baby, it’s time",
    "kind": "Single",
    "date": "2008-12-03",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/baby-its-time-ep/296498316"
+    }
+   ]
   },
   {
    "title": "サフランの花火",
@@ -42,16 +194,59 @@
    "links": []
   },
   {
+   "title": "サフランの花火 (弾き語りver.)",
+   "kind": "Single",
+   "date": "2007-12-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B5%E3%83%95%E3%83%A9%E3%83%B3%E3%81%AE%E8%8A%B1%E7%81%AB-%E5%BC%BE%E3%81%8D%E8%AA%9E%E3%82%8Aver-sinle-single/268934927"
+    }
+   ]
+  },
+  {
    "title": "アイヲシル",
    "kind": "Album",
    "date": "2007-06-20",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A2%E3%82%A4%E3%83%B2%E3%82%B7%E3%83%AB/257565591"
+    }
+   ]
+  },
+  {
+   "title": "夢色バス",
+   "kind": "EP",
+   "date": "2007-04-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%A2%E8%89%B2%E3%83%90%E3%82%B9-ep/251463096"
+    }
+   ]
+  },
+  {
+   "title": "夢の中で君が泣いてた",
+   "kind": "EP",
+   "date": "2007-04-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%A2%E3%81%AE%E4%B8%AD%E3%81%A7%E5%90%9B%E3%81%8C%E6%B3%A3%E3%81%84%E3%81%A6%E3%81%9F-ep/251463553"
+    }
+   ]
   },
   {
    "title": "虹のつづき／桜の絨毯に乗って",
    "kind": "Single",
    "date": "2007-01-24",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%99%B9%E3%81%AE%E3%81%A4%E3%81%A5%E3%81%8D-%E6%A1%9C%E3%81%AE%E7%B5%A8%E6%AF%AF%E3%81%AB%E4%B9%97%E3%81%A3%E3%81%A6-ep/251463287"
+    }
+   ]
   },
   {
    "title": "869本目のアーチ",
@@ -60,16 +255,43 @@
    "links": []
   },
   {
+   "title": "869 Honmeno Arch",
+   "kind": "Album",
+   "date": "2006-06-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/869-honmeno-arch/157187266"
+    }
+   ]
+  },
+  {
    "title": "右手に夕焼け　左手に朝焼け",
    "kind": "Single",
    "date": "2006-05-10",
    "links": []
   },
   {
+   "title": "Migiteni Yuuyake Hidariteni Asayake",
+   "kind": "EP",
+   "date": "2006-05-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/migiteni-yuuyake-hidariteni-asayake-ep/152130608"
+    }
+   ]
+  },
+  {
    "title": "FRIENDS UNPLUGGED",
    "kind": "Album",
    "date": "2003-11-27",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/friends-unplugged/716038227"
+    }
+   ]
   },
   {
    "title": "理想郷",
@@ -78,10 +300,32 @@
    "links": []
   },
   {
+   "title": "Risoukyo",
+   "kind": "Album",
+   "date": "2003-02-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/risoukyo/720380414"
+    }
+   ]
+  },
+  {
    "title": "星空の向こう側",
    "kind": "Single",
    "date": "2003-01-16",
    "links": []
+  },
+  {
+   "title": "Yorokobi No Uta",
+   "kind": "Album",
+   "date": "2002-02-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yorokobi-no-uta/720426655"
+    }
+   ]
   },
   {
    "title": "愛の時代",
@@ -104,6 +348,10 @@
    "url": "https://www.facebook.com/tadashi.hirosawa"
   },
   {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/152130614"
+  },
+  {
    "type": "deezer",
    "url": "https://www.deezer.com/artist/4806700"
   },
@@ -116,5 +364,9 @@
  "deezer_tried": "2026-12-16",
  "deezer_id": 4806700,
  "jp_titles": {},
- "icon": "https://cdn-images.dzcdn.net/images/artist/41e346cba6c48e0475253d236c7f68aa/250x250-000000-80-0-0.jpg"
+ "icon": "https://cdn-images.dzcdn.net/images/artist/41e346cba6c48e0475253d236c7f68aa/250x250-000000-80-0-0.jpg",
+ "apple_tried": "2026-12-17",
+ "apple_ids": [
+  152130614
+ ]
 }

@@ -1,12 +1,12 @@
 {
  "id": 8,
  "name": "やなぎなぎ",
- "kana": "やなぎ なぎ",
- "roma": "Yanagi Nagi",
+ "kana": "やなぎなぎ",
+ "roma": "yanaginagi",
  "genres": [
   "ssw"
  ],
- "pref": null,
+ "pref": "大阪府",
  "qid": "Q1058548",
  "mbid": "eeacda09-891d-4367-b9cc-c6371c96d4d9",
  "added": "2026-12-16",
@@ -703,7 +703,7 @@
    ]
   },
   {
-   "title": "約束はいらない - from CrosSing",
+   "title": "約束はいらない",
    "kind": "Single",
    "date": "2024-06-26",
    "links": [
@@ -722,17 +722,6 @@
     {
      "type": "deezer",
      "url": "https://www.deezer.com/album/596682082"
-    }
-   ]
-  },
-  {
-   "title": "約束はいらない",
-   "kind": "Single",
-   "date": "2024-06-26",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/%E7%B4%84%E6%9D%9F%E3%81%AF%E3%81%84%E3%82%89%E3%81%AA%E3%81%84-from-crossing-single/1750202810"
     }
    ]
   },
@@ -1719,13 +1708,13 @@
    ]
   },
   {
-   "title": "やなぎなぎ ベストアルバム -MUSEUM-",
+   "title": "やなぎなぎ ベストアルバム",
    "kind": "Album",
    "date": "2019-01-09",
    "links": []
   },
   {
-   "title": "やなぎなぎ ベストアルバム -LIBRARY-",
+   "title": "やなぎなぎ ベストアルバム",
    "kind": "Album",
    "date": "2019-01-09",
    "links": []
@@ -2046,7 +2035,7 @@
    ]
   },
   {
-   "title": "あの夏で待ってる 特別編 -THEME SONGS-",
+   "title": "あの夏で待ってる 特別編",
    "kind": "Single",
    "date": "2014-08-29",
    "links": [
@@ -2395,7 +2384,7 @@
    ]
   }
  ],
- "icon": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051743097c5162339dd2af6eb8aaa",
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051743097c5162339dd2af6eb8aaa",
  "links": [
   {
    "type": "official",
@@ -2440,9 +2429,13 @@
   {
    "type": "tidal",
    "url": "https://tidal.com/artist/37296586"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%84%E3%81%AA%E3%81%8E%E3%81%AA%E3%81%8E"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "deezer_tried": "2026-12-16",
  "deezer_id": 51293312,
  "jp_titles": {
@@ -2462,5 +2455,550 @@
   "2014-02-19": "三つ葉の結びめ",
   "2014-08-29": "あの夏で待ってる 特別編 -THEME SONGS- Ray「季節のシャッター」/やなぎなぎ「point at infinity」",
   "2013-04-17": "ユキトキ"
+ },
+ "tracks": {
+  "1872929062": [
+   "Green Light",
+   "ファセット",
+   "星年",
+   "ふたりのはじまり",
+   "花笑み",
+   "hearts in the air",
+   "We don't know",
+   "イチとイチ",
+   "同じ夢を",
+   "カンシュ",
+   "ふたりのヴィリジアンド"
+  ],
+  "1878067730": [
+   "第五の季節 (Tyrant Remix)"
+  ],
+  "1862379911": [
+   "Kiss You Goodnight"
+  ],
+  "1862375040": [
+   "燃えかすの賛歌"
+  ],
+  "1862375208": [
+   "第五の季節"
+  ],
+  "1862375300": [
+   "この恋は事件だ"
+  ],
+  "1854299392": [
+   "死にゆく季節のきみへ",
+   "幻想都市",
+   "くそ暑い日の誓い",
+   "ワルキューレの叙事詩",
+   "Bougainvillea",
+   "忘れられた線路",
+   "Asian Soul",
+   "さよならアーリーサマー",
+   "シヴァ",
+   "Good Night Seven Seas",
+   "Sailing Ship",
+   "太陽航路",
+   "Welcome to the Front Line!",
+   "オールトの雲"
+  ],
+  "1836483508": [
+   "ties",
+   "ties (game size)",
+   "ties (instrumental)"
+  ],
+  "1833827289": [
+   "夏の住処"
+  ],
+  "1829348490": [
+   "太陽航路"
+  ],
+  "1817536772": [
+   "ジャム",
+   "仔猫と雨",
+   "虹彩",
+   "ぼくのともだち",
+   "片割れ月",
+   "花のいのち",
+   "あなたの住み処",
+   "真秋の海",
+   "くじらぐも",
+   "空の瞬き",
+   "君が眠る空",
+   "tulpa"
+  ],
+  "1802191552": [
+   "SugaRiddle",
+   "SugaRiddle (Instrumental)"
+  ],
+  "1799549870": [
+   "オールトの雲"
+  ],
+  "1796362341": [
+   "Goodnight Seven Seas"
+  ],
+  "1794683654": [
+   "死にゆく季節のきみへ (Mement Remix)"
+  ],
+  "1794057250": [
+   "Sad Creature (Luminous Remix)"
+  ],
+  "1788898413": [
+   "さよならアーリーサマー"
+  ],
+  "1788897703": [
+   "Asian Soul"
+  ],
+  "1786482884": [
+   "忘れられた線路"
+  ],
+  "1786483132": [
+   "Burn My Universe (Ablaze Remix)"
+  ],
+  "1784640317": [
+   "シヴァ (Glacier Remix)"
+  ],
+  "1780285871": [
+   "インドラ (Superstorm Remix)"
+  ],
+  "1779851482": [
+   "きみの横顔 (Pathos Remix)"
+  ],
+  "1779849405": [
+   "幻想都市 (Urban Mirage Remix)"
+  ],
+  "1776741011": [
+   "銀河旅団 (Trip To The Galaxy Remix)"
+  ],
+  "1776741483": [
+   "Particle Effect (Aspire Remix)"
+  ],
+  "1776580396": [
+   "星の墓標 (Atlas Remix)"
+  ],
+  "1774128024": [
+   "Indigo in Blue (Uniform Remix)"
+  ],
+  "1772851398": [
+   "Everlasting Night (Echoing Remix)"
+  ],
+  "1750202810": [
+   "約束はいらない"
+  ],
+  "1751629147": [],
+  "1801487033": [
+   "明日の話",
+   "明日の話(ショートサイズ)"
+  ],
+  "1734742763": [],
+  "1804602151": [
+   "guideroid",
+   "色覚醒",
+   "ユキハルアメ",
+   "ルーキーシーフ",
+   "標火",
+   "命火",
+   "picky about you",
+   "私とクーリエ",
+   "Partie de tom monde",
+   "homeward journey",
+   "アートラウンジ",
+   "Blank"
+  ],
+  "1715780021": [
+   "オーバーレイ・ワールド"
+  ],
+  "1707137644": [],
+  "1707137641": [],
+  "1804595061": [
+   "命火",
+   "豆粒タイムライン",
+   "流星を待つ",
+   "命火[Instrumental]",
+   "豆粒タイムライン[Instrumental]",
+   "流星を待つ[Instrumental]"
+  ],
+  "1680471436": [],
+  "1804649742": [
+   "ユキハルアメ"
+  ],
+  "1681966422": [
+   "Re: searchlight"
+  ],
+  "1804598032": [
+   "Branch",
+   "dream puff",
+   "just another day",
+   "Echo",
+   "oversupply",
+   "more than enough",
+   "brand new world,brand new me",
+   "For good",
+   "fugacious",
+   "without a Branch"
+  ],
+  "1801468609": [
+   "For good"
+  ],
+  "1652007078": [
+   "夏気球"
+  ],
+  "1671042551": [
+   "花火星",
+   "夕さらず",
+   "夏のステラ",
+   "夕さらず (Instrumental)",
+   "夏のステラ (Instrumental)"
+  ],
+  "1756700825": [
+   "Before I Rise",
+   "Burn My Universe",
+   "Everlasting Night",
+   "星の墓標",
+   "Indigo in Blue",
+   "Sad Creature",
+   "夏気球",
+   "Particle Effect",
+   "銀河旅団",
+   "インドラ",
+   "Light Years",
+   "きみの横顔",
+   "White Spell"
+  ],
+  "1804604633": [
+   "more than enough"
+  ],
+  "1647765742": [
+   "インドラ"
+  ],
+  "1647127682": [
+   "銀河旅団"
+  ],
+  "1644323988": [
+   "Particle Effect"
+  ],
+  "1637053087": [],
+  "1639100737": [
+   "Light Years"
+  ],
+  "1637379939": [
+   "星の墓標"
+  ],
+  "1634786202": [
+   "Sad Creature"
+  ],
+  "1633589770": [
+   "きみの横顔"
+  ],
+  "1631502392": [
+   "Indigo in Blue"
+  ],
+  "1629371597": [],
+  "1628810438": [
+   "White Spell"
+  ],
+  "1627850686": [
+   "Everlasting Night"
+  ],
+  "1626318571": [
+   "Burn My Universe"
+  ],
+  "1625994773": [
+   "Before I Rise"
+  ],
+  "1618887358": [],
+  "1804605682": [
+   "Roundabout",
+   "メルト 10th ANNIVERSARY MIX",
+   "芽ぐみの雨",
+   "宝石の生まれるとき",
+   "melee",
+   "飛べない魔法使い",
+   "恋文",
+   "オールトの夢",
+   "未明の君と薄明の魔法",
+   "三つ葉の結びめ",
+   "終わりの世界から",
+   "君という神話",
+   "Tachyon",
+   "ビードロ模様",
+   "深遠",
+   "CorLeonis"
+  ],
+  "1599441909": [],
+  "1591142332": [],
+  "1804677391": [
+   "標火"
+  ],
+  "1779190436": [
+   "夏凪ぎ",
+   "宝物になった日",
+   "夏凪ぎ (Episode 9 Ver.)",
+   "宝物になった日 (Episode 5 Ver.)",
+   "夏凪ぎ (Instrumental)",
+   "宝物になった日 (Instrumental)"
+  ],
+  "1541279718": [],
+  "1539084823": [
+   "君という神話",
+   "Goodbye Seven Seas",
+   "君という神話 (Instrumental)",
+   "Goodbye Seven Seas (Instrumental)"
+  ],
+  "1515884965": [],
+  "1498066607": [
+   "宝石の生まれるとき",
+   "透明の国",
+   "宝石の生まれるとき inst",
+   "透明の国 inst"
+  ],
+  "1804675157": [
+   "キミミクリ",
+   "インテンション・プロペラント",
+   "color capsule",
+   "音のない夢",
+   "in flight",
+   "halo effect",
+   "Surrealisme",
+   "真実の羽根",
+   "Rain",
+   "想像の君",
+   "鱗翅目標本",
+   "helvetica",
+   "link",
+   "replica"
+  ],
+  "1804676808": [
+   "over and over",
+   "point at infinity",
+   "continue",
+   "トコハナ",
+   "Zoetrope",
+   "Ambivalentidea",
+   "瞑目の彼方",
+   "アクアテラリウム",
+   "mnemonic",
+   "オラリオン",
+   "Sweet Track",
+   "未明の君と薄明の魔法",
+   "砂糖玉の月",
+   "ターミナル",
+   "ビードロ模様"
+  ],
+  "1805000393": [
+   "ユキトキ",
+   "here and there",
+   "テトラゴン",
+   "時間は窓の向こう側",
+   "ラテラリティ",
+   "カザキリ",
+   "間遠い未来",
+   "無形のアウトライン",
+   "Esse",
+   "クロスロード",
+   "BiblioMonster",
+   "三つ葉の結びめ",
+   "夜明けの光をあつめながら",
+   "春擬き",
+   "You can count on me"
+  ],
+  "1439539062": [],
+  "1385908430": [],
+  "1346473629": [],
+  "1804640713": [
+   "snowglobe",
+   "時間は窓の向こう側",
+   "over and over",
+   "here and there",
+   "スーパーヒーロー",
+   "あなたはサキュレント",
+   "海を込めて",
+   "瞑目の彼方",
+   "砂糖玉の月",
+   "relaxin'soup feat. DJみそしるとMCごはん",
+   "目覚めの岸辺",
+   "夜明けの光をあつめながら",
+   "natte"
+  ],
+  "1328575595": [
+   "メルト 10th ANNIVERSARY MIX"
+  ],
+  "1298936037": [],
+  "1298933931": [],
+  "1261718332": [],
+  "1144060929": [],
+  "1804665801": [
+   "Follow My Tracks",
+   "春擬き",
+   "キャメルバックの街",
+   "rooter's song",
+   "パラレルエレベーター",
+   "モノクローム・サイレントシティ",
+   "オラリオン",
+   "夜天幕",
+   "ワンルームトラベル",
+   "カザキリ",
+   "未来ペンシル",
+   "ターミナル",
+   "どこにも行かない"
+  ],
+  "1082281407": [],
+  "1804662539": [
+   "オラリオン",
+   "zoon politikon",
+   "オラリオン<instrumental>",
+   "zoon politikon<instrumental>"
+  ],
+  "1002318641": [],
+  "1057512921": [
+   "foe (PlayStation Vita「ノルン+ノネット ラスト イーラ」OPテーマ)",
+   "skyscape (PlayStation Vita「ノルン+ノネット ラスト イーラ」EDテーマ)",
+   "foe (Instrumental)",
+   "skyscape (Instrumental)"
+  ],
+  "947691563": [],
+  "938600049": [],
+  "905861421": [],
+  "1804639918": [
+   "Esse"
+  ],
+  "1804657175": [
+   "トコハナ",
+   "忘れない為に",
+   "クロスロード",
+   "トコハナ<instrumental>",
+   "忘れない為に<instrumental>",
+   "クロスロード<instrumental>"
+  ],
+  "1804643822": [
+   "三つ葉の結びめ (TVサイズ)"
+  ],
+  "1801642578": [
+   "トコハナ (TVサイズ)"
+  ],
+  "1804642801": [
+   "三つ葉の結びめ",
+   "インテンション・プロペラント",
+   "unjour",
+   "三つ葉の結びめ<instrumental>",
+   "インテンション・プロペラント<instrumental>",
+   "unjour<instrumental>"
+  ],
+  "1804626180": [
+   "アクアテラリウム",
+   "mnemonic",
+   "You can count on me",
+   "アクアテラリウム<instrumental>",
+   "mnemonic<instrumental>",
+   "You can count on me<instrumental>"
+  ],
+  "1804638917": [
+   "本当",
+   "ユキトキ",
+   "青のパレード",
+   "concent",
+   "helvetica",
+   "Ambivalentidea",
+   "euaru",
+   "Zoetrope",
+   "ラテラリティ",
+   "ストレンジアトラクター",
+   "クオリア",
+   "トランスルーセント",
+   "ビードロ模様",
+   "嘘"
+  ],
+  "648688923": [
+   "砂時計は空の空"
+  ],
+  "648697182": [
+   "Many Universes (PSP用ゲーム「NORN9 ノルン+ノネット」EDテーマ)"
+  ],
+  "1468080955": [
+   "melee(Game Ver.)",
+   "砂時計は空の空(Game Ver.)",
+   "many universes(Game Ver.)"
+  ],
+  "648685059": [
+   "Melee (PSP用ゲーム「NORN9 ノルン+ノネット」OPテーマ)"
+  ],
+  "628264620": [],
+  "1804630352": [
+   "Zoetrope",
+   "星々の渡り鳥",
+   "replica",
+   "Zoetrope<instrumental>",
+   "星々の渡り鳥<instrumental>",
+   "replica<instrumental>"
+  ],
+  "1801591642": [
+   "Zoetrope (TVサイズ)"
+  ],
+  "1804623095": [
+   "アクアテラリウム (TVサイズ)"
+  ],
+  "570619617": [],
+  "1804635086": [
+   "ラテラリティ",
+   "真実の羽根",
+   "link",
+   "ラテラリティ<instrumental>",
+   "真実の羽根<instrumental>",
+   "link<instrumental>"
+  ],
+  "1804626755": [
+   "Ambivalentidea",
+   "白くやわらかな花",
+   "halo effect",
+   "Ambivalentidea<instrumental>",
+   "白くやわらかな花<instrumental>",
+   "halo effect<instrumental>"
+  ],
+  "870436639": [
+   "終わりの世界から",
+   "ふたりだけのArk",
+   "Killer Song",
+   "Flower Garden",
+   "無敵のSoldier",
+   "凍る夢",
+   "Executionerの恋",
+   "とある海賊王の気まぐれ",
+   "雪の降らない星",
+   "火吹き山の魔法使い",
+   "Last Smile",
+   "Heroの条件",
+   "この惑星のBirthday Song"
+  ],
+  "1804597986": [
+   "ビードロ模様",
+   "concent",
+   "ビードロ模様<instrumental>",
+   "concent<instrumental>"
+  ],
+  "1801574691": [
+   "ラテラリティ (TVサイズ)"
+  ],
+  "1804672984": [
+   "芽ぐみの雨",
+   "彼は誰星",
+   "芽ぐみの雨<instrumental>",
+   "彼は誰星<instrumental>"
+  ],
+  "1804670247": [
+   "芽ぐみの雨(TVsize)"
+  ],
+  "1804678445": [
+   "Re",
+   "asterhythm",
+   "宝石の生まれるとき",
+   "今日もデジは猫のふり",
+   "voke",
+   "Special Pack!",
+   "芽ぐみの雨",
+   "out of the blue",
+   "209415",
+   "アウトサイダー",
+   "エメラロタイプ",
+   "Birth"
+  ]
  }
 }

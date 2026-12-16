@@ -12,6 +12,138 @@
  "added": "2026-12-16",
  "releases": [
   {
+   "title": "Stand by Me",
+   "kind": "Single",
+   "date": "2025-11-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/stand-by-me-single/1849048362"
+    }
+   ]
+  },
+  {
+   "title": "Golden Best Missa Johnouchi",
+   "kind": "Album",
+   "date": "2025-09-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/golden-best-missa-johnouchi/1867437004"
+    }
+   ]
+  },
+  {
+   "title": "聖なる予言 Holy prediction",
+   "kind": "Album",
+   "date": "2022-12-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%81%96%E3%81%AA%E3%82%8B%E4%BA%88%E8%A8%80-holy-prediction/1653705322"
+    }
+   ]
+  },
+  {
+   "title": "BLAST FROM MY PAST",
+   "kind": "Album",
+   "date": "2020-12-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/blast-from-my-past/1537351698"
+    }
+   ]
+  },
+  {
+   "title": "気まぐれ白書",
+   "kind": "Single",
+   "date": "2020-10-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B0%97%E3%81%BE%E3%81%90%E3%82%8C%E7%99%BD%E6%9B%B8-single/1533181771"
+    }
+   ]
+  },
+  {
+   "title": "私の存在の意味",
+   "kind": "Single",
+   "date": "2020-09-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%A7%81%E3%81%AE%E5%AD%98%E5%9C%A8%E3%81%AE%E6%84%8F%E5%91%B3-single/1529386394"
+    }
+   ]
+  },
+  {
+   "title": "Il Pleure dans mon coeur〜心の雨〜",
+   "kind": "Single",
+   "date": "2020-09-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/il-pleure-dans-mon-coeur-%E5%BF%83%E3%81%AE%E9%9B%A8-single/1529386226"
+    }
+   ]
+  },
+  {
+   "title": "Avec ton sourire〜微笑む君と",
+   "kind": "Album",
+   "date": "2019-11-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/avec-ton-sourire-%E5%BE%AE%E7%AC%91%E3%82%80%E5%90%9B%E3%81%A8/1485680258"
+    }
+   ]
+  },
+  {
+   "title": "もう一度会いたい ~Beautiful place~",
+   "kind": "Album",
+   "date": "2017-08-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%82%E3%81%86%E4%B8%80%E5%BA%A6%E4%BC%9A%E3%81%84%E3%81%9F%E3%81%84-beautiful-place/1411145725"
+    }
+   ]
+  },
+  {
+   "title": "風景の音~Sketches of scenery",
+   "kind": "Album",
+   "date": "2016-03-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%A2%A8%E6%99%AF%E3%81%AE%E9%9F%B3-sketches-of-scenery/1411837941"
+    }
+   ]
+  },
+  {
+   "title": "かけがえのない日々~Irreplaceable days",
+   "kind": "Album",
+   "date": "2012-12-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%8B%E3%81%91%E3%81%8C%E3%81%88%E3%81%AE%E3%81%AA%E3%81%84%E6%97%A5%E3%80%85-irreplaceable-days/1411840546"
+    }
+   ]
+  },
+  {
+   "title": "追遠 ~ SPIRITUAL DISCOVERY",
+   "kind": "Album",
+   "date": "2009-10-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%BF%BD%E9%81%A0-spiritual-discovery/371616350"
+    }
+   ]
+  },
+  {
    "title": "Spiritual Discovery",
    "kind": "Album",
    "date": "2009-10-21",
@@ -40,7 +172,12 @@
    "title": "Evening",
    "kind": "Album",
    "date": "2005",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/evening/432036081"
+    }
+   ]
   },
   {
    "title": "Kataribe",
@@ -54,10 +191,37 @@
    ]
   },
   {
+   "title": "Kurenai",
+   "kind": "Album",
+   "date": "2003-09-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kurenai/98427527"
+    }
+   ]
+  },
+  {
    "title": "Kuge",
    "kind": "Album",
    "date": "2003",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kuge/21489496"
+    }
+   ]
+  },
+  {
+   "title": "Road to Oasis",
+   "kind": "Album",
+   "date": "2002-02-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/road-to-oasis/98314818"
+    }
+   ]
   },
   {
    "title": "華 II: Road to Oasis",
@@ -72,28 +236,214 @@
    "links": []
   },
   {
+   "title": "Asian Blossoms",
+   "kind": "Album",
+   "date": "2000-06-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/asian-blossoms/98310600"
+    }
+   ]
+  },
+  {
    "title": "華: Asian Blossoms",
    "kind": "Album",
    "date": "2000-03-18",
    "links": []
   },
   {
+   "title": "TBS Kei TV Drama 3 Nen B Gumi Kinpachi Sensei Original Sound Track",
+   "kind": "Album",
+   "date": "2000-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tbs-kei-tv-drama-3-nen-b-gumi-kinpachi-sensei-original/1442873497"
+    }
+   ]
+  },
+  {
+   "title": "Parfum de Missà: Best Selection",
+   "kind": "Album",
+   "date": "1994-12-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/parfum-de-miss%C3%A0-best-selection/1867437238"
+    }
+   ]
+  },
+  {
+   "title": "Le Courage",
+   "kind": "Album",
+   "date": "1993-09-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/le-courage/1867437357"
+    }
+   ]
+  },
+  {
+   "title": "Kagi",
+   "kind": "Single",
+   "date": "1993-07-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kagi-single/1867436464"
+    }
+   ]
+  },
+  {
+   "title": "Mon Chéri (+3)",
+   "kind": "Album",
+   "date": "1992-07-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mon-ch%C3%A9ri-3/1867437725"
+    }
+   ]
+  },
+  {
+   "title": "Ai No Chikara",
+   "kind": "Single",
+   "date": "1992-06-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ai-no-chikara-single/1867436309"
+    }
+   ]
+  },
+  {
+   "title": "La fantaisie",
+   "kind": "Album",
+   "date": "1991-04-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/la-fantaisie/1867441509"
+    }
+   ]
+  },
+  {
+   "title": "Saison Lointaine",
+   "kind": "Single",
+   "date": "1991-03-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/saison-lointaine-single/1867436423"
+    }
+   ]
+  },
+  {
    "title": "ciné nuance",
    "kind": "Album",
    "date": "1990-05-25",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cin%C3%A9-nuance/1867436965"
+    }
+   ]
+  },
+  {
+   "title": "Requiem",
+   "kind": "Single",
+   "date": "1990-04-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/requiem-single/1867436393"
+    }
+   ]
+  },
+  {
+   "title": "Aru Hareta Hi Ni",
+   "kind": "Single",
+   "date": "1989-04-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/aru-hareta-hi-ni-single/1867436466"
+    }
+   ]
   },
   {
    "title": "Café CLASSIQUE",
    "kind": "Album",
    "date": "1989-02-25",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/caf%C3%A9-classique/1867437321"
+    }
+   ]
+  },
+  {
+   "title": "Maiorita Tenshi (Remaster)",
+   "kind": "Single",
+   "date": "1988-12-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/maiorita-tenshi-remaster-single/1867436397"
+    }
+   ]
+  },
+  {
+   "title": "Dakishimete Once Again (2026 Remaster)",
+   "kind": "Single",
+   "date": "1988-09-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dakishimete-once-again-2026-remaster-single/1867436213"
+    }
+   ]
+  },
+  {
+   "title": "Dramagic (2026 Remaster)",
+   "kind": "Album",
+   "date": "1988-04-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dramagic-2026-remaster/1867437416"
+    }
+   ]
   },
   {
    "title": "Dramagic",
    "kind": "Album",
    "date": "1988-04-25",
    "links": []
+  },
+  {
+   "title": "Anokoro (2026 Remaster)",
+   "kind": "Single",
+   "date": "1988-01-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/anokoro-2026-remaster-single/1866886761"
+    }
+   ]
+  },
+  {
+   "title": "あの頃",
+   "kind": "Single",
+   "date": "1988-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%81%AE%E9%A0%83-single/1533181768"
+    }
+   ]
   }
  ],
  "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02aa71c46cb99d0ed1aca99960",
@@ -111,6 +461,10 @@
    "url": "https://open.spotify.com/artist/7MSfqDSr8drBGXsSUPgKZZ"
   },
   {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/75189253"
+  },
+  {
    "type": "deezer",
    "url": "https://www.deezer.com/artist/63327"
   },
@@ -122,5 +476,9 @@
  "updated": "2026-12-16",
  "deezer_tried": "2026-12-16",
  "deezer_id": 63327,
- "jp_titles": {}
+ "jp_titles": {},
+ "apple_tried": "2026-12-17",
+ "apple_ids": [
+  75189253
+ ]
 }

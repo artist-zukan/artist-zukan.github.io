@@ -69,7 +69,12 @@
    "title": "On Time",
    "kind": "Album",
    "date": "1989-10-21",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/on-time/1749270425"
+    }
+   ]
   },
   {
    "title": "言葉のない友情",
@@ -84,10 +89,26 @@
    "links": []
   },
   {
+   "title": "Yes We're Singles (2024 Remaster)",
+   "kind": "Album",
+   "date": "1988-11-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yes-were-singles-2024-remaster/1749261916"
+    }
+   ]
+  },
+  {
    "title": "Smooth Talk",
    "kind": "Album",
    "date": "1988-03-09",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/smooth-talk/1749256483"
+    }
+   ]
   },
   {
    "title": "Speed Of Light",
@@ -140,6 +161,10 @@
  ],
  "links": [
   {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/722746675"
+  },
+  {
    "type": "deezer",
    "url": "https://www.deezer.com/artist/51557862"
   }
@@ -148,5 +173,9 @@
  "deezer_id": 51557862,
  "icon": "https://cdn-images.dzcdn.net/images/artist/a4d0ea5b3ba29eb83196263232bf7608/250x250-000000-80-0-0.jpg",
  "deezer_tried": "2026-12-16",
- "jp_titles": {}
+ "jp_titles": {},
+ "apple_tried": "2026-12-17",
+ "apple_ids": [
+  722746675
+ ]
 }

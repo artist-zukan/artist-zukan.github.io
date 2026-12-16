@@ -26,7 +26,12 @@
    "title": "The Reborn Songs〜LEGEND〜",
    "kind": "Album",
    "date": "2013-05-29",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-reborn-songs-legend/652804764"
+    }
+   ]
   },
   {
    "title": "HOME RECORDING DEMO ARCHIVE SERIES VOL.8",
@@ -44,7 +49,12 @@
    "title": "HOME RECORDING DEMO ARCHIVE SERIES VOL.6",
    "kind": "Album",
    "date": "2011-02-23",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/home-recording-demo-archive-series-vol-6/6782861318"
+    }
+   ]
   },
   {
    "title": "HOME RECORDING DEMO ARCHIVE SERIES VOL.5",
@@ -62,31 +72,62 @@
    "title": "HOME RECORDING DEMO ARCHIVE SERIES VOL.3",
    "kind": "Album",
    "date": "2010-10-20",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/home-recording-demo-archive-series-vol-3/6782861718"
+    }
+   ]
   },
   {
    "title": "HOME RECORDING DEMO ARCHIVE SERIES VOL.2",
    "kind": "Album",
    "date": "2010-09-22",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/home-recording-demo-archive-series-vol-2/6782860864"
+    }
+   ]
   },
   {
    "title": "HOME RECORDING DEMO ARCHIVE SERIES VOL.1",
    "kind": "Album",
    "date": "2010-08-25",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/home-recording-demo-archive-series-vol-1/6782861942"
+    }
+   ]
   },
   {
    "title": "CHRONICLE 5&6+2",
    "kind": "Album",
    "date": "2010-01-30",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/chronicle5-6-2/386556996"
+    }
+   ]
   },
   {
    "title": "CHRONICLE 3&4+2",
    "kind": "Album",
    "date": "2009-02-18",
    "links": []
+  },
+  {
+   "title": "THANK YOU / HUNGRY",
+   "kind": "Single",
+   "date": "2009-02-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/thank-you-hungry-single/305301859"
+    }
+   ]
   },
   {
    "title": "レナ",
@@ -105,6 +146,182 @@
    "kind": "Album",
    "date": "2008-11-21",
    "links": []
+  },
+  {
+   "title": "CHRONICLE~vol.4",
+   "kind": "EP",
+   "date": "2008-09-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/chronicle-vol-4-ep/290783066"
+    }
+   ]
+  },
+  {
+   "title": "CHRONICLE ~ Vol. 3",
+   "kind": "EP",
+   "date": "2008-07-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/chronicle-vol-3-ep/284454861"
+    }
+   ]
+  },
+  {
+   "title": "GOOD",
+   "kind": "Single",
+   "date": "2008-03-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/good-single/275264823"
+    }
+   ]
+  },
+  {
+   "title": "LOVE",
+   "kind": "Single",
+   "date": "2008-01-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-single/273008823"
+    }
+   ]
+  },
+  {
+   "title": "HAPPY",
+   "kind": "Single",
+   "date": "2008-01-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/happy-single/272044028"
+    }
+   ]
+  },
+  {
+   "title": "CHRONICLE~vol.2",
+   "kind": "EP",
+   "date": "2007-05-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/chronicle-vol-2-ep/254007816"
+    }
+   ]
+  },
+  {
+   "title": "CHRONICLE ~クロニクル",
+   "kind": "EP",
+   "date": "2007-03-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/chronicle-%E3%82%AF%E3%83%AD%E3%83%8B%E3%82%AF%E3%83%AB-ep/217020634"
+    }
+   ]
+  },
+  {
+   "title": "希望のまち",
+   "kind": "Single",
+   "date": "2007-01-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%B8%8C%E6%9C%9B%E3%81%AE%E3%81%BE%E3%81%A1-single/212904918"
+    }
+   ]
+  },
+  {
+   "title": "Tantra (Japanese)",
+   "kind": "Single",
+   "date": "2006-09-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tantra-japanese-single/182193615"
+    }
+   ]
+  },
+  {
+   "title": "Tantra (English)",
+   "kind": "Single",
+   "date": "2006-09-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tantra-english-single/182218100"
+    }
+   ]
+  },
+  {
+   "title": "A Happy Life (Theme from \"Aoitori-No Tristar)",
+   "kind": "Single",
+   "date": "2006-05-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/a-happy-life-theme-from-aoitori-no-tristar-single/153387340"
+    }
+   ]
+  },
+  {
+   "title": "Encore Best 1995-2",
+   "kind": "Album",
+   "date": "2006-03-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/encore-best-1995-2/145523760"
+    }
+   ]
+  },
+  {
+   "title": "アンコール・ベスト・1995-1",
+   "kind": "Album",
+   "date": "2006-02-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A2%E3%83%B3%E3%82%B3%E3%83%BC%E3%83%AB-%E3%83%99%E3%82%B9%E3%83%88-1995-1/121598851"
+    }
+   ]
+  },
+  {
+   "title": "Gandhara (Tantra Ver.) [Japanese]",
+   "kind": "Single",
+   "date": "2006-02-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/gandhara-tantra-ver-japanese-single/121066618"
+    }
+   ]
+  },
+  {
+   "title": "Gandhara (Tantra Version) [English Version]",
+   "kind": "Single",
+   "date": "2006-01-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/gandhara-tantra-version-english-version-single/110549667"
+    }
+   ]
+  },
+  {
+   "title": "銀河鉄道999 BEST 4 SONGS",
+   "kind": "EP",
+   "date": "2005-07-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%8A%80%E6%B2%B3%E9%89%84%E9%81%93999-best-4-songs-ep/110550666"
+    }
+   ]
   },
   {
    "title": "「蒼い海のトリスティア」エンディングテーマソング〜A Happy Life/タケカワユキヒデ",
@@ -137,6 +354,28 @@
    "links": []
   },
   {
+   "title": "Lyena",
+   "kind": "Album",
+   "date": "1993-11-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lyena/1713017075"
+    }
+   ]
+  },
+  {
+   "title": "Hashiri Saru Romance",
+   "kind": "Album",
+   "date": "1993-10-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hashiri-saru-romance/1713016964"
+    }
+   ]
+  },
+  {
    "title": "誇りの報酬 MUSIC FILE",
    "kind": "Album",
    "date": "1993-07-01",
@@ -155,10 +394,43 @@
    "links": []
   },
   {
+   "title": "予感",
+   "kind": "Album",
+   "date": "1990-09-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%BA%88%E6%84%9F/1844791954"
+    }
+   ]
+  },
+  {
+   "title": "I LOVE YOU",
+   "kind": "Album",
+   "date": "1989-07-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-love-you/1844792549"
+    }
+   ]
+  },
+  {
    "title": "ドント・ターン・バック",
    "kind": "Album",
    "date": "1986-03-31",
    "links": []
+  },
+  {
+   "title": "Don't Turn Back",
+   "kind": "Album",
+   "date": "1986-01-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dont-turn-back/1713007097"
+    }
+   ]
   },
   {
    "title": "泥棒日記",
@@ -215,10 +487,18 @@
    "url": "https://x.com/takekawa_staff"
   },
   {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/110549317"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E3%82%BF%E3%82%B1%E3%82%AB%E3%83%AF%E3%83%A6%E3%82%AD%E3%83%92%E3%83%87"
   }
  ],
  "updated": "2026-12-16",
- "deezer_tried": "2026-12-16"
+ "deezer_tried": "2026-12-16",
+ "apple_tried": "2026-12-17",
+ "apple_ids": [
+  110549317
+ ]
 }

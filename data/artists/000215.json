@@ -12,40 +12,202 @@
  "added": "2026-12-16",
  "releases": [
   {
+   "title": "Magical Music",
+   "kind": "EP",
+   "date": "2026-06-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/magical-music-ep/6779522178"
+    }
+   ]
+  },
+  {
+   "title": "Monologue",
+   "kind": "Single",
+   "date": "2023-12-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/monologue-single/1719230509"
+    }
+   ]
+  },
+  {
+   "title": "Being Alive",
+   "kind": "EP",
+   "date": "2020-12-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/being-alive-ep/1545078966"
+    }
+   ]
+  },
+  {
+   "title": "Change Tears Into Hope",
+   "kind": "Single",
+   "date": "2019-05-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/change-tears-into-hope-single/1463725092"
+    }
+   ]
+  },
+  {
+   "title": "Fortune-Telling",
+   "kind": "Single",
+   "date": "2018-04-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fortune-telling-single/1369799299"
+    }
+   ]
+  },
+  {
+   "title": "Love Is a Monster",
+   "kind": "Single",
+   "date": "2018-03-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-is-a-monster-single/1355564561"
+    }
+   ]
+  },
+  {
+   "title": "Not Over",
+   "kind": "Single",
+   "date": "2018-02-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/not-over-single/1345187589"
+    }
+   ]
+  },
+  {
+   "title": "Navy Blue",
+   "kind": "EP",
+   "date": "2015-10-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/navy-blue-ep/1345170694"
+    }
+   ]
+  },
+  {
    "title": "ミラキュラスハプニング",
    "kind": "Album",
    "date": "2013-09-25",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%9F%E3%83%A9%E3%82%AD%E3%83%A5%E3%83%A9%E3%82%B9%E3%83%8F%E3%83%97%E3%83%8B%E3%83%B3%E3%82%B0/704066524"
+    }
+   ]
+  },
+  {
+   "title": "絆創膏",
+   "kind": "Single",
+   "date": "2010-08-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%B5%86%E5%89%B5%E8%86%8F-single/387307642"
+    }
+   ]
   },
   {
    "title": "夢色の恋",
    "kind": "Single",
    "date": "2010-08-11",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%A2%E8%89%B2%E3%81%AE%E6%81%8B-ep/387125681"
+    }
+   ]
+  },
+  {
+   "title": "以心伝心",
+   "kind": "Single",
+   "date": "2010-06-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%BB%A5%E5%BF%83%E4%BC%9D%E5%BF%83-single/373902126"
+    }
+   ]
+  },
+  {
+   "title": "涙の理由",
+   "kind": "Single",
+   "date": "2008-11-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B6%99%E3%81%AE%E7%90%86%E7%94%B1-single/296584221"
+    }
+   ]
+  },
+  {
+   "title": "好きになりたい",
+   "kind": "Single",
+   "date": "2008-09-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A5%BD%E3%81%8D%E3%81%AB%E3%81%AA%E3%82%8A%E3%81%9F%E3%81%84-single/290831402"
+    }
+   ]
   },
   {
    "title": "東京クラムジーデイズ",
    "kind": "Album",
    "date": "2007-03-21",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%9D%B1%E4%BA%AC%E3%82%AF%E3%83%A9%E3%83%A0%E3%82%B8%E3%83%BC%E3%83%87%E3%82%A4%E3%82%BA/272420749"
+    }
+   ]
   },
   {
    "title": "アナタとわたしと君と僕",
    "kind": "Album",
    "date": "2007-03-19",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A2%E3%83%8A%E3%82%BF%E3%81%A8%E3%82%8F%E3%81%9F%E3%81%97%E3%81%A8%E5%90%9B%E3%81%A8%E5%83%95/380461062"
+    }
+   ]
   },
   {
    "title": "あい",
    "kind": "Single",
    "date": "2006-10-25",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%81%84-ep/266717548"
+    }
+   ]
   },
   {
    "title": "空色ノスタルジー",
    "kind": "Album",
    "date": "2006-04-26",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%A9%BA%E8%89%B2%E3%83%8E%E3%82%B9%E3%82%BF%E3%83%AB%E3%82%B8%E3%83%BC/380458494"
+    }
+   ]
   },
   {
    "title": "びいだま",
@@ -74,10 +236,18 @@
    "url": "https://x.com/atsumisaori"
   },
   {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/266647635"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%84%E3%83%9F%E3%82%B5%E3%82%AA%E3%83%AA"
   }
  ],
  "updated": "2026-12-16",
- "deezer_tried": "2026-12-16"
+ "deezer_tried": "2026-12-16",
+ "apple_tried": "2026-12-17",
+ "apple_ids": [
+  266647635
+ ]
 }

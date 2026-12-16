@@ -95,5 +95,18 @@
  ],
  "apple_ids": [],
  "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02aed348347ae927fb422ee0d0",
- "deezer_tried": "2026-12-16"
+ "deezer_tried": "2026-12-16",
+ "tracks": {
+  "1720757012": [
+   "ピースメモリー"
+  ],
+  "1621654714": [
+   "せやかて",
+   "寝言",
+   "馬鹿"
+  ],
+  "1609728673": [
+   "せやかて"
+  ]
+ }
 }

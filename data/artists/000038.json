@@ -15,7 +15,23 @@
    "title": "LAST TOUR AROUND JAPAN YUTAKA OZAKI",
    "kind": "Album",
    "date": "2022-03-23",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/last-tour-around-japan-yutaka-ozaki/1611670728"
+    }
+   ]
+  },
+  {
+   "title": "Live Core (Limited Version) [Yutaka Ozaki in Tokyo Dome 1988/9/12] [Audio Version]",
+   "kind": "Album",
+   "date": "2013-11-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/live-core-limited-version-yutaka-ozaki-in-tokyo-dome/1562396114"
+    }
+   ]
   },
   {
    "title": "LIVE CORE LIMITED VERSION YUTAKA OZAKI IN TOKYO DOME 1988/9/12",
@@ -39,28 +55,87 @@
    ]
   },
   {
+   "title": "太陽の破片 (「LIVE CORE 完全版~YUTAKA OZAKI IN TOKYO DOME 1988・9・12」より)",
+   "kind": "Single",
+   "date": "2013-03-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%AA%E9%99%BD%E3%81%AE%E7%A0%B4%E7%89%87-live-core-%E5%AE%8C%E5%85%A8%E7%89%88-yutaka-ozaki-in-tokyo-dome-1988/608014847"
+    }
+   ]
+  },
+  {
+   "title": "卒業 (「LIVE CORE 完全版~YUTAKA OZAKI IN TOKYO DOME 1988・9・12」より)",
+   "kind": "Single",
+   "date": "2013-03-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%8D%92%E6%A5%AD-live-core-%E5%AE%8C%E5%85%A8%E7%89%88-yutaka-ozaki-in-tokyo-dome-1988-9-12-%E3%82%88%E3%82%8A-single/608011602"
+    }
+   ]
+  },
+  {
    "title": "I LOVE YOU ～BALLADE BEST",
    "kind": "Album",
    "date": "2011-04-06",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-love-you-ballade-best/1537433549"
+    }
+   ]
+  },
+  {
+   "title": "Gairoju (Special Edition) [2009 Remaster]",
+   "kind": "Album",
+   "date": "2009-04-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/gairoju-special-edition-2009-remaster/1561886278"
+    }
+   ]
   },
   {
    "title": "Wednesday 〜 Love Song Best Of Yutaka Ozaki",
    "kind": "Album",
    "date": "2008-04-16",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/wednesday-love-song-best-of-yutaka-ozaki/1537395683"
+    }
+   ]
   },
   {
    "title": "SATURDAY 〜 ROCK’N’ROLL BEST OF YUTAKA OZAKI",
    "kind": "Album",
    "date": "2008-04-16",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/saturday-rocknroll-best-of-yutaka-ozaki/1537396024"
+    }
+   ]
   },
   {
    "title": "71/71",
    "kind": "Album",
    "date": "2007-04-25",
    "links": []
+  },
+  {
+   "title": "13/71 - THE BEST SELECTION",
+   "kind": "Album",
+   "date": "2004-04-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/13-71-the-best-selection/1537383728"
+    }
+   ]
   },
   {
    "title": "13/71",
@@ -72,7 +147,23 @@
    "title": "ARTERY & VEIN : THE VERY BEST OF YUTAKA OZAKI",
    "kind": "Album",
    "date": "1999-11-25",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/artery-vein-the-very-best-of-yutaka-ozaki/1537350309"
+    }
+   ]
+  },
+  {
+   "title": "OSAKA STADIUM on August 25th in 1985 VOL.2(LIVE)",
+   "kind": "Album",
+   "date": "1998-11-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/osaka-stadium-on-august-25th-in-1985-vol-2-live/1537349085"
+    }
+   ]
   },
   {
    "title": "OSAKA STADIUM on August 25th in 1985 VOL.2",
@@ -81,10 +172,32 @@
    "links": []
   },
   {
+   "title": "OSAKA STADIUM on August 25th in 1985 VOL.1 (LIVE)",
+   "kind": "Album",
+   "date": "1998-11-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/osaka-stadium-on-august-25th-in-1985-vol-1-live/1537349071"
+    }
+   ]
+  },
+  {
    "title": "OSAKA STADIUM on August 25th in 1985 VOL.1",
    "kind": "Album",
    "date": "1998-11-21",
    "links": []
+  },
+  {
+   "title": "MISSING BOY (LIVE)",
+   "kind": "Album",
+   "date": "1997-11-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/missing-boy-live/1537564283"
+    }
+   ]
   },
   {
    "title": "MISSING BOY",
@@ -101,7 +214,12 @@
    "title": "愛すべきものすべてに",
    "kind": "Album",
    "date": "1996-09-30",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%84%9B%E3%81%99%E3%81%B9%E3%81%8D%E3%82%82%E3%81%AE%E3%81%99%E3%81%B9%E3%81%A6%E3%81%AB-yutaka-ozaki-best/1537505168"
+    }
+   ]
   },
   {
    "title": "もうおまえしか見えない",
@@ -113,7 +231,23 @@
    "title": "OH MY LITTLE GIRL",
    "kind": "Single",
    "date": "1994-01-21",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/oh-my-little-girl-single/1537509458"
+    }
+   ]
+  },
+  {
+   "title": "FORGET-ME-NOT / OH MY LITTLE GIRL",
+   "kind": "Single",
+   "date": "1994-01-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/forget-me-not-oh-my-little-girl-single/1537524331"
+    }
+   ]
   },
   {
    "title": "約束の日, Volume 2",
@@ -128,16 +262,54 @@
    "links": []
   },
   {
+   "title": "約束の日 Vol.2(LIVE)",
+   "kind": "Album",
+   "date": "1993-05-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%B4%84%E6%9D%9F%E3%81%AE%E6%97%A5-vol-2-live/1537513456"
+    }
+   ]
+  },
+  {
+   "title": "約束の日 Vol.1 (LIVE)",
+   "kind": "Album",
+   "date": "1993-05-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%B4%84%E6%9D%9F%E3%81%AE%E6%97%A5-vol-1-live/1537513332"
+    }
+   ]
+  },
+  {
    "title": "15の夜（ライブ）●ダンスホール（ライブ）",
    "kind": "Single",
    "date": "1993-04-25",
    "links": []
   },
   {
+   "title": "15の夜 (ライブ)",
+   "kind": "Single",
+   "date": "1993-04-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/15%E3%81%AE%E5%A4%9C-%E3%83%A9%E3%82%A4%E3%83%96-single/1537509062"
+    }
+   ]
+  },
+  {
    "title": "汚れた絆",
    "kind": "Single",
    "date": "1992-05-10",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B1%9A%E3%82%8C%E3%81%9F%E7%B5%86-single/1537508568"
+    }
+   ]
   },
   {
    "title": "放熱への証",
@@ -147,6 +319,10 @@
     {
      "type": "mora",
      "url": "https://mora.jp/package/43000001/4988009122199/"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%94%BE%E7%86%B1%E3%81%B8%E3%81%AE%E8%A8%BC/1537558552"
     }
    ]
   },
@@ -158,6 +334,10 @@
     {
      "type": "mora",
      "url": "https://mora.jp/package/43000100/SRXX01786B00Z_96/"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%8D%81%E4%B8%83%E6%AD%B3%E3%81%AE%E5%9C%B0%E5%9B%B3/1537557575"
     }
    ]
   },
@@ -165,7 +345,34 @@
    "title": "I LOVE YOU",
    "kind": "Single",
    "date": "1991-03-21",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-love-you-single/1537523819"
+    }
+   ]
+  },
+  {
+   "title": "永遠の胸",
+   "kind": "Single",
+   "date": "1991-01-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B0%B8%E9%81%A0%E3%81%AE%E8%83%B8-single/1537524234"
+    }
+   ]
+  },
+  {
+   "title": "黄昏ゆく街で",
+   "kind": "Single",
+   "date": "1990-12-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%BB%84%E6%98%8F%E3%82%86%E3%81%8F%E8%A1%97%E3%81%A7-single/1537524193"
+    }
+   ]
   },
   {
    "title": "誕生",
@@ -175,6 +382,21 @@
     {
      "type": "mora",
      "url": "https://mora.jp/package/43000001/4988009122151/"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%AA%95%E7%94%9F/1537563404"
+    }
+   ]
+  },
+  {
+   "title": "LOVE WAY",
+   "kind": "Single",
+   "date": "1990-10-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-way-single/1537523997"
     }
    ]
   },
@@ -182,7 +404,23 @@
    "title": "街路樹",
    "kind": "Album",
    "date": "1988-09-01",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%A1%97%E8%B7%AF%E6%A8%B9/313213751"
+    }
+   ]
+  },
+  {
+   "title": "Taiyo No Hahen",
+   "kind": "Single",
+   "date": "1988-06-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/taiyo-no-hahen-single/1561204192"
+    }
+   ]
   },
   {
    "title": "太陽の破片",
@@ -197,10 +435,32 @@
    "links": []
   },
   {
+   "title": "LAST TEENAGE APPEARANCE (LIVE)",
+   "kind": "Album",
+   "date": "1987-10-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/last-teenage-appearance-live/1537338755"
+    }
+   ]
+  },
+  {
    "title": "核",
    "kind": "Single",
    "date": "1987-10-01",
    "links": []
+  },
+  {
+   "title": "Core",
+   "kind": "Single",
+   "date": "1987-10-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/core-single/1562393830"
+    }
+   ]
   },
   {
    "title": "壊れた扉から",
@@ -210,6 +470,21 @@
     {
      "type": "mora",
      "url": "https://mora.jp/package/43000001/4988009122144/"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A3%8A%E3%82%8C%E3%81%9F%E6%89%89%E3%81%8B%E3%82%89/1537559796"
+    }
+   ]
+  },
+  {
+   "title": "DRIVING ALL NIGHT (LIVE)",
+   "kind": "Album",
+   "date": "1985-10-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/driving-all-night-live/1537524463"
     }
    ]
   },
@@ -227,6 +502,10 @@
     {
      "type": "mora",
      "url": "https://mora.jp/package/43000001/4988009121994/"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%9B%9E%E5%B8%B0%E7%B7%9A/1537559528"
     }
    ]
   },
@@ -234,7 +513,12 @@
    "title": "卒業",
    "kind": "Single",
    "date": "1985-01-21",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%8D%92%E6%A5%AD-ep/1537350102"
+    }
+   ]
   },
   {
    "title": "15の夜",
@@ -270,9 +554,363 @@
    "url": "https://open.spotify.com/artist/7Mo0nFEU6E8fGI0P2u7MOl"
   },
   {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/251316432"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E5%B0%BE%E5%B4%8E%E8%B1%8A"
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-16",
+ "apple_tried": "2026-12-17",
+ "apple_ids": [
+  251316432
+ ],
+ "tracks": {
+  "1611670728": [
+   "FIRE (Live at 大阪厚生年金会館 1991/06/01)",
+   "Driving All Night (Live at 九州厚生年金会館 1991/06/14)",
+   "十七歳の地図 (Live at 大阪厚生年金会館 1991/06/03)",
+   "Scrambling Rock'n'Roll (Live at 静岡市民文化会館 1991/07/03)",
+   "僕が僕であるために (Live at 倉敷市民会館 1991/06/25)",
+   "ロザーナ (Live at 長野市民会館 1991/09/28)",
+   "きっと忘れない (Live at 名古屋国際会議場センチュリー・ホール 1991/06/29)",
+   "COOKIE (Live at 代々木オリンピックプール第一体育館 1991/10/25)",
+   "卒業 (Live at 北海道厚生年金会館 1991/08/22)",
+   "Freeze Moon (Live at 横浜アリーナ 1991/05/21)",
+   "永遠の胸 (Live at 群馬県民会館 1991/08/04)",
+   "太陽の破片 (Live at メルパルクホール広島 1991/08/16)",
+   "誕生 (Live at 福岡サンパレス 1991/07/15)",
+   "I LOVE YOU (Live at 新潟県民会館 1991/09/24)",
+   "シェリー (Live at 石川厚生年金会館 1991/09/27)",
+   "15の夜 (Live at 名古屋レインボーホール 1991/10/13)"
+  ],
+  "1562396114": [
+   "卒業 (LIVE CORE at TOKYO DOME, 1988/9/12)",
+   "遠い空 (LIVE CORE at TOKYO DOME, 1988/9/12)",
+   "Scrap Alley (LIVE CORE at TOKYO DOME, 1988/9/12)",
+   "Scrambling Rock'N'Roll (LIVE CORE at TOKYO DOME, 1988/9/12)",
+   "紙切れとバイブル (LIVE CORE at TOKYO DOME, 1988/9/12)",
+   "Freeze Moon (LIVE CORE at TOKYO DOME, 1988/9/12)",
+   "十七歳の地図 (LIVE CORE at TOKYO DOME, 1988/9/12)",
+   "路上のルール (LIVE CORE at TOKYO DOME, 1988/9/12)",
+   "愛の消えた街 (LIVE CORE at TOKYO DOME, 1988/9/12)",
+   "街路樹 (LIVE CORE at TOKYO DOME, 1988/9/12)",
+   "COLD WIND (LIVE CORE at TOKYO DOME, 1988/9/12)",
+   "ISM (LIVE CORE at TOKYO DOME, 1988/9/12)",
+   "Driving All Night (LIVE CORE at TOKYO DOME, 1988/9/12)",
+   "彼 (LIVE CORE at TOKYO DOME, 1988/9/12)",
+   "Forget-me-not (LIVE CORE at TOKYO DOME, 1988/9/12)",
+   "LIFE (LIVE CORE at TOKYO DOME, 1988/9/12)",
+   "シェリー (LIVE CORE at TOKYO DOME, 1988/9/12)",
+   "I love you (LIVE CORE at TOKYO DOME, 1988/9/12)",
+   "理由 (LIVE CORE at TOKYO DOME, 1988/9/12)",
+   "僕が僕であるために (LIVE CORE at TOKYO DOME, 1988/9/12)"
+  ],
+  "904494198": [],
+  "608014847": [
+   "太陽の破片 (「LIVE CORE 完全版~YUTAKA OZAKI IN TOKYO DOME 1988・9・12」より)"
+  ],
+  "608011602": [
+   "卒業 (「LIVE CORE 完全版~YUTAKA OZAKI IN TOKYO DOME 1988・9・12」より)"
+  ],
+  "1537433549": [
+   "ダンスホール",
+   "群衆の中の猫",
+   "ドーナツ・ショップ",
+   "I LOVE YOU",
+   "Teenage Blue",
+   "LONELY ROSE",
+   "OH MY LITTLE GIRL",
+   "Mama, say good-bye",
+   "卒業",
+   "永遠の胸",
+   "MARRIAGE",
+   "Forget-me-not",
+   "四月の雨",
+   "小さなアートショップ",
+   "もうおまえしか見えない"
+  ],
+  "1561886278": [
+   "核 (CORE) [2009 Remaster]",
+   "・ISM (2009 Remaster)",
+   "LIFE (2009 Remaster)",
+   "時 (2009 Remaster)",
+   "COLD WIND (2009 Remaster)",
+   "紙切れとバイブル (2009 Remaster)",
+   "遠い空 (2009 Remaster)",
+   "理由 (2009 Remaster)",
+   "街路樹 (2009 Remaster)",
+   "核 (CORE) [シングル・ヴァージョン] [2009 Remaster]",
+   "街角の風の中 (2009 Remaster)",
+   "太陽の破片 (2009 Remaster)",
+   "遠い空 (シングル・ヴァージョン) [2009 Remaster]"
+  ],
+  "1537395683": [
+   "I LOVE YOU",
+   "OH MY LITTLE GIRL",
+   "僕が僕であるために",
+   "ダンスホール",
+   "群衆の中の猫",
+   "シェリー",
+   "Forget-me-not",
+   "ドーナツ・ショップ",
+   "虹",
+   "シェリー THE LAST LIVE AT YOYOGI OLYMPIC POOL ON OCTOBER 30TH 1991"
+  ],
+  "1537396024": [
+   "街の風景",
+   "15の夜",
+   "十七歳の地図",
+   "Scrambling Rock'n'Roll",
+   "卒業",
+   "路上のルール",
+   "Freeze Moon",
+   "Driving All Night",
+   "永遠の胸",
+   "FIRE",
+   "誕生",
+   "闇の告白",
+   "15の夜 THE FIRST LIVE AT SHINJYUKU RUIDO ON MARCH 15TH 1984"
+  ],
+  "1537383728": [
+   "十七歳の地図 (Single Version)",
+   "Driving All Night",
+   "Scrap Alley",
+   "卒業",
+   "OH MY LITTLE GIRL",
+   "禁猟区",
+   "闇の告白",
+   "はじまりさえ歌えない",
+   "群衆の中の猫",
+   "音のない部屋",
+   "I LOVE YOU",
+   "シェリー",
+   "15の夜 (ライブ)"
+  ],
+  "1537350309": [
+   "十七歳の地図 (Single Version)",
+   "存在",
+   "ロザーナ",
+   "失くした1/2",
+   "シェリー",
+   "I LOVE YOU (Live Version)",
+   "太陽の破片 (THE DAY LIVE)",
+   "誕生",
+   "優しい陽射し",
+   "COOKIE",
+   "ダンスホール (Live Version)",
+   "僕が僕であるために",
+   "歩きだすまえの少年〜Instrumental",
+   "たった独りのための駅〜Instrumental"
+  ],
+  "1537349085": [
+   "存在 (OSAKA STUDIUM LIVE)",
+   "ハイスクール Rock'n'Roll (OSAKA STUDIUM LIVE)",
+   "Scrambling Rock'n'Roll",
+   "十七歳の地図",
+   "愛の消えた街 (OSAKA STUDIUM LIVE)",
+   "Freeze Moon"
+  ],
+  "1537349071": [
+   "米軍キャンプ (OSAKA STUDIUM LIVE)",
+   "Driving All Night (OSAKA STUDIUM LIVE)",
+   "はじまりさえ歌えない (OSAKA STUDIUM LIVE)",
+   "Bow! (OSAKA STUDIUM LIVE)",
+   "街の風景 (OSAKA STUDIUM LIVE)",
+   "ドーナツ・ショップ (OSAKA STUDIUM LIVE)",
+   "坂の下に見えたあの街に (OSAKA STUDIUM LIVE)",
+   "Scrap Alley (OSAKA STUDIUM LIVE)"
+  ],
+  "1537564283": [
+   "Freeze Moon (LIVE)",
+   "十七歳の地図 (LIVE)",
+   "Driving All Night (LIVE)",
+   "Bow! (LIVE)",
+   "Teenage Blue (LIVE)",
+   "I LOVE YOU (LIVE)",
+   "FIRE (LIVE)",
+   "Scrambling Rock'n'Roll (LIVE)",
+   "卒業 (LIVE)",
+   "Forget-me-not (LIVE)",
+   "街路樹 (LIVE)",
+   "僕が僕であるために (LIVE)"
+  ],
+  "1537505168": [
+   "I LOVE YOU",
+   "OH MY LITTLE GIRL",
+   "Forget-me-not",
+   "黄昏ゆく街で",
+   "路上のルール",
+   "LOVE WAY",
+   "汚れた絆",
+   "15の夜",
+   "Scrambling Rock'n'Roll",
+   "ふたつの心",
+   "卒業"
+  ],
+  "1537509458": [
+   "OH MY LITTLE GIRL",
+   "ドーナツ・ショップ"
+  ],
+  "1537524331": [
+   "OH MY LITTLE GIRL",
+   "Forget-me-not"
+  ],
+  "1537513456": [
+   "Freeze Moon (THE DAY LIVE)",
+   "永遠の胸 (THE DAY LIVE)",
+   "太陽の破片 (THE DAY LIVE)",
+   "誕生 (THE DAY LIVE)",
+   "I Love You (THE DAY LIVE)",
+   "15の夜 (THE DAY LIVE)"
+  ],
+  "1537513332": [
+   "Fire (THE DAY LIVE)",
+   "Driving All Night (THE DAY LIVE)",
+   "十七歳の地図 (THE DAY LIVE)",
+   "Scrambling Rock'n Roll (THE DAY LIVE)",
+   "僕が僕であるために (THE DAY LIVE)",
+   "Cookie (THE DAY LIVE)",
+   "卒業 (THE DAY LIVE)"
+  ],
+  "1537509062": [
+   "15の夜 (ライブ)",
+   "ダンスホール (Live Version)"
+  ],
+  "1537508568": [
+   "汚れた絆",
+   "優しい陽射し"
+  ],
+  "1537558552": [
+   "汚れた絆",
+   "自由への扉",
+   "Get it down",
+   "優しい陽射し",
+   "贖罪",
+   "ふたつの心",
+   "原色の孤独",
+   "太陽の瞳",
+   "Monday morning",
+   "闇の告白",
+   "Mama, say good-bye"
+  ],
+  "1537557575": [
+   "街の風景",
+   "はじまりさえ歌えない",
+   "I LOVE YOU",
+   "ハイスクール Rock'n'Roll",
+   "15の夜",
+   "十七歳の地図",
+   "愛の消えた街",
+   "OH MY LITTLE GIRL",
+   "傷つけた人々へ",
+   "僕が僕であるために"
+  ],
+  "1537523819": [
+   "I LOVE YOU",
+   "ダンスホール"
+  ],
+  "1537524234": [
+   "永遠の胸",
+   "虹"
+  ],
+  "1537524193": [
+   "黄昏ゆく街で",
+   "音のない部屋"
+  ],
+  "1537563404": [
+   "LOVE WAY",
+   "KISS",
+   "黄昏ゆく街で",
+   "ロザーナ",
+   "RED SHOES STORY",
+   "銃声の証明",
+   "LONELY ROSE",
+   "置き去りの愛",
+   "COOKIE",
+   "永遠の胸",
+   "FIRE",
+   "レガリテート",
+   "虹",
+   "禁猟区",
+   "COLD JAIL NIGHT",
+   "音のない部屋",
+   "風の迷路",
+   "きっと忘れない",
+   "MARRIAGE",
+   "誕生"
+  ],
+  "1537523997": [
+   "LOVE WAY",
+   "COLD JAIL NIGHT"
+  ],
+  "313213751": [
+   "核 (CORE) [アルバム・ヴァージョン]",
+   "・ISM",
+   "LIFE",
+   "時",
+   "COLD WIND",
+   "紙切れとバイブル",
+   "遠い空 (アルバム・ヴァージョン)",
+   "理由",
+   "街路樹"
+  ],
+  "1561204192": [
+   "太陽の破片",
+   "遠い空"
+  ],
+  "1537338755": [
+   "卒業 (LAST TEENAGE APPEARANCE LIVE)",
+   "彼(LAST TEENAGE APPEARANCE LIVE)",
+   "Driving All Night (Live Version)",
+   "BOW! (LAST TEENAGE APPEARANCE LIVE)",
+   "街の風景",
+   "ダンスホール (LAST TEENAGE APPEARANCE LIVE)",
+   "存在",
+   "Scrambling Rock'n'Roll (LAST TEENAGE APPEARANCE LIVE)",
+   "十七歳の地図 (LAST TEENAGE APPEARANCE LIVE)",
+   "路上のルール (LAST TEENAGE APPEARANCE LIVE)",
+   "15の夜 (LAST TEENAGE APPEARANCE LIVE)",
+   "I LOVE YOU (LAST TEENAGE APPEARANCE LIVE)",
+   "シェリー (LAST TEENAGE APPEARANCE LIVE)"
+  ],
+  "1562393830": [
+   "核 (CORE) [シングル・ヴァージョン]",
+   "街角の風の中"
+  ],
+  "1537559796": [
+   "路上のルール",
+   "失くした1/2",
+   "Forget-me-not",
+   "彼",
+   "米軍キャンプ",
+   "Freeze Moon",
+   "Driving All Night",
+   "ドーナツ・ショップ",
+   "誰かのクラクション"
+  ],
+  "1537524463": [
+   "Driving All Night ('85.8.25 大阪球場 Live)",
+   "Seventeen's Map '85 ('85.8.25 大阪球場 Live)"
+  ],
+  "1537559528": [
+   "Scrambling Rock'n'Roll",
+   "Bow!",
+   "Scrap Alley",
+   "ダンスホール",
+   "卒業",
+   "存在",
+   "坂の下に見えたあの街に",
+   "群衆の中の猫",
+   "Teenage Blue",
+   "シェリー"
+  ],
+  "1537350102": [
+   "卒業",
+   "Scrambling Rock'n'Roll (12inch Version)",
+   "卒業 (THE DAY LIVE)"
+  ]
+ }
 }

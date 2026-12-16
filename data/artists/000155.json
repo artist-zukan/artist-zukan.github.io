@@ -12,16 +12,70 @@
  "added": "2026-12-16",
  "releases": [
   {
+   "title": "Golden Best Ginji Ito Deadly Drive 2025",
+   "kind": "Album",
+   "date": "2025-07-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/golden-best-ginji-ito-deadly-drive-2025/1825851782"
+    }
+   ]
+  },
+  {
+   "title": "RAINBOW CHASER",
+   "kind": "Album",
+   "date": "2019-12-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rainbow-chaser/1487601546"
+    }
+   ]
+  },
+  {
+   "title": "MAGIC TIME",
+   "kind": "Album",
+   "date": "2017-10-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/magic-time/1294538243"
+    }
+   ]
+  },
+  {
+   "title": "THE BEST OF GINJI Sony Music Edition 1982-1985, 1993",
+   "kind": "Album",
+   "date": "2014-08-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-best-of-ginji-sony-music-edition-1982-1985-1993/1536913294"
+    }
+   ]
+  },
+  {
    "title": "I STAND ALONE Vol.4",
    "kind": "Album",
    "date": "2013-06-05",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-stand-alone-vol-4-ep/674534540"
+    }
+   ]
   },
   {
    "title": "I STAND ALONE Vol.3",
    "kind": "Album",
    "date": "2013-06-05",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-stand-alone-vol-3-ep/674492533"
+    }
+   ]
   },
   {
    "title": "山羊座の魂",
@@ -93,19 +147,34 @@
    "title": "POP STEADY #8",
    "kind": "Album",
    "date": "2007-10-24",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/pop-steady-8/1536976866"
+    }
+   ]
   },
   {
    "title": "PERSON TO PERSON",
    "kind": "Album",
    "date": "2007-10-24",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/person-to-person/1536977980"
+    }
+   ]
   },
   {
    "title": "BEAT CITY",
    "kind": "Album",
    "date": "2007-10-24",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/beat-city/1536977639"
+    }
+   ]
   },
   {
    "title": "デッドリイ・ドライブ",
@@ -117,7 +186,89 @@
    "title": "LOVE PARADE",
    "kind": "Album",
    "date": "1993-07-21",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-parade/1536977296"
+    }
+   ]
+  },
+  {
+   "title": "Dream Arabesque+1",
+   "kind": "Album",
+   "date": "1989-04-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dream-arabesque-1/715860050"
+    }
+   ]
+  },
+  {
+   "title": "Hyper/Hyper +1",
+   "kind": "Album",
+   "date": "1988-03-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hyper-hyper-1/720304972"
+    }
+   ]
+  },
+  {
+   "title": "GET HAPPY +1",
+   "kind": "Album",
+   "date": "1986-07-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/get-happy-1/716436339"
+    }
+   ]
+  },
+  {
+   "title": "WINTER WONDERLAND",
+   "kind": "Album",
+   "date": "1983-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/winter-wonderland/1536976981"
+    }
+   ]
+  },
+  {
+   "title": "STARDUST SYMPHONY '65-'83",
+   "kind": "Album",
+   "date": "1983-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/stardust-symphony-65-83/1536977059"
+    }
+   ]
+  },
+  {
+   "title": "SUGAR BOY BLUES",
+   "kind": "Album",
+   "date": "1982-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sugar-boy-blues/1536976662"
+    }
+   ]
+  },
+  {
+   "title": "BABY BLUE",
+   "kind": "Album",
+   "date": "1982-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/baby-blue/1536976145"
+    }
+   ]
   },
   {
    "title": "Deadly Drive",
@@ -137,9 +288,17 @@
    "url": "https://open.spotify.com/artist/5bYp8QsjOW6NAkb9FQCjjY"
   },
   {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/75148529"
+  },
+  {
    "type": "deezer",
    "url": "https://www.deezer.com/artist/4876949"
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-16",
+ "apple_tried": "2026-12-17",
+ "apple_ids": [
+  75148529
+ ]
 }

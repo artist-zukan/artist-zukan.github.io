@@ -12,6 +12,160 @@
  "added": "2026-12-16",
  "releases": [
   {
+   "title": "～35～",
+   "kind": "Album",
+   "date": "2024-04-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/35/1739738888"
+    }
+   ]
+  },
+  {
+   "title": "遠影 (with Ryota Fujimaki)",
+   "kind": "Single",
+   "date": "2024-02-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%81%A0%E5%BD%B1-with-ryota-fujimaki-single/1728161213"
+    }
+   ]
+  },
+  {
+   "title": "島唄 ～琉奏～ (with 親川遥)",
+   "kind": "Single",
+   "date": "2023-09-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%B3%B6%E5%94%84-%E7%90%89%E5%A5%8F-with-%E8%A6%AA%E5%B7%9D%E9%81%A5-single/1704618042"
+    }
+   ]
+  },
+  {
+   "title": "午前0時の近景",
+   "kind": "Single",
+   "date": "2023-05-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%8D%88%E5%89%8D0%E6%99%82%E3%81%AE%E8%BF%91%E6%99%AF-single/1687930068"
+    }
+   ]
+  },
+  {
+   "title": "沖縄からの風 ～沖縄から生まれた名曲たち～",
+   "kind": "Album",
+   "date": "2021-12-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B2%96%E7%B8%84%E3%81%8B%E3%82%89%E3%81%AE%E9%A2%A8-%E6%B2%96%E7%B8%84%E3%81%8B%E3%82%89%E7%94%9F%E3%81%BE%E3%82%8C%E3%81%9F%E5%90%8D%E6%9B%B2%E3%81%9F%E3%81%A1/1597211445"
+    }
+   ]
+  },
+  {
+   "title": "沖縄からの風",
+   "kind": "Single",
+   "date": "2021-10-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B2%96%E7%B8%84%E3%81%8B%E3%82%89%E3%81%AE%E9%A2%A8-single/1586960848"
+    }
+   ]
+  },
+  {
+   "title": "次世界",
+   "kind": "Album",
+   "date": "2021-01-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%AC%A1%E4%B8%96%E7%95%8C/1545125209"
+    }
+   ]
+  },
+  {
+   "title": "Kazufumi Miyazawa 30th Anniversary Premium Studio Session Recording  ~Selected Edition~",
+   "kind": "Album",
+   "date": "2019-10-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kazufumi-miyazawa-30th-anniversary-premium-studio-session/1481952353"
+    }
+   ]
+  },
+  {
+   "title": "留まらざること 川の如く ~Selected Edition~",
+   "kind": "Album",
+   "date": "2019-05-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%95%99%E3%81%BE%E3%82%89%E3%81%96%E3%82%8B%E3%81%93%E3%81%A8-%E5%B7%9D%E3%81%AE%E5%A6%82%E3%81%8F-selected-edition/1464133359"
+    }
+   ]
+  },
+  {
+   "title": "2015 Recording Songs from Musick",
+   "kind": "Album",
+   "date": "2015-12-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/2015-recording-songs-from-musick/1058844637"
+    }
+   ]
+  },
+  {
+   "title": "宮沢和史 in GANGA ZUMBA SPECIAL",
+   "kind": "EP",
+   "date": "2008-12-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%AE%AE%E6%B2%A2%E5%92%8C%E5%8F%B2-in-ganga-zumba-special-ep/299763885"
+    }
+   ]
+  },
+  {
+   "title": "寄り道",
+   "kind": "Album",
+   "date": "2008-02-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%AF%84%E3%82%8A%E9%81%93/1156874855"
+    }
+   ]
+  },
+  {
+   "title": "コシカ",
+   "kind": "Single",
+   "date": "2005-04-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B3%E3%82%B7%E3%82%AB-single/1156873273"
+    }
+   ]
+  },
+  {
+   "title": "Spiritek",
+   "kind": "Album",
+   "date": "2004-01-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/spiritek/720585756"
+    }
+   ]
+  },
+  {
    "title": "Tokyo Story",
    "kind": "Album",
    "date": "2004",
@@ -21,7 +175,12 @@
    "title": "からたち野道/朱鷺-トキ",
    "kind": "Single",
    "date": "2003-03-19",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%8B%E3%82%89%E3%81%9F%E3%81%A1%E9%87%8E%E9%81%93-%E6%9C%B1%E9%B7%BA-%E3%83%88%E3%82%AD-ep/1444897247"
+    }
+   ]
   },
   {
    "title": "MIYAZAWA-SICK",
@@ -35,6 +194,10 @@
     {
      "type": "deezer",
      "url": "https://www.deezer.com/album/53580352"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/miyazawa-sick/720592760"
     }
    ]
   },
@@ -45,10 +208,37 @@
    "links": []
   },
   {
+   "title": "Miyazawa",
+   "kind": "Album",
+   "date": "2001-11-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/miyazawa/720355226"
+    }
+   ]
+  },
+  {
+   "title": "Afrosick",
+   "kind": "Album",
+   "date": "1998-07-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/afrosick/720488577"
+    }
+   ]
+  },
+  {
    "title": "Sixteenth Moon",
    "kind": "Album",
    "date": "1998-03-18",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sixteenth-moon/720429878"
+    }
+   ]
   }
  ],
  "icon": "https://image-cdn-fa.spotifycdn.com/image/ab6761610000517410d3be46604c6b312b0ec7c8",
@@ -78,6 +268,10 @@
    "url": "https://open.spotify.com/artist/7HaWXasm9fXjoXKBLPheFx"
   },
   {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/74581990"
+  },
+  {
    "type": "deezer",
    "url": "https://www.deezer.com/artist/4663272"
   },
@@ -89,5 +283,9 @@
  "updated": "2026-12-16",
  "deezer_tried": "2026-12-16",
  "deezer_id": 4663272,
- "jp_titles": {}
+ "jp_titles": {},
+ "apple_tried": "2026-12-17",
+ "apple_ids": [
+  74581990
+ ]
 }

@@ -12,6 +12,94 @@
  "added": "2026-12-16",
  "releases": [
   {
+   "title": "Mother Tree",
+   "kind": "Album",
+   "date": "2026-03-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mother-tree/1875880801"
+    }
+   ]
+  },
+  {
+   "title": "Tatta Hitotsu No Yasashisa",
+   "kind": "Single",
+   "date": "2025-12-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tatta-hitotsu-no-yasashisa-single/1853748550"
+    }
+   ]
+  },
+  {
+   "title": "Froze",
+   "kind": "Single",
+   "date": "2025-08-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/froze-single/1830960569"
+    }
+   ]
+  },
+  {
+   "title": "Snowflake",
+   "kind": "Single",
+   "date": "2024-12-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/snowflake-single/1779675561"
+    }
+   ]
+  },
+  {
+   "title": "Summer Variety Pack (feat. DADA) [Various Versions]",
+   "kind": "EP",
+   "date": "2024-08-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/summer-variety-pack-feat-dada-various-versions-ep/1763167169"
+    }
+   ]
+  },
+  {
+   "title": "Summer (feat. DADA)",
+   "kind": "Single",
+   "date": "2024-08-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/summer-feat-dada-single/1758690380"
+    }
+   ]
+  },
+  {
+   "title": "Fast Car (feat. seiji oda)",
+   "kind": "Single",
+   "date": "2024-06-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fast-car-feat-seiji-oda-single/1749469215"
+    }
+   ]
+  },
+  {
+   "title": "Right Now (feat. JASMINE)",
+   "kind": "Single",
+   "date": "2024-04-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/right-now-feat-jasmine-single/1735272977"
+    }
+   ]
+  },
+  {
    "title": "CrazySexyCool",
    "kind": "Single",
    "date": "2024-04-05",
@@ -30,6 +118,17 @@
     {
      "type": "spotify",
      "url": "https://open.spotify.com/album/2ATtAANAsub7ZWqk0zWUBM"
+    }
+   ]
+  },
+  {
+   "title": "Let's Chill (feat. CHICO CARLITO) [Remix]",
+   "kind": "Single",
+   "date": "2023-12-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lets-chill-feat-chico-carlito-remix-single/1718745957"
     }
    ]
   },
@@ -57,6 +156,61 @@
    ]
   },
   {
+   "title": "Let's Chill",
+   "kind": "Single",
+   "date": "2023-04-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lets-chill-single/1679099564"
+    }
+   ]
+  },
+  {
+   "title": "Say",
+   "kind": "Single",
+   "date": "2022-12-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/say-single/1658434986"
+    }
+   ]
+  },
+  {
+   "title": "Cherry On Top",
+   "kind": "Single",
+   "date": "2022-07-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cherry-on-top-single/1630874717"
+    }
+   ]
+  },
+  {
+   "title": "もしもし",
+   "kind": "Single",
+   "date": "2022-05-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%82%E3%81%97%E3%82%82%E3%81%97-single/1621261352"
+    }
+   ]
+  },
+  {
+   "title": "Remember",
+   "kind": "Single",
+   "date": "2017-08-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/remember-single/1263379569"
+    }
+   ]
+  },
+  {
    "title": "Lost In Tokyo",
    "kind": "Single",
    "date": "2017-06-30",
@@ -64,6 +218,43 @@
     {
      "type": "spotify",
      "url": "https://open.spotify.com/album/4l4W4Fyi7zJirQ22Za6o5W"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lost-in-tokyo-single/1247748961"
+    }
+   ]
+  },
+  {
+   "title": "Myself Again",
+   "kind": "Single",
+   "date": "2017-05-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/myself-again-single/1234454520"
+    }
+   ]
+  },
+  {
+   "title": "Fire",
+   "kind": "Single",
+   "date": "2017-04-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fire-single/1225817614"
+    }
+   ]
+  },
+  {
+   "title": "Breathe Again",
+   "kind": "Single",
+   "date": "2017-04-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/breathe-again-single/1225820020"
     }
    ]
   },
@@ -71,19 +262,133 @@
    "title": "EUPHORIA",
    "kind": "Album",
    "date": "2015-05-20",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/euphoria/991251978"
+    }
+   ]
+  },
+  {
+   "title": "#Perf #Girls #Love #Selfie",
+   "kind": "Single",
+   "date": "2015-04-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/perf-girls-love-selfie-single/983532864"
+    }
+   ]
+  },
+  {
+   "title": "91 (feat. SEEDA)",
+   "kind": "Single",
+   "date": "2015-03-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/91-feat-seeda-single/975024083"
+    }
+   ]
+  },
+  {
+   "title": "In My World",
+   "kind": "Album",
+   "date": "2014-02-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/in-my-world/797431156"
+    }
+   ]
+  },
+  {
+   "title": "Proud -Single Edit-",
+   "kind": "Single",
+   "date": "2011-05-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/proud-single-edit-single/433342372"
+    }
+   ]
+  },
+  {
+   "title": "A.S.A.P. / Show Me Your Love -DJ Taro Remixx-",
+   "kind": "Single",
+   "date": "2011-04-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/a-s-a-p-show-me-your-love-dj-taro-remixx-single/431192518"
+    }
+   ]
+  },
+  {
+   "title": "Blue Bird",
+   "kind": "Album",
+   "date": "2011-03-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/blue-bird/420621909"
+    }
+   ]
+  },
+  {
+   "title": "Cross Over",
+   "kind": "Album",
+   "date": "2010-11-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cross-over/400824748"
+    }
+   ]
+  },
+  {
+   "title": "Summer Night Bxxxh / Change My Life -Red Spider Dub-",
+   "kind": "EP",
+   "date": "2010-08-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/summer-night-bxxxh-change-my-life-red-spider-dub-ep/383266078"
+    }
+   ]
   },
   {
    "title": "CONTRAST",
    "kind": "Album",
    "date": "2010-03-03",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/contrast/355444163"
+    }
+   ]
   },
   {
    "title": "Show Me Your Love",
    "kind": "Single",
    "date": "2010-02-17",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/show-me-your-love-ep/356783848"
+    }
+   ]
+  },
+  {
+   "title": "2007~2008 works EMI MARIA MIX mixed by DJ NAOtheLAIZA",
+   "kind": "Single",
+   "date": "2009-09-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/2007-2008-works-emi-maria-mix-mixed-by-dj-naothelaiza-single/328033531"
+    }
+   ]
   },
   {
    "title": "A Ballad of My Own",
@@ -118,6 +423,28 @@
      "url": "https://itunes.apple.com/jp/album/id291660443"
     }
    ]
+  },
+  {
+   "title": "I Gotta -Summer Kiss",
+   "kind": "EP",
+   "date": "2008-07-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-gotta-summer-kiss-ep/284004192"
+    }
+   ]
+  },
+  {
+   "title": "Between the Music",
+   "kind": "EP",
+   "date": "2007-10-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/between-the-music-ep/267872149"
+    }
+   ]
   }
  ],
  "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174447e886970c2b5bb1eb6b20d",
@@ -147,6 +474,10 @@
    "url": "https://open.spotify.com/artist/4RXIhUAlNFVdzLCWEWdRD8"
   },
   {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/267872153"
+  },
+  {
    "type": "deezer",
    "url": "https://www.deezer.com/artist/4872938"
   },
@@ -159,5 +490,9 @@
    "url": "https://ja.wikipedia.org/wiki/EMI_MARIA"
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-16",
+ "apple_tried": "2026-12-17",
+ "apple_ids": [
+  267872153
+ ]
 }

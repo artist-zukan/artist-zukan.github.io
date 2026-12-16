@@ -15,19 +15,122 @@
    "title": "OVER THE 9",
    "kind": "Album",
    "date": "2022-11-02",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/over-the-9/1648449922"
+    }
+   ]
+  },
+  {
+   "title": "BLOODY BLACK",
+   "kind": "Single",
+   "date": "2020-10-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bloody-black-single/1535217708"
+    }
+   ]
+  },
+  {
+   "title": "Brave Arrow / Bonfire",
+   "kind": "Single",
+   "date": "2020-06-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/brave-arrow-bonfire-single/1516618225"
+    }
+   ]
+  },
+  {
+   "title": "Lucky man",
+   "kind": "Single",
+   "date": "2020-02-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lucky-man-single/1496591218"
+    }
+   ]
+  },
+  {
+   "title": "The Last Letter",
+   "kind": "Single",
+   "date": "2018-01-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-last-letter-single/1321966901"
+    }
+   ]
   },
   {
    "title": "WILD LIPS",
    "kind": "Album",
    "date": "2016-05-18",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/wild-lips/1108058782"
+    }
+   ]
+  },
+  {
+   "title": "Dance To The Future",
+   "kind": "Single",
+   "date": "2016-01-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dance-to-the-future-single/1067392031"
+    }
+   ]
+  },
+  {
+   "title": "Dream On",
+   "kind": "EP",
+   "date": "2014-09-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dream-on-ep/910337641"
+    }
+   ]
   },
   {
    "title": "SINGLES+",
    "kind": "Album",
    "date": "2014-06-25",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/singles/887385846"
+    }
+   ]
+  },
+  {
+   "title": "せつなさを殺せない2014",
+   "kind": "Single",
+   "date": "2014-06-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%9B%E3%81%A4%E3%81%AA%E3%81%95%E3%82%92%E6%AE%BA%E3%81%9B%E3%81%AA%E3%81%842014-single/882628618"
+    }
+   ]
+  },
+  {
+   "title": "The Sliders",
+   "kind": "Single",
+   "date": "2014-04-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-sliders-single/842441340"
+    }
+   ]
   },
   {
    "title": "SAMURAI ROCK",
@@ -39,7 +142,12 @@
    "title": "SAMURAI ROCK",
    "kind": "Single",
    "date": "2013-02-13",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/samurai-rock/627634617"
+    }
+   ]
   },
   {
    "title": "KEEP ON SINGIN'!!!!!〜日本一心〜",
@@ -54,10 +162,26 @@
    "links": []
   },
   {
+   "title": "Double-edged sword (Remastered 2024)",
+   "kind": "Album",
+   "date": "2009-07-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/double-edged-sword-remastered-2024/1789278806"
+    }
+   ]
+  },
+  {
    "title": "Double-edged sword",
    "kind": "Album",
    "date": "2009-07-22",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/double-edged-sword/887400900"
+    }
+   ]
   },
   {
    "title": "傷だらけのダイヤモンド",
@@ -72,16 +196,43 @@
    "links": []
   },
   {
+   "title": "Tarzan (Remastered 2024)",
+   "kind": "Album",
+   "date": "2007-04-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tarzan-remastered-2024/1789278878"
+    }
+   ]
+  },
+  {
    "title": "TARZAN",
    "kind": "Album",
    "date": "2007-04-11",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tarzan/887429145"
+    }
+   ]
   },
   {
    "title": "ベイビージェーン/ジャスミン",
    "kind": "Single",
    "date": "2007-03-07",
    "links": []
+  },
+  {
+   "title": "Disco K2",
+   "kind": "EP",
+   "date": "2007-02-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/disco-k2-ep/720506658"
+    }
+   ]
   },
   {
    "title": "Disco K2〜Kikkawa Koji Dance Remix Best〜",
@@ -123,7 +274,12 @@
    "title": "BEST BEST BEST 1984-1988",
    "kind": "Album",
    "date": "2005-02-23",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/best-best-best-1984-1988/1250751744"
+    }
+   ]
   },
   {
    "title": "狂った太陽",
@@ -138,16 +294,48 @@
    "links": []
   },
   {
+   "title": "Jellyfish & Chips (Remastered 2024)",
+   "kind": "Album",
+   "date": "2003-08-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/jellyfish-chips-remastered-2024/1789278577"
+    }
+   ]
+  },
+  {
    "title": "Jellyfish & Chips",
    "kind": "Album",
    "date": "2003-08-21",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/jellyfish-chips/887405531"
+    }
+   ]
+  },
+  {
+   "title": "Pandora (Remastered 2024)",
+   "kind": "Album",
+   "date": "2002-08-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/pandora-remastered-2024/1789278653"
+    }
+   ]
   },
   {
    "title": "PANDORA",
    "kind": "Album",
    "date": "2002-08-07",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/pandora/887393748"
+    }
+   ]
   },
   {
    "title": "Spirit×ナイフ 〜GOLDEN YEARS MILLENNIUM EDITION〜",
@@ -162,10 +350,26 @@
    "links": []
   },
   {
+   "title": "Hot Rod (Remastered 2024)",
+   "kind": "Album",
+   "date": "1999-08-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hot-rod-remastered-2024/1789278588"
+    }
+   ]
+  },
+  {
    "title": "HOT ROD",
    "kind": "Album",
    "date": "1999-08-25",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hot-rod/887456973"
+    }
+   ]
   },
   {
    "title": "ギラギラ",
@@ -186,10 +390,26 @@
    "links": []
   },
   {
+   "title": "Heroic Rendezvous (Remastered 2024)",
+   "kind": "Album",
+   "date": "1998-05-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/heroic-rendezvous-remastered-2024/1789278697"
+    }
+   ]
+  },
+  {
    "title": "HEROIC Rendezvous",
    "kind": "Album",
    "date": "1998-05-27",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/heroic-rendezvous/887488287"
+    }
+   ]
   },
   {
    "title": "KEY〜胸のドアを暴け",
@@ -222,10 +442,26 @@
    "links": []
   },
   {
+   "title": "Beat Speed (Remastered 2024)",
+   "kind": "Album",
+   "date": "1996-10-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/beat-speed-remastered-2024/1789278401"
+    }
+   ]
+  },
+  {
    "title": "BEAT∞SPEED",
    "kind": "Album",
    "date": "1996-10-16",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/beat-speed/887761720"
+    }
+   ]
   },
   {
    "title": "SPEED",
@@ -246,16 +482,48 @@
    "links": []
   },
   {
+   "title": "Forever Road (Remastered 2024)",
+   "kind": "Album",
+   "date": "1995-06-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/forever-road-remastered-2024/1789278453"
+    }
+   ]
+  },
+  {
    "title": "FOREVER ROAD",
    "kind": "Album",
    "date": "1995-06-21",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/forever-road/887396770"
+    }
+   ]
+  },
+  {
+   "title": "Cloudy Heart (Remastered 2024)",
+   "kind": "Album",
+   "date": "1994-01-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cloudy-heart-remastered-2024/1789279075"
+    }
+   ]
   },
   {
    "title": "Cloudy Heart",
    "kind": "Album",
    "date": "1994-01-31",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cloudy-heart/887418071"
+    }
+   ]
   },
   {
    "title": "GOLDEN YEARS VOL.II",
@@ -276,10 +544,26 @@
    "links": []
   },
   {
+   "title": "Shyness Overdrive (Remastered 2024)",
+   "kind": "Album",
+   "date": "1992-09-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shyness-overdrive-remastered-2024/1789279835"
+    }
+   ]
+  },
+  {
    "title": "Shyness Overdrive",
    "kind": "Album",
    "date": "1992-09-09",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shyness-overdrive/887381666"
+    }
+   ]
   },
   {
    "title": "TOO MUCH LOVE",
@@ -288,10 +572,26 @@
    "links": []
   },
   {
+   "title": "Lunatic Lion (Remastered 2024)",
+   "kind": "Album",
+   "date": "1991-05-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lunatic-lion-remastered-2024/1789278466"
+    }
+   ]
+  },
+  {
    "title": "LUNATIC LION",
    "kind": "Album",
    "date": "1991-05-17",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lunatic-lion/887406275"
+    }
+   ]
   },
   {
    "title": "FAVORITE SOUNDS ...1988",
@@ -306,40 +606,246 @@
    "links": []
   },
   {
+   "title": "プリティ・デイト",
+   "kind": "Single",
+   "date": "1988-02-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%97%E3%83%AA%E3%83%86%E3%82%A3-%E3%83%87%E3%82%A4%E3%83%88-single/1810142519"
+    }
+   ]
+  },
+  {
+   "title": "GLAMOROUS JUMP (2025 REMASTER VERSION)",
+   "kind": "Album",
+   "date": "1987-11-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/glamorous-jump-2025-remaster-version/1789710206"
+    }
+   ]
+  },
+  {
    "title": "GLAMOROUS JUMP",
    "kind": "Album",
    "date": "1987-06-10",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/glamorous-jump/307883519"
+    }
+   ]
+  },
+  {
+   "title": "終わらないSun Set",
+   "kind": "Single",
+   "date": "1987-06-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%B5%82%E3%82%8F%E3%82%89%E3%81%AA%E3%81%84sun-set-single/1810139894"
+    }
+   ]
+  },
+  {
+   "title": "MARILYNE",
+   "kind": "Single",
+   "date": "1987-03-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/marilyne-single/1810138887"
+    }
+   ]
+  },
+  {
+   "title": "A-LA-BA・LA-M-BA (2025 REMASTER VERSION)",
+   "kind": "Album",
+   "date": "1987-03-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/a-la-ba-la-m-ba-2025-remaster-version/1789693990"
+    }
+   ]
   },
   {
    "title": "A-LA-BA・LA-M-BA",
    "kind": "Album",
    "date": "1987-03-05",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/a-la-ba-la-m-ba/307881577"
+    }
+   ]
+  },
+  {
+   "title": "すべてはこの夜に",
+   "kind": "Single",
+   "date": "1986-09-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%99%E3%81%B9%E3%81%A6%E3%81%AF%E3%81%93%E3%81%AE%E5%A4%9C%E3%81%AB-single/1810137585"
+    }
+   ]
+  },
+  {
+   "title": "MODERN TIME (2025 REMASTER VERSION)",
+   "kind": "Album",
+   "date": "1986-02-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/modern-time-2025-remaster-version/1789684391"
+    }
+   ]
   },
   {
    "title": "MODERN TIME",
    "kind": "Album",
    "date": "1986-02-21",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/modern-time/305315596"
+    }
+   ]
+  },
+  {
+   "title": "キャンドルの瞳",
+   "kind": "Single",
+   "date": "1986-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%89%E3%83%AB%E3%81%AE%E7%9E%B3-single/1810130962"
+    }
+   ]
+  },
+  {
+   "title": "RAIN-DANCEがきこえる",
+   "kind": "Single",
+   "date": "1985-09-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rain-dance%E3%81%8C%E3%81%8D%E3%81%93%E3%81%88%E3%82%8B-single/1810126776"
+    }
+   ]
+  },
+  {
+   "title": "にくまれそうなNEWフェイス",
+   "kind": "Single",
+   "date": "1985-04-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%AB%E3%81%8F%E3%81%BE%E3%82%8C%E3%81%9D%E3%81%86%E3%81%AAnew%E3%83%95%E3%82%A7%E3%82%A4%E3%82%B9-single/1809920556"
+    }
+   ]
+  },
+  {
+   "title": "INNOCENT SKY (2025 REMASTER VERSION)",
+   "kind": "Album",
+   "date": "1985-03-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/innocent-sky-2025-remaster-version/1789500468"
+    }
+   ]
   },
   {
    "title": "INNOCENT SKY",
    "kind": "Album",
    "date": "1985-03-30",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/innocent-sky/305304123"
+    }
+   ]
+  },
+  {
+   "title": "You Gotta Chance ～ダンスで夏を抱きしめて～",
+   "kind": "Single",
+   "date": "1985-01-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/you-gotta-chance-%E3%83%80%E3%83%B3%E3%82%B9%E3%81%A7%E5%A4%8F%E3%82%92%E6%8A%B1%E3%81%8D%E3%81%97%E3%82%81%E3%81%A6-single/1809900976"
+    }
+   ]
+  },
+  {
+   "title": "LA VIE EN ROSE (2025 REMASTER VERSION)",
+   "kind": "Album",
+   "date": "1984-10-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/la-vie-en-rose-2025-remaster-version/1789486709"
+    }
+   ]
   },
   {
    "title": "LA VIE EN ROSE",
    "kind": "Album",
    "date": "1984-10-05",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/la-vie-en-rose/305310716"
+    }
+   ]
+  },
+  {
+   "title": "サヨナラは八月のララバイ",
+   "kind": "Single",
+   "date": "1984-06-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B5%E3%83%A8%E3%83%8A%E3%83%A9%E3%81%AF%E5%85%AB%E6%9C%88%E3%81%AE%E3%83%A9%E3%83%A9%E3%83%90%E3%82%A4-single/1809896650"
+    }
+   ]
+  },
+  {
+   "title": "パラシュートが落ちた夏 (2025 REMASTER VERSION)",
+   "kind": "Album",
+   "date": "1984-03-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%91%E3%83%A9%E3%82%B7%E3%83%A5%E3%83%BC%E3%83%88%E3%81%8C%E8%90%BD%E3%81%A1%E3%81%9F%E5%A4%8F-2025-remaster-version/1789477455"
+    }
+   ]
   },
   {
    "title": "パラシュートが落ちた夏",
    "kind": "Album",
    "date": "1984-03-01",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%91%E3%83%A9%E3%82%B7%E3%83%A5%E3%83%BC%E3%83%88%E3%81%8C%E8%90%BD%E3%81%A1%E3%81%9F%E5%A4%8F/305316724"
+    }
+   ]
+  },
+  {
+   "title": "モニカ",
+   "kind": "Single",
+   "date": "1984-02-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%A2%E3%83%8B%E3%82%AB-single/1809895549"
+    }
+   ]
   }
  ],
  "links": [
@@ -358,8 +864,629 @@
   {
    "type": "facebook",
    "url": "https://www.facebook.com/kikkawakoji"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/76051515"
   }
  ],
  "updated": "2026-12-16",
- "deezer_tried": "2026-12-16"
+ "deezer_tried": "2026-12-16",
+ "apple_tried": "2026-12-17",
+ "apple_ids": [
+  76051515
+ ],
+ "tracks": {
+  "1648449922": [
+   "ソウル・ブレイド",
+   "BLOODY BLACK (OVER THE 9 Version)",
+   "Over The Rainbow",
+   "まだ愛のために",
+   "ギムレットには早すぎる",
+   "風が呼んでいる",
+   "タイトロープ・ダンサー",
+   "Lucky man",
+   "One Side Liar",
+   "The Last Letter (OVER THE 9 Version)",
+   "焚き火",
+   "Brave Arrow"
+  ],
+  "1535217708": [
+   "BLOODY BLACK",
+   "BLOODY BLACK (Instrumental)"
+  ],
+  "1516618225": [
+   "Brave Arrow",
+   "焚き火"
+  ],
+  "1496591218": [
+   "Lucky man"
+  ],
+  "1321966901": [
+   "The Last Letter",
+   "The Last Letter (Instrumental)"
+  ],
+  "1108058782": [
+   "Dance To The Future",
+   "Dream On",
+   "Wild Lips",
+   "The Sliders",
+   "サラマンドラ",
+   "Love with you",
+   "Expendable",
+   "Oh,Yes!!",
+   "SAMURAI ROCK (30th Anniversary Live \"SINGLES+\"Version)",
+   "アクセル (30th Anniversary Live \"SINGLES+\"Version)",
+   "LA VIE EN ROSE (30th Anniversary Live \"SINGLES+\"Version)"
+  ],
+  "1067392031": [
+   "Dance To The Future",
+   "Dance To The Future (Instrumental)"
+  ],
+  "910337641": [
+   "Dream On",
+   "Dream On 〜Ballad Version〜",
+   "The Sliders",
+   "Dream On (Instrumental)",
+   "The Sliders(Instrumental)"
+  ],
+  "887385846": [
+   "サヨナラは八月のララバイ(LIVE)",
+   "TARZAN(LIVE)",
+   "光と影(LIVE)",
+   "パンドーラ(LIVE)",
+   "KEY 胸のドアを暴け",
+   "サバンナの夜(LIVE)",
+   "ベイビージェーン(LIVE)",
+   "せつなさを殺せない2014",
+   "FOREVER ROAD(LIVE)",
+   "Virgin Moon(2014 REMIX)",
+   "Nobody's Perfect",
+   "狂った太陽(LIVE)",
+   "Brain SUGAR",
+   "ジャスミン",
+   "SAMURAI ROCK",
+   "ギラギラ",
+   "KISSに撃たれて眠りたい",
+   "Modern Time(LIVE)",
+   "SHADOW BEAT(LIVE)",
+   "Cloudy Heart(LIVE)",
+   "BOY'S LIFE(LIVE)",
+   "RUNAWAY",
+   "アクセル",
+   "Glow In The Dark",
+   "Rambling Rose",
+   "HEART∞BREAKER",
+   "Crack(LIVE)",
+   "エロス",
+   "ジェラシーを微笑みにかえて",
+   "モニカ(2004 ORIGINAL)",
+   "Black Corvette '98",
+   "ナイフ",
+   "Milky Way(LIVE)",
+   "VENUS〜迷い子の未来",
+   "恋のジェリーフィッシュ",
+   "傷だらけのダイヤモンド",
+   "ONE WORLD",
+   "The Gundogs",
+   "にくまれそうなNEWフェイス(LIVE)",
+   "SPEED",
+   "INNOCENT SKY(LIVE)"
+  ],
+  "882628618": [
+   "せつなさを殺せない2014"
+  ],
+  "842441340": [
+   "The Sliders"
+  ],
+  "627634617": [
+   "覚醒",
+   "DA DA DA",
+   "DO the JOY",
+   "I'm Yes Man",
+   "Lovely Mary",
+   "FIRE",
+   "Nobody's Perfect",
+   "SAMURAI ROCK",
+   "HEART∞BREAKER",
+   "絶世の美女",
+   "survival CALL"
+  ],
+  "1789278806": [
+   "Mr. Body & Soul (Remastered 2024)",
+   "El Dorado (Remastered 2024)",
+   "傷だらけのダイヤモンド (/ Remastered 2024)",
+   "死ねない男 (Remastered 2024)",
+   "Black Trigger (Remastered 2024)",
+   "ロミオの嘆き (/ Remastered 2024)",
+   "Checkmate in blue (Remastered 2024)",
+   "南風honey (Remastered 2024)",
+   "Velvet (Remastered 2024)",
+   "SPIDER BOYS (Remastered 2024)",
+   "Humpty Dumpty (Remastered 2024)"
+  ],
+  "887400900": [
+   "Mr.Body&Soul",
+   "El Dorado",
+   "傷だらけのダイヤモンド",
+   "死ねない男",
+   "Black Trigger",
+   "ロミオの嘆き",
+   "Checkmate in blue",
+   "南風honey",
+   "Velvet",
+   "SPIDER BOYS",
+   "Humpty Dumpty"
+  ],
+  "1789278878": [
+   "TARZAN (Remastered 2024)",
+   "プレデター (Remastered 2024)",
+   "ベイビージェーン (Remastered 2024)",
+   "Honey Dripper (Remastered 2024)",
+   "MODERN VISION (2007 / Remastered 2024)",
+   "Love Flower (Remastered 2024)",
+   "ジャスミン (Remastered 2024)",
+   "サバンナの夜 (ALBUM MIX / Remastered 2024)",
+   "Banana Moonlight (Remastered 2024)",
+   "ONE WORLD (ALBUM MIX / Remastered 2024)",
+   "ムサシ (Remastered 2024)",
+   "Juicy Jungle (ALBUM MIX / Remastered 2024)"
+  ],
+  "887429145": [
+   "TARZAN",
+   "プレデター",
+   "ベイビージェーン",
+   "Honey Dripper",
+   "MODERN VISION 2007",
+   "Love Flower",
+   "ジャスミン",
+   "サバンナの夜",
+   "Banana Moonlight",
+   "ONE WORLD -ALBUM MIX-",
+   "ムサシ",
+   "Juicy Jungle -ALBUM MIX-"
+  ],
+  "720506658": [
+   "せつなさを殺せない (NIRGILIS VENUS MIX)",
+   "BOY'S LIFE (Hot Winter Hase-T Remix)",
+   "Juicy Jungle (DK2T mix)",
+   "Be My Baby (Montserrat mix)"
+  ],
+  "1250751744": [
+   "モニカ",
+   "サヨナラは八月のララバイ",
+   "LA VIE EN ROSE",
+   "You Gotta Chance~ダンスで夏を抱きしめて~",
+   "にくまれそうなNEWフェイス",
+   "RAIN-DANCE がきこえる",
+   "Modern Time",
+   "すべてはこの夜に",
+   "終わらないSun set",
+   "a day・good night",
+   "ポラロイドの夏",
+   "Rainy Lane",
+   "INNOCENT SKY",
+   "無口なmoonlight",
+   "A-LA-BA・LA-M-BA",
+   "HOT LIPS",
+   "サイケデリックHIP (SATISFACTION MIX)",
+   "ODEON 19860318"
+  ],
+  "1789278577": [
+   "Atomic Butterfly (Remastered 2024)",
+   "スティングレイ (Remastered 2024)",
+   "Mandarin Mermaid (Remastered 2024)",
+   "Pinky Oyster (Remastered 2024)",
+   "恋のジェリーフィッシュ (スケルトンMIX / Remastered 2024)",
+   "NO! Starfish from MERCURY (Remastered 2024)",
+   "Octopus Bomb (Remastered 2024)",
+   "Milky Way (Remastered 2024)",
+   "青より碧く ～Bluer than Blue～ (Remastered 2024)",
+   "STARDUST KISS (7 SEAS MIX / Remastered 2024)"
+  ],
+  "887405531": [
+   "Atomic Butterfly",
+   "スティングレイ",
+   "Mandarin Mermaid",
+   "Pinky Oyster",
+   "恋のジェリーフィッシュ(スケルトンMIX)",
+   "NO!Starfish from MERCURY",
+   "Octopus Bomb",
+   "Milky Way",
+   "青より碧く 〜Bluer than Blue〜",
+   "STARDUST KISS (7 SEAS MIX)"
+  ],
+  "1789278653": [
+   "TOKYO CIRCUS (Remastered 2024)",
+   "The Gundogs (Remastered 2024)",
+   "Fame & Money (Remastered 2024)",
+   "Crack (Remastered 2024)",
+   "Little my girl (Remastered 2024)",
+   "ユメノヒト (Remastered 2024)",
+   "マシンガンジョー (Remastered 2024)",
+   "パンドーラ (Remastered 2024)",
+   "Juicy Lovin' (Remastered 2024)",
+   "もしも僕が君ならば (Remastered 2024)"
+  ],
+  "887393748": [
+   "TOKYO CIRCUS",
+   "The Gundogs",
+   "Fame & Money",
+   "Crack",
+   "Little my girl",
+   "ユメノヒト",
+   "マシンガンジョー",
+   "パンドーラ",
+   "Juicy Lovin'",
+   "もしも僕が君ならば"
+  ],
+  "1789278588": [
+   "CRY/MARIA -不覚なキス",
+   "ギラギラ (Remastered 2024)",
+   "LOVIN’NOISE (Remastered 2024)",
+   "宵闇にまかせて",
+   "HOTROD (Remastered 2024)",
+   "FLASHBACK (Remastered 2024)",
+   "Wired-Boy (Remastered 2024)",
+   "Glow In The Dark (ALBUM MIX / Remastered 2024)",
+   "Loving Grooving (Remastered 2024)",
+   "この雨の終わりに (Remastered 2024)"
+  ],
+  "887456973": [
+   "CRY/MARIA -不覚なキス-",
+   "ギラギラ",
+   "LOVIN' NOISE",
+   "宵闇にまかせて",
+   "HOT ROD",
+   "FLASHBACK",
+   "Wired-Boy",
+   "Glow In The Dark (Album Mix)",
+   "Loving Grooving",
+   "この雨の終わりに"
+  ],
+  "1789278697": [
+   "LEVEL WELL (Remastered 2024)",
+   "HEROIC Rendezvous (Remastered 2024)",
+   "WALK (Remastered 2024)",
+   "SOLITUDE (Remastered 2024)",
+   "KEY 胸のドアを暴け (Remastered 2024)",
+   "双子座 (Remastered 2024)",
+   "Black Corvette’98 (Remastered 2024)",
+   "ASHES TO ASHES (Remastered 2024)",
+   "RUNAWAY (Remastered 2024)",
+   "エロス (Remastered 2024)",
+   "星の降る夜に (Alternate Version / Remastered 2024)"
+  ],
+  "887488287": [
+   "LEVEL WELL",
+   "HEROIC Rendezvous",
+   "WALK",
+   "SOLITUDE",
+   "KEY 胸のドアを暴け",
+   "双子座",
+   "Black Corvette '98",
+   "ASHES TO ASHES",
+   "RUNAWAY",
+   "エロス",
+   "星の降る夜に(Alternate Version)"
+  ],
+  "1789278401": [
+   "SPEED (Remastered 2024)",
+   "アクセル (Remastered 2024)",
+   "SHADOW BEAT (Remastered 2024)",
+   "愛にそのまま (Remastered 2024)",
+   "DATE RIPPER (Remastered 2024)",
+   "ROUTE 31 (Remastered 2024)",
+   "RADIO GUITAR (Remastered 2024)",
+   "PEEKABOO (Remastered 2024)",
+   "POSTMAN (Remastered 2024)",
+   "パピルス (Remastered 2024)"
+  ],
+  "887761720": [
+   "SPEED",
+   "アクセル",
+   "SHADOW BEAT",
+   "愛にそのまま",
+   "DATE RIPPER",
+   "ROUTE 31",
+   "RADIO GUITAR",
+   "PEEKABOO",
+   "POSTMAN",
+   "パピルス"
+  ],
+  "1789278453": [
+   "FOREVER ROAD (Remastered 2024)",
+   "Baby Baby (Remastered 2024)",
+   "Summer Love (Remastered 2024)",
+   "BOMBERS (Remastered 2024)",
+   "WHISKY NIGHT (Remastered 2024)",
+   "SWEET GIRL (Remastered 2024)",
+   "シャララ (Remastered 2024)",
+   "Cafe de I Love You～愛という名のカフェテラス～ (Remastered 2024)",
+   "BOY’S LIFE (Remastered 2024)",
+   "心に太陽 (Remastered 2024)",
+   "Highway Staff (Remastered 2024)"
+  ],
+  "887396770": [
+   "FOREVER ROAD",
+   "Baby Baby",
+   "Summer Love",
+   "BOMBERS",
+   "WHISKY NIGHT",
+   "SWEET GIRL",
+   "シャララ",
+   "Cafe de I Love You 〜愛という名のカフェテラス〜",
+   "BOY'S LIFE",
+   "心に太陽",
+   "Highway Staff"
+  ],
+  "1789279075": [
+   "Purple Pain (Remastered 2024)",
+   "Rambling Rose (Remastered 2024)",
+   "VENUS～迷い子の未来 (Remastered 2024)",
+   "Day by Day (Remastered 2024)",
+   "SEXY (Remastered 2024)",
+   "ROMANCER (Remastered 2024)",
+   "Cloudy Heart (Remastered 2024)",
+   "Little Heaven (Remastered 2024)",
+   "KISSに撃たれて眠りたい (Remastered 2024)",
+   "GIVE ME A BREAK (Remastered 2024)",
+   "Re-Birth (Remastered 2024)",
+   "Love Way (Remastered 2024)"
+  ],
+  "887418071": [
+   "Purple Pain",
+   "Rambling Rose",
+   "VENUS〜迷い子の未来",
+   "Day by Day",
+   "SEXY",
+   "ROMANCER",
+   "Cloudy Heart",
+   "Little Heaven",
+   "KISSに撃たれて眠りたい",
+   "GIVE ME A BREAK",
+   "Re-Birth",
+   "Love Way"
+  ],
+  "1789279835": [
+   "Brain SUGAR (Remastered 2024)",
+   "SACRIFICE (Remastered 2024)",
+   "ジェラシーを微笑みにかえて (Remastered 2024)",
+   "Dance with Memories (Remastered 2024)",
+   "planet M (Remastered 2024)",
+   "SEX CRIME (Remastered 2024)",
+   "Fall in Dream (Remastered 2024)",
+   "DANDY (Remastered 2024)",
+   "Baby NEW YORK (Remastered 2024)",
+   "RAIN BEAT (Remastered 2024)",
+   "星の破片 (Remastered 2024)",
+   "FANTASIA (Remastered 2024)",
+   "Good Night (Remastered 2024)"
+  ],
+  "887381666": [
+   "Brain SUGAR",
+   "SACRIFICE",
+   "ジェラシーを微笑みにかえて",
+   "Dance with Memories",
+   "planet M",
+   "SEX CRIME",
+   "Fall in Dream",
+   "DANDY",
+   "Baby NEW YORK",
+   "RAIN BEAT",
+   "星の破片",
+   "FANTASIA",
+   "Good Night"
+  ],
+  "1789278466": [
+   "VOICE OF MOON (Remastered 2024)",
+   "LUNATIC LUNACY (Remastered 2024)",
+   "不埒な天国 (Remastered 2024)",
+   "Jealousy Game (Remastered 2024)",
+   "虚ろな悪夢 (Remastered 2024)",
+   "DUMMY (Remastered 2024)",
+   "Weekend Shuffle (Remastered 2024)",
+   "ONLY YOU (Remastered 2024)",
+   "Barbarian (LUNA MARIA) [Remastered 2024]",
+   "永遠につくまえに (Remastered 2024)",
+   "Virgin Moon～月光浴～ (Remastered 2024)"
+  ],
+  "887406275": [
+   "VOICE OF MOON",
+   "LUNATIC LUNACY",
+   "不埒な天国",
+   "Jealousy Game",
+   "虚ろな悪夢",
+   "DUMMY",
+   "Weekend Shuffle",
+   "ONLY YOU",
+   "Barbarian(LUNA MARIA)",
+   "永遠につくまえに",
+   "Virgin Moon〜月光浴"
+  ],
+  "1810142519": [
+   "プリティ・デイト",
+   "恋をしようぜ!!(Live Version)"
+  ],
+  "1789710206": [
+   "踊れよ Rain (2025 REMASTER VERSION)",
+   "HOT LIPS (2025 REMASTER VERSION)",
+   "JUST A LIFE (2025 REMASTER VERSION)",
+   "BIRTHDAY SYMPHONY (2025 REMASTER VERSION)",
+   "Little Darlin' (2025 REMASTER VERSION)",
+   "GLAMOROUS JUMP (2025 REMASTER VERSION)",
+   "HONEY PIE (2025 REMASTER VERSION)",
+   "恋をしようぜ!! (2025 REMASTER VERSION)",
+   "LAYLA (2025 REMASTER VERSION)",
+   "BACK TO ZERO (2025 REMASTER VERSION)"
+  ],
+  "307883519": [
+   "踊れよRain",
+   "HOT LIPS",
+   "JUST A LIFE",
+   "BIRTHDAY SYMPHONY",
+   "Little Darlin'",
+   "GLAMOROUS JUMP",
+   "HONEY PIE",
+   "恋をしようぜ!!",
+   "LAYLA",
+   "BBACK TO ZERO"
+  ],
+  "1810139894": [
+   "終わらないSun Set",
+   "Endless Sunset (let it be forever) [instrumental]"
+  ],
+  "1810138887": [
+   "MARILYNE",
+   "ODEON (instrumental)"
+  ],
+  "1789693990": [
+   "A-LA-BA・LA-M-BA (2025 REMASTER VERSION)",
+   "MARILYNE (2025 REMASTER VERSION)",
+   "BIG BAD BABY BASTARD (2025 REMASTER VERSION)",
+   "終わらない Sun Set (2025 REMASTER VERSION)",
+   "雨の Traveller (2025 REMASTER VERSION)",
+   "Stranger in Paradise (2025 REMASTER VERSION)",
+   "Another Day (2025 REMASTER VERSION)",
+   "Good-bye の次の朝 (2025 REMASTER VERSION)",
+   "きらわれついでのラスト・ダンス (2025 REMASTER VERSION)",
+   "Raspberry Angel (2025 REMASTER VERSION)",
+   "やせっぽちの天国 (2025 REMASTER VERSION)"
+  ],
+  "307881577": [
+   "A-LA-BA・LA-M-BA",
+   "MARILYNE",
+   "BIG BAD BABY BASTARD",
+   "終わらないSun Set",
+   "雨のTraveller",
+   "Stranger In Paradise",
+   "Another Day",
+   "Good-byeの次の朝",
+   "きらわれついでのラスト・ダンス",
+   "Raspberry Angel",
+   "やせっぽちの天国"
+  ],
+  "1810137585": [
+   "すべてはこの夜に",
+   "無口なmoonlight"
+  ],
+  "1789684391": [
+   "Mis Fit (2025 REMASTER VERSION)",
+   "キャンドルの瞳 (2025 REMASTER VERSION)",
+   "Modern Time (2025 REMASTER VERSION)",
+   "MISS COOL (2025 REMASTER VERSION)",
+   "Drive 夜の終わりに (2025 REMASTER VERSION)",
+   "選ばれた夜 (2025 REMASTER VERSION)",
+   "BODY WINK (2025 REMASTER VERSION)",
+   "ナーバス ビーナス (2025 REMASTER VERSION)",
+   "サイケデリックHIP (2025 REMASTER VERSION)",
+   "ロスト チャイルド (2025 REMASTER VERSION)"
+  ],
+  "305315596": [
+   "Mis Fit",
+   "キャンドルの瞳",
+   "Modern Time",
+   "MISS COOL",
+   "Drive 夜の終わりに",
+   "選ばれた夜",
+   "BODY WINK",
+   "ナーバス ビーナス",
+   "サイケデリックHIP",
+   "ロスト チャイルド"
+  ],
+  "1810130962": [
+   "キャンドルの瞳",
+   "奪われたWink"
+  ],
+  "1810126776": [
+   "RAIN-DANCEがきこえる",
+   "I'm so crazy"
+  ],
+  "1809920556": [
+   "にくまれそうなNEWフェイス",
+   "別の夢・別の夏"
+  ],
+  "1789500468": [
+   "心の闇(ハローダークネス) [2025 REMASTER VERSION]",
+   "Gimme One Good Night (2025 REMASTER VERSION)",
+   "スリルなモナリザ (2025 REMASTER VERSION)",
+   "サイレント シンデレラ (2025 REMASTER VERSION)",
+   "別の夢、別の夏 (2025 REMASTER VERSION)",
+   "Lady Baby (2025 REMASTER VERSION)",
+   "in a sentimental mood (2025 REMASTER VERSION)",
+   "雨上がりの非常階段 (2025 REMASTER VERSION)",
+   "INNOCENT SKY (2025 REMASTER VERSION)"
+  ],
+  "305304123": [
+   "心の闇 (ハローダークネス)",
+   "Gimme One Good Night",
+   "スリルなモナリザ",
+   "サイレント シンデレラ",
+   "別の夢、別の夏",
+   "Lady Baby",
+   "in a sentimental mood",
+   "雨上がりの非常階段",
+   "INNOCENT SKY"
+  ],
+  "1809900976": [
+   "You Gotta Chance ～ダンスで夏を抱きしめて～",
+   "Rainy Lane"
+  ],
+  "1789486709": [
+   "No No サーキュレーション (2025 REMASTER VERSION)",
+   "LA VIE EN ROSE (2025 REMASTER VERSION)",
+   "ポラロイドの夏 (2025 REMASTER VERSION)",
+   "サイレントムーンにつつまれて (2025 REMASTER VERSION)",
+   "サヨナラは八月のララバイ (2025 REMASTER VERSION)",
+   "グッド ラック チャーム (2025 REMASTER VERSION)",
+   "Border Line (2025 REMASTER VERSION)",
+   "BIG SLEEP (2025 REMASTER VERSION)",
+   "She's gone -彼女が消えた夜 (2025 REMASTER VERSION)",
+   "太陽もひとりぼっち (2025 REMASTER VERSION)"
+  ],
+  "305310716": [
+   "No No サーキュレーション",
+   "LA VIE EN ROSE",
+   "ポラロイドの夏",
+   "サイレントムーンにつつまれて",
+   "サヨナラは八月のララバイ",
+   "グッド ラック チャーム",
+   "Border Line",
+   "BIG SLEEP",
+   "She's gone-彼女が消えた夜",
+   "太陽もひとりぼっち"
+  ],
+  "1809896650": [
+   "サヨナラは八月のララバイ",
+   "フライデーナイトレビュー (sea"
+  ],
+  "1789477455": [
+   "フライデー ナイト レビュー (2025 REMASTER VERSION)",
+   "モニカ (2025 REMASTER VERSION)",
+   "I'M IN BLUE (2025 REMASTER VERSION)",
+   "彼女はアイスウォーター (2025 REMASTER VERSION)",
+   "Be my J-Girl (2025 REMASTER VERSION)",
+   "パラシュートが落ちた夏 (2025 REMASTER VERSION)",
+   "ハートショット (2025 REMASTER VERSION)",
+   "ペパーミントKIDS (2025 REMASTER VERSION)",
+   "ピンナップにSHOUT!! (2025 REMASTER VERSION)",
+   "a day・good night (2025 REMASTER VERSION)"
+  ],
+  "305316724": [
+   "フライデー ナイト レビュー",
+   "モニカ",
+   "I'M IN BLUE",
+   "彼女はアイスウォーター",
+   "Be my J-Girl",
+   "パラシュートが落ちた夏",
+   "ハート ショット",
+   "ペパーミント KIDS",
+   "ピンナップにシャウト!!",
+   "a day・good night"
+  ],
+  "1809895549": [
+   "モニカ",
+   "真夜中のストレンジャー"
+  ]
+ }
 }

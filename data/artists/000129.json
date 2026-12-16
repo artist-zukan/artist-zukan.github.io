@@ -12,10 +12,32 @@
  "added": "2026-12-16",
  "releases": [
   {
+   "title": "Like Kids in the Sun",
+   "kind": "EP",
+   "date": "2026-09-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/like-kids-in-the-sun-ep/6802520539"
+    }
+   ]
+  },
+  {
    "title": "エッセンシャル・ベスト 1200 石嶺聡子",
    "kind": "Album",
    "date": "2018-03-21",
    "links": []
+  },
+  {
+   "title": "洋灯(ランプ)〜nostalgia for tomorrow〜",
+   "kind": "Album",
+   "date": "2014-09-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B4%8B%E7%81%AF-%E3%83%A9%E3%83%B3%E3%83%97-nostalgia-for-tomorrow/920736463"
+    }
+   ]
   },
   {
    "title": "スーパー・ベスト",
@@ -24,10 +46,54 @@
    "links": []
   },
   {
+   "title": "Ten-Year-Old",
+   "kind": "Single",
+   "date": "2013-06-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ten-year-old-single/667868693"
+    }
+   ]
+  },
+  {
+   "title": "Okurimono",
+   "kind": "Single",
+   "date": "2013-06-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/okurimono-single/667868230"
+    }
+   ]
+  },
+  {
+   "title": "Konosekaio",
+   "kind": "Single",
+   "date": "2013-06-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/konosekaio-single/667867001"
+    }
+   ]
+  },
+  {
    "title": "ゴールデン ベスト 石嶺聡子",
    "kind": "Album",
    "date": "2011-11-23",
    "links": []
+  },
+  {
+   "title": "Golden Best Satoko Ishimine",
+   "kind": "Album",
+   "date": "2011-05-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/golden-best-satoko-ishimine/720507502"
+    }
+   ]
   },
   {
    "title": "CD & DVD THE BEST 石嶺聡子",
@@ -42,6 +108,28 @@
    "links": []
   },
   {
+   "title": "Ballad Song Stories",
+   "kind": "Album",
+   "date": "2002-05-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ballad-song-stories/720450384"
+    }
+   ]
+  },
+  {
+   "title": "クロゼット",
+   "kind": "Album",
+   "date": "2001-01-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AF%E3%83%AD%E3%82%BC%E3%83%83%E3%83%88/720303097"
+    }
+   ]
+  },
+  {
    "title": "思い切り泣いてもいいよ",
    "kind": "Single",
    "date": "1998-02-06",
@@ -51,19 +139,40 @@
    "title": "Imagination",
    "kind": "Album",
    "date": "1997-11-19",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/imagination/716154442"
+    }
+   ]
   },
   {
    "title": "Best Collection satoko ishimine",
    "kind": "Album",
    "date": "1997-08-08",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/best-collection-satoko-ishimine/720450434"
+    }
+   ]
   },
   {
    "title": "はじめてを探さなくちゃ / 摩天楼のヒーロー",
    "kind": "Single",
    "date": "1997-05-08",
    "links": []
+  },
+  {
+   "title": "GENERATION",
+   "kind": "Album",
+   "date": "1996-12-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/generation/716128071"
+    }
+   ]
   },
   {
    "title": "Liberty Girl",
@@ -75,7 +184,12 @@
    "title": "passion SATOKO miracle voice",
    "kind": "Album",
    "date": "1996-07-10",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/passion-satoko-miracle-voice/720371921"
+    }
+   ]
   },
   {
    "title": "くもりのち晴れ",
@@ -96,10 +210,43 @@
    "links": []
   },
   {
+   "title": "Situation",
+   "kind": "EP",
+   "date": "1995-11-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/situation-ep/720396257"
+    }
+   ]
+  },
+  {
+   "title": "「ひめゆりの塔」オリジナル・サウンドトラック",
+   "kind": "Album",
+   "date": "1995-06-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%B2%E3%82%81%E3%82%86%E3%82%8A%E3%81%AE%E5%A1%94-%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%8A%E3%83%AB-%E3%82%B5%E3%82%A6%E3%83%B3%E3%83%89%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF/720302231"
+    }
+   ]
+  },
+  {
    "title": "花",
    "kind": "Single",
    "date": "1995-05-10",
    "links": []
+  },
+  {
+   "title": "INNOCENT SATOKO Vocal No.1",
+   "kind": "Album",
+   "date": "1995-05-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/innocent-satoko-vocal-no-1/720304971"
+    }
+   ]
   },
   {
    "title": "私がいる",
@@ -123,6 +270,10 @@
    "url": "https://open.spotify.com/artist/6Ph2mPbOFd0FF9rSyMVeUc"
   },
   {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/74561785"
+  },
+  {
    "type": "deezer",
    "url": "https://www.deezer.com/artist/5059842"
   },
@@ -134,5 +285,9 @@
  "updated": "2026-12-16",
  "deezer_tried": "2026-12-16",
  "deezer_id": 5059842,
- "jp_titles": {}
+ "jp_titles": {},
+ "apple_tried": "2026-12-17",
+ "apple_ids": [
+  74561785
+ ]
 }
