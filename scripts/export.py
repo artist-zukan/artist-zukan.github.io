@@ -3,6 +3,7 @@ import datetime as dt
 import os
 from urllib.parse import unquote
 from common import *
+from titles import fold, rename
 
 S = CONFIG
 REPO = os.environ.get("GITHUB_REPOSITORY", "artist-zukan/artist-zukan.github.io")
@@ -39,6 +40,9 @@ def detail(a):
 def main():
     blocked = {l.split("#")[0].strip() for l in (DATA / "blocklist.txt").read_text("utf-8").splitlines()} - {""}
     arts = [a for a in load_artists() if not {f"site:{a['id']}", a.get("qid"), a.get("mbid")} & blocked]
+    names = json.loads((DATA / "titles.json").read_text("utf-8")) if (DATA / "titles.json").exists() else {}
+    for a in arts:      # 元データはそのまま残し、見せる時だけ整える
+        a["releases"] = fold(rename(a["releases"], names.get(str(a["id"]))))
     index = [{"i": a["id"], "n": a["name"], "k": a.get("kana") or "", "r": a.get("roma") or "", "a": " ".join(a.get("aka", [])),
               "w": row_of(a.get("kana"), a["name"], a.get("roma")), "p": a.get("pref") or "", "g": a["genres"],
               "v": safe_url(a.get("icon")) or "", "y": max([r["date"] for r in a["releases"]], default=""), "d": a["added"]}

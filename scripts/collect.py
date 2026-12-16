@@ -2,6 +2,7 @@
 APIキー不要。リットリンクとLinkCoreのページは読みに行かず、URLだけを扱う。"""
 import argparse, csv, datetime as dt, hashlib, io, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 from common import *
+from titles import JA, fold, is_romaji
 
 REPO = os.environ.get("GITHUB_REPOSITORY", "")
 UA = f"ArtistZukan/1.0 (https://github.com/{REPO or 'example/artist-zukan'})"
@@ -285,9 +286,9 @@ def fresh_releases(artists, deadline):
 
 
 def fill_icons(artists, deadline, limit=80):
-    """画像が無い人と、作品名がローマ字ばかりの人を調べる。見つからなければ30日おいてからまた調べる。"""
+    """画像が無い人と、日本語の作品名が分からない人を調べる。見つからなければ30日おいてからまた調べる。"""
     old = (dt.date.fromisoformat(TODAY) - dt.timedelta(days=30)).isoformat()
-    roman = lambda a: not a["name"].isascii() and sum(r["title"].isascii() for r in a["releases"]) > len(a["releases"]) / 2
+    roman = lambda a: (JA.search(a["name"]) or a.get("kana")) and any(is_romaji(r["title"]) for r in fold(json.loads(json.dumps(a["releases"]))))
     todo = [a for a in artists if a.get("deezer_tried", "") < old and (not a.get("icon") or roman(a))][:limit]
     found = 0
     for a in todo:

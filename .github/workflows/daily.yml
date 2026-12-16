@@ -56,6 +56,8 @@ jobs:
           node-version: "22"
           cache: npm
           cache-dependency-path: web/package-lock.json
+      - name: 読みの変換を入れる（作品名の重複をまとめるため）
+        run: pip install --quiet pykakasi==2.3.0
       - name: テスト
         run: python scripts/test_offline.py
       - name: 収集
