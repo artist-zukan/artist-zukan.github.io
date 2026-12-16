@@ -15,7 +15,7 @@ PLATFORMS = [
     ("blog", "ブログ", "公式", None),
     ("note", "note", "公式", r"(^|\.)note\.com$"),
     ("ameblo", "アメブロ", "公式", r"(^|\.)ameblo\.jp$"),
-    ("fanclub", "ファンクラブ", "公式", r"(^|\.)(fanicon\.net|bitfan\.id|fan-?pla\.(net|jp))$"),
+    ("fanclub", "ファンクラブ", "公式", r"(^|\.)(fanicon\.net|bitfan\.id)$"),
     ("litlink", "リットリンク", "リンクまとめ", r"(^|\.)lit\.link$"),
     ("linktree", "Linktree", "リンクまとめ", r"(^|\.)linktr\.ee$"),
     ("linkcore", "LinkCore", "リンクまとめ", r"(^|\.)linkco\.re$"),
