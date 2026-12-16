@@ -1,0 +1,13 @@
+name: 動画の確認（一時）
+on: {push: {branches: [yt-test]}}
+permissions: {contents: read}
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - run: pip install -q playwright && python tmp/yt.py
+      - uses: actions/upload-artifact@v5
+        if: always()
+        with: {name: shot, path: a.png}
