@@ -17,15 +17,16 @@ export function parse(pathname) {
   const p = pathname.startsWith(BASE) ? pathname.slice(BASE.length) : pathname.replace(/^\//, '')
   const m = p.match(/^artist\/(\d+)\/?$/)
   if (m) return { page: 'artist', id: m[1] }
+  if (/^new\/?$/.test(p)) return { page: 'new' }
   if (/^favorites\/?$/.test(p)) return { page: 'favorites' }
   if (/^about\/?$/.test(p)) return { page: 'about' }
   return p === '' || p === 'index.html' ? { page: 'home' } : { page: '404' }
 }
 export const load = (route) =>
   route.page === 'artist' ? getJSON(`artist/${route.id}/data.json`)
-    : route.page === 'home' ? getJSON('home.json') : Promise.resolve(null)
+    : route.page === 'home' ? getJSON('home.json') : route.page === 'new' ? getJSON('news.json') : Promise.resolve(null)
 export const titleOf = (route, data, site) =>
   ({ artist: () => `${data.name}のSNS・サブスク・作品リンク | ${site.name}`,
-     favorites: () => `お気に入り | ${site.name}`, about: () => `このサイトについて | ${site.name}`,
+     new: () => `シンガーソングライターの新作・新曲 | ${site.name}`, favorites: () => `お気に入り | ${site.name}`, about: () => `このサイトについて | ${site.name}`,
      404: () => `ページが見つかりません | ${site.name}` }[route.page]
     || (() => `${site.name} | シンガーソングライターのSNS・サブスクリンク集`))()

@@ -2,11 +2,11 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 import { flushSync } from 'react-dom'
 import { BASE, getIndex, load, parse, titleOf } from './router.js'
 import { Icon, Link, Nav } from './ui.jsx'
-import { About, Artist, Favorites, Home, Missing } from './pages.jsx'
+import { About, Artist, Favorites, Home, Missing, News } from './pages.jsx'
 
-const PAGES = { home: Home, artist: Artist, favorites: Favorites, about: About, 404: Missing }
-const TABS = [['home', '', 'search', 'さがす'], ['favorites', 'favorites/', 'heart', 'お気に入り'], ['about', 'about/', 'info', 'このサイト']]
-const HEAD = { favorites: ['お気に入り', '気になる人をすぐ開く'], about: ['このサイトについて', ''], 404: ['アーティスト図鑑', ''] }
+const PAGES = { home: Home, artist: Artist, new: News, favorites: Favorites, about: About, 404: Missing }
+const TABS = [['home', '', 'search', 'さがす'], ['new', 'new/', 'note', '新作'], ['favorites', 'favorites/', 'heart', 'お気に入り'], ['about', 'about/', 'info', 'このサイト']]
+const HEAD = { new: ['新作', 'ここ4か月にリリースされた作品'], favorites: ['お気に入り', '気になる人をすぐ開く'], about: ['このサイトについて', ''], 404: ['アーティスト図鑑', ''] }
 
 export default function App({ first }) {
   const { site } = first

@@ -1,4 +1,5 @@
 """data/ を、Reactの画面づくり（web/）が読む web/.data/site.json にまとめる。"""
+import datetime as dt
 import os
 from urllib.parse import unquote
 from common import *
@@ -42,13 +43,25 @@ def main():
               "w": row_of(a.get("kana"), a["name"], a.get("roma")), "p": a.get("pref") or "", "g": a["genres"],
               "v": safe_url(a.get("icon")) or "", "y": max([r["date"] for r in a["releases"]], default=""), "d": a["added"]}
              for a in arts]
+    today = dt.datetime.now(dt.timezone(dt.timedelta(hours=9))).date()
+    since = (today - dt.timedelta(days=120)).isoformat()
+    news = [{"i": a["id"], "n": a["name"], "v": safe_url(a.get("icon")) or "", "t": r["title"], "k": r["kind"], "d": r["date"], "l": slim(r["links"])}
+            for a in arts for r in a["releases"] if len(r["date"]) == 10 and since <= r["date"] <= today.isoformat()]
+    best = {}       # 同じ日の「夜鷹」と「夜鷹 - Yodaka」は、リンクの多いほうだけ残す
+    for x in news:
+        x["t"] = plain_title(x["t"])
+        k = (x["i"], x["d"], norm(x["t"]))
+        if k not in best or len(x["l"]) > len(best[k]["l"]):
+            best[k] = x
+    news = list(best.values())
+    news.sort(key=lambda x: (x["d"], x["i"]), reverse=True)
     st = DATA / "status.json"
     out = ROOT / "web" / ".data" / "site.json"
     out.parent.mkdir(exist_ok=True)
     out.write_text(json.dumps({"site": {"name": S["site_name"], "tagline": S["tagline"], "origin": ORIGIN, "base": BASE, "repo": REPO, "form": safe_url(S.get("form_url")) or "",
         "genres": [{"key": g["key"], "label": g["label"]} for g in S["genres"]],
         "updated": json.loads(st.read_text("utf-8"))["date"] if st.exists() else ""},
-        "index": index, "artists": [detail(a) for a in arts]}, ensure_ascii=False), "utf-8")
+        "index": index, "news": news[:200], "artists": [detail(a) for a in arts]}, ensure_ascii=False), "utf-8")
     print(f"{len(arts)}組 → {ORIGIN}{BASE}")
 
 

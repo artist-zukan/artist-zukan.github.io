@@ -3,7 +3,7 @@ import { cpSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { dirname } from 'node:path'
 import { render, titleOf } from './.server/server.js'
 
-const { site, index, artists } = JSON.parse(readFileSync('.data/site.json', 'utf8'))
+const { site, index, news, artists } = JSON.parse(readFileSync('.data/site.json', 'utf8'))
 const OUT = '../dist/', ROOT = site.origin + site.base
 rmSync(OUT, { recursive: true, force: true })
 cpSync('.client', OUT, { recursive: true })
@@ -26,9 +26,10 @@ const by = (f) => [...index].sort(f), prefs = {}
 index.forEach((a) => { if (a.p) prefs[a.p] = (prefs[a.p] || 0) + 1 })
 const newest = by((a, b) => b.d.localeCompare(a.d) || b.i - a.i)
 const home = { total: index.length, prefs: Object.entries(prefs).sort((a, b) => b[1] - a[1]), recent: newest.slice(0, 10), list: newest.slice(0, 40),
-  released: by((a, b) => b.y.localeCompare(a.y)).filter((a) => a.y).slice(0, 6) }
-write('index.json', JSON.stringify(index)); write('home.json', JSON.stringify(home))
+  news: news.filter((r, i) => news.findIndex((x) => x.i === r.i) === i).slice(0, 6) }
+write('index.json', JSON.stringify(index)); write('news.json', JSON.stringify(news)); write('home.json', JSON.stringify(home))
 page('index.html', '', { page: 'home' }, home, site.tagline)
+page('new/index.html', 'new/', { page: 'new' }, news, '日本のシンガーソングライターが最近リリースした新曲・アルバムを、日付順に。')
 page('about/index.html', 'about/', { page: 'about' }, null, `${site.name}の情報の集め方と、掲載・修正・削除の依頼方法。`)
 page('favorites/index.html', 'favorites/', { page: 'favorites' }, null, 'お気に入りのアーティスト', { noindex: true })
 page('404.html', '404.html', { page: '404' }, null, 'ページが見つかりません', { noindex: true })
@@ -39,6 +40,6 @@ for (const a of artists) {
     { ld: { '@context': 'https://schema.org', '@type': 'MusicGroup', name: a.name, url: `${ROOT}artist/${a.id}/`, sameAs: a.links.map((l) => l.u) } })
 }
 write('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
-  ['', 'about/', ...artists.map((a) => `artist/${a.id}/`)].map((u) => `<url><loc>${ROOT}${u}</loc></url>`).join('') + '</urlset>')
+  ['', 'new/', 'about/', ...artists.map((a) => `artist/${a.id}/`)].map((u) => `<url><loc>${ROOT}${u}</loc></url>`).join('') + '</urlset>')
 write('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${ROOT}sitemap.xml\n`)
 console.log(`${artists.length + 4}ページを書き出しました`)

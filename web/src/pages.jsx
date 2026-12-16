@@ -33,6 +33,48 @@ function useIndex() {
   return [all ?? null, failed]
 }
 
+const KIND = { Album: 'アルバム', EP: 'EP', Single: 'シングル' }
+const SEARCH = [['spotify', 'Spotify', 'https://open.spotify.com/search/'], ['apple', 'Apple Music', 'https://music.apple.com/jp/search?term='],
+  ['ytmusic', 'YouTube Music', 'https://music.youtube.com/search?q='], ['amazon', 'Amazon Music', 'https://music.amazon.co.jp/search/']]
+
+function Listen({ title, query, links, onClose }) {
+  const have = new Set(links.map((l) => l.t)), rest = SEARCH.filter(([t]) => !have.has(t))
+  return (
+    <Sheet title={title} onClose={onClose}>
+      {links.length > 0 && <ul className="stack">{links.map((l) => <li key={l.u}><Out href={l.u} className="btn main wide">{l.l}で開く</Out></li>)}</ul>}
+      {rest.length > 0 && <><p className="note">{links.length ? 'ほかのサブスクは検索結果を開きます' : '直接のリンクはまだありません。検索結果を開きます'}</p>
+        <ul className="stack two">{rest.map(([t, l, u]) => <li key={t}><Out href={u + encodeURIComponent(query)} className="btn wide">{l}</Out></li>)}</ul></>}
+    </Sheet>
+  )
+}
+
+const day = (d) => `${+d.slice(5, 7)}月${+d.slice(8)}日`
+function NewsList({ items, withDate }) {
+  const [sheet, setSheet] = useState(null)
+  return <>
+    <ul className="list">{items.map((r) => (
+      <li key={`${r.i}-${r.t}-${r.d}`} className="card news">
+        <Link to={`artist/${r.i}/`} onOpen={morph}><Avatar id={r.i} name={r.n} icon={r.v} />
+          <span className="grow"><b>{r.t}</b><small>{r.n}</small><small>{withDate && <span className="mono">{day(r.d)}　</span>}{KIND[r.k] ?? r.k}</small></span></Link>
+        <button type="button" className="btn small main" aria-label={`${r.t}をサブスクで聴く`} onClick={() => setSheet({ title: r.t, query: `${r.n} ${r.t}`, links: r.l })}>聴く</button>
+      </li>))}</ul>
+    {sheet && <Listen {...sheet} onClose={() => setSheet(null)} />}
+  </>
+}
+
+export function News({ data }) {
+  const [show, setShow] = useState(60)
+  const days = []
+  for (const r of data.slice(0, show)) (days.at(-1)?.[0] === r.d ? days.at(-1) : days[days.push([r.d, []]) - 1])[1].push(r)
+  return (
+    <main className="page"><section>
+      {data.length ? days.map(([d, items]) => <div key={d}><h2 className="day">{d.slice(0, 4)}年{day(d)}</h2><NewsList items={items} /></div>)
+        : <Empty icon="note" title="新作はまだありません" text="見つかりしだい、ここに並びます。" />}
+      {data.length > show && <button type="button" className="btn wide more" onClick={() => setShow(show + 60)}>もっと見る</button>}
+      <p className="note more">Apple Musicなどの配信日をもとに、毎日更新しています。再配信や別バージョンが含まれることがあります。</p></section></main>
+  )
+}
+
 export function Home({ data, hydrating }) {
   const { site } = useContext(Nav)
   const [loaded, failed] = useIndex()
@@ -83,10 +125,8 @@ export function Home({ data, hydrating }) {
           <ul className="rail">{data.recent.map((a) => (
             <li key={a.i}><Link to={`artist/${a.i}/`} className="card tile" onOpen={morph}><Avatar id={a.i} name={a.n} icon={a.v} size="l" />
               <b>{a.n}</b><small>{[a.p, a.y.slice(0, 4)].filter(Boolean).join(' ・ ')}</small></Link></li>))}</ul></section>
-        {data.released.length > 0 && <section><h2>最近リリースした人</h2>
-          <ul className="grid2">{data.released.map((a) => (
-            <li key={a.i}><Link to={`artist/${a.i}/`} className="card mini" onOpen={morph}><Avatar id={a.i} name={a.n} icon={a.v} size="s" />
-              <span className="grow"><b>{a.n}</b><small className="mono">{a.y.slice(0, 4)}年{a.y.length > 6 ? `${+a.y.slice(5, 7)}月` : ''}</small></span></Link></li>))}</ul></section>}
+        {data.news.length > 0 && <section><div className="head"><h2>新作</h2><span className="count">最近リリースされた作品</span></div>
+          <NewsList items={data.news} withDate /><Link to="new/" className="btn wide more">新作をもっと見る</Link></section>}
       </>}
       <section aria-label="アーティスト一覧">
         <div className="head"><h2>{filtering ? '見つかった人' : 'アーティスト一覧'}</h2><span className="count" aria-live="polite">{total}組</span></div>
@@ -101,21 +141,6 @@ export function Home({ data, hydrating }) {
       {site.form && <section className="card join"><div className="grow"><h2>シンガーソングライターの方へ</h2><p>名前とリンクを送るだけで、無料で載せられます。</p></div><Out className="btn main" href={site.form}>登録を申し込む</Out></section>}
       {site.updated && <p className="note">{site.updated.replaceAll('-', '/')} 更新　毎日少しずつ増えています</p>}
     </main>
-  )
-}
-
-const KIND = { Album: 'アルバム', EP: 'EP', Single: 'シングル' }
-const SEARCH = [['spotify', 'Spotify', 'https://open.spotify.com/search/'], ['apple', 'Apple Music', 'https://music.apple.com/jp/search?term='],
-  ['ytmusic', 'YouTube Music', 'https://music.youtube.com/search?q='], ['amazon', 'Amazon Music', 'https://music.amazon.co.jp/search/']]
-
-function Listen({ title, query, links, onClose }) {
-  const have = new Set(links.map((l) => l.t)), rest = SEARCH.filter(([t]) => !have.has(t))
-  return (
-    <Sheet title={title} onClose={onClose}>
-      {links.length > 0 && <ul className="stack">{links.map((l) => <li key={l.u}><Out href={l.u} className="btn main wide">{l.l}で開く</Out></li>)}</ul>}
-      {rest.length > 0 && <><p className="note">{links.length ? 'ほかのサブスクは検索結果を開きます' : '直接のリンクはまだありません。検索結果を開きます'}</p>
-        <ul className="stack two">{rest.map(([t, l, u]) => <li key={t}><Out href={u + encodeURIComponent(query)} className="btn wide">{l}</Out></li>)}</ul></>}
-    </Sheet>
   )
 }
 
