@@ -55,10 +55,10 @@ def sparql(q):
 
 def wikidata_candidates(genre):
     """(採用, 見送り)。Wikidataの職業欄は広すぎるので、紹介文の冒頭でそう名乗っている人だけを採る。"""
-    rows = sparql("SELECT ?item (SAMPLE(?m) AS ?mbid) (MAX(?s) AS ?n) (SAMPLE(?t) AS ?title) (SAMPLE(?d) AS ?desc) WHERE { " +
+    rows = sparql("SELECT ?item (SAMPLE(?m) AS ?mbid) (MAX(?s) AS ?n) (SAMPLE(?t) AS ?title) (SAMPLE(?d) AS ?desc) (SAMPLE(?l) AS ?name) WHERE { " +
                   genre["wikidata_where"] + " ?item wikibase:sitelinks ?s. OPTIONAL { ?item wdt:P434 ?m } "
                   "OPTIONAL { ?a schema:about ?item; schema:isPartOf <https://ja.wikipedia.org/>; schema:name ?t } "
-                  "OPTIONAL { ?item schema:description ?d FILTER(LANG(?d)='ja') } } GROUP BY ?item ORDER BY DESC(?n)")
+                  "OPTIONAL { ?item rdfs:label ?l FILTER(LANG(?l)='ja') } OPTIONAL { ?item schema:description ?d FILTER(LANG(?d)='ja') } } GROUP BY ?item ORDER BY DESC(?n)")
     val = lambda r, k: r.get(k, {}).get("value")
     titles = [val(r, "title") for r in rows if val(r, "title")]
     intro = {}
@@ -66,7 +66,7 @@ def wikidata_candidates(genre):
         intro.update(attempt(wikipedia_intros, titles[i:i + 20], default={}))
     ok, ng = [], []
     for r in rows:
-        c = {"qid": val(r, "item").rsplit("/", 1)[1], "mbid": val(r, "mbid"), "genre": genre["key"]}
+        c = {"qid": val(r, "item").rsplit("/", 1)[1], "mbid": val(r, "mbid"), "genre": genre["key"], "name": val(r, "name") or ""}
         text = intro.get(val(r, "title"))
         good = is_genre(text, genre["intro_word"]) if text else genre["intro_word"] in (val(r, "desc") or "")
         (ok if good else ng).append(c)
@@ -95,7 +95,7 @@ def musicbrainz_candidates(genre):
         r = get("https://musicbrainz.org/ws/2/artist",
                 {"query": genre["musicbrainz_query"], "fmt": "json", "limit": 100, "offset": off})
         got = (r or {}).get("artists", [])
-        out += [{"qid": None, "mbid": a["id"], "genre": genre["key"]} for a in got]
+        out += [{"qid": None, "mbid": a["id"], "genre": genre["key"], "name": a.get("name", "")} for a in got]
         off += 100
         if not got or off >= r.get("count", 0):
             break
@@ -106,7 +106,7 @@ def load_queue():
     path = DATA / "queue.json"
     q = json.loads(path.read_text("utf-8")) if path.exists() else {"updated": "", "items": []}
     age = (dt.date.fromisoformat(TODAY) - dt.date.fromisoformat(q["updated"])).days if q["updated"] else 999
-    if age >= 7 or not q["items"]:
+    if age >= 7 or not q["items"] or "name" not in q["items"][0]:
         items, whole = [], True
         for g in CONFIG["genres"]:
             wd, ng = attempt(wikidata_candidates, g, default=([], []))
@@ -122,7 +122,10 @@ def load_queue():
             # 片方の取得に失敗した日は、翌日もう一度つくり直す
             q = {"updated": TODAY if whole else (dt.date.fromisoformat(TODAY) - dt.timedelta(days=6)).isoformat(), "items": items}
             path.write_text(json.dumps(q, ensure_ascii=False, separators=(",", ":")), "utf-8")
-    return q["items"]
+    # data/priority.txt に名前がある人を先に載せる（候補の中にいる場合だけ）
+    path = DATA / "priority.txt"
+    first = {norm(l) for l in path.read_text("utf-8").splitlines() if l.strip() and l[0] != "#"} if path.exists() else set()
+    return sorted(q["items"], key=lambda c: norm(c.get("name")) not in first)
 
 
 # ---------- 1組ぶんの情報 ----------
@@ -347,10 +350,12 @@ def same_artist(artists, s, page_id=None):
                  and urls & {l["url"].rstrip("/").lower() for l in x["links"]}), None)
 
 
-def apply_submission(artists, s, next_id, page_id=None):
+def apply_submission(artists, s, next_id, page_id=None, qid=None):
     """承認済みの申請を1件反映し、新しく増えたら1を返す。"""
     found = same_artist(artists, s, page_id)
     a = dict(found) if found else {"id": next_id, "added": TODAY, "genres": [CONFIG["genres"][0]["key"]]}
+    if qid:
+        a["qid"] = qid
     links = list(s["submitted_links"])
     for l in a.get("submitted_links", []):      # 前に送られたリンクも残す
         add_link(links, l["url"], l["type"])
@@ -441,6 +446,29 @@ def form_submissions(artists, next_id):
     return n
 
 
+def manual_entries(artists, next_id):
+    """data/manual.json: 管理人が本人の公式リンクを確かめて加えた人。"""
+    path, log = DATA / "manual.json", DATA / "manual_done.json"
+    done = json.loads(log.read_text("utf-8")) if log.exists() else []
+    n = 0
+    for e in json.loads(path.read_text("utf-8")) if path.exists() else []:
+        mark = hashlib.sha256(json.dumps(e, ensure_ascii=False, sort_keys=True).encode()).hexdigest()[:16]
+        if mark in done:
+            continue
+        s = {"name": e["name"], "kana": e.get("kana"), "pref": e.get("pref"), "submitted_links": []}
+        for u in e["links"]:
+            add_link(s["submitted_links"], u, "official")
+        page_id = next((x["id"] for x in artists if e.get("qid") and x.get("qid") == e["qid"]), None)
+        try:
+            n += apply_submission(artists, s, next_id + n, page_id, e.get("qid"))
+        except Exception as x:
+            print(f"  ! 手動の追加: {type(x).__name__}: {x}")
+            continue
+        done.append(mark)
+        log.write_text(json.dumps(done), "utf-8")
+    return n
+
+
 def write_checklist(artists):
     """まとめページはあるのに主要リンクが足りない人の一覧。人が開いて確かめ、掲載フォームから補う。"""
     rows = []
@@ -465,6 +493,7 @@ def main():
     nid = max([a["id"] for a in artists] + gone, default=0) + 1
     attempt(submissions, artists, nid, default=0)
     attempt(form_submissions, artists, max([a["id"] for a in artists] + [nid - 1]) + 1, default=0)
+    attempt(manual_entries, artists, max([a["id"] for a in artists] + [nid - 1]) + 1, default=0)
     nid = max([a["id"] for a in artists] + [nid - 1]) + 1
     blocked = {l.split("#")[0].strip() for l in (DATA / "blocklist.txt").read_text("utf-8").splitlines()} - {""}
     qids, mbids = {a.get("qid") for a in artists} - {None}, {a.get("mbid") for a in artists} - {None}

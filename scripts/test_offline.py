@@ -73,6 +73,12 @@ with tempfile.TemporaryDirectory() as t:
     rows.append(row(**{"アーティスト名（必須）": "次の人", "リンク": "https://x.com/next"}))
     c.main()
     assert sorted(x["id"] for x in c.load_artists()) == [1, 3], "消した番号を使い回さない"
+    (c.DATA / "manual.json").write_text(c.json.dumps([{"name": "手動 花", "kana": "しゅどう はな", "links": ["https://x.com/hana"]}], ensure_ascii=False), "utf-8")
+    c.main(); c.main()
+    assert [x["name"] for x in sorted(c.load_artists(), key=lambda x: x["id"])] == ["見本 うた子", "次の人", "手動 花"]
+    (c.DATA / "priority.txt").write_text("後の人\n", "utf-8")
+    (c.DATA / "queue.json").write_text(c.json.dumps({"updated": c.TODAY, "items": [{"qid": "Q8", "mbid": None, "genre": "ssw", "name": "先の人"}, {"qid": "Q9", "mbid": None, "genre": "ssw", "name": "後の人"}]}), "utf-8")
+    assert [x["qid"] for x in c.load_queue()] == ["Q9", "Q8"]
 assert [common.row_of(x) for x in ("みほん", "ヴィ", "Goto", "Éric", "椎名")] == ["ま", "あ", "か", "あ", "他"]
 assert common.classify("javascript:alert(1)", "official") is None
 assert not c.is_genre("見本はアメリカ合衆国のシンガーソングライター。", "シンガーソングライター")
