@@ -33,7 +33,7 @@
    ]
   },
   {
-   "title": "TVアニメ『ファンタシースターオンライン2 エピソード・オラクル』主題歌 Vol.2 UniVerse/それいゆ -Dear Destiny-",
+   "title": "TVアニメ『ファンタシースターオンライン2 エピソード・オラクル』主題歌 Vol.2 UniVerse/それいゆ",
    "kind": "EP",
    "date": "2020-03-04",
    "links": []
@@ -507,7 +507,7 @@
    "links": []
   }
  ],
- "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024cd2e7188b83eecdf991e743",
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024cd2e7188b83eecdf991e743",
  "links": [
   {
    "type": "official",
@@ -562,7 +562,7 @@
    "url": "https://ja.wikipedia.org/wiki/%E6%A1%83%E4%BA%95%E3%81%AF%E3%82%8B%E3%81%93"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "deezer_tried": "2026-12-16",
  "deezer_id": 1365601,
  "jp_titles": {
@@ -627,5 +627,18 @@
    "Say You, Say Me"
   ],
   "1718696745": []
+ },
+ "album_names": {
+  "1742480186": "(TT)プレシャスワード [feat. 桃井 はるこ & IOSYS]",
+  "1533394808": "",
+  "1533404263": "",
+  "1062241984": "",
+  "621240130": "非公認戦隊アキバレンジャー オープニング・テーマ「非公認戦隊アキバレンジャー」 (feat. 山形ユキオ)",
+  "299764047": "",
+  "296497496": "",
+  "296497543": "",
+  "274531108": "",
+  "267523076": "ハイ・エナジー",
+  "1718696745": ""
  }
 }

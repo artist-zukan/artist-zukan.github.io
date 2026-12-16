@@ -1,0 +1,842 @@
+{
+ "id": 288,
+ "added": "2026-12-17",
+ "genres": [
+  "ssw"
+ ],
+ "qid": "Q22127992",
+ "submitted_links": [
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/956111461"
+  }
+ ],
+ "fixed": {
+  "name": "Anly",
+  "kana": "あんりぃ"
+ },
+ "mbid": "b7f7ae7f-f8a4-4748-a5b5-43eeeb9248ac",
+ "name": "Anly",
+ "roma": "Anly",
+ "kana": "あんりぃ",
+ "pref": "沖縄県",
+ "releases": [
+  {
+   "title": "カリフォルニア",
+   "kind": "Single",
+   "date": "2026-01-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2R7Z5yBU7ss8aXXf4Lm9nP"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1866814666"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/891711722"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/487488988"
+    }
+   ]
+  },
+  {
+   "title": "California",
+   "kind": "Single",
+   "date": "2026-01-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/california-single/1866814666"
+    }
+   ]
+  },
+  {
+   "title": "One Bite",
+   "kind": "Single",
+   "date": "2025-12-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/24vEdHd73Q4uwKddGt0EQe"
+    }
+   ]
+  },
+  {
+   "title": "Watashie (feat. Rafel Plana)",
+   "kind": "Single",
+   "date": "2025-11-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/watashie-feat-rafel-plana-single/1851135037"
+    }
+   ]
+  },
+  {
+   "title": "Ninufabushi",
+   "kind": "Single",
+   "date": "2025-06-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ninufabushi-single/1814569558"
+    }
+   ]
+  },
+  {
+   "title": "ENERGY  (Acoustic)",
+   "kind": "Single",
+   "date": "2025-05-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/energy-acoustic-single/1810216920"
+    }
+   ]
+  },
+  {
+   "title": "ENERGY",
+   "kind": "Single",
+   "date": "2025-04-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/energy-single/1804456924"
+    }
+   ]
+  },
+  {
+   "title": "will be fine",
+   "kind": "Single",
+   "date": "2025-01-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5J1u3HILCXYMTyeiPY85Pm"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1802597983"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/KSXX02710B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/728651181"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/404540641"
+    }
+   ]
+  },
+  {
+   "title": "好きにしなよ",
+   "kind": "Single",
+   "date": "2023-10-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0himSAZSz3XxBPhX5JWs6p"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1709918903"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRCL12654B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "26ml",
+   "kind": "Album",
+   "date": "2023-10-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/63XDY1amJ7NrXoWICnOKid"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1709918891"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRCL12657B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/495094031"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/319379920"
+    }
+   ]
+  },
+  {
+   "title": "EYE",
+   "kind": "Single",
+   "date": "2023-09-13",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1ajkywZ4oxgNytEc2MaBcw"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1705178411"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRXX04764B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "58 to 246",
+   "kind": "Single",
+   "date": "2023-07-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/65imPaEFn2CyujkTQad63M"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1695882377"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRXX04707B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "Round & Round",
+   "kind": "Single",
+   "date": "2023-06-14",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4IJRw7wVOvcehDGQHgOiLB"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1690528000"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRXX04676B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "TAKE OFF",
+   "kind": "Single",
+   "date": "2023-05-03",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3m81pwHDxGIqIkBUKBFzDw"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1682190973"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRXX04644B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "笑顔 Piano Ver.",
+   "kind": "Single",
+   "date": "2023-03-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3h89rNGOgtIHMmNm2Prl8U"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1671936626"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRXX04569B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "カラノココロ",
+   "kind": "Single",
+   "date": "2022-12-28",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2J1bDkoUh7SrZgPl58GX7q"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1658528820"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRXX04540B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "QUARTER",
+   "kind": "Album",
+   "date": "2022-10-12",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2LWnioLqETZGTUFHowjAbe"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1646216787"
+    }
+   ]
+  },
+  {
+   "title": "KAKKOII",
+   "kind": "Single",
+   "date": "2022-08-31",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5BJVdOmHF6w4MdtoHnpZAq"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1639869631"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRXX04452B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "Alive",
+   "kind": "Single",
+   "date": "2022-07-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5TtdzosuufWYxT94PEfhJt"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1634364248"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRXX04409B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "KOMOREBI",
+   "kind": "Single",
+   "date": "2022-06-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1AxoJnOgF5H2yQ4FNuVUGB"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1630085027"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRXX04384B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "Homesick",
+   "kind": "Single",
+   "date": "2022-05-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3laPBUEaHQFQhgExeMjaZ9"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1621237432"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRXX04345B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "VOLTAGE",
+   "kind": "Single",
+   "date": "2022-02-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2x3PIuP3mDaOOL18PvEhQr"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1602212370"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRCL12042B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/283232732"
+    }
+   ]
+  },
+  {
+   "title": "キャンセル待ちの恋",
+   "kind": "Single",
+   "date": "2021-08-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AD%E3%83%A3%E3%83%B3%E3%82%BB%E3%83%AB%E5%BE%85%E3%81%A1%E3%81%AE%E6%81%8B-single/1577314913"
+    }
+   ]
+  },
+  {
+   "title": "星瞬 〜Star Wink〜",
+   "kind": "Single",
+   "date": "2021-01-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%98%9F%E7%9E%AC-star-wink-ep/1543147842"
+    }
+   ]
+  },
+  {
+   "title": "Rainbow",
+   "kind": "Single",
+   "date": "2020-09-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rainbow-single/1529225628"
+    }
+   ]
+  },
+  {
+   "title": "Distance -Orchestra Version- (Orchestra Version)",
+   "kind": "Single",
+   "date": "2020-07-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/distance-orchestra-version-orchestra-version-single/1537783257"
+    }
+   ]
+  },
+  {
+   "title": "We'll Never Die On Piano \"Stay Home Ver.\" (feat. OTO)",
+   "kind": "Single",
+   "date": "2020-06-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/well-never-die-on-piano-stay-home-ver-feat-oto-single/1537783033"
+    }
+   ]
+  },
+  {
+   "title": "Sweet Cruisin’",
+   "kind": "Album",
+   "date": "2020-04-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sweet-cruisin/1538284506"
+    }
+   ]
+  },
+  {
+   "title": "BRAND NEW DAY",
+   "kind": "Single",
+   "date": "2020-03-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/brand-new-day-single/1537781726"
+    }
+   ]
+  },
+  {
+   "title": "We'll Never Die",
+   "kind": "Single",
+   "date": "2020-02-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/well-never-die-single/1537781445"
+    }
+   ]
+  },
+  {
+   "title": "DAREDA",
+   "kind": "Single",
+   "date": "2020-01-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dareda-single/1537780997"
+    }
+   ]
+  },
+  {
+   "title": "愛情不足 (feat. Rude-α)",
+   "kind": "Single",
+   "date": "2019-12-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%84%9B%E6%83%85%E4%B8%8D%E8%B6%B3-feat-rude-%CE%B1-single/1537780578"
+    }
+   ]
+  },
+  {
+   "title": "Taking My Time",
+   "kind": "Single",
+   "date": "2019-11-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/taking-my-time-single/1537779214"
+    }
+   ]
+  },
+  {
+   "title": "DREAM ON (Studio Live ver.)",
+   "kind": "Single",
+   "date": "2019-02-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1537769246"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366397949/"
+    }
+   ]
+  },
+  {
+   "title": "Moonlight (Studio Live ver.)",
+   "kind": "Single",
+   "date": "2019-01-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/moonlight-studio-live-ver-single/1537769202"
+    }
+   ]
+  },
+  {
+   "title": "Sunshine",
+   "kind": "Single",
+   "date": "2018-12-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1537768172"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366389555/"
+    }
+   ]
+  },
+  {
+   "title": "LOOP",
+   "kind": "Album",
+   "date": "2018-07-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/loop/1538283135"
+    }
+   ]
+  },
+  {
+   "title": "Beautiful",
+   "kind": "Single",
+   "date": "2018-02-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/beautiful-ep/1538281852"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000100/SRXX02575B00Z_96/"
+    }
+   ]
+  },
+  {
+   "title": "Venus",
+   "kind": "Single",
+   "date": "2017-11-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1308178289"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366339819/"
+    }
+   ]
+  },
+  {
+   "title": "北斗七星",
+   "kind": "Single",
+   "date": "2017-07-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1DN6J4mJREoTWkYqtBG31u"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/tw/album/id1252611810"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366320107/"
+    }
+   ]
+  },
+  {
+   "title": "anly one",
+   "kind": "Album",
+   "date": "2017-04-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1225153255"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366309522/"
+    }
+   ]
+  },
+  {
+   "title": "この闇を照らす光のむこうに",
+   "kind": "Single",
+   "date": "2017-02-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1204185166"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366300017/"
+    }
+   ]
+  },
+  {
+   "title": "カラノココロ",
+   "kind": "Single",
+   "date": "2017-01-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3MiOzI31gAENr08W5df0eW"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/tw/album/id1189900782"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366293340/"
+    }
+   ]
+  },
+  {
+   "title": "カラノココロ",
+   "kind": "EP",
+   "date": "2017-01-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AB%E3%83%A9%E3%83%8E%E3%82%B3%E3%82%B3%E3%83%AD-ep/1538280038"
+    }
+   ]
+  },
+  {
+   "title": "カラノココロ-NARUTO オープニング Ver.-",
+   "kind": "Single",
+   "date": "2016-10-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AB%E3%83%A9%E3%83%8E%E3%82%B3%E3%82%B3%E3%83%AD-naruto-%E3%82%AA%E3%83%BC%E3%83%97%E3%83%8B%E3%83%B3%E3%82%B0-ver-single/1537734498"
+    }
+   ]
+  },
+  {
+   "title": "EMERGENCY",
+   "kind": "Single",
+   "date": "2016-06-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1537564904"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4988009130590/"
+    }
+   ]
+  },
+  {
+   "title": "笑顔 / いいの",
+   "kind": "Single",
+   "date": "2016-03-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1089071477"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4988009126739/"
+    }
+   ]
+  },
+  {
+   "title": "太陽に笑え (Special Edition)",
+   "kind": "EP",
+   "date": "2015-11-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%AA%E9%99%BD%E3%81%AB%E7%AC%91%E3%81%88-special-edition-ep/1537556160"
+    }
+   ]
+  },
+  {
+   "title": "太陽に笑え",
+   "kind": "Single",
+   "date": "2015-11-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1537556160"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4988009121789/"
+    }
+   ]
+  },
+  {
+   "title": "Bye-Bye",
+   "kind": "EP",
+   "date": "2015-08-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bye-bye-ep/1029446061"
+    }
+   ]
+  },
+  {
+   "title": "Sixteen",
+   "kind": "Single",
+   "date": "2015-01-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sixteen-single/956111428"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051749c1fd9268440889519cf9dab",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.anly-singer.com/"
+  },
+  {
+   "type": "official",
+   "url": "https://www.sonymusic.co.jp/artist/anly/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/Anly_Singer"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/anly_singer/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@anly_singer"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/AnlySingerJAPAN"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCzYXSNsSVmjdkxFrXL3eYYw"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/5yJK9kmUG5wPAPDfaaandz"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/956111461"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/585484/"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/11233260"
+  },
+  {
+   "type": "tidal",
+   "url": "https://tidal.com/artist/8391563"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/Anly"
+  }
+ ],
+ "updated": "2026-12-17"
+}

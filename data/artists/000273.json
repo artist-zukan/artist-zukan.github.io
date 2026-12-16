@@ -12,10 +12,26 @@
  "added": "2026-12-16",
  "releases": [
   {
+   "title": "君の味方",
+   "kind": "EP",
+   "date": "2008-03-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%90%9B%E3%81%AE%E5%91%B3%E6%96%B9-ep/274124034"
+    }
+   ]
+  },
+  {
    "title": "ムネニキボウヲ",
    "kind": "Single",
    "date": "2008-01-16",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%A0%E3%83%8D%E3%83%8B%E3%82%AD%E3%83%9C%E3%82%A6%E3%83%B2-single/270406066"
+    }
+   ]
   }
  ],
  "links": [
@@ -28,10 +44,18 @@
    "url": "https://www.facebook.com/haruka1112"
   },
   {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/193510728"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E9%81%BC%E8%8A%B1_%28%E6%AD%8C%E6%89%8B%29"
   }
  ],
  "updated": "2026-12-16",
- "deezer_tried": "2026-12-16"
+ "deezer_tried": "2026-12-16",
+ "apple_tried": "2026-12-17",
+ "apple_ids": [
+  193510728
+ ]
 }

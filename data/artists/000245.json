@@ -12,10 +12,103 @@
  "added": "2026-12-16",
  "releases": [
   {
+   "title": "Seaside Line Back (Vocal Ver.)",
+   "kind": "Single",
+   "date": "2026-09-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/seaside-line-back-vocal-ver-single/6810532341"
+    }
+   ]
+  },
+  {
+   "title": "Weekend Night Trip",
+   "kind": "Single",
+   "date": "2026-07-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/weekend-night-trip-single/6791052559"
+    }
+   ]
+  },
+  {
+   "title": "Chance Center",
+   "kind": "Album",
+   "date": "2024-10-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/chance-center/1775866488"
+    }
+   ]
+  },
+  {
+   "title": "Seaside Line",
+   "kind": "Album",
+   "date": "2024-08-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/seaside-line/1762270340"
+    }
+   ]
+  },
+  {
+   "title": "Blue",
+   "kind": "Single",
+   "date": "2023-10-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/blue-single/1712886873"
+    }
+   ]
+  },
+  {
+   "title": "Theme of 5120",
+   "kind": "Single",
+   "date": "2023-10-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/theme-of-5120-single/1712817691"
+    }
+   ]
+  },
+  {
+   "title": "ALL SINGLES BEST -LIVE 2018-",
+   "kind": "Album",
+   "date": "2018-12-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/all-singles-best-live-2018/1451019129"
+    }
+   ]
+  },
+  {
+   "title": "kiss me quickly",
+   "kind": "Album",
+   "date": "2018-01-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kiss-me-quickly/1328192675"
+    }
+   ]
+  },
+  {
    "title": "0",
    "kind": "Album",
    "date": "2016-05-25",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/0/1112437878"
+    }
+   ]
   },
   {
    "title": "無くした日々にさよなら",
@@ -53,181 +146,342 @@
    "title": "slow dance",
    "kind": "Single",
    "date": "2012-10-24",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/slow-dance-ep/568824924"
+    }
+   ]
   },
   {
    "title": "スネオヘアー",
    "kind": "Album",
    "date": "2011-08-24",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B9%E3%83%8D%E3%82%AA%E3%83%98%E3%82%A2%E3%83%BC/454144724"
+    }
+   ]
   },
   {
    "title": "赤いコート",
    "kind": "EP",
    "date": "2010-12-08",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%B5%A4%E3%81%84%E3%82%B3%E3%83%BC%E3%83%88-ep/406110873"
+    }
+   ]
   },
   {
    "title": "逆様ブリッジ",
    "kind": "EP",
    "date": "2010-06-23",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%80%86%E6%A7%98%E3%83%96%E3%83%AA%E3%83%83%E3%82%B8-ep/376808777"
+    }
+   ]
   },
   {
    "title": "ベスト",
    "kind": "Album",
    "date": "2009-09-30",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%99%E3%82%B9%E3%83%88/1536258540"
+    }
+   ]
   },
   {
    "title": "ロデオ",
    "kind": "Single",
    "date": "2009-09-16",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%AD%E3%83%87%E3%82%AA-single/1536258071"
+    }
+   ]
   },
   {
    "title": "バースデー",
    "kind": "Album",
    "date": "2008-11-12",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%90%E3%83%BC%E3%82%B9%E3%83%87%E3%83%BC/1536902526"
+    }
+   ]
   },
   {
    "title": "共犯者",
    "kind": "Single",
    "date": "2008-10-29",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%85%B1%E7%8A%AF%E8%80%85-single/1536256423"
+    }
+   ]
   },
   {
    "title": "言いたいことはいつも",
    "kind": "Single",
    "date": "2008-07-23",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%A8%80%E3%81%84%E3%81%9F%E3%81%84%E3%81%93%E3%81%A8%E3%81%AF%E3%81%84%E3%81%A4%E3%82%82-single/1536901727"
+    }
+   ]
   },
   {
    "title": "伝えてよ / 気まぐれな季節のせいで",
    "kind": "Single",
    "date": "2007-08-01",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%BC%9D%E3%81%88%E3%81%A6%E3%82%88-%E6%B0%97%E3%81%BE%E3%81%90%E3%82%8C%E3%81%AA%E5%AD%A3%E7%AF%80%E3%81%AE%E3%81%9B%E3%81%84%E3%81%A7-ep/1536901853"
+    }
+   ]
   },
   {
    "title": "スカート",
    "kind": "Album",
    "date": "2007-02-21",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B9%E3%82%AB%E3%83%BC%E3%83%88/1536232261"
+    }
+   ]
   },
   {
    "title": "やさしいうた",
    "kind": "Single",
    "date": "2007-01-24",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%84%E3%81%95%E3%81%97%E3%81%84%E3%81%86%E3%81%9F-ep/1536231914"
+    }
+   ]
   },
   {
    "title": "スプリット",
    "kind": "Single",
    "date": "2006-08-23",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B9%E3%83%97%E3%83%AA%E3%83%83%E3%83%88-single/1536901507"
+    }
+   ]
   },
   {
    "title": "headphone music",
    "kind": "Single",
    "date": "2006-05-24",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/headphone-music-ep/1536229871"
+    }
+   ]
   },
   {
    "title": "カナシミ",
    "kind": "Album",
    "date": "2005-12-07",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AB%E3%83%8A%E3%82%B7%E3%83%9F/1536228707"
+    }
+   ]
   },
   {
    "title": "悲しみロックフェスティバル",
    "kind": "Single",
    "date": "2005-11-23",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%82%B2%E3%81%97%E3%81%BF%E3%83%AD%E3%83%83%E3%82%AF%E3%83%95%E3%82%A7%E3%82%B9%E3%83%86%E3%82%A3%E3%83%90%E3%83%AB-single/1536228164"
+    }
+   ]
+  },
+  {
+   "title": "Sun! Neo! Air! (Remastered Edition)",
+   "kind": "Album",
+   "date": "2005-07-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sun-neo-air-remastered-edition/152140316"
+    }
+   ]
   },
   {
    "title": "ワルツ",
    "kind": "Single",
    "date": "2005-05-25",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%AF%E3%83%AB%E3%83%84-single/1536226444"
+    }
+   ]
   },
   {
    "title": "フォーク",
    "kind": "Album",
    "date": "2005-02-23",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%95%E3%82%A9%E3%83%BC%E3%82%AF/1536225478"
+    }
+   ]
   },
   {
    "title": "テノヒラ",
    "kind": "Single",
    "date": "2004-11-26",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%86%E3%83%8E%E3%83%92%E3%83%A9-single/1536225284"
+    }
+   ]
   },
   {
    "title": "ストライク",
    "kind": "Single",
    "date": "2004-10-06",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B9%E3%83%88%E3%83%A9%E3%82%A4%E3%82%AF-single/1536224968"
+    }
+   ]
   },
   {
    "title": "ヒコウ",
    "kind": "Single",
    "date": "2004-04-21",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%92%E3%82%B3%E3%82%A6-single/1536224776"
+    }
+   ]
   },
   {
    "title": "東京ビバーク",
    "kind": "EP",
    "date": "2003-11-19",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%9D%B1%E4%BA%AC%E3%83%93%E3%83%90%E3%83%BC%E3%82%AF/1536224648"
+    }
+   ]
   },
   {
    "title": "a watercolor",
    "kind": "Album",
    "date": "2003-07-24",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/a-watercolor/1536224306"
+    }
+   ]
   },
   {
    "title": "セイコウトウテイ",
    "kind": "Single",
    "date": "2003-07-02",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%BB%E3%82%A4%E3%82%B3%E3%82%A6%E3%83%88%E3%82%A6%E3%83%86%E3%82%A4-single/1536229017"
+    }
+   ]
   },
   {
    "title": "ウグイス",
    "kind": "Single",
    "date": "2003-04-23",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A6%E3%82%B0%E3%82%A4%E3%82%B9-single/1536229116"
+    }
+   ]
   },
   {
    "title": "Over the River",
    "kind": "Single",
    "date": "2003-01-22",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/over-the-river-single/1536228924"
+    }
+   ]
   },
   {
    "title": "スネスタイル",
    "kind": "Album",
    "date": "2002-10-09",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B9%E3%83%8D%E3%82%B9%E3%82%BF%E3%82%A4%E3%83%AB/1536222590"
+    }
+   ]
   },
   {
    "title": "訳も知らないで",
    "kind": "Single",
    "date": "2002-08-07",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%A8%B3%E3%82%82%E7%9F%A5%E3%82%89%E3%81%AA%E3%81%84%E3%81%A7-single/1536222391"
+    }
+   ]
   },
   {
    "title": "アイボリー",
    "kind": "Single",
    "date": "2002-05-22",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A2%E3%82%A4%E3%83%9C%E3%83%AA%E3%83%BC-single/1536222099"
+    }
+   ]
   },
   {
    "title": "冬の翼",
    "kind": "Album",
    "date": "2002-02-22",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%86%AC%E3%81%AE%E7%BF%BC-ep/130039347"
+    }
+   ]
   },
   {
    "title": "こうしてはいられない",
@@ -245,13 +499,23 @@
    "title": "ノーパンライフ",
    "kind": "Album",
    "date": "1999-11-19",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%8E%E3%83%BC%E3%83%91%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%95-ep/129649783"
+    }
+   ]
   },
   {
    "title": "夏より",
    "kind": "Single",
    "date": "1999-07-21",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%8F%E3%82%88%E3%82%8A-ep/129650619"
+    }
+   ]
   },
   {
    "title": "SUN!NEO!AIR!",
@@ -294,6 +558,10 @@
    "url": "https://www.youtube.com/channel/UCOSDS8ZDMjc2dv-2wRuiPdw"
   },
   {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/129649800"
+  },
+  {
    "type": "deezer",
    "url": "https://www.deezer.com/artist/58615622"
   },
@@ -311,5 +579,9 @@
   "2010-12-08": "赤いコート",
   "2010-06-23": "逆様ブリッジ"
  },
- "icon": "https://cdn-images.dzcdn.net/images/artist/624fa56919348c6d0843ebe6fe6d562c/250x250-000000-80-0-0.jpg"
+ "icon": "https://cdn-images.dzcdn.net/images/artist/624fa56919348c6d0843ebe6fe6d562c/250x250-000000-80-0-0.jpg",
+ "apple_tried": "2026-12-17",
+ "apple_ids": [
+  129649800
+ ]
 }

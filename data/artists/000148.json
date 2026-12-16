@@ -110,5 +110,22 @@
  "icon": "https://cdn-images.dzcdn.net/images/artist/a04c8ee97927726b29c688788ce35325/250x250-000000-80-0-0.jpg",
  "deezer_tried": "2026-12-16",
  "jp_titles": {},
- "apple_tried": "2026-12-17"
+ "apple_tried": "2026-12-17",
+ "tracks": {
+  "98309976": [
+   "Horizon",
+   "Honen Bushi",
+   "Konjaku Monogatari",
+   "Aqua",
+   "A Lullaby of Takeda",
+   "First Love",
+   "Mai",
+   "Rakuen",
+   "A Song of Birth",
+   "China Rose"
+  ]
+ },
+ "album_names": {
+  "98309976": ""
+ }
 }

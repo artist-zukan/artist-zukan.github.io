@@ -79,5 +79,42 @@
  "apple_tried": "2026-12-17",
  "apple_ids": [
   74550841
- ]
+ ],
+ "tracks": {
+  "1613875218": [
+   "LOST CHILD",
+   "telepathy",
+   "Autumn Sky",
+   "Click Me Pt.2",
+   "静寂の間に",
+   "It's only love",
+   "sphere"
+  ],
+  "74551186": [
+   "Interlude-click me",
+   "First Fine Day",
+   "手遅れな再会",
+   "Res-no",
+   "Sweet X2 Summer Rain",
+   "STRAY BEAST",
+   "翼",
+   "First Fine Day (GO! GO! Remix)"
+  ],
+  "1613872322": [
+   "Sweet×2 Summer Rain",
+   "Happy Trash",
+   "First fine day Go! Go! remix"
+  ],
+  "1613871424": [
+   "First fine day",
+   "joyride",
+   "Res-no"
+  ]
+ },
+ "album_names": {
+  "1613875218": "",
+  "74551186": "",
+  "1613872322": "",
+  "1613871424": ""
+ }
 }

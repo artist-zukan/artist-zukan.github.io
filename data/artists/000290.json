@@ -1,0 +1,204 @@
+{
+ "id": 290,
+ "added": "2026-12-17",
+ "genres": [
+  "ssw"
+ ],
+ "qid": "Q11459825",
+ "apple_ids": [
+  282403018,
+  474992735
+ ],
+ "submitted_links": [
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/282403018"
+  }
+ ],
+ "fixed": {
+  "name": "小山卓治",
+  "kana": "おやま たくじ"
+ },
+ "mbid": "bfc6ff5b-eb37-42c1-9630-ad26d451727d",
+ "name": "小山卓治",
+ "roma": "Takuji Oyama",
+ "kana": "おやま たくじ",
+ "pref": "熊本県",
+ "releases": [
+  {
+   "title": "Seed",
+   "kind": "Album",
+   "date": "2011-12-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/seed/474992734"
+    }
+   ]
+  },
+  {
+   "title": "サークルゲーム",
+   "kind": "Album",
+   "date": "2008-06-25",
+   "links": []
+  },
+  {
+   "title": "種",
+   "kind": "Album",
+   "date": "2003-06-25",
+   "links": []
+  },
+  {
+   "title": "オペレッタ オブ ゴースト Part3 Tokyo",
+   "kind": "Album",
+   "date": "2003-02-13",
+   "links": []
+  },
+  {
+   "title": "オペレッタ オブ ゴースト Part2 London",
+   "kind": "Album",
+   "date": "2002-11-27",
+   "links": []
+  },
+  {
+   "title": "オペレッタ オブ ゴースト Part1 New York",
+   "kind": "Album",
+   "date": "2002-09-06",
+   "links": []
+  },
+  {
+   "title": "stories",
+   "kind": "Album",
+   "date": "2001-09-07",
+   "links": []
+  },
+  {
+   "title": "YELLOW WASP",
+   "kind": "Single",
+   "date": "2001-02-23",
+   "links": []
+  },
+  {
+   "title": "ROCKS!",
+   "kind": "Album",
+   "date": "1995-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rocks/1537135169"
+    }
+   ]
+  },
+  {
+   "title": "花を育てたことがあるかい",
+   "kind": "Album",
+   "date": "1992-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%8A%B1%E3%82%92%E8%82%B2%E3%81%A6%E3%81%9F%E3%81%93%E3%81%A8%E3%81%8C%E3%81%82%E3%82%8B%E3%81%8B%E3%81%84/1537341026"
+    }
+   ]
+  },
+  {
+   "title": "成長",
+   "kind": "Album",
+   "date": "1991-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%88%90%E9%95%B7/1537339764"
+    }
+   ]
+  },
+  {
+   "title": "夢の島",
+   "kind": "Album",
+   "date": "1989-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%A2%E3%81%AE%E5%B3%B6/1537135430"
+    }
+   ]
+  },
+  {
+   "title": "VANISHING POINT",
+   "kind": "Album",
+   "date": "1987-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/vanishing-point/1537135043"
+    }
+   ]
+  },
+  {
+   "title": "The Fool",
+   "kind": "Album",
+   "date": "1986-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-fool/1537134973"
+    }
+   ]
+  },
+  {
+   "title": "Passing",
+   "kind": "Album",
+   "date": "1985-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/passing/1537135118"
+    }
+   ]
+  },
+  {
+   "title": "ひまわり",
+   "kind": "Album",
+   "date": "1984-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%B2%E3%81%BE%E3%82%8F%E3%82%8A/1537134814"
+    }
+   ]
+  },
+  {
+   "title": "NG!",
+   "kind": "Album",
+   "date": "1983-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ng/1537134959"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.ribb-on.com/takuji"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/takuji_one"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/takujioyama"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/282403018"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%B1%B1%E5%8D%93%E6%B2%BB"
+  }
+ ],
+ "updated": "2026-12-17"
+}

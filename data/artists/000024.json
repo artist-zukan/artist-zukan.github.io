@@ -1,12 +1,12 @@
 {
  "id": 24,
  "name": "浜田麻里",
- "kana": null,
+ "kana": "はまだ まり",
  "roma": "Hamada Mari",
  "genres": [
   "ssw"
  ],
- "pref": null,
+ "pref": "東京都",
  "qid": "Q2750638",
  "mbid": "f5968221-8e04-4c6d-94d3-9c8f5c7b6d6f",
  "added": "2026-12-16",
@@ -1215,19 +1215,23 @@
    ]
   }
  ],
- "icon": "https://image-cdn-fa.spotifycdn.com/image/ab6761610000517490e1d3c50760f11fcd66d066",
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab6761610000517490e1d3c50760f11fcd66d066",
  "links": [
+  {
+   "type": "official",
+   "url": "https://www.tkma.co.jp/jpop_top/hamada.html"
+  },
   {
    "type": "official",
    "url": "http://mari-family.com/"
   },
   {
-   "type": "official",
-   "url": "https://www.jvcmusic.co.jp/-/Artist/A000243.html"
-  },
-  {
    "type": "x",
    "url": "https://x.com/marihd_official"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/Mari-Hamada"
   },
   {
    "type": "spotify",
@@ -1240,9 +1244,13 @@
   {
    "type": "deezer",
    "url": "https://www.deezer.com/artist/1678812"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E6%B5%9C%E7%94%B0%E9%BA%BB%E9%87%8C"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "deezer_tried": "2026-12-16",
  "deezer_id": 1678812,
  "jp_titles": {},
@@ -1732,5 +1740,49 @@
    "Lights",
    "Bottom Energy"
   ]
+ },
+ "album_names": {
+  "6793001219": "",
+  "1678038586": "",
+  "1671484532": "",
+  "1413148689": "",
+  "1069284844": "",
+  "1003705014": "ゴールデン☆ベスト 浜田麻里",
+  "676065683": "",
+  "955699911": "ゴールデン☆ベスト 浜田麻里 Victor Years",
+  "677024732": "",
+  "293912981": "",
+  "293923943": "",
+  "294103767": "",
+  "293921235": "",
+  "293915981": "",
+  "293909960": "",
+  "293910520": "",
+  "285778153": "",
+  "280622543": "",
+  "278703504": "",
+  "217778831": "",
+  "219361383": "",
+  "82879860": "",
+  "1631248200": "シンシアリーⅡ",
+  "82903295": "",
+  "1619736595": "",
+  "1631248189": "",
+  "219361482": "",
+  "83181109": "",
+  "457143287": "",
+  "785780751": "",
+  "1452803081": "",
+  "76045186": "",
+  "1727492037": "",
+  "675476709": "",
+  "998454533": "",
+  "998452203": "",
+  "293912245": "",
+  "293922804": "MAGICAL MYSTERY MARI 浜田 麻里 LIVE '85",
+  "293906739": "",
+  "294102685": "",
+  "293913490": "",
+  "294105281": ""
  }
 }

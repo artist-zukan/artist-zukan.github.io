@@ -1,0 +1,661 @@
+{
+ "id": 287,
+ "added": "2026-12-17",
+ "genres": [
+  "ssw"
+ ],
+ "qid": "Q5371215",
+ "submitted_links": [
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/273459832"
+  }
+ ],
+ "fixed": {
+  "name": "やなわらばー",
+  "kana": "やなわらばー"
+ },
+ "mbid": "efde8d58-1744-4ae8-aeae-bbb0a01207ed",
+ "name": "やなわらばー",
+ "roma": "Yanawaraba",
+ "kana": "やなわらばー",
+ "pref": null,
+ "releases": [
+  {
+   "title": "めぐり歌 ~ 8 ~",
+   "kind": "Album",
+   "date": "2021-01-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%81%E3%81%90%E3%82%8A%E6%AD%8C-8/1574307364"
+    }
+   ]
+  },
+  {
+   "title": "めぐり歌 ~ 6 ~",
+   "kind": "Album",
+   "date": "2021-01-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%81%E3%81%90%E3%82%8A%E6%AD%8C-6/1574273483"
+    }
+   ]
+  },
+  {
+   "title": "めぐり歌 ~ 5 ~",
+   "kind": "Album",
+   "date": "2021-01-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1574304261"
+    }
+   ]
+  },
+  {
+   "title": "めぐり歌 ~ 4 ~",
+   "kind": "Album",
+   "date": "2021-01-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%81%E3%81%90%E3%82%8A%E6%AD%8C-4/1574275833"
+    }
+   ]
+  },
+  {
+   "title": "めぐり歌 ~ 1 ~",
+   "kind": "Album",
+   "date": "2021-01-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1574316572"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/354774702"
+    }
+   ]
+  },
+  {
+   "title": "めぐり歌 ~ 7 ~",
+   "kind": "Album",
+   "date": "2020-11-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%81%E3%81%90%E3%82%8A%E6%AD%8C-7/1574305164"
+    }
+   ]
+  },
+  {
+   "title": "めぐり歌 ~ 3 ~",
+   "kind": "Album",
+   "date": "2020-11-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%81%E3%81%90%E3%82%8A%E6%AD%8C-3/1574298754"
+    }
+   ]
+  },
+  {
+   "title": "めぐり歌 ~ 2 ~",
+   "kind": "Album",
+   "date": "2020-11-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%81%E3%81%90%E3%82%8A%E6%AD%8C-2/1574275127"
+    }
+   ]
+  },
+  {
+   "title": "Aoi",
+   "kind": "Single",
+   "date": "2020-11-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/aoi-single/1537350602"
+    }
+   ]
+  },
+  {
+   "title": "Oyasumi",
+   "kind": "Single",
+   "date": "2020-11-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/oyasumi-single/1536907415"
+    }
+   ]
+  },
+  {
+   "title": "Daisuki",
+   "kind": "Single",
+   "date": "2020-10-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/daisuki-single/1535670567"
+    }
+   ]
+  },
+  {
+   "title": "Sango",
+   "kind": "Single",
+   "date": "2020-10-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sango-single/1532416913"
+    }
+   ]
+  },
+  {
+   "title": "Nannnimoshinakuteiiyo",
+   "kind": "Single",
+   "date": "2020-08-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nannnimoshinakuteiiyo-single/1525626148"
+    }
+   ]
+  },
+  {
+   "title": "ありがとう",
+   "kind": "Single",
+   "date": "2020-07-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86-single/1521419312"
+    }
+   ]
+  },
+  {
+   "title": "Akane",
+   "kind": "Single",
+   "date": "2020-06-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/akane-single/1513498390"
+    }
+   ]
+  },
+  {
+   "title": "夏空の下",
+   "kind": "Single",
+   "date": "2020-05-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%8F%E7%A9%BA%E3%81%AE%E4%B8%8B-single/1513126103"
+    }
+   ]
+  },
+  {
+   "title": "おかえり",
+   "kind": "Single",
+   "date": "2020-03-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%8A%E3%81%8B%E3%81%88%E3%82%8A-single/1503307722"
+    }
+   ]
+  },
+  {
+   "title": "うりずんの歌",
+   "kind": "Album",
+   "date": "2019-03-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1453791239"
+    }
+   ]
+  },
+  {
+   "title": "羽ばたき",
+   "kind": "Single",
+   "date": "2019-01-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%BE%BD%E3%81%B0%E3%81%9F%E3%81%8D-single/1447494024"
+    }
+   ]
+  },
+  {
+   "title": "あなたのことが知りたくて",
+   "kind": "Single",
+   "date": "2016-08-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%81%AA%E3%81%9F%E3%81%AE%E3%81%93%E3%81%A8%E3%81%8C%E7%9F%A5%E3%82%8A%E3%81%9F%E3%81%8F%E3%81%A6-single/1136593671"
+    }
+   ]
+  },
+  {
+   "title": "Windfall",
+   "kind": "Album",
+   "date": "2015-11-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/windfall/1051691994"
+    }
+   ]
+  },
+  {
+   "title": "縁唄〜フォークソングとやなわらばー〜",
+   "kind": "Album",
+   "date": "2015-04-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%B8%81%E5%94%84-%E3%83%95%E3%82%A9%E3%83%BC%E3%82%AF%E3%82%BD%E3%83%B3%E3%82%B0%E3%81%A8%E3%82%84%E3%81%AA%E3%82%8F%E3%82%89%E3%81%B0%E3%83%BC/979900085"
+    }
+   ]
+  },
+  {
+   "title": "花キラキラ~海物語アレンジ~",
+   "kind": "Single",
+   "date": "2014-04-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%8A%B1%E3%82%AD%E3%83%A9%E3%82%AD%E3%83%A9-%E6%B5%B7%E7%89%A9%E8%AA%9E%E3%82%A2%E3%83%AC%E3%83%B3%E3%82%B8-single/859151953"
+    }
+   ]
+  },
+  {
+   "title": "桜ちゅらり",
+   "kind": "Single",
+   "date": "2014-04-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%A1%9C%E3%81%A1%E3%82%85%E3%82%89%E3%82%8A-single/859148843"
+    }
+   ]
+  },
+  {
+   "title": "愛歌",
+   "kind": "Album",
+   "date": "2014-01-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/116y0GmKWSGBCAJQ435l7t"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/793584650"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/240448922"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/354773615"
+    }
+   ]
+  },
+  {
+   "title": "涙唄",
+   "kind": "Album",
+   "date": "2013-09-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B6%99%E5%94%84/689093864"
+    }
+   ]
+  },
+  {
+   "title": "雪の華",
+   "kind": "Single",
+   "date": "2013-08-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%9B%AA%E3%81%AE%E8%8F%AF-single/678244453"
+    }
+   ]
+  },
+  {
+   "title": "みんな空の下",
+   "kind": "Single",
+   "date": "2013-07-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%BF%E3%82%93%E3%81%AA%E7%A9%BA%E3%81%AE%E4%B8%8B-single/668949959"
+    }
+   ]
+  },
+  {
+   "title": "ワダツミの木",
+   "kind": "Single",
+   "date": "2013-07-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%AF%E3%83%80%E3%83%84%E3%83%9F%E3%81%AE%E6%9C%A8-single/663773271"
+    }
+   ]
+  },
+  {
+   "title": "部屋とYシャツと私",
+   "kind": "Single",
+   "date": "2013-06-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%83%A8%E5%B1%8B%E3%81%A8y%E3%82%B7%E3%83%A3%E3%83%84%E3%81%A8%E7%A7%81-single/658252530"
+    }
+   ]
+  },
+  {
+   "title": "でもね・・・(TV Ver.)",
+   "kind": "Single",
+   "date": "2013-02-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%A7%E3%82%82%E3%81%AD-tv-ver-single/592339220"
+    }
+   ]
+  },
+  {
+   "title": "でもね・・・",
+   "kind": "EP",
+   "date": "2013-02-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%A7%E3%82%82%E3%81%AD-ep/598230506"
+    }
+   ]
+  },
+  {
+   "title": "結~ベスト&コラボレーション~/ベスト盤",
+   "kind": "Album",
+   "date": "2012-08-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%B5%90-%E3%83%99%E3%82%B9%E3%83%88-%E3%82%B3%E3%83%A9%E3%83%9C%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3-%E3%83%99%E3%82%B9%E3%83%88%E7%9B%A4/1139138328"
+    }
+   ]
+  },
+  {
+   "title": "結~ベスト&コラボレーション~/コラボレーション盤",
+   "kind": "Album",
+   "date": "2012-08-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%B5%90-%E3%83%99%E3%82%B9%E3%83%88-%E3%82%B3%E3%83%A9%E3%83%9C%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3-%E3%82%B3%E3%83%A9%E3%83%9C%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E7%9B%A4/545607297"
+    }
+   ]
+  },
+  {
+   "title": "結 ~ベスト&コラボレーション~",
+   "kind": "Album",
+   "date": "2012-08-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%B5%90-%E3%83%99%E3%82%B9%E3%83%88-%E3%82%B3%E3%83%A9%E3%83%9C%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3/1575258825"
+    }
+   ]
+  },
+  {
+   "title": "結",
+   "kind": "Album",
+   "date": "2012-08-02",
+   "links": []
+  },
+  {
+   "title": "泣唄 笑唄",
+   "kind": "Album",
+   "date": "2011-11-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B3%A3%E5%94%84-%E7%AC%91%E5%94%84/1574164446"
+    }
+   ]
+  },
+  {
+   "title": "温かい手",
+   "kind": "Single",
+   "date": "2011-10-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B8%A9%E3%81%8B%E3%81%84%E6%89%8B-single/472314683"
+    }
+   ]
+  },
+  {
+   "title": "ゆくい歌",
+   "kind": "Album",
+   "date": "2010-11-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%86%E3%81%8F%E3%81%84%E6%AD%8C/399412236"
+    }
+   ]
+  },
+  {
+   "title": "Yukui Uta (ゆくい歌)",
+   "kind": "Album",
+   "date": "2010-03-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id399412236"
+    }
+   ]
+  },
+  {
+   "title": "たからもの",
+   "kind": "EP",
+   "date": "2009-04-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%9F%E3%81%8B%E3%82%89%E3%82%82%E3%81%AE-ep/310842645"
+    }
+   ]
+  },
+  {
+   "title": "ぷれぜんと",
+   "kind": "EP",
+   "date": "2008-11-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%B7%E3%82%8C%E3%81%9C%E3%82%93%E3%81%A8-ep/294384081"
+    }
+   ]
+  },
+  {
+   "title": "凪唄",
+   "kind": "Album",
+   "date": "2008-09-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%87%AA%E5%94%84/289565298"
+    }
+   ]
+  },
+  {
+   "title": "Nagiuta (凪唄)",
+   "kind": "Album",
+   "date": "2008-09-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id289565298"
+    }
+   ]
+  },
+  {
+   "title": "サクラ",
+   "kind": "EP",
+   "date": "2008-02-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B5%E3%82%AF%E3%83%A9-ep/273597726"
+    }
+   ]
+  },
+  {
+   "title": "歌ぐすい",
+   "kind": "Album",
+   "date": "2007-08-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%AD%8C%E3%81%90%E3%81%99%E3%81%84/273598102"
+    }
+   ]
+  },
+  {
+   "title": "いちごいちえ",
+   "kind": "Single",
+   "date": "2007-07-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%84%E3%81%A1%E3%81%94%E3%81%84%E3%81%A1%E3%81%88-single/1574169493"
+    }
+   ]
+  },
+  {
+   "title": "夢を見た",
+   "kind": "Single",
+   "date": "2007-05-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%A2%E3%82%92%E8%A6%8B%E3%81%9F-single/1574169148"
+    }
+   ]
+  },
+  {
+   "title": "「拝啓○○さん」",
+   "kind": "Single",
+   "date": "2006-11-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%8B%9D%E5%95%93-%E3%81%95%E3%82%93-single/1574302972"
+    }
+   ]
+  },
+  {
+   "title": "唄の島",
+   "kind": "Single",
+   "date": "2006-07-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%94%84%E3%81%AE%E5%B3%B6-single/1574173126"
+    }
+   ]
+  },
+  {
+   "title": "青い宝",
+   "kind": "Album",
+   "date": "2005-10-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%9D%92%E3%81%84%E5%AE%9D/1375425364"
+    }
+   ]
+  },
+  {
+   "title": "空をこえて 海をこえて",
+   "kind": "Single",
+   "date": "2005-08-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%A9%BA%E3%82%92%E3%81%93%E3%81%88%E3%81%A6-%E6%B5%B7%E3%82%92%E3%81%93%E3%81%88%E3%81%A6-single/1574289346"
+    }
+   ]
+  },
+  {
+   "title": "ありの歌",
+   "kind": "EP",
+   "date": "2004-12-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%82%8A%E3%81%AE%E6%AD%8C-ep/1574172405"
+    }
+   ]
+  },
+  {
+   "title": "変わらぬ「青」",
+   "kind": "Single",
+   "date": "2003-12-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%89%E3%82%8F%E3%82%89%E3%81%AC-%E9%9D%92-single/1574729178"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.ya-na.net/"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/yana-waraba/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/_yanawaraba_"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/aizatorio_yanawaraba/"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/273459832"
+  },
+  {
+   "type": "tidal",
+   "url": "https://tidal.com/artist/46801158"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%84%E3%81%AA%E3%82%8F%E3%82%89%E3%81%B0%E3%83%BC"
+  }
+ ],
+ "updated": "2026-12-17"
+}

@@ -1,0 +1,61 @@
+{
+ "id": 291,
+ "added": "2026-12-17",
+ "genres": [
+  "ssw"
+ ],
+ "submitted_links": [
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1420937536"
+  }
+ ],
+ "fixed": {
+  "name": "ゆりっぺ",
+  "kana": "ゆりっぺ"
+ },
+ "name": "ゆりっぺ",
+ "kana": "ゆりっぺ",
+ "releases": [
+  {
+   "title": "Step",
+   "kind": "Single",
+   "date": "2025-11-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/step-single/1852180954"
+    }
+   ]
+  },
+  {
+   "title": "Donndonn",
+   "kind": "Single",
+   "date": "2023-09-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/donndonn-single/1707643328"
+    }
+   ]
+  },
+  {
+   "title": "Uso Mitaina",
+   "kind": "Single",
+   "date": "2023-08-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/uso-mitaina-single/1702003269"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1420937536"
+  }
+ ],
+ "updated": "2026-12-17"
+}

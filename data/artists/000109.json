@@ -212,5 +212,112 @@
  "updated": "2026-12-16",
  "deezer_tried": "2026-12-16",
  "deezer_id": 68199902,
- "jp_titles": {}
+ "jp_titles": {},
+ "tracks": {
+  "1851438767": [
+   "粉雪",
+   "白い恋人達",
+   "恋人がサンタクロース",
+   "雪の華",
+   "Silent Night",
+   "Happy Xmas (War Is Over)",
+   "Last Christmas",
+   "The Christmas Song",
+   "O Holy Night",
+   "You Raise Me Up"
+  ],
+  "1848063546": [
+   "Happy Xmas (War Is Over)"
+  ],
+  "1822902871": [
+   "Happy Song (feat. 齊藤ジョニー)"
+  ],
+  "1807491774": [
+   "コイスルオトメ",
+   "鱗(うろこ)",
+   "time will tell",
+   "奏(かなで)",
+   "memories",
+   "青空",
+   "ひこうき雲",
+   "ファイト!",
+   "たしかなこと",
+   "楓",
+   "366日 (feat. 齊藤ジョニー)",
+   "歓びの種",
+   "スパークル"
+  ],
+  "1806026980": [
+   "コイスルオトメ"
+  ],
+  "1778144946": [
+   "Don’t Know Why",
+   "Jolene",
+   "In the Morning",
+   "What a Wonderful World",
+   "タ トゥ タ"
+  ],
+  "1737377789": [
+   "My Spring",
+   "恋なんて",
+   "I Feel You",
+   "Who I am",
+   "僕になる",
+   "Voice of an Angel (2024)",
+   "手紙",
+   "夜明け",
+   "Charm",
+   "Miracle",
+   "あなたとわたし",
+   "Blueberry Bottle"
+  ],
+  "1717125512": [
+   "The Rose",
+   "A Song for You",
+   "Bridge Over Troubled Water",
+   "Hallelujah",
+   "Voice of an Angel"
+  ],
+  "1714904436": [
+   "The Rose"
+  ],
+  "1650965634": [],
+  "1503325450": [
+   "Love",
+   "Love (Instrumental)"
+  ],
+  "1492253491": [
+   "Torch"
+  ],
+  "1469867964": [
+   "In This Blanket",
+   "In This Blanket (Japanese Wedding Version)"
+  ],
+  "1538274132": [
+   "ありがとう",
+   "ブルーラブソング",
+   "ドロシー",
+   "cotton snow",
+   "MERMAID",
+   "ごめんねなんて言わない",
+   "車輪の唄",
+   "舞花〜my flower〜"
+  ]
+ },
+ "album_names": {
+  "1851438767": "",
+  "1848063546": "",
+  "1822902871": "Happy Song (feat. 齊藤ジョニー)",
+  "1807491774": "この歌をあなたに",
+  "1806026980": "コイスルオトメ",
+  "1778144946": "",
+  "1737377789": "",
+  "1717125512": "",
+  "1714904436": "",
+  "1650965634": "",
+  "1503325450": "",
+  "1492253491": "",
+  "1469867964": "",
+  "1538274132": ""
+ }
 }

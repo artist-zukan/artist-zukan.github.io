@@ -136,5 +136,94 @@
   }
  ],
  "updated": "2026-12-16",
- "deezer_tried": "2026-12-16"
+ "deezer_tried": "2026-12-16",
+ "tracks": {
+  "1711312790": [
+   "Runaway Heart"
+  ],
+  "1675130669": [
+   "Kids' Dance Anthem (Love! Soul!)"
+  ],
+  "1681697850": [
+   "Enjoy the Now"
+  ],
+  "1672779916": [
+   "Forget My Number",
+   "Sing It",
+   "Amen",
+   "Dear Social Media (Own Damn Mind)",
+   "I'm Fine",
+   "Alone"
+  ],
+  "1573047756": [
+   "Live It Up",
+   "Drive",
+   "Meant to Be",
+   "Storm",
+   "Hot Boy",
+   "Coming Home",
+   "Running"
+  ],
+  "1403012440": [
+   "Stand Tall (feat. CJ Li Fans)",
+   "Hold Me, Love Me (feat. 川口千里, 村田隆行 & 白井アキト)",
+   "Somebody Told Me (Japanese Version) [feat. 山崎あおい]",
+   "ありがとう (Piano Version) [feat. 富樫春生]",
+   "あのとき (feat. 中島満雄)",
+   "Rock On (feat. Unique Project)",
+   "Somebody Told Me English Version (feat. 山崎あおい)"
+  ],
+  "1403005066": [
+   "You Got Me",
+   "Try",
+   "Butterflies",
+   "Another Heartbreak",
+   "You're Home",
+   "Free Like a Bird",
+   "ありがとう",
+   "Wanna Be Loved",
+   "I Believe",
+   "Free Like a Bird (Japanese Version)",
+   "Erase You",
+   "Heart Attack (Japanese Version)"
+  ],
+  "1301131918": [
+   "Rocket to the Moon",
+   "ありがとう",
+   "Wanna Be Loved",
+   "Without You",
+   "Free Like a Bird",
+   "I Believe"
+  ],
+  "1189600878": [
+   "You're Home",
+   "Butterflies",
+   "Another Heartbreak",
+   "Work for It",
+   "Gone, Gone, Gone",
+   "Free Like a Bird"
+  ],
+  "991662398": [
+   "TRY",
+   "In Love, We Go!",
+   "Lights Go Out",
+   "Next To Me",
+   "Through the Sea <LIVE>",
+   "I'm Happy",
+   "You Got Me",
+   "Lights Go Out (English Version)"
+  ]
+ },
+ "album_names": {
+  "1711312790": "",
+  "1675130669": "",
+  "1681697850": "",
+  "1672779916": "",
+  "1573047756": "",
+  "1403012440": "",
+  "1403005066": "",
+  "1301131918": "ありがとう",
+  "1189600878": "",
+  "991662398": ""
+ }
 }

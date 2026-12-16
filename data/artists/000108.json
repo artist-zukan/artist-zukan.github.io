@@ -243,5 +243,97 @@
  "apple_tried": "2026-12-17",
  "apple_ids": [
   518930641
- ]
+ ],
+ "tracks": {
+  "1771762812": [
+   "JOKER"
+  ],
+  "1654648593": [
+   "Junction",
+   "レプリカント(絶滅危惧種)",
+   "僕の子供",
+   "Break Your Shell",
+   "Over The Pain",
+   "HERO"
+  ],
+  "1629573117": [
+   "レプリカント(絶滅危惧種)"
+  ],
+  "1579528750": [
+   "HERO"
+  ],
+  "1558053201": [
+   "Over The Pain"
+  ],
+  "1552871855": [
+   "Junction"
+  ],
+  "1534275359": [
+   "Inner STAR",
+   "re:life",
+   "ヌード",
+   "ひかりの淵で 〜in the Darkest Light〜",
+   "go on",
+   "ユートピア",
+   "TRAJECTORY -キセキ-",
+   "羽化",
+   "Super Civilization",
+   "Red Burn",
+   "sNow letteR",
+   "SA -Samurai Anthem-",
+   "聖域",
+   "ホーム・ステイ・ホーム★"
+  ],
+  "1522026571": [
+   "Red Burn"
+  ],
+  "1487604824": [
+   "ヌード",
+   "sNow letteR",
+   "ヌード(Instrumental)",
+   "sNow letteR(Instrumental)"
+  ],
+  "1471407371": [
+   "TRAJECTORY -キセキ-"
+  ],
+  "1528148345": [
+   "Red Burn",
+   "TRAJECTORY -キセキ-",
+   "Red Burn(Instrumental)",
+   "TRAJECTORY-キセキ"
+  ],
+  "1463167937": [
+   "re:life",
+   "ユートピア",
+   "re:life(Instrumental)",
+   "ユートピア(Instrumental)"
+  ],
+  "1441868922": [
+   "1004",
+   "Ride on the Beetle !",
+   "Parade for Destruction",
+   "dear",
+   "The Secret",
+   "孤独な星",
+   "Sea for Why",
+   "Let’s get the Party ☆",
+   "春宵",
+   "Anti Star"
+  ]
+ },
+ "album_names": {
+  "1771762812": "",
+  "1654648593": "",
+  "1629573117": "レプリカント(絶滅危惧種)",
+  "1579528750": "",
+  "1558053201": "",
+  "1552871855": "",
+  "1534275359": "",
+  "1522026571": "",
+  "1487604824": "ヌード / sNow letteR",
+  "1471407371": "TRAJECTORY -キセキ-",
+  "1528148345": "Red Burn/TRAJECTORY-キセキ-",
+  "1463167937": "re:life / ユートピア",
+  "1441868922": ""
+ }
 }

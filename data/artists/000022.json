@@ -47,12 +47,12 @@
      "url": "https://open.spotify.com/album/6CG6YftLl19VVHjgZ1KsY2"
     },
     {
-     "type": "mora",
-     "url": "https://mora.jp/package/43000074/TCJPR0000717132/"
-    },
-    {
      "type": "apple",
      "url": "https://music.apple.com/jp/album/note/1545365239"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000717132/"
     }
    ]
   },
@@ -99,12 +99,12 @@
      "url": "https://open.spotify.com/album/4bycImD8uy3bbHLOheQO9R"
     },
     {
-     "type": "mora",
-     "url": "https://mora.jp/package/43000074/TCJPR0000567801/"
-    },
-    {
      "type": "apple",
      "url": "https://music.apple.com/jp/album/nomad/1491004996"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000567801/"
     }
    ]
   },
@@ -176,7 +176,7 @@
    "url": "https://ja.wikipedia.org/wiki/%E9%8C%A6%E6%88%B8%E4%BA%AE"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "deezer_id": 98093012,
  "icon": "https://cdn-images.dzcdn.net/images/artist/0e13173efa2593bb49716c8c66e02322/250x250-000000-80-0-0.jpg",
  "deezer_tried": "2026-12-16",
@@ -250,5 +250,17 @@
   "1485191515": [
    "ノマド"
   ]
+ },
+ "album_names": {
+  "1757863261": "",
+  "1655335396": "",
+  "1545365239": "",
+  "1535824336": "キッチン",
+  "1535829943": "",
+  "1492225306": "オモイデドロボー",
+  "1491004996": "",
+  "1490568170": "ヤキモチ",
+  "1489952527": "バッジ",
+  "1485191515": "ノマド"
  }
 }

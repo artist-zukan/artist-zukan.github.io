@@ -12,16 +12,197 @@
  "added": "2026-12-16",
  "releases": [
   {
+   "title": "Coin a Phrase",
+   "kind": "Album",
+   "date": "2023-11-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/coin-a-phrase/1712063526"
+    }
+   ]
+  },
+  {
+   "title": "Dark & Light",
+   "kind": "Album",
+   "date": "2019-03-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dark-light/1456264536"
+    }
+   ]
+  },
+  {
+   "title": "foot of the Tower",
+   "kind": "Album",
+   "date": "2017-02-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/foot-of-the-tower/1201585738"
+    }
+   ]
+  },
+  {
+   "title": "My Life",
+   "kind": "Album",
+   "date": "2015-12-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/my-life/1062298995"
+    }
+   ]
+  },
+  {
+   "title": "教祖誕生オリジナルサントラ",
+   "kind": "Album",
+   "date": "2008-12-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%95%99%E7%A5%96%E8%AA%95%E7%94%9F%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%8A%E3%83%AB%E3%82%B5%E3%83%B3%E3%83%88%E3%83%A9/298790843"
+    }
+   ]
+  },
+  {
+   "title": "GOOD DAY",
+   "kind": "Album",
+   "date": "2008-06-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/good-day/356142904"
+    }
+   ]
+  },
+  {
+   "title": "ゆるり ふわり",
+   "kind": "Album",
+   "date": "2006-06-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%86%E3%82%8B%E3%82%8A-%E3%81%B5%E3%82%8F%E3%82%8A/356142468"
+    }
+   ]
+  },
+  {
+   "title": "Kind of tears",
+   "kind": "Album",
+   "date": "2005-04-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kind-of-tears/356142106"
+    }
+   ]
+  },
+  {
+   "title": "In the Shadow",
+   "kind": "Album",
+   "date": "2004-02-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/in-the-shadow/356141834"
+    }
+   ]
+  },
+  {
    "title": "Rainy Street Blues",
    "kind": "Single",
    "date": "1999-04-21",
    "links": []
   },
   {
+   "title": "What have I done?",
+   "kind": "Album",
+   "date": "1996-11-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/what-have-i-done/357001902"
+    }
+   ]
+  },
+  {
+   "title": "あんな気持ちで",
+   "kind": "Single",
+   "date": "1996-10-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%82%93%E3%81%AA%E6%B0%97%E6%8C%81%E3%81%A1%E3%81%A7-single/357003834"
+    }
+   ]
+  },
+  {
+   "title": "FRIED RICE",
+   "kind": "Album",
+   "date": "1995-11-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fried-rice/356999884"
+    }
+   ]
+  },
+  {
+   "title": "come to love",
+   "kind": "Single",
+   "date": "1995-10-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/come-to-love-single/357003240"
+    }
+   ]
+  },
+  {
+   "title": "Out of My Tree",
+   "kind": "Album",
+   "date": "1995-04-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/out-of-my-tree/358691616"
+    }
+   ]
+  },
+  {
+   "title": "Blue Sky",
+   "kind": "Single",
+   "date": "1995-04-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/blue-sky-single/357002527"
+    }
+   ]
+  },
+  {
    "title": "BLOW SESSION",
    "kind": "Album",
    "date": "1989-02-28",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/blow-session/356996962"
+    }
+   ]
+  },
+  {
+   "title": "クローム・メタリック / MEGA SAX MACHINE",
+   "kind": "Single",
+   "date": "1988-12-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%A0-%E3%83%A1%E3%82%BF%E3%83%AA%E3%83%83%E3%82%AF-mega-sax-machine-single/357004328"
+    }
+   ]
   },
   {
    "title": "クローム・メタリック",
@@ -36,10 +217,26 @@
    "links": []
   },
   {
+   "title": "Manhattan",
+   "kind": "EP",
+   "date": "1988-04-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/manhattan-ep/356994039"
+    }
+   ]
+  },
+  {
    "title": "NATURALLY",
    "kind": "Album",
    "date": "1987-10-21",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/naturally-single/357004092"
+    }
+   ]
   }
  ],
  "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0284960e96c4f18056703cdc88",
@@ -49,6 +246,10 @@
    "url": "https://open.spotify.com/artist/0Z7JM0rEJJAKuuBQIJZr1E"
   },
   {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/193510356"
+  },
+  {
    "type": "deezer",
    "url": "https://www.deezer.com/artist/11413344"
   }
@@ -56,5 +257,9 @@
  "updated": "2026-12-16",
  "deezer_tried": "2026-12-16",
  "deezer_id": 11413344,
- "jp_titles": {}
+ "jp_titles": {},
+ "apple_tried": "2026-12-17",
+ "apple_ids": [
+  193510356
+ ]
 }
