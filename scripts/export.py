@@ -29,7 +29,7 @@ def detail(a):
     first = lambda fn: next((fn(l["url"]) for l in a["links"] if fn(l["url"])), None)
     ig = first(lambda u: (re.fullmatch(r"https://www\.instagram\.com/([\w.]+)/?", u) or [None, None])[1])
     return {"id": a["id"], "name": a["name"], "kana": a.get("kana") or a.get("roma") or "", "pref": a.get("pref") or "",
-            "genres": [g["label"] for g in S["genres"] if g["key"] in a["genres"]], "updated": a["updated"],
+            "aka": a.get("aka", []), "genres": [g["label"] for g in S["genres"] if g["key"] in a["genres"]], "updated": a["updated"],
             "icon": safe_url(a.get("icon")) or "", "links": slim(a["links"]),
             "embed": {"spotify": first(spotify_id), "youtube": first(youtube_channel), "instagram": ig},
             "releases": [{"t": r["title"], "k": r["kind"], "y": r["date"][:4], "l": slim(r["links"])} for r in a["releases"]]}
@@ -38,7 +38,7 @@ def detail(a):
 def main():
     blocked = {l.split("#")[0].strip() for l in (DATA / "blocklist.txt").read_text("utf-8").splitlines()} - {""}
     arts = [a for a in load_artists() if not {f"site:{a['id']}", a.get("qid"), a.get("mbid")} & blocked]
-    index = [{"i": a["id"], "n": a["name"], "k": a.get("kana") or "", "r": a.get("roma") or "",
+    index = [{"i": a["id"], "n": a["name"], "k": a.get("kana") or "", "r": a.get("roma") or "", "a": " ".join(a.get("aka", [])),
               "w": row_of(a.get("kana"), a["name"], a.get("roma")), "p": a.get("pref") or "", "g": a["genres"],
               "v": safe_url(a.get("icon")) or "", "y": max([r["date"] for r in a["releases"]], default=""), "d": a["added"]}
              for a in arts]

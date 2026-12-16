@@ -4,7 +4,7 @@ import { Avatar, Icon, ICON, Link, Nav, Out, Sheet, morph, toggleFav, useFavs } 
 
 const ROWS = ['あ', 'か', 'さ', 'た', 'な', 'は', 'ま', 'や', 'ら', 'わ', '他']
 const hira = (s) => s.normalize('NFKC').toLowerCase().replace(/[ァ-ヶ]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 96)).replace(/[\s・,.'’-]/g, '')
-const hay = (a) => (a.h ??= [a.n, a.k, a.r, a.r.split(' ').reverse().join(' ')].map(hira).join('|'))
+const hay = (a) => (a.h ??= [a.n, a.k, a.a, a.r, a.r.split(' ').reverse().join(' ')].map(hira).join('|'))
 const key = (a) => (a.o ??= hira(a.k || a.r || a.n))
 const kana = (a, b) => ROWS.indexOf(a.w) - ROWS.indexOf(b.w) || key(a).localeCompare(key(b), 'ja')
 const SORTS = { new: (a, b) => b.d.localeCompare(a.d) || b.i - a.i, rel: (a, b) => b.y.localeCompare(a.y) || kana(a, b), kana }
@@ -134,6 +134,7 @@ export function Artist({ data: a }) {
         <Avatar id={a.id} name={a.name} icon={a.icon} size="xl" style={{ viewTransitionName: 'hero' }} />
         {a.kana && <p className="yomi">{a.kana}</p>}
         <h1>{a.name}</h1>
+        {a.aka.length > 0 && <p className="yomi aka">旧名義：{a.aka.join('、')}</p>}
         <p className="tags">{a.pref && <span><Icon name="pin" size={15} />{a.pref}出身</span>}{a.genres.map((g) => <span key={g}>{g}</span>)}</p>
       </section>
       <section aria-label="公式リンクとサブスク" className="actions">

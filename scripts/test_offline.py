@@ -34,6 +34,9 @@ def fake(url, params=None, headers=None):
     if url.endswith("/release"):
         return {"release-count": 1, "releases": [{"release-group": {"id": "g1"}, "relations": [
             {"type": "free streaming", "url": {"resource": "https://linkco.re/abc"}}]}]}
+    if "itunes" in url and "/search" in url:
+        hit = lambda i, n, t: {"artistId": i, "artistName": n, "collectionName": t}
+        return {"results": [hit(1, "手動 花", "別人の歌"), hit(123456789, "手動 花", "はじめの一枚 - Single"), hit(3, "他人", "はじめの一枚")] if p["term"] == "手動 花" else []}
     if "itunes" in url:
         al = lambda t, d: {"wrapperType": "collection", "artistId": 123456789, "collectionName": t, "releaseDate": d,
                            "collectionViewUrl": "https://music.apple.com/jp/album/x/987654321?uo=4"}
@@ -73,9 +76,11 @@ with tempfile.TemporaryDirectory() as t:
     rows.append(row(**{"アーティスト名（必須）": "次の人", "リンク": "https://x.com/next"}))
     c.main()
     assert sorted(x["id"] for x in c.load_artists()) == [1, 3], "消した番号を使い回さない"
-    (c.DATA / "manual.json").write_text(c.json.dumps([{"name": "手動 花", "kana": "しゅどう はな", "links": ["https://x.com/hana"]}], ensure_ascii=False), "utf-8")
+    (c.DATA / "manual.json").write_text(c.json.dumps([{"name": "手動 花", "kana": "しゅどう はな", "aka": ["旧 花"], "works": ["はじめの一枚"], "links": ["https://x.com/hana"]}], ensure_ascii=False), "utf-8")
     c.main(); c.main()
     assert [x["name"] for x in sorted(c.load_artists(), key=lambda x: x["id"])] == ["見本 うた子", "次の人", "手動 花"]
+    h = next(x for x in c.load_artists() if x["name"] == "手動 花")
+    assert h["apple_ids"] == [123456789] and len(h["releases"]) == 2 and h["aka"] == ["旧 花"], h
     (c.DATA / "priority.txt").write_text("後の人\n", "utf-8")
     (c.DATA / "queue.json").write_text(c.json.dumps({"updated": c.TODAY, "items": [{"qid": "Q8", "mbid": None, "genre": "ssw", "name": "先の人"}, {"qid": "Q9", "mbid": None, "genre": "ssw", "name": "後の人"}]}), "utf-8")
     assert [x["qid"] for x in c.load_queue()] == ["Q9", "Q8"]

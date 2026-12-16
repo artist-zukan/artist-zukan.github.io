@@ -200,6 +200,20 @@ def itunes_albums(aid):
             if x.get("wrapperType") == "collection" and str(x.get("artistId")) == str(aid)]
 
 
+def find_apple(names, works):
+    """名前と代表曲の両方が一致する、Apple Musicのアーティスト番号。同名の別人を拾わないための照合。"""
+    ids = []
+    for name in names:
+        r = get("https://itunes.apple.com/search", {"term": name, "entity": "album", "attribute": "artistTerm",
+                "country": "jp", "lang": "ja_jp", "limit": 200})
+        for x in (r or {}).get("results", []):
+            title = norm(re.sub(r"\s+-\s+(Single|EP)$", "", x.get("collectionName", "")))
+            if norm(x.get("artistName")) == norm(name) and x["artistId"] not in ids and any(norm(w) in title for w in works):
+                ids.append(x["artistId"])
+    print(f"  Apple Music照合 {' / '.join(names)}: {ids or '見つからず'}")
+    return ids
+
+
 def spotify_icon(sid):
     """画像そのものは保存せず、Spotifyが埋め込み用に公開しているサムネイルのURLだけ控える。"""
     r = get("https://open.spotify.com/oembed", {"url": f"https://open.spotify.com/artist/{sid}"})
@@ -291,7 +305,13 @@ def enrich(a):
     groups = attempt(mb_release_groups, a["mbid"], default=[]) if a.get("mbid") else []
     rlinks = attempt(mb_release_links, a["mbid"], default={}) if a.get("mbid") else {}
     aid = next((apple_id(l["url"]) for l in links if l["type"] == "apple" and apple_id(l["url"])), None)
-    apple = attempt(itunes_albums, aid, default=[]) if aid else []
+    if not aid and a.get("works"):
+        a["apple_ids"] = attempt(find_apple, [a["name"], *a.get("aka", [])], a["works"]) or a.get("apple_ids", [])
+        if a["apple_ids"]:
+            add_link(links, f"https://music.apple.com/jp/artist/{a['apple_ids'][0]}")
+    apple = []
+    for i in [aid] if aid else a.get("apple_ids", []):
+        apple += attempt(itunes_albums, i, default=[])
     rel = merge_releases(groups, rlinks, apple)
     a["releases"] = rel if len(rel) >= len(old.get("releases", [])) * 0.7 else old["releases"]
     sid = next((spotify_id(l["url"]) for l in links if l["type"] == "spotify" and spotify_id(l["url"])), None)
@@ -350,12 +370,13 @@ def same_artist(artists, s, page_id=None):
                  and urls & {l["url"].rstrip("/").lower() for l in x["links"]}), None)
 
 
-def apply_submission(artists, s, next_id, page_id=None, qid=None):
+def apply_submission(artists, s, next_id, page_id=None, qid=None, extra=None):
     """承認済みの申請を1件反映し、新しく増えたら1を返す。"""
     found = same_artist(artists, s, page_id)
     a = dict(found) if found else {"id": next_id, "added": TODAY, "genres": [CONFIG["genres"][0]["key"]]}
     if qid:
         a["qid"] = qid
+    a.update(extra or {})
     links = list(s["submitted_links"])
     for l in a.get("submitted_links", []):      # 前に送られたリンクも残す
         add_link(links, l["url"], l["type"])
@@ -460,7 +481,8 @@ def manual_entries(artists, next_id):
             add_link(s["submitted_links"], u, "official")
         page_id = next((x["id"] for x in artists if e.get("qid") and x.get("qid") == e["qid"]), None)
         try:
-            n += apply_submission(artists, s, next_id + n, page_id, e.get("qid"))
+            n += apply_submission(artists, s, next_id + n, page_id, e.get("qid"),
+                                  {k: e[k] for k in ("aka", "works") if e.get(k)})
         except Exception as x:
             print(f"  ! 手動の追加: {type(x).__name__}: {x}")
             continue
