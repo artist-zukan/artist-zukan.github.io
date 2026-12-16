@@ -1,0 +1,211 @@
+{
+ "id": 246,
+ "name": "NOKKO",
+ "kana": "ノッコ",
+ "roma": "Nokko",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "埼玉県",
+ "qid": "Q3113494",
+ "mbid": "71e1c9e2-b6e1-4aed-a4f8-b8f02ce631c7",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "TRUE WOMAN",
+   "kind": "Album",
+   "date": "2018-03-21",
+   "links": []
+  },
+  {
+   "title": "NOKKO sings REBECCA tunes 2015",
+   "kind": "Album",
+   "date": "2015-10-28",
+   "links": []
+  },
+  {
+   "title": "もうすぐクリスマス",
+   "kind": "Album",
+   "date": "2013-11-27",
+   "links": []
+  },
+  {
+   "title": "THE NOKKO STORY",
+   "kind": "Album",
+   "date": "2013-11-08",
+   "links": []
+  },
+  {
+   "title": "The Christmas Songs",
+   "kind": "Album",
+   "date": "2012-11-23",
+   "links": []
+  },
+  {
+   "title": "KISS",
+   "kind": "Album",
+   "date": "2010-01-13",
+   "links": []
+  },
+  {
+   "title": "NOKKO’S SELECTION, NOKKO’S BEST",
+   "kind": "Album",
+   "date": "2006-10-04",
+   "links": []
+  },
+  {
+   "title": "リミックス・ノッコ",
+   "kind": "Album",
+   "date": "2000-07-19",
+   "links": []
+  },
+  {
+   "title": "Viaje “ヴィアッヘ”",
+   "kind": "Album",
+   "date": "2000-03-23",
+   "links": []
+  },
+  {
+   "title": "昼の月",
+   "kind": "Album",
+   "date": "1999-11-20",
+   "links": []
+  },
+  {
+   "title": "フレンズ",
+   "kind": "Single",
+   "date": "1999-05-12",
+   "links": []
+  },
+  {
+   "title": "ベランダの岸辺",
+   "kind": "Album",
+   "date": "1998-12-02",
+   "links": []
+  },
+  {
+   "title": "わすれな草",
+   "kind": "Single",
+   "date": "1998-10-03",
+   "links": []
+  },
+  {
+   "title": "春雪うさぎ / やさしい雨",
+   "kind": "Single",
+   "date": "1998-01-28",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1C32skPtizqQAphEA1I4P6"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/349839957"
+    }
+   ]
+  },
+  {
+   "title": "the best of Nokko",
+   "kind": "Album",
+   "date": "1997-12-01",
+   "links": []
+  },
+  {
+   "title": "水の中の小さな太陽",
+   "kind": "Single",
+   "date": "1997-11-06",
+   "links": []
+  },
+  {
+   "title": "恋はあせらず / GO GO HAPPY DAY",
+   "kind": "Single",
+   "date": "1997-02-21",
+   "links": []
+  },
+  {
+   "title": "RHYMING CAFÉ",
+   "kind": "Album",
+   "date": "1996-11-21",
+   "links": []
+  },
+  {
+   "title": "天使のラブソング",
+   "kind": "Single",
+   "date": "1996-08-21",
+   "links": []
+  },
+  {
+   "title": "colored",
+   "kind": "Album",
+   "date": "1994-12-08",
+   "links": []
+  },
+  {
+   "title": "ライブがはねたら",
+   "kind": "Single",
+   "date": "1994-06-22",
+   "links": []
+  },
+  {
+   "title": "人魚",
+   "kind": "Single",
+   "date": "1994-03-09",
+   "links": []
+  },
+  {
+   "title": "Call Me Nightlife",
+   "kind": "Album",
+   "date": "1993-05-20",
+   "links": []
+  },
+  {
+   "title": "I Will Catch U.",
+   "kind": "Album",
+   "date": "1993-04-01",
+   "links": []
+  },
+  {
+   "title": "ハレルヤ",
+   "kind": "Album",
+   "date": "1992-03-25",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "https://nokko.jp/"
+  },
+  {
+   "type": "official",
+   "url": "http://www.sonymusic.co.jp/Music/Arch/SR/Nokko/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/Nokko76thStar"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/Nokko76thStar"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCe0VBvhceXh9GVeq24QFKSw"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/4918035"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/NOKKO"
+  }
+ ],
+ "updated": "2026-12-16",
+ "deezer_tried": "2026-12-16",
+ "deezer_id": 4918035,
+ "jp_titles": {
+  "2013-11-27": "もうすぐクリスマス"
+ },
+ "icon": "https://cdn-images.dzcdn.net/images/artist/92626e10adbe41325b971c615310cf1a/250x250-000000-80-0-0.jpg"
+}

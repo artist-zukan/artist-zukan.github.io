@@ -1,0 +1,772 @@
+{
+ "id": 252,
+ "name": "あがた森魚",
+ "kana": "あがた もりお",
+ "roma": "Morio Agata",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "北海道",
+ "qid": "Q11256933",
+ "mbid": "184b90ca-19b1-480d-8785-06d2c1b6d911",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "小樽くん2025",
+   "kind": "Album",
+   "date": "2026-12-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%B0%8F%E6%A8%BD%E3%81%8F%E3%82%932025/6839533881"
+    }
+   ]
+  },
+  {
+   "title": "オリオンの森",
+   "kind": "Album",
+   "date": "2024-11-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AA%E3%83%AA%E3%82%AA%E3%83%B3%E3%81%AE%E6%A3%AE/1775665358"
+    }
+   ]
+  },
+  {
+   "title": "じりりた",
+   "kind": "Album",
+   "date": "2024-01-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%98%E3%82%8A%E3%82%8A%E3%81%9F/1775663680"
+    }
+   ]
+  },
+  {
+   "title": "遠州灘2023",
+   "kind": "Album",
+   "date": "2024-01-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%81%A0%E5%B7%9E%E7%81%982023/1775666748"
+    }
+   ]
+  },
+  {
+   "title": "わんだぁるびぃ 2022",
+   "kind": "Album",
+   "date": "2023-01-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%8F%E3%82%93%E3%81%A0%E3%81%81%E3%82%8B%E3%81%B3%E3%81%83-2022/1796120482"
+    }
+   ]
+  },
+  {
+   "title": "Sekishoku Elegy",
+   "kind": "Single",
+   "date": "2022-04-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sekishoku-elegy-single/1617985970"
+    }
+   ]
+  },
+  {
+   "title": "わんだぁるびぃ2021",
+   "kind": "Album",
+   "date": "2021-12-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%8F%E3%82%93%E3%81%A0%E3%81%81%E3%82%8B%E3%81%B3%E3%81%832021/1640015460"
+    }
+   ]
+  },
+  {
+   "title": "浦島2020",
+   "kind": "Album",
+   "date": "2020-12-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B5%A6%E5%B3%B62020/1640014015"
+    }
+   ]
+  },
+  {
+   "title": "観光おみやげ 第三惑星",
+   "kind": "Album",
+   "date": "2019-12-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%A6%B3%E5%85%89%E3%81%8A%E3%81%BF%E3%82%84%E3%81%92-%E7%AC%AC%E4%B8%89%E6%83%91%E6%98%9F/1640015517"
+    }
+   ]
+  },
+  {
+   "title": "『嵐電』ミニサウンドトラック",
+   "kind": "EP",
+   "date": "2019-05-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%B5%90%E9%9B%BB-%E3%83%9F%E3%83%8B%E3%82%B5%E3%82%A6%E3%83%B3%E3%83%89%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF-ep/1640015077"
+    }
+   ]
+  },
+  {
+   "title": "理想の靴下と船",
+   "kind": "Album",
+   "date": "2018-12-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%90%86%E6%83%B3%E3%81%AE%E9%9D%B4%E4%B8%8B%E3%81%A8%E8%88%B9/1640015209"
+    }
+   ]
+  },
+  {
+   "title": "べいびぃろん = Baby",
+   "kind": "Album",
+   "date": "2017-04-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%B9%E3%81%84%E3%81%B3%E3%81%83%E3%82%8D%E3%82%93-baby-lon/1223900213"
+    }
+   ]
+  },
+  {
+   "title": "近代ロック",
+   "kind": "Album",
+   "date": "2016-11-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%BF%91%E4%BB%A3%E3%83%AD%E3%83%83%E3%82%AF/1640015013"
+    }
+   ]
+  },
+  {
+   "title": "浦島65XX",
+   "kind": "Album",
+   "date": "2015-11-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B5%A6%E5%B3%B665xx/1640016964"
+    }
+   ]
+  },
+  {
+   "title": "浦島miniXX",
+   "kind": "EP",
+   "date": "2015-11-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B5%A6%E5%B3%B6minixx-ep/1640227597"
+    }
+   ]
+  },
+  {
+   "title": "浦島65BC",
+   "kind": "Album",
+   "date": "2015-07-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B5%A6%E5%B3%B665bc/1640014459"
+    }
+   ]
+  },
+  {
+   "title": "少年洋菓「永遠の遠国」別刷附録 アウスランド・アム・エヴァイト・レイルロード",
+   "kind": "Album",
+   "date": "2015-04-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4aLZjZw4hAufKFGFJRACdh"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%B0%91%E5%B9%B4%E6%B4%8B%E8%8F%93-%E6%B0%B8%E9%81%A0%E3%81%AE%E9%81%A0%E5%9B%BD-%E5%88%A5%E5%88%B7%E9%99%84%E9%8C%B2-%E3%82%A2%E3%82%A6%E3%82%B9%E3%83%A9%E3%83%B3%E3%83%89-%E3%82%A2%E3%83%A0-%E3%82%A8%E3%83%B4%E3%82%A1%E3%82%A4%E3%83%88-%E3%83%AC%E3%82%A4%E3%83%AB%E3%83%AD%E3%83%BC%E3%83%89/6781623670"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/277639842"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/315797849"
+    }
+   ]
+  },
+  {
+   "title": "あがた森魚とはちみつぱい1972",
+   "kind": "Album",
+   "date": "2015-04-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%81%8C%E3%81%9F%E6%A3%AE%E9%AD%9A%E3%81%A8%E3%81%AF%E3%81%A1%E3%81%BF%E3%81%A4%E3%81%B1%E3%81%841972-1974-live/6787043800"
+    }
+   ]
+  },
+  {
+   "title": "浦島64",
+   "kind": "Album",
+   "date": "2014-12-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B5%A6%E5%B3%B664/1640672049"
+    }
+   ]
+  },
+  {
+   "title": "すぴかたいず",
+   "kind": "Album",
+   "date": "2014-03-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%99%E3%81%B4%E3%81%8B%E3%81%9F%E3%81%84%E3%81%9A/1640075029"
+    }
+   ]
+  },
+  {
+   "title": "画ニメ『赤色エレジー』/遠国トピックス模型映画『りんご宣傅隊南へ行く』/映画『闇を掘る』",
+   "kind": "Album",
+   "date": "2013-11-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%94%BB%E3%83%8B%E3%83%A1-%E8%B5%A4%E8%89%B2%E3%82%A8%E3%83%AC%E3%82%B8%E3%83%BC-%E9%81%A0%E5%9B%BD%E3%83%88%E3%83%94%E3%83%83%E3%82%AF%E3%82%B9%E6%A8%A1%E5%9E%8B%E6%98%A0%E7%94%BB-%E3%82%8A%E3%82%93%E3%81%94%E5%AE%A3%E5%82%85%E9%9A%8A%E5%8D%97%E3%81%B8%E8%A1%8C%E3%81%8F-%E6%98%A0%E7%94%BB-%E9%97%87%E3%82%92%E6%8E%98%E3%82%8B/6795515259"
+    }
+   ]
+  },
+  {
+   "title": "おみやげセット2001-2005",
+   "kind": "Album",
+   "date": "2013-09-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%8A%E3%81%BF%E3%82%84%E3%81%92%E3%82%BB%E3%83%83%E3%83%882001-2005/6810978293"
+    }
+   ]
+  },
+  {
+   "title": "永遠製菓アワー／菫未来派少年展覧会",
+   "kind": "Album",
+   "date": "2013-08-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B0%B8%E9%81%A0%E8%A3%BD%E8%8F%93%E3%82%A2%E3%83%AF%E3%83%BC-%E8%8F%AB%E6%9C%AA%E6%9D%A5%E6%B4%BE%E5%B0%91%E5%B9%B4%E5%B1%95%E8%A6%A7%E4%BC%9A/6809382721"
+    }
+   ]
+  },
+  {
+   "title": "ぐすぺり幼年期",
+   "kind": "Album",
+   "date": "2012-12-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%90%E3%81%99%E3%81%BA%E3%82%8A%E5%B9%BC%E5%B9%B4%E6%9C%9F/1640017344"
+    }
+   ]
+  },
+  {
+   "title": "女と男のいる舗道",
+   "kind": "Album",
+   "date": "2012-05-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A5%B3%E3%81%A8%E7%94%B7%E3%81%AE%E3%81%84%E3%82%8B%E8%88%97%E9%81%93/1639963627"
+    }
+   ]
+  },
+  {
+   "title": "COBALT TARPHONIC 音楽文庫 第1～3集",
+   "kind": "Album",
+   "date": "2012-05-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cobalt-tarphonic-%E9%9F%B3%E6%A5%BD%E6%96%87%E5%BA%AB-%E7%AC%AC1-3%E9%9B%86/1639963505"
+    }
+   ]
+  },
+  {
+   "title": "コドモアルバム",
+   "kind": "Album",
+   "date": "2011-11-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B3%E3%83%89%E3%83%A2%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0/1639963805"
+    }
+   ]
+  },
+  {
+   "title": "誰もがエリカを愛してる",
+   "kind": "Album",
+   "date": "2011-09-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%AA%B0%E3%82%82%E3%81%8C%E3%82%A8%E3%83%AA%E3%82%AB%E3%82%92%E6%84%9B%E3%81%97%E3%81%A6%E3%82%8B/1640229470"
+    }
+   ]
+  },
+  {
+   "title": "うた絵本「赤色エレジー」",
+   "kind": "Single",
+   "date": "2011-02-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%86%E3%81%9F%E7%B5%B5%E6%9C%AC-%E8%B5%A4%E8%89%B2%E3%82%A8%E3%83%AC%E3%82%B8%E3%83%BC-single/6781620624"
+    }
+   ]
+  },
+  {
+   "title": "俺の知らない内田裕也は 俺の知ってる宇宙の夕焼け",
+   "kind": "Album",
+   "date": "2011-02-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%BF%BA%E3%81%AE%E7%9F%A5%E3%82%89%E3%81%AA%E3%81%84%E5%86%85%E7%94%B0%E8%A3%95%E4%B9%9F%E3%81%AF-%E4%BF%BA%E3%81%AE%E7%9F%A5%E3%81%A3%E3%81%A6%E3%82%8B%E5%AE%87%E5%AE%99%E3%81%AE%E5%A4%95%E7%84%BC%E3%81%91/1640016328"
+    }
+   ]
+  },
+  {
+   "title": "あがた森魚とZIPANG BOYZ號の一夜 (Live)",
+   "kind": "Album",
+   "date": "2009-10-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%81%8C%E3%81%9F%E6%A3%AE%E9%AD%9A%E3%81%A8zipang-boyz%E8%99%9F%E3%81%AE%E4%B8%80%E5%A4%9C-live/6790397803"
+    }
+   ]
+  },
+  {
+   "title": "るるもっぺ べいぶるう",
+   "kind": "Single",
+   "date": "2009-10-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%8B%E3%82%8B%E3%82%82%E3%81%A3%E3%81%BA-%E3%81%B9%E3%81%84%E3%81%B6%E3%82%8B%E3%81%86-single/332194849"
+    }
+   ]
+  },
+  {
+   "title": "バンドネオンの豹と靑猫",
+   "kind": "Album",
+   "date": "2007-10-24",
+   "links": []
+  },
+  {
+   "title": "バンドネオンの豹",
+   "kind": "Album",
+   "date": "2007-10-24",
+   "links": []
+  },
+  {
+   "title": "Agata Morio Concert \"Eien No Engoku\" at Shibuya Jean-Jean (Live)",
+   "kind": "Album",
+   "date": "2007-09-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/agata-morio-concert-eien-no-engoku-at-shibuya-jean-jean-live/1645455666"
+    }
+   ]
+  },
+  {
+   "title": "タルホロジー",
+   "kind": "Album",
+   "date": "2007-09-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%BF%E3%83%AB%E3%83%9B%E3%83%AD%E3%82%B8%E3%83%BC/1640016950"
+    }
+   ]
+  },
+  {
+   "title": "ギネオベルデ(青いバナナ)",
+   "kind": "Album",
+   "date": "2004-08-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AE%E3%83%8D%E3%82%AA%E3%83%99%E3%83%AB%E3%83%87-%E9%9D%92%E3%81%84%E3%83%90%E3%83%8A%E3%83%8A/1640014993"
+    }
+   ]
+  },
+  {
+   "title": "Eau De Vie (Original Sound Track)",
+   "kind": "Album",
+   "date": "2003-02-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/eau-de-vie-original-sound-track/1639041726"
+    }
+   ]
+  },
+  {
+   "title": "佐藤敬子先生はザンコクな人ですけど",
+   "kind": "Album",
+   "date": "2001-11-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%BD%90%E8%97%A4%E6%95%AC%E5%AD%90%E5%85%88%E7%94%9F%E3%81%AF%E3%82%B6%E3%83%B3%E3%82%B3%E3%82%AF%E3%81%AA%E4%BA%BA%E3%81%A7%E3%81%99%E3%81%91%E3%81%A9/1442890096"
+    }
+   ]
+  },
+  {
+   "title": "20世紀漂流記",
+   "kind": "Album",
+   "date": "2001-05-23",
+   "links": []
+  },
+  {
+   "title": "日本少年2000系",
+   "kind": "Album",
+   "date": "1999-12-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%97%A5%E6%9C%AC%E5%B0%91%E5%B9%B42000%E7%B3%BB/1452866304"
+    }
+   ]
+  },
+  {
+   "title": "永遠の遠国 (二十世紀完結篇)",
+   "kind": "Album",
+   "date": "1999-03-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B0%B8%E9%81%A0%E3%81%AE%E9%81%A0%E5%9B%BD-%E4%BA%8C%E5%8D%81%E4%B8%96%E7%B4%80%E5%AE%8C%E7%B5%90%E7%AF%87/1452813002"
+    }
+   ]
+  },
+  {
+   "title": "第七東映アワー",
+   "kind": "Album",
+   "date": "1996-03-25",
+   "links": []
+  },
+  {
+   "title": "Dai-Nana Toei Hour",
+   "kind": "Album",
+   "date": "1996-03-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dai-nana-toei-hour/1642263621"
+    }
+   ]
+  },
+  {
+   "title": "24時の惑星",
+   "kind": "Album",
+   "date": "1995-07-26",
+   "links": []
+  },
+  {
+   "title": "24jino Wakusei",
+   "kind": "Album",
+   "date": "1995-07-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/24jino-wakusei/1642833132"
+    }
+   ]
+  },
+  {
+   "title": "キットキット！！遠く遠く！！",
+   "kind": "Single",
+   "date": "1995-03-15",
+   "links": []
+  },
+  {
+   "title": "Autobicycle Shoujo",
+   "kind": "Album",
+   "date": "1994-08-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/autobicycle-shoujo/1642832925"
+    }
+   ]
+  },
+  {
+   "title": "Pirosmania Umie Iku",
+   "kind": "Album",
+   "date": "1994-01-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/pirosmania-umie-iku/1642834627"
+    }
+   ]
+  },
+  {
+   "title": "Boys Calendar",
+   "kind": "Album",
+   "date": "1993-12-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/boys-calendar/1642834699"
+    }
+   ]
+  },
+  {
+   "title": "イミテーション・ゴールド",
+   "kind": "Album",
+   "date": "1993-11-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A4%E3%83%9F%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3-%E3%82%B4%E3%83%BC%E3%83%AB%E3%83%89/1643122447"
+    }
+   ]
+  },
+  {
+   "title": "Imitation Gold = イミテーション・ゴールド",
+   "kind": "Album",
+   "date": "1993",
+   "links": []
+  },
+  {
+   "title": "Planet's Abend",
+   "kind": "Album",
+   "date": "1990-12-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/planets-abend/1642835150"
+    }
+   ]
+  },
+  {
+   "title": "Mi Qy Oh!!",
+   "kind": "Album",
+   "date": "1988-09-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mi-qy-oh/1642263285"
+    }
+   ]
+  },
+  {
+   "title": "El Jaguar y El Gato Azul",
+   "kind": "Album",
+   "date": "1987-10-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/el-jaguar-y-el-gato-azul/1642273366"
+    }
+   ]
+  },
+  {
+   "title": "Mal de Amores",
+   "kind": "EP",
+   "date": "1987-06-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mal-de-amores-ep/1642263092"
+    }
+   ]
+  },
+  {
+   "title": "El Jaguar del Bandoneon",
+   "kind": "Album",
+   "date": "1987-01-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/el-jaguar-del-bandoneon/1642263042"
+    }
+   ]
+  },
+  {
+   "title": "永遠の遠国の歌",
+   "kind": "Album",
+   "date": "1986-04-25",
+   "links": []
+  },
+  {
+   "title": "Eienno Engokuno Uta",
+   "kind": "Album",
+   "date": "1986-04-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/eienno-engokuno-uta/1645448077"
+    }
+   ]
+  },
+  {
+   "title": "Zipangu Boy",
+   "kind": "Album",
+   "date": "1986",
+   "links": []
+  },
+  {
+   "title": "乗物図鑑",
+   "kind": "Album",
+   "date": "1980",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%B9%97%E7%89%A9%E5%9B%B3%E9%91%91/1646402316"
+    }
+   ]
+  },
+  {
+   "title": "君のことすきなんだ。",
+   "kind": "Album",
+   "date": "1977-08-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%90%9B%E3%81%AE%E3%81%93%E3%81%A8%E3%81%99%E3%81%8D%E3%81%AA%E3%82%93%E3%81%A0/1643118197"
+    }
+   ]
+  },
+  {
+   "title": "日本少年 -ヂパング・ボーイ",
+   "kind": "Album",
+   "date": "1976-01-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%97%A5%E6%9C%AC%E5%B0%91%E5%B9%B4-%E3%83%82%E3%83%91%E3%83%B3%E3%82%B0-%E3%83%9C%E3%83%BC%E3%82%A4/1643122000"
+    }
+   ]
+  },
+  {
+   "title": "僕は天使ぢゃないよ",
+   "kind": "Album",
+   "date": "1975-12-05",
+   "links": []
+  },
+  {
+   "title": "噫無情（レ・ミゼラブル）",
+   "kind": "Album",
+   "date": "1974-03-25",
+   "links": []
+  },
+  {
+   "title": "Ah Mujou Les Miserables",
+   "kind": "Album",
+   "date": "1974-03-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ah-mujou-les-miserables/1642726952"
+    }
+   ]
+  },
+  {
+   "title": "乙女の儚夢",
+   "kind": "Album",
+   "date": "1972-09-10",
+   "links": []
+  },
+  {
+   "title": "Otome no Roman",
+   "kind": "Album",
+   "date": "1972-09-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/otome-no-roman/1642724492"
+    }
+   ]
+  },
+  {
+   "title": "蓄音盤",
+   "kind": "Album",
+   "date": "1970-08-04",
+   "links": []
+  },
+  {
+   "title": "Chikuon Ban",
+   "kind": "Album",
+   "date": "1970-08-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/chikuon-ban/1645445118"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174c4c37816eda3f918bf1c0bd1",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.agatamorio.com"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/agatamorio50"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/dargelos_popla/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/agatamorio1"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UC1uvIZAZgVQ3oWBybFQTO7g"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/2lFfVrHV5MD3bY65fPtwJk"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/76031974"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/8450671"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%81%82%E3%81%8C%E3%81%9F%E6%A3%AE%E9%AD%9A"
+  }
+ ],
+ "updated": "2026-12-16"
+}

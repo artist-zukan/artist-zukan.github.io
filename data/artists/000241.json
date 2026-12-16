@@ -1,0 +1,228 @@
+{
+ "id": 241,
+ "name": "神山羊",
+ "kana": "かみやま よう",
+ "roma": "Yoh Kamiyama",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "岐阜県",
+ "qid": "Q62018831",
+ "mbid": "1c02d1c0-4983-4cbf-9eab-ac7804962ae6",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "六",
+   "kind": "Album",
+   "date": "2025-12-17",
+   "links": []
+  },
+  {
+   "title": "ミライ",
+   "kind": "Single",
+   "date": "2021-12-30",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=zTokBPAXHW4"
+    },
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2bz4kNKpDoeCAuoYwHV82R"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1599427397"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/watch?v=yzjgNNNVucI"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1013132141/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000854169/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/278923022"
+    }
+   ]
+  },
+  {
+   "title": "カトラリー",
+   "kind": "Single",
+   "date": "2018-04-04",
+   "links": [
+    {
+     "type": "bandcamp",
+     "url": "https://ewemusic01.bandcamp.com/track/cutlery-self-cover"
+    }
+   ]
+  },
+  {
+   "title": "カトラリー",
+   "kind": "Single",
+   "date": "2017-12-25",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=HHhFX9zUV2s"
+    },
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6q2Uzkl1X4UrFOK5ikIrQi"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1368913781"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/60627482"
+    }
+   ]
+  },
+  {
+   "title": "troy",
+   "kind": "Album",
+   "date": "2017-11-12",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6vnPGP5sHtPUSYWFkRUa2m"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1591776900"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/267798912"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/245932490"
+    }
+   ]
+  },
+  {
+   "title": "Dancer in the Dark",
+   "kind": "Single",
+   "date": "2017-05-26",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=DdobMp1F8ac"
+    }
+   ]
+  },
+  {
+   "title": "facsimile",
+   "kind": "Album",
+   "date": "2017-04-30",
+   "links": []
+  },
+  {
+   "title": "The woodpecker cries at night",
+   "kind": "Single",
+   "date": "2016-10-14",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=HXHRYHEfRbw"
+    },
+    {
+     "type": "niconico",
+     "url": "https://www.nicovideo.jp/watch/sm27373072"
+    },
+    {
+     "type": "soundcloud",
+     "url": "https://soundcloud.com/uki3/the-woodpecker-cries-at-night"
+    },
+    {
+     "type": "bandcamp",
+     "url": "https://ewemusic01.bandcamp.com/track/the-woodpecker-cries-at-night-2"
+    }
+   ]
+  },
+  {
+   "title": "error EP",
+   "kind": "EP",
+   "date": "2016-04-30",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/407AtliPxKGIXCnEgqBmJQ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1121116420"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb0000000000fa96e0"
+    },
+    {
+     "type": "bandcamp",
+     "url": "https://ewemusic01.bandcamp.com/album/error-ep"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab6761610000517414fcb1fdb592a6c33dd5ec70",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://www.yohkamiyama.com/"
+  },
+  {
+   "type": "official",
+   "url": "https://www.sonymusic.co.jp/artist/yohkamiyama/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/Yuki_Jouet"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/yoh_kamiyama/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@yoh_kamiyama"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/uki3ewe"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCw1U9K3S8WVWp7REGaHIW0A"
+  },
+  {
+   "type": "niconico",
+   "url": "https://www.nicovideo.jp/user/19820059"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/1CjBPbIrY2V0MK7LZnz4rv"
+  },
+  {
+   "type": "soundcloud",
+   "url": "https://soundcloud.com/uki3"
+  },
+  {
+   "type": "bandcamp",
+   "url": "https://ewemusic01.bandcamp.com/"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E5%B1%B1%E7%BE%8A"
+  }
+ ],
+ "updated": "2026-12-16"
+}

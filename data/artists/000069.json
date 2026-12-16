@@ -272,7 +272,11 @@
   }
  ],
  "updated": "2026-12-16",
- "icon_tried": "2026-12-16",
  "deezer_id": 13689825,
- "icon": "https://cdn-images.dzcdn.net/images/artist/5c673873042355ffe0d999a67c687669/250x250-000000-80-0-0.jpg"
+ "icon": "https://cdn-images.dzcdn.net/images/artist/5c673873042355ffe0d999a67c687669/250x250-000000-80-0-0.jpg",
+ "deezer_tried": "2026-12-16",
+ "jp_titles": {
+  "2020-04-13": "ジャスミン",
+  "2019-01-30": "てんとてん"
+ }
 }

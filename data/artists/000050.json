@@ -237,9 +237,16 @@
    "url": "https://music.apple.com/jp/artist/256247779"
   },
   {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/4872760"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/DAIGO"
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-16",
+ "deezer_tried": "2026-12-16",
+ "deezer_id": 4872760,
+ "jp_titles": {}
 }

@@ -1090,9 +1090,18 @@
    "url": "https://music.apple.com/jp/artist/334651115"
   },
   {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/7311438"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E6%B8%95%E5%89%9B"
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-16",
+ "deezer_tried": "2026-12-16",
+ "deezer_id": 7311438,
+ "jp_titles": {
+  "2024-04-24": "黒いマントと真っ赤なリンゴ"
+ }
 }

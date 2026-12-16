@@ -1,0 +1,86 @@
+{
+ "id": 255,
+ "name": "鶴久政治",
+ "kana": "まさはる",
+ "roma": "Tsuruku Masaharu",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q11675898",
+ "mbid": "6fc4fb5a-30e9-41f6-bd0c-0838b62b916d",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "きみがいるから",
+   "kind": "Single",
+   "date": "1994-07-21",
+   "links": []
+  },
+  {
+   "title": "あの夏の笑顔に",
+   "kind": "Single",
+   "date": "1993-07-07",
+   "links": []
+  },
+  {
+   "title": "明日に向かって走れ",
+   "kind": "Single",
+   "date": "1990-09-21",
+   "links": []
+  },
+  {
+   "title": "Timely",
+   "kind": "Album",
+   "date": "1990-02-21",
+   "links": []
+  },
+  {
+   "title": "Angel Eyes",
+   "kind": "Single",
+   "date": "1989-10-04",
+   "links": []
+  },
+  {
+   "title": "暴れる女神~HURRICANE GIRL~",
+   "kind": "Single",
+   "date": "1989-06-07",
+   "links": []
+  },
+  {
+   "title": "Lovin' Spoonful",
+   "kind": "Album",
+   "date": "1989-02-08",
+   "links": []
+  },
+  {
+   "title": "貴女次第",
+   "kind": "Single",
+   "date": "1989",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/masaharu-tsuruku/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/Tsurukumasaharu"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/masaharutsuruku/"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/14311153"
+  }
+ ],
+ "updated": "2026-12-16",
+ "deezer_tried": "2026-12-16",
+ "deezer_id": 14311153,
+ "jp_titles": {},
+ "icon": "https://cdn-images.dzcdn.net/images/artist/02388216890bfa4595ab3d096dd05146/250x250-000000-80-0-0.jpg"
+}

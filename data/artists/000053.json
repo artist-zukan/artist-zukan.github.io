@@ -1035,9 +1035,16 @@
    "url": "https://mora.jp/artist/11365/"
   },
   {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/10039858"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E9%98%BF%E9%83%A8%E7%9C%9F%E5%A4%AE"
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-16",
+ "deezer_tried": "2026-12-16",
+ "deezer_id": 10039858,
+ "jp_titles": {}
 }

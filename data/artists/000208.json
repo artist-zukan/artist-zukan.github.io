@@ -709,9 +709,16 @@
    "url": "https://music.apple.com/jp/artist/104022462"
   },
   {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/9336122"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E6%9F%B4%E7%94%B0%E6%B7%B3"
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-16",
+ "deezer_tried": "2026-12-16",
+ "deezer_id": 9336122,
+ "jp_titles": {}
 }

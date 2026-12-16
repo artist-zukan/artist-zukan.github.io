@@ -1,0 +1,163 @@
+{
+ "id": 230,
+ "name": "EMI MARIA",
+ "kana": null,
+ "roma": "Emi Maria",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q448058",
+ "mbid": "4558b4c0-3adb-4bf3-a69f-0483f99f4653",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "CrazySexyCool",
+   "kind": "Single",
+   "date": "2024-04-05",
+   "links": [
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/562696282"
+    }
+   ]
+  },
+  {
+   "title": "CrazySexyCool",
+   "kind": "Single",
+   "date": "2024-04-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2ATtAANAsub7ZWqk0zWUBM"
+    }
+   ]
+  },
+  {
+   "title": "How's The Weather?",
+   "kind": "EP",
+   "date": "2023-05-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/61DqjqYnKIVtoKmw8rujY4"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1681111010"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/426557477"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/287646297"
+    }
+   ]
+  },
+  {
+   "title": "Lost In Tokyo",
+   "kind": "Single",
+   "date": "2017-06-30",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4l4W4Fyi7zJirQ22Za6o5W"
+    }
+   ]
+  },
+  {
+   "title": "EUPHORIA",
+   "kind": "Album",
+   "date": "2015-05-20",
+   "links": []
+  },
+  {
+   "title": "CONTRAST",
+   "kind": "Album",
+   "date": "2010-03-03",
+   "links": []
+  },
+  {
+   "title": "Show Me Your Love",
+   "kind": "Single",
+   "date": "2010-02-17",
+   "links": []
+  },
+  {
+   "title": "A Ballad of My Own",
+   "kind": "Album",
+   "date": "2008-11-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4wdXKgTr58hN3XpaO08TSV"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/294200323"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/55806772"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/242392586"
+    }
+   ]
+  },
+  {
+   "title": "iTunes Live From Tokyo",
+   "kind": "EP",
+   "date": "2008-10-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id291660443"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174447e886970c2b5bb1eb6b20d",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://emimaria.com"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/emimaria/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/Ms_B_O_P"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/emimaria1987/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCCz5yg6Hkp5UazrJ5nc6lHw"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/4RXIhUAlNFVdzLCWEWdRD8"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/4872938"
+  },
+  {
+   "type": "tidal",
+   "url": "https://tidal.com/artist/12141211"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/EMI_MARIA"
+  }
+ ],
+ "updated": "2026-12-16"
+}

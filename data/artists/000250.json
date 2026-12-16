@@ -1,0 +1,513 @@
+{
+ "id": 250,
+ "name": "高野寛",
+ "kana": "たかの ひろし",
+ "roma": "Hiroshi Takano",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "静岡県",
+ "qid": "Q5771097",
+ "mbid": "5aae7d63-db86-4d2c-a249-907f1d039c00",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "The Blue Bird Flew",
+   "kind": "EP",
+   "date": "2025-08-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-blue-bird-flew-ep/1832892911"
+    }
+   ]
+  },
+  {
+   "title": "Modern Vintage Future",
+   "kind": "Album",
+   "date": "2024-11-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2A2j5NfzXqTEOycnoKYrkS"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1779451093"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/669526371"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/399224342"
+    }
+   ]
+  },
+  {
+   "title": "Scattered (Radio Edit)",
+   "kind": "Single",
+   "date": "2024-11-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/scattered-radio-edit-single/1776999135"
+    }
+   ]
+  },
+  {
+   "title": "Stay, Stay, Stay",
+   "kind": "Single",
+   "date": "2020-07-03",
+   "links": [
+    {
+     "type": "bandcamp",
+     "url": "https://takanohiroshi.bandcamp.com/track/stay-stay-stay"
+    }
+   ]
+  },
+  {
+   "title": "Stay",
+   "kind": "Single",
+   "date": "2020-04-01",
+   "links": [
+    {
+     "type": "bandcamp",
+     "url": "https://takanohiroshi.bandcamp.com/track/stay"
+    }
+   ]
+  },
+  {
+   "title": "City Folklore",
+   "kind": "Album",
+   "date": "2019-10-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/city-folklore/1482878704"
+    }
+   ]
+  },
+  {
+   "title": "A-UN",
+   "kind": "Album",
+   "date": "2018-02-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/a-un/1336406681"
+    }
+   ]
+  },
+  {
+   "title": "Everything is good",
+   "kind": "Album",
+   "date": "2017-10-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/everything-is-good/1286644815"
+    }
+   ]
+  },
+  {
+   "title": "WE ARE HERE",
+   "kind": "Album",
+   "date": "2014-09-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/we-are-here/912683999"
+    }
+   ]
+  },
+  {
+   "title": "TRIO",
+   "kind": "Album",
+   "date": "2014-08-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/trio/901822719"
+    }
+   ]
+  },
+  {
+   "title": "TOKIO COVERS",
+   "kind": "Album",
+   "date": "2013-10-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tokio-covers-ep/716636141"
+    }
+   ]
+  },
+  {
+   "title": "Bright Light, Right",
+   "kind": "Album",
+   "date": "2013-10-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bright-light-right/716665890"
+    }
+   ]
+  },
+  {
+   "title": "TIMELESS PIECE BEST OF HIROSHI TAKANO",
+   "kind": "Album",
+   "date": "2012-12-12",
+   "links": []
+  },
+  {
+   "title": "太陽と月、ひとつになるとき",
+   "kind": "EP",
+   "date": "2012-09-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%AA%E9%99%BD%E3%81%A8%E6%9C%88-%E3%81%B2%E3%81%A8%E3%81%A4%E3%81%AB%E3%81%AA%E3%82%8B%E3%81%A8%E3%81%8D-ep/558788491"
+    }
+   ]
+  },
+  {
+   "title": "カメレオン・ポップ",
+   "kind": "Album",
+   "date": "2011-04-20",
+   "links": []
+  },
+  {
+   "title": "Kameleon Pop",
+   "kind": "Album",
+   "date": "2011-04-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kameleon-pop/1444152205"
+    }
+   ]
+  },
+  {
+   "title": "Covers From 'Kameleon Pop' - Ep",
+   "kind": "Album",
+   "date": "2011-03-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/covers-from-kameleon-pop-ep/1445293757"
+    }
+   ]
+  },
+  {
+   "title": "Rainbow Magic",
+   "kind": "Album",
+   "date": "2009-10-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rainbow-magic/1443320907"
+    }
+   ]
+  },
+  {
+   "title": "Black&White",
+   "kind": "Single",
+   "date": "2009-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/black-white-ep/1445021499"
+    }
+   ]
+  },
+  {
+   "title": "LOV",
+   "kind": "Single",
+   "date": "2008-11-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lov-single/1445302974"
+    }
+   ]
+  },
+  {
+   "title": "レイン・オア・シャイン",
+   "kind": "Album",
+   "date": "2007-12-19",
+   "links": []
+  },
+  {
+   "title": "おさるのナターシャ",
+   "kind": "Single",
+   "date": "2005-07-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%8A%E3%81%95%E3%82%8B%E3%81%AE%E3%83%8A%E3%82%BF%E3%83%BC%E3%82%B7%E3%83%A3-single/1502211235"
+    }
+   ]
+  },
+  {
+   "title": "相変わらずさ〜Best Songs 1988-2004〜",
+   "kind": "Album",
+   "date": "2004-09-01",
+   "links": []
+  },
+  {
+   "title": "確かな光",
+   "kind": "Album",
+   "date": "2004-01-15",
+   "links": []
+  },
+  {
+   "title": "RIDE ON TIDE",
+   "kind": "Album",
+   "date": "2000-03-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ride-on-tide/716641382"
+    }
+   ]
+  },
+  {
+   "title": "バイ・バイ・テレビジョン",
+   "kind": "Single",
+   "date": "2000-02-17",
+   "links": []
+  },
+  {
+   "title": "tide",
+   "kind": "Album",
+   "date": "1999-05-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tide/716641681"
+    }
+   ]
+  },
+  {
+   "title": "I(ai)",
+   "kind": "Album",
+   "date": "1998-09-23",
+   "links": []
+  },
+  {
+   "title": "CUE",
+   "kind": "Album",
+   "date": "1998-09-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cue/720540206"
+    }
+   ]
+  },
+  {
+   "title": "エキストラ・エディション",
+   "kind": "Album",
+   "date": "1997-06-25",
+   "links": []
+  },
+  {
+   "title": "EXTRA EDITION",
+   "kind": "Album",
+   "date": "1997-06-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/extra-edition/716332254"
+    }
+   ]
+  },
+  {
+   "title": "Rain Or Shine",
+   "kind": "Album",
+   "date": "1996-11-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rain-or-shine/1443428248"
+    }
+   ]
+  },
+  {
+   "title": "KAORI",
+   "kind": "Single",
+   "date": "1996-10-23",
+   "links": []
+  },
+  {
+   "title": "MOON SHADOW",
+   "kind": "Single",
+   "date": "1996-07-17",
+   "links": []
+  },
+  {
+   "title": "Blue Stone",
+   "kind": "Single",
+   "date": "1995-02-22",
+   "links": []
+  },
+  {
+   "title": "Sorrow and Smile",
+   "kind": "Album",
+   "date": "1995-01-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0cS9IiWAUlpcj4jRn6GOg6"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/720528621"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/53647232"
+    }
+   ]
+  },
+  {
+   "title": "愛の言葉",
+   "kind": "Single",
+   "date": "1993-11-10",
+   "links": []
+  },
+  {
+   "title": "I",
+   "kind": "Album",
+   "date": "1993-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i/720538107"
+    }
+   ]
+  },
+  {
+   "title": "th@nks",
+   "kind": "Album",
+   "date": "1992-07-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/th-nks/1443315127"
+    }
+   ]
+  },
+  {
+   "title": "Timeless Piece〜BEST OF HIROSHI TAKANO",
+   "kind": "Album",
+   "date": "1992-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/timeless-piece-best-of-hiroshi-takano/720400002"
+    }
+   ]
+  },
+  {
+   "title": "AWAKENING",
+   "kind": "Album",
+   "date": "1991-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/awakening/720536998"
+    }
+   ]
+  },
+  {
+   "title": "Better than New",
+   "kind": "EP",
+   "date": "1990-12-12",
+   "links": []
+  },
+  {
+   "title": "RING",
+   "kind": "Album",
+   "date": "1989-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ring/720375751"
+    }
+   ]
+  },
+  {
+   "title": "HULLO HULLOA",
+   "kind": "Album",
+   "date": "1988-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hullo-hulloa/715575426"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab6761610000517445a7f6385f17364683acc5e8",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://www.haas.jp"
+  },
+  {
+   "type": "official",
+   "url": "http://www.universal-music.co.jp/takano_hiroshi/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/takano_hiroshi"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/takano_hiroshi/"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/haas_ht/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@takano_hiroshi"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/HT.Official"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCnmhYMkQ93C38bEcbPYEGWQ"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/1Z3tfBrHfzbWjvnOQh9GnO"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/75134564"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/1503555"
+  },
+  {
+   "type": "soundcloud",
+   "url": "https://soundcloud.com/hiroshi-takano-1"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E9%87%8E%E5%AF%9B"
+  }
+ ],
+ "updated": "2026-12-16",
+ "deezer_tried": "2026-12-16",
+ "deezer_id": 1503555,
+ "jp_titles": {}
+}

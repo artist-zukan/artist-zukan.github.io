@@ -1,0 +1,330 @@
+{
+ "id": 231,
+ "name": "ナオト・インティライミ",
+ "kana": "なおと いんてぃらいみ",
+ "roma": "Naoto Inti Raymi",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "千葉県",
+ "qid": "Q1134039",
+ "mbid": "0c5805c4-3615-4dbb-bdc0-4e431be4f1be",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "だぅと",
+   "kind": "Single",
+   "date": "2025-07-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5n1nO5R6Hr3JjfKWVuFsk2"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1823918179"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/785048261"
+    }
+   ]
+  },
+  {
+   "title": "インターセクション",
+   "kind": "Album",
+   "date": "2025-04-07",
+   "links": []
+  },
+  {
+   "title": "やんなっちゃうよな",
+   "kind": "Single",
+   "date": "2023-09-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0v6jXwJVbIIOjSts1E1w4c"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1707114414"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_kRhY-bpiv6he2opXvNOotvILdjwm1MRHg"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/43bc00d00c98d27cd040"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1019959061/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602458477917/"
+    }
+   ]
+  },
+  {
+   "title": "Secret",
+   "kind": "Single",
+   "date": "2023-02-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1668074890"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602455198327/"
+    }
+   ]
+  },
+  {
+   "title": "ありったけのLove Song",
+   "kind": "Single",
+   "date": "2022-12-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1658468918"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602455048202/"
+    }
+   ]
+  },
+  {
+   "title": "虹色∞オクターブ",
+   "kind": "Album",
+   "date": "2022-11-30",
+   "links": []
+  },
+  {
+   "title": "何度だってLalala",
+   "kind": "Single",
+   "date": "2022-11-09",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602448861962/"
+    }
+   ]
+  },
+  {
+   "title": "旅歌ダイアリー2",
+   "kind": "Album",
+   "date": "2017-11-22",
+   "links": []
+  },
+  {
+   "title": "夢のありか",
+   "kind": "Single",
+   "date": "2016-11-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1176838015"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602557304756/"
+    }
+   ]
+  },
+  {
+   "title": "Sixth Sense",
+   "kind": "Album",
+   "date": "2016-09-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1149496440"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00600406798275/"
+    }
+   ]
+  },
+  {
+   "title": "Overflows〜言葉にできなくて〜 (胸キュンスカッとver.)",
+   "kind": "Single",
+   "date": "2016-07-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1120976578"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00600406720436/"
+    }
+   ]
+  },
+  {
+   "title": "together",
+   "kind": "Single",
+   "date": "2016-03-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1091032575"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00600406693631/"
+    }
+   ]
+  },
+  {
+   "title": "未来へ",
+   "kind": "Single",
+   "date": "2016-01-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1072467138"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00600406674760/"
+    }
+   ]
+  },
+  {
+   "title": "THE BEST!",
+   "kind": "Album",
+   "date": "2015-06-10",
+   "links": []
+  },
+  {
+   "title": "いつかきっと",
+   "kind": "Single",
+   "date": "2015-04-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id975853328"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00600406572837/"
+    }
+   ]
+  },
+  {
+   "title": "The World Is ours !",
+   "kind": "Single",
+   "date": "2014-06-04",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/77sjh7Kocsde150yKonFYd"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1445141188"
+    }
+   ]
+  },
+  {
+   "title": "風歌キャラバン",
+   "kind": "Album",
+   "date": "2012-04-18",
+   "links": []
+  },
+  {
+   "title": "Brave",
+   "kind": "Single",
+   "date": "2011-04-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id429651848"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00044002124982/"
+    }
+   ]
+  },
+  {
+   "title": "今のキミを忘れない",
+   "kind": "Single",
+   "date": "2011-02-16",
+   "links": []
+  },
+  {
+   "title": "Shall we travel ??",
+   "kind": "Album",
+   "date": "2010-07-07",
+   "links": []
+  },
+  {
+   "title": "カーニバる?",
+   "kind": "Single",
+   "date": "2010-04-07",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051748db56741db4b65c90492d68b",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.nananaoto.com/"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/nananaoto/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/naotointiraymi"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/Naoto10Anniv"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/naotointiraymi_710/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@naotointiraymi"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/100044183361660"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UClEfETc_5RRm7tnUctBJwoQ"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/77SZmOd2zA3L3n9x697iWb"
+  },
+  {
+   "type": "line",
+   "url": "https://music.line.me/webapp/artist/mi0000000000154fe7"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/11588/"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/4616604"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%8A%E3%82%AA%E3%83%88%E3%83%BB%E3%82%A4%E3%83%B3%E3%83%86%E3%82%A3%E3%83%A9%E3%82%A4%E3%83%9F"
+  }
+ ],
+ "updated": "2026-12-16"
+}

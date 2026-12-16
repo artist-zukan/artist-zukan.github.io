@@ -1,0 +1,1057 @@
+{
+ "id": 227,
+ "name": "スガシカオ",
+ "kana": "スガ シカオ",
+ "roma": "Shikao Suga",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "東京都",
+ "qid": "Q1072778",
+ "mbid": "7a80fe36-c854-47a1-baed-4de2e2e9230b",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "KAGEBOUSHI",
+   "kind": "Single",
+   "date": "2026-11-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kageboushi-single/6823516445"
+    }
+   ]
+  },
+  {
+   "title": "Maze",
+   "kind": "Single",
+   "date": "2026-10-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/maze-single/6819125191"
+    }
+   ]
+  },
+  {
+   "title": "BEST SESSIONS!",
+   "kind": "Album",
+   "date": "2026-07-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/best-sessions/6785402392"
+    }
+   ]
+  },
+  {
+   "title": "Story S",
+   "kind": "Single",
+   "date": "2026-07-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/story-s-single/6780800318"
+    }
+   ]
+  },
+  {
+   "title": "Acoustic Soul 2014-2024",
+   "kind": "Album",
+   "date": "2024-10-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/acoustic-soul-2014-2024/1769621179"
+    }
+   ]
+  },
+  {
+   "title": "Letter",
+   "kind": "Single",
+   "date": "2024-06-26",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/53fqhsUCCTQOT49uhKulti"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/letter-single/1751208855"
+    }
+   ]
+  },
+  {
+   "title": "ハチミツ",
+   "kind": "Single",
+   "date": "2023-04-12",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1mUPUNowP2dUKjV8ZBjNAf"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/423256687"
+    }
+   ]
+  },
+  {
+   "title": "Hachimitsu",
+   "kind": "Single",
+   "date": "2023-04-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hachimitsu-single/1678898305"
+    }
+   ]
+  },
+  {
+   "title": "イノセント",
+   "kind": "Album",
+   "date": "2023-02-01",
+   "links": []
+  },
+  {
+   "title": "Innocent",
+   "kind": "Album",
+   "date": "2023-02-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/innocent/1665076191"
+    }
+   ]
+  },
+  {
+   "title": "Vanilla",
+   "kind": "Single",
+   "date": "2023-01-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/vanilla-single/1663112685"
+    }
+   ]
+  },
+  {
+   "title": "Monster Disco",
+   "kind": "Single",
+   "date": "2022-07-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/monster-disco-single/1631776712"
+    }
+   ]
+  },
+  {
+   "title": "Sugarless III",
+   "kind": "Album",
+   "date": "2021-12-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2tfaYhmvswkrIhVzdn88IM"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1595552860"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.com/albums/B09N9WCD8M"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-65639/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/399399877"
+    }
+   ]
+  },
+  {
+   "title": "Come Visit My Town",
+   "kind": "Single",
+   "date": "2019-10-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/come-visit-my-town-single/1481806313"
+    }
+   ]
+  },
+  {
+   "title": "Roudou Nanka Shinaide Kougousei Dakede Ikitai",
+   "kind": "Album",
+   "date": "2019-04-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/roudou-nanka-shinaide-kougousei-dakede-ikitai/1457542497"
+    }
+   ]
+  },
+  {
+   "title": "Tooi Yoake",
+   "kind": "Single",
+   "date": "2019-02-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tooi-yoake-single/1451572194"
+    }
+   ]
+  },
+  {
+   "title": "Free Soul Shikao Suga",
+   "kind": "Album",
+   "date": "2018-12-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/free-soul-shikao-suga/1444812050"
+    }
+   ]
+  },
+  {
+   "title": "フリー・ソウル・スガ シカオ",
+   "kind": "Album",
+   "date": "2018-11-28",
+   "links": []
+  },
+  {
+   "title": "Twilight Twilight",
+   "kind": "Single",
+   "date": "2017-12-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/twilight-twilight-single/1322233503"
+    }
+   ]
+  },
+  {
+   "title": "Happy Strike",
+   "kind": "Single",
+   "date": "2017-05-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/happy-strike-single/1228080318"
+    }
+   ]
+  },
+  {
+   "title": "Amenochihare",
+   "kind": "Single",
+   "date": "2017-05-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/amenochihare-single/1228080140"
+    }
+   ]
+  },
+  {
+   "title": "The Best 2003-2011",
+   "kind": "Album",
+   "date": "2016-01-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-best-2003-2011/1440891870"
+    }
+   ]
+  },
+  {
+   "title": "THE LAST",
+   "kind": "Album",
+   "date": "2016-01-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-last/1066735183"
+    }
+   ]
+  },
+  {
+   "title": "THE BEST -1997〜2011-",
+   "kind": "Album",
+   "date": "2016-01-20",
+   "links": []
+  },
+  {
+   "title": "Anata Hitoridake Shiawaseninarukotoha Yurusarenainoyo",
+   "kind": "Single",
+   "date": "2015-12-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/anata-hitoridake-shiawaseninarukotoha-yurusarenainoyo/1062506939"
+    }
+   ]
+  },
+  {
+   "title": "Monaural Sekai",
+   "kind": "Single",
+   "date": "2014-10-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/monaural-sekai-single/926645577"
+    }
+   ]
+  },
+  {
+   "title": "アストライド/LIFE",
+   "kind": "Single",
+   "date": "2014-05-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A2%E3%82%B9%E3%83%88%E3%83%A9%E3%82%A4%E3%83%89-life-single/870383472"
+    }
+   ]
+  },
+  {
+   "title": "ACOUSTIC SOUL",
+   "kind": "Single",
+   "date": "2014-01-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/acoustic-soul-ep/789029039"
+    }
+   ]
+  },
+  {
+   "title": "Akaimi (Remix)",
+   "kind": "Single",
+   "date": "2013-12-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/akaimi-remix-single/748124976"
+    }
+   ]
+  },
+  {
+   "title": "Akai Mi",
+   "kind": "Single",
+   "date": "2013-09-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/akai-mi-single/704065526"
+    }
+   ]
+  },
+  {
+   "title": "アイタイ",
+   "kind": "Single",
+   "date": "2013-04-10",
+   "links": []
+  },
+  {
+   "title": "Aitai",
+   "kind": "Single",
+   "date": "2013-04-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/aitai-single/624443039"
+    }
+   ]
+  },
+  {
+   "title": "Love Song Best",
+   "kind": "Album",
+   "date": "2013-04-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-song-best/1443388188"
+    }
+   ]
+  },
+  {
+   "title": "BEST HIT!! SUGA SHIKAO 1997-2002",
+   "kind": "Album",
+   "date": "2013-02-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/best-hit-suga-shikao-1997-2002/1443097990"
+    }
+   ]
+  },
+  {
+   "title": "BEST HIT!!SUGA SHIKAO 2003-2011",
+   "kind": "Album",
+   "date": "2013-02-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/best-hit-suga-shikao-2003-2011/1440893039"
+    }
+   ]
+  },
+  {
+   "title": "Physical",
+   "kind": "Single",
+   "date": "2012-07-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/678936917"
+    }
+   ]
+  },
+  {
+   "title": "SugarlessII",
+   "kind": "Album",
+   "date": "2011-08-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sugarless-ii/1458560177"
+    }
+   ]
+  },
+  {
+   "title": "Coffee",
+   "kind": "Single",
+   "date": "2011-08-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/coffee-single/1445039664"
+    }
+   ]
+  },
+  {
+   "title": "約束",
+   "kind": "Single",
+   "date": "2011-02-23",
+   "links": []
+  },
+  {
+   "title": "Yakusoku",
+   "kind": "Single",
+   "date": "2011-02-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yakusoku-single/1444856517"
+    }
+   ]
+  },
+  {
+   "title": "FUNKASTiC",
+   "kind": "Album",
+   "date": "2010-05-12",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2P4PfMI0Ig6hVun3jbES74"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1216739585"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602557560121/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/53743912"
+    }
+   ]
+  },
+  {
+   "title": "サヨナラホームラン",
+   "kind": "Single",
+   "date": "2010-04-28",
+   "links": []
+  },
+  {
+   "title": "Sayonara Home Run",
+   "kind": "Single",
+   "date": "2010-04-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sayonara-home-run-single/1445039186"
+    }
+   ]
+  },
+  {
+   "title": "はじまりの日 feat.Mummy",
+   "kind": "Single",
+   "date": "2009-11-25",
+   "links": []
+  },
+  {
+   "title": "Hajimari No Hi (feat. MUMMY-D)",
+   "kind": "Single",
+   "date": "2009-11-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hajimari-no-hi-feat-mummy-d-single/1444865263"
+    }
+   ]
+  },
+  {
+   "title": "Party People",
+   "kind": "Single",
+   "date": "2009-07-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/party-people-single/1444856810"
+    }
+   ]
+  },
+  {
+   "title": "FUNKAHOLiC",
+   "kind": "Album",
+   "date": "2008-09-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/53jp8VwCMiKMfTiYcw0DqP"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1442981438"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/53742852"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/82841352"
+    }
+   ]
+  },
+  {
+   "title": "コノユビトマレ",
+   "kind": "Single",
+   "date": "2008-09-03",
+   "links": []
+  },
+  {
+   "title": "Kono Yubi Tomare",
+   "kind": "EP",
+   "date": "2008-09-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kono-yubi-tomare-ep/1444623539"
+    }
+   ]
+  },
+  {
+   "title": "NOBODY KNOWS",
+   "kind": "Single",
+   "date": "2008-05-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nobody-knows-single/1444865133"
+    }
+   ]
+  },
+  {
+   "title": "Funk Fire Tour '07",
+   "kind": "Single",
+   "date": "2008-03-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/funk-fire-tour-07-single/1445025995"
+    }
+   ]
+  },
+  {
+   "title": "ALL LIVE BEST",
+   "kind": "Album",
+   "date": "2007-10-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/all-live-best/1442833223"
+    }
+   ]
+  },
+  {
+   "title": "フォノスコープ",
+   "kind": "Single",
+   "date": "2007-06-13",
+   "links": []
+  },
+  {
+   "title": "Fonoscope",
+   "kind": "EP",
+   "date": "2007-06-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fonoscope-ep/1444854215"
+    }
+   ]
+  },
+  {
+   "title": "ALL SINGLES BEST",
+   "kind": "Album",
+   "date": "2007-01-29",
+   "links": []
+  },
+  {
+   "title": "午後のパレード",
+   "kind": "Single",
+   "date": "2006-09-06",
+   "links": []
+  },
+  {
+   "title": "PARADE",
+   "kind": "Album",
+   "date": "2006-09-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7J5TIZrnQ4cjbbslU03oGq"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1443083006"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_lir2hgXc1nBuDLj5-7LPc_4jHAfL_YxlQ"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.com/albums/B075H2ZVB8"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/53744012"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/82841242"
+    },
+    {
+     "type": "soundcloud",
+     "url": "https://soundcloud.com/shikaosuga/sets/parade-20"
+    }
+   ]
+  },
+  {
+   "title": "真夏の夜のユメ",
+   "kind": "Single",
+   "date": "2006-06-21",
+   "links": []
+  },
+  {
+   "title": "19才",
+   "kind": "Single",
+   "date": "2006-04-26",
+   "links": []
+  },
+  {
+   "title": "奇跡／夏陰／サナギ",
+   "kind": "Single",
+   "date": "2005-08-10",
+   "links": []
+  },
+  {
+   "title": "TIME",
+   "kind": "Album",
+   "date": "2004-11-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/time/1443129489"
+    }
+   ]
+  },
+  {
+   "title": "光の川",
+   "kind": "Single",
+   "date": "2004-10-27",
+   "links": []
+  },
+  {
+   "title": "秘密",
+   "kind": "Single",
+   "date": "2004-05-12",
+   "links": []
+  },
+  {
+   "title": "THE BEST HITS OF LIVE RECORDINGS –THANK YOU–",
+   "kind": "Album",
+   "date": "2003-11-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-best-hits-of-live-recordings-thank-you/1443114283"
+    }
+   ]
+  },
+  {
+   "title": "SMILE",
+   "kind": "Album",
+   "date": "2003-05-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/smile/1442864583"
+    }
+   ]
+  },
+  {
+   "title": "サヨナラ/気まぐれ",
+   "kind": "Single",
+   "date": "2003-02-26",
+   "links": []
+  },
+  {
+   "title": "アシンメトリー",
+   "kind": "Single",
+   "date": "2002-05-29",
+   "links": []
+  },
+  {
+   "title": "Asymmetry",
+   "kind": "Single",
+   "date": "2002-05-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/asymmetry-single/1470576301"
+    }
+   ]
+  },
+  {
+   "title": "青空/Cloudy",
+   "kind": "Single",
+   "date": "2002-01-17",
+   "links": []
+  },
+  {
+   "title": "Aozora / Cloudy",
+   "kind": "EP",
+   "date": "2002-01-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/aozora-cloudy-ep/1470576202"
+    }
+   ]
+  },
+  {
+   "title": "Hachigatsu No Serenade",
+   "kind": "Single",
+   "date": "2001-08-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hachigatsu-no-serenade-single/1470576366"
+    }
+   ]
+  },
+  {
+   "title": "8月のセレナーデ",
+   "kind": "Single",
+   "date": "2001-08-01",
+   "links": []
+  },
+  {
+   "title": "Sugarless",
+   "kind": "Album",
+   "date": "2001-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sugarless/1443166439"
+    }
+   ]
+  },
+  {
+   "title": "4FLUSHER",
+   "kind": "Album",
+   "date": "2000-10-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/4-flusher/1470576400"
+    }
+   ]
+  },
+  {
+   "title": "AFFAIR",
+   "kind": "Single",
+   "date": "2000-10-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/affair-single/1470576250"
+    }
+   ]
+  },
+  {
+   "title": "SPIRIT",
+   "kind": "Single",
+   "date": "2000-08-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/spirit-single/1470576261"
+    }
+   ]
+  },
+  {
+   "title": "Sweet",
+   "kind": "Album",
+   "date": "1999-09-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sweet/1443262687"
+    }
+   ]
+  },
+  {
+   "title": "あまい果実",
+   "kind": "Single",
+   "date": "1999-08-18",
+   "links": []
+  },
+  {
+   "title": "Amai Kajitsu",
+   "kind": "Single",
+   "date": "1999-08-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/amai-kajitsu-single/1469005094"
+    }
+   ]
+  },
+  {
+   "title": "夜明けまえ",
+   "kind": "Single",
+   "date": "1999-06-23",
+   "links": []
+  },
+  {
+   "title": "Yoakemae",
+   "kind": "EP",
+   "date": "1999-06-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yoakemae-ep/1470576344"
+    }
+   ]
+  },
+  {
+   "title": "Bokutachino Hibi",
+   "kind": "EP",
+   "date": "1998-11-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bokutachino-hibi-ep/1445057322"
+    }
+   ]
+  },
+  {
+   "title": "ぼくたちの日々",
+   "kind": "Single",
+   "date": "1998-10-28",
+   "links": []
+  },
+  {
+   "title": "ストーリー",
+   "kind": "Single",
+   "date": "1998-05-27",
+   "links": []
+  },
+  {
+   "title": "Story",
+   "kind": "Single",
+   "date": "1998-05-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/story-single/1444901427"
+    }
+   ]
+  },
+  {
+   "title": "FAMILY",
+   "kind": "Album",
+   "date": "1998-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/family/1443189742"
+    }
+   ]
+  },
+  {
+   "title": "愛について",
+   "kind": "Single",
+   "date": "1997-11-21",
+   "links": []
+  },
+  {
+   "title": "Aini Tsuite",
+   "kind": "Single",
+   "date": "1997-11-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/aini-tsuite-single/1445050296"
+    }
+   ]
+  },
+  {
+   "title": "Clover",
+   "kind": "Album",
+   "date": "1997-09-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/clover/1443101834"
+    }
+   ]
+  },
+  {
+   "title": "ドキドキしちゃう",
+   "kind": "Single",
+   "date": "1997-07-30",
+   "links": []
+  },
+  {
+   "title": "Dokidoki Shichau",
+   "kind": "Single",
+   "date": "1997-07-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dokidoki-shichau-single/1445021112"
+    }
+   ]
+  },
+  {
+   "title": "黄金の月",
+   "kind": "Single",
+   "date": "1997-05-28",
+   "links": []
+  },
+  {
+   "title": "Ougonno Tsuki",
+   "kind": "Single",
+   "date": "1997-05-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ougonno-tsuki-single/1445028981"
+    }
+   ]
+  },
+  {
+   "title": "ヒットチャートをかけぬけろ",
+   "kind": "Album",
+   "date": "1997-02-26",
+   "links": []
+  },
+  {
+   "title": "Hit Chart Wo Kakenukero",
+   "kind": "Single",
+   "date": "1997-02-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hit-chart-wo-kakenukero-single/1444891363"
+    }
+   ]
+  },
+  {
+   "title": "0101",
+   "kind": "Album",
+   "date": "1995-11-15",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051746114f41a3772489e95d2d8a8",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.sugashikao.jp/"
+  },
+  {
+   "type": "official",
+   "url": "http://www.sugashikao.jp/official.php"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/shikao-blog/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/shikaosuga"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/suga_shikao/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/Shikaosuga"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCYxR2apxCO2tBWJUU-GLhwQ"
+  },
+  {
+   "type": "niconico",
+   "url": "http://ch.nicovideo.jp/sugashikao"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/3sddhwNhGabYSvzYKhB7qj"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/202324935"
+  },
+  {
+   "type": "recochoku",
+   "url": "https://recochoku.jp/artist/2000003762/"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/4929503"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%82%AC%E3%82%B7%E3%82%AB%E3%82%AA"
+  }
+ ],
+ "updated": "2026-12-16",
+ "deezer_tried": "2026-12-16",
+ "deezer_id": 4929503,
+ "jp_titles": {}
+}

@@ -1,0 +1,315 @@
+{
+ "id": 245,
+ "name": "スネオヘアー",
+ "kana": "わたなべ けんじ",
+ "roma": "Suneohair",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "新潟県",
+ "qid": "Q1986384",
+ "mbid": "13f8eca2-b683-4bf7-b11e-f09062e6d465",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "0",
+   "kind": "Album",
+   "date": "2016-05-25",
+   "links": []
+  },
+  {
+   "title": "無くした日々にさよなら",
+   "kind": "Single",
+   "date": "2016-04-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1096968862"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000014/NOPA-1106/"
+    }
+   ]
+  },
+  {
+   "title": "8 エイト",
+   "kind": "Album",
+   "date": "2013-05-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id642715381"
+    }
+   ]
+  },
+  {
+   "title": "横顔",
+   "kind": "Single",
+   "date": "2013-03-20",
+   "links": []
+  },
+  {
+   "title": "slow dance",
+   "kind": "Single",
+   "date": "2012-10-24",
+   "links": []
+  },
+  {
+   "title": "スネオヘアー",
+   "kind": "Album",
+   "date": "2011-08-24",
+   "links": []
+  },
+  {
+   "title": "赤いコート",
+   "kind": "EP",
+   "date": "2010-12-08",
+   "links": []
+  },
+  {
+   "title": "逆様ブリッジ",
+   "kind": "EP",
+   "date": "2010-06-23",
+   "links": []
+  },
+  {
+   "title": "ベスト",
+   "kind": "Album",
+   "date": "2009-09-30",
+   "links": []
+  },
+  {
+   "title": "ロデオ",
+   "kind": "Single",
+   "date": "2009-09-16",
+   "links": []
+  },
+  {
+   "title": "バースデー",
+   "kind": "Album",
+   "date": "2008-11-12",
+   "links": []
+  },
+  {
+   "title": "共犯者",
+   "kind": "Single",
+   "date": "2008-10-29",
+   "links": []
+  },
+  {
+   "title": "言いたいことはいつも",
+   "kind": "Single",
+   "date": "2008-07-23",
+   "links": []
+  },
+  {
+   "title": "伝えてよ / 気まぐれな季節のせいで",
+   "kind": "Single",
+   "date": "2007-08-01",
+   "links": []
+  },
+  {
+   "title": "スカート",
+   "kind": "Album",
+   "date": "2007-02-21",
+   "links": []
+  },
+  {
+   "title": "やさしいうた",
+   "kind": "Single",
+   "date": "2007-01-24",
+   "links": []
+  },
+  {
+   "title": "スプリット",
+   "kind": "Single",
+   "date": "2006-08-23",
+   "links": []
+  },
+  {
+   "title": "headphone music",
+   "kind": "Single",
+   "date": "2006-05-24",
+   "links": []
+  },
+  {
+   "title": "カナシミ",
+   "kind": "Album",
+   "date": "2005-12-07",
+   "links": []
+  },
+  {
+   "title": "悲しみロックフェスティバル",
+   "kind": "Single",
+   "date": "2005-11-23",
+   "links": []
+  },
+  {
+   "title": "ワルツ",
+   "kind": "Single",
+   "date": "2005-05-25",
+   "links": []
+  },
+  {
+   "title": "フォーク",
+   "kind": "Album",
+   "date": "2005-02-23",
+   "links": []
+  },
+  {
+   "title": "テノヒラ",
+   "kind": "Single",
+   "date": "2004-11-26",
+   "links": []
+  },
+  {
+   "title": "ストライク",
+   "kind": "Single",
+   "date": "2004-10-06",
+   "links": []
+  },
+  {
+   "title": "ヒコウ",
+   "kind": "Single",
+   "date": "2004-04-21",
+   "links": []
+  },
+  {
+   "title": "東京ビバーク",
+   "kind": "EP",
+   "date": "2003-11-19",
+   "links": []
+  },
+  {
+   "title": "a watercolor",
+   "kind": "Album",
+   "date": "2003-07-24",
+   "links": []
+  },
+  {
+   "title": "セイコウトウテイ",
+   "kind": "Single",
+   "date": "2003-07-02",
+   "links": []
+  },
+  {
+   "title": "ウグイス",
+   "kind": "Single",
+   "date": "2003-04-23",
+   "links": []
+  },
+  {
+   "title": "Over the River",
+   "kind": "Single",
+   "date": "2003-01-22",
+   "links": []
+  },
+  {
+   "title": "スネスタイル",
+   "kind": "Album",
+   "date": "2002-10-09",
+   "links": []
+  },
+  {
+   "title": "訳も知らないで",
+   "kind": "Single",
+   "date": "2002-08-07",
+   "links": []
+  },
+  {
+   "title": "アイボリー",
+   "kind": "Single",
+   "date": "2002-05-22",
+   "links": []
+  },
+  {
+   "title": "冬の翼",
+   "kind": "Album",
+   "date": "2002-02-22",
+   "links": []
+  },
+  {
+   "title": "こうしてはいられない",
+   "kind": "Single",
+   "date": "2001-11-08",
+   "links": []
+  },
+  {
+   "title": "フィルター／現在位置",
+   "kind": "Single",
+   "date": "2001-07-11",
+   "links": []
+  },
+  {
+   "title": "ノーパンライフ",
+   "kind": "Album",
+   "date": "1999-11-19",
+   "links": []
+  },
+  {
+   "title": "夏より",
+   "kind": "Single",
+   "date": "1999-07-21",
+   "links": []
+  },
+  {
+   "title": "SUN!NEO!AIR!",
+   "kind": "Album",
+   "date": "1999-02-17",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.suneohair.net/"
+  },
+  {
+   "type": "official",
+   "url": "http://king-cr.jp/artist/suneohair/"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/suneohair-blog/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/nabeohair"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/suneohair"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/suneohairofficial/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/suneohair"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCOSDS8ZDMjc2dv-2wRuiPdw"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/58615622"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%8D%E3%82%AA%E3%83%98%E3%82%A2%E3%83%BC"
+  }
+ ],
+ "updated": "2026-12-16",
+ "deezer_tried": "2026-12-16",
+ "deezer_id": 58615622,
+ "jp_titles": {
+  "2013-05-22": "8 エイト",
+  "2011-08-24": "スネオヘアー",
+  "2010-12-08": "赤いコート",
+  "2010-06-23": "逆様ブリッジ"
+ },
+ "icon": "https://cdn-images.dzcdn.net/images/artist/624fa56919348c6d0843ebe6fe6d562c/250x250-000000-80-0-0.jpg"
+}

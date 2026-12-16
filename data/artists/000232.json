@@ -1,0 +1,670 @@
+{
+ "id": 232,
+ "name": "奥華子",
+ "kana": "おく はなこ",
+ "roma": "Hanako Oku",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "千葉県",
+ "qid": "Q1074344",
+ "mbid": "c2ec5859-f53e-4397-9d97-d47f653ac388",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "会いたいと思えること",
+   "kind": "Album",
+   "date": "2026-07-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2sS2a5WAQnuns2BGE3WC4p"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/6786498051"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-07456/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/1019348591"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/539339570"
+    }
+   ]
+  },
+  {
+   "title": "ガーネット",
+   "kind": "Single",
+   "date": "2025-11-19",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-06944_F/"
+    }
+   ]
+  },
+  {
+   "title": "Garnet - From THE FIRST TAKE",
+   "kind": "Single",
+   "date": "2025-11-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/garnet-from-the-first-take-single/1849820036"
+    }
+   ]
+  },
+  {
+   "title": "変わらないもの",
+   "kind": "Single",
+   "date": "2025-11-05",
+   "links": []
+  },
+  {
+   "title": "Kawaranai Mono - From THE FIRST TAKE",
+   "kind": "Single",
+   "date": "2025-11-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kawaranai-mono-from-the-first-take-single/1847425872"
+    }
+   ]
+  },
+  {
+   "title": "Houseki",
+   "kind": "Single",
+   "date": "2025-08-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/houseki-single/1832984959"
+    }
+   ]
+  },
+  {
+   "title": "Kisekinokatamari",
+   "kind": "Single",
+   "date": "2025-02-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kisekinokatamari-single/1795406363"
+    }
+   ]
+  },
+  {
+   "title": "Garakuta No Omoide",
+   "kind": "Single",
+   "date": "2024-12-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/garakuta-no-omoide-single/1782041981"
+    }
+   ]
+  },
+  {
+   "title": "殺さない彼と死なない彼女 Original Soundtrack",
+   "kind": "Album",
+   "date": "2019-11-13",
+   "links": []
+  },
+  {
+   "title": "映画『殺さない彼と死なない彼女』オリジナル・サウンドトラック",
+   "kind": "Album",
+   "date": "2019-11-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%98%A0%E7%94%BB-%E6%AE%BA%E3%81%95%E3%81%AA%E3%81%84%E5%BD%BC%E3%81%A8%E6%AD%BB%E3%81%AA%E3%81%AA%E3%81%84%E5%BD%BC%E5%A5%B3-%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%8A%E3%83%AB-%E3%82%B5%E3%82%A6%E3%83%B3%E3%83%89%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF/1485352813"
+    }
+   ]
+  },
+  {
+   "title": "奥華子 ALL TIME BEST 15th Anniversary",
+   "kind": "Album",
+   "date": "2019-11-13",
+   "links": []
+  },
+  {
+   "title": "奥 華子ALL TIME BEST",
+   "kind": "Album",
+   "date": "2019-11-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A5%A5-%E8%8F%AF%E5%AD%90all-time-best/1484811514"
+    }
+   ]
+  },
+  {
+   "title": "KASUMISOU",
+   "kind": "Album",
+   "date": "2019-03-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kasumisou/1455331980"
+    }
+   ]
+  },
+  {
+   "title": "クリスマスの夜",
+   "kind": "Single",
+   "date": "2018-11-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%81%AE%E5%A4%9C-single/1441930646"
+    }
+   ]
+  },
+  {
+   "title": "願い",
+   "kind": "Single",
+   "date": "2018-02-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%A1%98%E3%81%84-single/1342606354"
+    }
+   ]
+  },
+  {
+   "title": "遥か遠くに見えていた今日",
+   "kind": "Album",
+   "date": "2017-05-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1226339430"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCCA-04536/"
+    }
+   ]
+  },
+  {
+   "title": "プロポーズ (TV size)",
+   "kind": "Single",
+   "date": "2017-03-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%97%E3%83%AD%E3%83%9D%E3%83%BC%E3%82%BA-tv-size-single/1213313474"
+    }
+   ]
+  },
+  {
+   "title": "キミの花 / 最後のキス",
+   "kind": "Single",
+   "date": "2017-02-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1204680340"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCCA-04484/"
+    }
+   ]
+  },
+  {
+   "title": "キミの花 (TV size)",
+   "kind": "Single",
+   "date": "2017-01-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AD%E3%83%9F%E3%81%AE%E8%8A%B1-tv-size-single/1190231779"
+    }
+   ]
+  },
+  {
+   "title": "思い出になれ / 愛という宝物",
+   "kind": "Single",
+   "date": "2016-09-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%80%9D%E3%81%84%E5%87%BA%E3%81%AB%E3%81%AA%E3%82%8C-%E6%84%9B%E3%81%A8%E3%81%84%E3%81%86%E5%AE%9D%E7%89%A9-ep/1150344828"
+    }
+   ]
+  },
+  {
+   "title": "プリズム",
+   "kind": "Album",
+   "date": "2015-10-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%97%E3%83%AA%E3%82%BA%E3%83%A0/1050064308"
+    }
+   ]
+  },
+  {
+   "title": "PRISM",
+   "kind": "Album",
+   "date": "2015-10-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1050064308"
+    }
+   ]
+  },
+  {
+   "title": "楔 -くさび-",
+   "kind": "Single",
+   "date": "2015-07-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%A5%94-%E3%81%8F%E3%81%95%E3%81%B3-ep/1003603088"
+    }
+   ]
+  },
+  {
+   "title": "君がくれた夏",
+   "kind": "Single",
+   "date": "2015-03-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%90%9B%E3%81%8C%E3%81%8F%E3%82%8C%E3%81%9F%E5%A4%8F/973430219"
+    }
+   ]
+  },
+  {
+   "title": "冬花火",
+   "kind": "Single",
+   "date": "2014-01-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%86%AC%E8%8A%B1%E7%81%AB-ep/792648965"
+    }
+   ]
+  },
+  {
+   "title": "君と僕の道",
+   "kind": "Album",
+   "date": "2013-03-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%90%9B%E3%81%A8%E5%83%95%E3%81%AE%E9%81%93/830229235"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCCA-04003_F/"
+    }
+   ]
+  },
+  {
+   "title": "奥華子BEST ~My Letters~",
+   "kind": "Album",
+   "date": "2012-10-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A5%A5%E8%8F%AF%E5%AD%90best-my-letters/567396527"
+    }
+   ]
+  },
+  {
+   "title": "奥華子 BEST",
+   "kind": "Album",
+   "date": "2012-10-15",
+   "links": []
+  },
+  {
+   "title": "good-bye",
+   "kind": "Album",
+   "date": "2012-02-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/good-bye/501618578"
+    }
+   ]
+  },
+  {
+   "title": "シンデレラ",
+   "kind": "Single",
+   "date": "2012-01-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B7%E3%83%B3%E3%83%87%E3%83%AC%E3%83%A9-ep/491250869"
+    }
+   ]
+  },
+  {
+   "title": "君の笑顔",
+   "kind": "Album",
+   "date": "2011-04-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%90%9B%E3%81%AE%E7%AC%91%E9%A1%94-single/432828054"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCCA-03433/"
+    }
+   ]
+  },
+  {
+   "title": "うたかた",
+   "kind": "Album",
+   "date": "2010-08-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%86%E3%81%9F%E3%81%8B%E3%81%9F/385071194"
+    }
+   ]
+  },
+  {
+   "title": "utakata",
+   "kind": "Album",
+   "date": "2010-08-18",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCCA-03215/"
+    }
+   ]
+  },
+  {
+   "title": "ガラスの花 (Tales Edition)",
+   "kind": "EP",
+   "date": "2010-08-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AC%E3%83%A9%E3%82%B9%E3%81%AE%E8%8A%B1-tales-edition-ep/1698268242"
+    }
+   ]
+  },
+  {
+   "title": "ガラスの花",
+   "kind": "Single",
+   "date": "2010-08-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AC%E3%83%A9%E3%82%B9%E3%81%AE%E8%8A%B1-ep/383272156"
+    }
+   ]
+  },
+  {
+   "title": "初恋",
+   "kind": "Single",
+   "date": "2010-03-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%88%9D%E6%81%8B-single/358639357"
+    }
+   ]
+  },
+  {
+   "title": "花火",
+   "kind": "EP",
+   "date": "2009-08-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%8A%B1%E7%81%AB-ep/325354404"
+    }
+   ]
+  },
+  {
+   "title": "BIRTHDAY",
+   "kind": "Album",
+   "date": "2009-07-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/birthday/322059993"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCCA-02954/"
+    }
+   ]
+  },
+  {
+   "title": "笑って笑って",
+   "kind": "Single",
+   "date": "2009-06-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%AC%91%E3%81%A3%E3%81%A6%E7%AC%91%E3%81%A3%E3%81%A6-ep/317292591"
+    }
+   ]
+  },
+  {
+   "title": "あなたに好きと言われたい",
+   "kind": "Single",
+   "date": "2008-11-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%81%AA%E3%81%9F%E3%81%AB%E5%A5%BD%E3%81%8D%E3%81%A8%E8%A8%80%E3%82%8F%E3%82%8C%E3%81%9F%E3%81%84-ep/294771213"
+    }
+   ]
+  },
+  {
+   "title": "明日咲く花",
+   "kind": "Single",
+   "date": "2008-07-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%98%8E%E6%97%A5%E5%92%B2%E3%81%8F%E8%8A%B1-ep/284580087"
+    }
+   ]
+  },
+  {
+   "title": "恋手紙",
+   "kind": "Album",
+   "date": "2008-03-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%81%8B%E6%89%8B%E7%B4%99/275557153"
+    }
+   ]
+  },
+  {
+   "title": "手紙",
+   "kind": "Single",
+   "date": "2008-01-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%89%8B%E7%B4%99-ep/271098110"
+    }
+   ]
+  },
+  {
+   "title": "魔法の人",
+   "kind": "EP",
+   "date": "2007-09-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%AD%94%E6%B3%95%E3%81%AE%E4%BA%BA-ep/262547603"
+    }
+   ]
+  },
+  {
+   "title": "小さな星",
+   "kind": "EP",
+   "date": "2007-09-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%B0%8F%E3%81%95%E3%81%AA%E6%98%9F-ep/262743025"
+    }
+   ]
+  },
+  {
+   "title": "ガーネット",
+   "kind": "EP",
+   "date": "2007-09-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AC%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88-ep/262741504"
+    }
+   ]
+  },
+  {
+   "title": "やさしい花",
+   "kind": "EP",
+   "date": "2007-09-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%84%E3%81%95%E3%81%97%E3%81%84%E8%8A%B1-ep/262543989"
+    }
+   ]
+  },
+  {
+   "title": "TIME NOTE",
+   "kind": "Album",
+   "date": "2007-03-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/time-note/262769399"
+    }
+   ]
+  },
+  {
+   "title": "小さな星",
+   "kind": "Single",
+   "date": "2006-11-29",
+   "links": []
+  },
+  {
+   "title": "ガーネット",
+   "kind": "Single",
+   "date": "2006-07-12",
+   "links": []
+  },
+  {
+   "title": "やさしい花の咲く場所",
+   "kind": "Album",
+   "date": "2006-03-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%84%E3%81%95%E3%81%97%E3%81%84%E8%8A%B1%E3%81%AE%E5%92%B2%E3%81%8F%E5%A0%B4%E6%89%80/262756401"
+    }
+   ]
+  },
+  {
+   "title": "恋つぼみ",
+   "kind": "Single",
+   "date": "2006-02-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%81%8B%E3%81%A4%E3%81%BC%E3%81%BF-single/262549561"
+    }
+   ]
+  },
+  {
+   "title": "魔法の人",
+   "kind": "Single",
+   "date": "2006-01-18",
+   "links": []
+  },
+  {
+   "title": "やさしい花",
+   "kind": "Single",
+   "date": "2005-07-27",
+   "links": []
+  },
+  {
+   "title": "vol.best",
+   "kind": "Album",
+   "date": "2005-04-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/vol-best/266688683"
+    }
+   ]
+  },
+  {
+   "title": "花火",
+   "kind": "Single",
+   "date": "2004-08-26",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.okuhanako.com/"
+  },
+  {
+   "type": "blog",
+   "url": "http://blog.excite.co.jp/oku-hanako"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/kokoroletter/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/okuhanako"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/262543998"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/284/"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/57986502"
+  },
+  {
+   "type": "tidal",
+   "url": "https://tidal.com/artist/17791005"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A5%A5%E8%8F%AF%E5%AD%90"
+  }
+ ],
+ "updated": "2026-12-16",
+ "deezer_tried": "2026-12-16",
+ "deezer_id": 57986502,
+ "jp_titles": {
+  "2026-07-22": "会いたいと思えること",
+  "2017-05-17": "遥か遠くに見えていた今日",
+  "2017-02-22": "キミの花/最後のキス",
+  "2016-09-21": "思い出になれ/愛という宝物"
+ },
+ "icon": "https://cdn-images.dzcdn.net/images/artist/f0b673058838ffab6b0d70ea195df461/250x250-000000-80-0-0.jpg"
+}

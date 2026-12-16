@@ -1,0 +1,198 @@
+{
+ "id": 235,
+ "name": "瀧川ありさ",
+ "kana": "たきがわ ありさ",
+ "roma": "Takigawa Arisa",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "東京都",
+ "qid": "Q19941335",
+ "mbid": "f4ec4c31-1b02-4617-b245-00aed5e25671",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "prism.",
+   "kind": "Album",
+   "date": "2020-11-18",
+   "links": []
+  },
+  {
+   "title": "わがまま",
+   "kind": "Single",
+   "date": "2019-03-06",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366399301/"
+    }
+   ]
+  },
+  {
+   "title": "東京",
+   "kind": "EP",
+   "date": "2018-06-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1388874678"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366365368/"
+    }
+   ]
+  },
+  {
+   "title": "ノーサイド / ONE FOR YOU",
+   "kind": "Single",
+   "date": "2017-02-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1204099431"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366299748/"
+    }
+   ]
+  },
+  {
+   "title": "at film.",
+   "kind": "Album",
+   "date": "2016-11-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3YjW5dyVmfJtMR9qHgckWb"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1162592358"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SEXX01363B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "色褪せない瞳",
+   "kind": "Single",
+   "date": "2016-09-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1538258658"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366273540/"
+    }
+   ]
+  },
+  {
+   "title": "Again",
+   "kind": "Single",
+   "date": "2016-04-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1096511497"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547557044294/"
+    }
+   ]
+  },
+  {
+   "title": "さよならのゆくえ",
+   "kind": "Single",
+   "date": "2015-10-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1044554991"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547557041910/"
+    }
+   ]
+  },
+  {
+   "title": "夏の花",
+   "kind": "Single",
+   "date": "2015-07-08",
+   "links": []
+  },
+  {
+   "title": "Season",
+   "kind": "Single",
+   "date": "2015-02-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id966056329"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547557037616/"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174e827020096eff5969d2c6b0c",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://www.takigawaalisa.com/"
+  },
+  {
+   "type": "official",
+   "url": "https://www.alisatakigawa.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/AlisaTakigawa"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/alisatakigawa/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/AlisaTakigawa"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCv3I3Of_QjZltHjIiTnJNMQ"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/6fvp9HPqOxcYd7PgyKPF4e"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1040734339"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/11391706"
+  },
+  {
+   "type": "soundcloud",
+   "url": "https://soundcloud.com/alisatakigawa"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E7%80%A7%E5%B7%9D%E3%81%82%E3%82%8A%E3%81%95"
+  }
+ ],
+ "updated": "2026-12-16",
+ "deezer_tried": "2026-12-16",
+ "deezer_id": 11391706,
+ "jp_titles": {}
+}

@@ -2073,6 +2073,10 @@
    "url": "https://mora.jp/artist/22685/"
   },
   {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/211417"
+  },
+  {
    "type": "tidal",
    "url": "https://tidal.com/artist/3663145"
   },
@@ -2081,5 +2085,8 @@
    "url": "https://ja.wikipedia.org/wiki/%E6%A4%8E%E5%90%8D%E6%9E%97%E6%AA%8E"
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-16",
+ "deezer_tried": "2026-12-16",
+ "deezer_id": 211417,
+ "jp_titles": {}
 }

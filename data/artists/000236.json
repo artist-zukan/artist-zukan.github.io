@@ -1,0 +1,834 @@
+{
+ "id": 236,
+ "name": "NOA",
+ "kana": "のあ",
+ "roma": "NOA",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q112238097",
+ "mbid": "e6fa111a-7ae0-489f-b4d2-4a1bdd7f06a3",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "CLEAN+NOISE",
+   "kind": "Album",
+   "date": "2026-10-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/clean-noise/6816039145"
+    }
+   ]
+  },
+  {
+   "title": "Last Kiss",
+   "kind": "Single",
+   "date": "2026-10-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/last-kiss-single/6820035693"
+    }
+   ]
+  },
+  {
+   "title": "Never",
+   "kind": "Single",
+   "date": "2026-09-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/never-single/6815568336"
+    }
+   ]
+  },
+  {
+   "title": "Say Yes",
+   "kind": "Single",
+   "date": "2026-03-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/say-yes-single/1885447919"
+    }
+   ]
+  },
+  {
+   "title": "Just Say It",
+   "kind": "Single",
+   "date": "2025-09-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/just-say-it-single/1835866439"
+    }
+   ]
+  },
+  {
+   "title": "alright (NOA remix)",
+   "kind": "Single",
+   "date": "2025-07-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2XAg87TyFjjKEUfQrZh8et"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1827053482"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/789203881"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/448463208"
+    }
+   ]
+  },
+  {
+   "title": "Merry Go Round",
+   "kind": "Single",
+   "date": "2025-07-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0B9YQiT8rHaDAzU0yguJaa"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1821587505"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602478515248/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/780250781"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/445000864"
+    }
+   ]
+  },
+  {
+   "title": "Seasons",
+   "kind": "Single",
+   "date": "2025-03-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/seasons-single/1798929359"
+    }
+   ]
+  },
+  {
+   "title": "YBOM (Korean ver.) [feat. Jiselle]",
+   "kind": "Single",
+   "date": "2024-11-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ybom-korean-ver-feat-jiselle-single/1763576208"
+    }
+   ]
+  },
+  {
+   "title": "YBOM (Korean ver.)",
+   "kind": "Single",
+   "date": "2024-11-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0BLitARmXrp6h3n2DYZ6SZ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1763576208"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_kNAmPbtOILgY7r0A5VNFun2b5YdXFKYjM"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0DF52WN89"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/702d50adaa249bf01008"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/633113101"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/382876936"
+    }
+   ]
+  },
+  {
+   "title": "Red Light",
+   "kind": "Single",
+   "date": "2024-09-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/red-light-single/1767975771"
+    }
+   ]
+  },
+  {
+   "title": "Primary Colors",
+   "kind": "Album",
+   "date": "2024-05-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1M6sZcY5rJLXU1VQmGkLIx"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1745275226"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_mpIqrhSzOJZ0udtRRdO46emngw0WFl_zY"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0D3LY4RMY"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/album/mb0000000003a05864"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/d9a66bafb213b76aa983"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2004479708/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602465689860/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/590376572"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/364675288"
+    },
+    {
+     "type": "soundcloud",
+     "url": "https://soundcloud.com/noa-92076/sets/primary-colors-6"
+    }
+   ]
+  },
+  {
+   "title": "COLORS",
+   "kind": "Single",
+   "date": "2024-05-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6TwN5f57CdiLzLWsRftnFB"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_krIfDYMlESKOqD-GuULaRLHqBSkm1CWu4"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/album/mb00000000039dbf66"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/db9a7a933f39c773f542"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1023869270/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602465689853/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/584507022"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/362381269"
+    },
+    {
+     "type": "soundcloud",
+     "url": "https://soundcloud.com/noa-92076/colors"
+    }
+   ]
+  },
+  {
+   "title": "YBOM (You’ve Been On my Mind)",
+   "kind": "Single",
+   "date": "2024-03-14",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0nTuNuYXcsED6bhV83v2rU"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1733410643"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_mdaoMiiY6YEOzjeQHPb5nCS92gZ2wwYp4"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0CXCR3TJF"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/album/mb00000000036d2efa"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/17c27c5b5a782bfb0620"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1023016006/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602465263367/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/556948052"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/349474785"
+    },
+    {
+     "type": "soundcloud",
+     "url": "https://soundcloud.com/noa-92076/ybom-youve-been-on-my-mind"
+    }
+   ]
+  },
+  {
+   "title": "Christmas Lights",
+   "kind": "Single",
+   "date": "2023-12-23",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=FRBkZaxJRRs"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/christmas-lights-single/1781843614"
+    },
+    {
+     "type": "soundcloud",
+     "url": "https://soundcloud.com/usernoauser/christmas-lights"
+    }
+   ]
+  },
+  {
+   "title": "between",
+   "kind": "Single",
+   "date": "2023-10-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/17mh0vNnlu05rA4UxyhrOD"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1705165103"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_kMKcCDGQRIQYhVSk-FgxEX14MB9y3yQN0"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0CLG772N5"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/album/mb00000000030a96b8"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/35617b0c52db0e76e238"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1019838488/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602458441550/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/502510541"
+    }
+   ]
+  },
+  {
+   "title": "BURN",
+   "kind": "Single",
+   "date": "2023-05-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4n7JPJX5nxHETKjxkrxXDj"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1684646904"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_m6aBIal8NggrQwKPz0VMD5Kn5iMmQMAg0"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0C3YJ223P"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/album/mb0000000002d6bec4"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/2a4d6a85ad466b9b2922"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1018101250/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602455717740/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/435721037"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/292181152"
+    },
+    {
+     "type": "soundcloud",
+     "url": "https://soundcloud.com/noa-92076/burn"
+    }
+   ]
+  },
+  {
+   "title": "NO.A",
+   "kind": "Album",
+   "date": "2023-02-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1g7domyAaqzH8B54wdR24W"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1670640770"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/407658117"
+    }
+   ]
+  },
+  {
+   "title": "Purple Sky",
+   "kind": "Single",
+   "date": "2023-01-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2TfT67IkpQsOoAqSaqy3sb"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1666208261"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_kFU6dIwADct7zWVZ4cucRUQxXf6U02KHo"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0BSPC96RJ"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/398624307"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/272472520"
+    }
+   ]
+  },
+  {
+   "title": "Just Feel It",
+   "kind": "Single",
+   "date": "2022-12-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1660007510"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602455074317/"
+    }
+   ]
+  },
+  {
+   "title": "Just Feel It (feat. Ayumu Imazu)",
+   "kind": "Single",
+   "date": "2022-12-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/just-feel-it-feat-ayumu-imazu-single/1660007510"
+    }
+   ]
+  },
+  {
+   "title": "Paradise",
+   "kind": "Single",
+   "date": "2022-09-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/paradise-single/1642656577"
+    }
+   ]
+  },
+  {
+   "title": "It Ain't Over",
+   "kind": "Single",
+   "date": "2022-04-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/it-aint-over-single/1615479656"
+    }
+   ]
+  },
+  {
+   "title": "Sunshine",
+   "kind": "Single",
+   "date": "2022-03-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sunshine-single/1610014678"
+    }
+   ]
+  },
+  {
+   "title": "True Colors",
+   "kind": "Single",
+   "date": "2022-03-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/true-colors-single/1610664386"
+    }
+   ]
+  },
+  {
+   "title": "Highway",
+   "kind": "Single",
+   "date": "2021-10-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/highway-single/1587858233"
+    }
+   ]
+  },
+  {
+   "title": "Don't Waste My Time",
+   "kind": "Single",
+   "date": "2021-09-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dont-waste-my-time-single/1584515962"
+    }
+   ]
+  },
+  {
+   "title": "Let Go (feat. JEON WOONG(AB6IX))",
+   "kind": "Single",
+   "date": "2021-08-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/let-go-feat-jeon-woong-ab6ix-single/1580033280"
+    }
+   ]
+  },
+  {
+   "title": "LET GO",
+   "kind": "Single",
+   "date": "2021-08-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0os4bboaRNczvBkKm6U4jl"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1580033280"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_mUBulQppXQihGUfE-sA9tQ9kWEXxtljc4"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B09CN7X9SX"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/album/mb0000000002321048"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/1f343471de1595911390"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1012195084/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602438710256/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/251876132"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/194224843"
+    }
+   ]
+  },
+  {
+   "title": "Too Young (feat. Twopee Southside)",
+   "kind": "Single",
+   "date": "2021-01-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/too-young-feat-twopee-southside-single/1554393167"
+    }
+   ]
+  },
+  {
+   "title": "Too Young",
+   "kind": "EP",
+   "date": "2021-01-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/67qaUoV2uXhtw82pzQoIfG"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1548625730"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_n-lVQG0yjMFT6e2OuEtqKkJnlklwDJsUI"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B08TQJVJPM"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/201885642"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/170519179"
+    }
+   ]
+  },
+  {
+   "title": "TAXI (feat. tofubeats)",
+   "kind": "Single",
+   "date": "2020-06-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/taxi-feat-tofubeats-single/1515852052"
+    }
+   ]
+  },
+  {
+   "title": "TAXI",
+   "kind": "Single",
+   "date": "2020-06-12",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1xRLbgMVCqizaQbbMqNirF"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1515852052"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_mncXkNZfTy53mbVIQoah3175TMRLdew9c"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B08CVQN771"
+    }
+   ]
+  },
+  {
+   "title": "LIGHTS UP",
+   "kind": "Single",
+   "date": "2020-01-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0L1nLHahv67xXhogmKwTAD"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1491135295"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_kbGyIEJAZ3Mx83QW3hzHPpwVkexb0Hsgo"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B08D3K1J82"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/album/mb0000000001adfb6b"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2001624756/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000029/4943566172476/"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051744f3c4822b9308e75a461d56e",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://noamusic.jp/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/noamusic_japan"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/n_o_a_3_/"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/noamusic_official/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@noamusic_official"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/102360334632935"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCN7X8AOPzmw6JBW6mjiyWFw"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/1vpHPL6nejNAg9GXYrJ5ck"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1491238646"
+  },
+  {
+   "type": "ytmusic",
+   "url": "https://music.youtube.com/channel/UClnQDhU54KcNNId7gtalesw"
+  },
+  {
+   "type": "amazon",
+   "url": "https://music.amazon.co.jp/artists/B08FM4C5SM"
+  },
+  {
+   "type": "line",
+   "url": "https://music.line.me/artist/mi0000000014adbe87"
+  },
+  {
+   "type": "awa",
+   "url": "https://s.awa.fm/artist/6f6d07a120764c056d78"
+  },
+  {
+   "type": "recochoku",
+   "url": "https://recochoku.jp/artist/2000728328/"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/1210152/"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/72497792"
+  },
+  {
+   "type": "tidal",
+   "url": "https://tidal.com/artist/42967866"
+  }
+ ],
+ "updated": "2026-12-16",
+ "deezer_tried": "2026-12-16",
+ "deezer_id": 72497792,
+ "jp_titles": {
+  "2025-10-10": "シブサワとユキチ"
+ }
+}

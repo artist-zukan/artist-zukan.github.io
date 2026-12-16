@@ -1,0 +1,682 @@
+{
+ "id": 244,
+ "name": "柴田聡子",
+ "kana": null,
+ "roma": "Shibata Satoko",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q38278493",
+ "mbid": "b9c0edaa-37ff-4115-847d-14ff604fa952",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "TA.TSU.O.NE.TSU (Dragon with a Fever) [Etele 0655/2355]",
+   "kind": "Single",
+   "date": "2026-11-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ta-tsu-o-ne-tsu-dragon-with-a-fever-etele-0655-2355-single/6828676680"
+    }
+   ]
+  },
+  {
+   "title": "Tシャツの字",
+   "kind": "Single",
+   "date": "2026-11-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/t%E3%82%B7%E3%83%A3%E3%83%84%E3%81%AE%E5%AD%97-single/6827867976"
+    }
+   ]
+  },
+  {
+   "title": "映画「さとこはいつも」オリジナル・サウンドトラック",
+   "kind": "Album",
+   "date": "2026-09-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%98%A0%E7%94%BB-%E3%81%95%E3%81%A8%E3%81%93%E3%81%AF%E3%81%84%E3%81%A4%E3%82%82-%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%8A%E3%83%AB-%E3%82%B5%E3%82%A6%E3%83%B3%E3%83%89%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF/6798885875"
+    }
+   ]
+  },
+  {
+   "title": "Which End Do You Eat First? (Etele 0655/2355)",
+   "kind": "Single",
+   "date": "2026-09-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/which-end-do-you-eat-first-etele-0655-2355-single/6806895048"
+    }
+   ]
+  },
+  {
+   "title": "大丈夫 (in the blue shirt remix)",
+   "kind": "Single",
+   "date": "2026-09-11",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7MqDNvADdHMOGR0GOVzlvh"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/6807345135"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb0000000005b915f7"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/1067940961"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/557352884"
+    }
+   ]
+  },
+  {
+   "title": "Pool",
+   "kind": "Single",
+   "date": "2026-06-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/pool-single/6769604160"
+    }
+   ]
+  },
+  {
+   "title": "ときめき探偵 (feat. Elle Teresa & Le Makeup) [Le Makeup Remix]",
+   "kind": "Single",
+   "date": "2025-12-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%A8%E3%81%8D%E3%82%81%E3%81%8D%E6%8E%A2%E5%81%B5-feat-elle-teresa-le-makeup-le-makeup-remix-single/1856745277"
+    }
+   ]
+  },
+  {
+   "title": "ときめき探偵 (feat. Elle Teresa & Le Makeup)",
+   "kind": "Single",
+   "date": "2025-10-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%A8%E3%81%8D%E3%82%81%E3%81%8D%E6%8E%A2%E5%81%B5-feat-elle-teresa-le-makeup-single/1841284817"
+    }
+   ]
+  },
+  {
+   "title": "ときめき探偵",
+   "kind": "Single",
+   "date": "2025-10-08",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5tOfvO9vg8CSWSvrnCzt9y"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1841284817"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/824879411"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/461922193"
+    }
+   ]
+  },
+  {
+   "title": "Passing (PAS TASTA Remix)",
+   "kind": "Single",
+   "date": "2025-04-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/passing-pas-tasta-remix-single/1808369683"
+    }
+   ]
+  },
+  {
+   "title": "Passing",
+   "kind": "Single",
+   "date": "2025-01-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/passing-single/1787104552"
+    }
+   ]
+  },
+  {
+   "title": "My Favorite Things",
+   "kind": "Album",
+   "date": "2024-10-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6kxevwJ9SBDfAsoiZ5MT6n"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1768132762"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/642139771"
+    }
+   ]
+  },
+  {
+   "title": "TA.TSU.MA.NA.TSU (A Drag-on Summer) [Etele 0655/2355]",
+   "kind": "Single",
+   "date": "2024-10-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ta-tsu-ma-na-tsu-a-drag-on-summer-etele-0655-2355-single/1771559073"
+    }
+   ]
+  },
+  {
+   "title": "TA.TSU.KO.TA.TSU (Dragging Dragon) [Etele 0655/2355]",
+   "kind": "Single",
+   "date": "2024-10-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ta-tsu-ko-ta-tsu-dragging-dragon-etele-0655-2355-single/1771561166"
+    }
+   ]
+  },
+  {
+   "title": "素直 (My Favorite Things Ver.)",
+   "kind": "Single",
+   "date": "2024-10-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%B4%A0%E7%9B%B4-my-favorite-things-ver-single/1768127144"
+    }
+   ]
+  },
+  {
+   "title": "Reebok (tofubeats remix)",
+   "kind": "Single",
+   "date": "2024-08-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/reebok-tofubeats-remix-single/1753880181"
+    }
+   ]
+  },
+  {
+   "title": "Your Favorite Things",
+   "kind": "Album",
+   "date": "2024-02-28",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/45w2uu1ElL5z9NCTJ9Sf8e"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1728810659"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000011/4580789617744/"
+    }
+   ]
+  },
+  {
+   "title": "Side Step",
+   "kind": "Single",
+   "date": "2024-02-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6TvvtkYhB2KIFvPeXMTTE6"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1727285584"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_k8iFaM4v79hDWV2LGgK-mg49PegDqtp5M"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.com/albums/B0CT4VYLYY"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1021998082/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000011/4580789616808/"
+    }
+   ]
+  },
+  {
+   "title": "素直",
+   "kind": "Single",
+   "date": "2024-01-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7d9z7Otels1oG91ZVIukAp"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1724900992"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_nNYbNa6OWPDYs9djHaFxH4mmBeSoxa4TM"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.com/albums/B0CRPJRGTX"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000011/4580789612626/"
+    }
+   ]
+  },
+  {
+   "title": "白い椅子",
+   "kind": "Single",
+   "date": "2023-11-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4pMLmz6TMWKYm6Sv9PxTo1"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1715598860"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_m9xOHMXgtfoWCcVrcCj9VB7IO6soPXyjc"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0CMW4PL5R"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1020517771/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000011/4580789597695/"
+    }
+   ]
+  },
+  {
+   "title": "Synergy",
+   "kind": "Single",
+   "date": "2023-09-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4XxZJsBbE0O0hUhNUvvKHt"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1705665363"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_kW6v0XuwM-M29e2OaoBVwXauLsmop1TMI"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.com/albums/B0CH7DZ1VM"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1019841018/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000011/4580789579165/"
+    }
+   ]
+  },
+  {
+   "title": "どこへも行かないで",
+   "kind": "Single",
+   "date": "2023-04-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%A9%E3%81%93%E3%81%B8%E3%82%82%E8%A1%8C%E3%81%8B%E3%81%AA%E3%81%84%E3%81%A7-single/1678902740"
+    }
+   ]
+  },
+  {
+   "title": "HTB「弁当屋さんのおもてなし」オリジナル・サウンドトラック",
+   "kind": "Album",
+   "date": "2023-03-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/htb-%E5%BC%81%E5%BD%93%E5%B1%8B%E3%81%95%E3%82%93%E3%81%AE%E3%81%8A%E3%82%82%E3%81%A6%E3%81%AA%E3%81%97-%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%8A%E3%83%AB-%E3%82%B5%E3%82%A6%E3%83%B3%E3%83%89%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF/1678022559"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/418863227"
+    }
+   ]
+  },
+  {
+   "title": "サイレント・ホーリー・マッドネス・オールナイト (Dub's Galactic Dance Floor Remix)",
+   "kind": "Single",
+   "date": "2022-11-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B5%E3%82%A4%E3%83%AC%E3%83%B3%E3%83%88-%E3%83%9B%E3%83%BC%E3%83%AA%E3%83%BC-%E3%83%9E%E3%83%83%E3%83%89%E3%83%8D%E3%82%B9-%E3%82%AA%E3%83%BC%E3%83%AB%E3%83%8A%E3%82%A4%E3%83%88-dubs-galactic-dance-floor-remix/1650167157"
+    }
+   ]
+  },
+  {
+   "title": "ぼちぼち銀河",
+   "kind": "Album",
+   "date": "2022-05-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0RRXWd6gJfKy34WF8RCkfs"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1621014863"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000011/4580789469145/"
+    }
+   ]
+  },
+  {
+   "title": "ジャケット",
+   "kind": "Single",
+   "date": "2022-03-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B8%E3%83%A3%E3%82%B1%E3%83%83%E3%83%88-single/1614180907"
+    }
+   ]
+  },
+  {
+   "title": "サイレント・ホーリー・マッドネス・オールナイト",
+   "kind": "Single",
+   "date": "2021-12-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B5%E3%82%A4%E3%83%AC%E3%83%B3%E3%83%88-%E3%83%9B%E3%83%BC%E3%83%AA%E3%83%BC-%E3%83%9E%E3%83%83%E3%83%89%E3%83%8D%E3%82%B9-%E3%82%AA%E3%83%BC%E3%83%AB%E3%83%8A%E3%82%A4%E3%83%88-single/1597084694"
+    }
+   ]
+  },
+  {
+   "title": "雑感",
+   "kind": "Single",
+   "date": "2021-10-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%9B%91%E6%84%9F-single/1585844359"
+    }
+   ]
+  },
+  {
+   "title": "GT / Japanese Night",
+   "kind": "Single",
+   "date": "2021-08-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/gt-japanese-night-single/1575014086"
+    }
+   ]
+  },
+  {
+   "title": "スロー・イン",
+   "kind": "EP",
+   "date": "2020-07-03",
+   "links": []
+  },
+  {
+   "title": "SLOW IN",
+   "kind": "EP",
+   "date": "2020-07-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/slow-in-ep/1517731771"
+    }
+   ]
+  },
+  {
+   "title": "Strange Island",
+   "kind": "Single",
+   "date": "2020-06-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/strange-island-single/1514885133"
+    }
+   ]
+  },
+  {
+   "title": "SATOKO SHIBATA TOUR 2019 ''GANBARE! MELODY'' FINAL at LIQUIDROOM",
+   "kind": "Album",
+   "date": "2019-10-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/satoko-shibata-tour-2019-ganbare-melody-final-at-liquidroom/1481868013"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/279486072"
+    }
+   ]
+  },
+  {
+   "title": "がんばれ！メロディー",
+   "kind": "Album",
+   "date": "2019-03-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5sKz8vVkaJ73RTjh0X7dEc"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000011/4538182807897/"
+    }
+   ]
+  },
+  {
+   "title": "Ganbare! Melody",
+   "kind": "Album",
+   "date": "2019-03-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ganbare-melody/1452124150"
+    }
+   ]
+  },
+  {
+   "title": "ランナウェイ",
+   "kind": "EP",
+   "date": "2019-02-07",
+   "links": []
+  },
+  {
+   "title": "ワンコロメーター/セパタクローの奥義",
+   "kind": "Single",
+   "date": "2018-11-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0QvtSybGjHBITXYQA5TzxY"
+    }
+   ]
+  },
+  {
+   "title": "Wankoro Meter/My Town Event",
+   "kind": "Single",
+   "date": "2018-11-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/wankoro-meter-my-town-event-single/1440999357"
+    }
+   ]
+  },
+  {
+   "title": "愛の休日 DO YOU NEED A REST FROM LOVE?",
+   "kind": "Album",
+   "date": "2017-05-17",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000011/4538182692691/"
+    }
+   ]
+  },
+  {
+   "title": "愛の休日",
+   "kind": "Album",
+   "date": "2017-05-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%84%9B%E3%81%AE%E4%BC%91%E6%97%A5/1224830955"
+    }
+   ]
+  },
+  {
+   "title": "柴田聡子",
+   "kind": "Album",
+   "date": "2015-09-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%9F%B4%E7%94%B0%E8%81%A1%E5%AD%90/1033055855"
+    }
+   ]
+  },
+  {
+   "title": "いじわる全集",
+   "kind": "Album",
+   "date": "2014-05-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%84%E3%81%98%E3%82%8F%E3%82%8B%E5%85%A8%E9%9B%86/1795432022"
+    }
+   ]
+  },
+  {
+   "title": "しばたさとこ島",
+   "kind": "EP",
+   "date": "2012-06-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%97%E3%81%B0%E3%81%9F%E3%81%95%E3%81%A8%E3%81%93%E5%B3%B6/1677272455"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab6761610000517444df44b6d4ef41d9da813186",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://shibatasatoko.com/"
+  },
+  {
+   "type": "blog",
+   "url": "https://shibatasatoko.tumblr.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/sbttttt"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/batayanworld/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UClJXO9c8uqJhIl3yZRlCT2g"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/4RaaBbyl7DzAmfkjGiyUGU"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/716504515"
+  },
+  {
+   "type": "ytmusic",
+   "url": "https://music.youtube.com/channel/UCHXbv9-c9QQow0_n5WKx5QQ"
+  },
+  {
+   "type": "amazon",
+   "url": "https://music.amazon.com/artists/B071VSTNW8"
+  },
+  {
+   "type": "line",
+   "url": "https://music.line.me/webapp/artist/mi0000000000b65366"
+  },
+  {
+   "type": "awa",
+   "url": "https://s.awa.fm/artist/51d99327fc0e07604c34"
+  },
+  {
+   "type": "recochoku",
+   "url": "https://recochoku.jp/artist/2001742071/"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/530227/"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/12453912"
+  },
+  {
+   "type": "soundcloud",
+   "url": "https://soundcloud.com/shibata-satoko"
+  }
+ ],
+ "updated": "2026-12-16"
+}
