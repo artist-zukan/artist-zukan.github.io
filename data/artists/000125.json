@@ -1,0 +1,115 @@
+{
+ "id": 125,
+ "name": "織田哲郎",
+ "kana": "おだ てつろう",
+ "roma": "Tetsurō Oda",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "東京都",
+ "qid": "Q618196",
+ "mbid": "411f938c-5b26-4f73-a188-3640750352a5",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "W FACE",
+   "kind": "Album",
+   "date": "2013-10-30",
+   "links": []
+  },
+  {
+   "title": "いつもあなたが 2011",
+   "kind": "Single",
+   "date": "2010-12-22",
+   "links": []
+  },
+  {
+   "title": "melodies",
+   "kind": "Album",
+   "date": "2006-09-20",
+   "links": []
+  },
+  {
+   "title": "装甲騎兵ボトムズ 総音楽集",
+   "kind": "Album",
+   "date": "2005-02-23",
+   "links": []
+  },
+  {
+   "title": "キズナ",
+   "kind": "Album",
+   "date": "2000-05-10",
+   "links": []
+  },
+  {
+   "title": "Songs",
+   "kind": "Album",
+   "date": "1993-12-23",
+   "links": []
+  },
+  {
+   "title": "憂鬱は眠らない",
+   "kind": "Single",
+   "date": "1993-11-26",
+   "links": []
+  },
+  {
+   "title": "Candle In The Rain",
+   "kind": "Album",
+   "date": "1989-03-21",
+   "links": []
+  },
+  {
+   "title": "炎のさだめ",
+   "kind": "Single",
+   "date": "1988-12-21",
+   "links": []
+  },
+  {
+   "title": "SHIPS",
+   "kind": "Album",
+   "date": "1987-08-26",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e79a002019daae80a37a7cf8",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://t-oda.jp/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/tetsuro_oda"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/tetsuro_oda/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/tetsurooda.tscorp"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCBwS3VQhJVG4EBkGMWZ9jjQ"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/0l0xAe9pX36CuKhrmizMBS"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/261546665"
+  },
+  {
+   "type": "amazon",
+   "url": "https://music.amazon.com/artists/B0011X9VVE"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E7%B9%94%E7%94%B0%E5%93%B2%E9%83%8E"
+  }
+ ],
+ "updated": "2026-12-16"
+}

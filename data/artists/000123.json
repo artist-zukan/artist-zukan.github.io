@@ -1,0 +1,510 @@
+{
+ "id": 123,
+ "name": "吉井和哉",
+ "kana": "よしい かずや",
+ "roma": "Yoshii Kazuya",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q10314107",
+ "mbid": "b06a9c15-99f5-4d20-898e-031806687ed9",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "IKIMONO ENERGY",
+   "kind": "Album",
+   "date": "2026-12-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ikimono-energy/6820982093"
+    }
+   ]
+  },
+  {
+   "title": "MY LIFE",
+   "kind": "Single",
+   "date": "2026-08-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/my-life-single/6793408022"
+    }
+   ]
+  },
+  {
+   "title": "Amaitoikiwo Furuwasete",
+   "kind": "Single",
+   "date": "2025-10-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/amaitoikiwo-furuwasete-single/1843143987"
+    }
+   ]
+  },
+  {
+   "title": "20",
+   "kind": "Album",
+   "date": "2023",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/20/1840120221"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_nQbZA1OJyfsMW4p8XHEn3xMDwZxhzUOBM"
+    }
+   ]
+  },
+  {
+   "title": "Mirai No Uta (Instrumental) [Violin Ver.]",
+   "kind": "Single",
+   "date": "2021-12-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mirai-no-uta-instrumental-violin-ver-single/1597440854"
+    }
+   ]
+  },
+  {
+   "title": "Maru Ka Batsu",
+   "kind": "Single",
+   "date": "2021-12-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/maru-ka-batsu-single/1840123616"
+    }
+   ]
+  },
+  {
+   "title": "Mirai No Uta",
+   "kind": "Single",
+   "date": "2021-08-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mirai-no-uta-single/1579016098"
+    }
+   ]
+  },
+  {
+   "title": "Soundtrack: Beginning & the End",
+   "kind": "Album",
+   "date": "2018-06-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/soundtrack-beginning-the-end/1597440362"
+    }
+   ]
+  },
+  {
+   "title": "ヨジー・カズボーン〜裏切リノ街〜",
+   "kind": "Album",
+   "date": "2015-12-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1058335682"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000013/COCP-39346/"
+    }
+   ]
+  },
+  {
+   "title": "超絶☆ダイナミック!",
+   "kind": "Single",
+   "date": "2015-10-07",
+   "links": []
+  },
+  {
+   "title": "Cho-Zets Dynamic!",
+   "kind": "EP",
+   "date": "2015-10-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cho-zets-dynamic-ep/1040757928"
+    }
+   ]
+  },
+  {
+   "title": "ヨシー・ファンクJr. 〜此レガ原点!!〜 (Expanded Edition)",
+   "kind": "Album",
+   "date": "2015-08-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%A8%E3%82%B7%E3%83%BC-%E3%83%95%E3%82%A1%E3%83%B3%E3%82%AFjr-%E6%AD%A4%E3%83%AC%E3%82%AC%E5%8E%9F%E7%82%B9-expanded-edition/1708551384"
+    }
+   ]
+  },
+  {
+   "title": "超絶☆ダイナミック! (TVサイズ)",
+   "kind": "Single",
+   "date": "2015-07-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%B6%85%E7%B5%B6-%E3%83%80%E3%82%A4%E3%83%8A%E3%83%9F%E3%83%83%E3%82%AF-tv%E3%82%B5%E3%82%A4%E3%82%BA-single/1011175982"
+    }
+   ]
+  },
+  {
+   "title": "SUPERNOVACATION",
+   "kind": "Album",
+   "date": "2015-05-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/supernovacation/1398116876"
+    }
+   ]
+  },
+  {
+   "title": "STARLIGHT",
+   "kind": "Album",
+   "date": "2015-03-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id969352818"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000013/COCP-39058/"
+    }
+   ]
+  },
+  {
+   "title": "クリア",
+   "kind": "Single",
+   "date": "2015-01-28",
+   "links": []
+  },
+  {
+   "title": "Clear",
+   "kind": "Single",
+   "date": "2015-01-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/clear-single/952215162"
+    }
+   ]
+  },
+  {
+   "title": "ヨシー・ファンクJr. ~此レガ原点!!~",
+   "kind": "Album",
+   "date": "2014-11-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6bfcwjp9JSpHZoeoHZDuUL"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1708551384"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/2fc8d4f61822324bda46"
+    }
+   ]
+  },
+  {
+   "title": "At The Sweet Basil (Live)",
+   "kind": "Album",
+   "date": "2013-12-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/at-the-sweet-basil-live/1487919629"
+    }
+   ]
+  },
+  {
+   "title": "AT THE SWEET BASIL",
+   "kind": "Album",
+   "date": "2013-12-18",
+   "links": []
+  },
+  {
+   "title": "Eighteen",
+   "kind": "Album",
+   "date": "2013-01-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/eighteen/1398124362"
+    }
+   ]
+  },
+  {
+   "title": "18",
+   "kind": "Album",
+   "date": "2013-01-23",
+   "links": []
+  },
+  {
+   "title": "点描のしくみ",
+   "kind": "Single",
+   "date": "2012-08-29",
+   "links": []
+  },
+  {
+   "title": "Tenbyou No Shikumi",
+   "kind": "Single",
+   "date": "2012-08-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tenbyou-no-shikumi-single/1398108241"
+    }
+   ]
+  },
+  {
+   "title": "After The Apples",
+   "kind": "EP",
+   "date": "2011-11-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/after-the-apples-ep/1398112619"
+    }
+   ]
+  },
+  {
+   "title": "The Apples",
+   "kind": "Album",
+   "date": "2011-04-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-apples/1400114618"
+    }
+   ]
+  },
+  {
+   "title": "LOVE & PEACE",
+   "kind": "Single",
+   "date": "2011-02-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-peace-single/1398116139"
+    }
+   ]
+  },
+  {
+   "title": "VOLT",
+   "kind": "Album",
+   "date": "2009-03-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/volt/1398111146"
+    }
+   ]
+  },
+  {
+   "title": "ビルマニア",
+   "kind": "Single",
+   "date": "2009-01-28",
+   "links": []
+  },
+  {
+   "title": "Bilmania",
+   "kind": "EP",
+   "date": "2009-01-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bilmania-ep/1398118882"
+    }
+   ]
+  },
+  {
+   "title": "Dragon head Miracle",
+   "kind": "Album",
+   "date": "2008-04-30",
+   "links": []
+  },
+  {
+   "title": "Dragon Head Miracle (Live)",
+   "kind": "Album",
+   "date": "2008-04-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dragon-head-miracle-live/1487919481"
+    }
+   ]
+  },
+  {
+   "title": "バッカ",
+   "kind": "Single",
+   "date": "2007-12-19",
+   "links": []
+  },
+  {
+   "title": "Bacca",
+   "kind": "Single",
+   "date": "2007-12-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bacca-single/1398116393"
+    }
+   ]
+  },
+  {
+   "title": "Hummingbird in Forest of Space",
+   "kind": "Album",
+   "date": "2007-09-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hummingbird-in-forest-of-space/1398119563"
+    }
+   ]
+  },
+  {
+   "title": "シュレッダー",
+   "kind": "Single",
+   "date": "2007-08-22",
+   "links": []
+  },
+  {
+   "title": "Shredder",
+   "kind": "EP",
+   "date": "2007-08-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shredder-ep/1398112071"
+    }
+   ]
+  },
+  {
+   "title": "Shine and Eternity",
+   "kind": "Single",
+   "date": "2007-07-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shine-and-eternity-ep/1398109144"
+    }
+   ]
+  },
+  {
+   "title": "WINNER",
+   "kind": "Single",
+   "date": "2007-05-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/winner-ep/1398111737"
+    }
+   ]
+  },
+  {
+   "title": "THANK YOU YOSHII KAZUYA",
+   "kind": "Album",
+   "date": "2007-04-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id275187478"
+    }
+   ]
+  },
+  {
+   "title": "39108 (通常盤)",
+   "kind": "Album",
+   "date": "2006-10-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/39108-%E9%80%9A%E5%B8%B8%E7%9B%A4/271555996"
+    }
+   ]
+  },
+  {
+   "title": "39108",
+   "kind": "Album",
+   "date": "2006-10-04",
+   "links": []
+  },
+  {
+   "title": "BEAUTIFUL",
+   "kind": "Single",
+   "date": "2006-01-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/beautiful-ep/271600655"
+    }
+   ]
+  },
+  {
+   "title": "WHITE ROOM",
+   "kind": "Album",
+   "date": "2005-03-09",
+   "links": []
+  },
+  {
+   "title": "at the BLACK HOLE",
+   "kind": "Album",
+   "date": "2004-02-11",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab6761610000517452f05b57fa11683a72985176",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.yoshiikazuya.com/"
+  },
+  {
+   "type": "blog",
+   "url": "https://natalie.mu/music/artist/793"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/441108official"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/yoshiikazuya.official"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCH_3Vp2d8s-ILTQCv73jKSQ"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/4tgnOBWTNWUtp3uhUiLCkj"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/119914685"
+  },
+  {
+   "type": "ytmusic",
+   "url": "https://music.youtube.com/channel/UCH_3Vp2d8s-ILTQCv73jKSQ"
+  },
+  {
+   "type": "recochoku",
+   "url": "https://recochoku.jp/artist/2000001556/"
+  }
+ ],
+ "updated": "2026-12-16"
+}

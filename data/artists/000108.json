@@ -1,0 +1,112 @@
+{
+ "id": 108,
+ "name": "三上ちさこ",
+ "kana": "みかみ ちさこ",
+ "roma": "Mikami Chisako",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q8356490",
+ "mbid": "f4db1958-b395-4b38-bf00-a473f98f4acf",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "6 Knot",
+   "kind": "EP",
+   "date": "2022-12-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6cgsYzUByXuZOKTLB91EHI"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1654648593"
+    }
+   ]
+  },
+  {
+   "title": "Emergence",
+   "kind": "Album",
+   "date": "2020-10-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4wAe5OSDw1vn0XdxzNOpz8"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000693062/"
+    }
+   ]
+  },
+  {
+   "title": "I AM Ready!",
+   "kind": "Album",
+   "date": "2018-11-28",
+   "links": []
+  },
+  {
+   "title": "tribute to ...",
+   "kind": "EP",
+   "date": "2012-05-02",
+   "links": []
+  },
+  {
+   "title": "Here",
+   "kind": "Album",
+   "date": "2005-10-19",
+   "links": []
+  },
+  {
+   "title": "相対形",
+   "kind": "Single",
+   "date": "2005-10-05",
+   "links": []
+  },
+  {
+   "title": "わたしはあなたの宇宙",
+   "kind": "Album",
+   "date": "2004-11-17",
+   "links": []
+  },
+  {
+   "title": "ファンダメンタル / Viva La Revolucion",
+   "kind": "Single",
+   "date": "2004-10-13",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.mikamichisako.com/"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/mikamichisako/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/mikamichisako"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/chisakomikami/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/mikamichisako"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCQmHrrshM_ubfC8fHKqQc_A"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/1080993/"
+  }
+ ],
+ "updated": "2026-12-16"
+}

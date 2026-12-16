@@ -1,0 +1,242 @@
+{
+ "id": 120,
+ "name": "結花乃",
+ "kana": null,
+ "roma": "Yukano",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q30927727",
+ "mbid": "7689fdb7-842b-462c-bab9-27caa3249ce8",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "garden house",
+   "kind": "EP",
+   "date": "2024-01-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/garden-house-ep/1720315001"
+    }
+   ]
+  },
+  {
+   "title": "コーンスープ",
+   "kind": "Single",
+   "date": "2023-11-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B3%E3%83%BC%E3%83%B3%E3%82%B9%E3%83%BC%E3%83%97-single/1712424104"
+    }
+   ]
+  },
+  {
+   "title": "オーソドックス",
+   "kind": "Single",
+   "date": "2022-08-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AA%E3%83%BC%E3%82%BD%E3%83%89%E3%83%83%E3%82%AF%E3%82%B9-single/1637064801"
+    }
+   ]
+  },
+  {
+   "title": "かさぶた",
+   "kind": "Single",
+   "date": "2022-02-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%8B%E3%81%95%E3%81%B6%E3%81%9F-single/1610470258"
+    }
+   ]
+  },
+  {
+   "title": "笑顔でパシャリ・Anniversary",
+   "kind": "Single",
+   "date": "2021-12-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%AC%91%E9%A1%94%E3%81%A7%E3%83%91%E3%82%B7%E3%83%A3%E3%83%AA-anniversary-single/1596425981"
+    }
+   ]
+  },
+  {
+   "title": "愛は",
+   "kind": "Single",
+   "date": "2020-08-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%84%9B%E3%81%AF-single/1525656608"
+    }
+   ]
+  },
+  {
+   "title": "夏物語",
+   "kind": "Single",
+   "date": "2019-09-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%8F%E7%89%A9%E8%AA%9E-single/1478699841"
+    }
+   ]
+  },
+  {
+   "title": "結花乃譚~きんぎょすくい~",
+   "kind": "Album",
+   "date": "2019-05-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1459465379"
+    }
+   ]
+  },
+  {
+   "title": "わさび",
+   "kind": "Single",
+   "date": "2019-04-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%8F%E3%81%95%E3%81%B3-single/1458824549"
+    }
+   ]
+  },
+  {
+   "title": "へくしょん",
+   "kind": "Single",
+   "date": "2019-03-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%B8%E3%81%8F%E3%81%97%E3%82%87%E3%82%93-single/1457013378"
+    }
+   ]
+  },
+  {
+   "title": "一緒に未来へ",
+   "kind": "Single",
+   "date": "2019-01-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%B8%80%E7%B7%92%E3%81%AB%E6%9C%AA%E6%9D%A5%E3%81%B8-single/1449118212"
+    }
+   ]
+  },
+  {
+   "title": "きんぎょすくい",
+   "kind": "EP",
+   "date": "2018-09-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%8D%E3%82%93%E3%81%8E%E3%82%87%E3%81%99%E3%81%8F%E3%81%84-ep/1434029746"
+    }
+   ]
+  },
+  {
+   "title": "糸電話・ぼくらのサンセット",
+   "kind": "Single",
+   "date": "2018-05-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%B3%B8%E9%9B%BB%E8%A9%B1-%E3%81%BC%E3%81%8F%E3%82%89%E3%81%AE%E3%82%B5%E3%83%B3%E3%82%BB%E3%83%83%E3%83%88-single/1371270266"
+    }
+   ]
+  },
+  {
+   "title": "快速流れ星",
+   "kind": "Single",
+   "date": "2017-11-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%BF%AB%E9%80%9F%E6%B5%81%E3%82%8C%E6%98%9F-single/1319071424"
+    }
+   ]
+  },
+  {
+   "title": "いただきへの、はじまり",
+   "kind": "Single",
+   "date": "2017-06-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%B8%E3%81%AE-%E3%81%AF%E3%81%98%E3%81%BE%E3%82%8A-single/1240770916"
+    }
+   ]
+  },
+  {
+   "title": "恋占",
+   "kind": "Album",
+   "date": "2017-02-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%81%8B%E5%8D%A0/1196550310"
+    }
+   ]
+  },
+  {
+   "title": "花一匁 はないちもんめ",
+   "kind": "EP",
+   "date": "2016-09-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%8A%B1%E4%B8%80%E5%8C%81-%E3%81%AF%E3%81%AA%E3%81%84%E3%81%A1%E3%82%82%E3%82%93%E3%82%81-ep/1141275617"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028512ca88344b9b1f130c0376",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://www.yukano-music.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/yukanoyukano1"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/yukan_ooo/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/%E7%B5%90%E8%8A%B1%E4%B9%83-1099539276735501"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCjWHTYHumrCIhom0b70ytBg"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/01S038ucEXFkIWGOqoqh3s"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1141275629"
+  },
+  {
+   "type": "recochoku",
+   "url": "https://recochoku.jp/artist/2000848523/"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E7%B5%90%E8%8A%B1%E4%B9%83"
+  }
+ ],
+ "updated": "2026-12-16"
+}

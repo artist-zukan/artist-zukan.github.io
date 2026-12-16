@@ -1,0 +1,45 @@
+{
+ "id": 100,
+ "added": "2026-12-16",
+ "genres": [
+  "ssw"
+ ],
+ "submitted_links": [
+  {
+   "type": "x",
+   "url": "https://x.com/1019shione"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/1019shione/"
+  },
+  {
+   "type": "awa",
+   "url": "https://s.awa.fm/artist/b10dec9499ba04335652"
+  }
+ ],
+ "fixed": {
+  "name": "栞寧",
+  "kana": "しおね",
+  "pref": "北海道"
+ },
+ "name": "栞寧",
+ "kana": "しおね",
+ "pref": "北海道",
+ "releases": [],
+ "links": [
+  {
+   "type": "x",
+   "url": "https://x.com/1019shione"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/1019shione/"
+  },
+  {
+   "type": "awa",
+   "url": "https://s.awa.fm/artist/b10dec9499ba04335652"
+  }
+ ],
+ "updated": "2026-12-16"
+}

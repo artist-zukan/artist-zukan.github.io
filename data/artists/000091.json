@@ -1,0 +1,45 @@
+{
+ "id": 91,
+ "added": "2026-12-16",
+ "genres": [
+  "ssw"
+ ],
+ "submitted_links": [
+  {
+   "type": "official",
+   "url": "http://kinoshitanaoko.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/kinonao"
+  },
+  {
+   "type": "eggs",
+   "url": "https://eggs.mu/artist/ss1600238"
+  }
+ ],
+ "fixed": {
+  "name": "木下直子",
+  "kana": "きのした なおこ",
+  "pref": "神奈川県"
+ },
+ "name": "木下直子",
+ "kana": "きのした なおこ",
+ "pref": "神奈川県",
+ "releases": [],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://kinoshitanaoko.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/kinonao"
+  },
+  {
+   "type": "eggs",
+   "url": "https://eggs.mu/artist/ss1600238"
+  }
+ ],
+ "updated": "2026-12-16"
+}

@@ -1,0 +1,1649 @@
+{
+ "id": 131,
+ "name": "Reol",
+ "kana": "れをる",
+ "roma": "Reol",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q60736119",
+ "mbid": "aea6ccea-deb0-44bb-886e-d91aa4c358bf",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "天井の街",
+   "kind": "Single",
+   "date": "2026-08-26",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1yMhNW7a5PeVxpk1vAeoFD"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/6802136175"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/1055791562"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/552947044"
+    }
+   ]
+  },
+  {
+   "title": "COCOON",
+   "kind": "Single",
+   "date": "2026-07-11",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/13a3coid2lL3Ke2C3DsjX2"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/6784205578"
+    }
+   ]
+  },
+  {
+   "title": "美辞学",
+   "kind": "Album",
+   "date": "2026-01-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4V0DjuDLtElbKX6WTUxvgV"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1850916200"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0FZTVQYGM"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SEXX03092B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "おとめの肖像",
+   "kind": "Single",
+   "date": "2025-12-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3abSkOFoNQtxxIJ8GhLwy8"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0G33S19SG"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SEXX03101B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "うつくしじごく",
+   "kind": "Single",
+   "date": "2025-11-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5xU2auiRThiL630ZNmAr2J"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1848822511"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0FXX67TRG"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SEXX03087B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "“No title” in NIPPON BUDOKAN",
+   "kind": "Album",
+   "date": "2025-08-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/62ILMvHIWav2sfY0yFVInw"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1831937819"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_mP8Mu0W0vB44w3D_1IpABI0LEzdUQpqfo"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0FLQ12Q3J"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/ee58d6140efc360e4f71"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SEXX03030B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/801602781"
+    }
+   ]
+  },
+  {
+   "title": "オオエドランヴ -十年物 Edition-",
+   "kind": "Single",
+   "date": "2025-06-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1w3LKIPK4EibzrjYjL7xKJ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1818753227"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0FC2FR4BH"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1027832576/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SEXX02998B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/767770991"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/440282837"
+    }
+   ]
+  },
+  {
+   "title": "レディーレ",
+   "kind": "Single",
+   "date": "2025-04-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/77Rh5Ctutvy79lYBTOwZ3b"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1806310032"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/737226661"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/427947206"
+    }
+   ]
+  },
+  {
+   "title": "SHINOBI",
+   "kind": "Single",
+   "date": "2024-12-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6wsq2IHKwcypuerFudAPv4"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1784208329"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0DPX4TF6R"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1026651818/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SEXX02758B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "秘色録",
+   "kind": "EP",
+   "date": "2024-11-13",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6wJzIYDATIbqR2vuiV72rR"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1774400359"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0DKFSNQ2Q"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2004914828/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SECL03160B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "RE RESCUE",
+   "kind": "Single",
+   "date": "2024-10-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/09trgNdBYNAfi6bKzqLFbP"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1771347833"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0DJ8BW575"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2004805209/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SEXX02729B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "ULTRA C",
+   "kind": "Single",
+   "date": "2024-09-17",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=Ju7q2a6fFns"
+    },
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1UyxLrubhJ7WYhzcsxOVgL"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1767998735"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0DGT85D2M"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1024843803/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SEXX02665B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "ディア",
+   "kind": "Single",
+   "date": "2024-08-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5N8xSxpW6ufBnobt5iMMXs"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1759333498"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0DB5SHBVS"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2004647173/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SEXX02681B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/620272761"
+    }
+   ]
+  },
+  {
+   "title": "感情御中",
+   "kind": "Single",
+   "date": "2024-03-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/68Xdvlu4LxXq1iNbxAnwh9"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1735872467"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0CY2C3F8K"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2004340752/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SEXX02627B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/560027412"
+    }
+   ]
+  },
+  {
+   "title": "Danger Danger",
+   "kind": "Single",
+   "date": "2024-01-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2XaGt4NBDuNam3h21rNsx8"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1731303099"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_n_e-_xwVqlzhi2XVTbd4V_3cWDPOVPY8U"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0CQMZPRXD"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/59cec767bfd4ef781455"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1021077869/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/KSCL03488B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "BLACK BOX",
+   "kind": "Album",
+   "date": "2023-10-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5trIdMLWO7K8XdGHeiIYJC"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1707989492"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_kDtXIQYkHPjbODwxrsmflmZjqqpNy0lRU"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0CJBS4SPP"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/462d65fdbae64e94a580"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2003765940/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SECL02926B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/489587865"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/318971738"
+    }
+   ]
+  },
+  {
+   "title": "DDD",
+   "kind": "Single",
+   "date": "2023-09-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/355oemzw9IEexonVNBzKIv"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0CJBM7T44"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1020014365/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SEXX02561B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/489559015"
+    }
+   ]
+  },
+  {
+   "title": "第六感",
+   "kind": "Single",
+   "date": "2023-08",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=uiZkYwiHRHI"
+    },
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0EbYTNRzdei4MUdRmBsUKC"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1706954487"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1019946114/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SEXX02557B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/486760985"
+    }
+   ]
+  },
+  {
+   "title": "切っ先",
+   "kind": "Single",
+   "date": "2023-06-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/28KddCjYEWJ7kAedn5omNf"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1701783234"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0CF5N1KJ4"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2003679129/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SEXX02544B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/474297475"
+    }
+   ]
+  },
+  {
+   "title": "綺羅綺羅",
+   "kind": "Single",
+   "date": "2023-05-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3hHtwgwIZklErgqC9f9A5e"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1687623866"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0C53D6RDG"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1018342471/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SEXX02505B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/440802097"
+    }
+   ]
+  },
+  {
+   "title": "COLORED DISC",
+   "kind": "EP",
+   "date": "2022-11-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5tnXnLu78XQbUW0pzpSINJ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1650909330"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2003137876/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SECL02826B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/368478577"
+    }
+   ]
+  },
+  {
+   "title": "SCORPION",
+   "kind": "Single",
+   "date": "2022-10-28",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/48sbFxmZurDZIT5p3gbeWE"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/ch/album/1649707840"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0BJ7P6H79"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb00000000029ca4bc"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/d953a3a6d5991df29b21"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1016350458/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SEXX02428B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/365884807"
+    }
+   ]
+  },
+  {
+   "title": "No title - Seaside Remix",
+   "kind": "Single",
+   "date": "2022-08-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/09ZfLnBpF3nmeLqFr8avZg"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1637055338"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_ketiW9YoIAqMgviWksD7REzmP3wku-d-4"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SEXX02397B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/340716587"
+    }
+   ]
+  },
+  {
+   "title": "煽げや尊し",
+   "kind": "Single",
+   "date": "2022-07-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/54Jl0Cvkj6wS8oJnLyCsVB"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1634172162"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1015451144/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SEXX02383B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/335070367"
+    }
+   ]
+  },
+  {
+   "title": "赤裸裸",
+   "kind": "Single",
+   "date": "2022-05-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0z33f6cNlOZvj8lGYIP3j4"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1621985877"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000100/SEXX02353B00Z_48/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/315243077"
+    }
+   ]
+  },
+  {
+   "title": "第六感",
+   "kind": "EP",
+   "date": "2021-12-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/ca/album/1597857993"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-65587_F/"
+    }
+   ]
+  },
+  {
+   "title": "The Sixth Sense",
+   "kind": "Album",
+   "date": "2021-12-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-sixth-sense/1597857993"
+    }
+   ]
+  },
+  {
+   "title": "Boy",
+   "kind": "Single",
+   "date": "2021-11-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/boy-single/1595509127"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VE5HD-36862_F/"
+    }
+   ]
+  },
+  {
+   "title": "White Midnight (Instrumental)",
+   "kind": "Single",
+   "date": "2021-08-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/white-midnight-instrumental-single/1579315338"
+    }
+   ]
+  },
+  {
+   "title": "白夜",
+   "kind": "Single",
+   "date": "2021-07-28",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=YVIvnYFsfXM"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1578425872"
+    }
+   ]
+  },
+  {
+   "title": "White Midnight",
+   "kind": "Single",
+   "date": "2021-07-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/white-midnight-single/1578425872"
+    }
+   ]
+  },
+  {
+   "title": "Q？",
+   "kind": "Single",
+   "date": "2020-11-04",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4eInzp36x0Vjaif6ic8rDf"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1536361648"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_nsXeoTuOpBA-EzHOcgttO3CSoAfJfJ6d4"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VE5HD-34670_F/"
+    }
+   ]
+  },
+  {
+   "title": "第六感",
+   "kind": "Single",
+   "date": "2020-07-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6CTOnVKQhpsL1NeJQ3XyXF"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1523255475"
+    }
+   ]
+  },
+  {
+   "title": "The Sixth Sense",
+   "kind": "Single",
+   "date": "2020-07-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-sixth-sense-single/1523255475"
+    }
+   ]
+  },
+  {
+   "title": "金字塔",
+   "kind": "Album",
+   "date": "2020-01-22",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/browse/MPREb_h5dt2WJ5tEt"
+    },
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/28fQHblx9Ff7PCe7TebXjL"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1492402477"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-65313_F/"
+    }
+   ]
+  },
+  {
+   "title": "Kinjitou",
+   "kind": "Album",
+   "date": "2020-01-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kinjitou/1492402477"
+    }
+   ]
+  },
+  {
+   "title": "HYPE MODE",
+   "kind": "Single",
+   "date": "2019-10-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6Mgm3oGkBkex2tujLkpFmh"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hype-mode-single/1481806396"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VE5HD-32462_F/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/401437697"
+    }
+   ]
+  },
+  {
+   "title": "ゆーれいずみー",
+   "kind": "Single",
+   "date": "2019-07-24",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VE5HD-32159_F/"
+    }
+   ]
+  },
+  {
+   "title": "Phanto(me)",
+   "kind": "Single",
+   "date": "2019-07-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/phanto-me-single/1472096049"
+    }
+   ]
+  },
+  {
+   "title": "文明EP",
+   "kind": "EP",
+   "date": "2019-03-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/ca/album/1454210265"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-65137_F/"
+    }
+   ]
+  },
+  {
+   "title": "Bunmei EP",
+   "kind": "Album",
+   "date": "2019-03-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bunmei-ep/1454210265"
+    }
+   ]
+  },
+  {
+   "title": "事実上",
+   "kind": "Album",
+   "date": "2018-10-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1437229799"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VEAHD-11972_F/"
+    }
+   ]
+  },
+  {
+   "title": "Jijitsujo (Special Edition)",
+   "kind": "Album",
+   "date": "2018-10-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/jijitsujo-special-edition/1437229799"
+    }
+   ]
+  },
+  {
+   "title": "SAIREN",
+   "kind": "Single",
+   "date": "2018-07-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1406349028"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1007159588/"
+    }
+   ]
+  },
+  {
+   "title": "サイサキ",
+   "kind": "Single",
+   "date": "2018-05-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/67swRpkgypHRX6WY39grp4"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1377575175"
+    }
+   ]
+  },
+  {
+   "title": "SAISAKI",
+   "kind": "Single",
+   "date": "2018-05-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/saisaki-single/1377575175"
+    }
+   ]
+  },
+  {
+   "title": "虚構集",
+   "kind": "EP",
+   "date": "2018-03-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/ca/album/1350400665"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-64954_F/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/401458387"
+    }
+   ]
+  },
+  {
+   "title": "Kyokohsyu",
+   "kind": "EP",
+   "date": "2018-03-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kyokohsyu-ep/1350400665"
+    }
+   ]
+  },
+  {
+   "title": "平面鏡",
+   "kind": "Single",
+   "date": "2018-01-09",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VE3WA-18032/"
+    }
+   ]
+  },
+  {
+   "title": "Heimenkyo",
+   "kind": "Single",
+   "date": "2018-01-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/heimenkyo-single/1327192604"
+    }
+   ]
+  },
+  {
+   "title": "ECHO",
+   "kind": "Single",
+   "date": "2016-05-13",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=LSxMaomjUPw"
+    }
+   ]
+  },
+  {
+   "title": "No Title-",
+   "kind": "Album",
+   "date": "2016-03-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/no-title/1090290698"
+    }
+   ]
+  },
+  {
+   "title": "クラブ=マジェスティ",
+   "kind": "Single",
+   "date": "2016-02-07",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=qQxnStmGcTM"
+    }
+   ]
+  },
+  {
+   "title": "脳内革命ガール",
+   "kind": "Single",
+   "date": "2015-11-22",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=UZxgZA9D_a4"
+    },
+    {
+     "type": "niconico",
+     "url": "https://www.nicovideo.jp/watch/sm27643036"
+    }
+   ]
+  },
+  {
+   "title": "WAVE",
+   "kind": "Single",
+   "date": "2015-10-20",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=36SxEHQeDi8"
+    }
+   ]
+  },
+  {
+   "title": "頓珍漢の宴",
+   "kind": "Single",
+   "date": "2015-09-30",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=-vZeGRBeE3U"
+    }
+   ]
+  },
+  {
+   "title": "極彩色",
+   "kind": "Album",
+   "date": "2015-07-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1dFNEpa096XsgJ2r6pPdyJ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1018787826"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.com/albums/B073JCK7TQ"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-64391/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/401928337"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/352065814"
+    }
+   ]
+  },
+  {
+   "title": "Gokusaishiki",
+   "kind": "Album",
+   "date": "2015-07-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/gokusaishiki/1018787826"
+    }
+   ]
+  },
+  {
+   "title": "メリュー",
+   "kind": "Single",
+   "date": "2015-06-11",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=kMlWIFca6B4"
+    }
+   ]
+  },
+  {
+   "title": "システマティック・ラヴ",
+   "kind": "Single",
+   "date": "2015-05-04",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=7XhUAO8JUQk"
+    }
+   ]
+  },
+  {
+   "title": "妄想税",
+   "kind": "Single",
+   "date": "2015-03-20",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=lYo4jUqGqAQ"
+    }
+   ]
+  },
+  {
+   "title": "ストリーミングハート",
+   "kind": "Single",
+   "date": "2014-11-23",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=DtSSkyyCdiE"
+    }
+   ]
+  },
+  {
+   "title": "レッド・パージ！！！",
+   "kind": "Single",
+   "date": "2014-10-02",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=ckXMvrFlmKY"
+    }
+   ]
+  },
+  {
+   "title": "ようかい体操第一",
+   "kind": "Single",
+   "date": "2014-08-29",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=ScKuza3I1_Q"
+    }
+   ]
+  },
+  {
+   "title": "abnormalize",
+   "kind": "Single",
+   "date": "2014-07-12",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=OqeRY0uYc18"
+    }
+   ]
+  },
+  {
+   "title": "女子高生チェーンソウデイズ",
+   "kind": "Single",
+   "date": "2014-04-18",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=nCMFMvSmp_I"
+    }
+   ]
+  },
+  {
+   "title": "LUVORATORRRRRY!",
+   "kind": "Single",
+   "date": "2014-03-09",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=p-o_bMkzOW0"
+    }
+   ]
+  },
+  {
+   "title": "LUVORATORRRRRY!",
+   "kind": "Single",
+   "date": "2014-02-22",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=LHdlw9F3KP4"
+    }
+   ]
+  },
+  {
+   "title": "毒占欲",
+   "kind": "Single",
+   "date": "2014-02-21",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=N96FtqmeFNk"
+    }
+   ]
+  },
+  {
+   "title": "DOGS",
+   "kind": "Single",
+   "date": "2014-02-21",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=sg6FzveEYr8"
+    }
+   ]
+  },
+  {
+   "title": "サイバーサンダーサイダー (ver.れをる)",
+   "kind": "Single",
+   "date": "2014-02-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B5%E3%82%A4%E3%83%90%E3%83%BC%E3%82%B5%E3%83%B3%E3%83%80%E3%83%BC%E3%82%B5%E3%82%A4%E3%83%80%E3%83%BC-ver-%E3%82%8C%E3%82%92%E3%82%8B-single/978241733"
+    }
+   ]
+  },
+  {
+   "title": "サイバーサンダーサイダー",
+   "kind": "Single",
+   "date": "2014-02-09",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=K3G00S1vaw8"
+    }
+   ]
+  },
+  {
+   "title": "リモコン",
+   "kind": "Single",
+   "date": "2014-02-03",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=6177L73_DNY"
+    }
+   ]
+  },
+  {
+   "title": "ジッタードール",
+   "kind": "Single",
+   "date": "2013-10-20",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=o5go3Es8gA8"
+    }
+   ]
+  },
+  {
+   "title": "8HIT",
+   "kind": "Single",
+   "date": "2013-09-27",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=14ZCG4cmeyo"
+    }
+   ]
+  },
+  {
+   "title": "聖槍爆裂ボーイ",
+   "kind": "Single",
+   "date": "2013-09-02",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=PDLyBGZZH7g"
+    }
+   ]
+  },
+  {
+   "title": "パレットには君がいっぱい",
+   "kind": "Single",
+   "date": "2013-08-22",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=vWqml00cjvw"
+    }
+   ]
+  },
+  {
+   "title": "cLick cRack",
+   "kind": "Single",
+   "date": "2013-07-22",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=z2xd9_MZtvQ"
+    }
+   ]
+  },
+  {
+   "title": "ラズベリー＊モンスター",
+   "kind": "Single",
+   "date": "2013-06-21",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=GfsYZ_FRJLA"
+    }
+   ]
+  },
+  {
+   "title": "ロストワンの号哭",
+   "kind": "Single",
+   "date": "2013-05-24",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=ZOaerF49taY"
+    }
+   ]
+  },
+  {
+   "title": "ぴんこすてぃっくLuv",
+   "kind": "Single",
+   "date": "2013-04-19",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=Txohsn6bHns"
+    }
+   ]
+  },
+  {
+   "title": "Sweet Devil",
+   "kind": "Single",
+   "date": "2013-03-26",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=T2vH1LVu_7M"
+    }
+   ]
+  },
+  {
+   "title": "エンヴィキャットウォーク",
+   "kind": "Single",
+   "date": "2013-02-24",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=DtqEHCa8Wio"
+    }
+   ]
+  },
+  {
+   "title": "深海シティアンダーグラウンド",
+   "kind": "Single",
+   "date": "2013-01-25",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=FEmz8b2w24M"
+    }
+   ]
+  },
+  {
+   "title": "ギガンティックO.T.N",
+   "kind": "Single",
+   "date": "2012-12-09",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=2auo4lkBvZ4"
+    }
+   ]
+  },
+  {
+   "title": "ギガンティックO.T.N (ver.れをる)",
+   "kind": "Single",
+   "date": "2012-12-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AE%E3%82%AC%E3%83%B3%E3%83%86%E3%82%A3%E3%83%83%E3%82%AFo-t-n-ver-%E3%82%8C%E3%82%92%E3%82%8B-single/798020930"
+    }
+   ]
+  },
+  {
+   "title": "小夜子",
+   "kind": "Single",
+   "date": "2012-11-20",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=aENRHKKWQwc"
+    }
+   ]
+  },
+  {
+   "title": "ネトゲ廃人シュプレヒコール",
+   "kind": "Single",
+   "date": "2012-11-20",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=xuX-9JuqQnQ"
+    }
+   ]
+  },
+  {
+   "title": "ジャバヲッキー・ジャバヲッカ",
+   "kind": "Single",
+   "date": "2012-11-20",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=4pXwG5koLsc"
+    }
+   ]
+  },
+  {
+   "title": "ゆるふわ樹海ガール",
+   "kind": "Single",
+   "date": "2012-11-20",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=IkyPpjhWJaQ"
+    }
+   ]
+  },
+  {
+   "title": "いーあるふぁんくらぶ",
+   "kind": "Single",
+   "date": "2012-11-20",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=FH6gvjOS8eY"
+    }
+   ]
+  },
+  {
+   "title": "magician's operation",
+   "kind": "Single",
+   "date": "2012-11-20",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=40sYUYQiwpA"
+    }
+   ]
+  },
+  {
+   "title": "lllトゥルティンアンテナlll",
+   "kind": "Single",
+   "date": "2012-11-20",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=P_-LAnuu9z0"
+    }
+   ]
+  },
+  {
+   "title": "WAVE",
+   "kind": "Single",
+   "date": "2012-11-20",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=5gjJ7Y9xGhk"
+    }
+   ]
+  }
+ ],
+ "icon": null,
+ "links": [
+  {
+   "type": "official",
+   "url": "https://www.jvcmusic.co.jp/-/Artist/A025153.html"
+  },
+  {
+   "type": "official",
+   "url": "https://www.reol.jp/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/RRReol"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/RRReol_Official"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/rrreol999/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@rrreol999"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCB6pJFaFByws3dQj4AdLdyA"
+  },
+  {
+   "type": "niconico",
+   "url": "https://www.nicovideo.jp/user/16253346"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/1qIb1y5bDyipJ9bmnfkuBS"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1163095812"
+  },
+  {
+   "type": "amazon",
+   "url": "https://music.amazon.co.jp/artists/B01LZBTWCM"
+  },
+  {
+   "type": "line",
+   "url": "https://music.line.me/artist/mi00000000066ccfe7"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/49469512"
+  },
+  {
+   "type": "tidal",
+   "url": "https://tidal.com/artist/10449431"
+  },
+  {
+   "type": "soundcloud",
+   "url": "https://soundcloud.com/reolch"
+  }
+ ],
+ "updated": "2026-12-16"
+}

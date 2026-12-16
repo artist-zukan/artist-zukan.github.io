@@ -1,0 +1,155 @@
+{
+ "id": 106,
+ "name": "新山詩織",
+ "kana": "にいやま しおり",
+ "roma": "Shiori Niiyama",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "埼玉県",
+ "qid": "Q11502012",
+ "mbid": "a7a33067-8290-4531-9181-6bfb5f36edbc",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "I’m Here",
+   "kind": "EP",
+   "date": "2022-04-06",
+   "links": []
+  },
+  {
+   "title": "しおりごと —BEST—",
+   "kind": "Album",
+   "date": "2018-01-31",
+   "links": []
+  },
+  {
+   "title": "さよなら私の恋心",
+   "kind": "Single",
+   "date": "2017-09-06",
+   "links": []
+  },
+  {
+   "title": "ファインダーの向こう",
+   "kind": "Album",
+   "date": "2016-11-30",
+   "links": []
+  },
+  {
+   "title": "あたしはあたしのままで / 恋の中",
+   "kind": "Single",
+   "date": "2016-06-29",
+   "links": []
+  },
+  {
+   "title": "恋の中",
+   "kind": "Single",
+   "date": "2016-04-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1105846229"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000029/4943566170359/"
+    }
+   ]
+  },
+  {
+   "title": "隣の行方",
+   "kind": "Single",
+   "date": "2016-02-10",
+   "links": []
+  },
+  {
+   "title": "ハローグッバイ",
+   "kind": "Album",
+   "date": "2015-06-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1001426248"
+    }
+   ]
+  },
+  {
+   "title": "ありがとう",
+   "kind": "Single",
+   "date": "2015-03-18",
+   "links": []
+  },
+  {
+   "title": "絶対",
+   "kind": "Single",
+   "date": "2014-12-03",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2E1sMdw2mTYbLJJIuzB3GS"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/940539137"
+    }
+   ]
+  },
+  {
+   "title": "しおり",
+   "kind": "Album",
+   "date": "2014-03-26",
+   "links": []
+  },
+  {
+   "title": "今 ここにいる",
+   "kind": "Single",
+   "date": "2014-02-12",
+   "links": []
+  },
+  {
+   "title": "ひとりごと",
+   "kind": "Single",
+   "date": "2013-11-13",
+   "links": []
+  },
+  {
+   "title": "Don’t Cry",
+   "kind": "Single",
+   "date": "2013-07-10",
+   "links": []
+  },
+  {
+   "title": "ゆれるユレル",
+   "kind": "Single",
+   "date": "2013-04-17",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://niiyama-shiori.com/"
+  },
+  {
+   "type": "official",
+   "url": "http://ip.tosp.co.jp/p.asp?I=niiyama_shiori"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/niiyama-shiori"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/niiyama_shiori"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UC8-TpuwaJF7s_9MeOlVhUVA"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%B1%B1%E8%A9%A9%E7%B9%94"
+  }
+ ],
+ "updated": "2026-12-16"
+}

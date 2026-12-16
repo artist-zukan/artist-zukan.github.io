@@ -1,0 +1,115 @@
+{
+ "id": 118,
+ "name": "瀬川あやか",
+ "kana": "せがわ あやか",
+ "roma": "Ayaka Segawa",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q28688889",
+ "mbid": "2119d69f-59e9-4d20-bfc8-10e8c0670fc6",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "Lovin' you",
+   "kind": "Single",
+   "date": "2025-08-08",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6fdimV7KyllsfGludEZXYM"
+    }
+   ]
+  },
+  {
+   "title": "Sprinkler",
+   "kind": "Album",
+   "date": "2021-07-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5ocIGf2a1B1Wkg7roTCx73"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000799505/"
+    }
+   ]
+  },
+  {
+   "title": "Tender",
+   "kind": "Album",
+   "date": "2019-02-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2IMGS0a9fQRa7DKtCNUijN"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000504605/"
+    }
+   ]
+  },
+  {
+   "title": "センチメンタル",
+   "kind": "Album",
+   "date": "2018-03-21",
+   "links": []
+  },
+  {
+   "title": "恋の知らせ",
+   "kind": "Single",
+   "date": "2016-10-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1156489938"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCCA-04438/"
+    }
+   ]
+  },
+  {
+   "title": "夢日和",
+   "kind": "Single",
+   "date": "2016-06-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1117325735"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCCA-70476/"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://aya-web.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/segaaaaal"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/segawa_ayaka/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/@Official-bh2ws"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E7%80%AC%E5%B7%9D%E3%81%82%E3%82%84%E3%81%8B"
+  }
+ ],
+ "updated": "2026-12-16"
+}

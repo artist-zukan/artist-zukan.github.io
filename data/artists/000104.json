@@ -1,0 +1,735 @@
+{
+ "id": 104,
+ "name": "藤原さくら",
+ "kana": "ふじわら さくら",
+ "roma": "Sakura Fujiwara",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "福岡県",
+ "qid": "Q17687371",
+ "mbid": "3856ff22-e814-440e-b6fa-a760d11a877e",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "pajama songs",
+   "kind": "Album",
+   "date": "2026-12-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/pajama-songs/6833451354"
+    }
+   ]
+  },
+  {
+   "title": "一日の終わりに (feat. Chawool)",
+   "kind": "Single",
+   "date": "2026-11-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%B8%80%E6%97%A5%E3%81%AE%E7%B5%82%E3%82%8F%E3%82%8A%E3%81%AB-feat-chawool-single/6826236095"
+    }
+   ]
+  },
+  {
+   "title": "サーカスナイト",
+   "kind": "Single",
+   "date": "2026-10-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B5%E3%83%BC%E3%82%AB%E3%82%B9%E3%83%8A%E3%82%A4%E3%83%88-single/6820875795"
+    }
+   ]
+  },
+  {
+   "title": "Pipes of Peace",
+   "kind": "Single",
+   "date": "2026-09-30",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3BYVEkwathj9avFXTmFI45"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/6809701933"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/1073529782"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/559323361"
+    }
+   ]
+  },
+  {
+   "title": "new world",
+   "kind": "Single",
+   "date": "2026-06-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/new-world-single/6776583909"
+    }
+   ]
+  },
+  {
+   "title": "uku",
+   "kind": "Album",
+   "date": "2026-02-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/uku/1870554163"
+    }
+   ]
+  },
+  {
+   "title": "OK",
+   "kind": "Single",
+   "date": "2025-12-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ok-single/1857587297"
+    }
+   ]
+  },
+  {
+   "title": "Two of Me (From \"Star Wars: Visions Vol. 3 - BLACK\")",
+   "kind": "Single",
+   "date": "2025-10-31",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/45WO6jELMPfhOh5aGGi46X"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1848415248"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/843907152"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/469178934"
+    }
+   ]
+  },
+  {
+   "title": "scent of the time",
+   "kind": "Single",
+   "date": "2025-10-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/scent-of-the-time-single/1843608477"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/831314251"
+    }
+   ]
+  },
+  {
+   "title": "Angel",
+   "kind": "Single",
+   "date": "2025-06-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/angel-single/1818764526"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/767795641"
+    }
+   ]
+  },
+  {
+   "title": "wood mood (live at NHK Hall, 2024)",
+   "kind": "Album",
+   "date": "2024-12-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/wood-mood-live-at-nhk-hall-2024/1783114321"
+    }
+   ]
+  },
+  {
+   "title": "wood mood (live at NHK Hall)",
+   "kind": "Album",
+   "date": "2024-12-25",
+   "links": [
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/678833751"
+    }
+   ]
+  },
+  {
+   "title": "初恋のにおい",
+   "kind": "Single",
+   "date": "2024-05-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1745236850"
+    }
+   ]
+  },
+  {
+   "title": "wood mood",
+   "kind": "Album",
+   "date": "2024-04-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/wood-mood/1734749137"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/556753022"
+    }
+   ]
+  },
+  {
+   "title": "sunshine",
+   "kind": "Single",
+   "date": "2024-01-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sunshine-single/1737945706"
+    }
+   ]
+  },
+  {
+   "title": "daybreak",
+   "kind": "Single",
+   "date": "2023-10-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/daybreak-single/1737945285"
+    }
+   ]
+  },
+  {
+   "title": "AIRPORT",
+   "kind": "Album",
+   "date": "2023-05-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/025EE81TmzGA11OpBbKuoI"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1682432630"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-65820/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/434466107"
+    }
+   ]
+  },
+  {
+   "title": "Movie",
+   "kind": "Single",
+   "date": "2023-04-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/movie-single/1680426799"
+    }
+   ]
+  },
+  {
+   "title": "Blink",
+   "kind": "EP",
+   "date": "2022-11-09",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2S3jWaGHznX4BPiRZJThWe"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/blink-ep/1646916044"
+    }
+   ]
+  },
+  {
+   "title": "The Moon × 星なんて言わず",
+   "kind": "Single",
+   "date": "2022-09-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2aMZjasuLppWmJiFE7g8MN"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000013/COKM-44054/"
+    }
+   ]
+  },
+  {
+   "title": "Latamunica (Acoustic 2022)",
+   "kind": "Single",
+   "date": "2022-09-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/latamunica-acoustic-2022-single/1638825575"
+    }
+   ]
+  },
+  {
+   "title": "My Life",
+   "kind": "Single",
+   "date": "2022-03-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5hrUqAJ5WdoHblLEg7CVlL"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/my-life-single/1613108398"
+    }
+   ]
+  },
+  {
+   "title": "Mother",
+   "kind": "Single",
+   "date": "2021-09-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mother-single/1580059730"
+    }
+   ]
+  },
+  {
+   "title": "[Supermarket] Live 2021 At Nakano Sunplaza",
+   "kind": "Album",
+   "date": "2021-08-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/supermarket-live-2021-at-nakano-sunplaza/1578444622"
+    }
+   ]
+  },
+  {
+   "title": "Kimiwa Tennenshoku",
+   "kind": "Single",
+   "date": "2021-05-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kimiwa-tennenshoku-single/1567326100"
+    }
+   ]
+  },
+  {
+   "title": "Kirakira",
+   "kind": "Single",
+   "date": "2021-04-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kirakira-single/1559202677"
+    }
+   ]
+  },
+  {
+   "title": "SUPERMARKET",
+   "kind": "Album",
+   "date": "2020-10-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5RFQeZyK2dQb4MhdKx0XXq"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1531658790"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/401438047"
+    }
+   ]
+  },
+  {
+   "title": "Monster",
+   "kind": "Single",
+   "date": "2020-07-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/monster-single/1523255251"
+    }
+   ]
+  },
+  {
+   "title": "Waver",
+   "kind": "Single",
+   "date": "2020-05-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/waver-single/1508931407"
+    }
+   ]
+  },
+  {
+   "title": "Twilight",
+   "kind": "Single",
+   "date": "2020-02-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/twilight-single/1496565501"
+    }
+   ]
+  },
+  {
+   "title": "Ami",
+   "kind": "Single",
+   "date": "2020-02-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ami-single/1496565705"
+    }
+   ]
+  },
+  {
+   "title": "Sweet Dreams",
+   "kind": "Single",
+   "date": "2019-09-04",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4CHJt8kEMOx2QbB3YOEFZf"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VE3WA-18487/"
+    }
+   ]
+  },
+  {
+   "title": "red",
+   "kind": "EP",
+   "date": "2018-09-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/red-ep/1434264235"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-65038_F/"
+    }
+   ]
+  },
+  {
+   "title": "NEW DAY",
+   "kind": "Single",
+   "date": "2018-08-08",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4pKZ89TlY81PwCmQggNeKe"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/new-day-single/1415581405"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VE5HD-29872_F/"
+    }
+   ]
+  },
+  {
+   "title": "green",
+   "kind": "EP",
+   "date": "2018-06-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/green-ep/1384415539"
+    }
+   ]
+  },
+  {
+   "title": "それを強さと呼びたい ～2018ver.～",
+   "kind": "Single",
+   "date": "2018-06-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7mN3ozNgT1nyL2WrKvUL5m"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000029/4943566171080/"
+    }
+   ]
+  },
+  {
+   "title": "When It Begins Tob Get Dark",
+   "kind": "Single",
+   "date": "2018-05-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/when-it-begins-tob-get-dark-single/1377572739"
+    }
+   ]
+  },
+  {
+   "title": "The Moon",
+   "kind": "Single",
+   "date": "2018-02-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3goHvNnTtAc9tjR7omOQV5"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1339000843"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VEAHD-11795_F/"
+    }
+   ]
+  },
+  {
+   "title": "恋のはじまり",
+   "kind": "Single",
+   "date": "2017-09-27",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VE5HD-27512_F/"
+    }
+   ]
+  },
+  {
+   "title": "それを強さと呼びたい 〜2017ver.〜",
+   "kind": "Single",
+   "date": "2017-06-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1245052142"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000029/4943566231722/"
+    }
+   ]
+  },
+  {
+   "title": "Someday / 春の歌",
+   "kind": "Single",
+   "date": "2017-03-29",
+   "links": []
+  },
+  {
+   "title": "Someday / Haru no Uta",
+   "kind": "EP",
+   "date": "2017-03-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/someday-haru-no-uta-ep/1203190303"
+    }
+   ]
+  },
+  {
+   "title": "Play",
+   "kind": "Album",
+   "date": "2017",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/play/1226331863"
+    }
+   ]
+  },
+  {
+   "title": "Soup",
+   "kind": "Single",
+   "date": "2016-05-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1114675535"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A1004409904/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-37177_F/"
+    }
+   ]
+  },
+  {
+   "title": "good morning",
+   "kind": "Album",
+   "date": "2016-02-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/good-morning/1076884528"
+    }
+   ]
+  },
+  {
+   "title": "Kawaii",
+   "kind": "Single",
+   "date": "2015-12-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kawaii-single/1063971561"
+    }
+   ]
+  },
+  {
+   "title": "それを強さと呼びたい 〜2015ver.〜",
+   "kind": "Single",
+   "date": "2015-07-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1021530687"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000029/4943566170229/"
+    }
+   ]
+  },
+  {
+   "title": "à la carte",
+   "kind": "EP",
+   "date": "2015-03-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%C3%A0-la-carte-ep/965113134"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/399883097"
+    }
+   ]
+  },
+  {
+   "title": "Just one girl",
+   "kind": "Single",
+   "date": "2015-02-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/just-one-girl-single/958507097"
+    }
+   ]
+  },
+  {
+   "title": "それを強さと呼びたい",
+   "kind": "Single",
+   "date": "2014-07-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id902315192"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000029/4943566230022/"
+    }
+   ]
+  },
+  {
+   "title": "full Bloom",
+   "kind": "Album",
+   "date": "2014-03-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/full-bloom/824050368"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174203ae10b69f51e0662740681",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.fujiwarasakura.com/"
+  },
+  {
+   "type": "official",
+   "url": "http://artist.amuse.co.jp/artist/fujiwara_sakura"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/MammothSakura"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/mammothsakura/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@sakurafujiwara_official"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/Sakura.Fujiwara.Official"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UC1_-qKnEhVJ-k77YRyR2Ciw"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/5tvnQkP9zNAqYW2YKYk1Et"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/824050375"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E8%97%A4%E5%8E%9F%E3%81%95%E3%81%8F%E3%82%89"
+  }
+ ],
+ "updated": "2026-12-16"
+}

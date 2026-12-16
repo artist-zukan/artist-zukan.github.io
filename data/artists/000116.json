@@ -1,0 +1,802 @@
+{
+ "id": 116,
+ "name": "ハジ→",
+ "kana": "はじー",
+ "roma": "hazzie",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "宮城県",
+ "qid": "Q11326339",
+ "mbid": "cceb0e83-51d5-4eb1-a844-183825280c28",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "That's Hajibum.",
+   "kind": "Album",
+   "date": "2026-11-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/thats-hajibum/6827866277"
+    }
+   ]
+  },
+  {
+   "title": "Isshoni.",
+   "kind": "Single",
+   "date": "2026-08-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/isshoni-single/6794600818"
+    }
+   ]
+  },
+  {
+   "title": "AiBow",
+   "kind": "Single",
+   "date": "2026-03-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/aibow-single/1878024957"
+    }
+   ]
+  },
+  {
+   "title": "Hazzie's Vibes.",
+   "kind": "EP",
+   "date": "2025-10-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hazzies-vibes-ep/1843263978"
+    }
+   ]
+  },
+  {
+   "title": "Anta_no_santa.",
+   "kind": "Single",
+   "date": "2025-08-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/anta-no-santa-single/1831167138"
+    }
+   ]
+  },
+  {
+   "title": "Anta_no_santa. (Edit Ver.)",
+   "kind": "Single",
+   "date": "2025-08-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/anta-no-santa-edit-ver-single/1831453041"
+    }
+   ]
+  },
+  {
+   "title": "U&I",
+   "kind": "Single",
+   "date": "2024-10-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/u-i-single/1773015324"
+    }
+   ]
+  },
+  {
+   "title": "Nananananana",
+   "kind": "Single",
+   "date": "2024-07-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nananananana-single/1755110883"
+    }
+   ]
+  },
+  {
+   "title": "Nananananana (3.2.1 Version)",
+   "kind": "Single",
+   "date": "2024-07-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nananananana-3-2-1-version-single/1756858305"
+    }
+   ]
+  },
+  {
+   "title": "Cho Hbd (Happy New Year 2024 Demo Ver.)",
+   "kind": "Single",
+   "date": "2024-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cho-hbd-happy-new-year-2024-demo-ver-single/1723547722"
+    }
+   ]
+  },
+  {
+   "title": "My Love.",
+   "kind": "Single",
+   "date": "2023-11-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/my-love-single/1715657754"
+    }
+   ]
+  },
+  {
+   "title": "ShuwaShuwa",
+   "kind": "Single",
+   "date": "2023-09-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shuwashuwa-single/1706971105"
+    }
+   ]
+  },
+  {
+   "title": "Why -We'll Fall in Love Again-",
+   "kind": "EP",
+   "date": "2023-08-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/why-well-fall-in-love-again-ep/1700044537"
+    }
+   ]
+  },
+  {
+   "title": "Kamimen",
+   "kind": "Single",
+   "date": "2023-08-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kamimen-single/1700485670"
+    }
+   ]
+  },
+  {
+   "title": "Why -We'll Fall in Love Again- (-Short Tracks-)",
+   "kind": "EP",
+   "date": "2023-07-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/why-well-fall-in-love-again-short-tracks-ep/1699165497"
+    }
+   ]
+  },
+  {
+   "title": "Anniversary。",
+   "kind": "Single",
+   "date": "2023-04-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/anniversary-single/1678940100"
+    }
+   ]
+  },
+  {
+   "title": "Muteki",
+   "kind": "Single",
+   "date": "2023-04-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/muteki-single/1698678208"
+    }
+   ]
+  },
+  {
+   "title": "Rainennonatsu (feat. Devincy) [Next Summer Remix]",
+   "kind": "Single",
+   "date": "2021-09-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rainennonatsu-feat-devincy-next-summer-remix-single/1654855960"
+    }
+   ]
+  },
+  {
+   "title": "Rainennonatsu",
+   "kind": "Single",
+   "date": "2021-08-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rainennonatsu-single/1654859827"
+    }
+   ]
+  },
+  {
+   "title": "SDGs for LIFE。",
+   "kind": "Single",
+   "date": "2020-06-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sdgs-for-life-single/1517868552"
+    }
+   ]
+  },
+  {
+   "title": "∞ 4 YOU。",
+   "kind": "Album",
+   "date": "2019-12-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/4-you/1491044461"
+    }
+   ]
+  },
+  {
+   "title": "進→行→努→力。 (ちょこっとVer)",
+   "kind": "Single",
+   "date": "2019-09-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%80%B2-%E8%A1%8C-%E5%8A%AA-%E5%8A%9B-%E3%81%A1%E3%82%87%E3%81%93%E3%81%A3%E3%81%A8ver-single/1479332794"
+    }
+   ]
+  },
+  {
+   "title": "進→行→努→力。",
+   "kind": "Single",
+   "date": "2019-09-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%80%B2-%E8%A1%8C-%E5%8A%AA-%E5%8A%9B-single/1480087739"
+    }
+   ]
+  },
+  {
+   "title": "AoZora快晴♪♪。",
+   "kind": "Single",
+   "date": "2019-08-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/aozora%E5%BF%AB%E6%99%B4-single/1475224723"
+    }
+   ]
+  },
+  {
+   "title": "おまえに。",
+   "kind": "Album",
+   "date": "2019-06-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%8A%E3%81%BE%E3%81%88%E3%81%AB-single/408608326"
+    }
+   ]
+  },
+  {
+   "title": "Cho Hazibamu The Final. - Saraba Heisei -",
+   "kind": "Album",
+   "date": "2018-12-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cho-hazibamu-the-final-saraba-heisei/1442065478"
+    }
+   ]
+  },
+  {
+   "title": "Kataomoi.",
+   "kind": "Single",
+   "date": "2018-10-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kataomoi-single/1436149840"
+    }
+   ]
+  },
+  {
+   "title": "Ano Sorawo Miagenagara.",
+   "kind": "Single",
+   "date": "2018-08-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ano-sorawo-miagenagara-single/1424750412"
+    }
+   ]
+  },
+  {
+   "title": "Collabo de Hazzie Best",
+   "kind": "Album",
+   "date": "2017-12-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/collabo-de-hazzie-best/1440909090"
+    }
+   ]
+  },
+  {
+   "title": "Koino Yume (feat. Erica)",
+   "kind": "Single",
+   "date": "2017-09-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/koino-yume-feat-erica-single/1444278965"
+    }
+   ]
+  },
+  {
+   "title": "Michi",
+   "kind": "Single",
+   "date": "2017-06-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/michi-single/1444269698"
+    }
+   ]
+  },
+  {
+   "title": "道。",
+   "kind": "Single",
+   "date": "2017-06-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1244919640"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602557755510/"
+    }
+   ]
+  },
+  {
+   "title": "応援歌メドレー",
+   "kind": "Single",
+   "date": "2017-06-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1244916021"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602557741599/"
+    }
+   ]
+  },
+  {
+   "title": "\"Cheer\" Medley",
+   "kind": "Single",
+   "date": "2017-06-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cheer-medley-single/1444332202"
+    }
+   ]
+  },
+  {
+   "title": "超ハジバム3。",
+   "kind": "Album",
+   "date": "2016-10-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2n850JpuIRZ82AjvtIdhlU"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1444214363"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/14207342"
+    }
+   ]
+  },
+  {
+   "title": "Cho Hajibamu 3",
+   "kind": "Album",
+   "date": "2016-10-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cho-hajibamu-3/1444214363"
+    }
+   ]
+  },
+  {
+   "title": "Dreamland. (feat. RED RICE & Cico)",
+   "kind": "Single",
+   "date": "2016-08-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dreamland-feat-red-rice-cico-single/1445281556"
+    }
+   ]
+  },
+  {
+   "title": "Kizuna.",
+   "kind": "Single",
+   "date": "2016-02-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kizuna-single/1445319190"
+    }
+   ]
+  },
+  {
+   "title": "絆。",
+   "kind": "Single",
+   "date": "2016-02-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1077712502"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00600406686596/"
+    }
+   ]
+  },
+  {
+   "title": "あなたと明日も",
+   "kind": "Single",
+   "date": "2015-10-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1044930958"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A1002896997/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00600406635488/"
+    }
+   ]
+  },
+  {
+   "title": "Hazi Best",
+   "kind": "Album",
+   "date": "2015-10-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hazi-best/1440635251"
+    }
+   ]
+  },
+  {
+   "title": "君と。",
+   "kind": "Single",
+   "date": "2015-04-01",
+   "links": []
+  },
+  {
+   "title": "Kimito.",
+   "kind": "Single",
+   "date": "2015-04-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kimito-single/1445308724"
+    }
+   ]
+  },
+  {
+   "title": "Cho Hajibamu 2。",
+   "kind": "Album",
+   "date": "2014-08-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cho-hajibamu-2/1485215968"
+    }
+   ]
+  },
+  {
+   "title": "sumire。",
+   "kind": "Single",
+   "date": "2014-07-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id885163987"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00600406470867/"
+    }
+   ]
+  },
+  {
+   "title": "めっちゃ☆ハジバム。+1",
+   "kind": "Album",
+   "date": "2014-04-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%81%E3%81%A3%E3%81%A1%E3%82%83-%E3%83%8F%E3%82%B8%E3%83%90%E3%83%A0-1/852244392"
+    }
+   ]
+  },
+  {
+   "title": "Sotsugyo Sayonara",
+   "kind": "EP",
+   "date": "2014-03-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sotsugyo-sayonara-ep/1445307969"
+    }
+   ]
+  },
+  {
+   "title": "卒業サヨナラ。",
+   "kind": "Single",
+   "date": "2014-03-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id825625322"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/30354322/"
+    }
+   ]
+  },
+  {
+   "title": "White Winter Love。",
+   "kind": "Single",
+   "date": "2013-12-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/white-winter-love-ep/1445317098"
+    }
+   ]
+  },
+  {
+   "title": "超ハジバム。",
+   "kind": "Album",
+   "date": "2013-08-14",
+   "links": []
+  },
+  {
+   "title": "Cho Hazibamu",
+   "kind": "Album",
+   "date": "2013-08-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cho-hazibamu/1485215911"
+    }
+   ]
+  },
+  {
+   "title": "For You.",
+   "kind": "EP",
+   "date": "2013-07-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/for-you-ep/1445303332"
+    }
+   ]
+  },
+  {
+   "title": "ぱぴぷぺぱーり→。",
+   "kind": "Single",
+   "date": "2013-05-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1445155118"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00600406310361/"
+    }
+   ]
+  },
+  {
+   "title": "Papipupepa-Ri-",
+   "kind": "Single",
+   "date": "2013-05-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/papipupepa-ri-single/1445155118"
+    }
+   ]
+  },
+  {
+   "title": "Only One。",
+   "kind": "Single",
+   "date": "2013-03-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/only-one-ep/1445145668"
+    }
+   ]
+  },
+  {
+   "title": "ハジバム3。",
+   "kind": "Album",
+   "date": "2012-08-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%8F%E3%82%B8%E3%83%90%E3%83%A03/545931645"
+    }
+   ]
+  },
+  {
+   "title": "あなた。",
+   "kind": "Single",
+   "date": "2012-07-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%81%AA%E3%81%9F-single/537535941"
+    }
+   ]
+  },
+  {
+   "title": "ずっと｡",
+   "kind": "Single",
+   "date": "2012-04-11",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5HgFGVoRvigQfSutGF0I10"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%9A%E3%81%A3%E3%81%A8-single/505446261"
+    }
+   ]
+  },
+  {
+   "title": "ハジバム2。",
+   "kind": "Album",
+   "date": "2011-08-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%8F%E3%82%B8%E3%83%90%E3%83%A02/459694861"
+    }
+   ]
+  },
+  {
+   "title": "たからもの。(feat. SA.RI.NA)",
+   "kind": "Single",
+   "date": "2011-07-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%9F%E3%81%8B%E3%82%89%E3%82%82%E3%81%AE-feat-sa-ri-na-single/449845226"
+    }
+   ]
+  },
+  {
+   "title": "証。",
+   "kind": "Album",
+   "date": "2011-04-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%A8%BC/429115313"
+    }
+   ]
+  },
+  {
+   "title": "春色。 / 証。",
+   "kind": "Single",
+   "date": "2011-04-20",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/VNS-0004/"
+    }
+   ]
+  },
+  {
+   "title": "春色。",
+   "kind": "Single",
+   "date": "2011-04-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%98%A5%E8%89%B2-single/427921429"
+    }
+   ]
+  },
+  {
+   "title": "人生は素晴らしい物語。(Dear Japan Remix)",
+   "kind": "Single",
+   "date": "2011-04-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%BA%BA%E7%94%9F%E3%81%AF%E7%B4%A0%E6%99%B4%E3%82%89%E3%81%97%E3%81%84%E7%89%A9%E8%AA%9E-dear-japan-remix-single/438399813"
+    }
+   ]
+  },
+  {
+   "title": "指輪と合鍵。(feat. Ai From RSP)",
+   "kind": "Single",
+   "date": "2011-01-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%8C%87%E8%BC%AA%E3%81%A8%E5%90%88%E9%8D%B5-feat-ai-from-rsp-single/408610524"
+    }
+   ]
+  },
+  {
+   "title": "ハジバム。",
+   "kind": "Album",
+   "date": "2011-01-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%8F%E3%82%B8%E3%83%90%E3%83%A0/408609934"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://hazzie.info/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/hazzie3"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/hazzie840/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/hazzie.official"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/408608328"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%82%B8%E2%86%92"
+  }
+ ],
+ "updated": "2026-12-16"
+}

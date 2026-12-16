@@ -1,0 +1,35 @@
+{
+ "id": 92,
+ "added": "2026-12-16",
+ "genres": [
+  "ssw"
+ ],
+ "submitted_links": [
+  {
+   "type": "x",
+   "url": "https://x.com/chon_milk"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCfrpvTHs6a-BTNBwT_b05Qg"
+  }
+ ],
+ "fixed": {
+  "name": "名無弾",
+  "kana": "ななし だん"
+ },
+ "name": "名無弾",
+ "kana": "ななし だん",
+ "releases": [],
+ "links": [
+  {
+   "type": "x",
+   "url": "https://x.com/chon_milk"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCfrpvTHs6a-BTNBwT_b05Qg"
+  }
+ ],
+ "updated": "2026-12-16"
+}

@@ -1,0 +1,59 @@
+{
+ "id": 93,
+ "added": "2026-12-16",
+ "genres": [
+  "ssw"
+ ],
+ "submitted_links": [
+  {
+   "type": "official",
+   "url": "https://saitomari.net/"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/saitomari-blog/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/mappeneko"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/mappeneko/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCF4TDKYVuawQABHVsF1DdCA"
+  }
+ ],
+ "fixed": {
+  "name": "斉藤麻里",
+  "kana": "さいとう まり"
+ },
+ "name": "斉藤麻里",
+ "kana": "さいとう まり",
+ "releases": [],
+ "links": [
+  {
+   "type": "official",
+   "url": "https://saitomari.net/"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/saitomari-blog/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/mappeneko"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/mappeneko/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCF4TDKYVuawQABHVsF1DdCA"
+  }
+ ],
+ "updated": "2026-12-16"
+}

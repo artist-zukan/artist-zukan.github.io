@@ -1,0 +1,134 @@
+{
+ "id": 115,
+ "name": "宮崎奈穂子",
+ "kana": "みやざき なほこ",
+ "roma": "Nahoko Miyazaki",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "東京都",
+ "qid": "Q8966859",
+ "mbid": "00ecc038-f4b2-48d9-b17a-9eca36be5205",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "Love Forever",
+   "kind": "Single",
+   "date": "2025-11-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0kZbMgCCuY56mTFfFEBTOm"
+    }
+   ]
+  },
+  {
+   "title": "Circulation",
+   "kind": "Album",
+   "date": "2024-05-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/07Ds7CcbKn7d0YLstBQpGX"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0001195676/"
+    }
+   ]
+  },
+  {
+   "title": "To the beginning",
+   "kind": "Album",
+   "date": "2018-06-20",
+   "links": []
+  },
+  {
+   "title": "Milestone",
+   "kind": "Album",
+   "date": "2017-04-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/38RXdThn3tTu4K9i0HMc1q"
+    }
+   ]
+  },
+  {
+   "title": "歌こよみ365 Real intention〜夢に歌えば〜",
+   "kind": "Album",
+   "date": "2013-08-21",
+   "links": []
+  },
+  {
+   "title": "歌こよみ365 Women〜夢に歌えば〜",
+   "kind": "Album",
+   "date": "2013-06-12",
+   "links": []
+  },
+  {
+   "title": "歌こよみ365 春編Album〜夢に歌えば〜",
+   "kind": "Album",
+   "date": "2013-05-02",
+   "links": []
+  },
+  {
+   "title": "歌こよみ365 早春編",
+   "kind": "Album",
+   "date": "2013-04-10",
+   "links": []
+  },
+  {
+   "title": "Passion Mission Action〜SAORIのように〜",
+   "kind": "Album",
+   "date": "2012-12-25",
+   "links": []
+  },
+  {
+   "title": "未来人",
+   "kind": "Single",
+   "date": "2009-11-18",
+   "links": []
+  },
+  {
+   "title": "おやすみなさい。",
+   "kind": "Single",
+   "date": "2008-03-07",
+   "links": []
+  },
+  {
+   "title": "優しい青",
+   "kind": "Single",
+   "date": "2007-10-05",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023bbd8eeb82c5b7b82e043f50",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.miyazakinahoko.jp/"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/miyazaki-nahoko/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/miyazakinahoko"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@miyazakinahoko"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/1maywwT3S8N07lYj3rKhY9"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%B4%8E%E5%A5%88%E7%A9%82%E5%AD%90"
+  }
+ ],
+ "updated": "2026-12-16"
+}

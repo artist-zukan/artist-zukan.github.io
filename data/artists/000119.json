@@ -1,0 +1,112 @@
+{
+ "id": 119,
+ "name": "広沢タダシ",
+ "kana": "ひろさわ タダシ",
+ "roma": "Tadashi Hirosawa",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "大阪府",
+ "qid": "Q11485483",
+ "mbid": "2266d13a-973e-4d5b-bbd1-fed6bb9d8198",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "birth",
+   "kind": "Album",
+   "date": "2013-06-05",
+   "links": []
+  },
+  {
+   "title": "ジャメヴ",
+   "kind": "Album",
+   "date": "2011-09-28",
+   "links": []
+  },
+  {
+   "title": "雷鳴",
+   "kind": "Album",
+   "date": "2010-10-06",
+   "links": []
+  },
+  {
+   "title": "Baby, it’s time",
+   "kind": "Single",
+   "date": "2008-12-03",
+   "links": []
+  },
+  {
+   "title": "サフランの花火",
+   "kind": "Single",
+   "date": "2007-12-21",
+   "links": []
+  },
+  {
+   "title": "アイヲシル",
+   "kind": "Album",
+   "date": "2007-06-20",
+   "links": []
+  },
+  {
+   "title": "虹のつづき／桜の絨毯に乗って",
+   "kind": "Single",
+   "date": "2007-01-24",
+   "links": []
+  },
+  {
+   "title": "869本目のアーチ",
+   "kind": "Album",
+   "date": "2006-06-07",
+   "links": []
+  },
+  {
+   "title": "右手に夕焼け　左手に朝焼け",
+   "kind": "Single",
+   "date": "2006-05-10",
+   "links": []
+  },
+  {
+   "title": "FRIENDS UNPLUGGED",
+   "kind": "Album",
+   "date": "2003-11-27",
+   "links": []
+  },
+  {
+   "title": "理想郷",
+   "kind": "Album",
+   "date": "2003-02-26",
+   "links": []
+  },
+  {
+   "title": "星空の向こう側",
+   "kind": "Single",
+   "date": "2003-01-16",
+   "links": []
+  },
+  {
+   "title": "愛の時代",
+   "kind": "Album",
+   "date": "2000-07-01",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.hirosawatadashi.com"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/hirosawatadashi"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/tadashi.hirosawa"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E6%B2%A2%E3%82%BF%E3%83%80%E3%82%B7"
+  }
+ ],
+ "updated": "2026-12-16"
+}

@@ -1,0 +1,587 @@
+{
+ "id": 107,
+ "name": "山崎あおい",
+ "kana": "やまざき あおい",
+ "roma": "Aoi Yamazaki",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "北海道",
+ "qid": "Q11467915",
+ "mbid": "74a92172-df60-48a0-9985-91b50e1728fc",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "EVERMINE",
+   "kind": "Album",
+   "date": "2026-09-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1oW04pCcJLb5NHmzKkl8dX"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/evermine/6802926382"
+    }
+   ]
+  },
+  {
+   "title": "Kansatsu Nikki2",
+   "kind": "Single",
+   "date": "2026-02-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kansatsu-nikki2-single/1874484229"
+    }
+   ]
+  },
+  {
+   "title": "Quaterlife (25)",
+   "kind": "Single",
+   "date": "2025-12-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/quaterlife-25-single/1861271640"
+    }
+   ]
+  },
+  {
+   "title": "Update",
+   "kind": "Album",
+   "date": "2024-08-28",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1D4s2eb3DIX9cUGCnmT8q1"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/update/1762340501"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0001214255/"
+    }
+   ]
+  },
+  {
+   "title": "Unplugged days",
+   "kind": "Album",
+   "date": "2024-08-28",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3T1SA3A3eVVZRJdhEnxfXW"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/unplugged-days/1762342632"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0001219243/"
+    }
+   ]
+  },
+  {
+   "title": "White",
+   "kind": "Single",
+   "date": "2024-04-03",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6xgF9ZGEAbHn6NebiT9SXh"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/white-single/1736468798"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0001151438/"
+    }
+   ]
+  },
+  {
+   "title": "観察日記1",
+   "kind": "EP",
+   "date": "2023-08-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3JtmzxtdCAPIzfarkimFm4"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0001059325/"
+    }
+   ]
+  },
+  {
+   "title": "Kansatsu Nikki 1",
+   "kind": "Single",
+   "date": "2023-08-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kansatsu-nikki-1-single/1700627699"
+    }
+   ]
+  },
+  {
+   "title": "Connected",
+   "kind": "Single",
+   "date": "2022-08-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/25UWV9eQPI2MZwQxY3QrGX"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/connected-single/1639691333"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000929099/"
+    }
+   ]
+  },
+  {
+   "title": "青い記念日",
+   "kind": "Single",
+   "date": "2022-08-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6ZYOM96MqxlJPZqJYznKFF"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%9D%92%E3%81%84%E8%A8%98%E5%BF%B5%E6%97%A5-single/1638660679"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000929097/"
+    }
+   ]
+  },
+  {
+   "title": "√S",
+   "kind": "Album",
+   "date": "2021-12-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2ZxZaq4BBR6Y949UcyuBhI"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1593659196"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000011/4571597257628/"
+    }
+   ]
+  },
+  {
+   "title": "サボタージュ",
+   "kind": "Single",
+   "date": "2021-11-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3nC1pZXIHpe3ethu0ESTfs"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000011/4580789429316/"
+    }
+   ]
+  },
+  {
+   "title": "I’m yours",
+   "kind": "Single",
+   "date": "2021-10-13",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7sLtfLlGBYUpbW2MMMqz0d"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1586237339"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000011/4571597250957/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/258418482"
+    }
+   ]
+  },
+  {
+   "title": "まっさら",
+   "kind": "Single",
+   "date": "2021-08-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/41u3XsNwRXQfAER5E62Cl9"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1579295067"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000011/4538182972748/"
+    }
+   ]
+  },
+  {
+   "title": "Massara",
+   "kind": "Single",
+   "date": "2021-08-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/massara-single/1579295067"
+    }
+   ]
+  },
+  {
+   "title": "marble",
+   "kind": "Album",
+   "date": "2020-04-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/marble/1502984105"
+    }
+   ]
+  },
+  {
+   "title": "0314",
+   "kind": "Single",
+   "date": "2020-03-11",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1OyQI7n5FnJkQkUUzyXc6n"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1499745491"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000011/4538182871249/"
+    }
+   ]
+  },
+  {
+   "title": "アイビー",
+   "kind": "Single",
+   "date": "2019-11-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1L28otPSKWQhCl4EOa8uew"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1486245573"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000011/4538182851685/"
+    }
+   ]
+  },
+  {
+   "title": "Ivy",
+   "kind": "Single",
+   "date": "2019-11-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ivy-single/1486245573"
+    }
+   ]
+  },
+  {
+   "title": "さよならセンチメント",
+   "kind": "Single",
+   "date": "2019-08-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1TIskvT6ss2Dk1BN8XBNBz"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1474638128"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000011/4538182832981/"
+    }
+   ]
+  },
+  {
+   "title": "Sayonara Sentiment",
+   "kind": "Single",
+   "date": "2019-08-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sayonara-sentiment-single/1474638128"
+    }
+   ]
+  },
+  {
+   "title": "hey! / バイバイ",
+   "kind": "Single",
+   "date": "2019-02-13",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2pxEDKaVWwljnDR6F96Aq3"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1450126777"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000011/4538182804322/"
+    }
+   ]
+  },
+  {
+   "title": "Hey! / Bye Bye",
+   "kind": "Single",
+   "date": "2019-02-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hey-bye-bye-single/1450126777"
+    }
+   ]
+  },
+  {
+   "title": "FLAT",
+   "kind": "Album",
+   "date": "2018-12-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/flat/1443685153"
+    }
+   ]
+  },
+  {
+   "title": "Isolate",
+   "kind": "Single",
+   "date": "2018-11-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/isolate-single/1439032294"
+    }
+   ]
+  },
+  {
+   "title": "Sabasaba",
+   "kind": "Single",
+   "date": "2018-10-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sabasaba-single/1436452031"
+    }
+   ]
+  },
+  {
+   "title": "Long-Distance Train",
+   "kind": "Single",
+   "date": "2018-08-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/long-distance-train-single/1419445151"
+    }
+   ]
+  },
+  {
+   "title": "Rinkle-Rinkle",
+   "kind": "Album",
+   "date": "2016-02-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rinkle-rinkle/1442168326"
+    }
+   ]
+  },
+  {
+   "title": "ピンヒールベイビー",
+   "kind": "EP",
+   "date": "2015-09-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%94%E3%83%B3%E3%83%92%E3%83%BC%E3%83%AB%E3%83%99%E3%82%A4%E3%83%93%E3%83%BC-ep/1442169513"
+    }
+   ]
+  },
+  {
+   "title": "ふたりで歩けば",
+   "kind": "Single",
+   "date": "2014-11-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%B5%E3%81%9F%E3%82%8A%E3%81%A7%E6%AD%A9%E3%81%91%E3%81%B0-single/1442165106"
+    }
+   ]
+  },
+  {
+   "title": "スクランブル",
+   "kind": "Single",
+   "date": "2014-08-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B9%E3%82%AF%E3%83%A9%E3%83%B3%E3%83%96%E3%83%AB/1442194478"
+    }
+   ]
+  },
+  {
+   "title": "アオイロ",
+   "kind": "Album",
+   "date": "2014-01-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A2%E3%82%AA%E3%82%A4%E3%83%AD/1442173479"
+    }
+   ]
+  },
+  {
+   "title": "恋の予感",
+   "kind": "Single",
+   "date": "2013-11-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%81%8B%E3%81%AE%E4%BA%88%E6%84%9F-single/1442163600"
+    }
+   ]
+  },
+  {
+   "title": "夏海",
+   "kind": "Single",
+   "date": "2013-07-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%8F%E6%B5%B7-single/1442162774"
+    }
+   ]
+  },
+  {
+   "title": "強くなる人",
+   "kind": "Single",
+   "date": "2013-02-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%BC%B7%E3%81%8F%E3%81%AA%E3%82%8B%E4%BA%BA-single/1442068847"
+    }
+   ]
+  },
+  {
+   "title": "12センチ",
+   "kind": "Album",
+   "date": "2013-02-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/12%E3%82%BB%E3%83%B3%E3%83%81/1442170867"
+    }
+   ]
+  },
+  {
+   "title": "Just Friend",
+   "kind": "Single",
+   "date": "2012-10-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/just-friend-single/1442067000"
+    }
+   ]
+  },
+  {
+   "title": "ツナガル",
+   "kind": "Album",
+   "date": "2012-08-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%84%E3%83%8A%E3%82%AC%E3%83%AB/1442176856"
+    }
+   ]
+  },
+  {
+   "title": "ツナガル",
+   "kind": "Single",
+   "date": "2012-03-01",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab6761610000517472deacbc0e47010f42f4b20d",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://yamazakiaoi.jp/"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/yamazakiaoi/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/aoi_punclo"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/yamazaki_aoi/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/yamazakiaoi"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/5PVo95QG7f3xm0cU8ZndCG"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/543479731"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%B4%8E%E3%81%82%E3%81%8A%E3%81%84"
+  }
+ ],
+ "updated": "2026-12-16"
+}

@@ -1,0 +1,657 @@
+{
+ "id": 126,
+ "name": "米倉千尋",
+ "kana": "よねくら ちひろ",
+ "roma": "Chihiro Yonekura",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "神奈川県",
+ "qid": "Q840501",
+ "mbid": "b3d26b70-854c-4f36-a787-445b53cb3671",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "30th ANNIVERSARY [Arashi no Naka de Kagayaite]/[Eien no Tobira]",
+   "kind": "Single",
+   "date": "2026-12-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/30th-anniversary-arashi-no-naka-de-kagayaite-eien-no/6836221017"
+    }
+   ]
+  },
+  {
+   "title": "祝福",
+   "kind": "Single",
+   "date": "2025-05-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2AMZzvH6RRXqLZc9SNxk7q"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1810360174"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-06540/"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/433189703"
+    }
+   ]
+  },
+  {
+   "title": "SHUKUFUKU - from CrosSing",
+   "kind": "Single",
+   "date": "2025-05-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shukufuku-from-crossing-single/1810360174"
+    }
+   ]
+  },
+  {
+   "title": "Beginning Rebirth",
+   "kind": "Single",
+   "date": "2023-10-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3iT5pcSeHpQNGJHiAcFQ8T"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1707374156"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/195533015666/"
+    }
+   ]
+  },
+  {
+   "title": "9-nine-Songbook",
+   "kind": "Album",
+   "date": "2022-05-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4Z2nPeUYptNkt9rq0lrtfL"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/9-nine-songbook/1620367337"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000896060/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/312615877"
+    }
+   ]
+  },
+  {
+   "title": "9-nine-ゆきいろゆきはなゆきのあと",
+   "kind": "Single",
+   "date": "2021-05-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/9-nine-%E3%82%86%E3%81%8D%E3%81%84%E3%82%8D%E3%82%86%E3%81%8D%E3%81%AF%E3%81%AA%E3%82%86%E3%81%8D%E3%81%AE%E3%81%82%E3%81%A8-single/1567210369"
+    }
+   ]
+  },
+  {
+   "title": "25 YEARS AFTER 〜All Time Best〜",
+   "kind": "Album",
+   "date": "2021-04-28",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2rLAVu5MHjRFXR3pWzzC3S"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1562096555"
+    }
+   ]
+  },
+  {
+   "title": "9-nine-はるいろはるこいはるのかぜ",
+   "kind": "Single",
+   "date": "2020-05-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/9-nine-%E3%81%AF%E3%82%8B%E3%81%84%E3%82%8D%E3%81%AF%E3%82%8B%E3%81%93%E3%81%84%E3%81%AF%E3%82%8B%E3%81%AE%E3%81%8B%E3%81%9C-single/1515252329"
+    }
+   ]
+  },
+  {
+   "title": "9-nine-そらいろそらうたそらのおと",
+   "kind": "Single",
+   "date": "2020-05-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/9-nine-%E3%81%9D%E3%82%89%E3%81%84%E3%82%8D%E3%81%9D%E3%82%89%E3%81%86%E3%81%9F%E3%81%9D%E3%82%89%E3%81%AE%E3%81%8A%E3%81%A8-single/1515343908"
+    }
+   ]
+  },
+  {
+   "title": "9-nine-ここのつここのかここのいろ",
+   "kind": "Single",
+   "date": "2020-05-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/9-nine-%E3%81%93%E3%81%93%E3%81%AE%E3%81%A4%E3%81%93%E3%81%93%E3%81%AE%E3%81%8B%E3%81%93%E3%81%93%E3%81%AE%E3%81%84%E3%82%8D-single/1515341186"
+    }
+   ]
+  },
+  {
+   "title": "HOWLING SWORD / Promise",
+   "kind": "Single",
+   "date": "2018-02-28",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7jNlhwueVHx3Vsvzs1MGAA"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1498011918"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000152/LACM-14728/"
+    }
+   ]
+  },
+  {
+   "title": "零",
+   "kind": "Single",
+   "date": "2016-10-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1165272597"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000033/LZC-1111/"
+    }
+   ]
+  },
+  {
+   "title": "BEST OF CHIHIROX II",
+   "kind": "Album",
+   "date": "2015-10-28",
+   "links": []
+  },
+  {
+   "title": "BEST OF CHIHIROX 2",
+   "kind": "Album",
+   "date": "2015-10-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/best-of-chihirox-2/1789261436"
+    }
+   ]
+  },
+  {
+   "title": "りばいばる!",
+   "kind": "Single",
+   "date": "2013-05-22",
+   "links": []
+  },
+  {
+   "title": "フェアリーテイル~約束の日~",
+   "kind": "EP",
+   "date": "2013-02-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%95%E3%82%A7%E3%82%A2%E3%83%AA%E3%83%BC%E3%83%86%E3%82%A4%E3%83%AB-%E7%B4%84%E6%9D%9F%E3%81%AE%E6%97%A5-ep/602481345"
+    }
+   ]
+  },
+  {
+   "title": "TVアニメ「フェアリーテイル」オープニングテーマ フェアリーテイル～約束の日～ / 米倉千尋",
+   "kind": "Single",
+   "date": "2013-02-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1n34p2iCUx5JnFMf5jIejc"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/602481345"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCCG-70157/"
+    }
+   ]
+  },
+  {
+   "title": "Give me five!/5文字の恋の行方",
+   "kind": "Single",
+   "date": "2012-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/give-me-five-5%E6%96%87%E5%AD%97%E3%81%AE%E6%81%8B%E3%81%AE%E8%A1%8C%E6%96%B9-single/6820091280"
+    }
+   ]
+  },
+  {
+   "title": "ぱんでみっく！！",
+   "kind": "Single",
+   "date": "2011-05-25",
+   "links": []
+  },
+  {
+   "title": "泣けるアニソン",
+   "kind": "Album",
+   "date": "2011-03-16",
+   "links": []
+  },
+  {
+   "title": "Naked Soul",
+   "kind": "Single",
+   "date": "2011-02-23",
+   "links": []
+  },
+  {
+   "title": "Seize the Days",
+   "kind": "Single",
+   "date": "2010-12-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/seize-the-days-single/6820091343"
+    }
+   ]
+  },
+  {
+   "title": "Voyager",
+   "kind": "Album",
+   "date": "2010-12-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/voyager/1789259892"
+    }
+   ]
+  },
+  {
+   "title": "Departure",
+   "kind": "Album",
+   "date": "2009-09-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/departure/1789259610"
+    }
+   ]
+  },
+  {
+   "title": "2009「翔べ！ガンダム」&「永遠にアムロ」",
+   "kind": "Single",
+   "date": "2009-07-24",
+   "links": []
+  },
+  {
+   "title": "RE:BRIDGE〜Return to oneself〜",
+   "kind": "Single",
+   "date": "2009-06-24",
+   "links": []
+  },
+  {
+   "title": "Ever After",
+   "kind": "Album",
+   "date": "2008-06-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ever-after/1789259633"
+    }
+   ]
+  },
+  {
+   "title": "Home",
+   "kind": "Single",
+   "date": "2008-02-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/home-single/1789261214"
+    }
+   ]
+  },
+  {
+   "title": "Kaleidoscope",
+   "kind": "Album",
+   "date": "2007-04-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kaleidoscope/1789259120"
+    }
+   ]
+  },
+  {
+   "title": "OUTRIDE",
+   "kind": "Single",
+   "date": "2006-06-09",
+   "links": []
+  },
+  {
+   "title": "Fairwings",
+   "kind": "Album",
+   "date": "2006-02-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fairwings/1789258824"
+    }
+   ]
+  },
+  {
+   "title": "永遠の花",
+   "kind": "Single",
+   "date": "2005-07-06",
+   "links": []
+  },
+  {
+   "title": "僕のスピードで",
+   "kind": "Single",
+   "date": "2005-02-23",
+   "links": []
+  },
+  {
+   "title": "Cheers",
+   "kind": "Album",
+   "date": "2005-02-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cheers/1789258539"
+    }
+   ]
+  },
+  {
+   "title": "BEST OF CHIHIROX",
+   "kind": "Album",
+   "date": "2004-05-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/best-of-chihirox/1789258231"
+    }
+   ]
+  },
+  {
+   "title": "azuré",
+   "kind": "Album",
+   "date": "2004-02-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/275288652"
+    }
+   ]
+  },
+  {
+   "title": "azure",
+   "kind": "Album",
+   "date": "2004-02-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/azure/1789257497"
+    }
+   ]
+  },
+  {
+   "title": "星になるまで",
+   "kind": "Single",
+   "date": "2004-01-15",
+   "links": []
+  },
+  {
+   "title": "約束の場所へ",
+   "kind": "Single",
+   "date": "2003-07-24",
+   "links": []
+  },
+  {
+   "title": "SPRING 〜start on a journey〜",
+   "kind": "Album",
+   "date": "2003-02-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/spring-start-on-a-journey/1789257205"
+    }
+   ]
+  },
+  {
+   "title": "想い出がいっぱい",
+   "kind": "Single",
+   "date": "2003-01-22",
+   "links": []
+  },
+  {
+   "title": "夏の終わりの花火",
+   "kind": "Single",
+   "date": "2002-08-22",
+   "links": []
+  },
+  {
+   "title": "jam",
+   "kind": "Album",
+   "date": "2002-03-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/jam/1789256676"
+    }
+   ]
+  },
+  {
+   "title": "陽だまりをつれて",
+   "kind": "Single",
+   "date": "2002-01-30",
+   "links": []
+  },
+  {
+   "title": "Butterfly Kiss",
+   "kind": "Single",
+   "date": "2001-10-31",
+   "links": []
+  },
+  {
+   "title": "Little Voice",
+   "kind": "Album",
+   "date": "2001-02-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/little-voice/1789256316"
+    }
+   ]
+  },
+  {
+   "title": "apples",
+   "kind": "Album",
+   "date": "2000-10-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/apples/1789256235"
+    }
+   ]
+  },
+  {
+   "title": "陽のあたる埸所",
+   "kind": "Single",
+   "date": "2000-08-23",
+   "links": []
+  },
+  {
+   "title": "Return to myself",
+   "kind": "Single",
+   "date": "2000-07-26",
+   "links": []
+  },
+  {
+   "title": "Just Fly Away",
+   "kind": "Single",
+   "date": "2000-02-02",
+   "links": []
+  },
+  {
+   "title": "Colours",
+   "kind": "Album",
+   "date": "1999-11-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/colours/1789257055"
+    }
+   ]
+  },
+  {
+   "title": "WILL",
+   "kind": "Single",
+   "date": "1999-08-25",
+   "links": []
+  },
+  {
+   "title": "always",
+   "kind": "Album",
+   "date": "1998-08-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/always/1789255917"
+    }
+   ]
+  },
+  {
+   "title": "永遠の扉",
+   "kind": "Single",
+   "date": "1998-07-23",
+   "links": []
+  },
+  {
+   "title": "Transistor Glamour",
+   "kind": "Album",
+   "date": "1997-06-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/transistor-glamour/1789256910"
+    }
+   ]
+  },
+  {
+   "title": "愉快な鼓動",
+   "kind": "Single",
+   "date": "1997-05-21",
+   "links": []
+  },
+  {
+   "title": "約束",
+   "kind": "Single",
+   "date": "1997-02-21",
+   "links": []
+  },
+  {
+   "title": "未来の二人に",
+   "kind": "Single",
+   "date": "1996-12-05",
+   "links": []
+  },
+  {
+   "title": "オレンジ色のKissをあげよう",
+   "kind": "Single",
+   "date": "1996-10-23",
+   "links": []
+  },
+  {
+   "title": "Believe",
+   "kind": "Album",
+   "date": "1996-07-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/believe/1789255356"
+    }
+   ]
+  },
+  {
+   "title": "嵐の中で輝いて",
+   "kind": "Single",
+   "date": "1996-01-24",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000033/A54104/"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051747ac468ff7d9a48acf40870c1",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.yonekurachihiro.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/yonekurachihiro"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/chihiroyonekura"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/4vhezQRmmI48a5uigqV180"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/152003070"
+  },
+  {
+   "type": "amazon",
+   "url": "https://music.amazon.co.jp/artists/B00BF0T1XQ"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/305399/"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/8184782"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E7%B1%B3%E5%80%89%E5%8D%83%E5%B0%8B"
+  }
+ ],
+ "updated": "2026-12-16"
+}

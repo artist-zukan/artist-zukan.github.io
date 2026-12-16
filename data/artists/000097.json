@@ -1,0 +1,1156 @@
+{
+ "id": 97,
+ "added": "2026-12-16",
+ "genres": [
+  "ssw"
+ ],
+ "qid": "Q11198399",
+ "submitted_links": [
+  {
+   "type": "official",
+   "url": "https://auroraerica.jp/"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/auroraerica/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/erica1119_music"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/erica1119music/"
+  },
+  {
+   "type": "recochoku",
+   "url": "https://recochoku.jp/artist/2002749579/"
+  }
+ ],
+ "fixed": {
+  "name": "erica",
+  "kana": "えりか",
+  "pref": "山梨県"
+ },
+ "mbid": "87a2af56-9ca4-401b-804f-27ac4dc0f2f5",
+ "name": "erica",
+ "roma": "erica",
+ "kana": "えりか",
+ "pref": "山梨県",
+ "releases": [
+  {
+   "title": "じゃんけんぽ",
+   "kind": "Single",
+   "date": "2024-12-04",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1e9nmZqJF6pgnrrWO3haFm"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1780685812"
+    }
+   ]
+  },
+  {
+   "title": "推ししか勝たん",
+   "kind": "Single",
+   "date": "2024-11-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%8E%A8%E3%81%97%E3%81%97%E3%81%8B%E5%8B%9D%E3%81%9F%E3%82%93-single/1778355401"
+    }
+   ]
+  },
+  {
+   "title": "夢に向かって頑張ってる君へ",
+   "kind": "Single",
+   "date": "2024-10-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%A2%E3%81%AB%E5%90%91%E3%81%8B%E3%81%A3%E3%81%A6%E9%A0%91%E5%BC%B5%E3%81%A3%E3%81%A6%E3%82%8B%E5%90%9B%E3%81%B8-single/1774435669"
+    }
+   ]
+  },
+  {
+   "title": "ホワイト",
+   "kind": "Single",
+   "date": "2023-10-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%9B%E3%83%AF%E3%82%A4%E3%83%88-single/1708852791"
+    }
+   ]
+  },
+  {
+   "title": "ガンバレ!～夢に向かって～",
+   "kind": "Single",
+   "date": "2023-06-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AC%E3%83%B3%E3%83%90%E3%83%AC-%E5%A4%A2%E3%81%AB%E5%90%91%E3%81%8B%E3%81%A3%E3%81%A6-single/1692713208"
+    }
+   ]
+  },
+  {
+   "title": "あなたに捧ぐ33のこと",
+   "kind": "Single",
+   "date": "2022-10-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%81%AA%E3%81%9F%E3%81%AB%E6%8D%A7%E3%81%9033%E3%81%AE%E3%81%93%E3%81%A8-single/1647104093"
+    }
+   ]
+  },
+  {
+   "title": "告白日和～白と赤の真ん中～",
+   "kind": "EP",
+   "date": "2022-03-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%91%8A%E7%99%BD%E6%97%A5%E5%92%8C-%E7%99%BD%E3%81%A8%E8%B5%A4%E3%81%AE%E7%9C%9F%E3%82%93%E4%B8%AD-ep/1611998198"
+    }
+   ]
+  },
+  {
+   "title": "卒業ソング",
+   "kind": "Single",
+   "date": "2022-02-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%8D%92%E6%A5%AD%E3%82%BD%E3%83%B3%E3%82%B0-single/1610255260"
+    }
+   ]
+  },
+  {
+   "title": "なでしこの蕾 ～all of you～",
+   "kind": "Single",
+   "date": "2022-01-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%AA%E3%81%A7%E3%81%97%E3%81%93%E3%81%AE%E8%95%BE-all-of-you-single/1601785229"
+    }
+   ]
+  },
+  {
+   "title": "Shikinkokugaku ~Hankei1m Inainoitsutsunodekigoto~",
+   "kind": "EP",
+   "date": "2021-12-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shikinkokugaku-hankei1m-inainoitsutsunodekigoto-ep/1654890351"
+    }
+   ]
+  },
+  {
+   "title": "Yappari...",
+   "kind": "Single",
+   "date": "2021-07-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yappari-single/1654891509"
+    }
+   ]
+  },
+  {
+   "title": "今カノさんへ",
+   "kind": "Single",
+   "date": "2021-03-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%BB%8A%E3%82%AB%E3%83%8E%E3%81%95%E3%82%93%E3%81%B8-single/1557843091"
+    }
+   ]
+  },
+  {
+   "title": "3分の歌",
+   "kind": "Single",
+   "date": "2021-02-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2FFvDJBCTzqtTgmJwwj0X8"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1554807926"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000033/A96403/"
+    }
+   ]
+  },
+  {
+   "title": "バレーコード",
+   "kind": "Single",
+   "date": "2019-12-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5ZPGyQCBh6QLNZqrIUsqqt"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1491122028"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602508596858/"
+    }
+   ]
+  },
+  {
+   "title": "Barre Chords",
+   "kind": "Single",
+   "date": "2019-12-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/barre-chords-single/1491122028"
+    }
+   ]
+  },
+  {
+   "title": "付き合うって何ですか？",
+   "kind": "Single",
+   "date": "2019-11-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6xdJFxRW1MJkXfjnL4Bxjk"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1486983975"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602508497070/"
+    }
+   ]
+  },
+  {
+   "title": "Tsukiautte Nandesuka?",
+   "kind": "Single",
+   "date": "2019-11-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tsukiautte-nandesuka-single/1486983975"
+    }
+   ]
+  },
+  {
+   "title": "ぎゅ",
+   "kind": "Single",
+   "date": "2019-10-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3djJ6Xhn7esnp1xsELBO2f"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1483149860"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602508379048/"
+    }
+   ]
+  },
+  {
+   "title": "Gyu",
+   "kind": "Single",
+   "date": "2019-10-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/gyu-single/1483149860"
+    }
+   ]
+  },
+  {
+   "title": "オトメゴコロ",
+   "kind": "Single",
+   "date": "2019-09-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6u02FEnQS0hB6m2edphiNV"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1479516901"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602508273919/"
+    }
+   ]
+  },
+  {
+   "title": "Otomegokoro",
+   "kind": "Single",
+   "date": "2019-09-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/otomegokoro-single/1479516901"
+    }
+   ]
+  },
+  {
+   "title": "タテヨミ",
+   "kind": "Single",
+   "date": "2019-08-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1QIFuWrTfLw8ltPzoDldvT"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1476002376"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602508172403/"
+    }
+   ]
+  },
+  {
+   "title": "Tateyomi",
+   "kind": "Single",
+   "date": "2019-08-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tateyomi-single/1476002376"
+    }
+   ]
+  },
+  {
+   "title": "告うた3 〜あなたへ贈る歌2〜",
+   "kind": "Album",
+   "date": "2019-02-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2kNtSjvUQyFsmvrET5K1cB"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1450911106"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602577459429/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/87447022"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/104065349"
+    }
+   ]
+  },
+  {
+   "title": "Kokuuta 3 - Anatae Okuru Uta 2",
+   "kind": "Album",
+   "date": "2019-02-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kokuuta-3-anatae-okuru-uta-2/1450911106"
+    }
+   ]
+  },
+  {
+   "title": "あなたへ贈る歌2",
+   "kind": "Single",
+   "date": "2019-02-13",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/16cNWthfTjRSGztei6wimN"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602577459436/"
+    }
+   ]
+  },
+  {
+   "title": "失恋した日",
+   "kind": "Single",
+   "date": "2018-12-04",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2cycVbmNUtpYbuYPNVkT7E"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1443681719"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602577326899/"
+    }
+   ]
+  },
+  {
+   "title": "Shitsuren Shita Hi",
+   "kind": "Single",
+   "date": "2018-12-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shitsuren-shita-hi-single/1443681719"
+    }
+   ]
+  },
+  {
+   "title": "あなたがいた日",
+   "kind": "Single",
+   "date": "2018-12-03",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0JSl1VuWIfjyVkygZ0sjAS"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1443438534"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602577326875/"
+    }
+   ]
+  },
+  {
+   "title": "Anataga Ita Hi",
+   "kind": "Single",
+   "date": "2018-12-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/anataga-ita-hi-single/1443438534"
+    }
+   ]
+  },
+  {
+   "title": "告ラボ",
+   "kind": "EP",
+   "date": "2018-07-18",
+   "links": []
+  },
+  {
+   "title": "Koku Labo",
+   "kind": "Album",
+   "date": "2018-07-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/koku-labo/1407083451"
+    }
+   ]
+  },
+  {
+   "title": "#Koukai Kokuhaku (feat. Yamazaru)",
+   "kind": "Single",
+   "date": "2018-07-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/koukai-kokuhaku-feat-yamazaru-single/1401173677"
+    }
+   ]
+  },
+  {
+   "title": "#公開告白",
+   "kind": "Single",
+   "date": "2018-07-04",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/030MdMSrH7d4yixj2CDgDs"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1401173677"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602567785712/"
+    }
+   ]
+  },
+  {
+   "title": "飽きるほどに…",
+   "kind": "Single",
+   "date": "2018-06-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6Kaihv5C8yyu6zwKD91Kvy"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1395157068"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602567785705/"
+    }
+   ]
+  },
+  {
+   "title": "Akiruhodoni... (feat. TEE)",
+   "kind": "Single",
+   "date": "2018-06-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/akiruhodoni-feat-tee-single/1395157068"
+    }
+   ]
+  },
+  {
+   "title": "白い流れ星",
+   "kind": "Single",
+   "date": "2018-01-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7IzIP8DDnkaFSWqO4Andle"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1325945853"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000033/A59930/"
+    }
+   ]
+  },
+  {
+   "title": "君へのメッセージ",
+   "kind": "Single",
+   "date": "2017-12-13",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1uDQMGW2DCtZ7B5j53y5ty"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1317172953"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000033/A58417/"
+    }
+   ]
+  },
+  {
+   "title": "告白100ヵ条",
+   "kind": "EP",
+   "date": "2017-09-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2aPfTvdKzUuMQPUvZMmLQf"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1292978330"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000033/A57686/"
+    }
+   ]
+  },
+  {
+   "title": "恋の充電器",
+   "kind": "Single",
+   "date": "2017-09-13",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/09SD4lAQZMOdxQ9s8ePQKV"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1277561361"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000033/A56185/"
+    }
+   ]
+  },
+  {
+   "title": "I LOVE",
+   "kind": "Single",
+   "date": "2017-07-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4Vyle7MNjJk7me0pxQbKxJ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-love-single/1258991466"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000033/A55236/"
+    }
+   ]
+  },
+  {
+   "title": "ひとりぼっちの涙",
+   "kind": "Single",
+   "date": "2017-06-28",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/15cCdKRvzB7HdVYH0wRG1j"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%B2%E3%81%A8%E3%82%8A%E3%81%BC%E3%81%A3%E3%81%A1%E3%81%AE%E6%B6%99-single/1253747078"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000033/A54987/"
+    }
+   ]
+  },
+  {
+   "title": "告白10カ条",
+   "kind": "Single",
+   "date": "2017-05-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6M06vUkQaGGSlDvk9B0oDj"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%91%8A%E7%99%BD10%E3%82%AB%E6%9D%A1-single/1238031851"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000033/A54088/"
+    }
+   ]
+  },
+  {
+   "title": "どんなときもそばにいるよ",
+   "kind": "Single",
+   "date": "2017-03-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%A9%E3%82%93%E3%81%AA%E3%81%A8%E3%81%8D%E3%82%82%E3%81%9D%E3%81%B0%E3%81%AB%E3%81%84%E3%82%8B%E3%82%88-single/1206797797"
+    }
+   ]
+  },
+  {
+   "title": "たとえば今日、世界が終わったとしても",
+   "kind": "Single",
+   "date": "2017-03-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7y1aAreW8BGuWfBN8McOpA"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%9F%E3%81%A8%E3%81%88%E3%81%B0%E4%BB%8A%E6%97%A5-%E4%B8%96%E7%95%8C%E3%81%8C%E7%B5%82%E3%82%8F%E3%81%A3%E3%81%9F%E3%81%A8%E3%81%97%E3%81%A6%E3%82%82-single/1208922245"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000033/A52506/"
+    }
+   ]
+  },
+  {
+   "title": "ミライビリーバー",
+   "kind": "Single",
+   "date": "2017-01-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/16X7cV4gA36awRSM8Gnz8U"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%9F%E3%83%A9%E3%82%A4%E3%83%93%E3%83%AA%E3%83%BC%E3%83%90%E3%83%BC-single/1195517900"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000345222/"
+    }
+   ]
+  },
+  {
+   "title": "erica Core Selection",
+   "kind": "Album",
+   "date": "2016-12-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0t6OIPY9AAXWpvqtTkCY0S"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/erica-core-selection/1832398138"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000340084/"
+    }
+   ]
+  },
+  {
+   "title": "さよならの告白 Type",
+   "kind": "Single",
+   "date": "2016-11-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%95%E3%82%88%E3%81%AA%E3%82%89%E3%81%AE%E5%91%8A%E7%99%BD-type-b-single/1207547657"
+    }
+   ]
+  },
+  {
+   "title": "さよならの告白",
+   "kind": "EP",
+   "date": "2016-11-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5sNp8pwn6bCIvme03xjmaG"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%95%E3%82%88%E3%81%AA%E3%82%89%E3%81%AE%E5%91%8A%E7%99%BD-single/1176904363"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000345220/"
+    }
+   ]
+  },
+  {
+   "title": "君がいた",
+   "kind": "Single",
+   "date": "2016-08-31",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/67qXfHPJ5vX5X1e0zmw4Ko"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%90%9B%E3%81%8C%E3%81%84%E3%81%9F-single/1151140157"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000317699/"
+    }
+   ]
+  },
+  {
+   "title": "Super 泣き Mix",
+   "kind": "Album",
+   "date": "2016-08-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/super-%E6%B3%A3%E3%81%8D-mix-for-you/1142173401"
+    }
+   ]
+  },
+  {
+   "title": "告うた2～卒業までに伝えたいこと～ ～instrumental～",
+   "kind": "Album",
+   "date": "2016-03-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1117867900"
+    }
+   ]
+  },
+  {
+   "title": "告うた2 〜卒業までに伝えたいこと〜",
+   "kind": "Album",
+   "date": "2016-03-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1B8qZVcckCujMOz30qXpZ0"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%91%8A%E3%81%86%E3%81%9F2-%E5%8D%92%E6%A5%AD%E3%81%BE%E3%81%A7%E3%81%AB%E4%BC%9D%E3%81%88%E3%81%9F%E3%81%84%E3%81%93%E3%81%A8/1117863923"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000033/A46461/"
+    }
+   ]
+  },
+  {
+   "title": "ひらひらり",
+   "kind": "Single",
+   "date": "2016-02-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%B2%E3%82%89%E3%81%B2%E3%82%89%E3%82%8A-single/1082280726"
+    }
+   ]
+  },
+  {
+   "title": "決戦の地",
+   "kind": "Single",
+   "date": "2015-12-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B1%BA%E6%88%A6%E3%81%AE%E5%9C%B0-single/1058714999"
+    }
+   ]
+  },
+  {
+   "title": "大好きでした",
+   "kind": "Single",
+   "date": "2015-12-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%A7%E5%A5%BD%E3%81%8D%E3%81%A7%E3%81%97%E3%81%9F-single/1058716103"
+    }
+   ]
+  },
+  {
+   "title": "メリ告〜クリスマスまでに〜",
+   "kind": "Single",
+   "date": "2015-12-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%A1%E3%83%AA%E5%91%8A-%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%81%BE%E3%81%A7%E3%81%AB-single/1058713218"
+    }
+   ]
+  },
+  {
+   "title": "恋うた 〜恋んトス THE BEST〜",
+   "kind": "Album",
+   "date": "2015-08-26",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3lZ1ENYuJdxPMMuT1E7LWU"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%81%8B%E3%81%86%E3%81%9F-%E6%81%8B%E3%82%93%E3%83%88%E3%82%B9-the-best/1043527260"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000255325/"
+    }
+   ]
+  },
+  {
+   "title": "運命を信じます",
+   "kind": "Single",
+   "date": "2015-07-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%81%8B%E5%91%BD%E3%82%92%E4%BF%A1%E3%81%98%E3%81%BE%E3%81%99-single/1016751867"
+    }
+   ]
+  },
+  {
+   "title": "告うた ~あなたへ贈る歌~ カラオケトラックス",
+   "kind": "Album",
+   "date": "2015-06-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%91%8A%E3%81%86%E3%81%9F-%E3%81%82%E3%81%AA%E3%81%9F%E3%81%B8%E8%B4%88%E3%82%8B%E6%AD%8C-%E3%82%AB%E3%83%A9%E3%82%AA%E3%82%B1%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%E3%82%B9/1013467559"
+    }
+   ]
+  },
+  {
+   "title": "ericaClassics Vol.2",
+   "kind": "EP",
+   "date": "2015-06-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ericaclassics-vol-2-ep/1117865800"
+    }
+   ]
+  },
+  {
+   "title": "大嫌い",
+   "kind": "Single",
+   "date": "2015-06-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%A7%E5%AB%8C%E3%81%84-single/1002245328"
+    }
+   ]
+  },
+  {
+   "title": "ericaClassics Vol.1",
+   "kind": "Single",
+   "date": "2015-04-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ericaclassics-vol-1-single/1117843839"
+    }
+   ]
+  },
+  {
+   "title": "卒業までに伝えたいこと",
+   "kind": "Single",
+   "date": "2015-02-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%8D%92%E6%A5%AD%E3%81%BE%E3%81%A7%E3%81%AB%E4%BC%9D%E3%81%88%E3%81%9F%E3%81%84%E3%81%93%E3%81%A8-single/964421916"
+    }
+   ]
+  },
+  {
+   "title": "erica In The MIX",
+   "kind": "Album",
+   "date": "2015-02-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/erica-in-the-mix/960969318"
+    }
+   ]
+  },
+  {
+   "title": "恋花火",
+   "kind": "Single",
+   "date": "2014-08-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%81%8B%E8%8A%B1%E7%81%AB-single/910857587"
+    }
+   ]
+  },
+  {
+   "title": "たとえ届かなくても",
+   "kind": "Single",
+   "date": "2014-08-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%9F%E3%81%A8%E3%81%88%E5%B1%8A%E3%81%8B%E3%81%AA%E3%81%8F%E3%81%A6%E3%82%82-single/910859796"
+    }
+   ]
+  },
+  {
+   "title": "告うた 〜あなたへ贈る歌〜",
+   "kind": "Album",
+   "date": "2014-05-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/12kZc4R9ufjXZCL3QIbcGD"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%91%8A%E3%81%86%E3%81%9F-%E3%81%82%E3%81%AA%E3%81%9F%E3%81%B8%E8%B4%88%E3%82%8B%E6%AD%8C/929907602"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000211678/"
+    }
+   ]
+  },
+  {
+   "title": "決意の日",
+   "kind": "Single",
+   "date": "2013-12-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B1%BA%E6%84%8F%E3%81%AE%E6%97%A5-single/773130717"
+    }
+   ]
+  },
+  {
+   "title": "それでも好きで",
+   "kind": "Single",
+   "date": "2013-08-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%9D%E3%82%8C%E3%81%A7%E3%82%82%E5%A5%BD%E3%81%8D%E3%81%A7-single/678719220"
+    }
+   ]
+  },
+  {
+   "title": "あなたへ贈る歌",
+   "kind": "Single",
+   "date": "2013-01-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%81%AA%E3%81%9F%E3%81%B8%E8%B4%88%E3%82%8B%E6%AD%8C-single/592064957"
+    }
+   ]
+  },
+  {
+   "title": "今日、告白します。",
+   "kind": "Single",
+   "date": "2012-05-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%BB%8A%E6%97%A5-%E5%91%8A%E7%99%BD%E3%81%97%E3%81%BE%E3%81%99-single/522004767"
+    }
+   ]
+  },
+  {
+   "title": "キスキスキ",
+   "kind": "Single",
+   "date": "2011-05-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AD%E3%82%B9%E3%82%AD%E3%82%B9%E3%82%AD-single/439634027"
+    }
+   ]
+  },
+  {
+   "title": "会いたくて...",
+   "kind": "Single",
+   "date": "2010-06-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%BC%9A%E3%81%84%E3%81%9F%E3%81%8F%E3%81%A6-single/378033771"
+    }
+   ]
+  },
+  {
+   "title": "恋、告げる",
+   "kind": "Single",
+   "date": "2010-03-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%81%8B-%E5%91%8A%E3%81%92%E3%82%8B-single/377901940"
+    }
+   ]
+  },
+  {
+   "title": "最後の恋",
+   "kind": "Single",
+   "date": "2009-11-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%9C%80%E5%BE%8C%E3%81%AE%E6%81%8B-single/338517417"
+    }
+   ]
+  },
+  {
+   "title": "Fly Away",
+   "kind": "EP",
+   "date": "2009-08-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fly-away-ep/326137100"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174201989a5705ec6eb2f13ac6b",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://auroraerica.jp/"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/auroraerica/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/erica1119_music"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/ericakokuuta/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@erica_music_official"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/erica1119music/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCikZcwC0DWltMG8Dr4HIE4A"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/4KfaVl1CHPth5izlzFeh4D"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/326685483"
+  },
+  {
+   "type": "recochoku",
+   "url": "https://recochoku.jp/artist/2002749579/"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/Erica_%28%E6%AD%8C%E6%89%8B%29"
+  }
+ ],
+ "updated": "2026-12-16"
+}

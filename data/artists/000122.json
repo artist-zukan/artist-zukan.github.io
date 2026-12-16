@@ -1,0 +1,274 @@
+{
+ "id": 122,
+ "name": "KAN",
+ "kana": null,
+ "roma": "Kan",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "福岡県",
+ "qid": "Q375164",
+ "mbid": "a644724e-db4f-4885-a6b3-c86b52d2e7da",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "SSKB ALL STARS Anniversary Live 【百十四の執念】",
+   "kind": "Album",
+   "date": "2017-10-25",
+   "links": []
+  },
+  {
+   "title": "弾き語りばったり #19 今ここでエンジンさえ掛かれば",
+   "kind": "Album",
+   "date": "2016-06-22",
+   "links": []
+  },
+  {
+   "title": "6 X 9 = 53",
+   "kind": "Album",
+   "date": "2016-02-03",
+   "links": []
+  },
+  {
+   "title": "Songs Out of Bounds",
+   "kind": "Album",
+   "date": "2010-10-27",
+   "links": []
+  },
+  {
+   "title": "カンチガイもハナハダしい私の人生",
+   "kind": "Album",
+   "date": "2010-03-10",
+   "links": []
+  },
+  {
+   "title": "よければ一緒に",
+   "kind": "Single",
+   "date": "2010-02-10",
+   "links": []
+  },
+  {
+   "title": "ザ・プレミアム・ベスト KAN",
+   "kind": "Album",
+   "date": "2009-03-18",
+   "links": []
+  },
+  {
+   "title": "LIVE 弾き語りばったり #7 〜ウルトラタブン〜 全会場から全曲収録",
+   "kind": "Album",
+   "date": "2008-11-19",
+   "links": []
+  },
+  {
+   "title": "IDEAS〜the very best of KAN〜",
+   "kind": "Album",
+   "date": "2007-11-28",
+   "links": []
+  },
+  {
+   "title": "世界でいちばん好きな人",
+   "kind": "Single",
+   "date": "2006-11-29",
+   "links": []
+  },
+  {
+   "title": "遥かなるまわり道の向こうで",
+   "kind": "Album",
+   "date": "2006-08-30",
+   "links": []
+  },
+  {
+   "title": "カレーライス",
+   "kind": "Single",
+   "date": "2006-02-22",
+   "links": []
+  },
+  {
+   "title": "KAN ベスト10",
+   "kind": "Album",
+   "date": "2005-11-09",
+   "links": []
+  },
+  {
+   "title": "ゴールデン☆ベスト",
+   "kind": "Album",
+   "date": "2004-02-25",
+   "links": []
+  },
+  {
+   "title": "SUPERFAKER",
+   "kind": "Single",
+   "date": "2001-09-26",
+   "links": []
+  },
+  {
+   "title": "Gleam & Squeese",
+   "kind": "Album",
+   "date": "2001-09-26",
+   "links": []
+  },
+  {
+   "title": "CLOSE TO ME",
+   "kind": "Single",
+   "date": "2001-01-24",
+   "links": []
+  },
+  {
+   "title": "今年もこうして二人でクリスマスを祝う",
+   "kind": "Single",
+   "date": "1999-11-25",
+   "links": []
+  },
+  {
+   "title": "TREASURE COLLECTION〜KAN BEST",
+   "kind": "Album",
+   "date": "1999-06-30",
+   "links": []
+  },
+  {
+   "title": "クレムリンマン",
+   "kind": "Album",
+   "date": "1999-04-21",
+   "links": []
+  },
+  {
+   "title": "Happy Time Happy Song",
+   "kind": "Single",
+   "date": "1999-02-05",
+   "links": []
+  },
+  {
+   "title": "英語でゴメン",
+   "kind": "Single",
+   "date": "1998-09-25",
+   "links": []
+  },
+  {
+   "title": "TIGERSONGWRITER",
+   "kind": "Album",
+   "date": "1998-03-05",
+   "links": []
+  },
+  {
+   "title": "サンクト・ペテルブルグ〜ダジャレ男の悲しきひとり旅",
+   "kind": "Single",
+   "date": "1998-02-05",
+   "links": []
+  },
+  {
+   "title": "ドラ・ドラ・ドライブ大作戦",
+   "kind": "Single",
+   "date": "1997-12-25",
+   "links": []
+  },
+  {
+   "title": "Best Singles FIRST DECADE",
+   "kind": "Album",
+   "date": "1997-09-03",
+   "links": []
+  },
+  {
+   "title": "Songwriter",
+   "kind": "Single",
+   "date": "1997-08-27",
+   "links": []
+  },
+  {
+   "title": "MAN",
+   "kind": "Album",
+   "date": "1996-05-27",
+   "links": []
+  },
+  {
+   "title": "東雲 SHINONOME",
+   "kind": "Album",
+   "date": "1994-11-26",
+   "links": []
+  },
+  {
+   "title": "弱い男の固い意志",
+   "kind": "Album",
+   "date": "1993-12-10",
+   "links": []
+  },
+  {
+   "title": "TOKYOMAN",
+   "kind": "Album",
+   "date": "1993-02-25",
+   "links": []
+  },
+  {
+   "title": "死ぬまで君を離さない",
+   "kind": "Single",
+   "date": "1992-10-22",
+   "links": []
+  },
+  {
+   "title": "めずらしい人生",
+   "kind": "Album",
+   "date": "1992-02-28",
+   "links": []
+  },
+  {
+   "title": "ゆっくり風呂につかりたい",
+   "kind": "Album",
+   "date": "1991-05-22",
+   "links": []
+  },
+  {
+   "title": "愛は勝つ",
+   "kind": "Single",
+   "date": "1990-09-01",
+   "links": []
+  },
+  {
+   "title": "野球選手が夢だった。",
+   "kind": "Album",
+   "date": "1990-07-25",
+   "links": []
+  },
+  {
+   "title": "HAPPY TITLE〜幸福選手権",
+   "kind": "Album",
+   "date": "1989-06-21",
+   "links": []
+  },
+  {
+   "title": "GIRL TO LOVE",
+   "kind": "Album",
+   "date": "1988-06-25",
+   "links": []
+  },
+  {
+   "title": "NO‐NO‐YESMAN",
+   "kind": "Album",
+   "date": "1987-10-25",
+   "links": []
+  },
+  {
+   "title": "テレビの中に",
+   "kind": "Album",
+   "date": "1987-04-25",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "https://www.kimurakan.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/_kimuraKAN"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCSylVuUY-dqbINq-KBZmjKA"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/KAN"
+  }
+ ],
+ "updated": "2026-12-16"
+}

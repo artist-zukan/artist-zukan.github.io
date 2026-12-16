@@ -1,0 +1,963 @@
+{
+ "id": 114,
+ "name": "藤田麻衣子",
+ "kana": "ふじた まいこ",
+ "roma": "Maiko Fujita",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "愛知県",
+ "qid": "Q11624931",
+ "mbid": "efca5ef9-4344-4c37-a115-3694bb649491",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "そのままで",
+   "kind": "Single",
+   "date": "2026-12-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%9D%E3%81%AE%E3%81%BE%E3%81%BE%E3%81%A7-single/6833442475"
+    }
+   ]
+  },
+  {
+   "title": "vampire (From \"真郷街 AnotherBlood\")",
+   "kind": "Single",
+   "date": "2026-07-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/vampire-from-%E7%9C%9F%E9%83%B7%E8%A1%97-anotherblood-single/6781541933"
+    }
+   ]
+  },
+  {
+   "title": "20th Anniversary Best",
+   "kind": "Album",
+   "date": "2026-02-18",
+   "links": []
+  },
+  {
+   "title": "絆",
+   "kind": "Single",
+   "date": "2026-02-04",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2jliTrdOg7YuSwtks6VnVY"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1870585398"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/901202792"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/491065613"
+    }
+   ]
+  },
+  {
+   "title": "片想い",
+   "kind": "Album",
+   "date": "2025-03-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2sMuW2xkxUoZcnZ1FmvZmA"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1796085037"
+    }
+   ]
+  },
+  {
+   "title": "endless",
+   "kind": "Single",
+   "date": "2025-02-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/endless-single/1872841258"
+    }
+   ]
+  },
+  {
+   "title": "朝月夜",
+   "kind": "Single",
+   "date": "2024-08-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%9C%9D%E6%9C%88%E5%A4%9C-single/1872841710"
+    }
+   ]
+  },
+  {
+   "title": "Color",
+   "kind": "Album",
+   "date": "2023-05-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/color/1685593132"
+    }
+   ]
+  },
+  {
+   "title": "Kagami yo Kagami",
+   "kind": "Single",
+   "date": "2023-05-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kagami-yo-kagami-single/1684195934"
+    }
+   ]
+  },
+  {
+   "title": "Shikkoku",
+   "kind": "Single",
+   "date": "2023-03-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shikkoku-single/1676591768"
+    }
+   ]
+  },
+  {
+   "title": "イケメンシリーズ 10th Anniversary × 藤田麻衣子 The Best",
+   "kind": "Album",
+   "date": "2023-02-01",
+   "links": []
+  },
+  {
+   "title": "Ikemen Series 10th Anniversary X Maiko Fujita The Best",
+   "kind": "Album",
+   "date": "2023-02-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ikemen-series-10th-anniversary-x-maiko-fujita-the-best/1665074030"
+    }
+   ]
+  },
+  {
+   "title": "Simple",
+   "kind": "Single",
+   "date": "2022-08-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/simple-single/1635266918"
+    }
+   ]
+  },
+  {
+   "title": "忘れられない人",
+   "kind": "Album",
+   "date": "2021-10-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1m2jW1DtgO9SnnX242Kcs5"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1589751925"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-65579/"
+    }
+   ]
+  },
+  {
+   "title": "Wasurerarenai Hito",
+   "kind": "Album",
+   "date": "2021-10-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/wasurerarenai-hito/1589751925"
+    }
+   ]
+  },
+  {
+   "title": "Kimi Ni Aitakunaru Yoru Wa (Duet with Chris Hart)",
+   "kind": "Single",
+   "date": "2021-09-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kimi-ni-aitakunaru-yoru-wa-duet-with-chris-hart-single/1583690112"
+    }
+   ]
+  },
+  {
+   "title": "15th Anniversary 弾き語りBest",
+   "kind": "Album",
+   "date": "2021-03-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1553760799"
+    }
+   ]
+  },
+  {
+   "title": "15th Anniversary Best (Sing With A Piano)",
+   "kind": "Album",
+   "date": "2021-03-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/15th-anniversary-best-sing-with-a-piano/1553760799"
+    }
+   ]
+  },
+  {
+   "title": "Kimi No Ashita",
+   "kind": "Single",
+   "date": "2021-01-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kimi-no-ashita-single/1547970938"
+    }
+   ]
+  },
+  {
+   "title": "Okubyouna Koi No Uta",
+   "kind": "Single",
+   "date": "2020-10-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/okubyouna-koi-no-uta-single/1531658631"
+    }
+   ]
+  },
+  {
+   "title": "眠れるα波オルゴール 藤田麻衣子ベストセレクション",
+   "kind": "Album",
+   "date": "2020-07-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3NQ1OG042H2xoAJi6bXtcg"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1523255675"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/401272777"
+    }
+   ]
+  },
+  {
+   "title": "Orgel Maiko Fujita Best Selection",
+   "kind": "Album",
+   "date": "2020-07-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/orgel-maiko-fujita-best-selection/1523255675"
+    }
+   ]
+  },
+  {
+   "title": "necessary",
+   "kind": "Album",
+   "date": "2020-03-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/necessary/1501110688"
+    }
+   ]
+  },
+  {
+   "title": "Omoideniha Itsumo",
+   "kind": "Single",
+   "date": "2019-11-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/omoideniha-itsumo-single/1484292125"
+    }
+   ]
+  },
+  {
+   "title": "Nee (Chacon remix)",
+   "kind": "Single",
+   "date": "2019-09-13",
+   "links": [
+    {
+     "type": "soundcloud",
+     "url": "https://soundcloud.com/chacon-dj/nee-chacon-remix"
+    }
+   ]
+  },
+  {
+   "title": "wish",
+   "kind": "Album",
+   "date": "2019-03-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5yrQDuQyTVCmrSGPUS7Ni5"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1455072142"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-65166/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/402223947"
+    }
+   ]
+  },
+  {
+   "title": "wish 〜キボウ〜",
+   "kind": "Single",
+   "date": "2019-02-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4CWVBLpGjHaD4Uk6LQLc0b"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1450154666"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-37457_F/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/402223687"
+    }
+   ]
+  },
+  {
+   "title": "wish \"KIBOU\"",
+   "kind": "EP",
+   "date": "2019-02-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/wish-kibou-ep/1450154666"
+    }
+   ]
+  },
+  {
+   "title": "惚れ歌",
+   "kind": "Album",
+   "date": "2018-09-19",
+   "links": []
+  },
+  {
+   "title": "Hore Uta",
+   "kind": "Album",
+   "date": "2018-09-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hore-uta/1434508389"
+    }
+   ]
+  },
+  {
+   "title": "思い続ければ",
+   "kind": "Album",
+   "date": "2018-01-10",
+   "links": []
+  },
+  {
+   "title": "Omoitsuzukereba",
+   "kind": "Album",
+   "date": "2018-01-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/omoitsuzukereba/1329320486"
+    }
+   ]
+  },
+  {
+   "title": "Okurimono",
+   "kind": "Single",
+   "date": "2017-12-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/okurimono-single/1316364066"
+    }
+   ]
+  },
+  {
+   "title": "Sutekinakotoga Anatawo Matteiru / Akihurin",
+   "kind": "EP",
+   "date": "2017-09-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sutekinakotoga-anatawo-matteiru-akihurin-ep/1281424584"
+    }
+   ]
+  },
+  {
+   "title": "Sutekinakotoga Anatawo Matteiru",
+   "kind": "Single",
+   "date": "2017-08-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sutekinakotoga-anatawo-matteiru-single/1267748438"
+    }
+   ]
+  },
+  {
+   "title": "Yarushikanai",
+   "kind": "Single",
+   "date": "2017-07-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yarushikanai-single/1252578400"
+    }
+   ]
+  },
+  {
+   "title": "Tegami - Aisuru Anatae",
+   "kind": "EP",
+   "date": "2017-06-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tegami-aisuru-anatae-ep/1247357729"
+    }
+   ]
+  },
+  {
+   "title": "10TH ANNIVERSARY BEST",
+   "kind": "Album",
+   "date": "2016-11-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/10th-anniversary-best/1173376659"
+    }
+   ]
+  },
+  {
+   "title": "Kimi Yo Susume",
+   "kind": "Single",
+   "date": "2016-07-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kimi-yo-susume-single/1132013982"
+    }
+   ]
+  },
+  {
+   "title": "Only One",
+   "kind": "Single",
+   "date": "2016-06-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/only-one-single/1122401514"
+    }
+   ]
+  },
+  {
+   "title": "恋愛小説",
+   "kind": "Album",
+   "date": "2015-12-02",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-64480_F/"
+    }
+   ]
+  },
+  {
+   "title": "Ren' Ai Shosetsu",
+   "kind": "Album",
+   "date": "2015-12-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ren-ai-shosetsu/1058761242"
+    }
+   ]
+  },
+  {
+   "title": "おぼろ月",
+   "kind": "Single",
+   "date": "2015-05-27",
+   "links": []
+  },
+  {
+   "title": "Oborozuki",
+   "kind": "EP",
+   "date": "2015-05-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/oborozuki-ep/993595335"
+    }
+   ]
+  },
+  {
+   "title": "one way",
+   "kind": "Album",
+   "date": "2014-10-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id928282844"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A1001202849/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-64211/"
+    }
+   ]
+  },
+  {
+   "title": "この恋のストーリー",
+   "kind": "Single",
+   "date": "2014-07-23",
+   "links": []
+  },
+  {
+   "title": "Kono Koi No Story",
+   "kind": "EP",
+   "date": "2014-07-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kono-koi-no-story-ep/896506013"
+    }
+   ]
+  },
+  {
+   "title": "涙が止まらないのは",
+   "kind": "Single",
+   "date": "2014-03-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id826135888"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A34865325/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-36887/"
+    }
+   ]
+  },
+  {
+   "title": "Namida Ga Tomaranai No Wa",
+   "kind": "EP",
+   "date": "2014-03-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/namida-ga-tomaranai-no-wa-ep/826135888"
+    }
+   ]
+  },
+  {
+   "title": "胸が熱い",
+   "kind": "Single",
+   "date": "2013-09-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%83%B8%E3%81%8C%E7%86%B1%E3%81%84-single/684748042"
+    }
+   ]
+  },
+  {
+   "title": "サクラ",
+   "kind": "Single",
+   "date": "2013-08-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B5%E3%82%AF%E3%83%A9-single/684737225"
+    }
+   ]
+  },
+  {
+   "title": "手紙 〜愛するあなたへ〜",
+   "kind": "Single",
+   "date": "2013-06-12",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0MqEdql0D12uRrRaPKq0nR"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%89%8B%E7%B4%99-%E6%84%9B%E3%81%99%E3%82%8B%E3%81%82%E3%81%AA%E3%81%9F%E3%81%B8-ep/654645098"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000054/DL-00012243/"
+    }
+   ]
+  },
+  {
+   "title": "The Galaxy Express 999",
+   "kind": "Single",
+   "date": "2013-05-22",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000163/4589686437288_a/"
+    }
+   ]
+  },
+  {
+   "title": "LOVE STORY BEST 〜緋色の欠片〜",
+   "kind": "Album",
+   "date": "2013-02-13",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5DdqMFlzUtksSNF3z2dFBM"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-story-best-%E7%B7%8B%E8%89%B2%E3%81%AE%E6%AC%A0%E7%89%87/596668150"
+    }
+   ]
+  },
+  {
+   "title": "高鳴る",
+   "kind": "Single",
+   "date": "2012-10-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%AB%98%E9%B3%B4%E3%82%8B-single/567636707"
+    }
+   ]
+  },
+  {
+   "title": "1%",
+   "kind": "Album",
+   "date": "2012-07-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4gjhfWAigOZMZ6AfLqsouh"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1/540971808"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000054/DL-00011436/"
+    }
+   ]
+  },
+  {
+   "title": "ねぇ",
+   "kind": "Single",
+   "date": "2012-04-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%AD%E3%81%87-single/516502552"
+    }
+   ]
+  },
+  {
+   "title": "泣いても 泣いても／花火",
+   "kind": "Single",
+   "date": "2011-11-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/64MtSSG7wa5DPWq1M2kkaQ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B3%A3%E3%81%84%E3%81%A6%E3%82%82-%E6%B3%A3%E3%81%84%E3%81%A6%E3%82%82-%E8%8A%B1%E7%81%AB-ep/478800530"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000054/DLCR-11122/"
+    }
+   ]
+  },
+  {
+   "title": "もう一度",
+   "kind": "Album",
+   "date": "2011-06-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2bgKyOIY19lJQCNVobHazk"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%82%E3%81%86%E4%B8%80%E5%BA%A6/437775414"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000054/DL-00009674/"
+    }
+   ]
+  },
+  {
+   "title": "瞬間",
+   "kind": "Single",
+   "date": "2011-05-11",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4CZt0FpLQdfiTPZnSrELkB"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%9E%AC%E9%96%93/433850116"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000054/DL-00009542/"
+    }
+   ]
+  },
+  {
+   "title": "二度目の恋",
+   "kind": "EP",
+   "date": "2010-10-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%BA%8C%E5%BA%A6%E7%9B%AE%E3%81%AE%E6%81%8B/389736773"
+    }
+   ]
+  },
+  {
+   "title": "ツアー2010〜さわって〜 2010.5.7@渋谷C.C.Lemonホール",
+   "kind": "Single",
+   "date": "2010-05-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%84%E3%82%A2%E3%83%BC2010-%E3%81%95%E3%82%8F%E3%81%A3%E3%81%A6-2010-5-7-%E6%B8%8B%E8%B0%B7c-c-lemon%E3%83%9B%E3%83%BC%E3%83%AB-single/373953907"
+    }
+   ]
+  },
+  {
+   "title": "さわって",
+   "kind": "Album",
+   "date": "2010-01-13",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2ndvTZnrNfNk0xNlNHOgvA"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%95%E3%82%8F%E3%81%A3%E3%81%A6/347539663"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000054/DL-00007138/"
+    }
+   ]
+  },
+  {
+   "title": "あなたは幸せになる",
+   "kind": "Single",
+   "date": "2009-08-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/324248641"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000054/DL-00006501/"
+    }
+   ]
+  },
+  {
+   "title": "BEST ALBUM〜緋色の欠片〜",
+   "kind": "Album",
+   "date": "2009-02-11",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5PF880EaWQw0V15Mg6ICPa"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/best-album-%E7%B7%8B%E8%89%B2%E3%81%AE%E6%AC%A0%E7%89%87/303182628"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000054/DLCR-09022/"
+    }
+   ]
+  },
+  {
+   "title": "二人の彼",
+   "kind": "Album",
+   "date": "2008-10-08",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5hSSwIXRMlnfNFyStxurgq"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%BA%8C%E4%BA%BA%E3%81%AE%E5%BD%BC/291667352"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000054/DLCR-08101/"
+    }
+   ]
+  },
+  {
+   "title": "横顔〜わたしの知らない桜〜 / 今でもあなたが",
+   "kind": "Single",
+   "date": "2008-02-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%A8%AA%E9%A1%94-%E3%82%8F%E3%81%9F%E3%81%97%E3%81%AE%E7%9F%A5%E3%82%89%E3%81%AA%E3%81%84%E6%A1%9C-%E4%BB%8A%E3%81%A7%E3%82%82%E3%81%82%E3%81%AA%E3%81%9F%E3%81%8C-ep/271984017"
+    }
+   ]
+  },
+  {
+   "title": "会いたい",
+   "kind": "Album",
+   "date": "2007-07-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%BC%9A%E3%81%84%E3%81%9F%E3%81%84/258170194"
+    }
+   ]
+  },
+  {
+   "title": "この白い雪と / 忘れないで",
+   "kind": "Single",
+   "date": "2007-02-14",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2hYz9hQ42a7aqIJeq7OIWw"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%93%E3%81%AE%E7%99%BD%E3%81%84%E9%9B%AA%E3%81%A8-%E5%BF%98%E3%82%8C%E3%81%AA%E3%81%84%E3%81%A7-ep/213726560"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000054/DLCR-07021/"
+    }
+   ]
+  },
+  {
+   "title": "恋に落ちて",
+   "kind": "Single",
+   "date": "2006-09-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%81%8B%E3%81%AB%E8%90%BD%E3%81%A1%E3%81%A6/186461542"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174d8321a11311cd5461df92269",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://fujitamaiko.com/"
+  },
+  {
+   "type": "official",
+   "url": "https://fujitamaiko.fanpla.jp/"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/maiko-fujita/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/Fujita_Maiko"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/fujitamaiko/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@maiko_fujita0"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/藤田麻衣子-Official-552694438126480"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCcbSKx-Vq9XRijIwvWCG3Qg"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/78umxbPFlNNgIpEztuClkP"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/186461576"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/13290765"
+  },
+  {
+   "type": "tidal",
+   "url": "https://tidal.com/artist/13376860"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E8%97%A4%E7%94%B0%E9%BA%BB%E8%A1%A3%E5%AD%90"
+  }
+ ],
+ "updated": "2026-12-16"
+}

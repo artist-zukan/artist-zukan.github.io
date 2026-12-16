@@ -1,0 +1,753 @@
+{
+ "id": 105,
+ "name": "優里",
+ "kana": "ゆうり",
+ "roma": "Yuuri",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "千葉県",
+ "qid": "Q97164505",
+ "mbid": "4337f1a5-9e02-4b46-98c3-e3c28683a9b5",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "Livin' On A Prayer",
+   "kind": "Single",
+   "date": "2026-08-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/livin-on-a-prayer-single/6798193426"
+    }
+   ]
+  },
+  {
+   "title": "サンダーボルト",
+   "kind": "Single",
+   "date": "2026-07-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/43VFHCMHiaQM6Vk1JTkdtr"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/6803399626"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/1058732072"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/554019334"
+    }
+   ]
+  },
+  {
+   "title": "世界が終わりました",
+   "kind": "Single",
+   "date": "2026-01-14",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1Ztds5OynOrMcfkPLi47Ps"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1863475243"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/882962632"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/484163714"
+    }
+   ]
+  },
+  {
+   "title": "最低な君に贈る歌",
+   "kind": "Single",
+   "date": "2025-11-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%9C%80%E4%BD%8E%E3%81%AA%E5%90%9B%E3%81%AB%E8%B4%88%E3%82%8B%E6%AD%8C-single/1849171945"
+    }
+   ]
+  },
+  {
+   "title": "輪廻転生",
+   "kind": "Single",
+   "date": "2025-06-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%BC%AA%E5%BB%BB%E8%BB%A2%E7%94%9F-single/1820167316"
+    }
+   ]
+  },
+  {
+   "title": "最&強",
+   "kind": "Single",
+   "date": "2025-04-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%9C%80-%E5%BC%B7-single/1806277230"
+    }
+   ]
+  },
+  {
+   "title": "DiNA",
+   "kind": "Single",
+   "date": "2025-01-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/02hQy084ewZMZCKLtxwg6c"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1783482733"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/679795051"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/406054084"
+    }
+   ]
+  },
+  {
+   "title": "resistance",
+   "kind": "Single",
+   "date": "2024-12-28",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4Cq8rFu9iReSjy2bwfqUaY"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1787351649"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/688846101"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/408025711"
+    }
+   ]
+  },
+  {
+   "title": "カーテンコール",
+   "kind": "Single",
+   "date": "2024-07-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/11GFYcT1N05hLyrWABo9BK"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1754899923"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0D8HXJ5NN"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1024414996/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/BVXX01916B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/609225112"
+    }
+   ]
+  },
+  {
+   "title": "響",
+   "kind": "Album",
+   "date": "2023-11-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4ttLt1ZktC5gPJ0v4lzlm3"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%9F%BF/1715887692"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000188/BVCL01329B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/510835811"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/328631015"
+    }
+   ]
+  },
+  {
+   "title": "詩",
+   "kind": "Album",
+   "date": "2023-10-04",
+   "links": []
+  },
+  {
+   "title": "弐",
+   "kind": "Album",
+   "date": "2023-03-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6ClMd4vNeZ6cmrRNmOqAoY"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1677500578"
+    }
+   ]
+  },
+  {
+   "title": "恋人じゃなくなった日",
+   "kind": "Single",
+   "date": "2023-02-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%81%8B%E4%BA%BA%E3%81%98%E3%82%83%E3%81%AA%E3%81%8F%E3%81%AA%E3%81%A3%E3%81%9F%E6%97%A5-single/1668709811"
+    }
+   ]
+  },
+  {
+   "title": "ビリミリオン",
+   "kind": "Single",
+   "date": "2023-01-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%93%E3%83%AA%E3%83%9F%E3%83%AA%E3%82%AA%E3%83%B3-single/1658757011"
+    }
+   ]
+  },
+  {
+   "title": "メリーゴーランド",
+   "kind": "Single",
+   "date": "2022-12-22",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=eWeSqrRk-gs"
+    },
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/51rgXBzk8MYv4IEN0ZeBdI"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1657348378"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/BVXX01719B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "クリスマスイブ",
+   "kind": "Single",
+   "date": "2022-11-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%82%A4%E3%83%96-single/1652652919"
+    }
+   ]
+  },
+  {
+   "title": "おにごっこ",
+   "kind": "Single",
+   "date": "2022-09-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%8A%E3%81%AB%E3%81%94%E3%81%A3%E3%81%93-single/1640008331"
+    }
+   ]
+  },
+  {
+   "title": "Dried Flowers(Chinese ver.)",
+   "kind": "Single",
+   "date": "2022-08-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dried-flowers-chinese-ver-single/1635925870"
+    }
+   ]
+  },
+  {
+   "title": "Dried Flowers Chinese Version",
+   "kind": "Single",
+   "date": "2022-08-08",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1IIf7H4BPnD8vAaLE4Os8U"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1635925870"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/338359437"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/239485467"
+    }
+   ]
+  },
+  {
+   "title": "タイムマシン",
+   "kind": "Single",
+   "date": "2022-07-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%BF%E3%82%A4%E3%83%A0%E3%83%9E%E3%82%B7%E3%83%B3-single/1631261768"
+    }
+   ]
+  },
+  {
+   "title": "うぉ",
+   "kind": "Single",
+   "date": "2022-05-13",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/30dhEed1r9KoxwZGhz0xIG"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1619276226"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000188/BVXX01655B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/310917927"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/226150884"
+    }
+   ]
+  },
+  {
+   "title": "ミズキリ",
+   "kind": "Single",
+   "date": "2022-02-14",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3kwHF3p6LG8V4kZBMWKITu"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1607076835"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_k3cYOtK6vXeofoUIaDB8fawociJgxFVio"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B09R7X4KMW"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb000000000256cab5"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/653fb0ab26d71a855f30"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/BVXX01640B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/290655172"
+    }
+   ]
+  },
+  {
+   "title": "Dried Flowers(English ver.)",
+   "kind": "Single",
+   "date": "2022-02-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dried-flowers-english-ver-single/1604694610"
+    }
+   ]
+  },
+  {
+   "title": "Dried Flowers English Version",
+   "kind": "Single",
+   "date": "2022-02-01",
+   "links": []
+  },
+  {
+   "title": "壱",
+   "kind": "Album",
+   "date": "2022-01-12",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1YWoHzj5wHnG7m6gLlwBQd"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1599542521"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/BVCL01207B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/279113562"
+    }
+   ]
+  },
+  {
+   "title": "ベテルギウス",
+   "kind": "Single",
+   "date": "2021-11-04",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/25FWSs9iK7hQqyK2fdKvSV"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1589915043"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/266308142"
+    }
+   ]
+  },
+  {
+   "title": "夏音",
+   "kind": "Single",
+   "date": "2021-09-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4psiGEqjjfBVn9jBQZDotU"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1582959448"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/255168222"
+    }
+   ]
+  },
+  {
+   "title": "シャッター",
+   "kind": "Single",
+   "date": "2021-07-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/25dyJV4gL5abAB8GqCdH1C"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1572961419"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/238786022"
+    }
+   ]
+  },
+  {
+   "title": "飛行船",
+   "kind": "Single",
+   "date": "2021-04-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1561100905"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/BVXX01527B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "桜晴",
+   "kind": "Single",
+   "date": "2021-02-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4HfWVQd0AaNI1z4oFCpgPE"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1551902199"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/204805592"
+    }
+   ]
+  },
+  {
+   "title": "インフィニティ",
+   "kind": "Single",
+   "date": "2021-01-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A4%E3%83%B3%E3%83%95%E3%82%A3%E3%83%8B%E3%83%86%E3%82%A3-single/1545892486"
+    }
+   ]
+  },
+  {
+   "title": "ドライフラワー",
+   "kind": "Single",
+   "date": "2020-10-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/69BzgmDXpLIPQI4tUGuLZM"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1534620182"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/BVXX01406B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "かくれんぼ – from THE FIRST TAKE",
+   "kind": "Single",
+   "date": "2020-10-25",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=cv3dWFr4HSc"
+    },
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4MQX0DZ5IRIn3vjbQ3Hs2h"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1530842424"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A1014701235/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366474862/"
+    }
+   ]
+  },
+  {
+   "title": "Dried Flower",
+   "kind": "Single",
+   "date": "2020-10-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dried-flower-single/1534620182"
+    }
+   ]
+  },
+  {
+   "title": "ピーターパン",
+   "kind": "Single",
+   "date": "2020-08-09",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0VQOiQ2dXH2qjpbHTlwXlz"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1538123310"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/177755192"
+    }
+   ]
+  },
+  {
+   "title": "Kakurenbo - From THE FIRST TAKE",
+   "kind": "Single",
+   "date": "2020-07-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kakurenbo-from-the-first-take-single/1530842424"
+    }
+   ]
+  },
+  {
+   "title": "かごめ (Acoustic ver.)",
+   "kind": "Single",
+   "date": "2020-06-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1RhBkkyQwrpfD14XYbytII"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1522872645"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/159732012"
+    }
+   ]
+  },
+  {
+   "title": "かくれんぼ (Acoustic ver.)",
+   "kind": "Single",
+   "date": "2020-03-31",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/16II2uRutuXIw5li4uxqLj"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1522871454"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/159732022"
+    }
+   ]
+  },
+  {
+   "title": "かごめ",
+   "kind": "Single",
+   "date": "2020-02-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1499962849"
+    }
+   ]
+  },
+  {
+   "title": "かくれんぼ",
+   "kind": "Single",
+   "date": "2019-12-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1489118271"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174b7810275be6eafe82b8f5f00",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://www.yuuriweb.com"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/yuuri_official"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/yuuri_staff"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/yuuri__music__official/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@yuuri_music_official"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCBNVZPlWoR7oArfzJNrK9yw"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/0ixzjrK1wkN2zWBXt3VW3W"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1489331027"
+  },
+  {
+   "type": "amazon",
+   "url": "https://music.amazon.co.jp/artists/B0859P2D6Z"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/1283879/"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/52253792"
+  },
+  {
+   "type": "tidal",
+   "url": "https://tidal.com/artist/19729483"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%84%AA%E9%87%8C"
+  }
+ ],
+ "updated": "2026-12-16"
+}

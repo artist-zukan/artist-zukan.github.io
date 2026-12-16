@@ -1,0 +1,972 @@
+{
+ "id": 117,
+ "name": "ヒグチアイ",
+ "kana": "ひぐちあい",
+ "roma": "Ai Higuchi",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q22124294",
+ "mbid": "ae6c957d-c33e-4028-abdd-688bddec3be8",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "備忘録",
+   "kind": "Album",
+   "date": "2026-11-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/74Go7qlS4uflPDVW0Ly0w6"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/6828212953"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/1133353601"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/574101897"
+    }
+   ]
+  },
+  {
+   "title": "トライアングル",
+   "kind": "Single",
+   "date": "2026-10-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/27KBZAZ9O0voLj1Y7qNTTe"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/6810885756"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-07671_L/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/1076058992"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/560202352"
+    }
+   ]
+  },
+  {
+   "title": "今この胸に滾るのは",
+   "kind": "Single",
+   "date": "2026-04-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3zb1kVdCbhNU6tzfucqUQt"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1886365552"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/943126151"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/508350372"
+    }
+   ]
+  },
+  {
+   "title": "ひと匙",
+   "kind": "Single",
+   "date": "2026-04-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%B2%E3%81%A8%E5%8C%99-single/1884875047"
+    }
+   ]
+  },
+  {
+   "title": "私宝主義",
+   "kind": "Album",
+   "date": "2025-10-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1IzVDs0y3PJCyStT1nv3V0"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1845285226"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-06843/"
+    }
+   ]
+  },
+  {
+   "title": "Sihou Shugi",
+   "kind": "Album",
+   "date": "2025-10-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sihou-shugi/1845285226"
+    }
+   ]
+  },
+  {
+   "title": "When We Were the Most Beautiful",
+   "kind": "Single",
+   "date": "2025-10-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6Nug3RJO3GzJzaawqf1bFI"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/when-we-were-the-most-beautiful-single/1845046673"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/467034785"
+    }
+   ]
+  },
+  {
+   "title": "Balance",
+   "kind": "Single",
+   "date": "2025-09-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/balance-single/1836352391"
+    }
+   ]
+  },
+  {
+   "title": "わたしの代わり",
+   "kind": "Single",
+   "date": "2025-08-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7FSDdVzn4vy60tLdQylGRd"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/449739635"
+    }
+   ]
+  },
+  {
+   "title": "Instead of me",
+   "kind": "Single",
+   "date": "2025-08-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/instead-of-me-single/1827433528"
+    }
+   ]
+  },
+  {
+   "title": "エイジング",
+   "kind": "Single",
+   "date": "2025-07-09",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4Tcip93W7ziXsIInpVzUY9"
+    }
+   ]
+  },
+  {
+   "title": "Aging",
+   "kind": "Single",
+   "date": "2025-07-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/aging-single/1821822739"
+    }
+   ]
+  },
+  {
+   "title": "Endless Blue",
+   "kind": "Single",
+   "date": "2025-05-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1810656664"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/747637111"
+    }
+   ]
+  },
+  {
+   "title": "Fall in love with love",
+   "kind": "Single",
+   "date": "2025-04-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1XUl7BM0u5llngq8K5D8ky"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fall-in-love-with-love-single/1806031051"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/428977503"
+    }
+   ]
+  },
+  {
+   "title": "雨が満ちれば",
+   "kind": "Single",
+   "date": "2025-01-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2nJ8dJi5bCeqVKlz3d54k4"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1786933926"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-06210/"
+    }
+   ]
+  },
+  {
+   "title": "If Filled With Rain",
+   "kind": "Single",
+   "date": "2025-01-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/if-filled-with-rain-single/1786933926"
+    }
+   ]
+  },
+  {
+   "title": "もしももう一度恋をするのなら",
+   "kind": "Single",
+   "date": "2024-09-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1k8419cFTo14VBZl3KxLax"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1766881596"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-06021/"
+    }
+   ]
+  },
+  {
+   "title": "誰",
+   "kind": "Single",
+   "date": "2024-07-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/017LLCiLB3qR43o2Nge652"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1754889364"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-05912/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/609196012"
+    }
+   ]
+  },
+  {
+   "title": "未成線上",
+   "kind": "Album",
+   "date": "2024-01-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1722410170"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2003981501/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCCA-06268_F/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/526353552"
+    }
+   ]
+  },
+  {
+   "title": "いってらっしゃい",
+   "kind": "Single",
+   "date": "2023-11-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/29zQboLwKEpVNb7s2yktqd"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1713126433"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-05451/"
+    }
+   ]
+  },
+  {
+   "title": "この退屈な日々を/誰でもない街",
+   "kind": "Single",
+   "date": "2023-09-13",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3f63tbFjEyZVErqEqHp6t3"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1705850306"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/481659995"
+    }
+   ]
+  },
+  {
+   "title": "この退屈な日々を",
+   "kind": "Single",
+   "date": "2023-08-30",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4OAdfLLGLATHcMZuHoscqG"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1703735868"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/479126925"
+    }
+   ]
+  },
+  {
+   "title": "自販機の恋",
+   "kind": "Single",
+   "date": "2023-08-09",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/72i9YSgAj4eeT6bzRclJHF"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1699712611"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/469741765"
+    }
+   ]
+  },
+  {
+   "title": "恋の色",
+   "kind": "Single",
+   "date": "2023-07-26",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0oaOQZS5vKKA9P0jr8LmAV"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1698054329"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-05214_F/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/465638965"
+    }
+   ]
+  },
+  {
+   "title": "祈り",
+   "kind": "Single",
+   "date": "2023-04-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7LB8h6Mw2WbT9KHVSq7lGJ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1681975311"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-04998/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/428832957"
+    }
+   ]
+  },
+  {
+   "title": "悲しい歌がある理由 – From THE FIRST TAKE",
+   "kind": "Single",
+   "date": "2023-01-04",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2E3gokvqN8VExNoPR6H30A"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1661266414"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-04742/"
+    }
+   ]
+  },
+  {
+   "title": "悪魔の子",
+   "kind": "Single",
+   "date": "2022-12-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6YqUe12cXxEgAB0oY1LObU"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1659619638"
+    }
+   ]
+  },
+  {
+   "title": "悪魔の子",
+   "kind": "Album",
+   "date": "2022-12-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%82%AA%E9%AD%94%E3%81%AE%E5%AD%90-from-the-first-take/1659619638"
+    }
+   ]
+  },
+  {
+   "title": "小さな夢",
+   "kind": "Single",
+   "date": "2022-12-09",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3mokMJdxZ0uBCpp0Ndobgu"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1656365681"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/380167107"
+    }
+   ]
+  },
+  {
+   "title": "ネオンライトに呼ばれて",
+   "kind": "Single",
+   "date": "2022-11-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3ccal0p7YflbbtitrZDOjk"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1653581132"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-04611/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/373671197"
+    }
+   ]
+  },
+  {
+   "title": "悪い女 EP",
+   "kind": "Album",
+   "date": "2022-07-08",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6Xh0J5cDqgLTf63knA3MjO"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1632341518"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-04304/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/331607547"
+    }
+   ]
+  },
+  {
+   "title": "最悪最愛",
+   "kind": "Album",
+   "date": "2022-03-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3HrPqqK8s7gsSEa7fFHNjv"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1609932615"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCCA-06117/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/295748192"
+    }
+   ]
+  },
+  {
+   "title": "悪魔の子",
+   "kind": "EP",
+   "date": "2022-01-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%82%AA%E9%AD%94%E3%81%AE%E5%AD%90-ep/1603599712"
+    }
+   ]
+  },
+  {
+   "title": "悪魔の子",
+   "kind": "Single",
+   "date": "2022-01-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1dcNDH0hCRrWPz5IGKr1tR"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1603599712"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-03907/"
+    }
+   ]
+  },
+  {
+   "title": "やめるなら今",
+   "kind": "Single",
+   "date": "2021-11-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0DA6ggX8nJ5Qrgyr6zWqIy"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1595816304"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-03847/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/273053232"
+    }
+   ]
+  },
+  {
+   "title": "距離",
+   "kind": "Single",
+   "date": "2021-10-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1EHEu7rR0vIAHwtrtteYnJ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1588683343"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-03813/"
+    }
+   ]
+  },
+  {
+   "title": "悲しい歌がある理由",
+   "kind": "Single",
+   "date": "2021-09-08",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4FK300e3ZeHRvBuzYc5gOJ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1582749676"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-03743/"
+    }
+   ]
+  },
+  {
+   "title": "縁",
+   "kind": "Single",
+   "date": "2021-04-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%B8%81-single/1561578436"
+    }
+   ]
+  },
+  {
+   "title": "樋口愛",
+   "kind": "Album",
+   "date": "2020-09-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%A8%8B%E5%8F%A3%E6%84%9B/1864939762"
+    }
+   ]
+  },
+  {
+   "title": "言葉のない手紙",
+   "kind": "Single",
+   "date": "2019-11-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5jRyO9abi25gsVX1EhXAXu"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1485849792"
+    }
+   ]
+  },
+  {
+   "title": "一声讃歌",
+   "kind": "Album",
+   "date": "2019-09-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%B8%80%E5%A3%B0%E8%AE%83%E6%AD%8C/1862900154"
+    }
+   ]
+  },
+  {
+   "title": "ラブソング",
+   "kind": "Single",
+   "date": "2019-09-04",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4VrJ4IpQ7zDnZYRGNjlbIW"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1478353565"
+    }
+   ]
+  },
+  {
+   "title": "どうかそのまま",
+   "kind": "Single",
+   "date": "2019-07-31",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2vDnyJi7U18ejaQfdFSkfg"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1474312754"
+    }
+   ]
+  },
+  {
+   "title": "前線",
+   "kind": "Single",
+   "date": "2019-06-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1sWlnTsuQtn8n247ExhXCE"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1468435631"
+    }
+   ]
+  },
+  {
+   "title": "日々凛々 Special Package",
+   "kind": "Album",
+   "date": "2018-06-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%97%A5%E3%80%85%E5%87%9B%E3%80%85-special-package/1878057251"
+    }
+   ]
+  },
+  {
+   "title": "日々凛々",
+   "kind": "Album",
+   "date": "2018-06-20",
+   "links": []
+  },
+  {
+   "title": "わたしはわたしのためのわたしでありたい",
+   "kind": "Single",
+   "date": "2018-04-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1370778572"
+    }
+   ]
+  },
+  {
+   "title": "百六十度",
+   "kind": "Album",
+   "date": "2016-11-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%99%BE%E5%85%AD%E5%8D%81%E5%BA%A6/1862907452"
+    }
+   ]
+  },
+  {
+   "title": "Zenin Yusho",
+   "kind": "Album",
+   "date": "2015-04-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/zenin-yusho/977084081"
+    }
+   ]
+  },
+  {
+   "title": "全員優勝",
+   "kind": "Album",
+   "date": "2015-03-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/11EQC5p6VPwJnX5mcayS5K"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/977084081"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VEAWA-32524/"
+    }
+   ]
+  },
+  {
+   "title": "三十万人",
+   "kind": "Album",
+   "date": "2014-02-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%B8%89%E5%8D%81%E4%B8%87%E4%BA%BA/820263676"
+    }
+   ]
+  },
+  {
+   "title": "猛暑です e.p (えらいポップ)",
+   "kind": "Album",
+   "date": "2011-10-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%8C%9B%E6%9A%91%E3%81%A7%E3%81%99-e-p-%E3%81%88%E3%82%89%E3%81%84%E3%83%9D%E3%83%83%E3%83%97/1865148580"
+    }
+   ]
+  },
+  {
+   "title": "猛暑です e.p",
+   "kind": "EP",
+   "date": "2011-10-12",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6X8pxoNPDSJQv4YVKHuVR9"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1865148580"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/886749512"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/485506885"
+    },
+    {
+     "type": "soundcloud",
+     "url": "https://soundcloud.com/aihiguchi/sets/mousho-desu-its-a-heat-wave"
+    }
+   ]
+  },
+  {
+   "title": "ストリート ライフ",
+   "kind": "EP",
+   "date": "2009-09-09",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2uOOaFsafRMR9e1RhqaWdQ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1696903038"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000011/4580789564604/"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051741cd589dc2eb8cb713dce1e2f",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://higuchiai.com/"
+  },
+  {
+   "type": "blog",
+   "url": "http://blog.oricon.co.jp/higuchiai/"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/higuchiai/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/HiguchiAi"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/higuchiai.1128/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/higuchi.ai.1"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCaw0rNYSe89OPzix05flcsg"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/4GxWcui9BlMJH9VOOK5wav"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/328815944"
+  },
+  {
+   "type": "ytmusic",
+   "url": "https://music.youtube.com/channel/UC8aw_ot8rVqpwRoN_DGkSTA"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/46988452"
+  },
+  {
+   "type": "tidal",
+   "url": "https://tidal.com/artist/22994798"
+  },
+  {
+   "type": "soundcloud",
+   "url": "https://soundcloud.com/higuchiai"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%92%E3%82%B0%E3%83%81%E3%82%A2%E3%82%A4"
+  }
+ ],
+ "updated": "2026-12-16"
+}

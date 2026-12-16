@@ -1,0 +1,1872 @@
+{
+ "id": 127,
+ "name": "まふまふ",
+ "kana": "まふまふ",
+ "roma": "Mafumafu",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q28690194",
+ "mbid": "8c37481e-8a91-4df1-b77b-864b5808b14d",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "回る空うさぎ",
+   "kind": "Single",
+   "date": "2026-11-23",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=3b2BYvq0Ptg"
+    }
+   ]
+  },
+  {
+   "title": "東京テディベア",
+   "kind": "Single",
+   "date": "2026-10-18",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=lLDpISmaDvA"
+    }
+   ]
+  },
+  {
+   "title": "死んだらどこへ行くのかな",
+   "kind": "Single",
+   "date": "2025-12-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6VPRCLUdpZ2Doa71FgsiFg"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1860226058"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/882460762"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/483991959"
+    }
+   ]
+  },
+  {
+   "title": "レッツゴー！まふまふ（仮題）",
+   "kind": "Single",
+   "date": "2025-12-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1NhdOuoYqg5xl3h9XpcVhv"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1860226141"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/882460752"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/483994039"
+    }
+   ]
+  },
+  {
+   "title": "どーでもいいよ",
+   "kind": "Single",
+   "date": "2025-12-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3oHP8wdwBDWFIgSh0kXNYF"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1860226047"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/882460772"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/483985147"
+    }
+   ]
+  },
+  {
+   "title": "Shindara dokohe ikunokana",
+   "kind": "Single",
+   "date": "2025-12-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shindara-dokohe-ikunokana-single/1860226058"
+    }
+   ]
+  },
+  {
+   "title": "Let's Go! Mafumafu",
+   "kind": "Single",
+   "date": "2025-12-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lets-go-mafumafu-single/1860226141"
+    }
+   ]
+  },
+  {
+   "title": "Do-demoiiyo",
+   "kind": "Single",
+   "date": "2025-12-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/do-demoiiyo-single/1860226047"
+    }
+   ]
+  },
+  {
+   "title": "今はいいんだよ。",
+   "kind": "Single",
+   "date": "2025-12-03",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6bVbWrSXPWbEBzkX5sURYO"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1854799538"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/864228952"
+    }
+   ]
+  },
+  {
+   "title": "ヴァンパイア (Cover)",
+   "kind": "Single",
+   "date": "2025-12-03",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5cfPCoej6s6Y5HEjCdMyuE"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1854068037"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/864228712"
+    }
+   ]
+  },
+  {
+   "title": "ノンブレス・オブリージュ (Cover)",
+   "kind": "Single",
+   "date": "2025-12-03",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0c1RTwoacw624LnCddwEbw"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1854067759"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/864228912"
+    }
+   ]
+  },
+  {
+   "title": "テレキャスタービーボーイ",
+   "kind": "Single",
+   "date": "2025-12-03",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7CAjZreRPB5VHAN5XCBDDn"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1854068020"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/864228832"
+    }
+   ]
+  },
+  {
+   "title": "ダーリンダンス",
+   "kind": "Single",
+   "date": "2025-12-03",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/174OdV5B1HW9DjOLJ1zsQE"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1854067727"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/864228792"
+    }
+   ]
+  },
+  {
+   "title": "オーバーライド",
+   "kind": "Single",
+   "date": "2025-12-03",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0ijMzbBp45UqaTy2cZGvIU"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1854067706"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/864228742"
+    }
+   ]
+  },
+  {
+   "title": "Vampire (Cover)",
+   "kind": "Single",
+   "date": "2025-12-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/vampire-cover-single/1854068037"
+    }
+   ]
+  },
+  {
+   "title": "Telecaster B-Boy",
+   "kind": "Single",
+   "date": "2025-12-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/telecaster-b-boy-single/1854068020"
+    }
+   ]
+  },
+  {
+   "title": "Override",
+   "kind": "Single",
+   "date": "2025-12-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/override-single/1854067706"
+    }
+   ]
+  },
+  {
+   "title": "Non-Breath Oblige (Cover)",
+   "kind": "Single",
+   "date": "2025-12-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/non-breath-oblige-cover-single/1854067759"
+    }
+   ]
+  },
+  {
+   "title": "Ima Wa Iin Dayo.",
+   "kind": "Single",
+   "date": "2025-12-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ima-wa-iin-dayo-single/1854799538"
+    }
+   ]
+  },
+  {
+   "title": "Darling Dance",
+   "kind": "Single",
+   "date": "2025-12-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/darling-dance-single/1854067727"
+    }
+   ]
+  },
+  {
+   "title": "Animal (Cover)",
+   "kind": "Single",
+   "date": "2025-12-03",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5HWJHkcKOGh3sZbLuY4baz"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/animal-cover-single/1854067691"
+    }
+   ]
+  },
+  {
+   "title": "死神様にお願い",
+   "kind": "Single",
+   "date": "2025-11-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1840358165"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/04573630212175/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/844080172"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/461195486"
+    }
+   ]
+  },
+  {
+   "title": "酔いどれ知らず",
+   "kind": "Single",
+   "date": "2025-10-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2r2u8X0W0s20nEodR9JR4d"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1844309225"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/844107432"
+    }
+   ]
+  },
+  {
+   "title": "㋰責任集合体",
+   "kind": "Single",
+   "date": "2025-10-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6nkTlbRfKKZ0lVBYm2WAny"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1844309128"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/844107452"
+    }
+   ]
+  },
+  {
+   "title": "モエチャッカファイア",
+   "kind": "Single",
+   "date": "2025-10-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4a6v3Rv0ooMU9KBSsTLjNr"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1844309071"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/844107462"
+    }
+   ]
+  },
+  {
+   "title": "フォニイ",
+   "kind": "Single",
+   "date": "2025-10-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5dhKwnREo80CCkrLwuC6KZ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1844309145"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/844107412"
+    }
+   ]
+  },
+  {
+   "title": "パメラ",
+   "kind": "Single",
+   "date": "2025-10-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3hGp6pnDiELspJvS2zN5mn"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1844383556"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/844107422"
+    }
+   ]
+  },
+  {
+   "title": "グッバイ宣言",
+   "kind": "Single",
+   "date": "2025-10-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7MB5G4mZkWLaKjHOeKy7QB"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1844309451"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/844107362"
+    }
+   ]
+  },
+  {
+   "title": "エンヴィーベイビー",
+   "kind": "Single",
+   "date": "2025-10-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/02r9HRPaLsgvQnEE0yAP8P"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1844308976"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/844107402"
+    }
+   ]
+  },
+  {
+   "title": "きゅうくらりん (Cover)",
+   "kind": "Single",
+   "date": "2025-10-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6SQe6zdNNZlHzO9YaPRrOB"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1844309331"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/844107352"
+    }
+   ]
+  },
+  {
+   "title": "phony",
+   "kind": "Single",
+   "date": "2025-10-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/phony-single/1844309145"
+    }
+   ]
+  },
+  {
+   "title": "Yoidoreshirazu",
+   "kind": "Single",
+   "date": "2025-10-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yoidoreshirazu-single/1844309225"
+    }
+   ]
+  },
+  {
+   "title": "Pamela",
+   "kind": "Single",
+   "date": "2025-10-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/pamela-single/1844383556"
+    }
+   ]
+  },
+  {
+   "title": "Musekinin Shuugoutai",
+   "kind": "Single",
+   "date": "2025-10-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/musekinin-shuugoutai-single/1844309128"
+    }
+   ]
+  },
+  {
+   "title": "MoeChakkaFire",
+   "kind": "Single",
+   "date": "2025-10-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/moechakkafire-single/1844309071"
+    }
+   ]
+  },
+  {
+   "title": "Kyu-kurarin (Cover)",
+   "kind": "Single",
+   "date": "2025-10-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kyu-kurarin-cover-single/1844309331"
+    }
+   ]
+  },
+  {
+   "title": "Goodbye Declaration",
+   "kind": "Single",
+   "date": "2025-10-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/goodbye-declaration-single/1844309451"
+    }
+   ]
+  },
+  {
+   "title": "Envy Baby",
+   "kind": "Single",
+   "date": "2025-10-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/envy-baby-single/1844308976"
+    }
+   ]
+  },
+  {
+   "title": "Pray to the Grim Reaper",
+   "kind": "Single",
+   "date": "2025-07-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/pray-to-the-grim-reaper-single/1840358165"
+    }
+   ]
+  },
+  {
+   "title": "世会色ユニバース",
+   "kind": "Album",
+   "date": "2024-12-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2YfcvZQiNBts8ZFGGkC83v"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1807707160"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/740484641"
+    }
+   ]
+  },
+  {
+   "title": "Sekaiiro Universe (Limited Edition A)",
+   "kind": "Album",
+   "date": "2024-12-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sekaiiro-universe-limited-edition-a/1838980670"
+    }
+   ]
+  },
+  {
+   "title": "Sekaiiro Universe",
+   "kind": "Album",
+   "date": "2024-12-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sekaiiro-universe/1838985158"
+    }
+   ]
+  },
+  {
+   "title": "オーダーメイド",
+   "kind": "Single",
+   "date": "2024-10-04",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2DDmmQhE6qH2QdCAeh9DgJ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1768193036"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000026/4570192938390/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/642402641"
+    }
+   ]
+  },
+  {
+   "title": "Made to order",
+   "kind": "Single",
+   "date": "2024-10-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/made-to-order-single/1839037926"
+    }
+   ]
+  },
+  {
+   "title": "極楽地獄",
+   "kind": "Single",
+   "date": "2024-06-16",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=m1G_TMtnXF0"
+    }
+   ]
+  },
+  {
+   "title": "君のオシゴト手伝います!",
+   "kind": "Single",
+   "date": "2023-12-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1718727959"
+    }
+   ]
+  },
+  {
+   "title": "I'll Support You With Your Fave! (feat. Fuwa Minato)",
+   "kind": "Single",
+   "date": "2023-12-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ill-support-you-with-your-fave-feat-fuwa-minato-single/1718727959"
+    }
+   ]
+  },
+  {
+   "title": "ジオラマ",
+   "kind": "Single",
+   "date": "2023-04-19",
+   "links": []
+  },
+  {
+   "title": "クロックワークス",
+   "kind": "Single",
+   "date": "2023-02-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3eqqfevg8PZzBmvJUTkpHS"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1669428781"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_l2iGaRn8BRfezpk62U1LHexJ0Me6ym8qg"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0BTHRC9N2"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A1025094198/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000026/4582623247605/"
+    }
+   ]
+  },
+  {
+   "title": "青春切符",
+   "kind": "Single",
+   "date": "2022-10-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1648650601"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000026/4582623245366/"
+    }
+   ]
+  },
+  {
+   "title": "SeishunKippu",
+   "kind": "Single",
+   "date": "2022-10-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/seishunkippu-single/1839043155"
+    }
+   ]
+  },
+  {
+   "title": "失楽園",
+   "kind": "Single",
+   "date": "2022-10-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1647182379"
+    }
+   ]
+  },
+  {
+   "title": "Paradise Lost",
+   "kind": "Single",
+   "date": "2022-10-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/paradise-lost-single/1839042324"
+    }
+   ]
+  },
+  {
+   "title": "栞",
+   "kind": "Single",
+   "date": "2022-02-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1607996957"
+    }
+   ]
+  },
+  {
+   "title": "Shiori",
+   "kind": "Single",
+   "date": "2022-02-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shiori-single/1838981451"
+    }
+   ]
+  },
+  {
+   "title": "二千五百万分の一",
+   "kind": "Single",
+   "date": "2022-02-04",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6u6KAHO9S197rlYJQu9BxB"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1606101633"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000026/4582623240712/"
+    }
+   ]
+  },
+  {
+   "title": "Nisengohyakumanbunnoichi",
+   "kind": "Single",
+   "date": "2022-02-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nisengohyakumanbunnoichi-single/1839042530"
+    }
+   ]
+  },
+  {
+   "title": "暗い微睡みの呼ぶほうへ",
+   "kind": "Single",
+   "date": "2022-01-22",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=5pUF2DddgsI"
+    }
+   ]
+  },
+  {
+   "title": "ブレス",
+   "kind": "Single",
+   "date": "2021-12-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1596202393"
+    }
+   ]
+  },
+  {
+   "title": "Breath",
+   "kind": "Single",
+   "date": "2021-12-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/breath-single/1839038941"
+    }
+   ]
+  },
+  {
+   "title": "タクト",
+   "kind": "Single",
+   "date": "2021-10-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3aInlHXhKl7KFc5unqk1W3"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/us/album/id1588683618"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1012595572/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000836610/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/263172082"
+    }
+   ]
+  },
+  {
+   "title": "リフジンセイロンパ",
+   "kind": "Single",
+   "date": "2021-04-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6u9dUIvLAA0evnhqYP8Ils"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1560620506"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/218367692"
+    }
+   ]
+  },
+  {
+   "title": "片恋",
+   "kind": "Single",
+   "date": "2021-03-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1555459735"
+    }
+   ]
+  },
+  {
+   "title": "Katakoi",
+   "kind": "Single",
+   "date": "2021-03-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/katakoi-single/1839042053"
+    }
+   ]
+  },
+  {
+   "title": "夜想と白昼夢 (Short ver.)",
+   "kind": "Single",
+   "date": "2021-01-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1546027797"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000026/4580684126693/"
+    }
+   ]
+  },
+  {
+   "title": "ユウレイ",
+   "kind": "Single",
+   "date": "2021-01-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1pR14CYqU7Dq9J4d9GNFei"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1546035670"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1010202913/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000026/4580684126709/"
+    }
+   ]
+  },
+  {
+   "title": "Yurei",
+   "kind": "Single",
+   "date": "2021-01-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yurei-single/1839042018"
+    }
+   ]
+  },
+  {
+   "title": "Yozora No Crayon",
+   "kind": "Single",
+   "date": "2021-01-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yozora-no-crayon-single/1839042957"
+    }
+   ]
+  },
+  {
+   "title": "Yaso To Hakuchumu (Short ver.)",
+   "kind": "Single",
+   "date": "2021-01-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yaso-to-hakuchumu-short-ver-single/1839042551"
+    }
+   ]
+  },
+  {
+   "title": "Riaju Ni Naritai",
+   "kind": "Single",
+   "date": "2021-01-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/riaju-ni-naritai-single/1839039181"
+    }
+   ]
+  },
+  {
+   "title": "Nontitle",
+   "kind": "Single",
+   "date": "2021-01-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nontitle-single/1839042867"
+    }
+   ]
+  },
+  {
+   "title": "Nighty Night",
+   "kind": "Single",
+   "date": "2021-01-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nighty-night-single/1839042802"
+    }
+   ]
+  },
+  {
+   "title": "Kuyamu To Kaite Mirai",
+   "kind": "Single",
+   "date": "2021-01-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kuyamu-to-kaite-mirai-single/1839039520"
+    }
+   ]
+  },
+  {
+   "title": "Keitairenwa",
+   "kind": "Single",
+   "date": "2021-01-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/keitairenwa-single/1839042226"
+    }
+   ]
+  },
+  {
+   "title": "Ikasama Dance",
+   "kind": "Single",
+   "date": "2021-01-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ikasama-dance-single/1839040730"
+    }
+   ]
+  },
+  {
+   "title": "Hyakkiyako",
+   "kind": "Single",
+   "date": "2021-01-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hyakkiyako-single/1838982794"
+    }
+   ]
+  },
+  {
+   "title": "Hitomodoki",
+   "kind": "Single",
+   "date": "2021-01-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hitomodoki-single/1838982843"
+    }
+   ]
+  },
+  {
+   "title": "Dejavu",
+   "kind": "Single",
+   "date": "2021-01-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dejavu-single/1839041875"
+    }
+   ]
+  },
+  {
+   "title": "Alter Ego",
+   "kind": "Single",
+   "date": "2021-01-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/alter-ego-single/1839042654"
+    }
+   ]
+  },
+  {
+   "title": "Akaifusen",
+   "kind": "Single",
+   "date": "2021-01-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/akaifusen-single/1839038980"
+    }
+   ]
+  },
+  {
+   "title": "ナイティナイト",
+   "kind": "Single",
+   "date": "2021-01-09",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1KTfqk7G2f1eoRXyKfsJcU"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1545910842"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000026/4580684126570/"
+    }
+   ]
+  },
+  {
+   "title": "デジャヴ",
+   "kind": "Single",
+   "date": "2021-01-08",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5IpMdkGgZpqwRusnLdUvLo"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1545912744"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000026/4580684126587/"
+    }
+   ]
+  },
+  {
+   "title": "ノンタイトル",
+   "kind": "Single",
+   "date": "2021-01-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3aRsmuA4UDRcEuTWAOkVhL"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1545913955"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1010197893/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000026/4580684126594/"
+    }
+   ]
+  },
+  {
+   "title": "悔やむと書いてミライ",
+   "kind": "Single",
+   "date": "2021-01-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3dJFdFGvxvfD4ZwDAFGFEr"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1545915275"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1010197897/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000026/4580684126600/"
+    }
+   ]
+  },
+  {
+   "title": "携帯恋話",
+   "kind": "Single",
+   "date": "2021-01-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7FMsg2MtYmmUh1fg3Ur3GP"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1545918028"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1010197898/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000026/4580684126617/"
+    }
+   ]
+  },
+  {
+   "title": "リア充になりたい",
+   "kind": "Single",
+   "date": "2021-01-04",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3C2buXzULbJQwAFWLhz6vX"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1545920723"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000026/4580684126624/"
+    }
+   ]
+  },
+  {
+   "title": "アルターエゴ",
+   "kind": "Single",
+   "date": "2021-01-03",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0xIUwy7Fmycd9VaWS9MVTl"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1545921556"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1010198937/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000026/4580684126631/"
+    }
+   ]
+  },
+  {
+   "title": "夜空のクレヨン",
+   "kind": "Single",
+   "date": "2021-01-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0qGU6R4W6BKcOpj5soTemg"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1545922014"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1010198953/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000026/4580684126648/"
+    }
+   ]
+  },
+  {
+   "title": "赤い風船",
+   "kind": "Single",
+   "date": "2021-01-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6gKgnvivVd72gqhKSCMxrM"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1545923064"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1010198961/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000026/4580684126655/"
+    }
+   ]
+  },
+  {
+   "title": "百鬼夜行",
+   "kind": "Single",
+   "date": "2020-12-31",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4BPpRkHYOvtCZE0O9gc5Xb"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1545923896"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1010199042/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000026/4580684126662/"
+    }
+   ]
+  },
+  {
+   "title": "ひともどき",
+   "kind": "Single",
+   "date": "2020-12-30",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2RjiDpMFNgHz5J3ZzLPTNr"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1545926839"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1010202877/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000026/4580684126679/"
+    }
+   ]
+  },
+  {
+   "title": "イカサマダンス",
+   "kind": "Single",
+   "date": "2020-12-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5PCl6u9DZNneOX0jvHfsaM"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1546025609"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1010202896/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000026/4580684126686/"
+    }
+   ]
+  },
+  {
+   "title": "雨とペトラ",
+   "kind": "Single",
+   "date": "2020-12-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%9B%A8%E3%81%A8%E3%83%9A%E3%83%88%E3%83%A9-single/1544018431"
+    }
+   ]
+  },
+  {
+   "title": "病名は愛だった (COVER)",
+   "kind": "Single",
+   "date": "2020-12-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1544025602"
+    }
+   ]
+  },
+  {
+   "title": "猛独が襲う",
+   "kind": "Single",
+   "date": "2020-12-25",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=KhV57_EH3AA"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1544015674"
+    }
+   ]
+  },
+  {
+   "title": "拝啓ドッペルゲンガー",
+   "kind": "Single",
+   "date": "2020-12-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%8B%9D%E5%95%93%E3%83%89%E3%83%83%E3%83%9A%E3%83%AB%E3%82%B2%E3%83%B3%E3%82%AC%E3%83%BC-single/1544019738"
+    }
+   ]
+  },
+  {
+   "title": "命に嫌われている。",
+   "kind": "Single",
+   "date": "2020-12-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/00IVbq106tRZe6RJqk9Jy8"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1544015663"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B08Q37K1P3"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb0000000001ead258"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/191988952"
+    }
+   ]
+  },
+  {
+   "title": "ボッカデラベリタ",
+   "kind": "Single",
+   "date": "2020-12-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%9C%E3%83%83%E3%82%AB%E3%83%87%E3%83%A9%E3%83%99%E3%83%AA%E3%82%BF-single/1543836820"
+    }
+   ]
+  },
+  {
+   "title": "シャルル",
+   "kind": "Single",
+   "date": "2020-12-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B7%E3%83%A3%E3%83%AB%E3%83%AB-single/1544015875"
+    }
+   ]
+  },
+  {
+   "title": "ゴーストルール",
+   "kind": "Single",
+   "date": "2020-12-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B4%E3%83%BC%E3%82%B9%E3%83%88%E3%83%AB%E3%83%BC%E3%83%AB-single/1544019778"
+    }
+   ]
+  },
+  {
+   "title": "SNOBBISM (Cover)",
+   "kind": "Single",
+   "date": "2020-12-25",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=Y0pwT-vbamc"
+    },
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2qewERMLjz3c7ps3iLmx2e"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1544025524"
+    }
+   ]
+  },
+  {
+   "title": "KING (feat. nqrse) [COVER]",
+   "kind": "Single",
+   "date": "2020-12-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/king-feat-nqrse-cover-single/1544689136"
+    }
+   ]
+  },
+  {
+   "title": "ECHO (feat. nqrse)",
+   "kind": "Single",
+   "date": "2020-12-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/echo-feat-nqrse-single/1544689510"
+    }
+   ]
+  },
+  {
+   "title": "最終宣告",
+   "kind": "Single",
+   "date": "2020-04-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/saishusenkoku-single/1503297669?uo=4"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000026/4580684123630/"
+    }
+   ]
+  },
+  {
+   "title": "Saishusenkoku",
+   "kind": "Single",
+   "date": "2020-04-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/saishusenkoku-single/1838982112"
+    }
+   ]
+  },
+  {
+   "title": "それを愛と呼ぶだけ",
+   "kind": "Single",
+   "date": "2020-02-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3MUuAaVZ34XrtMnkI3vSX1"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1498210803"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000026/4580684123319/"
+    }
+   ]
+  },
+  {
+   "title": "Sore Wo Ai To Yobudake",
+   "kind": "Single",
+   "date": "2020-02-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2grTMAYx1H9fEItbchqcAv"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sore-wo-ai-to-yobudake-single/1839428746"
+    }
+   ]
+  },
+  {
+   "title": "だれかの心臓になれたなら",
+   "kind": "Single",
+   "date": "2020",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6wJYTFciuz1g6DfO3S32Yu"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1543836511"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B08PYTP5WP"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb0000000001eab061"
+    }
+   ]
+  },
+  {
+   "title": "神楽色アーティファクト",
+   "kind": "Album",
+   "date": "2019-10-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3BpVEPWTPrxBXREO0uxHVC"
+    }
+   ]
+  },
+  {
+   "title": "Kagurairo Artifact",
+   "kind": "Album",
+   "date": "2019-10-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kagurairo-artifact/1838981185"
+    }
+   ]
+  },
+  {
+   "title": "サクリファイス",
+   "kind": "Single",
+   "date": "2019-07-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1h1aMRQtp8vDVOMKxwXFPc"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1838982668"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000026/4580684120431/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/843461182"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/459753673"
+    }
+   ]
+  },
+  {
+   "title": "Sacrifice",
+   "kind": "Single",
+   "date": "2019-07-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sacrifice-single/1838982668"
+    }
+   ]
+  },
+  {
+   "title": "ハローディストピア",
+   "kind": "Single",
+   "date": "2018-05-26",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=ye2J__KE9Yg"
+    }
+   ]
+  },
+  {
+   "title": "明日色ワールドエンド",
+   "kind": "Album",
+   "date": "2017-10-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1293651051"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000025/GNCL-1276/"
+    }
+   ]
+  },
+  {
+   "title": "ヒバナ",
+   "kind": "Single",
+   "date": "2017-09-04",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=UVHZm80y7Fo"
+    }
+   ]
+  },
+  {
+   "title": "すーぱーぬこになりたい",
+   "kind": "Single",
+   "date": "2016-06-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%99%E3%83%BC%E3%81%B1%E3%83%BC%E3%81%AC%E3%81%93%E3%81%AB%E3%81%AA%E3%82%8A%E3%81%9F%E3%81%84-single/1132016782"
+    }
+   ]
+  },
+  {
+   "title": "TVアニメ『霊剣山 星屑たちの宴』OP&EDテーマソング",
+   "kind": "Single",
+   "date": "2016-01-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1073304419"
+    }
+   ]
+  },
+  {
+   "title": "闇色ナイトパレード",
+   "kind": "Album",
+   "date": "2015-04-25",
+   "links": []
+  },
+  {
+   "title": "レイワイテロリズム ver.まふまふ",
+   "kind": "Single",
+   "date": "2014-08-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%AC%E3%82%A4%E3%83%AF%E3%82%A4%E3%83%86%E3%83%AD%E3%83%AA%E3%82%BA%E3%83%A0-ver-%E3%81%BE%E3%81%B5%E3%81%BE%E3%81%B5-single/905162466"
+    }
+   ]
+  },
+  {
+   "title": "刹那色シンドローム",
+   "kind": "Album",
+   "date": "2013-12-31",
+   "links": []
+  },
+  {
+   "title": "すーぱーぬこわーるど (feat. IA & 鏡音リン)",
+   "kind": "Single",
+   "date": "2013-12-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%99%E3%83%BC%E3%81%B1%E3%83%BC%E3%81%AC%E3%81%93%E3%82%8F%E3%83%BC%E3%82%8B%E3%81%A9-feat-ia-%E9%8F%A1%E9%9F%B3%E3%83%AA%E3%83%B3-single/1011664490"
+    }
+   ]
+  },
+  {
+   "title": "夢花火 (feat. IA)",
+   "kind": "Single",
+   "date": "2013-08-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%A2%E8%8A%B1%E7%81%AB-feat-ia-single/802835904"
+    }
+   ]
+  },
+  {
+   "title": "緑青色の憂鬱 (feat. メグッポイド)",
+   "kind": "Single",
+   "date": "2013-06-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%B7%91%E9%9D%92%E8%89%B2%E3%81%AE%E6%86%82%E9%AC%B1-feat-%E3%83%A1%E3%82%B0%E3%83%83%E3%83%9D%E3%82%A4%E3%83%89-single/660168782"
+    }
+   ]
+  },
+  {
+   "title": "明鏡止水",
+   "kind": "Album",
+   "date": "2013-04-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%98%8E%E9%8F%A1%E6%AD%A2%E6%B0%B4-ep/785073203"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174655e9a70fb4c79117cbac55e",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://nbcuni-music.com/mafumafu/"
+  },
+  {
+   "type": "official",
+   "url": "http://uni-mafumafu.jp/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/uni_mafumafu"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCOTR1tcOAhjgi6YukrPpZxg"
+  },
+  {
+   "type": "niconico",
+   "url": "https://www.nicovideo.jp/user/18874531"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/6t6aXZlmnAF1VuiG8BVjQZ"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/614405787"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/1118936/"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/10860178"
+  },
+  {
+   "type": "tidal",
+   "url": "https://tidal.com/artist/13370542"
+  }
+ ],
+ "updated": "2026-12-16"
+}

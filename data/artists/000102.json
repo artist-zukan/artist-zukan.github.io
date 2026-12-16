@@ -1,0 +1,862 @@
+{
+ "id": 102,
+ "name": "熊木杏里",
+ "kana": "くまき あんり",
+ "roma": "Anri Kumaki",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "長野県",
+ "qid": "Q1038579",
+ "mbid": "f12766da-15dd-46a8-bb11-de9be87a1041",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "生きるとは",
+   "kind": "Album",
+   "date": "2024-11-13",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/65V3WNr8ujKAeERJiPRTmR"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%94%9F%E3%81%8D%E3%82%8B%E3%81%A8%E3%81%AF/1777207232"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/A10302B00108820746/"
+    }
+   ]
+  },
+  {
+   "title": "エンジン",
+   "kind": "Single",
+   "date": "2023-02-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/42beGGFnDAll7jIKXZVS8f"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%B3-single/1670041606"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/197338904381/"
+    }
+   ]
+  },
+  {
+   "title": "火の粉",
+   "kind": "Single",
+   "date": "2023-01-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/74qoYgvDkeWW9on92puXUF"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%81%AB%E3%81%AE%E7%B2%89-single/1664195583"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/197338928653/"
+    }
+   ]
+  },
+  {
+   "title": "柊",
+   "kind": "Single",
+   "date": "2022-12-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6WNoC27lD3QtC8Fbb3i9eC"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%9F%8A-single/1657572990"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/197338961698/"
+    }
+   ]
+  },
+  {
+   "title": "雅かなしや",
+   "kind": "Single",
+   "date": "2022-11-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%9B%85%E3%81%8B%E3%81%AA%E3%81%97%E3%82%84-single/1654134106"
+    }
+   ]
+  },
+  {
+   "title": "風色のしおり",
+   "kind": "Album",
+   "date": "2022-11-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1XMzLdS4G6wG0YqZFdLNTf"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1652842745"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/190296020896/"
+    }
+   ]
+  },
+  {
+   "title": "秋の理由",
+   "kind": "Single",
+   "date": "2022-10-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%A7%8B%E3%81%AE%E7%90%86%E7%94%B1-single/1649258123"
+    }
+   ]
+  },
+  {
+   "title": "心を知るよりも感じる方が性に合ってる",
+   "kind": "Single",
+   "date": "2022-09-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%BF%83%E3%82%92%E7%9F%A5%E3%82%8B%E3%82%88%E3%82%8A%E3%82%82%E6%84%9F%E3%81%98%E3%82%8B%E6%96%B9%E3%81%8C%E6%80%A7%E3%81%AB%E5%90%88%E3%81%A3%E3%81%A6%E3%82%8B-single/1643444590"
+    }
+   ]
+  },
+  {
+   "title": "夢ならば",
+   "kind": "Single",
+   "date": "2022-08-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%A2%E3%81%AA%E3%82%89%E3%81%B0-single/1638872771"
+    }
+   ]
+  },
+  {
+   "title": "僕の風景",
+   "kind": "Single",
+   "date": "2022-07-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%83%95%E3%81%AE%E9%A2%A8%E6%99%AF-single/1633168141"
+    }
+   ]
+  },
+  {
+   "title": "風が変わったように",
+   "kind": "Single",
+   "date": "2022-06-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%A2%A8%E3%81%8B-%E5%A4%89%E3%82%8F%E3%81%A3%E3%81%9F%E3%82%88%E3%81%86%E3%81%AB-single/1628491939"
+    }
+   ]
+  },
+  {
+   "title": "はなむけの歌",
+   "kind": "Single",
+   "date": "2022-05-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2GiA5qyValMUHvMvDDa5Y2"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1623582829"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/190296115660/"
+    }
+   ]
+  },
+  {
+   "title": "ここにある今日",
+   "kind": "Single",
+   "date": "2022-04-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%93%E3%81%93%E3%81%AB%E3%81%82%E3%82%8B%E4%BB%8A%E6%97%A5-single/1619029849"
+    }
+   ]
+  },
+  {
+   "title": "もうすぐ春なのに",
+   "kind": "Single",
+   "date": "2022-03-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%82%E3%81%86%E3%81%99%E3%81%90%E6%98%A5%E3%81%AA%E3%81%AE%E3%81%AB-single/1613893789"
+    }
+   ]
+  },
+  {
+   "title": "なにが心にあればいい？",
+   "kind": "Album",
+   "date": "2020-11-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%AA%E3%81%AB%E3%81%8C%E5%BF%83%E3%81%AB%E3%81%82%E3%82%8C%E3%81%B0%E3%81%84%E3%81%84/1535734485"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000174/190296497346_96/"
+    }
+   ]
+  },
+  {
+   "title": "人と時",
+   "kind": "Album",
+   "date": "2019-10-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%BA%BA%E3%81%A8%E6%99%82/1480479015"
+    }
+   ]
+  },
+  {
+   "title": "Best Friend",
+   "kind": "Single",
+   "date": "2019-05-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/best-friend-single/1463013691"
+    }
+   ]
+  },
+  {
+   "title": "あわい",
+   "kind": "Single",
+   "date": "2018-07-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/44mWYXfbYtoyxMdh38g6JA"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1403230345"
+    }
+   ]
+  },
+  {
+   "title": "殺風景 ～15th Anniversary Edition～",
+   "kind": "Album",
+   "date": "2018-03-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%AE%BA%E9%A2%A8%E6%99%AF-15th-anniversary-edition/1357451114"
+    }
+   ]
+  },
+  {
+   "title": "心ごと - U時間 -",
+   "kind": "Single",
+   "date": "2018-02-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%BF%83%E3%81%94%E3%81%A8-u%E6%99%82%E9%96%93-single/1348996095"
+    }
+   ]
+  },
+  {
+   "title": "Long Long Love Song",
+   "kind": "Album",
+   "date": "2017-07-26",
+   "links": []
+  },
+  {
+   "title": "群青の日々",
+   "kind": "Album",
+   "date": "2017-06-28",
+   "links": []
+  },
+  {
+   "title": "熊木杏里 LIVE TOUR 2016 “飾りのない明日” 〜An’s Choice〜",
+   "kind": "Album",
+   "date": "2017-06-28",
+   "links": []
+  },
+  {
+   "title": "『群青の日々』 通常盤",
+   "kind": "Album",
+   "date": "2017-06-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%BE%A4%E9%9D%92%E3%81%AE%E6%97%A5%E3%80%85-%E9%80%9A%E5%B8%B8%E7%9B%A4/1248732527"
+    }
+   ]
+  },
+  {
+   "title": "End of the World",
+   "kind": "Single",
+   "date": "2016-09-21",
+   "links": []
+  },
+  {
+   "title": "飾りのない明日",
+   "kind": "Album",
+   "date": "2016-03-16",
+   "links": []
+  },
+  {
+   "title": "『飾りのない明日』 通常盤 TYPE",
+   "kind": "Album",
+   "date": "2016-03-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%A3%BE%E3%82%8A%E3%81%AE%E3%81%AA%E3%81%84%E6%98%8E%E6%97%A5-%E9%80%9A%E5%B8%B8%E7%9B%A4-type-c/1349047698"
+    }
+   ]
+  },
+  {
+   "title": "生きているがゆえ",
+   "kind": "Album",
+   "date": "2014-12-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%94%9F%E3%81%8D%E3%81%A6%E3%81%84%E3%82%8B%E3%81%8C%E3%82%86%E3%81%88/949778633"
+    }
+   ]
+  },
+  {
+   "title": "贈り物",
+   "kind": "EP",
+   "date": "2014-03-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%B4%88%E3%82%8A%E7%89%A9/838651959"
+    }
+   ]
+  },
+  {
+   "title": "Love letter 〜桜〜",
+   "kind": "Single",
+   "date": "2012-03-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-letter-%E6%A1%9C-single/504598404"
+    }
+   ]
+  },
+  {
+   "title": "白い足あと",
+   "kind": "Album",
+   "date": "2012-02-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%99%BD%E3%81%84%E8%B6%B3%E3%81%82%E3%81%A8/579951821"
+    }
+   ]
+  },
+  {
+   "title": "光の通り道",
+   "kind": "Album",
+   "date": "2012-02-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%85%89%E3%81%AE%E9%80%9A%E3%82%8A%E9%81%93/503412076"
+    }
+   ]
+  },
+  {
+   "title": "今日になるから",
+   "kind": "Single",
+   "date": "2012-01-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5gmhIeH1FnessN0I7DR0VN"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/492497800"
+    }
+   ]
+  },
+  {
+   "title": "ホームグラウンド〜ふるさとへ〜",
+   "kind": "Single",
+   "date": "2011-10-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%9B%E3%83%BC%E3%83%A0%E3%82%B0%E3%83%A9%E3%82%A6%E3%83%B3%E3%83%89-%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8%E3%81%B8-single/467547142"
+    }
+   ]
+  },
+  {
+   "title": "クジラの歌",
+   "kind": "Single",
+   "date": "2011-10-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AF%E3%82%B8%E3%83%A9%E3%81%AE%E6%AD%8C-single/467547023"
+    }
+   ]
+  },
+  {
+   "title": "hotline",
+   "kind": "Single",
+   "date": "2011-10-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hotline-single/467547049"
+    }
+   ]
+  },
+  {
+   "title": "be happy!!",
+   "kind": "Single",
+   "date": "2011-10-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/be-happy-single/467547201"
+    }
+   ]
+  },
+  {
+   "title": "and...Life",
+   "kind": "EP",
+   "date": "2011-10-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/and-life-ep/1587709654"
+    }
+   ]
+  },
+  {
+   "title": "Life",
+   "kind": "Single",
+   "date": "2011-10-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/life-single/467547277"
+    }
+   ]
+  },
+  {
+   "title": "Flag",
+   "kind": "Single",
+   "date": "2011-10-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/flag-single/467547166"
+    }
+   ]
+  },
+  {
+   "title": "風と凪",
+   "kind": "Album",
+   "date": "2010-03-10",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000014/NOPA1121_F/"
+    }
+   ]
+  },
+  {
+   "title": "Best Album 風と凪",
+   "kind": "Album",
+   "date": "2010-03-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/best-album-%E9%A2%A8%E3%81%A8%E5%87%AA/357699074"
+    }
+   ]
+  },
+  {
+   "title": "はなよりほかに",
+   "kind": "Album",
+   "date": "2009-11-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%AF%E3%81%AA%E3%82%88%E3%82%8A%E3%81%BB%E3%81%8B%E3%81%AB/336765743"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000014/NOPA1120_F/"
+    }
+   ]
+  },
+  {
+   "title": "Hanayori Hokani (Shokaigenteiban)",
+   "kind": "Album",
+   "date": "2009-11-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hanayori-hokani-shokaigenteiban/1575321340"
+    }
+   ]
+  },
+  {
+   "title": "君の名前",
+   "kind": "Single",
+   "date": "2009-06-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%90%9B%E3%81%AE%E5%90%8D%E5%89%8D-single/317860727"
+    }
+   ]
+  },
+  {
+   "title": "ぼくらのあり方",
+   "kind": "Single",
+   "date": "2009-04-18",
+   "links": []
+  },
+  {
+   "title": "雨が空から離れたら",
+   "kind": "Single",
+   "date": "2009-04-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%9B%A8%E3%81%8C%E7%A9%BA%E3%81%8B%E3%82%89%E9%9B%A2%E3%82%8C%E3%81%9F%E3%82%89-single/309844024"
+    }
+   ]
+  },
+  {
+   "title": "ひとヒナタ (初回盤)",
+   "kind": "Album",
+   "date": "2008-11-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%B2%E3%81%A8%E3%83%92%E3%83%8A%E3%82%BF-%E5%88%9D%E5%9B%9E%E7%9B%A4/294319351"
+    }
+   ]
+  },
+  {
+   "title": "ひとヒナタ",
+   "kind": "Album",
+   "date": "2008-11-05",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000014/NOPA1119_F/"
+    }
+   ]
+  },
+  {
+   "title": "こと / 誕生日",
+   "kind": "Single",
+   "date": "2008-10-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%93%E3%81%A8-%E8%AA%95%E7%94%9F%E6%97%A5-single/292706782"
+    }
+   ]
+  },
+  {
+   "title": "モウイチド",
+   "kind": "Single",
+   "date": "2008-09-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%A2%E3%82%A6%E3%82%A4%E3%83%81%E3%83%89-single/290385544"
+    }
+   ]
+  },
+  {
+   "title": "夏の気まぐれ",
+   "kind": "Single",
+   "date": "2008-06-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%8F%E3%81%AE%E6%B0%97%E3%81%BE%E3%81%90%E3%82%8C-single/281219283"
+    }
+   ]
+  },
+  {
+   "title": "春隣",
+   "kind": "Single",
+   "date": "2008-05-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6pJofzcgh50mxjt0h3FTAV"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/280553129"
+    }
+   ]
+  },
+  {
+   "title": "私は私をあとにして",
+   "kind": "Album",
+   "date": "2007-10-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%A7%81%E3%81%AF%E7%A7%81%E3%82%92%E3%81%82%E3%81%A8%E3%81%AB%E3%81%97%E3%81%A6/266171847"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000014/NOPA1118/"
+    }
+   ]
+  },
+  {
+   "title": "七月の友だち",
+   "kind": "Single",
+   "date": "2007-07-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%B8%83%E6%9C%88%E3%81%AE%E5%8F%8B%E3%81%A0%E3%81%A1-single/258571888"
+    }
+   ]
+  },
+  {
+   "title": "最後の羅針盤",
+   "kind": "Single",
+   "date": "2007-04-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%9C%80%E5%BE%8C%E3%81%AE%E7%BE%85%E9%87%9D%E7%9B%A4-single/251262055"
+    }
+   ]
+  },
+  {
+   "title": "春の風",
+   "kind": "Single",
+   "date": "2007-02-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2zniFvbIBBIxvMJ7ou5wOS"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%98%A5%E3%81%AE%E9%A2%A8-single/213821410"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/428320807"
+    }
+   ]
+  },
+  {
+   "title": "新しい私になって",
+   "kind": "Single",
+   "date": "2006-11-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%96%B0%E3%81%97%E3%81%84%E7%A7%81%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%A6-single/204503003"
+    }
+   ]
+  },
+  {
+   "title": "風の中の行進",
+   "kind": "Album",
+   "date": "2006-09-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%A2%A8%E3%81%AE%E4%B8%AD%E3%81%AE%E8%A1%8C%E9%80%B2/191752135"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000014/NOPA1117/"
+    }
+   ]
+  },
+  {
+   "title": "流星",
+   "kind": "Single",
+   "date": "2006-05-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B5%81%E6%98%9F-single/196373054"
+    }
+   ]
+  },
+  {
+   "title": "戦いの矛盾",
+   "kind": "Single",
+   "date": "2006-01-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/196372456"
+    }
+   ]
+  },
+  {
+   "title": "私をたどる物語",
+   "kind": "Single",
+   "date": "2005-04-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/195929607"
+    }
+   ]
+  },
+  {
+   "title": "無から出た錆",
+   "kind": "Album",
+   "date": "2005-02-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%84%A1%E3%81%8B%E3%82%89%E5%87%BA%E3%81%9F%E9%8C%86/200340643"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000014/NOPA1116/"
+    }
+   ]
+  },
+  {
+   "title": "殺風景",
+   "kind": "Album",
+   "date": "2003-03-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%AE%BA%E9%A2%A8%E6%99%AF/269892617"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000037/4988021054294/"
+    }
+   ]
+  },
+  {
+   "title": "今は昔",
+   "kind": "Single",
+   "date": "2003-02-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/270085215"
+    }
+   ]
+  },
+  {
+   "title": "咲かずとて",
+   "kind": "Single",
+   "date": "2002-08-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/269890378"
+    }
+   ]
+  },
+  {
+   "title": "窓絵",
+   "kind": "Single",
+   "date": "2002-02-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/269889368"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051749c3086684052cf17b654a405",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://kumakianri.jp/"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/anri-kumacky/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/KUMAKI_STAFF"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/anri.kumaki/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/AnriKumakiOffical"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCQz_EhI28EDMElQoVrIoFNw"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/03r5Qp1stBSmYxUSF7T7vc"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/191752165"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/9737194"
+  },
+  {
+   "type": "soundcloud",
+   "url": "https://soundcloud.com/anrikumaki"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E7%86%8A%E6%9C%A8%E6%9D%8F%E9%87%8C"
+  }
+ ],
+ "updated": "2026-12-16"
+}
