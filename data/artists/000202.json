@@ -1,0 +1,825 @@
+{
+ "id": 202,
+ "name": "井上陽水",
+ "kana": "いのうえ ようすい",
+ "roma": "Inoue Yosui",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q1134052",
+ "mbid": "278ee887-eea4-432c-81c7-f0fa8790d5fb",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "9.5カラット (Remastered 2018)",
+   "kind": "Album",
+   "date": "2018-09-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/9-5%E3%82%AB%E3%83%A9%E3%83%83%E3%83%88-remastered-2018/1431643057"
+    }
+   ]
+  },
+  {
+   "title": "Care",
+   "kind": "Single",
+   "date": "2018-06-08",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4sJXluuRU2soD9GBuvGw10"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1391549676"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/65026512"
+    }
+   ]
+  },
+  {
+   "title": "夢の中へ",
+   "kind": "Single",
+   "date": "2017-02-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1200612829"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602557393644/"
+    }
+   ]
+  },
+  {
+   "title": "Yumeno Nakae",
+   "kind": "Single",
+   "date": "2017-02-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yumeno-nakae-single/1445304884"
+    }
+   ]
+  },
+  {
+   "title": "UNITED COVER 2",
+   "kind": "Album",
+   "date": "2015-07-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6ShFKgZuiflq065R6VkvMn"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/united-cover-2/1434430086"
+    }
+   ]
+  },
+  {
+   "title": "魔力 (Remastered 2018)",
+   "kind": "Album",
+   "date": "2010-11-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%AD%94%E5%8A%9B-remastered-2018/1428299443"
+    }
+   ]
+  },
+  {
+   "title": "魔力",
+   "kind": "Album",
+   "date": "2010-11-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%AD%94%E5%8A%9B/403687479"
+    }
+   ]
+  },
+  {
+   "title": "Love Rainbow",
+   "kind": "Single",
+   "date": "2009-04-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-rainbow-single/311743446"
+    }
+   ]
+  },
+  {
+   "title": "Best Ballade",
+   "kind": "Album",
+   "date": "2008-12-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/best-ballade/886578251"
+    }
+   ]
+  },
+  {
+   "title": "がない〜東へ西へ",
+   "kind": "Album",
+   "date": "2008-09-05",
+   "links": []
+  },
+  {
+   "title": "弾き語りパッション (except bonus track)",
+   "kind": "Album",
+   "date": "2008-07-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%BC%BE%E3%81%8D%E8%AA%9E%E3%82%8A%E3%83%91%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3-except-bonus-track/284000297"
+    }
+   ]
+  },
+  {
+   "title": "弾き語りパッション",
+   "kind": "Album",
+   "date": "2008-07-16",
+   "links": []
+  },
+  {
+   "title": "ダブルドライブ",
+   "kind": "Album",
+   "date": "2007-02-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%80%E3%83%96%E3%83%AB%E3%83%89%E3%83%A9%E3%82%A4%E3%83%96/1537235076"
+    }
+   ]
+  },
+  {
+   "title": "LOVE COMPLEX (Remastered 2018)",
+   "kind": "Album",
+   "date": "2006-06-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-complex-remastered-2018/1430693419"
+    }
+   ]
+  },
+  {
+   "title": "LOVE COMPLEX",
+   "kind": "Album",
+   "date": "2006-06-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-complex/886570935"
+    }
+   ]
+  },
+  {
+   "title": "長い猫",
+   "kind": "Single",
+   "date": "2006-03-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%95%B7%E3%81%84%E7%8C%AB-single/162506434"
+    }
+   ]
+  },
+  {
+   "title": "新しい恋",
+   "kind": "Single",
+   "date": "2006-03-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%96%B0%E3%81%97%E3%81%84%E6%81%8B-single/137050191"
+    }
+   ]
+  },
+  {
+   "title": "陽水ライヴ もどり道",
+   "kind": "Album",
+   "date": "2004-01-28",
+   "links": []
+  },
+  {
+   "title": "井上陽水プラチナ・ベスト～アーリー・タイムズ～",
+   "kind": "Album",
+   "date": "2003-11-05",
+   "links": []
+  },
+  {
+   "title": "Blue Selection (Remastered 2018)",
+   "kind": "Album",
+   "date": "2002-11-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/blue-selection-remastered-2018/1430677993"
+    }
+   ]
+  },
+  {
+   "title": "Blue Selection",
+   "kind": "Album",
+   "date": "2002-11-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/blue-selection/886561522"
+    }
+   ]
+  },
+  {
+   "title": "カシス (Remastered 2018)",
+   "kind": "Album",
+   "date": "2002-07-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AB%E3%82%B7%E3%82%B9-remastered-2018/1430715284"
+    }
+   ]
+  },
+  {
+   "title": "カシス",
+   "kind": "Album",
+   "date": "2002-07-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6dcNbJp0OUTfiv7y9N2u8E"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AB%E3%82%B7%E3%82%B9/886557362"
+    }
+   ]
+  },
+  {
+   "title": "UNITED COVER (Remastered 2018)",
+   "kind": "Album",
+   "date": "2001-05-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/united-cover-remastered-2018/1430709345"
+    }
+   ]
+  },
+  {
+   "title": "UNITED COVER",
+   "kind": "Album",
+   "date": "2001-05-30",
+   "links": []
+  },
+  {
+   "title": "GOLDEN BAD",
+   "kind": "Album",
+   "date": "2000-07-28",
+   "links": []
+  },
+  {
+   "title": "GOLDEN BEST",
+   "kind": "Album",
+   "date": "1999-07-28",
+   "links": []
+  },
+  {
+   "title": "夢の中へ〜ベストアルバム〜",
+   "kind": "Album",
+   "date": "1999-05-26",
+   "links": []
+  },
+  {
+   "title": "九段 (Remastered 2018)",
+   "kind": "Album",
+   "date": "1998-03-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%B9%9D%E6%AE%B5-remastered-2018/1428297176"
+    }
+   ]
+  },
+  {
+   "title": "九段",
+   "kind": "Album",
+   "date": "1998-03-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%B9%9D%E6%AE%B5/311747975"
+    }
+   ]
+  },
+  {
+   "title": "ショッピング",
+   "kind": "Album",
+   "date": "1997-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B7%E3%83%A7%E3%83%83%E3%83%94%E3%83%B3%E3%82%B0/1536952195"
+    }
+   ]
+  },
+  {
+   "title": "全曲集",
+   "kind": "Album",
+   "date": "1994-12-01",
+   "links": []
+  },
+  {
+   "title": "永遠のシュール (Remastered 2018)",
+   "kind": "Album",
+   "date": "1994-10-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B0%B8%E9%81%A0%E3%81%AE%E3%82%B7%E3%83%A5%E3%83%BC%E3%83%AB-remastered-2018/1428273739"
+    }
+   ]
+  },
+  {
+   "title": "永遠のシュール",
+   "kind": "Album",
+   "date": "1994-10-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B0%B8%E9%81%A0%E3%81%AE%E3%82%B7%E3%83%A5%E3%83%BC%E3%83%AB/311747676"
+    }
+   ]
+  },
+  {
+   "title": "UNDER THE SUN (Remastered 2018)",
+   "kind": "Album",
+   "date": "1993-09-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/under-the-sun-remastered-2018/1430698261"
+    }
+   ]
+  },
+  {
+   "title": "UNDER THE SUN",
+   "kind": "Album",
+   "date": "1993-09-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5i1G5usuyOMsusLo9O7xsp"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/under-the-sun/311747623"
+    }
+   ]
+  },
+  {
+   "title": "Make-Up Shadow",
+   "kind": "Single",
+   "date": "1993-07-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/make-up-shadow-single/217549546"
+    }
+   ]
+  },
+  {
+   "title": "ガイドのいない夜 (Remastered 2018)",
+   "kind": "Album",
+   "date": "1992-11-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AC%E3%82%A4%E3%83%89%E3%81%AE%E3%81%84%E3%81%AA%E3%81%84%E5%A4%9C-remastered-2018/1430689968"
+    }
+   ]
+  },
+  {
+   "title": "ガイドのいない夜",
+   "kind": "Album",
+   "date": "1992-11-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/11gTpDw8IsKPGVi2LCMiSl"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AC%E3%82%A4%E3%83%89%E3%81%AE%E3%81%84%E3%81%AA%E3%81%84%E5%A4%9C/311747622"
+    }
+   ]
+  },
+  {
+   "title": "ハンサムボーイ (Remastered 2018)",
+   "kind": "Album",
+   "date": "1990-10-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%8F%E3%83%B3%E3%82%B5%E3%83%A0%E3%83%9C%E3%83%BC%E3%82%A4-remastered-2018/1430703565"
+    }
+   ]
+  },
+  {
+   "title": "ハンサムボーイ",
+   "kind": "Album",
+   "date": "1990-10-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%8F%E3%83%B3%E3%82%B5%E3%83%A0%E3%83%9C%E3%83%BC%E3%82%A4/311747626"
+    }
+   ]
+  },
+  {
+   "title": "少年時代",
+   "kind": "Single",
+   "date": "1990-09-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%B0%91%E5%B9%B4%E6%99%82%E4%BB%A3-single/284457303"
+    }
+   ]
+  },
+  {
+   "title": "Negative (Remastered 2018)",
+   "kind": "Album",
+   "date": "1987-12-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/negative-remastered-2018/1430706767"
+    }
+   ]
+  },
+  {
+   "title": "Negative",
+   "kind": "Album",
+   "date": "1987-12-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/negative/311749429"
+    }
+   ]
+  },
+  {
+   "title": "スターダスト・ランデヴー ～井上陽水・安全地帯 live at 神宮球場～",
+   "kind": "Album",
+   "date": "1986-11-05",
+   "links": []
+  },
+  {
+   "title": "夏の終りのハーモニー",
+   "kind": "Single",
+   "date": "1986-09-25",
+   "links": []
+  },
+  {
+   "title": "クラムチャウダー",
+   "kind": "Album",
+   "date": "1986-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AF%E3%83%A9%E3%83%A0%E3%83%81%E3%83%A3%E3%82%A6%E3%83%80%E3%83%BC/311749344"
+    }
+   ]
+  },
+  {
+   "title": "平凡",
+   "kind": "Album",
+   "date": "1985-03-05",
+   "links": []
+  },
+  {
+   "title": "明星",
+   "kind": "Album",
+   "date": "1985-03-01",
+   "links": []
+  },
+  {
+   "title": "9.5カラット",
+   "kind": "Album",
+   "date": "1984-12-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/9-5%E3%82%AB%E3%83%A9%E3%83%83%E3%83%88/311749247"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000009/UPCX-1799_F/"
+    }
+   ]
+  },
+  {
+   "title": "バレリーナ (Remastered 2018)",
+   "kind": "Album",
+   "date": "1983-12-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%90%E3%83%AC%E3%83%AA%E3%83%BC%E3%83%8A-remastered-2018/1428303722"
+    }
+   ]
+  },
+  {
+   "title": "バレリーナ",
+   "kind": "Album",
+   "date": "1983-12-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%90%E3%83%AC%E3%83%AA%E3%83%BC%E3%83%8A/311748690"
+    }
+   ]
+  },
+  {
+   "title": "LION & PELICAN (Remastered 2018)",
+   "kind": "Album",
+   "date": "1982-12-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lion-pelican-remastered-2018/1428461315"
+    }
+   ]
+  },
+  {
+   "title": "LION & PELICAN",
+   "kind": "Album",
+   "date": "1982-12-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3XMtSGPtT0DPJ3NUb4UfYA"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lion-pelican/311748664"
+    }
+   ]
+  },
+  {
+   "title": "あやしい夜をまって (Remastered 2018)",
+   "kind": "Album",
+   "date": "1981-11-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%82%84%E3%81%97%E3%81%84%E5%A4%9C%E3%82%92%E3%81%BE%E3%81%A3%E3%81%A6-remastered-2018/1428271296"
+    }
+   ]
+  },
+  {
+   "title": "あやしい夜をまって",
+   "kind": "Album",
+   "date": "1981-11-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%82%84%E3%81%97%E3%81%84%E5%A4%9C%E3%82%92%E3%81%BE%E3%81%A3%E3%81%A6/311748431"
+    }
+   ]
+  },
+  {
+   "title": "EVERY NIGHT (Remastered 2018)",
+   "kind": "Album",
+   "date": "1980-12-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/every-night-remastered-2018/1428260850"
+    }
+   ]
+  },
+  {
+   "title": "EVERY NIGHT",
+   "kind": "Album",
+   "date": "1980-12-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/every-night/311748313"
+    }
+   ]
+  },
+  {
+   "title": "スニーカーダンサー (Remastered 2018)",
+   "kind": "Album",
+   "date": "1979-09-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B9%E3%83%8B%E3%83%BC%E3%82%AB%E3%83%BC%E3%83%80%E3%83%B3%E3%82%B5%E3%83%BC-remastered-2018/1427222365"
+    }
+   ]
+  },
+  {
+   "title": "スニーカーダンサー",
+   "kind": "Album",
+   "date": "1979-09-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B9%E3%83%8B%E3%83%BC%E3%82%AB%E3%83%BC%E3%83%80%E3%83%B3%E3%82%B5%E3%83%BC/311748310"
+    }
+   ]
+  },
+  {
+   "title": "white (Remastered 2018)",
+   "kind": "Album",
+   "date": "1978-07-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/white-remastered-2018/1427184756"
+    }
+   ]
+  },
+  {
+   "title": "white",
+   "kind": "Album",
+   "date": "1978-07-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/white/311748210"
+    }
+   ]
+  },
+  {
+   "title": "クリスマス",
+   "kind": "Album",
+   "date": "1976-11-10",
+   "links": []
+  },
+  {
+   "title": "招待状のないショー (Remastered 2018)",
+   "kind": "Album",
+   "date": "1976-03-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%8B%9B%E5%BE%85%E7%8A%B6%E3%81%AE%E3%81%AA%E3%81%84%E3%82%B7%E3%83%A7%E3%83%BC-remastered-2018/1427135013"
+    }
+   ]
+  },
+  {
+   "title": "招待状のないショー",
+   "kind": "Album",
+   "date": "1976-03-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%8B%9B%E5%BE%85%E7%8A%B6%E3%81%AE%E3%81%AA%E3%81%84%E3%82%B7%E3%83%A7%E3%83%BC/311747982"
+    }
+   ]
+  },
+  {
+   "title": "二色の独楽",
+   "kind": "Album",
+   "date": "1974-10-01",
+   "links": []
+  },
+  {
+   "title": "Nishokuno Koma (Remastered 2018)",
+   "kind": "Album",
+   "date": "1974-10-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nishokuno-koma-remastered-2018/1434432620"
+    }
+   ]
+  },
+  {
+   "title": "氷の世界",
+   "kind": "Album",
+   "date": "1973-12-01",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602567942979/"
+    }
+   ]
+  },
+  {
+   "title": "Koorino Sekai (Remastered 2018)",
+   "kind": "Album",
+   "date": "1973-12-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/koorino-sekai-remastered-2018/1434427965"
+    }
+   ]
+  },
+  {
+   "title": "Yosui Live Modorimichi (Remastered 2018)",
+   "kind": "Album",
+   "date": "1973-07-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yosui-live-modorimichi-remastered-2018/1434425506"
+    }
+   ]
+  },
+  {
+   "title": "陽水II センチメンタル",
+   "kind": "Album",
+   "date": "1972-12-10",
+   "links": []
+  },
+  {
+   "title": "Yosui II Sentimental (Remastered 2018)",
+   "kind": "Album",
+   "date": "1972-12-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yosui-ii-sentimental-remastered-2018/1434431173"
+    }
+   ]
+  },
+  {
+   "title": "断絶",
+   "kind": "Album",
+   "date": "1972-05-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5knXKfSRGGwDnlRz8mQITb"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1434433405"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B07GX8LX6H"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602567938361/"
+    }
+   ]
+  },
+  {
+   "title": "Danzetsu (Remastered 2018)",
+   "kind": "Album",
+   "date": "1972-05-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/danzetsu-remastered-2018/1434433405"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab6761610000517458dacd6b0de035f82ad2fe34",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.forlife.co.jp/inoueyosui/"
+  },
+  {
+   "type": "official",
+   "url": "http://www.y-inoue.com/"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/4BQT8wAPy5SGtRnfstMzbA"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/76112633"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/4430320"
+  },
+  {
+   "type": "tidal",
+   "url": "https://tidal.com/artist/7324471"
+  }
+ ],
+ "updated": "2026-12-16"
+}

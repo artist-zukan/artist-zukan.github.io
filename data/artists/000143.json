@@ -306,9 +306,16 @@
    "url": "https://recochoku.jp/artist/2000015231/"
   },
   {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/1384006"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E8%B0%B7%E6%9C%AC%E8%B2%B4%E7%BE%A9"
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-16",
+ "deezer_tried": "2026-12-16",
+ "deezer_id": 1384006,
+ "jp_titles": {}
 }

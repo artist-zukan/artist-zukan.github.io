@@ -1186,7 +1186,14 @@
   {
    "type": "mora",
    "url": "https://mora.jp/artist/1891408/"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/4898333"
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-16",
+ "deezer_tried": "2026-12-16",
+ "deezer_id": 4898333,
+ "jp_titles": {}
 }

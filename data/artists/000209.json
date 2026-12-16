@@ -1,0 +1,544 @@
+{
+ "id": 209,
+ "name": "田村直美",
+ "kana": "たむら なおみ",
+ "roma": "Naomi Tamura",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "愛知県",
+ "qid": "Q4251275",
+ "mbid": "9aa07e2a-e915-4f73-a722-b49b52594436",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "Singin' in the Summer Sky",
+   "kind": "Single",
+   "date": "2024-08-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/singin-in-the-summer-sky-single/1761523081"
+    }
+   ]
+  },
+  {
+   "title": "Switch!!",
+   "kind": "Single",
+   "date": "2024-02-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/switch-single/1732742436"
+    }
+   ]
+  },
+  {
+   "title": "NO BORDER!!",
+   "kind": "EP",
+   "date": "2021-09-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/no-border-ep/1696269578"
+    }
+   ]
+  },
+  {
+   "title": "Complete Best",
+   "kind": "Single",
+   "date": "2020-05-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3tCNtjkof6SYlUQT13L0lS"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/complete-best-single/1512956543"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000632696/"
+    }
+   ]
+  },
+  {
+   "title": "Santih Santih Santih",
+   "kind": "Album",
+   "date": "2016-09-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/santih-santih-santih/1592502811"
+    }
+   ]
+  },
+  {
+   "title": "永遠の一秒 (2013 ver.)",
+   "kind": "Single",
+   "date": "2013-09-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B0%B8%E9%81%A0%E3%81%AE%E4%B8%80%E7%A7%92-2013-ver-single/687210968"
+    }
+   ]
+  },
+  {
+   "title": "Crying Bird (2013 ver.)",
+   "kind": "Single",
+   "date": "2013-09-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/crying-bird-2013-ver-single/687212655"
+    }
+   ]
+  },
+  {
+   "title": "Acoustic Jungle",
+   "kind": "Album",
+   "date": "2013-09-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/acoustic-jungle/687230258"
+    }
+   ]
+  },
+  {
+   "title": "Neoevolutionism",
+   "kind": "Single",
+   "date": "2012-09-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/neoevolutionism-single/551218819"
+    }
+   ]
+  },
+  {
+   "title": "夜明けへの疾走",
+   "kind": "Single",
+   "date": "2012-07-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%9C%E6%98%8E%E3%81%91%E3%81%B8%E3%81%AE%E7%96%BE%E8%B5%B0-single/535422519"
+    }
+   ]
+  },
+  {
+   "title": "リスペクト フォー アニソン ~RESPECT FOR THE SONG OF ANIMATION~",
+   "kind": "Album",
+   "date": "2012-07-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%AA%E3%82%B9%E3%83%9A%E3%82%AF%E3%83%88-%E3%83%95%E3%82%A9%E3%83%BC-%E3%82%A2%E3%83%8B%E3%82%BD%E3%83%B3-respect-for-the-song-of-animation/538736749"
+    }
+   ]
+  },
+  {
+   "title": "リスペクト フォー アニソン",
+   "kind": "Album",
+   "date": "2012-07-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/538736749"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000066/ZMCZ-8041/"
+    }
+   ]
+  },
+  {
+   "title": "残酷な天使のテーゼ",
+   "kind": "Single",
+   "date": "2012-07-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%AE%8B%E9%85%B7%E3%81%AA%E5%A4%A9%E4%BD%BF%E3%81%AE%E3%83%86%E3%83%BC%E3%82%BC-single/537891567"
+    }
+   ]
+  },
+  {
+   "title": "命のうたが聞こえる",
+   "kind": "Single",
+   "date": "2012-04-25",
+   "links": []
+  },
+  {
+   "title": "TVアニメ「クイーンズブレイド リベリオン」オープニングテーマ「命のうたが聞こえる」",
+   "kind": "EP",
+   "date": "2012-04-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tv%E3%82%A2%E3%83%8B%E3%83%A1-%E3%82%AF%E3%82%A4%E3%83%BC%E3%83%B3%E3%82%BA%E3%83%96%E3%83%AC%E3%82%A4%E3%83%89-%E3%83%AA%E3%83%99%E3%83%AA%E3%82%AA%E3%83%B3-%E3%82%AA%E3%83%BC%E3%83%97%E3%83%8B%E3%83%B3%E3%82%B0%E3%83%86%E3%83%BC%E3%83%9E-%E5%91%BD%E3%81%AE%E3%81%86%E3%81%9F%E3%81%8C%E8%81%9E%E3%81%93%E3%81%88%E3%82%8B-ep/518215455"
+    }
+   ]
+  },
+  {
+   "title": "Collection of tamuranaomi",
+   "kind": "Album",
+   "date": "2011-11-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/collection-of-tamuranaomi/476496174"
+    }
+   ]
+  },
+  {
+   "title": "Pearly Gate",
+   "kind": "Album",
+   "date": "2010-02-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/pearly-gate/353720139"
+    }
+   ]
+  },
+  {
+   "title": "Rockfield willow",
+   "kind": "Album",
+   "date": "2008-10-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rockfield-willow/292198193"
+    }
+   ]
+  },
+  {
+   "title": "CRISIS",
+   "kind": "Album",
+   "date": "2005-11-16",
+   "links": []
+  },
+  {
+   "title": "10th Anniversary Special Lives",
+   "kind": "Album",
+   "date": "2005-03-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/10th-anniversary-special-lives/275344304"
+    }
+   ]
+  },
+  {
+   "title": "ゴールデン☆ベスト",
+   "kind": "Album",
+   "date": "2004-09-08",
+   "links": []
+  },
+  {
+   "title": "HEAVEN'S HERE",
+   "kind": "Album",
+   "date": "2004-05-21",
+   "links": []
+  },
+  {
+   "title": "new vintage",
+   "kind": "Album",
+   "date": "2003-02-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/new-vintage/1452800221"
+    }
+   ]
+  },
+  {
+   "title": "揺らぐことない愛",
+   "kind": "Single",
+   "date": "2002-10-30",
+   "links": []
+  },
+  {
+   "title": "LIVE A GO GO! 001 ~every part of me~",
+   "kind": "Album",
+   "date": "2002-08-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/live-a-go-go-001-every-part-of-me/275483441"
+    }
+   ]
+  },
+  {
+   "title": "Realize",
+   "kind": "Single",
+   "date": "2001-08-22",
+   "links": []
+  },
+  {
+   "title": "Treasure for each of us",
+   "kind": "Album",
+   "date": "2000-11-01",
+   "links": []
+  },
+  {
+   "title": "No baby no cry",
+   "kind": "Single",
+   "date": "2000-10-18",
+   "links": []
+  },
+  {
+   "title": "good bye silence",
+   "kind": "Single",
+   "date": "2000-04-19",
+   "links": []
+  },
+  {
+   "title": "Tsuki No Kagayaki Hoshi No Matataki",
+   "kind": "Album",
+   "date": "1999-07-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tsuki-no-kagayaki-hoshi-no-matataki/1573284919"
+    }
+   ]
+  },
+  {
+   "title": "Extra Flesh (Single Version)",
+   "kind": "Single",
+   "date": "1999-07-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/extra-flesh-single-version-single/1573456945"
+    }
+   ]
+  },
+  {
+   "title": "Sweet 7days",
+   "kind": "Single",
+   "date": "1998-03-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sweet-7days-single/1573278098"
+    }
+   ]
+  },
+  {
+   "title": "Casablanca Dandy",
+   "kind": "Single",
+   "date": "1997-12-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/casablanca-dandy-single/1573281604"
+    }
+   ]
+  },
+  {
+   "title": "Grace (International Version)",
+   "kind": "Album",
+   "date": "1997-11-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/grace-international-version/1605952483"
+    }
+   ]
+  },
+  {
+   "title": "Grace",
+   "kind": "Album",
+   "date": "1997-11-27",
+   "links": []
+  },
+  {
+   "title": "Cut of Love",
+   "kind": "Single",
+   "date": "1997-10-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cut-of-love-single/1573283049"
+    }
+   ]
+  },
+  {
+   "title": "All You Need Is Love",
+   "kind": "Single",
+   "date": "1997-07-23",
+   "links": []
+  },
+  {
+   "title": "WILD SENSATION",
+   "kind": "Single",
+   "date": "1997-05-08",
+   "links": []
+  },
+  {
+   "title": "Thanx a Million-The Singles of Naomi Tamura-",
+   "kind": "Album",
+   "date": "1997-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/thanx-a-million-the-singles-of-naomi-tamura/1443114371"
+    }
+   ]
+  },
+  {
+   "title": "Thanx a Million",
+   "kind": "Album",
+   "date": "1996-12-21",
+   "links": []
+  },
+  {
+   "title": "Thanks a million",
+   "kind": "Single",
+   "date": "1996-12-09",
+   "links": []
+  },
+  {
+   "title": "Tamura's MOTOWN LIVE",
+   "kind": "Album",
+   "date": "1996-07-10",
+   "links": []
+  },
+  {
+   "title": "MONSTER OF POP",
+   "kind": "Album",
+   "date": "1996-03-25",
+   "links": []
+  },
+  {
+   "title": "BLOOD, SWEAT & GUTS",
+   "kind": "Single",
+   "date": "1996-02-19",
+   "links": []
+  },
+  {
+   "title": "光と影を抱きしめたまま",
+   "kind": "Single",
+   "date": "1995-10-25",
+   "links": []
+  },
+  {
+   "title": "Touch me",
+   "kind": "Single",
+   "date": "1995-09-06",
+   "links": []
+  },
+  {
+   "title": "N'",
+   "kind": "Album",
+   "date": "1995-06-01",
+   "links": []
+  },
+  {
+   "title": "地上に舞い降りた天使達",
+   "kind": "Single",
+   "date": "1995-05-10",
+   "links": []
+  },
+  {
+   "title": "魔法騎士レイアース オリジナルサウンドトラック[3] 〜ゆずれない願い〜",
+   "kind": "Album",
+   "date": "1995-03-25",
+   "links": []
+  },
+  {
+   "title": "ゆずれない願い (Complete ver)",
+   "kind": "Single",
+   "date": "1994-11-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%86%E3%81%9A%E3%82%8C%E3%81%AA%E3%81%84%E9%A1%98%E3%81%84-complete-ver-single/1512905162"
+    }
+   ]
+  },
+  {
+   "title": "ゆずれない願い",
+   "kind": "Single",
+   "date": "1994-11-09",
+   "links": []
+  },
+  {
+   "title": "Yuzurenai Negai",
+   "kind": "Single",
+   "date": "1994-11-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yuzurenai-negai-single/6817051160"
+    }
+   ]
+  },
+  {
+   "title": "Excellent",
+   "kind": "Album",
+   "date": "1994-09-21",
+   "links": []
+  },
+  {
+   "title": "永遠の一秒",
+   "kind": "Single",
+   "date": "1994-07-27",
+   "links": []
+  },
+  {
+   "title": "あきらめられない夢に",
+   "kind": "Single",
+   "date": "1994-05-25",
+   "links": []
+  },
+  {
+   "title": "自由の橋",
+   "kind": "Single",
+   "date": "1994-04-25",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027c0ee99b2be479bdd2820771",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.tamuranaomi.com/"
+  },
+  {
+   "type": "official",
+   "url": "http://www.universal-music.co.jp/classics/j_classic/naomi_tamura/"
+  },
+  {
+   "type": "blog",
+   "url": "http://blog.livedoor.jp/clockworker/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/tamura_naomi"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/tamura703"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/0L7Qb17znlkaydgMefkLUq"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/76836153"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E6%9D%91%E7%9B%B4%E7%BE%8E"
+  }
+ ],
+ "updated": "2026-12-16"
+}

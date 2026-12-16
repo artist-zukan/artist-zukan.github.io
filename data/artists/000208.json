@@ -1,0 +1,717 @@
+{
+ "id": 208,
+ "name": "柴田淳",
+ "kana": "しばた じゅん",
+ "roma": "Jun Shibata",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "東京都",
+ "qid": "Q1037787",
+ "mbid": "b56d532a-16d7-4e4c-aab4-486941ffc959",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "901号室のおばけ",
+   "kind": "Album",
+   "date": "2024-11-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2wbwQH8bl9RhH21XmkPZQc"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-66023/"
+    }
+   ]
+  },
+  {
+   "title": "901Goshitsuno Obake",
+   "kind": "Album",
+   "date": "2024-11-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/901goshitsuno-obake/1777389102"
+    }
+   ]
+  },
+  {
+   "title": "20th Anniversary Favorites: As Selected By Her Fans",
+   "kind": "Album",
+   "date": "2021-12-22",
+   "links": []
+  },
+  {
+   "title": "蓮の花がひらく時",
+   "kind": "Album",
+   "date": "2020-12-23",
+   "links": []
+  },
+  {
+   "title": "Hasunohanagahirakutoki",
+   "kind": "Album",
+   "date": "2020-12-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hasunohanagahirakutoki/1543366730"
+    }
+   ]
+  },
+  {
+   "title": "おはこ",
+   "kind": "Album",
+   "date": "2019-07-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0ivtJ4kb8jz5X4MtLpWpGi"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1472095765"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-65030/"
+    }
+   ]
+  },
+  {
+   "title": "Ohako",
+   "kind": "Album",
+   "date": "2019-07-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ohako/1472095765"
+    }
+   ]
+  },
+  {
+   "title": "ブライニクル",
+   "kind": "Album",
+   "date": "2018-10-31",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3TgEXckC6eqpqJFmw5TW1L"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1439050479"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2001353263/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-65028/"
+    }
+   ]
+  },
+  {
+   "title": "Brinicle",
+   "kind": "Album",
+   "date": "2018-10-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/brinicle/1439050479"
+    }
+   ]
+  },
+  {
+   "title": "私は幸せ",
+   "kind": "Album",
+   "date": "2017-09-20",
+   "links": []
+  },
+  {
+   "title": "Watashi Wa Shiawase",
+   "kind": "Album",
+   "date": "2017-09-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/watashi-wa-shiawase/1278268699"
+    }
+   ]
+  },
+  {
+   "title": "All Time Request BEST 〜しばづくし〜",
+   "kind": "Album",
+   "date": "2015-11-25",
+   "links": []
+  },
+  {
+   "title": "バビルサの牙",
+   "kind": "Album",
+   "date": "2014-12-17",
+   "links": []
+  },
+  {
+   "title": "Babyrousa's Tusk",
+   "kind": "Album",
+   "date": "2014-12-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/babyrousas-tusk/945308552"
+    }
+   ]
+  },
+  {
+   "title": "The Early Days Selection",
+   "kind": "Album",
+   "date": "2014-04-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-early-days-selection/864730885"
+    }
+   ]
+  },
+  {
+   "title": "Jun Shibata Billboard Live 2013",
+   "kind": "Album",
+   "date": "2014-03-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/jun-shibata-billboard-live-2013/823477790"
+    }
+   ]
+  },
+  {
+   "title": "Billboard Live 2013",
+   "kind": "Album",
+   "date": "2014-03-05",
+   "links": []
+  },
+  {
+   "title": "あなたと見た夢 君のいない朝",
+   "kind": "Album",
+   "date": "2013-03-27",
+   "links": []
+  },
+  {
+   "title": "Anata To Mita Yume Kimi No Inai Asa",
+   "kind": "Album",
+   "date": "2013-03-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/anata-to-mita-yume-kimi-no-inai-asa/615973051"
+    }
+   ]
+  },
+  {
+   "title": "Cover 70's",
+   "kind": "Album",
+   "date": "2012-10-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cover-70s/569776919"
+    }
+   ]
+  },
+  {
+   "title": "僕たちの未来",
+   "kind": "Album",
+   "date": "2011-08-03",
+   "links": []
+  },
+  {
+   "title": "Ren' Ai Shosetsu",
+   "kind": "Album",
+   "date": "2011-08-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ren-ai-shosetsu/451383312"
+    }
+   ]
+  },
+  {
+   "title": "あなたの名前 (JAN.2011 ver.)",
+   "kind": "Single",
+   "date": "2011-01-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id410265221"
+    }
+   ]
+  },
+  {
+   "title": "Anata No Namae (Haishin Gentei Version)",
+   "kind": "Single",
+   "date": "2011-01-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/anata-no-namae-haishin-gentei-version-single/410265221"
+    }
+   ]
+  },
+  {
+   "title": "Jun Shibata Concert Tour 2010 -Rock Ver.-",
+   "kind": "EP",
+   "date": "2010-06-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/jun-shibata-concert-tour-2010-rock-ver-ep/375064712"
+    }
+   ]
+  },
+  {
+   "title": "Jun Shibata Concert Tour 2010 -Ballad Ver.-",
+   "kind": "EP",
+   "date": "2010-06-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/jun-shibata-concert-tour-2010-ballad-ver-ep/375064981"
+    }
+   ]
+  },
+  {
+   "title": "ゴーストライター",
+   "kind": "Album",
+   "date": "2009-11-04",
+   "links": []
+  },
+  {
+   "title": "Ghost Writer",
+   "kind": "Album",
+   "date": "2009-11-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ghost-writer/336136947"
+    }
+   ]
+  },
+  {
+   "title": "Love Letter",
+   "kind": "Single",
+   "date": "2009-10-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-letter-single/331879957"
+    }
+   ]
+  },
+  {
+   "title": "Jun Shibata Concert Tour 2008 Tsukiyo Party Vol.1 EP",
+   "kind": "Album",
+   "date": "2009-02-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/jun-shibata-concert-tour-2008-tsukiyo-party-vol-1-ep/302336923"
+    }
+   ]
+  },
+  {
+   "title": "愛をする人",
+   "kind": "Single",
+   "date": "2008-09-17",
+   "links": []
+  },
+  {
+   "title": "Ai O Suru Hito -Orochi's Theme",
+   "kind": "Single",
+   "date": "2008-09-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ai-o-suru-hito-orochis-theme-single/289583753"
+    }
+   ]
+  },
+  {
+   "title": "親愛なる君へ",
+   "kind": "Album",
+   "date": "2008-06-18",
+   "links": []
+  },
+  {
+   "title": "Shinai Naru Kimi E",
+   "kind": "Album",
+   "date": "2008-06-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shinai-naru-kimi-e/282043665"
+    }
+   ]
+  },
+  {
+   "title": "ふたり",
+   "kind": "Single",
+   "date": "2008-05-28",
+   "links": []
+  },
+  {
+   "title": "Futari",
+   "kind": "Single",
+   "date": "2008-05-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/futari-single/280388445"
+    }
+   ]
+  },
+  {
+   "title": "Jun Shibata Tour 2007 -Shibajun,Hajime Mashita-",
+   "kind": "Single",
+   "date": "2007-09-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/jun-shibata-tour-2007-shibajun-hajime-mashita-single/263676623"
+    }
+   ]
+  },
+  {
+   "title": "カラフル",
+   "kind": "Single",
+   "date": "2007-09-12",
+   "links": []
+  },
+  {
+   "title": "Colorful",
+   "kind": "Single",
+   "date": "2007-09-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/colorful-single/262800772"
+    }
+   ]
+  },
+  {
+   "title": "しば裏",
+   "kind": "Album",
+   "date": "2007-03-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%97%E3%81%B0%E8%A3%8F/217776393"
+    }
+   ]
+  },
+  {
+   "title": "月夜の雨",
+   "kind": "Album",
+   "date": "2007-02-21",
+   "links": []
+  },
+  {
+   "title": "Tsukiyo No Ame",
+   "kind": "Album",
+   "date": "2007-02-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tsukiyo-no-ame/215212039"
+    }
+   ]
+  },
+  {
+   "title": "HIROMI",
+   "kind": "Single",
+   "date": "2007-01-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hiromi-single/210205281"
+    }
+   ]
+  },
+  {
+   "title": "Guren No Tsuki Live Version",
+   "kind": "Single",
+   "date": "2006-09-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/guren-no-tsuki-live-version-single/189872296"
+    }
+   ]
+  },
+  {
+   "title": "紅蓮の月",
+   "kind": "Single",
+   "date": "2006-07-26",
+   "links": []
+  },
+  {
+   "title": "Guren No Tsuki",
+   "kind": "Single",
+   "date": "2006-07-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/guren-no-tsuki-single/168950459"
+    }
+   ]
+  },
+  {
+   "title": "花吹雪",
+   "kind": "Single",
+   "date": "2006-04-19",
+   "links": []
+  },
+  {
+   "title": "Hanafubuki",
+   "kind": "Single",
+   "date": "2006-04-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hanafubuki-single/137307859"
+    }
+   ]
+  },
+  {
+   "title": "シングルコレクション",
+   "kind": "Album",
+   "date": "2005-09-21",
+   "links": []
+  },
+  {
+   "title": "Single Collection",
+   "kind": "Album",
+   "date": "2005-09-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/single-collection/215307256"
+    }
+   ]
+  },
+  {
+   "title": "幻/おかえりなさい。",
+   "kind": "Single",
+   "date": "2005-05-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%B9%BB-%E3%81%8A%E3%81%8B%E3%81%88%E3%82%8A%E3%81%AA%E3%81%95%E3%81%84-single/215819077"
+    }
+   ]
+  },
+  {
+   "title": "わたし",
+   "kind": "Album",
+   "date": "2005-03-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%8F%E3%81%9F%E3%81%97/215796090"
+    }
+   ]
+  },
+  {
+   "title": "白い世界",
+   "kind": "Single",
+   "date": "2005-02-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%99%BD%E3%81%84%E4%B8%96%E7%95%8C-ep/215822827"
+    }
+   ]
+  },
+  {
+   "title": "ちいさなぼくへ",
+   "kind": "Single",
+   "date": "2004-11-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%A1%E3%81%84%E3%81%95%E3%81%AA%E3%81%BC%E3%81%8F%E3%81%B8-single/220386075"
+    }
+   ]
+  },
+  {
+   "title": "ひとり",
+   "kind": "Album",
+   "date": "2004-02-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%B2%E3%81%A8%E3%82%8A/215781794"
+    }
+   ]
+  },
+  {
+   "title": "未成年",
+   "kind": "Single",
+   "date": "2004-01-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%9C%AA%E6%88%90%E5%B9%B4-ep/215823637"
+    }
+   ]
+  },
+  {
+   "title": "あなたとの日々",
+   "kind": "Single",
+   "date": "2003-09-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%81%AA%E3%81%9F%E3%81%A8%E3%81%AE%E6%97%A5%E3%80%85-single/215455700"
+    }
+   ]
+  },
+  {
+   "title": "ため息／夢",
+   "kind": "Single",
+   "date": "2003-05-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%9F%E3%82%81%E6%81%AF-%E5%A4%A2-ep/215651236"
+    }
+   ]
+  },
+  {
+   "title": "ため息",
+   "kind": "Album",
+   "date": "2003-02-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%9F%E3%82%81%E6%81%AF/215645702"
+    }
+   ]
+  },
+  {
+   "title": "隣の部屋",
+   "kind": "Single",
+   "date": "2003-01-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%9A%A3%E3%81%AE%E9%83%A8%E5%B1%8B-ep/215824285"
+    }
+   ]
+  },
+  {
+   "title": "片想い",
+   "kind": "Single",
+   "date": "2002-10-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%89%87%E6%83%B3%E3%81%84-ep/215823182"
+    }
+   ]
+  },
+  {
+   "title": "月光浴",
+   "kind": "Single",
+   "date": "2002-06-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%9C%88%E5%85%89%E6%B5%B4-ep/215818362"
+    }
+   ]
+  },
+  {
+   "title": "オールトの雲",
+   "kind": "Album",
+   "date": "2002-03-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AA%E3%83%BC%E3%83%AB%E3%83%88%E3%81%AE%E9%9B%B2/215312477"
+    }
+   ]
+  },
+  {
+   "title": "それでも来た道",
+   "kind": "Single",
+   "date": "2002-02-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%9D%E3%82%8C%E3%81%A7%E3%82%82%E6%9D%A5%E3%81%9F%E9%81%93-ep/215309179"
+    }
+   ]
+  },
+  {
+   "title": "ぼくの味方",
+   "kind": "Single",
+   "date": "2001-10-31",
+   "links": []
+  },
+  {
+   "title": "ぼくの味方",
+   "kind": "EP",
+   "date": "2001-10-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%BC%E3%81%8F%E3%81%AE%E5%91%B3%E6%96%B9-ep/215790118"
+    }
+   ]
+  },
+  {
+   "title": "ぼくの味方",
+   "kind": "Single",
+   "date": "2001-05-19",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab6761610000517428bbae42d1b8faf36c348474",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.shibajun.jp/"
+  },
+  {
+   "type": "official",
+   "url": "https://dalmatian-fc.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/shibatajun"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/shibatajun_official/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCT08MP8VtTVAnVmwSqxn4gA"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/39quGMYggAVkOotQIs1foN"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/104022462"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E6%9F%B4%E7%94%B0%E6%B7%B3"
+  }
+ ],
+ "updated": "2026-12-16"
+}

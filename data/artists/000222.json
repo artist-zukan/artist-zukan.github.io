@@ -1,0 +1,74 @@
+{
+ "id": 222,
+ "name": "Chage",
+ "kana": "チャゲ",
+ "roma": "Chage",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "福岡県",
+ "qid": "Q8931265",
+ "mbid": "00f138ea-00db-4d5a-8e0c-691f6ad9ed1c",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "CHAGE 大いに唄う in 武道館 20th Anniversary Edition",
+   "kind": "Album",
+   "date": "2018-11-11",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5sK4kWeK9yh7qt30CcOedf"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1436577208"
+    }
+   ]
+  },
+  {
+   "title": "Chage Live Tour 2016 ~もうひとつのLOVE SONG~",
+   "kind": "Album",
+   "date": "2016-12-14",
+   "links": []
+  },
+  {
+   "title": "ふたりの愛ランド",
+   "kind": "Single",
+   "date": "1984-04-21",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051744d629b631ede17684cd13f06",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://chage.jp/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/chageshu"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/Chage_jp_staff"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/chageshu06/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCEcvQIYZuNlxHSQtk53vV9w"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/0bZz2doDk7VmeP4XL6szHe"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/Chage"
+  }
+ ],
+ "updated": "2026-12-16"
+}

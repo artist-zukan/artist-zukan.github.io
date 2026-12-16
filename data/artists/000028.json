@@ -939,9 +939,16 @@
    "url": "https://music.amazon.co.jp/artists/B0044WH1NY"
   },
   {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/4929099"
+  },
+  {
    "type": "tidal",
    "url": "https://tidal.com/artist/25077846"
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-16",
+ "deezer_tried": "2026-12-16",
+ "deezer_id": 4929099,
+ "jp_titles": {}
 }

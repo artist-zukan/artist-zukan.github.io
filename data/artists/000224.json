@@ -1,0 +1,760 @@
+{
+ "id": 224,
+ "name": "ゆいにしお",
+ "kana": "ゆいにしお",
+ "roma": "Yuinishio",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": null,
+ "mbid": "b12d59ca-2ce9-4ff6-bc90-852c58b326f1",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "The Beast Within",
+   "kind": "Single",
+   "date": "2026-06-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-beast-within-single/6778685842"
+    }
+   ]
+  },
+  {
+   "title": "ななしのごちそう",
+   "kind": "Single",
+   "date": "2026-02-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3nKo7mS6Myw1DF0oBi4fyd"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1876400403"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/916318771"
+    }
+   ]
+  },
+  {
+   "title": "Everyday Feast",
+   "kind": "Single",
+   "date": "2026-02-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/everyday-feast-single/1876400403"
+    }
+   ]
+  },
+  {
+   "title": "Christmas Day",
+   "kind": "Single",
+   "date": "2025-11-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/christmas-day-single/1848547030"
+    }
+   ]
+  },
+  {
+   "title": "Family",
+   "kind": "Single",
+   "date": "2025-10-08",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4byeRJjo1dF1mMhO3rw3Od"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/family-single/1841832201"
+    }
+   ]
+  },
+  {
+   "title": "Routine Life / Morning Walk / Selfhug Biglove (Acoustic Guitar Ver.)",
+   "kind": "Single",
+   "date": "2025-03-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/routine-life-morning-walk-selfhug-biglove-acoustic/1800627095"
+    }
+   ]
+  },
+  {
+   "title": "Pizza Planet",
+   "kind": "Single",
+   "date": "2024-04-12",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6cc79lxUdsTNNb5eCWHfou"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1738865878"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/569374771"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/355475367"
+    }
+   ]
+  },
+  {
+   "title": "weekday",
+   "kind": "Album",
+   "date": "2024-03-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/78KVeLhWFA4tDmb7DaMBic"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1731783466"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_nGC-XkWH9vU5LwTp5iFYGprvkT0iG2w-M"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0CVWSCHJ1"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/bc16937312f04d4ce886"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A1033649987/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000013/COCP-42189/"
+    }
+   ]
+  },
+  {
+   "title": "routine life",
+   "kind": "Single",
+   "date": "2024-01-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3nO790FKbCxYTZL5HjVsZZ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1721497330"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_kcAkrGGtUzuamUigc8K88AFWfoBhw6L2E"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0CQC9FVHF"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/e7b7223e78b2c926c858"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A1031108911/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000013/COKM-44718/"
+    }
+   ]
+  },
+  {
+   "title": "TWO HANDS",
+   "kind": "Single",
+   "date": "2023-12-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2sMKe588F4Ajje4T6cJd8z"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1720088161"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_lW3bONkMjd9m1Pz9AERAUYOOLfCw_ggS0"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0CPP9XXFJ"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/19e51c1bebd28b719354"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A1031034930/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000013/COKM-44717/"
+    }
+   ]
+  },
+  {
+   "title": "Summer Tune / Sun Shade / Spice Girl / An Easy Girl (Acoustic Guitar Version)",
+   "kind": "EP",
+   "date": "2023-08-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/summer-tune-sun-shade-spice-girl-an-easy-girl/1701949867"
+    }
+   ]
+  },
+  {
+   "title": "ワークライフアイランド",
+   "kind": "Single",
+   "date": "2023-06-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1HAKzst3NlouySEKOf2pQz"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1691224650"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000013/COKM-44510/"
+    }
+   ]
+  },
+  {
+   "title": "Work-life Island",
+   "kind": "Single",
+   "date": "2023-06-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/work-life-island-single/1691224650"
+    }
+   ]
+  },
+  {
+   "title": "会いたいな今夜",
+   "kind": "Single",
+   "date": "2023-02-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6J4VeS0MQVmhTJ4FLjdEqa"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1668932387"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000013/COKM-44287/"
+    }
+   ]
+  },
+  {
+   "title": "An Easy Girl",
+   "kind": "Single",
+   "date": "2023-02-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/an-easy-girl-single/1668932387"
+    }
+   ]
+  },
+  {
+   "title": "セルフハグ・ビッグラヴ",
+   "kind": "Single",
+   "date": "2023-01-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1659998495"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000013/COKM-44177/"
+    }
+   ]
+  },
+  {
+   "title": "Selfhug Biglove",
+   "kind": "Single",
+   "date": "2023-01-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/selfhug-biglove-single/1659998495"
+    }
+   ]
+  },
+  {
+   "title": "tasty city",
+   "kind": "Album",
+   "date": "2022-10-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1645486366"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000013/COCP-41838/"
+    }
+   ]
+  },
+  {
+   "title": "sun shade",
+   "kind": "Single",
+   "date": "2022-09-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1641203533"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000013/COKM-43966/"
+    }
+   ]
+  },
+  {
+   "title": "CITY LIFE",
+   "kind": "Single",
+   "date": "2022-07-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6ofDypKApQAyvLBPrIIrbc"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1633353745"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_nE9yQRZbbr934Cp6-DIy0m6AOYlyzVsdE&src=Linkfire&lId=81c443cb-8deb-424d-9556-5d21b4ad165d&cId=d3d58fd7-4c47-11e6-9fd0-066c3e7a8751"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0B5ZBWTT4"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000013/COKM-43845/"
+    }
+   ]
+  },
+  {
+   "title": "ワンダーランドはすぐそばに",
+   "kind": "Single",
+   "date": "2022-04-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2hAvhxumq9o0y1mGtFUCzy"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1618390231"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_lhNxLOmW2PPzNv0s9ww0dAH_yqitZjuHk&src=Linkfire&lId=62491f7c-a1ba-4724-a828-e56caac8c386&cId=d3d58fd7-4c47-11e6-9fd0-066c3e7a8751"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B09XJ82J79"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000013/COKM-43815/"
+    }
+   ]
+  },
+  {
+   "title": "Our Wonderland",
+   "kind": "Single",
+   "date": "2022-04-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/our-wonderland-single/1618390231"
+    }
+   ]
+  },
+  {
+   "title": "スカイツリー / マスカラ / 息を吸う ここで吸う 生きてく (Acoustic Guitar Ver.)",
+   "kind": "Single",
+   "date": "2022-03-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1611711283"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000013/COKM-43789/"
+    }
+   ]
+  },
+  {
+   "title": "Skytree / Mascara / Beautiful Day (Acoustic Guitar Ver.)",
+   "kind": "Single",
+   "date": "2022-03-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/skytree-mascara-beautiful-day-acoustic-guitar-ver-single/1611711283"
+    }
+   ]
+  },
+  {
+   "title": "suitcase",
+   "kind": "Single",
+   "date": "2021-12-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1598537711"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000013/COKM-43602/"
+    }
+   ]
+  },
+  {
+   "title": "うつくしい日々",
+   "kind": "EP",
+   "date": "2021-11-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1593599862"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000013/GUPC-5/"
+    }
+   ]
+  },
+  {
+   "title": "Beautiful Days",
+   "kind": "Album",
+   "date": "2021-11-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/beautiful-days/1593599862"
+    }
+   ]
+  },
+  {
+   "title": "pool mood",
+   "kind": "Single",
+   "date": "2021-10-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1590094695"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000013/COKM-43556/"
+    }
+   ]
+  },
+  {
+   "title": "息を吸う ここで吸う 生きてく",
+   "kind": "Single",
+   "date": "2021-10-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2JdGF5MXuGXHRBvKBWtwlx"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1588672223"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B09HQP7Z9P"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A1018770405/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000013/COKM-43495/"
+    }
+   ]
+  },
+  {
+   "title": "Beautiful Day",
+   "kind": "Single",
+   "date": "2021-10-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/beautiful-day-single/1588672223"
+    }
+   ]
+  },
+  {
+   "title": "タッチミー / スピーチレス / フレンド (Acoustic Guitar Ver.)",
+   "kind": "Single",
+   "date": "2020-11-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1540202439"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000013/COKM-43038/"
+    }
+   ]
+  },
+  {
+   "title": "Touch Me / Speechless / Friend with Benefits (Acoustic Guitar Ver.)",
+   "kind": "Single",
+   "date": "2020-11-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/touch-me-speechless-friend-with-benefits-acoustic/1540202439"
+    }
+   ]
+  },
+  {
+   "title": "She is Feelin’ Good",
+   "kind": "EP",
+   "date": "2020-09-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3h4bgXS3IEFnRyOamiGpB6"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1530753215"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B08HLGK2QN"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2001838595/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000013/GUPC-4/"
+    }
+   ]
+  },
+  {
+   "title": "スカイツリー / フレンド",
+   "kind": "Single",
+   "date": "2020-08-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1525858438"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000013/COKM-42958/"
+    }
+   ]
+  },
+  {
+   "title": "Skytree / Friend with Benefits",
+   "kind": "Single",
+   "date": "2020-08-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/skytree-friend-with-benefits-single/1525858438"
+    }
+   ]
+  },
+  {
+   "title": "Daitai / Kiro (Acoustic Guitar Ver.)",
+   "kind": "Single",
+   "date": "2020-03-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/daitai-kiro-acoustic-guitar-ver-single/1502696465"
+    }
+   ]
+  },
+  {
+   "title": "DAITAI / 帰路 (Acoustic Guitar Ver.)",
+   "kind": "Single",
+   "date": "2020-03-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1502696465"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000013/COKM-42688/"
+    }
+   ]
+  },
+  {
+   "title": "角部屋シティ",
+   "kind": "EP",
+   "date": "2019-05-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1459094252"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000013/GUPC-1/"
+    }
+   ]
+  },
+  {
+   "title": "My Corner Room and City",
+   "kind": "EP",
+   "date": "2019-05-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/my-corner-room-and-city-ep/1459094252"
+    }
+   ]
+  },
+  {
+   "title": "帰路",
+   "kind": "Single",
+   "date": "2019-01-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1449953798"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000013/COKM-42301/"
+    }
+   ]
+  },
+  {
+   "title": "Kiro",
+   "kind": "Single",
+   "date": "2019-01-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kiro-single/1449953798"
+    }
+   ]
+  },
+  {
+   "title": "タッチミー",
+   "kind": "Single",
+   "date": "2017-11-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1318754323"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000408214/"
+    }
+   ]
+  },
+  {
+   "title": "demo はなせる?",
+   "kind": "Single",
+   "date": "2017-09-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/demo-%E3%81%AF%E3%81%AA%E3%81%9B%E3%82%8B-single/1291436552"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174b80e31243a11fbc080f93153",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://yuinishio.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/_yuinishio_"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/_yuinishio_/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCB6GZU62nxeBtdbcLiAAC6g"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/7zbYqEsExgXmsCHaOhXlnG"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1291436560"
+  },
+  {
+   "type": "amazon",
+   "url": "https://music.amazon.co.jp/artists/B077M844J6"
+  },
+  {
+   "type": "recochoku",
+   "url": "https://recochoku.jp/artist/2001117005/"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/1101429/"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/57338742"
+  }
+ ],
+ "updated": "2026-12-16"
+}

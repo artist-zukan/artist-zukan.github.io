@@ -169,9 +169,16 @@
    "url": "https://music.youtube.com/channel/UCeSzhhYhLnXYqEBHqYGhy5Q"
   },
   {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/13625955"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E9%B3%A5%E8%8B%B1%E7%BE%8E%E5%AD%90"
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-16",
+ "deezer_tried": "2026-12-16",
+ "deezer_id": 13625955,
+ "jp_titles": {}
 }

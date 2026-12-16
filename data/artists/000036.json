@@ -1537,7 +1537,14 @@
   {
    "type": "amazon",
    "url": "https://music.amazon.co.jp/artists/B0137NZGAU"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/4892953"
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-16",
+ "deezer_tried": "2026-12-16",
+ "deezer_id": 4892953,
+ "jp_titles": {}
 }

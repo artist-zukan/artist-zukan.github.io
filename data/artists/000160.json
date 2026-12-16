@@ -2257,9 +2257,16 @@
    "url": "https://mora.jp/artist/1013489/"
   },
   {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/4430328"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E3%81%95%E3%81%A0%E3%81%BE%E3%81%95%E3%81%97"
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-16",
+ "deezer_tried": "2026-12-16",
+ "deezer_id": 4430328,
+ "jp_titles": {}
 }

@@ -1,0 +1,745 @@
+{
+ "id": 216,
+ "name": "小野リサ",
+ "kana": null,
+ "roma": "Ono Lisa",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q1205977",
+ "mbid": "c9cc87e1-5913-49ca-ac94-7055cf145d3f",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "时间的花",
+   "kind": "Single",
+   "date": "2026-12-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%97%B6%E9%97%B4%E7%9A%84%E8%8A%B1-single/6843109132"
+    }
+   ]
+  },
+  {
+   "title": "Wo Yuan Yi",
+   "kind": "Single",
+   "date": "2026-05-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/wo-yuan-yi-single/6768279771"
+    }
+   ]
+  },
+  {
+   "title": "Sue Ann — Homage to Antonio Carlos Jobim (Deluxe)",
+   "kind": "Album",
+   "date": "2026-04-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sue-ann-homage-to-antonio-carlos-jobim-deluxe/6786223363"
+    }
+   ]
+  },
+  {
+   "title": "Sue Ann - Homage to Antonio Carlos Jobim",
+   "kind": "Album",
+   "date": "2026-04-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sue-ann-homage-to-antonio-carlos-jobim/1877585011"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/951986141"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/511993177"
+    }
+   ]
+  },
+  {
+   "title": "As Flores Vão Florir (Portuguese Version)",
+   "kind": "Single",
+   "date": "2026-03-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/as-flores-v%C3%A3o-florir-portuguese-version-single/1878330225"
+    }
+   ]
+  },
+  {
+   "title": "ISLAND CAFE feat. LISA ONO III Mixed by DJ TARO",
+   "kind": "Album",
+   "date": "2023-08-09",
+   "links": []
+  },
+  {
+   "title": "愛から愛へ~愛の讃歌~",
+   "kind": "Album",
+   "date": "2019-12-04",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3byCmprJ260B0sWWly9tml"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1490533706"
+    }
+   ]
+  },
+  {
+   "title": "LISA CAFE Ⅱ~Japão especial",
+   "kind": "Album",
+   "date": "2019-01-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lisa-cafe-jap%C3%A3o-especial/1450617873"
+    }
+   ]
+  },
+  {
+   "title": "ISLAND CAFE feat. Lisa Ono Ⅱ[Mixed by DJ TARO]",
+   "kind": "Album",
+   "date": "2019-01-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/island-cafe-feat-lisa-ono-mixed-by-dj-taro/1450617610"
+    }
+   ]
+  },
+  {
+   "title": "And I Love You So = 我如此爱你",
+   "kind": "Album",
+   "date": "2019",
+   "links": []
+  },
+  {
+   "title": "旅 そして ふるさと",
+   "kind": "Album",
+   "date": "2018-03-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%97%85-%E3%81%9D%E3%81%97%E3%81%A6-%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8/1356508296"
+    }
+   ]
+  },
+  {
+   "title": "DANCING BOSSA",
+   "kind": "Album",
+   "date": "2016-04-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dancing-bossa/1102350833"
+    }
+   ]
+  },
+  {
+   "title": "マイ・フェイバリット・ソングス",
+   "kind": "Album",
+   "date": "2015-07-01",
+   "links": []
+  },
+  {
+   "title": "My Favorite Songs",
+   "kind": "Album",
+   "date": "2015-07-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/my-favorite-songs/1004237168"
+    }
+   ]
+  },
+  {
+   "title": "PLAISIR D'AMOUR",
+   "kind": "Single",
+   "date": "2015-01-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/plaisir-damour-single/950592436"
+    }
+   ]
+  },
+  {
+   "title": "Japão 3",
+   "kind": "Album",
+   "date": "2014-09-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0RSmp9XjYR41Ol8vXYWuyz"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/917216125"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B00PHVUQKG"
+    }
+   ]
+  },
+  {
+   "title": "Japao 3",
+   "kind": "Album",
+   "date": "2014-09-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/japao-3/917216125"
+    }
+   ]
+  },
+  {
+   "title": "Brasil",
+   "kind": "Album",
+   "date": "2014",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/brasil/872509175"
+    }
+   ]
+  },
+  {
+   "title": "Japão 2",
+   "kind": "Album",
+   "date": "2013-06-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/jap%C3%A3o-2/658294794"
+    }
+   ]
+  },
+  {
+   "title": "Night & Day: The Lisa Ono Collection",
+   "kind": "Album",
+   "date": "2012-10-17",
+   "links": []
+  },
+  {
+   "title": "Japão",
+   "kind": "Album",
+   "date": "2011-10-26",
+   "links": []
+  },
+  {
+   "title": "Japao",
+   "kind": "Album",
+   "date": "2011-10-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/japao/472613136"
+    }
+   ]
+  },
+  {
+   "title": "Complete Best",
+   "kind": "Album",
+   "date": "2010-07-07",
+   "links": []
+  },
+  {
+   "title": "Asia",
+   "kind": "Album",
+   "date": "2010-02-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/asia/355307273"
+    }
+   ]
+  },
+  {
+   "title": "Look to the Rainbow: Jazz Standards from L.A.",
+   "kind": "Album",
+   "date": "2009-03-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/look-to-the-rainbow-jazz-standards-from-l-a/305719944"
+    }
+   ]
+  },
+  {
+   "title": "Cheek to Cheek: Jazz Standards from Rio",
+   "kind": "Album",
+   "date": "2009",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cheek-to-cheek-jazz-standards-from-rio/305719870"
+    }
+   ]
+  },
+  {
+   "title": "Ono Lisa Best 2002–2006",
+   "kind": "Album",
+   "date": "2008-05-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3aEjO1KQq4nQb98uYZmRND"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/720528877"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/302505"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/3447118"
+    }
+   ]
+  },
+  {
+   "title": "Ono Lisa Best 1989–1996",
+   "kind": "Album",
+   "date": "2008-05-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ono-lisa-best-1989-1996/1653529291"
+    }
+   ]
+  },
+  {
+   "title": "The Music of Antonio Carlos Jobim “Ipanema”",
+   "kind": "Album",
+   "date": "2007-11-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/us/album/id267755433"
+    }
+   ]
+  },
+  {
+   "title": "Soul & Bossa",
+   "kind": "Album",
+   "date": "2007-07-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/soul-bossa/259110462"
+    }
+   ]
+  },
+  {
+   "title": "Jambalaya - Bossa Americana -",
+   "kind": "Album",
+   "date": "2006-07-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/jambalaya-bossa-americana/727497256"
+    }
+   ]
+  },
+  {
+   "title": "Take Me Home Country Roads",
+   "kind": "Single",
+   "date": "2006-06-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/take-me-home-country-roads-single/715905652"
+    }
+   ]
+  },
+  {
+   "title": "Romance Latino Selection",
+   "kind": "Album",
+   "date": "2005-12-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/romance-latino-selection/727296871"
+    }
+   ]
+  },
+  {
+   "title": "Romance latino, vol. 3 ～Cuba caliente y su ritmo sabroso～",
+   "kind": "Album",
+   "date": "2005-08-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2Vyh5vI7IPQ6yMcIfYcLFp"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/716418016"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/6704809"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/27069724"
+    }
+   ]
+  },
+  {
+   "title": "Sabor a Mi",
+   "kind": "Single",
+   "date": "2005-07-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sabor-a-mi-single/720445936"
+    }
+   ]
+  },
+  {
+   "title": "Romance Latino, Vol. 2 - Baladas Romanticas Al Ritmo de Bossanova",
+   "kind": "Album",
+   "date": "2005-07-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/romance-latino-vol-2-baladas-romanticas-al-ritmo-de/715561127"
+    }
+   ]
+  },
+  {
+   "title": "Romance latino, vol. 1 ～Los boleros al estilo de bossanova～",
+   "kind": "Album",
+   "date": "2005-06-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/715535245"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/6704807"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/27069484"
+    }
+   ]
+  },
+  {
+   "title": "Romance latino, vol. 2 〜Baladas románticas al ritmo de bossanova〜",
+   "kind": "Album",
+   "date": "2005",
+   "links": []
+  },
+  {
+   "title": "Boas festas2 ～Feliz Natal～",
+   "kind": "Album",
+   "date": "2004-11-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/boas-festas-2-feliz-natal/720451489"
+    }
+   ]
+  },
+  {
+   "title": "NAIMA ～meu anjo～",
+   "kind": "Album",
+   "date": "2004-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/naima-meu-anjo/720582019"
+    }
+   ]
+  },
+  {
+   "title": "Dans mon île",
+   "kind": "Album",
+   "date": "2003-07-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dans-mon-%C3%AEle/715757972"
+    }
+   ]
+  },
+  {
+   "title": "Questa bossa mia… con alcune delle più belle canzoni italiane",
+   "kind": "Album",
+   "date": "2002-07-10",
+   "links": []
+  },
+  {
+   "title": "Questa Bossa Mia...",
+   "kind": "Album",
+   "date": "2002-07-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/questa-bossa-mia/720373183"
+    }
+   ]
+  },
+  {
+   "title": "Ono Lisa Best 1997–2001",
+   "kind": "Album",
+   "date": "2002-03-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ono-lisa-best-1997-2001/725863340"
+    }
+   ]
+  },
+  {
+   "title": "Bossa Hula Nova",
+   "kind": "Album",
+   "date": "2001-07-11",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6x3fHmUUkX81tBX5n6NbJV"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/715689694"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/6704815"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/27099829"
+    }
+   ]
+  },
+  {
+   "title": "Boas festas",
+   "kind": "Album",
+   "date": "2000-11-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/boas-festas/720491378"
+    }
+   ]
+  },
+  {
+   "title": "Pretty World",
+   "kind": "Album",
+   "date": "2000-07-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/pretty-world/717279982"
+    }
+   ]
+  },
+  {
+   "title": "Pretty World",
+   "kind": "Album",
+   "date": "2000-07-05",
+   "links": []
+  },
+  {
+   "title": "Coleção: The Collection",
+   "kind": "Album",
+   "date": "2000-02-23",
+   "links": []
+  },
+  {
+   "title": "Lisa Ono’s Collection: As Time Goes By",
+   "kind": "Album",
+   "date": "2000",
+   "links": []
+  },
+  {
+   "title": "Dream",
+   "kind": "Album",
+   "date": "1999-06-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dream/715733953"
+    }
+   ]
+  },
+  {
+   "title": "Bossa Carioca",
+   "kind": "Album",
+   "date": "1998-07-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bossa-carioca/720497816"
+    }
+   ]
+  },
+  {
+   "title": "Selecão",
+   "kind": "Album",
+   "date": "1998-06-24",
+   "links": []
+  },
+  {
+   "title": "Essência",
+   "kind": "Album",
+   "date": "1997-11-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/17IGcpDE7ytgzI1gtEL7TK"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/720289846"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/6704805"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/27042081"
+    }
+   ]
+  },
+  {
+   "title": "Essencia",
+   "kind": "Album",
+   "date": "1997-11-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/essencia/720289846"
+    }
+   ]
+  },
+  {
+   "title": "Amigos",
+   "kind": "Album",
+   "date": "1997-06-28",
+   "links": []
+  },
+  {
+   "title": "Rio Bossa",
+   "kind": "Album",
+   "date": "1996-06-21",
+   "links": []
+  },
+  {
+   "title": "Minha saudade",
+   "kind": "Album",
+   "date": "1995-04-21",
+   "links": []
+  },
+  {
+   "title": "Esperança",
+   "kind": "Album",
+   "date": "1994-06-22",
+   "links": []
+  },
+  {
+   "title": "Brazil",
+   "kind": "Album",
+   "date": "1994",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/brazil/1688482678"
+    }
+   ]
+  },
+  {
+   "title": "Namorada",
+   "kind": "Album",
+   "date": "1993-01-21",
+   "links": []
+  },
+  {
+   "title": "Serenata Carioca",
+   "kind": "Album",
+   "date": "1992-06-21",
+   "links": []
+  },
+  {
+   "title": "O melhor de Lisa",
+   "kind": "Album",
+   "date": "1991-11-21",
+   "links": []
+  },
+  {
+   "title": "Menina",
+   "kind": "Album",
+   "date": "1991-07-21",
+   "links": []
+  },
+  {
+   "title": "Nanã",
+   "kind": "Album",
+   "date": "1990",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nan%C3%A3/1481765576"
+    }
+   ]
+  },
+  {
+   "title": "Catupiry",
+   "kind": "Album",
+   "date": "1989-10-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/catupiry/1482118550"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174e06532ce3678e003fd0dc86e",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://onolisa.com/"
+  },
+  {
+   "type": "official",
+   "url": "https://onolisa.com/en/top-en"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/4WJ4FSFiEsJbK4SpGi4w1k"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/388255891"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/522"
+  },
+  {
+   "type": "tidal",
+   "url": "https://tidal.com/artist/3515390"
+  }
+ ],
+ "updated": "2026-12-16"
+}

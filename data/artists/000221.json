@@ -1,0 +1,154 @@
+{
+ "id": 221,
+ "name": "フルカワミキ",
+ "kana": "フルカワ ミキ",
+ "roma": "Miki Furukawa",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "青森県",
+ "qid": "Q3857507",
+ "mbid": "bc7478ed-7fe2-40c9-904d-fe037950f414",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "Moshi Moshi, Kikoemasuka?",
+   "kind": "Album",
+   "date": "2014-04-02",
+   "links": []
+  },
+  {
+   "title": "Very",
+   "kind": "Album",
+   "date": "2010-02-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/very/1536379474"
+    }
+   ]
+  },
+  {
+   "title": "サイハテ",
+   "kind": "Single",
+   "date": "2009-12-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B5%E3%82%A4%E3%83%8F%E3%83%86-single/1591246642"
+    }
+   ]
+  },
+  {
+   "title": "Bondage Heart Remixes",
+   "kind": "Album",
+   "date": "2009-05-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bondage-heart-remixes/316116926"
+    }
+   ]
+  },
+  {
+   "title": "Bondage Heart",
+   "kind": "Album",
+   "date": "2008-04-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/gb/album/id485530287"
+    }
+   ]
+  },
+  {
+   "title": "Candy Girl",
+   "kind": "Single",
+   "date": "2008-02-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/candy-girl-ep/1587822892"
+    }
+   ]
+  },
+  {
+   "title": "サイコア＊リカ",
+   "kind": "Single",
+   "date": "2007-03-21",
+   "links": []
+  },
+  {
+   "title": "サイコアメリカ",
+   "kind": "Single",
+   "date": "2007-03-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B5%E3%82%A4%E3%82%B3%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB-single/1587822483"
+    }
+   ]
+  },
+  {
+   "title": "Mirrors",
+   "kind": "Album",
+   "date": "2006-07-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mirrors/1587823220"
+    }
+   ]
+  },
+  {
+   "title": "Coffee & SingingGirl!!!",
+   "kind": "Single",
+   "date": "2006-06-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/coffee-singinggirl-ep/1587823050"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "https://www.furukawamiki.jp"
+  },
+  {
+   "type": "official",
+   "url": "http://miiikiii.com/"
+  },
+  {
+   "type": "blog",
+   "url": "http://miiikiii.com/blog1.html"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/furukawamiki"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/miiikiiicom/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/MikiFurukawaOfficial"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCYQz9BcyCJTB-iSMHVZbICg"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/485530288"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%83%AB%E3%82%AB%E3%83%AF%E3%83%9F%E3%82%AD"
+  }
+ ],
+ "updated": "2026-12-16"
+}

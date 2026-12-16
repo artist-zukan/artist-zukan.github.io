@@ -1,0 +1,1379 @@
+{
+ "id": 218,
+ "name": "渡辺美里",
+ "kana": "わたなべ みさと",
+ "roma": "Misato Watanabe",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "京都府",
+ "qid": "Q1065616",
+ "mbid": "dc3a2f2a-7fa5-4d10-946b-c45f10382c65",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "Birthday",
+   "kind": "Album",
+   "date": "2026-07-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/birthday/6786735537"
+    }
+   ]
+  },
+  {
+   "title": "ULTRA POP",
+   "kind": "Album",
+   "date": "2025-12-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ultra-pop/1858563752"
+    }
+   ]
+  },
+  {
+   "title": "折りたたみ傘",
+   "kind": "Single",
+   "date": "2025-06-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%8A%98%E3%82%8A%E3%81%9F%E3%81%9F%E3%81%BF%E5%82%98-single/1815975247"
+    }
+   ]
+  },
+  {
+   "title": "さくらムード",
+   "kind": "Single",
+   "date": "2025-03-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%95%E3%81%8F%E3%82%89%E3%83%A0%E3%83%BC%E3%83%89-single/1797302101"
+    }
+   ]
+  },
+  {
+   "title": "BITTER☆SWEET ROCK ’N’ ROLL",
+   "kind": "Single",
+   "date": "2024-05-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bitter-sweet-rockn-roll-single/1740812175"
+    }
+   ]
+  },
+  {
+   "title": "Face to Face 〜うたの木〜",
+   "kind": "Album",
+   "date": "2023-05-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/face-to-face-%E3%81%86%E3%81%9F%E3%81%AE%E6%9C%A8/1683052655"
+    }
+   ]
+  },
+  {
+   "title": "愛がお仕事",
+   "kind": "Single",
+   "date": "2022-09-14",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0cA89zXGfZH7nSm6m8bPYO"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1642694282"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/351946917"
+    }
+   ]
+  },
+  {
+   "title": "うたの木 彼のすきな歌",
+   "kind": "Album",
+   "date": "2021-10-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%86%E3%81%9F%E3%81%AE%E6%9C%A8-%E5%BD%BC%E3%81%AE%E3%81%99%E3%81%8D%E3%81%AA%E6%AD%8C/1590273514"
+    }
+   ]
+  },
+  {
+   "title": "Tokyo (30th Anniversary Edition)",
+   "kind": "Album",
+   "date": "2020-11-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tokyo-30th-anniversary-edition/1539565567"
+    }
+   ]
+  },
+  {
+   "title": "harvest",
+   "kind": "Album",
+   "date": "2020-07-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0Mtm65Q7o5ZoUI2chrVSMu"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1536276673"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/ESCL05414B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "ハートに火をつけて 〜シーズン2〜",
+   "kind": "Single",
+   "date": "2020-04-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%8F%E3%83%BC%E3%83%88%E3%81%AB%E7%81%AB%E3%82%92%E3%81%A4%E3%81%91%E3%81%A6-%E3%82%B7%E3%83%BC%E3%82%BA%E3%83%B32-with-%E6%80%92%E9%AB%AA%E5%A4%A9-single/1506166025?uo=4"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366455281/"
+    }
+   ]
+  },
+  {
+   "title": "ID",
+   "kind": "Album",
+   "date": "2019-08-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/id/1538136284"
+    }
+   ]
+  },
+  {
+   "title": "ribbon -30th Anniversary Edition-",
+   "kind": "Album",
+   "date": "2018-05-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ribbon-30th-anniversary-edition/1536277345"
+    }
+   ]
+  },
+  {
+   "title": "ボクはここに",
+   "kind": "Single",
+   "date": "2017-07-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%9C%E3%82%AF%E3%81%AF%E3%81%93%E3%81%93%E3%81%AB-single/1536274760"
+    }
+   ]
+  },
+  {
+   "title": "Lovin' you -30th Anniversary Edition-",
+   "kind": "Album",
+   "date": "2016-11-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lovin-you-30th-anniversary-edition/1536316808"
+    }
+   ]
+  },
+  {
+   "title": "eyes -30th Anniversary Edition-",
+   "kind": "Album",
+   "date": "2015-12-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/eyes-30th-anniversary-edition/1536314278"
+    }
+   ]
+  },
+  {
+   "title": "オーディナリー・ライフ",
+   "kind": "Album",
+   "date": "2015-04-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AA%E3%83%BC%E3%83%87%E3%82%A3%E3%83%8A%E3%83%AA%E3%83%BC-%E3%83%A9%E3%82%A4%E3%83%95/1538144833"
+    }
+   ]
+  },
+  {
+   "title": "harvest",
+   "kind": "Album",
+   "date": "2015-01-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/harvest/1536276673"
+    }
+   ]
+  },
+  {
+   "title": "夢ってどんな色してるの",
+   "kind": "Single",
+   "date": "2014-10-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%A2%E3%81%A3%E3%81%A6%E3%81%A9%E3%82%93%E3%81%AA%E8%89%B2%E3%81%97%E3%81%A6%E3%82%8B%E3%81%AE-single/1536271861"
+    }
+   ]
+  },
+  {
+   "title": "ここから",
+   "kind": "Single",
+   "date": "2014-04-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%93%E3%81%93%E3%81%8B%E3%82%89-single/1536271152"
+    }
+   ]
+  },
+  {
+   "title": "美里うたGolden BEST",
+   "kind": "Album",
+   "date": "2013-07-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%BE%8E%E9%87%8C%E3%81%86%E3%81%9Fgolden-best/1536269403"
+    }
+   ]
+  },
+  {
+   "title": "Live Love Life 2013 at 日比谷野音 ～美里祭り 春のハッピーアワー～",
+   "kind": "Album",
+   "date": "2013-07-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/live-love-life-2013-at-%E6%97%A5%E6%AF%94%E8%B0%B7%E9%87%8E%E9%9F%B3-%E7%BE%8E%E9%87%8C%E7%A5%AD%E3%82%8A-%E6%98%A5%E3%81%AE%E3%83%8F%E3%83%83%E3%83%94%E3%83%BC%E3%82%A2%E3%83%AF%E3%83%BC/1536269807"
+    }
+   ]
+  },
+  {
+   "title": "My Favorite Songs 〜うたの木シネマ〜",
+   "kind": "Album",
+   "date": "2012-11-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/my-favorite-songs-%E3%81%86%E3%81%9F%E3%81%AE%E6%9C%A8%E3%82%B7%E3%83%8D%E3%83%9E/1536268535"
+    }
+   ]
+  },
+  {
+   "title": "HOW 'BOUT A DANCE",
+   "kind": "Single",
+   "date": "2011-12-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/how-bout-a-dance-single/1538451833"
+    }
+   ]
+  },
+  {
+   "title": "Serendipity",
+   "kind": "Album",
+   "date": "2011-08-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/serendipity/1536264675"
+    }
+   ]
+  },
+  {
+   "title": "セレンディピティー",
+   "kind": "Single",
+   "date": "2011-07-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%BB%E3%83%AC%E3%83%B3%E3%83%87%E3%82%A3%E3%83%94%E3%83%86%E3%82%A3%E3%83%BC-single/1536308206"
+    }
+   ]
+  },
+  {
+   "title": "Wonderful Moments 25th",
+   "kind": "Album",
+   "date": "2010-08-25",
+   "links": []
+  },
+  {
+   "title": "ニューワールド 〜新しい世界へと〜 / 春の日 夏の陽 日曜日",
+   "kind": "Single",
+   "date": "2010-05-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%AF%E3%83%BC%E3%83%AB%E3%83%89-%E6%96%B0%E3%81%97%E3%81%84%E4%B8%96%E7%95%8C%E3%81%B8%E3%81%A8-%E6%98%A5%E3%81%AE%E6%97%A5-%E5%A4%8F%E3%81%AE%E9%99%BD-%E6%97%A5%E6%9B%9C%E6%97%A5-single/1536261418"
+    }
+   ]
+  },
+  {
+   "title": "あしたの空",
+   "kind": "Single",
+   "date": "2009-06-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%81%97%E3%81%9F%E3%81%AE%E7%A9%BA-single/1536257563"
+    }
+   ]
+  },
+  {
+   "title": "始まりの詩、あなたへ / 光る風",
+   "kind": "Single",
+   "date": "2009-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A7%8B%E3%81%BE%E3%82%8A%E3%81%AE%E8%A9%A9-%E3%81%82%E3%81%AA%E3%81%9F%E3%81%B8-%E5%85%89%E3%82%8B%E9%A2%A8-single/1536258978"
+    }
+   ]
+  },
+  {
+   "title": "Dear My Songs ～うたの木～",
+   "kind": "Album",
+   "date": "2008-10-08",
+   "links": []
+  },
+  {
+   "title": "yes",
+   "kind": "Single",
+   "date": "2008-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yes-single/1536255327"
+    }
+   ]
+  },
+  {
+   "title": "Dear My Songs",
+   "kind": "Album",
+   "date": "2008-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dear-my-songs/1536256808"
+    }
+   ]
+  },
+  {
+   "title": "ココロ銀河",
+   "kind": "Album",
+   "date": "2007-07-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B3%E3%82%B3%E3%83%AD%E9%8A%80%E6%B2%B3/1536232613"
+    }
+   ]
+  },
+  {
+   "title": "その手をつないで",
+   "kind": "Single",
+   "date": "2007-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%9D%E3%81%AE%E6%89%8B%E3%82%92%E3%81%A4%E3%81%AA%E3%81%84%E3%81%A7-single/1536231617"
+    }
+   ]
+  },
+  {
+   "title": "青い鳥",
+   "kind": "Single",
+   "date": "2006-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%9D%92%E3%81%84%E9%B3%A5-single/1536230893"
+    }
+   ]
+  },
+  {
+   "title": "おねがい太陽 ～夏のキセキ～",
+   "kind": "Single",
+   "date": "2006-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%8A%E3%81%AD%E3%81%8C%E3%81%84%E5%A4%AA%E9%99%BD-%E5%A4%8F%E3%81%AE%E3%82%AD%E3%82%BB%E3%82%AD-single/1536230223"
+    }
+   ]
+  },
+  {
+   "title": "Sing and Roses",
+   "kind": "Album",
+   "date": "2005-11-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sing-and-roses/1536228568"
+    }
+   ]
+  },
+  {
+   "title": "うたの木 seasons “秋”",
+   "kind": "EP",
+   "date": "2005-08-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%86%E3%81%9F%E3%81%AE%E6%9C%A8-seasons-%E7%A7%8B-ep/1536227654"
+    }
+   ]
+  },
+  {
+   "title": "うたの木 seasons “夏”",
+   "kind": "EP",
+   "date": "2005-05-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%86%E3%81%9F%E3%81%AE%E6%9C%A8-seasons-%E5%A4%8F-ep/1536226591"
+    }
+   ]
+  },
+  {
+   "title": "うたの木 seasons “春”",
+   "kind": "EP",
+   "date": "2005-02-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%86%E3%81%9F%E3%81%AE%E6%9C%A8-seasons-%E6%98%A5-ep/1536225870"
+    }
+   ]
+  },
+  {
+   "title": "トマト／No Side",
+   "kind": "Single",
+   "date": "2005-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%88%E3%83%9E%E3%83%88-no-side-single/1536227718"
+    }
+   ]
+  },
+  {
+   "title": "うたの木 seasons “冬”",
+   "kind": "EP",
+   "date": "2004-11-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%86%E3%81%9F%E3%81%AE%E6%9C%A8-seasons-%E5%86%AC-ep/1536225567"
+    }
+   ]
+  },
+  {
+   "title": "Blue Butterfly",
+   "kind": "Album",
+   "date": "2004-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/blue-butterfly/1536227255"
+    }
+   ]
+  },
+  {
+   "title": "ORANGE",
+   "kind": "Album",
+   "date": "2003-08-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/orange/1536224189"
+    }
+   ]
+  },
+  {
+   "title": "ドラえもんのうた",
+   "kind": "Single",
+   "date": "2003-06-18",
+   "links": []
+  },
+  {
+   "title": "小指",
+   "kind": "Single",
+   "date": "2003-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%B0%8F%E6%8C%87-single/1536223943"
+    }
+   ]
+  },
+  {
+   "title": "十の秘密",
+   "kind": "Single",
+   "date": "2003-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%8D%81%E3%81%AE%E7%A7%98%E5%AF%86-single/1536228838"
+    }
+   ]
+  },
+  {
+   "title": "THE LEGEND",
+   "kind": "Album",
+   "date": "2003-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-legend/1536308719"
+    }
+   ]
+  },
+  {
+   "title": "ソレイユ",
+   "kind": "Album",
+   "date": "2002-07-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%BD%E3%83%AC%E3%82%A4%E3%83%A6/1536221962"
+    }
+   ]
+  },
+  {
+   "title": "Café Mocha ～うたの木～",
+   "kind": "Album",
+   "date": "2002-03-20",
+   "links": []
+  },
+  {
+   "title": "Cafe Mocha 〜うたの木〜",
+   "kind": "Album",
+   "date": "2002-03-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cafe-mocha-%E3%81%86%E3%81%9F%E3%81%AE%E6%9C%A8/1536308484"
+    }
+   ]
+  },
+  {
+   "title": "やさしく歌って〜Killing Me Softly With His Song〜",
+   "kind": "Single",
+   "date": "2002-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%84%E3%81%95%E3%81%97%E3%81%8F%E6%AD%8C%E3%81%A3%E3%81%A6-killing-me-softly-with-his-song-single/1536221242"
+    }
+   ]
+  },
+  {
+   "title": "YOU 〜新しい場所〜／花 〜このぼくで生きてゆく〜",
+   "kind": "Single",
+   "date": "2002-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/you-%E6%96%B0%E3%81%97%E3%81%84%E5%A0%B4%E6%89%80-%E8%8A%B1-%E3%81%93%E3%81%AE%E3%81%BC%E3%81%8F%E3%81%A7%E7%94%9F%E3%81%8D%E3%81%A6%E3%82%86%E3%81%8F-single/1536221693"
+    }
+   ]
+  },
+  {
+   "title": "12月の神様",
+   "kind": "Single",
+   "date": "2002-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/12%E6%9C%88%E3%81%AE%E7%A5%9E%E6%A7%98-single/1536222570"
+    }
+   ]
+  },
+  {
+   "title": "BIG WAVEやってきた",
+   "kind": "Single",
+   "date": "2001-08-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/big-wave%E3%82%84%E3%81%A3%E3%81%A6%E3%81%8D%E3%81%9F-single/1536278307"
+    }
+   ]
+  },
+  {
+   "title": "夏灼きたまご",
+   "kind": "Single",
+   "date": "2001-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%8F%E7%81%BC%E3%81%8D%E3%81%9F%E3%81%BE%E3%81%94-single/1536219691"
+    }
+   ]
+  },
+  {
+   "title": "Sweet 15th Diamond",
+   "kind": "Album",
+   "date": "2000-07-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sweet-15th-diamond/1536218656"
+    }
+   ]
+  },
+  {
+   "title": "Love♥Go Go!!",
+   "kind": "Album",
+   "date": "2000-07-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-go-go/1536217904"
+    }
+   ]
+  },
+  {
+   "title": "荒ぶる胸のシンバル鳴らせ",
+   "kind": "Single",
+   "date": "2000-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%8D%92%E3%81%B6%E3%82%8B%E8%83%B8%E3%81%AE%E3%82%B7%E3%83%B3%E3%83%90%E3%83%AB%E9%B3%B4%E3%82%89%E3%81%9B-single/1536218287"
+    }
+   ]
+  },
+  {
+   "title": "もっと 遠くへ・・・／深呼吸",
+   "kind": "Single",
+   "date": "2000-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%82%E3%81%A3%E3%81%A8-%E9%81%A0%E3%81%8F%E3%81%B8-%E6%B7%B1%E5%91%BC%E5%90%B8-ep/1536309532"
+    }
+   ]
+  },
+  {
+   "title": "うたの木 Gift",
+   "kind": "Album",
+   "date": "2000-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%86%E3%81%9F%E3%81%AE%E6%9C%A8-gift/1536218920"
+    }
+   ]
+  },
+  {
+   "title": "素顔",
+   "kind": "Single",
+   "date": "1998-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%B4%A0%E9%A1%94-single/1536309872"
+    }
+   ]
+  },
+  {
+   "title": "新しい日々／クリスマスはどうするの",
+   "kind": "Single",
+   "date": "1998-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%96%B0%E3%81%97%E3%81%84%E6%97%A5%E3%80%85-%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%81%AF%E3%81%A9%E3%81%86%E3%81%99%E3%82%8B%E3%81%AE-ep/1536310993"
+    }
+   ]
+  },
+  {
+   "title": "太陽は知っている",
+   "kind": "Single",
+   "date": "1998-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%AA%E9%99%BD%E3%81%AF%E7%9F%A5%E3%81%A3%E3%81%A6%E3%81%84%E3%82%8B-single/1536310179"
+    }
+   ]
+  },
+  {
+   "title": "ハダカノココロ",
+   "kind": "Album",
+   "date": "1998-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%8F%E3%83%80%E3%82%AB%E3%83%8E%E3%82%B3%E3%82%B3%E3%83%AD/1536211282"
+    }
+   ]
+  },
+  {
+   "title": "夏の歌",
+   "kind": "Single",
+   "date": "1997-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%8F%E3%81%AE%E6%AD%8C-single/1536309537"
+    }
+   ]
+  },
+  {
+   "title": "一緒だね",
+   "kind": "Single",
+   "date": "1997-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%B8%80%E7%B7%92%E3%81%A0%E3%81%AD-single/1536309814"
+    }
+   ]
+  },
+  {
+   "title": "Spirits",
+   "kind": "Album",
+   "date": "1996-07-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/spirits/1536207633"
+    }
+   ]
+  },
+  {
+   "title": "My Love Your Love (たったひとりしかいない あなたへ)",
+   "kind": "Single",
+   "date": "1996-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/my-love-your-love-%E3%81%9F%E3%81%A3%E3%81%9F%E3%81%B2%E3%81%A8%E3%82%8A%E3%81%97%E3%81%8B%E3%81%84%E3%81%AA%E3%81%84-%E3%81%82%E3%81%AA%E3%81%9F%E3%81%B8-single/1536309609"
+    }
+   ]
+  },
+  {
+   "title": "She loves you",
+   "kind": "Album",
+   "date": "1995-07-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/she-loves-you/1536204513"
+    }
+   ]
+  },
+  {
+   "title": "世界で一番 遠い場所 / Promise",
+   "kind": "Single",
+   "date": "1995-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%B8%96%E7%95%8C%E3%81%A7%E4%B8%80%E7%95%AA-%E9%81%A0%E3%81%84%E5%A0%B4%E6%89%80-promise-single/1536310007"
+    }
+   ]
+  },
+  {
+   "title": "シンシアリー [Sincerely]",
+   "kind": "Single",
+   "date": "1995-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B7%E3%83%B3%E3%82%B7%E3%82%A2%E3%83%AA%E3%83%BC-sincerely-single/1536279075"
+    }
+   ]
+  },
+  {
+   "title": "Live Love Life",
+   "kind": "Album",
+   "date": "1995-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/live-love-life/1536206189"
+    }
+   ]
+  },
+  {
+   "title": "真夏のサンタクロース",
+   "kind": "Single",
+   "date": "1994-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%9C%9F%E5%A4%8F%E3%81%AE%E3%82%B5%E3%83%B3%E3%82%BF%E3%82%AF%E3%83%AD%E3%83%BC%E3%82%B9-single/1536278433"
+    }
+   ]
+  },
+  {
+   "title": "チェリーが3つ並ばない",
+   "kind": "Single",
+   "date": "1994-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%81%E3%82%A7%E3%83%AA%E3%83%BC%E3%81%8C3%E3%81%A4%E4%B8%A6%E3%81%B0%E3%81%AA%E3%81%84-single/1536278752"
+    }
+   ]
+  },
+  {
+   "title": "Baby Faith",
+   "kind": "Album",
+   "date": "1994-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/baby-faith/1536201420"
+    }
+   ]
+  },
+  {
+   "title": "BIG WAVE",
+   "kind": "Album",
+   "date": "1993-07-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/big-wave/1536197350"
+    }
+   ]
+  },
+  {
+   "title": "BIG WAVE やってきた / 素直に泣ける日笑える日",
+   "kind": "Single",
+   "date": "1993-07-01",
+   "links": []
+  },
+  {
+   "title": "いつか きっと",
+   "kind": "Single",
+   "date": "1993-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%84%E3%81%A4%E3%81%8B%E3%81%8D%E3%81%A3%E3%81%A8-single/1536278369"
+    }
+   ]
+  },
+  {
+   "title": "HELLO LOVERS",
+   "kind": "Album",
+   "date": "1992-07-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hello-lovers/1536195459"
+    }
+   ]
+  },
+  {
+   "title": "泣いちゃいそうだよ",
+   "kind": "Single",
+   "date": "1992-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B3%A3%E3%81%84%E3%81%A1%E3%82%83%E3%81%84%E3%81%9D%E3%81%86%E3%81%A0%E3%82%88-single/1536278042"
+    }
+   ]
+  },
+  {
+   "title": "メリーゴーランド / 青空",
+   "kind": "Single",
+   "date": "1992-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%A1%E3%83%AA%E3%83%BC%E3%82%B4%E3%83%BC%E3%83%A9%E3%83%B3%E3%83%89-%E9%9D%92-%E7%A9%BA-single/1536278182"
+    }
+   ]
+  },
+  {
+   "title": "My Revolution –第2章–",
+   "kind": "Single",
+   "date": "1992-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/my-revolution-%E7%AC%AC2%E7%AB%A0-single/1536278167"
+    }
+   ]
+  },
+  {
+   "title": "クリスマスまで待てない / JUMP",
+   "kind": "Single",
+   "date": "1991-11-21",
+   "links": []
+  },
+  {
+   "title": "夏が来た!",
+   "kind": "Single",
+   "date": "1991-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%8F%E3%81%8C%E6%9D%A5%E3%81%9F-single/1536277854"
+    }
+   ]
+  },
+  {
+   "title": "卒業",
+   "kind": "Single",
+   "date": "1991-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%8D%92%E6%A5%AD-single/1536277846"
+    }
+   ]
+  },
+  {
+   "title": "クリスマスまで待てない",
+   "kind": "Single",
+   "date": "1991-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%81%BE%E3%81%A7%E5%BE%85%E3%81%A6%E3%81%AA%E3%81%84-single/1536278196"
+    }
+   ]
+  },
+  {
+   "title": "Lucky",
+   "kind": "Album",
+   "date": "1991-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lucky/1536191310"
+    }
+   ]
+  },
+  {
+   "title": "Home Planet—地球こそ私の家",
+   "kind": "Single",
+   "date": "1990-08-22",
+   "links": []
+  },
+  {
+   "title": "恋するパンクス",
+   "kind": "Single",
+   "date": "1990-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%81%8B%E3%81%99%E3%82%8B%E3%83%91%E3%83%B3%E3%82%AF%E3%82%B9-single/1536277697"
+    }
+   ]
+  },
+  {
+   "title": "サマータイム ブルース / Boys kiss Girls",
+   "kind": "Single",
+   "date": "1990-01-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0T33ANxHLXVvifTOh4AYMS"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1536277493"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/ESDB03090B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "tokyo",
+   "kind": "Album",
+   "date": "1990-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tokyo/1536188558"
+    }
+   ]
+  },
+  {
+   "title": "Power－明日の子供－",
+   "kind": "Single",
+   "date": "1990-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/power-%E6%98%8E%E6%97%A5%E3%81%AE%E5%AD%90%E4%BE%9B-single/1536277908"
+    }
+   ]
+  },
+  {
+   "title": "すき",
+   "kind": "Single",
+   "date": "1989-09-01",
+   "links": []
+  },
+  {
+   "title": "虹をみたかい",
+   "kind": "Single",
+   "date": "1989-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%99%B9%E3%82%92%E3%81%BF%E3%81%9F%E3%81%8B%E3%81%84-single/1536277311"
+    }
+   ]
+  },
+  {
+   "title": "ムーンライト ダンス",
+   "kind": "Single",
+   "date": "1989-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%A0%E3%83%BC%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%88-%E3%83%80%E3%83%B3%E3%82%B9-single/1535474603"
+    }
+   ]
+  },
+  {
+   "title": "すき/一瞬の夏",
+   "kind": "Single",
+   "date": "1989-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%99%E3%81%8D-%E4%B8%80%E7%9E%AC%E3%81%AE%E5%A4%8F-single/1535474833"
+    }
+   ]
+  },
+  {
+   "title": "Flower bed",
+   "kind": "Album",
+   "date": "1989-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/flower-bed/1536192306"
+    }
+   ]
+  },
+  {
+   "title": "君の弱さ | 10 years",
+   "kind": "Single",
+   "date": "1988-10-21",
+   "links": []
+  },
+  {
+   "title": "ribbon",
+   "kind": "Album",
+   "date": "1988-05-28",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/63s9Ptl7MKFVhMQum6L3ew"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1536277345"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366361995/"
+    }
+   ]
+  },
+  {
+   "title": "恋したっていいじゃない",
+   "kind": "Single",
+   "date": "1988-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%81%8B%E3%81%97%E3%81%9F%E3%81%A3%E3%81%A6%E3%81%84%E3%81%84%E3%81%98%E3%82%83%E3%81%AA%E3%81%84-single/1539318993"
+    }
+   ]
+  },
+  {
+   "title": "君の弱さ",
+   "kind": "Single",
+   "date": "1988-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%90%9B%E3%81%AE%E5%BC%B1%E3%81%95-single/1535474485"
+    }
+   ]
+  },
+  {
+   "title": "センチメンタル カンガルー",
+   "kind": "Single",
+   "date": "1988-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%BB%E3%83%B3%E3%83%81%E3%83%A1%E3%83%B3%E3%82%BF%E3%83%AB%E3%82%AB%E3%83%B3%E3%82%AC%E3%83%AB%E3%83%BC-single/1535474579"
+    }
+   ]
+  },
+  {
+   "title": "M・Renaissance～エム・ルネサンス～",
+   "kind": "Album",
+   "date": "1988-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/m-renaissance-%E3%82%A8%E3%83%A0-%E3%83%AB%E3%83%8D%E3%82%B5%E3%83%B3%E3%82%B9/1538450750"
+    }
+   ]
+  },
+  {
+   "title": "悲しいね",
+   "kind": "Single",
+   "date": "1987-12-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0NadFJIXFgnmtQmQo4cYpH"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1536277545"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/ESDB03039B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "BREATH",
+   "kind": "Album",
+   "date": "1987-07-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/breath/1536191954"
+    }
+   ]
+  },
+  {
+   "title": "IT’S TOUGH | BOYS CRIED",
+   "kind": "Single",
+   "date": "1987-05-02",
+   "links": []
+  },
+  {
+   "title": "BELIEVE",
+   "kind": "Single",
+   "date": "1986-10-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/believe-single/1536277231"
+    }
+   ]
+  },
+  {
+   "title": "Long Night",
+   "kind": "Single",
+   "date": "1986-07-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/long-night-single/1536277407"
+    }
+   ]
+  },
+  {
+   "title": "Lovin’ you",
+   "kind": "Album",
+   "date": "1986-07-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id572024323"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000100/ESXX01551B00Z_96/"
+    }
+   ]
+  },
+  {
+   "title": "Teenage Walk",
+   "kind": "Single",
+   "date": "1986-05-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0rZlSi1Bonb3ZiB79abuuU"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1536277539"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/ESDB03035B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "My Revolution",
+   "kind": "Single",
+   "date": "1986-01-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/my-revolution-single/1536277382"
+    }
+   ]
+  },
+  {
+   "title": "死んでるみたいに生きたくない",
+   "kind": "Single",
+   "date": "1985-12-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%AD%BB%E3%82%93%E3%81%A7%E3%82%8B%E3%81%BF%E3%81%9F%E3%81%84%E3%81%AB%E7%94%9F%E3%81%8D%E3%81%9F%E3%81%8F%E3%81%AA%E3%81%84-single/1536277314"
+    }
+   ]
+  },
+  {
+   "title": "eyes",
+   "kind": "Album",
+   "date": "1985-10-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/eyes/1536191920"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4988010072810/"
+    }
+   ]
+  },
+  {
+   "title": "GROWIN’ UP",
+   "kind": "Single",
+   "date": "1985-08-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/growin-up-single/1536277480"
+    }
+   ]
+  },
+  {
+   "title": "I’m Free",
+   "kind": "Single",
+   "date": "1985-05-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6rzno3px4uwHmJ4FooSClT"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1536277184"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/ESDB03031B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "Song is Beautiful",
+   "kind": "Album",
+   "date": "1985-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/song-is-beautiful/1538452879"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab6761610000517431a5cc816e4a8049162ebe71",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://www.misatowatanabe.com/"
+  },
+  {
+   "type": "official",
+   "url": "https://www.sonymusic.co.jp/artist/MisatoWatanabe/"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/misatowatanabe-blog/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/misato_official"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/misato.watanabe40th/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/misato.official"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCuBNlTQ8usMswxH2JsA8V0g"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/3ySOHOGVeGm9qQuEmWDa1k"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/307535935"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/4930992"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E6%B8%A1%E8%BE%BA%E7%BE%8E%E9%87%8C"
+  }
+ ],
+ "updated": "2026-12-16"
+}

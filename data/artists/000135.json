@@ -290,10 +290,17 @@
    "url": "https://www.youtube.com/channel/UCRWwxVE0LcQ9xtFIDAqvAGw"
   },
   {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/4476525"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E4%BA%94%E8%BC%AA%E7%9C%9F%E5%BC%93"
   }
  ],
  "updated": "2026-12-16",
- "icon_tried": "2026-12-16"
+ "deezer_tried": "2026-12-16",
+ "deezer_id": 4476525,
+ "jp_titles": {},
+ "icon": "https://cdn-images.dzcdn.net/images/artist/3d12cf7776c10a865bb3c7eda978b8a7/250x250-000000-80-0-0.jpg"
 }

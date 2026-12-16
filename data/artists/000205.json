@@ -1,0 +1,82 @@
+{
+ "id": 205,
+ "name": "新井正人",
+ "kana": "あらいまさひと",
+ "roma": "Arai Masahito",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q11501197",
+ "mbid": "31a0bf88-de84-475f-824d-e28c2d85e8b1",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "ふたりの夏物語",
+   "kind": "Single",
+   "date": "2026-06-15",
+   "links": []
+  },
+  {
+   "title": "M.A. FORTY / FORWARD [T]",
+   "kind": "Album",
+   "date": "2026",
+   "links": []
+  },
+  {
+   "title": "時代が泣いている",
+   "kind": "Single",
+   "date": "2020-02-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2c2rUXjTPU2eXjlgClZubf"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1688405280"
+    }
+   ]
+  },
+  {
+   "title": "NECESSARY",
+   "kind": "Album",
+   "date": "1989-05-21",
+   "links": []
+  },
+  {
+   "title": "FUZZY",
+   "kind": "Album",
+   "date": "1988-09-21",
+   "links": []
+  },
+  {
+   "title": "MASAHITO ARAI",
+   "kind": "Album",
+   "date": "1987-10-21",
+   "links": []
+  },
+  {
+   "title": "アニメじゃない —夢を忘れた古い地球人よ—",
+   "kind": "Single",
+   "date": "1986-02-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6ZUT3GDh8Z15rneUx5owOf"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1688399912"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "x",
+   "url": "https://x.com/masahitoarai"
+  }
+ ],
+ "updated": "2026-12-16"
+}

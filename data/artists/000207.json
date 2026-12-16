@@ -1,0 +1,376 @@
+{
+ "id": 207,
+ "name": "藤あや子",
+ "kana": "ふじ あやこ",
+ "roma": "Ayako Fuji",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "秋田県",
+ "qid": "Q1037414",
+ "mbid": "2fb29c13-2a59-4f8b-8b91-6d5ba4c4b4a9",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "女がひとり",
+   "kind": "Single",
+   "date": "2023-04-26",
+   "links": []
+  },
+  {
+   "title": "浮き世ばなし / 笑う月",
+   "kind": "Single",
+   "date": "2015-03-04",
+   "links": []
+  },
+  {
+   "title": "海峡しぐれ",
+   "kind": "Single",
+   "date": "2014-01-08",
+   "links": []
+  },
+  {
+   "title": "藤あや子全曲集2014",
+   "kind": "Album",
+   "date": "2013-11-06",
+   "links": []
+  },
+  {
+   "title": "THE★SHOW TIME",
+   "kind": "Album",
+   "date": "2013-10-23",
+   "links": []
+  },
+  {
+   "title": "カラオケ付きベスト",
+   "kind": "Album",
+   "date": "2013-02-06",
+   "links": []
+  },
+  {
+   "title": "浮雲ふたつ",
+   "kind": "Single",
+   "date": "2013-01-23",
+   "links": []
+  },
+  {
+   "title": "ベスト・セレクション",
+   "kind": "Album",
+   "date": "2012-10-31",
+   "links": []
+  },
+  {
+   "title": "わすれない",
+   "kind": "Single",
+   "date": "2012-05-23",
+   "links": []
+  },
+  {
+   "title": "あや子のお国自慢だよ〜がんばろな東北!!〜",
+   "kind": "Single",
+   "date": "2012-02-08",
+   "links": []
+  },
+  {
+   "title": "最新ヒット全曲集2012",
+   "kind": "Album",
+   "date": "2011-11-16",
+   "links": []
+  },
+  {
+   "title": "北へ…ひとり旅 / 新月",
+   "kind": "Single",
+   "date": "2011-09-28",
+   "links": []
+  },
+  {
+   "title": "Woman",
+   "kind": "Album",
+   "date": "2011-04-20",
+   "links": []
+  },
+  {
+   "title": "泣き鏡",
+   "kind": "Single",
+   "date": "2011-02-16",
+   "links": []
+  },
+  {
+   "title": "最新ヒット全曲集2011",
+   "kind": "Album",
+   "date": "2010-11-10",
+   "links": []
+  },
+  {
+   "title": "まごころの花",
+   "kind": "Single",
+   "date": "2010-05-12",
+   "links": []
+  },
+  {
+   "title": "最新ヒット全曲集2010",
+   "kind": "Album",
+   "date": "2009-11-18",
+   "links": []
+  },
+  {
+   "title": "心の襞",
+   "kind": "Single",
+   "date": "2009-01-28",
+   "links": []
+  },
+  {
+   "title": "藤あや子 最新ヒット全曲集2009",
+   "kind": "Album",
+   "date": "2008-11-26",
+   "links": []
+  },
+  {
+   "title": "夾竹桃（きょうちくとう）",
+   "kind": "Single",
+   "date": "2008-05-21",
+   "links": []
+  },
+  {
+   "title": "艶歌色彩",
+   "kind": "Album",
+   "date": "2008-02-14",
+   "links": []
+  },
+  {
+   "title": "紅い糸",
+   "kind": "Single",
+   "date": "2007-09-19",
+   "links": []
+  },
+  {
+   "title": "無情の酒",
+   "kind": "Single",
+   "date": "2007-03-21",
+   "links": []
+  },
+  {
+   "title": "ヒット全曲集'07",
+   "kind": "Album",
+   "date": "2006-11-08",
+   "links": []
+  },
+  {
+   "title": "スーパー・ベスト",
+   "kind": "Album",
+   "date": "2006-07-21",
+   "links": []
+  },
+  {
+   "title": "静かな夢",
+   "kind": "Album",
+   "date": "2006-04-05",
+   "links": []
+  },
+  {
+   "title": "宵待草",
+   "kind": "Single",
+   "date": "2006-03-01",
+   "links": []
+  },
+  {
+   "title": "最新ヒット全曲集’06",
+   "kind": "Album",
+   "date": "2005-11-09",
+   "links": []
+  },
+  {
+   "title": "港子守歌",
+   "kind": "Single",
+   "date": "2005-05-18",
+   "links": []
+  },
+  {
+   "title": "藤あや子 最新ヒット全曲集",
+   "kind": "Album",
+   "date": "2004-11-17",
+   "links": []
+  },
+  {
+   "title": "雪荒野",
+   "kind": "Single",
+   "date": "2004-09-29",
+   "links": []
+  },
+  {
+   "title": "花びら慕情",
+   "kind": "Single",
+   "date": "2004-02-18",
+   "links": []
+  },
+  {
+   "title": "全曲集",
+   "kind": "Album",
+   "date": "2003-11-19",
+   "links": []
+  },
+  {
+   "title": "曼珠沙華",
+   "kind": "Single",
+   "date": "2003-09-18",
+   "links": []
+  },
+  {
+   "title": "寄りそい橋",
+   "kind": "Single",
+   "date": "2003-03-26",
+   "links": []
+  },
+  {
+   "title": "彩月",
+   "kind": "Album",
+   "date": "2002-10-23",
+   "links": []
+  },
+  {
+   "title": "流氷恋唄",
+   "kind": "Single",
+   "date": "2002-08-28",
+   "links": []
+  },
+  {
+   "title": "恋酔酒（こよいざけ）",
+   "kind": "Single",
+   "date": "2002-05-22",
+   "links": []
+  },
+  {
+   "title": "全曲集",
+   "kind": "Album",
+   "date": "2001-11-21",
+   "links": []
+  },
+  {
+   "title": "かげろう",
+   "kind": "Single",
+   "date": "2001-03-14",
+   "links": []
+  },
+  {
+   "title": "最新ヒット全曲集16",
+   "kind": "Album",
+   "date": "2000-11-22",
+   "links": []
+  },
+  {
+   "title": "ふたり花",
+   "kind": "Single",
+   "date": "2000-08-30",
+   "links": []
+  },
+  {
+   "title": "愛しい人へ",
+   "kind": "Album",
+   "date": "2000-06-07",
+   "links": []
+  },
+  {
+   "title": "くちづけ",
+   "kind": "Single",
+   "date": "2000-02-23",
+   "links": []
+  },
+  {
+   "title": "最新ヒット全曲集",
+   "kind": "Album",
+   "date": "1999-11-03",
+   "links": []
+  },
+  {
+   "title": "源氏物語",
+   "kind": "Album",
+   "date": "1999-04-01",
+   "links": []
+  },
+  {
+   "title": "彩(いろどり)〜女のまごころ",
+   "kind": "Album",
+   "date": "1999-04-01",
+   "links": []
+  },
+  {
+   "title": "女のまごころ",
+   "kind": "Single",
+   "date": "1999-02-17",
+   "links": []
+  },
+  {
+   "title": "ヒット全曲集'99",
+   "kind": "Album",
+   "date": "1998-10-31",
+   "links": []
+  },
+  {
+   "title": "月夜の足あと",
+   "kind": "Album",
+   "date": "1998-09-09",
+   "links": []
+  },
+  {
+   "title": "デビュー10周年記念リサイタル 花揺れて…十年",
+   "kind": "Album",
+   "date": "1998-09-09",
+   "links": []
+  },
+  {
+   "title": "薄幸花",
+   "kind": "Single",
+   "date": "1998-07-15",
+   "links": []
+  },
+  {
+   "title": "月夜の足あと〜10th Anniversary",
+   "kind": "Album",
+   "date": "1998-06-17",
+   "links": []
+  },
+  {
+   "title": "雪 深深",
+   "kind": "Single",
+   "date": "1998-02-25",
+   "links": []
+  },
+  {
+   "title": "うたかたの恋〜儚くも美しく",
+   "kind": "Album",
+   "date": "1997-05-21",
+   "links": []
+  },
+  {
+   "title": "うたかたの恋",
+   "kind": "Single",
+   "date": "1997-03-31",
+   "links": []
+  },
+  {
+   "title": "ヒット全曲集'96",
+   "kind": "Album",
+   "date": "1995-11-01",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://gallery-aya.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/fuji_ayako"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/ayako_fuji_official/"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E8%97%A4%E3%81%82%E3%82%84%E5%AD%90"
+  }
+ ],
+ "updated": "2026-12-16"
+}

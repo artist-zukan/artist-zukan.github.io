@@ -151,6 +151,10 @@
   {
    "type": "apple",
    "url": "https://music.apple.com/jp/artist/1681741156"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/209005247"
   }
  ],
  "updated": "2026-12-16",
@@ -160,5 +164,13 @@
  "apple_ids": [
   1681741156
  ],
- "icon_tried": "2026-12-16"
+ "deezer_tried": "2026-12-16",
+ "deezer_id": 209005247,
+ "jp_titles": {
+  "2023-12-16": "オブラート",
+  "2023-07-04": "心が星になった夜",
+  "2023-05-16": "キライキライ",
+  "2023-04-21": "スイミー"
+ },
+ "icon": "https://cdn-images.dzcdn.net/images/artist/d4e48c87c612e112a39ff212e1bb7f68/250x250-000000-80-0-0.jpg"
 }

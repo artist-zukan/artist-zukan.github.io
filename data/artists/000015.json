@@ -440,9 +440,16 @@
    "url": "https://mora.jp/artist/204/"
   },
   {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/4870780"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%B3%E3%82%B8%E3%82%A7%E3%83%A9%E3%83%BB%E3%82%A2%E3%82%AD"
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-16",
+ "deezer_tried": "2026-12-16",
+ "deezer_id": 4870780,
+ "jp_titles": {}
 }

@@ -1,0 +1,137 @@
+{
+ "id": 196,
+ "name": "久米小百合",
+ "kana": "くめ さゆり",
+ "roma": "Sayuri Kume",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "東京都",
+ "qid": "Q11369592",
+ "mbid": "b9455791-8459-41a5-bc79-788bfb1e5ef2",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "天使のパン くめさゆり・さんびか集",
+   "kind": "Album",
+   "date": "2009-06-24",
+   "links": []
+  },
+  {
+   "title": "GOLDEN☆BEST / 久保田早紀",
+   "kind": "Album",
+   "date": "2002",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2kDISv0RubrZSuyBgJXQSS"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1538962467"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/151894512"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/145130201"
+    }
+   ]
+  },
+  {
+   "title": "はじめの日",
+   "kind": "Album",
+   "date": "2000-11-22",
+   "links": []
+  },
+  {
+   "title": "久保田早紀 ゴールデンJ",
+   "kind": "Album",
+   "date": "1997-11-21",
+   "links": []
+  },
+  {
+   "title": "久保田早紀 ベスト・コレクション",
+   "kind": "Album",
+   "date": "1985-04-01",
+   "links": []
+  },
+  {
+   "title": "夜の底は柔らかな幻",
+   "kind": "Album",
+   "date": "1984-10-01",
+   "links": []
+  },
+  {
+   "title": "ネフェルティティ",
+   "kind": "Album",
+   "date": "1983-04-21",
+   "links": []
+  },
+  {
+   "title": "見知らぬ人でなく",
+   "kind": "Album",
+   "date": "1982-07-21",
+   "links": [
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_n7te_RPAQaIDFhN4igrcg-cZl48f9zm8Y"
+    }
+   ]
+  },
+  {
+   "title": "レンズ・アイ",
+   "kind": "Single",
+   "date": "1981-08-26",
+   "links": []
+  },
+  {
+   "title": "AIRMAIL SPECIAL",
+   "kind": "Album",
+   "date": "1981-05-21",
+   "links": []
+  },
+  {
+   "title": "サウダーデ",
+   "kind": "Album",
+   "date": "1980-11-21",
+   "links": []
+  },
+  {
+   "title": "天界",
+   "kind": "Album",
+   "date": "1980-06-21",
+   "links": []
+  },
+  {
+   "title": "夢がたり",
+   "kind": "Album",
+   "date": "1979-12-08",
+   "links": [
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_lqzRgTQOEQkCY646yXsqadl1XvSAMo2i8"
+    }
+   ]
+  },
+  {
+   "title": "異邦人",
+   "kind": "Single",
+   "date": "1979-10-01",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.missionphotos.info/"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E4%B9%85%E7%B1%B3%E5%B0%8F%E7%99%BE%E5%90%88"
+  }
+ ],
+ "updated": "2026-12-16"
+}

@@ -20,6 +20,14 @@
   {
    "type": "youtube",
    "url": "https://www.youtube.com/channel/UCsMM4PIYeepd2CViKRRtClA"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/6810588985"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/3DL0SKoQo2pUhorsaFr05c"
   }
  ],
  "fixed": {
@@ -70,6 +78,10 @@
    "url": "https://www.youtube.com/channel/UCsMM4PIYeepd2CViKRRtClA"
   },
   {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/3DL0SKoQo2pUhorsaFr05c"
+  },
+  {
    "type": "apple",
    "url": "https://music.apple.com/jp/artist/6810588985"
   }
@@ -87,5 +99,6 @@
  "aka": [
   "MARIA"
  ],
- "icon_tried": "2026-12-16"
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e485e7493697136d27a0a485",
+ "deezer_tried": "2026-12-16"
 }

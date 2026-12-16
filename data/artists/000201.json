@@ -1,0 +1,135 @@
+{
+ "id": 201,
+ "name": "泉谷しげる",
+ "kana": "いずみや しげる",
+ "roma": "Shigeru Izumiya",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "東京都",
+ "qid": "Q902856",
+ "mbid": "2649a2cd-b592-44eb-a56d-13144c3608f5",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "昭和の歌よ、ありがとう",
+   "kind": "Album",
+   "date": "2013-08-07",
+   "links": []
+  },
+  {
+   "title": "すべて時代のせいにして",
+   "kind": "Album",
+   "date": "2008-10-01",
+   "links": []
+  },
+  {
+   "title": "ゴールデン☆ベスト 〜Early Days Selection〜",
+   "kind": "Album",
+   "date": "2002-11-20",
+   "links": []
+  },
+  {
+   "title": "泉谷しげる ベスト盤",
+   "kind": "Album",
+   "date": "1999-09-23",
+   "links": []
+  },
+  {
+   "title": "おどるポンポコリン",
+   "kind": "Single",
+   "date": "1998-07-01",
+   "links": []
+  },
+  {
+   "title": "全身全霊",
+   "kind": "Album",
+   "date": "1996-07-24",
+   "links": []
+  },
+  {
+   "title": "IZUMIYA・SELF COVERS",
+   "kind": "Album",
+   "date": "1988-12-07",
+   "links": []
+  },
+  {
+   "title": "HOWLING LIVE",
+   "kind": "Album",
+   "date": "1988-07-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3AnXXZeAtnLYKTGByVl1Sg"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/359649531"
+    }
+   ]
+  },
+  {
+   "title": "Howl And Other Ballads.",
+   "kind": "Album",
+   "date": "1988-01-21",
+   "links": []
+  },
+  {
+   "title": "クリスマス",
+   "kind": "Album",
+   "date": "1976-11-10",
+   "links": []
+  },
+  {
+   "title": "黄金狂時代",
+   "kind": "Album",
+   "date": "1974-10-10",
+   "links": []
+  },
+  {
+   "title": "春夏秋冬",
+   "kind": "Album",
+   "date": "1972-04-25",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "https://studio-izu.com/"
+  },
+  {
+   "type": "official",
+   "url": "http://www.wagasha.co.jp/"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/shigeru-izumiya/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/izumiyahonnin"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/izumiyaTV"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/izumiyahonnin/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/izumiyahonnin"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCo0hOxb3MKL8VYNZfh8rIfQ"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E6%B3%89%E8%B0%B7%E3%81%97%E3%81%92%E3%82%8B"
+  }
+ ],
+ "updated": "2026-12-16"
+}

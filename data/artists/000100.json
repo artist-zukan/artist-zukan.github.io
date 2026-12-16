@@ -16,6 +16,14 @@
   {
    "type": "awa",
    "url": "https://s.awa.fm/artist/b10dec9499ba04335652"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1546205506"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/6GrV978BceIUoZn9KhAnbs"
   }
  ],
  "fixed": {
@@ -159,6 +167,10 @@
    "url": "https://www.instagram.com/1019shione/"
   },
   {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/6GrV978BceIUoZn9KhAnbs"
+  },
+  {
    "type": "apple",
    "url": "https://music.apple.com/jp/artist/1546205506"
   },
@@ -175,5 +187,6 @@
  "apple_ids": [
   1546205506
  ],
- "icon_tried": "2026-12-16"
+ "icon_tried": "2026-12-16",
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051741109bfd621da209dd25541c5"
 }

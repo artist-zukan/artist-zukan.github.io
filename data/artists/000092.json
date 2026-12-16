@@ -12,6 +12,18 @@
   {
    "type": "youtube",
    "url": "https://www.youtube.com/channel/UCfrpvTHs6a-BTNBwT_b05Qg"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1609724603"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/2q7SzPIgzfMt2htq6LJwRi"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/chon_milk/"
   }
  ],
  "fixed": {
@@ -20,15 +32,61 @@
  },
  "name": "名無弾",
  "kana": "ななし だん",
- "releases": [],
+ "releases": [
+  {
+   "title": "Piece Memory",
+   "kind": "Single",
+   "date": "2023-12-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/piece-memory-single/1720757012"
+    }
+   ]
+  },
+  {
+   "title": "Period",
+   "kind": "Single",
+   "date": "2022-04-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/period-single/1621654714"
+    }
+   ]
+  },
+  {
+   "title": "せやかて",
+   "kind": "Single",
+   "date": "2022-02-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%9B%E3%82%84%E3%81%8B%E3%81%A6-single/1609728673"
+    }
+   ]
+  }
+ ],
  "links": [
   {
    "type": "x",
    "url": "https://x.com/chon_milk"
   },
   {
+   "type": "instagram",
+   "url": "https://www.instagram.com/chon_milk/"
+  },
+  {
    "type": "youtube",
    "url": "https://www.youtube.com/channel/UCfrpvTHs6a-BTNBwT_b05Qg"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/2q7SzPIgzfMt2htq6LJwRi"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1609724603"
   }
  ],
  "updated": "2026-12-16",
@@ -36,5 +94,6 @@
   "合鍵"
  ],
  "apple_ids": [],
- "icon_tried": "2026-12-16"
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02aed348347ae927fb422ee0d0",
+ "deezer_tried": "2026-12-16"
 }

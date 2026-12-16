@@ -1,0 +1,509 @@
+{
+ "id": 212,
+ "name": "菅田将暉",
+ "kana": "すごう たいしょう",
+ "roma": "Suda Masaki",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q1134047",
+ "mbid": "264955bb-3412-4ab5-9ba5-4423a28b3641",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "君が笑うまで",
+   "kind": "Single",
+   "date": "2026-12-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%90%9B%E3%81%8C%E7%AC%91%E3%81%86%E3%81%BE%E3%81%A7-single/6839617207"
+    }
+   ]
+  },
+  {
+   "title": "SENSATION CIRCLE",
+   "kind": "EP",
+   "date": "2026-01-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sensation-circle-ep/1863667485"
+    }
+   ]
+  },
+  {
+   "title": "SPIN",
+   "kind": "Album",
+   "date": "2024-07-03",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2PR7aIU8fs6UQvPGDeoAgu"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1750677457"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/597622892"
+    }
+   ]
+  },
+  {
+   "title": "谺する",
+   "kind": "Single",
+   "date": "2024-01-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%B0%BA%E3%81%99%E3%82%8B-single/1725340737"
+    }
+   ]
+  },
+  {
+   "title": "るろうの形代",
+   "kind": "Single",
+   "date": "2023-10-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1z3z4NyD2ZqalZB8HsumO4"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1708398070"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_nqaBPEgUrpHxvx15qo2Ysms9kgml5I3-U"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0CJJSH8L7"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/a4bc9eba1dbe01916a01"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A1029624568/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/ESXX02800B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "ユアーズ",
+   "kind": "Single",
+   "date": "2023-07-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%A6%E3%82%A2%E3%83%BC%E3%82%BA-single/1697003656"
+    }
+   ]
+  },
+  {
+   "title": "美しい生き物",
+   "kind": "Single",
+   "date": "2023-02-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%BE%8E%E3%81%97%E3%81%84%E7%94%9F%E3%81%8D%E7%89%A9-single/1669238327"
+    }
+   ]
+  },
+  {
+   "title": "クワイエットジャーニー",
+   "kind": "EP",
+   "date": "2022-10-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AF%E3%83%AF%E3%82%A4%E3%82%A8%E3%83%83%E3%83%88%E3%82%B8%E3%83%A3%E3%83%BC%E3%83%8B%E3%83%BC-ep/1649519891"
+    }
+   ]
+  },
+  {
+   "title": "惑う糸",
+   "kind": "Single",
+   "date": "2022-06-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4HUzZrrySRzQKmHw6eca8C"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1624884925"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/ESXX02641B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/320087777"
+    }
+   ]
+  },
+  {
+   "title": "Standby",
+   "kind": "Single",
+   "date": "2022-06-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/standby-single/1625010821"
+    }
+   ]
+  },
+  {
+   "title": "COLLAGE",
+   "kind": "Album",
+   "date": "2022-03-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/collage/1611515726"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/ESXX02600B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "ラストシーン",
+   "kind": "Single",
+   "date": "2021-11-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/50eshAl0rA89yh2QQhpX2f"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1592269554"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/ESCL05583B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/270487072"
+    }
+   ]
+  },
+  {
+   "title": "うたかた歌",
+   "kind": "Single",
+   "date": "2021-08-06",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602438626311/"
+    }
+   ]
+  },
+  {
+   "title": "星を仰ぐ",
+   "kind": "Single",
+   "date": "2021-02-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/17v5xV5TeED7ax2M9C2Xbv"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%98%9F%E3%82%92%E4%BB%B0%E3%81%90-single/1548603464"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000100/ESXX02366B00Z_96/"
+    }
+   ]
+  },
+  {
+   "title": "虹",
+   "kind": "Single",
+   "date": "2020-11-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1537793753"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366482928/"
+    }
+   ]
+  },
+  {
+   "title": "Niji",
+   "kind": "Single",
+   "date": "2020-11-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/niji-single/1537793753"
+    }
+   ]
+  },
+  {
+   "title": "Thank You Kamisama",
+   "kind": "Single",
+   "date": "2020-08-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/thank-you-kamisama-single/1527296969"
+    }
+   ]
+  },
+  {
+   "title": "Keep On Running",
+   "kind": "Single",
+   "date": "2020-08-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/keep-on-running-single/1536318861"
+    }
+   ]
+  },
+  {
+   "title": "糸",
+   "kind": "Single",
+   "date": "2020-07-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6pwC1fLVBv4mamEhqy9ljP"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%B3%B8-single/1536318859"
+    }
+   ]
+  },
+  {
+   "title": "サントラ",
+   "kind": "Single",
+   "date": "2020-07-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0jyN34K4KqaeAtvn7E1q1C"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1535634499"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/AIXX01798B00Z/"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/157517076"
+    }
+   ]
+  },
+  {
+   "title": "LOVE",
+   "kind": "Album",
+   "date": "2019-07-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4uTLDI9k2hl46AceSv2iTb"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love/1538153319"
+    }
+   ]
+  },
+  {
+   "title": "まちがいさがし",
+   "kind": "Single",
+   "date": "2019-05-14",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4L1bv7iytOvlAzqBXz9raH"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1536318303"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/151758122"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/144291007"
+    }
+   ]
+  },
+  {
+   "title": "ロングホープ・フィリア",
+   "kind": "Single",
+   "date": "2018-08-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3MWlMWzg5ghUam6mxdmSv3"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1406701130"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366369724/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/68310501"
+    }
+   ]
+  },
+  {
+   "title": "PLAY(Special Edition)",
+   "kind": "Album",
+   "date": "2018-03-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/play-special-edition/1538151143"
+    }
+   ]
+  },
+  {
+   "title": "PLAY",
+   "kind": "Album",
+   "date": "2018-03-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/55sHLmA22ofZr0DP62iKz7"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/151873152"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/144923219"
+    }
+   ]
+  },
+  {
+   "title": "さよならエレジー(Instrumental)",
+   "kind": "Single",
+   "date": "2018-02-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%95%E3%82%88%E3%81%AA%E3%82%89%E3%82%A8%E3%83%AC%E3%82%B8%E3%83%BC-instrumental-single/1536317452"
+    }
+   ]
+  },
+  {
+   "title": "さよならエレジー",
+   "kind": "Single",
+   "date": "2018-01-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1326697673"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366346022/"
+    }
+   ]
+  },
+  {
+   "title": "浅草キッド",
+   "kind": "Single",
+   "date": "2017-11-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B5%85%E8%8D%89%E3%82%AD%E3%83%83%E3%83%89-single/1310521606"
+    }
+   ]
+  },
+  {
+   "title": "呼吸",
+   "kind": "EP",
+   "date": "2017-08-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%91%BC%E5%90%B8-ep/1538149031"
+    }
+   ]
+  },
+  {
+   "title": "見たこともない景色",
+   "kind": "Single",
+   "date": "2017-03-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2s3hOJgqcU6AxBlkB0PCmg"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/tw/album/id1239298410"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366310788/"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174da512e7eb85751f92e9b6f7f",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://sudamasaki-music.com/"
+  },
+  {
+   "type": "official",
+   "url": "http://www.sonymusic.co.jp/artist/masakisuda/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/sudaofficial"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/6n4SsAp5VjvIBg3s9QCcPX"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1213690168"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/12581468"
+  }
+ ],
+ "updated": "2026-12-16"
+}

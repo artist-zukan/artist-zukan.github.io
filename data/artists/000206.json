@@ -1,0 +1,1177 @@
+{
+ "id": 206,
+ "name": "MINMI",
+ "kana": null,
+ "roma": "Minmi",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "大阪府",
+ "qid": "Q1065536",
+ "mbid": "0a2d8d95-9cb1-48da-927c-613b4e12ae72",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "VIBRATION",
+   "kind": "Album",
+   "date": "2026-07-31",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1VivdYjX4nciaeXQafNg0h"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/vibration/6791041565"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0001835240/"
+    }
+   ]
+  },
+  {
+   "title": "Uzu (feat. T-STONE)",
+   "kind": "Single",
+   "date": "2026-07-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/uzu-feat-t-stone-single/6788666935"
+    }
+   ]
+  },
+  {
+   "title": "Frenemy",
+   "kind": "Single",
+   "date": "2026-07-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/frenemy-single/6786186284"
+    }
+   ]
+  },
+  {
+   "title": "It's Not Too Late",
+   "kind": "Single",
+   "date": "2025-12-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/its-not-too-late-single/1856146082"
+    }
+   ]
+  },
+  {
+   "title": "Flower",
+   "kind": "Single",
+   "date": "2025-11-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/flower-single/1848696017"
+    }
+   ]
+  },
+  {
+   "title": "Minmi Live Tour 2024-2025 [The Songs of Freedom Melody to Freedom Prologue Wings] (Live At Kinema Club, Tokyo, 2024)",
+   "kind": "Album",
+   "date": "2025-08-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/minmi-live-tour-2024-2025-the-songs-of-freedom-melody/1833837836"
+    }
+   ]
+  },
+  {
+   "title": "Zurumuke BananaFrappucino",
+   "kind": "Single",
+   "date": "2025-08-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/zurumuke-bananafrappucino-single/1830130534"
+    }
+   ]
+  },
+  {
+   "title": "Okome Song (Inst Version)",
+   "kind": "Single",
+   "date": "2025-07-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/okome-song-inst-version-single/1826744623"
+    }
+   ]
+  },
+  {
+   "title": "Okome Song",
+   "kind": "Single",
+   "date": "2025-07-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/okome-song-single/1824630575"
+    }
+   ]
+  },
+  {
+   "title": "Synapusyu the Movie Pusyu Hoppe Dancing Party Main Theme",
+   "kind": "Single",
+   "date": "2025-04-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/synapusyu-the-movie-pusyu-hoppe-dancing-party-main/1808649388"
+    }
+   ]
+  },
+  {
+   "title": "Diet",
+   "kind": "Single",
+   "date": "2024-10-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/diet-single/1773940194"
+    }
+   ]
+  },
+  {
+   "title": "Subaru",
+   "kind": "Single",
+   "date": "2024-08-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/subaru-single/1758699823"
+    }
+   ]
+  },
+  {
+   "title": "essence",
+   "kind": "Album",
+   "date": "2023-09-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0IGuIZ6PTF449DKmnSWSzG"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/essence/1706248041"
+    }
+   ]
+  },
+  {
+   "title": "Tsuki (feat. Mago Nagasaka)",
+   "kind": "Single",
+   "date": "2023-09-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tsuki-feat-mago-nagasaka-single/1745485116"
+    }
+   ]
+  },
+  {
+   "title": "Time Capsule",
+   "kind": "Single",
+   "date": "2023-02-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/time-capsule-single/1672738669"
+    }
+   ]
+  },
+  {
+   "title": "Gift (feat. Chehon)",
+   "kind": "Single",
+   "date": "2022-09-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/gift-feat-chehon-single/1644125347"
+    }
+   ]
+  },
+  {
+   "title": "Light It Up",
+   "kind": "Single",
+   "date": "2022-08-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/light-it-up-single/1639042308"
+    }
+   ]
+  },
+  {
+   "title": "Bam Bam (feat. 775)",
+   "kind": "Single",
+   "date": "2022-08-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bam-bam-feat-775-single/1639971422"
+    }
+   ]
+  },
+  {
+   "title": "Jump Up",
+   "kind": "Single",
+   "date": "2021-08-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/jump-up-single/1579178515"
+    }
+   ]
+  },
+  {
+   "title": "花火 (MINMI × 三木道三 ver.)",
+   "kind": "Single",
+   "date": "2021-08-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%8A%B1%E7%81%AB-minmi-%E4%B8%89%E6%9C%A8%E9%81%93%E4%B8%89-ver-single/1577107664"
+    }
+   ]
+  },
+  {
+   "title": "Hanabi (Instrumental)",
+   "kind": "Single",
+   "date": "2021-08-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hanabi-instrumental-single/1576492525"
+    }
+   ]
+  },
+  {
+   "title": "Hanabi",
+   "kind": "Single",
+   "date": "2021-08-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hanabi-single/1576413682"
+    }
+   ]
+  },
+  {
+   "title": "TOKYO GIRL",
+   "kind": "Single",
+   "date": "2021-07-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3mSh7eCyknYSJGMCWBje5C"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1577358867"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/245809122"
+    }
+   ]
+  },
+  {
+   "title": "C Lover",
+   "kind": "Single",
+   "date": "2021-07-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/c-lover-single/1572647400"
+    }
+   ]
+  },
+  {
+   "title": "Good Good (feat. 晋平太 & SIMON JAP)",
+   "kind": "Single",
+   "date": "2021-04-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/good-good-feat-%E6%99%8B%E5%B9%B3%E5%A4%AA-simon-jap-single/1561897288"
+    }
+   ]
+  },
+  {
+   "title": "Good Good (feat. DJ Yutaka, D.O.I., Hiroshi Shiota, N.S.P DesignWorks, Shingo.S & Mad Lion)",
+   "kind": "Single",
+   "date": "2021-04-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/good-good-feat-dj-yutaka-d-o-i-hiroshi-shiota-n-s-p/1561795675"
+    }
+   ]
+  },
+  {
+   "title": "Smile (feat. TEE & Booost)",
+   "kind": "Single",
+   "date": "2020-11-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/smile-feat-tee-booost-single/1539616069"
+    }
+   ]
+  },
+  {
+   "title": "imacoco",
+   "kind": "Single",
+   "date": "2020-10-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/60mKkcv1YiiZAakx01nHfu"
+    }
+   ]
+  },
+  {
+   "title": "Imacoco (feat. T-SPICE)",
+   "kind": "Single",
+   "date": "2020-10-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/imacoco-feat-t-spice-single/1532592317"
+    }
+   ]
+  },
+  {
+   "title": "Shiki No Uta (Tribute to Samurai Champloo)",
+   "kind": "Single",
+   "date": "2019-07-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5VumA84J2a4qyFzHY7WTQc"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shiki-no-uta-tribute-to-samurai-champloo-single/1756050630"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/100864972"
+    }
+   ]
+  },
+  {
+   "title": "Winner (Yokohama Futtou Version)",
+   "kind": "Single",
+   "date": "2018-12-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/winner-yokohama-futtou-version-single/1443021332"
+    }
+   ]
+  },
+  {
+   "title": "identity",
+   "kind": "Album",
+   "date": "2018-05-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4jaKnX6tVdKjWuirrizWZp"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1377502779"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/63936782"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/88944450"
+    }
+   ]
+  },
+  {
+   "title": "ALL TIME BEST:EVE",
+   "kind": "Album",
+   "date": "2017-03-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/all-time-best-eve/1442897785"
+    }
+   ]
+  },
+  {
+   "title": "ALL TIME BEST : ADAM",
+   "kind": "Album",
+   "date": "2017-03-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/all-time-best-adam/1443212125"
+    }
+   ]
+  },
+  {
+   "title": "Life Is Beautiful (Deluxe Edition)",
+   "kind": "Album",
+   "date": "2016-08-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/life-is-beautiful-deluxe-edition/1445314052"
+    }
+   ]
+  },
+  {
+   "title": "Life is Beautiful",
+   "kind": "Album",
+   "date": "2016-07-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/50zQIBqmpJsPMQhpSSptX9"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/life-is-beautiful/1442438318"
+    }
+   ]
+  },
+  {
+   "title": "New MINMI Friends -\" Bad \" \"MINMI \" Toiunetao Rapper Track Maker Ga Douryouri Shitanoka-",
+   "kind": "Album",
+   "date": "2015-08-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/new-minmi-friends-bad-minmi-toiunetao-rapper-track/1443001802"
+    }
+   ]
+  },
+  {
+   "title": "EGO",
+   "kind": "Album",
+   "date": "2015-08-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ego/1442444594"
+    }
+   ]
+  },
+  {
+   "title": "ホログラム",
+   "kind": "Single",
+   "date": "2015-07-22",
+   "links": []
+  },
+  {
+   "title": "Hologram",
+   "kind": "Single",
+   "date": "2015-06-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hologram-single/1444397004"
+    }
+   ]
+  },
+  {
+   "title": "Move",
+   "kind": "Single",
+   "date": "2015-05-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/move-single/1444277700"
+    }
+   ]
+  },
+  {
+   "title": "Bad (Deluxe Edition)",
+   "kind": "Album",
+   "date": "2014-12-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bad-deluxe-edition/1445831919"
+    }
+   ]
+  },
+  {
+   "title": "Origin",
+   "kind": "Album",
+   "date": "2014-09-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/origin/916153834"
+    }
+   ]
+  },
+  {
+   "title": "MINMI BEST \"ORIGIN\"",
+   "kind": "Album",
+   "date": "2014-09-27",
+   "links": []
+  },
+  {
+   "title": "いていたいよ",
+   "kind": "Single",
+   "date": "2014-07-23",
+   "links": []
+  },
+  {
+   "title": "Iteitaiyo",
+   "kind": "EP",
+   "date": "2014-07-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/iteitaiyo-ep/1445124355"
+    }
+   ]
+  },
+  {
+   "title": "#ヤッチャイタイ",
+   "kind": "Single",
+   "date": "2014-05-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id860254014"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00600406457295/"
+    }
+   ]
+  },
+  {
+   "title": "#Yacchaitai",
+   "kind": "Single",
+   "date": "2014-05-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yacchaitai-single/1444897226"
+    }
+   ]
+  },
+  {
+   "title": "BAD",
+   "kind": "Album",
+   "date": "2014-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bad/1443011684"
+    }
+   ]
+  },
+  {
+   "title": "東京",
+   "kind": "Single",
+   "date": "2013-12-04",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000033/A31681/"
+    }
+   ]
+  },
+  {
+   "title": "スマホ",
+   "kind": "Single",
+   "date": "2013-10-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id711805244"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00600406361875/"
+    }
+   ]
+  },
+  {
+   "title": "Sumaho (feat. Shingo)",
+   "kind": "Single",
+   "date": "2013-10-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sumaho-feat-shingo-single/1444889043"
+    }
+   ]
+  },
+  {
+   "title": "さくら 〜永遠〜",
+   "kind": "Single",
+   "date": "2013-04-03",
+   "links": []
+  },
+  {
+   "title": "Sakura Eien (feat. 湘南乃風)",
+   "kind": "Album",
+   "date": "2013-04-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sakura-eien-feat-%E6%B9%98%E5%8D%97%E4%B9%83%E9%A2%A8/1445016397"
+    }
+   ]
+  },
+  {
+   "title": "さくら 〜永遠〜",
+   "kind": "Single",
+   "date": "2013-03-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id599961962"
+    }
+   ]
+  },
+  {
+   "title": "I LOVE",
+   "kind": "Album",
+   "date": "2013-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-love/1445866700"
+    }
+   ]
+  },
+  {
+   "title": "エンゲージリング",
+   "kind": "Single",
+   "date": "2012-12-19",
+   "links": []
+  },
+  {
+   "title": "Teo Teo 〜D.I.N.C〜",
+   "kind": "Single",
+   "date": "2012-08-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id551994187"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00600406241818/"
+    }
+   ]
+  },
+  {
+   "title": "Teo Teo D.I.N.C (feat. DOBERMAN INC)",
+   "kind": "Single",
+   "date": "2012-08-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/teo-teo-d-i-n-c-feat-doberman-inc-single/1444611658"
+    }
+   ]
+  },
+  {
+   "title": "MINMI BEST 雨のち虹 2002–2012",
+   "kind": "Album",
+   "date": "2012-08-22",
+   "links": []
+  },
+  {
+   "title": "ラララ 〜愛のうた〜",
+   "kind": "Single",
+   "date": "2012-07-04",
+   "links": []
+  },
+  {
+   "title": "Lalala Ainouta (nissen, ver.)",
+   "kind": "Single",
+   "date": "2012-06-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lalala-ainouta-nissen-ver-single/1445177797"
+    }
+   ]
+  },
+  {
+   "title": "Lalala Ainouta",
+   "kind": "Album",
+   "date": "2012-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lalala-ainouta/1445299352"
+    }
+   ]
+  },
+  {
+   "title": "Engagement Ring",
+   "kind": "Album",
+   "date": "2012-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/engagement-ring/1445017141"
+    }
+   ]
+  },
+  {
+   "title": "THE HEART SONG COLLECTION",
+   "kind": "Album",
+   "date": "2011-08-24",
+   "links": []
+  },
+  {
+   "title": "Pink Boushino Doremifaso",
+   "kind": "Single",
+   "date": "2011-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/pink-boushino-doremifaso-single/1444630569"
+    }
+   ]
+  },
+  {
+   "title": "パッと花咲く",
+   "kind": "Single",
+   "date": "2010-09-08",
+   "links": []
+  },
+  {
+   "title": "Kinkyu Jitai",
+   "kind": "Single",
+   "date": "2010-07-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kinkyu-jitai-single/380245978"
+    }
+   ]
+  },
+  {
+   "title": "ハイビスカス",
+   "kind": "Single",
+   "date": "2010-05-26",
+   "links": []
+  },
+  {
+   "title": "Pattohanasaku Featuring Verbal(m-flo)",
+   "kind": "EP",
+   "date": "2010-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/pattohanasaku-featuring-verbal-m-flo-ep/1444856971"
+    }
+   ]
+  },
+  {
+   "title": "MOTHER",
+   "kind": "Album",
+   "date": "2010-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mother/1440659375"
+    }
+   ]
+  },
+  {
+   "title": "Hibiscus",
+   "kind": "EP",
+   "date": "2010-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hibiscus-ep/1444865942"
+    }
+   ]
+  },
+  {
+   "title": "アシタもしもキミがいない・・・",
+   "kind": "Single",
+   "date": "2009-11-11",
+   "links": []
+  },
+  {
+   "title": "Summer Collection With Music Clips",
+   "kind": "Album",
+   "date": "2009-08-19",
+   "links": []
+  },
+  {
+   "title": "アベマリア",
+   "kind": "Single",
+   "date": "2009-06-17",
+   "links": []
+  },
+  {
+   "title": "as__ Instrumental",
+   "kind": "Single",
+   "date": "2009-06-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/as-instrumental-single/1445295881"
+    }
+   ]
+  },
+  {
+   "title": "Ave Maria",
+   "kind": "Single",
+   "date": "2009-06-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ave-maria-single/1444267473"
+    }
+   ]
+  },
+  {
+   "title": "A Natural Woman",
+   "kind": "Single",
+   "date": "2009-06-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/a-natural-woman-single/1445294182"
+    }
+   ]
+  },
+  {
+   "title": "MINMI BEST 2002-2008",
+   "kind": "Album",
+   "date": "2008-06-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/minmi-best-2002-2008/282750443"
+    }
+   ]
+  },
+  {
+   "title": "Dream Mix Vol.01",
+   "kind": "Single",
+   "date": "2008-05-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dream-mix-vol-01-single/1445305303"
+    }
+   ]
+  },
+  {
+   "title": "THE LOVE SONG COLLECTION 2006–2007",
+   "kind": "Album",
+   "date": "2007-11-21",
+   "links": []
+  },
+  {
+   "title": "真夏のオリオン welcomez MINMI, 10",
+   "kind": "Single",
+   "date": "2007-08-29",
+   "links": []
+  },
+  {
+   "title": "Manatsunoorion",
+   "kind": "Album",
+   "date": "2007-08-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/manatsunoorion/1445124000"
+    }
+   ]
+  },
+  {
+   "title": "Shanana",
+   "kind": "EP",
+   "date": "2007-08-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shanana-ep/259877356"
+    }
+   ]
+  },
+  {
+   "title": "シャナナ☆",
+   "kind": "Single",
+   "date": "2007-07-19",
+   "links": []
+  },
+  {
+   "title": "The Perfect Vision",
+   "kind": "EP",
+   "date": "2006-12-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-perfect-vision-ep/209318772"
+    }
+   ]
+  },
+  {
+   "title": "T.T.T.",
+   "kind": "EP",
+   "date": "2006-12-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/t-t-t-ep/209339456"
+    }
+   ]
+  },
+  {
+   "title": "Summer Time!!",
+   "kind": "EP",
+   "date": "2006-12-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/summer-time-ep/209286739"
+    }
+   ]
+  },
+  {
+   "title": "Ai No Mi",
+   "kind": "EP",
+   "date": "2006-12-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ai-no-mi-ep/209265537"
+    }
+   ]
+  },
+  {
+   "title": "Lotta Love",
+   "kind": "Single",
+   "date": "2006-07-26",
+   "links": []
+  },
+  {
+   "title": "I Love You Baby",
+   "kind": "Single",
+   "date": "2006-07-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-love-you-baby-ep/163799234"
+    }
+   ]
+  },
+  {
+   "title": "Natural (Deluxe Edition)",
+   "kind": "Album",
+   "date": "2006-03-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/natural-deluxe-edition/1752433085"
+    }
+   ]
+  },
+  {
+   "title": "Natural",
+   "kind": "Album",
+   "date": "2006-03-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/natural/148064404"
+    }
+   ]
+  },
+  {
+   "title": "Nishiazabu Densetsu",
+   "kind": "Single",
+   "date": "2006-03-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nishiazabu-densetsu-single/121950552"
+    }
+   ]
+  },
+  {
+   "title": "西麻布伝説",
+   "kind": "Single",
+   "date": "2006-02-22",
+   "links": []
+  },
+  {
+   "title": "MINMI Natural Show Case 2006 In Zepp Tokyo -Special Edition- (Live)",
+   "kind": "Album",
+   "date": "2006-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/minmi-natural-show-case-2006-in-zepp-tokyo-special/1610960167"
+    }
+   ]
+  },
+  {
+   "title": "FRIENDS 〜MINMI featuring works BEST〜",
+   "kind": "Album",
+   "date": "2005-09-22",
+   "links": []
+  },
+  {
+   "title": "サマータイム!!",
+   "kind": "Single",
+   "date": "2005-07-06",
+   "links": []
+  },
+  {
+   "title": "Are yu ready",
+   "kind": "Single",
+   "date": "2004-12-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/are-yu-ready-single/209276364"
+    }
+   ]
+  },
+  {
+   "title": "imagine",
+   "kind": "Album",
+   "date": "2004-06-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/imagine/135107190"
+    }
+   ]
+  },
+  {
+   "title": "Imagine (Deluxe Edition)",
+   "kind": "Album",
+   "date": "2004-06-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/imagine-deluxe-edition/1752437583"
+    }
+   ]
+  },
+  {
+   "title": "アイの実",
+   "kind": "Single",
+   "date": "2004-03-31",
+   "links": []
+  },
+  {
+   "title": "Another World",
+   "kind": "Single",
+   "date": "2003-09-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/another-world-single/209341342"
+    }
+   ]
+  },
+  {
+   "title": "Miracle (Deluxe Edition)",
+   "kind": "Album",
+   "date": "2003-03-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/miracle-deluxe-edition/1752432053"
+    }
+   ]
+  },
+  {
+   "title": "Miracle",
+   "kind": "Album",
+   "date": "2003-03-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/miracle/135518754"
+    }
+   ]
+  },
+  {
+   "title": "T.T.T.",
+   "kind": "Single",
+   "date": "2002-12-04",
+   "links": []
+  },
+  {
+   "title": "The Perfect Vision",
+   "kind": "Single",
+   "date": "2002-08-21",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051747edbb65c98e7ceab6d0b5d4c",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.minmi.jp/"
+  },
+  {
+   "type": "official",
+   "url": "http://www.jvcmusic.co.jp/-/Artist/A017274.html"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/masterbeau/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/minmidesu"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/minmidesu/"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/151w10AZKmL4a6iPwgxap3"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/74693699"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/341782/"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/2234"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/MINMI"
+  }
+ ],
+ "updated": "2026-12-16"
+}

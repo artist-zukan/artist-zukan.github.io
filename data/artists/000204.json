@@ -1,0 +1,729 @@
+{
+ "id": 204,
+ "name": "カネコアヤノ",
+ "kana": "カネコ アヤノ",
+ "roma": "Ayano Kaneko",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "神奈川県",
+ "qid": "Q56059828",
+ "mbid": "308fed7e-cab6-47a0-917d-bae08994d278",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "できるだけ/友達がいる",
+   "kind": "Single",
+   "date": "2026-03-31",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2iccswYJOuTlPVR7KKUHMi"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1886053713"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.com/albums/B0GSZ5GF1H"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/942277821"
+    }
+   ]
+  },
+  {
+   "title": "As much as possible / I have friends",
+   "kind": "Single",
+   "date": "2026-03-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/as-much-as-possible-i-have-friends-single/1886053713"
+    }
+   ]
+  },
+  {
+   "title": "石の糸 ひとりでに",
+   "kind": "Album",
+   "date": "2025-10-01",
+   "links": []
+  },
+  {
+   "title": "ラッキー",
+   "kind": "Single",
+   "date": "2024-05-10",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=VIGrKMpz-4k"
+    }
+   ]
+  },
+  {
+   "title": "さびしくない",
+   "kind": "Single",
+   "date": "2024-05-10",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=oYo4eNL3nbo"
+    }
+   ]
+  },
+  {
+   "title": "カネコアヤノ Billboard Live ワンマンショー 2023",
+   "kind": "Album",
+   "date": "2024-05-07",
+   "links": [
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/574790671"
+    }
+   ]
+  },
+  {
+   "title": "Kaneko Ayano Billboard Live Onemanshow 2023 - 15.12 Billboard Live OSAKA",
+   "kind": "Album",
+   "date": "2024-05-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kaneko-ayano-billboard-live-onemanshow-2023-15-12-billboard/1741869298"
+    }
+   ]
+  },
+  {
+   "title": "ラッキー/さびしくない",
+   "kind": "Single",
+   "date": "2024-04-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0l2nlCoKeohFcI3vnF23Sq"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1739387597"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/568702541"
+    }
+   ]
+  },
+  {
+   "title": "Lucky/Sabishikunai",
+   "kind": "Single",
+   "date": "2024-04-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lucky-sabishikunai-single/1739387597"
+    }
+   ]
+  },
+  {
+   "title": "カネコアヤノ 日比谷野外音楽堂ワンマンショー 2023",
+   "kind": "Album",
+   "date": "2023-12-05",
+   "links": []
+  },
+  {
+   "title": "タオルケットは穏やかな ひとりでに",
+   "kind": "Album",
+   "date": "2023-03-15",
+   "links": []
+  },
+  {
+   "title": "A towel blanket is peaceful Hitorideni",
+   "kind": "Album",
+   "date": "2023-03-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/a-towel-blanket-is-peaceful-hitorideni/1675187298"
+    }
+   ]
+  },
+  {
+   "title": "わたしたちへ",
+   "kind": "Single",
+   "date": "2023-02-07",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=U4lGnzDIr0s"
+    }
+   ]
+  },
+  {
+   "title": "タオルケットは穏やかな",
+   "kind": "Album",
+   "date": "2023-01-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1652591467"
+    }
+   ]
+  },
+  {
+   "title": "Towelket Ha Odayakana",
+   "kind": "Album",
+   "date": "2023-01-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/towelket-ha-odayakana/1652591467"
+    }
+   ]
+  },
+  {
+   "title": "カネコアヤノ 単独演奏会 2022 秋 - 9.26 関内ホール",
+   "kind": "Album",
+   "date": "2023-01-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/68PxblVSjXAPnaqlgbTD8C"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1664494994"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/396253357"
+    }
+   ]
+  },
+  {
+   "title": "Kaneko Ayano One Man Show 2022 Autumn - 9.26 Kannai Hall",
+   "kind": "Album",
+   "date": "2023-01-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kaneko-ayano-one-man-show-2022-autumn-9-26-kannai-hall/1664494994"
+    }
+   ]
+  },
+  {
+   "title": "気分",
+   "kind": "Single",
+   "date": "2023-01-15",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=eAnE7dj8qHk"
+    }
+   ]
+  },
+  {
+   "title": "カネコアヤノ 日本武道館ワンマンショー2021",
+   "kind": "Album",
+   "date": "2022-08-26",
+   "links": []
+  },
+  {
+   "title": "わたしたちへ",
+   "kind": "Single",
+   "date": "2022-04-13",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6bi87bNy6rch5PTXdjW1I6"
+    }
+   ]
+  },
+  {
+   "title": "Watashitachihe",
+   "kind": "Single",
+   "date": "2022-04-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/watashitachihe-single/1616983079"
+    }
+   ]
+  },
+  {
+   "title": "よすが ひとりでに",
+   "kind": "Album",
+   "date": "2021-05-19",
+   "links": []
+  },
+  {
+   "title": "Yosuga Hitorideni",
+   "kind": "Album",
+   "date": "2021-05-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yosuga-hitorideni/1566127850"
+    }
+   ]
+  },
+  {
+   "title": "よすが",
+   "kind": "Album",
+   "date": "2021-04-14",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6cb8TWLRAKvShIKkuuxJXE"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1561081989"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000107/4525853227191_F/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/219265422"
+    }
+   ]
+  },
+  {
+   "title": "Yosuga",
+   "kind": "Album",
+   "date": "2021-04-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yosuga/1561081989"
+    }
+   ]
+  },
+  {
+   "title": "Houyo",
+   "kind": "Single",
+   "date": "2021-03-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/houyo-single/1557468776"
+    }
+   ]
+  },
+  {
+   "title": "Hirameki Ha Kanata",
+   "kind": "Single",
+   "date": "2021-03-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hirameki-ha-kanata-single/1554081794"
+    }
+   ]
+  },
+  {
+   "title": "Udenonakadeshikanemurenainekonoyouni",
+   "kind": "Single",
+   "date": "2020-11-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/udenonakadeshikanemurenainekonoyouni-single/1538791722"
+    }
+   ]
+  },
+  {
+   "title": "単独演奏会「さいしん」2020.6.25 ザムザ阿佐ヶ谷",
+   "kind": "Album",
+   "date": "2020-08-12",
+   "links": []
+  },
+  {
+   "title": "Cats & Dogs",
+   "kind": "Single",
+   "date": "2020-05-29",
+   "links": []
+  },
+  {
+   "title": "TOUR 2020 “燦々” 弾き語り・東京編 2020.1.10 草月ホール",
+   "kind": "Album",
+   "date": "2020-04-05",
+   "links": []
+  },
+  {
+   "title": "爛漫／星占いと朝",
+   "kind": "Single",
+   "date": "2020-04-01",
+   "links": []
+  },
+  {
+   "title": "Ranman / Hoshiuranaitoasa",
+   "kind": "Single",
+   "date": "2020-04-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ranman-hoshiuranaitoasa-single/1503360311"
+    }
+   ]
+  },
+  {
+   "title": "わたしは光をにぎっている: オリジナル・サウンドトラック",
+   "kind": "Album",
+   "date": "2019-11-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1Q01D7Q8IpOMVoixOaQMAK"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1487753207"
+    }
+   ]
+  },
+  {
+   "title": "燦々 ひとりでに",
+   "kind": "Album",
+   "date": "2019-11-13",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0lt8LmxTI8i9xuyksoSLqB"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1491492171"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/122924522"
+    }
+   ]
+  },
+  {
+   "title": "Sansan Hitorideni",
+   "kind": "Album",
+   "date": "2019-11-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sansan-hitorideni/1491492171"
+    }
+   ]
+  },
+  {
+   "title": "燦々",
+   "kind": "Album",
+   "date": "2019-09-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/620Ktp4dDxkqTK24Ay85Fd"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1476048308"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/106903002"
+    }
+   ]
+  },
+  {
+   "title": "Sansan",
+   "kind": "Album",
+   "date": "2019-09-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sansan/1476048308"
+    }
+   ]
+  },
+  {
+   "title": "愛のままを / セゾン",
+   "kind": "Single",
+   "date": "2019-04-17",
+   "links": []
+  },
+  {
+   "title": "Ai No Mama Wo / Sezon",
+   "kind": "Single",
+   "date": "2019-04-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ai-no-mama-wo-sezon-single/1456228513"
+    }
+   ]
+  },
+  {
+   "title": "明け方 / 布と皮膚",
+   "kind": "Single",
+   "date": "2019-01-10",
+   "links": []
+  },
+  {
+   "title": "祝祭 ひとりでに",
+   "kind": "Album",
+   "date": "2018-08-04",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2G5lL1qTm9RyyvXPxmcqwc"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1491501209"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/122925592"
+    }
+   ]
+  },
+  {
+   "title": "Shukusai Hitorideni",
+   "kind": "Album",
+   "date": "2018-08-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shukusai-hitorideni/1491501209"
+    }
+   ]
+  },
+  {
+   "title": "祝祭",
+   "kind": "Album",
+   "date": "2018-04-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3lrZCCakw7a68QVCBTt7BT"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1367939627"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000107/4522197129105/"
+    }
+   ]
+  },
+  {
+   "title": "Shukusai",
+   "kind": "Album",
+   "date": "2018-04-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shukusai/1367939627"
+    }
+   ]
+  },
+  {
+   "title": "Home Alone",
+   "kind": "Single",
+   "date": "2018-03-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/home-alone-single/1360145654"
+    }
+   ]
+  },
+  {
+   "title": "序章",
+   "kind": "Single",
+   "date": "2018-01-15",
+   "links": []
+  },
+  {
+   "title": "群れたち",
+   "kind": "Album",
+   "date": "2017-09-16",
+   "links": []
+  },
+  {
+   "title": "ひかれあい",
+   "kind": "EP",
+   "date": "2017-04-26",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4cGEAN5XK2UOA70omrNlGe"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_kfEI3t1KyUNa66QctDyAGMSDBdA9DJENY"
+    }
+   ]
+  },
+  {
+   "title": "Hikareai",
+   "kind": "EP",
+   "date": "2017-04-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hikareai-ep/1222464606"
+    }
+   ]
+  },
+  {
+   "title": "LIVE AT ZAMZA ASAGAYA JAN. 31, 2017",
+   "kind": "Album",
+   "date": "2017-03-08",
+   "links": []
+  },
+  {
+   "title": "朝になって夢からさめて",
+   "kind": "Single",
+   "date": "2017-01-31",
+   "links": []
+  },
+  {
+   "title": "さよーならあなた",
+   "kind": "EP",
+   "date": "2016-12-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2CEtlvhCAAGqIGkQ86iZyW"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1324504767"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000107/4522197128221/"
+    }
+   ]
+  },
+  {
+   "title": "Sayonara Anata (Second Edition)",
+   "kind": "EP",
+   "date": "2016-12-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sayonara-anata-second-edition-ep/1324504767"
+    }
+   ]
+  },
+  {
+   "title": "カネコアヤノ 内村イタル",
+   "kind": "EP",
+   "date": "2016-07-01",
+   "links": []
+  },
+  {
+   "title": "hug",
+   "kind": "Album",
+   "date": "2016-04-23",
+   "links": []
+  },
+  {
+   "title": "恋する惑星",
+   "kind": "Album",
+   "date": "2015-11-11",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000011/4538182586914_F/"
+    }
+   ]
+  },
+  {
+   "title": "Koisuru Wakusei",
+   "kind": "Album",
+   "date": "2015-11-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/koisuru-wakusei/1050522218"
+    }
+   ]
+  },
+  {
+   "title": "来世はアイドル",
+   "kind": "Album",
+   "date": "2014-05-14",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6nynbrS1Yf9e5WciU38v6G"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/867397468"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/278583612"
+    }
+   ]
+  },
+  {
+   "title": "印税生活",
+   "kind": "EP",
+   "date": "2012-05",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174f2408a7fac714ffb6d6e4048",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://kanekoayano.net/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/kanekoayano"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/kanekoayanodayo/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/kanekoayano.info"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UC3X9hMrPPQcJB8VG8AMGo_A"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/4XKIIegkRbSJft0PmMv9NB"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/867397538"
+  },
+  {
+   "type": "ytmusic",
+   "url": "https://music.youtube.com/channel/UCbh3hS6f-KOQYQOpPKKQjTQ"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/736304/"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/13817743"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%8D%E3%82%B3%E3%82%A2%E3%83%A4%E3%83%8E"
+  }
+ ],
+ "updated": "2026-12-16"
+}

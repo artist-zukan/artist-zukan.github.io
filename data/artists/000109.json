@@ -201,9 +201,16 @@
    "url": "https://music.apple.com/jp/artist/820092280"
   },
   {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/68199902"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E7%AB%B9%E6%B8%95%E6%85%B6"
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-16",
+ "deezer_tried": "2026-12-16",
+ "deezer_id": 68199902,
+ "jp_titles": {}
 }

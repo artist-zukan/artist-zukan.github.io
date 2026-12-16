@@ -1,0 +1,994 @@
+{
+ "id": 199,
+ "name": "高橋優",
+ "kana": "たかはし ゆう",
+ "roma": "Yu Takahashi",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "秋田県",
+ "qid": "Q19009394",
+ "mbid": "0b2843ae-f69a-4f9f-8fd1-94d3999e2b0b",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "Negainokaze to sangosho",
+   "kind": "Single",
+   "date": "2026-12-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/negainokaze-to-sangosho-single/6839913355"
+    }
+   ]
+  },
+  {
+   "title": "Tori",
+   "kind": "Single",
+   "date": "2026-08-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tori-single/6794217198"
+    }
+   ]
+  },
+  {
+   "title": "Kanenone ga Kikoeruka",
+   "kind": "Single",
+   "date": "2026-07-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kanenone-ga-kikoeruka-single/6781202238"
+    }
+   ]
+  },
+  {
+   "title": "15th ANNIVERSARY BEST JYU-GONEN",
+   "kind": "Album",
+   "date": "2025-12-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/15th-anniversary-best-jyu-gonen/1857851834"
+    }
+   ]
+  },
+  {
+   "title": "Mikan no Koushin",
+   "kind": "Single",
+   "date": "2025-10-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mikan-no-koushin-single/1843769989"
+    }
+   ]
+  },
+  {
+   "title": "KisokaranoTakahashiYu Hikigatarishiki (Live)",
+   "kind": "Album",
+   "date": "2025-08-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kisokaranotakahashiyu-hikigatarishiki-live/1835422302"
+    }
+   ]
+  },
+  {
+   "title": "KisokaranoTakahashiYu Bandshiki (Live)",
+   "kind": "Album",
+   "date": "2025-08-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kisokaranotakahashiyu-bandshiki-live/1835422509"
+    }
+   ]
+  },
+  {
+   "title": "End Roll",
+   "kind": "Single",
+   "date": "2025-07-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/end-roll-single/1825355958"
+    }
+   ]
+  },
+  {
+   "title": "キセキ",
+   "kind": "Single",
+   "date": "2025-02-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1c9w0k8QuvbYzuxn4iBkdm"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1795964157"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/712056471"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/417611016"
+    }
+   ]
+  },
+  {
+   "title": "Kiseki - From THE FIRST TAKE",
+   "kind": "Single",
+   "date": "2025-02-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kiseki-from-the-first-take-single/1795964157"
+    }
+   ]
+  },
+  {
+   "title": "Ashita wa kitto ii hininaru - From THE FIRST TAKE",
+   "kind": "Single",
+   "date": "2025-02-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ashita-wa-kitto-ii-hininaru-from-the-first-take-single/1795964175"
+    }
+   ]
+  },
+  {
+   "title": "HAPPY (Selected Version)",
+   "kind": "Album",
+   "date": "2025-01-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/happy-selected-version/1784755547"
+    }
+   ]
+  },
+  {
+   "title": "Genkano Kassai",
+   "kind": "Single",
+   "date": "2024-09-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/genkano-kassai-single/1766322061"
+    }
+   ]
+  },
+  {
+   "title": "キセキ",
+   "kind": "Single",
+   "date": "2024-03-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4R59aFZVfPHk28zBKMjRR0"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1730014740"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0CVB8JZQ6"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000174/A10302B00098184753_48/"
+    }
+   ]
+  },
+  {
+   "title": "Kiseki",
+   "kind": "Single",
+   "date": "2024-03-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kiseki-single/1730014740"
+    }
+   ]
+  },
+  {
+   "title": "Setsugetsu Fuuka",
+   "kind": "Single",
+   "date": "2023-10-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/setsugetsu-fuuka-single/1706323763"
+    }
+   ]
+  },
+  {
+   "title": "spotlight",
+   "kind": "Single",
+   "date": "2023-06-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/spotlight-single/1687341378"
+    }
+   ]
+  },
+  {
+   "title": "ReLOVE & RePEACE",
+   "kind": "Album",
+   "date": "2022-10-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/relove-repeace/1642653372"
+    }
+   ]
+  },
+  {
+   "title": "Akita no Gyouji (feat. Toshiro Yanagiba, Ayako Fuji, Nozomi Sasaki & AkitaKenjinkai)",
+   "kind": "Single",
+   "date": "2022-09-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/akita-no-gyouji-feat-toshiro-yanagiba-ayako-fuji-nozomi/1640022197"
+    }
+   ]
+  },
+  {
+   "title": "HIGH FIVE",
+   "kind": "Single",
+   "date": "2022-02-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/high-five-single/1604607640"
+    }
+   ]
+  },
+  {
+   "title": "Piece",
+   "kind": "Single",
+   "date": "2021-09-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/piece-single/1583212616"
+    }
+   ]
+  },
+  {
+   "title": "ever since",
+   "kind": "Single",
+   "date": "2021-04-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ever-since-single/1560335458"
+    }
+   ]
+  },
+  {
+   "title": "PERSONALITY",
+   "kind": "Album",
+   "date": "2020-10-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1532240365"
+    }
+   ]
+  },
+  {
+   "title": "Jiyugaoka",
+   "kind": "Single",
+   "date": "2020-09-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/jiyugaoka-single/1530217186"
+    }
+   ]
+  },
+  {
+   "title": "room",
+   "kind": "Single",
+   "date": "2020-08-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/room-single/1525728908"
+    }
+   ]
+  },
+  {
+   "title": "one stroke",
+   "kind": "Single",
+   "date": "2020-07-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/one-stroke-single/1522029065"
+    }
+   ]
+  },
+  {
+   "title": "Starting Over",
+   "kind": "Album",
+   "date": "2018-10-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/starting-over/1437547956"
+    }
+   ]
+  },
+  {
+   "title": "Arigato",
+   "kind": "EP",
+   "date": "2018-09-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/arigato-ep/1434851316"
+    }
+   ]
+  },
+  {
+   "title": "それを強さと呼びたい ～2018ver.～",
+   "kind": "Single",
+   "date": "2018-06-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7mN3ozNgT1nyL2WrKvUL5m"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000029/4943566171080/"
+    }
+   ]
+  },
+  {
+   "title": "プライド",
+   "kind": "Single",
+   "date": "2018-05-30",
+   "links": []
+  },
+  {
+   "title": "Pride",
+   "kind": "EP",
+   "date": "2018-05-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/pride-ep/1376520898"
+    }
+   ]
+  },
+  {
+   "title": "Reportage",
+   "kind": "EP",
+   "date": "2017-11-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/reportage-ep/1292729796"
+    }
+   ]
+  },
+  {
+   "title": "Niji / Simple",
+   "kind": "EP",
+   "date": "2017-07-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/niji-simple-ep/1256541172"
+    }
+   ]
+  },
+  {
+   "title": "それを強さと呼びたい 〜2017ver.〜",
+   "kind": "Single",
+   "date": "2017-06-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1245052142"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000029/4943566231722/"
+    }
+   ]
+  },
+  {
+   "title": "ロードムービー",
+   "kind": "Single",
+   "date": "2017-04-12",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1rWMIUR9b7dc8lomPlLb1Z"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1218863021"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/190295821036/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/39734251"
+    }
+   ]
+  },
+  {
+   "title": "Road Movie",
+   "kind": "Single",
+   "date": "2017-04-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/road-movie-single/1206339835"
+    }
+   ]
+  },
+  {
+   "title": "Kishikatayukusue",
+   "kind": "Album",
+   "date": "2016-11-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kishikatayukusue/1164957512"
+    }
+   ]
+  },
+  {
+   "title": "来し方行く末",
+   "kind": "Album",
+   "date": "2016-11-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6DKWKOyEGPbfcp2s1hQpVS"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1164957512"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/190295879822/"
+    }
+   ]
+  },
+  {
+   "title": "光の破片",
+   "kind": "Single",
+   "date": "2016-08-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1137639265"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/190295923754/"
+    }
+   ]
+  },
+  {
+   "title": "産まれた理由",
+   "kind": "Single",
+   "date": "2016-06-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/chanmareta-li-you-ep/id1121340470?uo=4"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/190295940942/?fmid=newRelease_all_0001"
+    }
+   ]
+  },
+  {
+   "title": "さくらのうた",
+   "kind": "Single",
+   "date": "2016-03-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1079034069"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/825646387144/"
+    }
+   ]
+  },
+  {
+   "title": "高橋優BEST 2009–2015『笑う約束』",
+   "kind": "Album",
+   "date": "2015-07-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%AB%98%E6%A9%8B%E5%84%AA-best-2009-2015-%E7%AC%91%E3%81%86%E7%B4%84%E6%9D%9F/1017299407"
+    }
+   ]
+  },
+  {
+   "title": "それを強さと呼びたい 〜2015ver.〜",
+   "kind": "Single",
+   "date": "2015-07-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1021530687"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000029/4943566170229/"
+    }
+   ]
+  },
+  {
+   "title": "明日はきっといい日になる",
+   "kind": "Single",
+   "date": "2015-06-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%98%8E%E6%97%A5%E3%81%AF%E3%81%8D%E3%81%A3%E3%81%A8%E3%81%84%E3%81%84%E6%97%A5%E3%81%AB%E3%81%AA%E3%82%8B-single/997649589"
+    }
+   ]
+  },
+  {
+   "title": "今、そこにある明滅と群生",
+   "kind": "Album",
+   "date": "2014-08-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%BB%8A-%E3%81%9D%E3%81%93%E3%81%AB%E3%81%82%E3%82%8B%E6%98%8E%E6%BB%85%E3%81%A8%E7%BE%A4%E7%94%9F/898857964"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/825646232130/"
+    }
+   ]
+  },
+  {
+   "title": "それを強さと呼びたい",
+   "kind": "Single",
+   "date": "2014-07-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id902315192"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000029/4943566230022/"
+    }
+   ]
+  },
+  {
+   "title": "太陽と花",
+   "kind": "Single",
+   "date": "2014-05-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%AA%E9%99%BD%E3%81%A8%E8%8A%B1-single/866145762"
+    }
+   ]
+  },
+  {
+   "title": "パイオニア/旅人",
+   "kind": "Single",
+   "date": "2014-03-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%91%E3%82%A4%E3%82%AA%E3%83%8B%E3%82%A2-%E6%97%85%E4%BA%BA-single/828107999"
+    }
+   ]
+  },
+  {
+   "title": "BREAK MY SILENCE",
+   "kind": "Album",
+   "date": "2013-07-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/break-my-silence/665722040"
+    }
+   ]
+  },
+  {
+   "title": "同じ空の下",
+   "kind": "Single",
+   "date": "2013-05-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%90%8C%E3%81%98%E7%A9%BA%E3%81%AE%E4%B8%8B-single/642214397"
+    }
+   ]
+  },
+  {
+   "title": "(Where's)THE SILENT MAJORITY?",
+   "kind": "Single",
+   "date": "2013-04-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/wheres-the-silent-majority-single/626041229"
+    }
+   ]
+  },
+  {
+   "title": "8月6日",
+   "kind": "Single",
+   "date": "2013-01-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/8%E6%9C%886%E6%97%A5-single/381207717"
+    }
+   ]
+  },
+  {
+   "title": "微笑みのリズム",
+   "kind": "Single",
+   "date": "2012-12-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%BE%AE%E7%AC%91%E3%81%BF%E3%81%AE%E3%83%AA%E3%82%BA%E3%83%A0-single/572409196"
+    }
+   ]
+  },
+  {
+   "title": "僕らの平成ロックンロール②",
+   "kind": "Album",
+   "date": "2012-12-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%83%95%E3%82%89%E3%81%AE%E5%B9%B3%E6%88%90%E3%83%AD%E3%83%83%E3%82%AF%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%AB/585066149"
+    }
+   ]
+  },
+  {
+   "title": "今、君に会いにいく",
+   "kind": "Single",
+   "date": "2012-12-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%BB%8A-%E5%90%9B%E3%81%AB%E4%BC%9A%E3%81%84%E3%81%AB%E3%81%84%E3%81%8F-single/566634954"
+    }
+   ]
+  },
+  {
+   "title": "ボーリング",
+   "kind": "Single",
+   "date": "2012-12-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%9C%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%B0-single/581781227"
+    }
+   ]
+  },
+  {
+   "title": "陽はまた昇る",
+   "kind": "Single",
+   "date": "2012-08-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%99%BD%E3%81%AF%E3%81%BE%E3%81%9F%E6%98%87%E3%82%8B-single/547127194"
+    }
+   ]
+  },
+  {
+   "title": "旅路の途中",
+   "kind": "Single",
+   "date": "2012-08-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%97%85%E8%B7%AF%E3%81%AE%E9%80%94%E4%B8%AD-single/547111904"
+    }
+   ]
+  },
+  {
+   "title": "蓋",
+   "kind": "Single",
+   "date": "2012-03-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%93%8B-single/509908732"
+    }
+   ]
+  },
+  {
+   "title": "絶頂は今",
+   "kind": "Single",
+   "date": "2012-03-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%B5%B6%E9%A0%82%E3%81%AF%E4%BB%8A-single/505866227"
+    }
+   ]
+  },
+  {
+   "title": "気ままラブソング",
+   "kind": "Single",
+   "date": "2012-03-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B0%97%E3%81%BE%E3%81%BE%E3%83%A9%E3%83%96%E3%82%BD%E3%83%B3%E3%82%B0-single/505860068"
+    }
+   ]
+  },
+  {
+   "title": "セピア",
+   "kind": "Single",
+   "date": "2012-03-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%BB%E3%83%94%E3%82%A2-single/513032514"
+    }
+   ]
+  },
+  {
+   "title": "この声",
+   "kind": "Album",
+   "date": "2012-03-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%93%E3%81%AE%E5%A3%B0/547126888"
+    }
+   ]
+  },
+  {
+   "title": "卒業",
+   "kind": "Single",
+   "date": "2012-01-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%8D%92%E6%A5%AD-single/492493227"
+    }
+   ]
+  },
+  {
+   "title": "HITO-TO-HITO",
+   "kind": "Single",
+   "date": "2012-01-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hito-to-hito-single/492498490"
+    }
+   ]
+  },
+  {
+   "title": "誰もいない台所",
+   "kind": "Single",
+   "date": "2011-10-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%AA%B0%E3%82%82%E3%81%84%E3%81%AA%E3%81%84%E5%8F%B0%E6%89%80-single/471142066"
+    }
+   ]
+  },
+  {
+   "title": "想いよ、届け",
+   "kind": "Single",
+   "date": "2011-10-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%83%B3%E3%81%84%E3%82%88-%E5%B1%8A%E3%81%91-single/471775560"
+    }
+   ]
+  },
+  {
+   "title": "誰がために鐘は鳴る",
+   "kind": "Single",
+   "date": "2011-06-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%AA%B0%E3%81%8C%E3%81%9F%E3%82%81%E3%81%AB%E9%90%98%E3%81%AF%E9%B3%B4%E3%82%8B-single/443841452"
+    }
+   ]
+  },
+  {
+   "title": "花のように",
+   "kind": "Single",
+   "date": "2011-06-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%8A%B1%E3%81%AE%E3%82%88%E3%81%86%E3%81%AB-single/443841557"
+    }
+   ]
+  },
+  {
+   "title": "リアルタイム・シンガーソングライター",
+   "kind": "Album",
+   "date": "2011-04-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%AA%E3%82%A2%E3%83%AB%E3%82%BF%E3%82%A4%E3%83%A0-%E3%82%B7%E3%83%B3%E3%82%AC%E3%83%BC%E3%82%BD%E3%83%B3%E3%82%B0%E3%83%A9%E3%82%A4%E3%82%BF%E3%83%BC/431535111"
+    }
+   ]
+  },
+  {
+   "title": "少年であれ",
+   "kind": "Single",
+   "date": "2011-04-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%B0%91%E5%B9%B4%E3%81%A7%E3%81%82%E3%82%8C-single/428037272"
+    }
+   ]
+  },
+  {
+   "title": "福笑い/現実という名の怪物と戦う者たち",
+   "kind": "Single",
+   "date": "2011-02-23",
+   "links": []
+  },
+  {
+   "title": "福笑い",
+   "kind": "Single",
+   "date": "2011-02-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%A6%8F%E7%AC%91%E3%81%84-single/418796777"
+    }
+   ]
+  },
+  {
+   "title": "現実という名の怪物と戦う者たち",
+   "kind": "Single",
+   "date": "2011-02-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%8F%BE%E5%AE%9F%E3%81%A8%E3%81%84%E3%81%86%E5%90%8D%E3%81%AE%E6%80%AA%E7%89%A9%E3%81%A8%E6%88%A6%E3%81%86%E8%80%85%E3%81%9F%E3%81%A1-single/418796776"
+    }
+   ]
+  },
+  {
+   "title": "シーユーアゲイン",
+   "kind": "Single",
+   "date": "2010-11-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B7%E3%83%BC%E3%83%A6%E3%83%BC%E3%82%A2%E3%82%B2%E3%82%A4%E3%83%B3-single/400145419"
+    }
+   ]
+  },
+  {
+   "title": "ほんとのきもち",
+   "kind": "Single",
+   "date": "2010-11-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%BB%E3%82%93%E3%81%A8%E3%81%AE%E3%81%8D%E3%82%82%E3%81%A1-single/400144531"
+    }
+   ]
+  },
+  {
+   "title": "素晴らしき日常",
+   "kind": "Single",
+   "date": "2010-07-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%B4%A0%E6%99%B4%E3%82%89%E3%81%97%E3%81%8D%E6%97%A5%E5%B8%B8-single/380904844"
+    }
+   ]
+  },
+  {
+   "title": "Bokura no Heisei Rock'n Roll",
+   "kind": "Album",
+   "date": "2009-07-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bokura-no-heisei-rockn-roll/1849136230"
+    }
+   ]
+  },
+  {
+   "title": "こどものうた",
+   "kind": "Single",
+   "date": "2009-05-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%93%E3%81%A9%E3%82%82%E3%81%AE%E3%81%86%E3%81%9F-single/332032684"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174807d15a2fcb8fa7b8c797985",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.takahashiyu.com/"
+  },
+  {
+   "type": "blog",
+   "url": "http://blog.excite.co.jp/yutakahashi"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/takahashiyu"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/takahashiyu_official1226/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@takahashiyu_official1226"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/takahashiyu.official"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCbfN8qDg9ZASf5lKHrerjDA"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/4aDG4r8Fb7lNdMtETDIB4t"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/382312646"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E6%A9%8B%E5%84%AA"
+  }
+ ],
+ "updated": "2026-12-16"
+}

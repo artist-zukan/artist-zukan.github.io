@@ -2203,9 +2203,16 @@
    "url": "https://music.apple.com/jp/artist/74429899"
   },
   {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/4773389"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%B1%B1%E5%8D%83%E6%98%A5"
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-16",
+ "deezer_tried": "2026-12-16",
+ "deezer_id": 4773389,
+ "jp_titles": {}
 }

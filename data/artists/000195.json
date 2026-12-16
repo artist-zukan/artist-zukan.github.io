@@ -1,0 +1,719 @@
+{
+ "id": 195,
+ "name": "小田和正",
+ "kana": "おだ かずまさ",
+ "roma": "Kazumasa Oda",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "神奈川県",
+ "qid": "Q1065624",
+ "mbid": "3305d1ad-c935-45ea-b79d-b4d1caba8757",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "きっと!",
+   "kind": "Album",
+   "date": "2026-09-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%8D%E3%81%A3%E3%81%A8/6813384008"
+    }
+   ]
+  },
+  {
+   "title": "自己ベスト・3",
+   "kind": "Album",
+   "date": "2024-11-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%87%AA%E5%B7%B1%E3%83%99%E3%82%B9%E3%83%88-3/1781602909"
+    }
+   ]
+  },
+  {
+   "title": "自己ベスト (2024Ver.)",
+   "kind": "Album",
+   "date": "2024-11-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%87%AA%E5%B7%B1%E3%83%99%E3%82%B9%E3%83%88-2024ver/1781602788"
+    }
+   ]
+  },
+  {
+   "title": "すべて去りがたき日々",
+   "kind": "Single",
+   "date": "2024-09-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%99%E3%81%B9%E3%81%A6%E5%8E%BB%E3%82%8A%E3%81%8C%E3%81%9F%E3%81%8D%E6%97%A5%E3%80%85-single/1781601767"
+    }
+   ]
+  },
+  {
+   "title": "その先にあるもの",
+   "kind": "Single",
+   "date": "2024-07-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%9D%E3%81%AE%E5%85%88%E3%81%AB%E3%81%82%E3%82%8B%E3%82%82%E3%81%AE-single/1753083843"
+    }
+   ]
+  },
+  {
+   "title": "Love Story Wa Totsuzenni",
+   "kind": "Single",
+   "date": "2024-03-13",
+   "links": []
+  },
+  {
+   "title": "what's your message ?",
+   "kind": "Single",
+   "date": "2023-04-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/whats-your-message-single/1683050779"
+    }
+   ]
+  },
+  {
+   "title": "early summer 2022",
+   "kind": "Album",
+   "date": "2022-06-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/early-summer-2022/1627226200"
+    }
+   ]
+  },
+  {
+   "title": "so far so good",
+   "kind": "Single",
+   "date": "2022-04-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/so-far-so-good-single/1617009292"
+    }
+   ]
+  },
+  {
+   "title": "こんど、君と",
+   "kind": "Single",
+   "date": "2021-04-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%93%E3%82%93%E3%81%A9-%E5%90%9B%E3%81%A8-single/1558788296"
+    }
+   ]
+  },
+  {
+   "title": "風を待って",
+   "kind": "Single",
+   "date": "2021-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%A2%A8%E3%82%92%E5%BE%85%E3%81%A3%E3%81%A6-single/1543151947"
+    }
+   ]
+  },
+  {
+   "title": "この道を / 会いに行く / 坂道を上って / 小さな風景",
+   "kind": "EP",
+   "date": "2018-05-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%93%E3%81%AE%E9%81%93%E3%82%92-%E4%BC%9A%E3%81%84%E3%81%AB%E8%A1%8C%E3%81%8F-%E5%9D%82%E9%81%93%E3%82%92%E4%B8%8A%E3%81%A3%E3%81%A6-%E5%B0%8F%E3%81%95%E3%81%AA%E9%A2%A8%E6%99%AF-ep/1538154591"
+    }
+   ]
+  },
+  {
+   "title": "あの日 あの時",
+   "kind": "Album",
+   "date": "2016-04-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%81%AE%E6%97%A5-%E3%81%82%E3%81%AE%E6%99%82/1536352950"
+    }
+   ]
+  },
+  {
+   "title": "小田日和",
+   "kind": "Album",
+   "date": "2014-07-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1538154894"
+    }
+   ]
+  },
+  {
+   "title": "その日が来るまで／やさしい風が吹いたら",
+   "kind": "Single",
+   "date": "2013-04-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%9D%E3%81%AE%E6%97%A5%E3%81%8C%E6%9D%A5%E3%82%8B%E3%81%BE%E3%81%A7-%E3%82%84%E3%81%95%E3%81%97%E3%81%84%E9%A2%A8%E3%81%8C%E5%90%B9%E3%81%84%E3%81%9F%E3%82%89-single/1536352625"
+    }
+   ]
+  },
+  {
+   "title": "君さえいれば",
+   "kind": "Single",
+   "date": "2012-02-22",
+   "links": []
+  },
+  {
+   "title": "どーも",
+   "kind": "Album",
+   "date": "2011-04-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%A9%E3%83%BC%E3%82%82/1536352555"
+    }
+   ]
+  },
+  {
+   "title": "グッバイ",
+   "kind": "Single",
+   "date": "2010-11-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B0%E3%83%83%E3%83%90%E3%82%A4-single/1536027921"
+    }
+   ]
+  },
+  {
+   "title": "さよならは 言わない",
+   "kind": "Single",
+   "date": "2009-02-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%95%E3%82%88%E3%81%AA%E3%82%89%E3%81%AF-%E8%A8%80%E3%82%8F%E3%81%AA%E3%81%84-single/1536353025"
+    }
+   ]
+  },
+  {
+   "title": "今日も どこかで",
+   "kind": "Single",
+   "date": "2008-11-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%BB%8A%E6%97%A5%E3%82%82-%E3%81%A9%E3%81%93%E3%81%8B%E3%81%A7-single/1536354462"
+    }
+   ]
+  },
+  {
+   "title": "自己ベスト・2",
+   "kind": "Album",
+   "date": "2007-11-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%87%AA%E5%B7%B1%E3%83%99%E3%82%B9%E3%83%88-2/1536352707"
+    }
+   ]
+  },
+  {
+   "title": "こころ",
+   "kind": "Single",
+   "date": "2007-08-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%93%E3%81%93%E3%82%8D-single/1536353022"
+    }
+   ]
+  },
+  {
+   "title": "ダイジョウブ",
+   "kind": "Single",
+   "date": "2007-04-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%80%E3%82%A4%E3%82%B8%E3%83%A7%E3%82%A6%E3%83%96-single/1536352934"
+    }
+   ]
+  },
+  {
+   "title": "そうかな",
+   "kind": "Album",
+   "date": "2005-06-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%9D%E3%81%86%E3%81%8B%E3%81%AA/1536352778"
+    }
+   ]
+  },
+  {
+   "title": "たしかなこと",
+   "kind": "Single",
+   "date": "2005-05-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%9F%E3%81%97%E3%81%8B%E3%81%AA%E3%81%93%E3%81%A8-single/1536352755"
+    }
+   ]
+  },
+  {
+   "title": "まっ白",
+   "kind": "Single",
+   "date": "2004-02-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%BE%E3%81%A3%E7%99%BD-single/1536353017"
+    }
+   ]
+  },
+  {
+   "title": "自己ベスト",
+   "kind": "Album",
+   "date": "2002-04-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%87%AA%E5%B7%B1%E3%83%99%E3%82%B9%E3%83%88/1536352681"
+    }
+   ]
+  },
+  {
+   "title": "キラキラ",
+   "kind": "Single",
+   "date": "2002-02-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AD%E3%83%A9%E3%82%AD%E3%83%A9-single/1536352925"
+    }
+   ]
+  },
+  {
+   "title": "LOOKING BACK 2",
+   "kind": "Album",
+   "date": "2001-05-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/looking-back-2/1536352609"
+    }
+   ]
+  },
+  {
+   "title": "風の街",
+   "kind": "Single",
+   "date": "2001-03-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%A2%A8%E3%81%AE%E8%A1%97-single/1536352910"
+    }
+   ]
+  },
+  {
+   "title": "個人主義",
+   "kind": "Album",
+   "date": "2000-04-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2PKYf6xxEPJhWDSX7dFW8v"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1536020572"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/225946732"
+    }
+   ]
+  },
+  {
+   "title": "woh woh",
+   "kind": "Single",
+   "date": "2000-03-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/woh-woh-single/1536352730"
+    }
+   ]
+  },
+  {
+   "title": "こんな日だったね",
+   "kind": "Single",
+   "date": "1999-10-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%93%E3%82%93%E3%81%AA%E6%97%A5%E3%81%A0%E3%81%A3%E3%81%9F%E3%81%AD-single/1536353506"
+    }
+   ]
+  },
+  {
+   "title": "Little Tokyo 10th Anniversary Album Case",
+   "kind": "Album",
+   "date": "1999-06-23",
+   "links": []
+  },
+  {
+   "title": "NHK水曜シリーズドラマ「必要のない人」オリジナル・サウンドトラック/君たちを忘れない",
+   "kind": "Album",
+   "date": "1998-11-06",
+   "links": []
+  },
+  {
+   "title": "伝えたいことがあるんだ",
+   "kind": "Album",
+   "date": "1997-11-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%BC%9D%E3%81%88%E3%81%9F%E3%81%84%E3%81%93%E3%81%A8%E3%81%8C%E3%81%82%E3%82%8B%E3%82%93%E3%81%A0/1536352444"
+    }
+   ]
+  },
+  {
+   "title": "緑の街",
+   "kind": "Single",
+   "date": "1997-08-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%B7%91%E3%81%AE%E8%A1%97-single/1536352597"
+    }
+   ]
+  },
+  {
+   "title": "伝えたいことがあるんだ",
+   "kind": "Single",
+   "date": "1997-07-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%BC%9D%E3%81%88%E3%81%9F%E3%81%84%E3%81%93%E3%81%A8%E3%81%8C%E3%81%82%E3%82%8B%E3%82%93%E3%81%A0-single/1536353444"
+    }
+   ]
+  },
+  {
+   "title": "遠い海辺",
+   "kind": "Single",
+   "date": "1997-05-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%81%A0%E3%81%84%E6%B5%B7%E8%BE%BA-single/1536353473"
+    }
+   ]
+  },
+  {
+   "title": "LOOKING BACK",
+   "kind": "Album",
+   "date": "1996-02-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/looking-back/1536352494"
+    }
+   ]
+  },
+  {
+   "title": "君との思い出",
+   "kind": "Single",
+   "date": "1995-11-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%90%9B%E3%81%A8%E3%81%AE%E6%80%9D%E3%81%84%E5%87%BA-single/1536353245"
+    }
+   ]
+  },
+  {
+   "title": "so long my love",
+   "kind": "Single",
+   "date": "1995-01-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/so-long-my-love-single/1536353312"
+    }
+   ]
+  },
+  {
+   "title": "真夏の恋",
+   "kind": "Single",
+   "date": "1994-07-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%9C%9F%E5%A4%8F%E3%81%AE%E6%81%8B-single/1536353274"
+    }
+   ]
+  },
+  {
+   "title": "MY HOME TOWN",
+   "kind": "Album",
+   "date": "1993-10-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/my-home-town/1536019950"
+    }
+   ]
+  },
+  {
+   "title": "風の坂道",
+   "kind": "Single",
+   "date": "1993-09-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%A2%A8%E3%81%AE%E5%9D%82%E9%81%93-single/1536353307"
+    }
+   ]
+  },
+  {
+   "title": "緑の日々",
+   "kind": "Single",
+   "date": "1993-03-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%B7%91%E3%81%AE%E6%97%A5%E3%80%85-single/1536353330"
+    }
+   ]
+  },
+  {
+   "title": "そのままの 君が好き",
+   "kind": "Single",
+   "date": "1992-07-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%9D%E3%81%AE%E3%81%BE%E3%81%BE%E3%81%AE-%E5%90%9B%E3%81%8C%E5%A5%BD%E3%81%8D-single/1536353302"
+    }
+   ]
+  },
+  {
+   "title": "いつか どこかで",
+   "kind": "Single",
+   "date": "1992-01-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%84%E3%81%A4%E3%81%8B-%E3%81%A9%E3%81%93%E3%81%8B%E3%81%A7-single/1536353131"
+    }
+   ]
+  },
+  {
+   "title": "sometime somewhere",
+   "kind": "Album",
+   "date": "1992-01-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sometime-somewhere/1536020029"
+    }
+   ]
+  },
+  {
+   "title": "あなたを見つめて",
+   "kind": "Single",
+   "date": "1991-11-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%81%AA%E3%81%9F%E3%82%92%E8%A6%8B%E3%81%A4%E3%82%81%E3%81%A6-single/1536353130"
+    }
+   ]
+  },
+  {
+   "title": "Oh! Yeah!",
+   "kind": "Album",
+   "date": "1991-05-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/46B07dusocXrpemfs39ntH"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1536352626"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/225931082"
+    }
+   ]
+  },
+  {
+   "title": "Oh! Yeah!／ラブ・ストーリーは突然に",
+   "kind": "Single",
+   "date": "1991-02-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/oh-yeah-%E3%83%A9%E3%83%96-%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AA%E3%83%BC%E3%81%AF%E7%AA%81%E7%84%B6%E3%81%AB-single/1536353292"
+    }
+   ]
+  },
+  {
+   "title": "Far East Café",
+   "kind": "Album",
+   "date": "1990-05-09",
+   "links": []
+  },
+  {
+   "title": "Far East Cafe",
+   "kind": "Album",
+   "date": "1990-05-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/far-east-cafe/1536019653"
+    }
+   ]
+  },
+  {
+   "title": "恋は大騒ぎ",
+   "kind": "Single",
+   "date": "1990-02-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%81%8B%E3%81%AF%E5%A4%A7%E9%A8%92%E3%81%8E-single/1536353265"
+    }
+   ]
+  },
+  {
+   "title": "君にMerry Xmas",
+   "kind": "Single",
+   "date": "1989-12-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%90%9B%E3%81%ABmerry-xmas-single/1536027981"
+    }
+   ]
+  },
+  {
+   "title": "Little Tokyo",
+   "kind": "Single",
+   "date": "1989-10-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/little-tokyo-single/1536027868"
+    }
+   ]
+  },
+  {
+   "title": "僕の贈りもの",
+   "kind": "Single",
+   "date": "1988-04-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%83%95%E3%81%AE%E8%B4%88%E3%82%8A%E3%82%82%E3%81%AE-single/1536028351"
+    }
+   ]
+  },
+  {
+   "title": "BETWEEN THE WORD & THE HEART",
+   "kind": "Album",
+   "date": "1988-03-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/between-the-word-the-heart/1536019533"
+    }
+   ]
+  },
+  {
+   "title": "K.ODA",
+   "kind": "Album",
+   "date": "1986-12-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/k-oda/1536020224"
+    }
+   ]
+  },
+  {
+   "title": "1985",
+   "kind": "Single",
+   "date": "1986-11-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1985-single/1536352974"
+    }
+   ]
+  },
+  {
+   "title": "今だから",
+   "kind": "Single",
+   "date": "1985-06-01",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174d8e9aaa41b95e7be6c59ad85",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://kazumasaoda.site/"
+  },
+  {
+   "type": "official",
+   "url": "https://www.fareastcafe.co.jp/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/ODACHFEC"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/KazumasaOda"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UClV9TRO94lKXFySNwNQttZg"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/2UzjSnmjccLgd1DkvAH5OR"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/74926619"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E7%94%B0%E5%92%8C%E6%AD%A3"
+  }
+ ],
+ "updated": "2026-12-16"
+}

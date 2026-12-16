@@ -1,0 +1,55 @@
+{
+ "id": 220,
+ "name": "生沢佑一",
+ "kana": "みうらともや",
+ "roma": "Ikuzawa Yuichi",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q11574587",
+ "mbid": "59727cbb-da35-45de-ac9d-5d16c32e7921",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "機神咆吼デモンベイン オープニングマキシ",
+   "kind": "Single",
+   "date": "2006-05-25",
+   "links": []
+  },
+  {
+   "title": "EYE’S",
+   "kind": "Single",
+   "date": "2004-02-25",
+   "links": []
+  },
+  {
+   "title": "WARRIORS",
+   "kind": "Single",
+   "date": "2002-11-21",
+   "links": []
+  },
+  {
+   "title": "SUPER ROCK★SUMMIT〜Cozy Powell Forever Tour Live in Tokyo",
+   "kind": "Album",
+   "date": "1999-01-21",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028932a0f0f006b4b62eb33364",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://aaa.554.co.jp/ikuzawa/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/ClubAIKSapporo"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/1S287NvAuGhBVidDVKb3sp"
+  }
+ ],
+ "updated": "2026-12-16"
+}

@@ -1,0 +1,288 @@
+{
+ "id": 203,
+ "name": "泰葉",
+ "kana": "やすは",
+ "roma": "Yasuha",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "東京都",
+ "qid": "Q11555726",
+ "mbid": "f3f9fae8-663a-4a30-8ba5-e4a551c7d664",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "Usual Suspect",
+   "kind": "Single",
+   "date": "2026-08-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/usual-suspect-single/6801990788"
+    }
+   ]
+  },
+  {
+   "title": "Can You Imagine",
+   "kind": "Single",
+   "date": "2026-07-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/can-you-imagine-single/6803796010"
+    }
+   ]
+  },
+  {
+   "title": "わっ不っ思議―。",
+   "kind": "EP",
+   "date": "2024-01-16",
+   "links": [
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_kvo9BMpypK1mMEqJYEd-OonwGcBo5KR44"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/533545152"
+    }
+   ]
+  },
+  {
+   "title": "I Believe",
+   "kind": "Single",
+   "date": "2009-12-02",
+   "links": []
+  },
+  {
+   "title": "お陽様よほほえんで/大聖堂",
+   "kind": "Single",
+   "date": "2008-12-17",
+   "links": []
+  },
+  {
+   "title": "ゴールデン☆ベスト",
+   "kind": "Album",
+   "date": "2006-03-01",
+   "links": []
+  },
+  {
+   "title": "YAHHOO!!",
+   "kind": "Album",
+   "date": "1986-10-10",
+   "links": []
+  },
+  {
+   "title": "シングル・コレクション",
+   "kind": "Album",
+   "date": "1986-03-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3U7UA5iuuVL6fEKdjsGuDc"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_k7Jkvwca0KWgpXBUwziD-yrA5Q7y1oc-I"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/533108552"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/339126180"
+    }
+   ]
+  },
+  {
+   "title": "White‐Key",
+   "kind": "Album",
+   "date": "1984-09-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/455oQO28FrA9hpmxTMVHEX"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1629786371"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/329423817"
+    }
+   ]
+  },
+  {
+   "title": "わっ不っ思議―。Part.2",
+   "kind": "EP",
+   "date": "1983-11-01",
+   "links": [
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_l39GYTO-Qx_cZl3aURxKrfbPmto1LJnjM"
+    }
+   ]
+  },
+  {
+   "title": "RESERVED",
+   "kind": "Album",
+   "date": "1983-03-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5fWM7dziPY8hNmim0hiCyV"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1629785635"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/329423837"
+    }
+   ]
+  },
+  {
+   "title": "水色のワンピース",
+   "kind": "Single",
+   "date": "1982-08",
+   "links": []
+  },
+  {
+   "title": "ヴィヴィッド",
+   "kind": "Album",
+   "date": "1982-04-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/03lTrlGvpOHS41do5oAHhQ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1629786136"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/329423457"
+    }
+   ]
+  },
+  {
+   "title": "Blue Night Blue",
+   "kind": "Single",
+   "date": "1982",
+   "links": []
+  },
+  {
+   "title": "トランジット",
+   "kind": "Album",
+   "date": "1981-11-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/54YWO21bElTfQYwNrCVDKE"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1629786972"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/329423907"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/234730727"
+    }
+   ]
+  },
+  {
+   "title": "フライディ・チャイナタウン",
+   "kind": "Single",
+   "date": "1981-09-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0dO2tsQmsZzsPnR9qDWTlP"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1623494633"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/319693437"
+    }
+   ]
+  },
+  {
+   "title": "Fly-day Chinatown",
+   "kind": "Single",
+   "date": "1981-09-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0dO2tsQmsZzsPnR9qDWTlP"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1623494633"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/319693437"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/229725602"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174ed2f69dd78ba1563f94c19de",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.tsubasa-records.co.jp/ironcandles/"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/yasuha-e/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/yasuhastuff"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/yasuha_channel/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UChbAa5Hq_pnaFK-YB_7BIFw"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/0W2BSNBblzlWTk4bD2A9uR"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/193510009"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/7652992"
+  },
+  {
+   "type": "tidal",
+   "url": "https://tidal.com/artist/6664852"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E6%B3%B0%E8%91%89"
+  }
+ ],
+ "updated": "2026-12-16"
+}

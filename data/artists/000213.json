@@ -1,0 +1,123 @@
+{
+ "id": 213,
+ "name": "城之内ミサ",
+ "kana": "じょうのうち みさ",
+ "roma": "Missa Johnouchi",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "東京都",
+ "qid": "Q3234555",
+ "mbid": "52edf5b8-4644-4fd0-805c-3318d1ebbfcc",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "Spiritual Discovery",
+   "kind": "Album",
+   "date": "2009-10-21",
+   "links": []
+  },
+  {
+   "title": "Canon",
+   "kind": "Album",
+   "date": "2005-09-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0szQNJSEhtGwRVF10pM3OV"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/canon/310912575"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/6318087"
+    }
+   ]
+  },
+  {
+   "title": "Evening",
+   "kind": "Album",
+   "date": "2005",
+   "links": []
+  },
+  {
+   "title": "Kataribe",
+   "kind": "Album",
+   "date": "2004-02-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/us/album/id98428626"
+    }
+   ]
+  },
+  {
+   "title": "Kuge",
+   "kind": "Album",
+   "date": "2003",
+   "links": []
+  },
+  {
+   "title": "華 II: Road to Oasis",
+   "kind": "Album",
+   "date": "2001-04-21",
+   "links": []
+  },
+  {
+   "title": "Friends",
+   "kind": "Album",
+   "date": "2000-08-19",
+   "links": []
+  },
+  {
+   "title": "華: Asian Blossoms",
+   "kind": "Album",
+   "date": "2000-03-18",
+   "links": []
+  },
+  {
+   "title": "ciné nuance",
+   "kind": "Album",
+   "date": "1990-05-25",
+   "links": []
+  },
+  {
+   "title": "Café CLASSIQUE",
+   "kind": "Album",
+   "date": "1989-02-25",
+   "links": []
+  },
+  {
+   "title": "Dramagic",
+   "kind": "Album",
+   "date": "1988-04-25",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02aa71c46cb99d0ed1aca99960",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://kdash.jp/profile/creative/johnouchi/"
+  },
+  {
+   "type": "official",
+   "url": "http://www.oursongs-creative.jp/johnouchi/"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/7MSfqDSr8drBGXsSUPgKZZ"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/63327"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%9F%8E%E4%B9%8B%E5%86%85%E3%83%9F%E3%82%B5"
+  }
+ ],
+ "updated": "2026-12-16"
+}

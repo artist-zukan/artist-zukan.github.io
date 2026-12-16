@@ -1373,9 +1373,18 @@
    "url": "https://music.apple.com/jp/artist/293454653"
   },
   {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/4929505"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E7%A7%A6%E5%9F%BA%E5%8D%9A"
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-16",
+ "deezer_tried": "2026-12-16",
+ "deezer_id": 4929505,
+ "jp_titles": {
+  "2021-11-12": "誰かと聴きたい 秦 基博"
+ }
 }
