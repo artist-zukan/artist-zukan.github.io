@@ -3,7 +3,7 @@ import datetime as dt
 import os
 from urllib.parse import unquote
 from common import *
-from titles import fold, from_tracks, rename
+from titles import fold, from_names, rename, unite
 
 S = CONFIG
 REPO = os.environ.get("GITHUB_REPOSITORY", "artist-zukan/artist-zukan.github.io")
@@ -55,8 +55,8 @@ def main():
     arts = [a for a in load_artists() if not {f"site:{a['id']}", a.get("qid"), a.get("mbid")} & blocked]
     names = json.loads((DATA / "titles.json").read_text("utf-8")) if (DATA / "titles.json").exists() else {}
     for a in arts:      # 元データはそのまま残し、見せる時だけ整える
-        from_tracks(a["releases"], lambda r: songs(a, r))
-        a["releases"] = fold(rename(a["releases"], names.get(str(a["id"]))))
+        from_names(a["releases"], lambda r: next((a.get("album_names", {}).get(i) for l in r["links"] if l["type"] == "apple" and (i := apple_id(l["url"]))), None))
+        a["releases"] = unite(fold(rename(a["releases"], names.get(str(a["id"])))))
     people = json.loads((DATA / "people.json").read_text("utf-8")) if (DATA / "people.json").exists() else {}
     life = {a["id"]: about(a, people) for a in arts}
     index = [{"i": a["id"], "n": a["name"], "k": a.get("kana") or "", "r": a.get("roma") or "", "a": " ".join(a.get("aka", [])),

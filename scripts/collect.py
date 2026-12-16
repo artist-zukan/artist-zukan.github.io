@@ -308,14 +308,14 @@ def album_id(r):
     return next((i for l in r["links"] if l["type"] == "apple" and (i := apple_id(l["url"]))), None)
 
 
-def fill_tracks(artists, deadline, limit=240):
+def fill_tracks(artists, deadline, limit=500):
     """アルバムやシングルの収録曲を、20枚ずつまとめてApple Musicに聞く。一度取れたら聞き直さない。"""
-    todo = [(i, a) for a in artists for r in a["releases"] if (i := album_id(r)) and i not in a.get("tracks", {})]
+    todo = [(i, a) for a in artists for r in a["releases"] if (i := album_id(r)) and i not in a.get("album_names", {})]
     done = 0
     for k in range(0, min(len(todo), limit * 20), 20):
         if time.monotonic() > deadline:
             break
-        part, got = todo[k:k + 20], {}
+        part, got, name = todo[k:k + 20], {}, {}
         r = attempt(get, "https://itunes.apple.com/lookup", {"id": ",".join(dict.fromkeys(i for i, _ in part)), "entity": "song",
                     "country": "jp", "lang": "ja_jp", "limit": 200})
         if r is None:
@@ -323,8 +323,11 @@ def fill_tracks(artists, deadline, limit=240):
         for x in r.get("results", []):
             if x.get("wrapperType") == "track" and x.get("kind") == "song" and x.get("trackName"):
                 got.setdefault(str(x.get("collectionId")), []).append((x.get("discNumber") or 1, x.get("trackNumber") or 0, plain_title(x["trackName"])))
+                # 作品として聞くとローマ字なのに、曲として聞くと日本語の作品名が返る
+                name[str(x.get("collectionId"))] = plain_title(re.sub(r"\s+-\s+(Single|EP)$", "", x.get("collectionName") or ""))
         for i, a in part:
             a.setdefault("tracks", {})[i] = list(dict.fromkeys(t for _, _, t in sorted(got.get(i, []))))
+            a.setdefault("album_names", {})[i] = name.get(i, "") if JA.search(name.get(i, "")) else ""
             done += 1
         for a in {a["id"]: a for _, a in part}.values():
             save(a)
@@ -485,7 +488,7 @@ def enrich(a):
     if not aid and a.get("apple_ids"):
         add_link(links, f"https://music.apple.com/jp/artist/{a['apple_ids'][0]}")
     apple = []
-    for i in [aid] if aid else a.get("apple_ids", []):
+    for i in dict.fromkeys(str(x) for x in [aid, *a.get("apple_ids", [])] if x):
         apple += attempt(itunes_albums, i, default=[])
     if a.get("apple_albums"):
         apple += attempt(picked_albums, a["apple_albums"], default=[])
@@ -667,7 +670,7 @@ def manual_entries(artists, next_id):
         page_id = e.get("id") or next((x["id"] for x in artists if e.get("qid") and x.get("qid") == e["qid"]), None)
         try:
             n += apply_submission(artists, s, next_id + n, page_id, e.get("qid"),
-                                  {k: e[k] for k in ("aka", "works", "apple_albums", "extra_works") if e.get(k)})
+                                  {k: e[k] for k in ("aka", "works", "apple_ids", "apple_albums", "extra_works") if e.get(k)})
         except Exception as x:
             print(f"  ! 手動の追加: {type(x).__name__}: {x}")
             continue

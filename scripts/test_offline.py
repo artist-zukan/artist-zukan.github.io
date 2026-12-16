@@ -38,7 +38,7 @@ def fake(url, params=None, headers=None):
         hit = lambda i, n, t: {"artistId": i, "artistName": n, "collectionName": t}
         return {"results": [hit(1, "手動 花", "別人の歌"), hit(123456789, "手動 花", "はじめの一枚 - Single"), hit(3, "他人", "はじめの一枚")] if p["term"] == "手動 花" else []}
     if "itunes" in url and p.get("entity") == "song":
-        so = lambda n, t: {"wrapperType": "track", "kind": "song", "collectionId": 987654321, "trackNumber": n, "trackName": t}
+        so = lambda n, t: {"wrapperType": "track", "kind": "song", "collectionId": 987654321, "trackNumber": n, "trackName": t, "collectionName": "夜明けの歌 - Single"}
         return {"results": [so(2, "ユメの列車"), so(1, "夜明けの歌")]}
     if "itunes" in url:
         al = lambda t, d: {"wrapperType": "collection", "artistId": 123456789, "collectionName": t, "releaseDate": d,
@@ -66,7 +66,7 @@ with tempfile.TemporaryDirectory() as t:
     assert types == ["official", "litlink", "x", "youtube", "spotify", "apple"], types
     assert "litlink" not in [l["type"] for l in common.shown(a["links"])]
     assert "lit.link/mihon — 未登録: Instagram" in (c.DATA / "check.md").read_text("utf-8")
-    assert a["tracks"]["987654321"] == ["夜明けの歌", "ユメの列車"], a.get("tracks")
+    assert a["tracks"]["987654321"] == ["夜明けの歌", "ユメの列車"] and a["album_names"]["987654321"] == "夜明けの歌", a.get("tracks")
     assert a["pref"] == "長野県" and a["icon"].endswith("abc")
     assert [(r["title"], r["date"], [l["type"] for l in r["links"]]) for r in a["releases"]] == [
         ("はじめの一枚", "2023-01-01", ["apple"]), ("夜明けの歌", "2021-04-01", ["linkcore", "apple"])], a["releases"]
@@ -111,7 +111,10 @@ assert s["name"] == "見本" and s["kana"] is None and [l["type"] for l in s["su
 w = c.add_works([{"title": "ある曲", "date": "2020-01-01", "kind": "Single", "links": []}], [{"title": "昔の曲", "date": "2018-06", "links": ["https://open.spotify.com/album/6kwV2EcnjRceVUUFL98Zxt", "https://www.youtube.com/watch?v=EHc1RZ2eH0M"]}])
 assert [x["title"] for x in w] == ["ある曲", "昔の曲"] and len(w[1]["links"]) == 2, w
 import titles
-assert titles.from_tracks([{"title": "Palette"}, {"title": "Best"}], lambda r: ["パレット"] if r["title"] == "Palette" else ["別の曲", "もう1曲"]) == [{"title": "パレット"}, {"title": "Best"}]
+assert titles.from_names([{"title": "Palette"}, {"title": "Best"}], lambda r: {"Palette": "パレット"}.get(r["title"]))[0]["title"] == "パレット"
+U = lambda t, d, l, k="Single": {"title": t, "date": d, "kind": k, "links": [{"type": l, "url": "https://a.example/" + l}]}
+got = titles.unite([U("風", "2020-01-01", "apple"), U("風", "2020-01-09", "spotify"), U("風", "2024-01-01", "apple")])
+assert [(x["date"], len(x["links"])) for x in got] == [("2024-01-01", 1), ("2020-01-01", 2)], got
 R = lambda t, d="2020-01-01", l="apple": {"title": t, "date": d, "kind": "Single", "links": [{"type": l, "url": "https://a.example/" + l}]}
 got = titles.fold([R("Himawari No Yakusoku"), R("ひまわりの約束", l="spotify"), R("Rain"), R("雨のち晴れ", "2020-01-02"), R("Live Vol. 1", "2020-01-03"), R("ライブ vol.2", "2020-01-03")])
 assert [x["title"] for x in got] == ["ひまわりの約束", "Rain", "雨のち晴れ", "Live Vol. 1", "ライブ vol.2"] and len(got[0]["links"]) == 2, got

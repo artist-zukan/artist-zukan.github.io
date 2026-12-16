@@ -236,5 +236,58 @@
    "https://www.youtube.com/@unconTV",
    "https://open.spotify.com/artist/42xW9G7lVEd1VPv2VTdXj7"
   ]
+ },
+ {
+  "name": "柳まい",
+  "kana": "やなぎ まい",
+  "pref": "鹿児島県",
+  "links": [
+   "https://x.com/mai24241",
+   "https://www.instagram.com/24_mai.mai/",
+   "https://www.tiktok.com/@24maaai",
+   "https://music.apple.com/jp/artist/1508117532"
+  ]
+ },
+ {
+  "name": "やなわらばー",
+  "kana": "やなわらばー",
+  "qid": "Q5371215",
+  "links": [
+   "https://music.apple.com/jp/artist/273459832"
+  ]
+ },
+ {
+  "name": "Anly",
+  "kana": "あんりぃ",
+  "qid": "Q22127992",
+  "links": [
+   "https://music.apple.com/jp/artist/956111461"
+  ]
+ },
+ {
+  "name": "Foi",
+  "qid": "Q137834100",
+  "links": [
+   "https://music.apple.com/jp/artist/1281173196"
+  ]
+ },
+ {
+  "name": "小山卓治",
+  "kana": "おやま たくじ",
+  "qid": "Q11459825",
+  "apple_ids": [
+   282403018,
+   474992735
+  ],
+  "links": [
+   "https://music.apple.com/jp/artist/282403018"
+  ]
+ },
+ {
+  "name": "ゆりっぺ",
+  "kana": "ゆりっぺ",
+  "links": [
+   "https://music.apple.com/jp/artist/1420937536"
+  ]
  }
 ]
