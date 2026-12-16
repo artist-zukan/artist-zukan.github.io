@@ -35,14 +35,15 @@ function useIndex() {
 
 const KIND = { Album: 'アルバム', EP: 'EP', Single: 'シングル' }
 const SEARCH = [['spotify', 'Spotify', 'https://open.spotify.com/search/'], ['apple', 'Apple Music', 'https://music.apple.com/jp/search?term='],
-  ['ytmusic', 'YouTube Music', 'https://music.youtube.com/search?q='], ['amazon', 'Amazon Music', 'https://music.amazon.co.jp/search/']]
+  ['ytmusic', 'YouTube Music', 'https://music.youtube.com/search?q='], ['amazon', 'Amazon Music', 'https://music.amazon.co.jp/search/'],
+  ['youtube', 'YouTube', 'https://www.youtube.com/results?search_query=']]
 
 function Listen({ title, query, links, onClose }) {
   const have = new Set(links.map((l) => l.t)), rest = SEARCH.filter(([t]) => !have.has(t))
   return (
     <Sheet title={title} onClose={onClose}>
       {links.length > 0 && <ul className="stack">{links.map((l) => <li key={l.u}><Out href={l.u} className="btn main wide">{l.l}で開く</Out></li>)}</ul>}
-      {rest.length > 0 && <><p className="note">{links.length ? 'ほかのサブスクは検索結果を開きます' : '直接のリンクはまだありません。検索結果を開きます'}</p>
+      {rest.length > 0 && <><p className="note">{links.length ? 'ほかは検索結果を開きます' : '直接のリンクはまだありません。検索結果を開きます'}</p>
         <ul className="stack two">{rest.map(([t, l, u]) => <li key={t}><Out href={u + encodeURIComponent(query)} className="btn wide">{l}</Out></li>)}</ul></>}
     </Sheet>
   )
@@ -152,25 +153,35 @@ const youtubeApi = () => (api ??= new Promise((ok, ng) => {
   document.head.append(Object.assign(document.createElement('script'), { src: 'https://www.youtube.com/iframe_api', onerror: () => { api = null; ng() } }))
 }))
 
-// 最新の動画。外部サイトでの再生が許可されていない動画は、自動で次へ進む
+// 新しい動画の一覧。UU（全部）は先頭にショートがあると外部サイトで開けないので、UULF（通常の動画だけ）を先に試す。
+// どちらも開けない人は、YouTubeへのボタンだけにする。再生が許可されていない動画は、自動で次へ進む
+const LISTS = ['UULF', 'UU']
 function YouTube({ channel, origin }) {
-  const ref = useRef(null)
+  const ref = useRef(null), [n, setN] = useState(0), [video, setVideo] = useState('')
   useEffect(() => {
+    if (!ref.current) return
     let live = true, skips = 0
+    const now = (p) => { const v = p.getVideoData?.()?.video_id || ''; if (live && /^[\w-]{11}$/.test(v) && v !== 'videoseries') setVideo(v) }
+    const empty = (p) => !p.getPlaylist?.()?.length
+    const next = () => live && setN((x) => (x === n ? x + 1 : x))
     const seen = new IntersectionObserver(([x]) => {
       if (!x.isIntersecting) return
       seen.disconnect()
       youtubeApi().then((YT) => live && new YT.Player(ref.current, { events: {
-        onError: (ev) => { if (live && skips++ < 10) ev.target.nextVideo() },
-        onStateChange: (ev) => { if (ev.data === 1) skips = 0 },
+        onReady: ({ target: p }) => { now(p); setTimeout(() => live && (empty(p) ? next() : now(p)), 1500) },
+        onError: ({ target: p }) => { if (!live) return; if (empty(p)) next(); else if (skips++ < 10) p.nextVideo() },
+        onStateChange: ({ target: p, data }) => { now(p); if (data === 1) skips = 0 },
       } })).catch(() => {})
     }, { rootMargin: '400px' })
     seen.observe(ref.current)
     return () => { live = false; seen.disconnect() }
-  }, [channel])
-  return <iframe key={channel} ref={ref} id={`yt-${channel}`} className="yt" title="YouTubeの最新動画" loading="lazy"
-    src={`https://www.youtube-nocookie.com/embed/videoseries?list=UU${channel.slice(2)}&enablejsapi=1&playsinline=1&origin=${encodeURIComponent(origin)}`}
-    allow="autoplay; encrypted-media; fullscreen; picture-in-picture" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen />
+  }, [channel, n])
+  return <div className="video">
+    {n < LISTS.length && <iframe key={n} ref={ref} id={`yt-${n}-${channel}`} className="yt" title="YouTubeの新しい動画" loading="lazy"
+      src={`https://www.youtube-nocookie.com/embed/videoseries?list=${LISTS[n]}${channel.slice(2)}&enablejsapi=1&playsinline=1&origin=${encodeURIComponent(origin)}`}
+      allow="autoplay; encrypted-media; fullscreen; picture-in-picture" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen />}
+    <Out className="btn wide" href={video && n < LISTS.length ? `https://www.youtube.com/watch?v=${video}` : `https://www.youtube.com/channel/${channel}`}><Icon name="video" />{video && n < LISTS.length ? 'この動画をYouTubeで見る' : 'YouTubeで見る'}</Out>
+  </div>
 }
 
 export function Artist({ data: a }) {
@@ -202,7 +213,7 @@ export function Artist({ data: a }) {
       {(e.spotify || e.youtube || e.instagram) && <section><h2>まずは聴いてみる</h2>
         <div className="embeds">
           {e.spotify && <iframe title="Spotifyプレーヤー" loading="lazy" height="352" src={`https://open.spotify.com/embed/artist/${e.spotify}`} allow="encrypted-media; fullscreen" />}
-          {e.youtube && <YouTube channel={e.youtube} origin={site.origin} />}
+          {e.youtube && <YouTube key={e.youtube} channel={e.youtube} origin={site.origin} />}
           {e.instagram && (insta ? <div className="ig"><iframe title="Instagram" src={`https://www.instagram.com/${e.instagram}/embed/`} /></div>
             : <button type="button" className="btn wide" onClick={() => setInsta(true)}><Icon name="camera" />Instagramをここに表示</button>)}
         </div></section>}
