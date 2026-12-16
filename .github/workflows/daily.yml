@@ -34,7 +34,7 @@ jobs:
         env:
           EVENT: ${{ github.event_name }}
         run: |
-          last=$(python3 -c "import json;print(json.load(open('data/status.json'))['date'])" 2>/dev/null || true)
+          last=$(python3 -c "import json;print(json.load(open('data/status.json')).get('daily',''))" 2>/dev/null || true)
           if [ "$EVENT" = schedule ] && [ "$last" = "$(TZ=Asia/Tokyo date +%F)" ]; then echo "go=no" >> "$GITHUB_OUTPUT"; else echo "go=yes" >> "$GITHUB_OUTPUT"; fi
   run:
     needs: check
