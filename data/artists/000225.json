@@ -1,0 +1,159 @@
+{
+ "id": 225,
+ "added": "2026-12-16",
+ "genres": [
+  "ssw"
+ ],
+ "qid": "Q30922996",
+ "works": [
+  "Pirouette",
+  "Surrender",
+  "Soar",
+  "Birthday"
+ ],
+ "submitted_links": [
+  {
+   "type": "official",
+   "url": "https://uncon13.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/uncunc13"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/uncunc13/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/@unconTV"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/42xW9G7lVEd1VPv2VTdXj7"
+  }
+ ],
+ "fixed": {
+  "name": "unconditional love",
+  "kana": "あんこんでぃしょなる らぶ"
+ },
+ "mbid": "c550686e-1176-4bde-a9de-0be05d46b617",
+ "name": "unconditional love",
+ "roma": "unconditional love",
+ "kana": "あんこんでぃしょなる らぶ",
+ "pref": null,
+ "releases": [
+  {
+   "title": "Soar",
+   "kind": "Album",
+   "date": "2024-12-08",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1Q5eoK0afSz1WRcE9sQnkL"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1784855246"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_mUIeXtcp-9HHZ5SaAhwqR1fFi_z6dsoyg"
+    }
+   ]
+  },
+  {
+   "title": "BirthDay",
+   "kind": "Album",
+   "date": "2018-06-13",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4LDxwvMxu6iXC9y1hjqDAm"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1392927659"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_kFPUjZp7a5s-ZKL1A2kEWgwTSPWOORpVg"
+    }
+   ]
+  },
+  {
+   "title": "Pirouette",
+   "kind": "Album",
+   "date": "2017-02-08",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0Zlk4NO0qChnUJnI3V9hxR"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1392902169"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_nP-Kp740PZCNzR0lzMVz-QgrgMZciBja8"
+    }
+   ]
+  },
+  {
+   "title": "Surrender",
+   "kind": "Album",
+   "date": "2015-09-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0Cw1har9NrsmYApS1p0gXP"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1392893614"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_kSR6AlPWlc1p2enf88unGXpIhnY_QFauM"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/394082645"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026d485ed697211cb34f54baa5",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://uncon13.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/uncunc13"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/uncunc13/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/@unconTV"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/42xW9G7lVEd1VPv2VTdXj7"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/898975531"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/Unconditional_love"
+  }
+ ],
+ "updated": "2026-12-16"
+}
