@@ -1,0 +1,881 @@
+{
+ "id": 270,
+ "name": "中西圭三",
+ "kana": "なかにし けいぞう",
+ "roma": "Keizō Nakanishi",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "岡山県",
+ "qid": "Q9184100",
+ "mbid": "470285ec-def6-42e8-9818-1dcdc1a7ad1f",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "情熱の記憶",
+   "kind": "Single",
+   "date": "2026-04-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%83%85%E7%86%B1%E3%81%AE%E8%A8%98%E6%86%B6-single/1889411472"
+    }
+   ]
+  },
+  {
+   "title": "Woman",
+   "kind": "Single",
+   "date": "2025-03-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/42qYZ417rCHQJa1wKwPCcm"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1804597687"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/A10302B0011523108F/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/733232471"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/426356422"
+    }
+   ]
+  },
+  {
+   "title": "Wakkanai Do!",
+   "kind": "Single",
+   "date": "2024-11-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/wakkanai-do-single/1780533196"
+    }
+   ]
+  },
+  {
+   "title": "Dramatic Program",
+   "kind": "Single",
+   "date": "2022-12-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dramatic-program-single/1658699734"
+    }
+   ]
+  },
+  {
+   "title": "Baby",
+   "kind": "Single",
+   "date": "2021-09-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/baby-single/1582281196"
+    }
+   ]
+  },
+  {
+   "title": "Party Monster",
+   "kind": "Single",
+   "date": "2021-09-04",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0jbQ5Jwvv8YPLpdoWf4Kpm"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1588066251"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/262229382"
+    }
+   ]
+  },
+  {
+   "title": "流れ星",
+   "kind": "Single",
+   "date": "2020-09-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B5%81%E3%82%8C%E6%98%9F-single/6795057582"
+    }
+   ]
+  },
+  {
+   "title": "Goods For You./Boyoyon Koshinkyoku",
+   "kind": "EP",
+   "date": "2016-09-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/goods-for-you-boyoyon-koshinkyoku-ep/1149439361"
+    }
+   ]
+  },
+  {
+   "title": "愛が生まれた日",
+   "kind": "Single",
+   "date": "2013-02-13",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/48KDB4qPXNorgiv2hbVfmt"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/597551878"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/825646469260/"
+    }
+   ]
+  },
+  {
+   "title": "I'm home",
+   "kind": "EP",
+   "date": "2008-03-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/im-home-ep/315133292"
+    }
+   ]
+  },
+  {
+   "title": "Light House of Love",
+   "kind": "EP",
+   "date": "2006-11-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/light-house-of-love-ep/306486916"
+    }
+   ]
+  },
+  {
+   "title": "KEIZO NAKANISHI complete BEST SELECTION~Choo Choo TRAIN~",
+   "kind": "Album",
+   "date": "2004-02-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/keizo-nakanishi-complete-best-selection-choo-choo-train/1804632509"
+    }
+   ]
+  },
+  {
+   "title": "遺伝子",
+   "kind": "Album",
+   "date": "2003-07-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%81%BA%E4%BC%9D%E5%AD%90/1443738595"
+    }
+   ]
+  },
+  {
+   "title": "Kesshou",
+   "kind": "Album",
+   "date": "2002-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kesshou/1443099131"
+    }
+   ]
+  },
+  {
+   "title": "Best Selection",
+   "kind": "Album",
+   "date": "2001-02-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/best-selection/1804645439"
+    }
+   ]
+  },
+  {
+   "title": "SINGLES II",
+   "kind": "Album",
+   "date": "2000-09-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/singles-ii/1804633613"
+    }
+   ]
+  },
+  {
+   "title": "bug",
+   "kind": "Single",
+   "date": "2000-02-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bug-single/1804624560"
+    }
+   ]
+  },
+  {
+   "title": "Sunshine Groove",
+   "kind": "Album",
+   "date": "1999-12-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sunshine-groove/1804620998"
+    }
+   ]
+  },
+  {
+   "title": "Touch of your lips",
+   "kind": "Single",
+   "date": "1999-11-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/touch-of-your-lips-single/1804623245"
+    }
+   ]
+  },
+  {
+   "title": "Moonlight Groove",
+   "kind": "Album",
+   "date": "1999-10-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/moonlight-groove/1804623295"
+    }
+   ]
+  },
+  {
+   "title": "HIGHER SELF",
+   "kind": "EP",
+   "date": "1999-08-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/higher-self-ep/1804621411"
+    }
+   ]
+  },
+  {
+   "title": "SELECTION Blood Type <AB>",
+   "kind": "Album",
+   "date": "1999-06-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/selection-blood-type-ab/1804601010"
+    }
+   ]
+  },
+  {
+   "title": "Kazenotobira",
+   "kind": "Single",
+   "date": "1999-06-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kazenotobira-single/1804649940"
+    }
+   ]
+  },
+  {
+   "title": "SONGS",
+   "kind": "Album",
+   "date": "1998-11-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/songs/1804640953"
+    }
+   ]
+  },
+  {
+   "title": "JACK-IN-THE-BOX '98",
+   "kind": "Single",
+   "date": "1998-11-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/jack-in-the-box-98-single/1804640705"
+    }
+   ]
+  },
+  {
+   "title": "Meikyuno rakuen(BREAK OUT MIX)/SON OF THE SUN",
+   "kind": "EP",
+   "date": "1998-07-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/meikyuno-rakuen-break-out-mix-son-of-the-sun-ep/1804646000"
+    }
+   ]
+  },
+  {
+   "title": "Stay Gold",
+   "kind": "Album",
+   "date": "1998-02-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/stay-gold/1804638322"
+    }
+   ]
+  },
+  {
+   "title": "Negai",
+   "kind": "EP",
+   "date": "1998-02-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/negai-ep/1804640262"
+    }
+   ]
+  },
+  {
+   "title": "Aiwaima",
+   "kind": "Single",
+   "date": "1997-09-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/aiwaima-single/1804649757"
+    }
+   ]
+  },
+  {
+   "title": "What I Do For Love",
+   "kind": "Album",
+   "date": "1997-02-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/what-i-do-for-love/1804649679"
+    }
+   ]
+  },
+  {
+   "title": "Spinning",
+   "kind": "Album",
+   "date": "1997-01-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/spinning/1804634332"
+    }
+   ]
+  },
+  {
+   "title": "それぞれの地平線",
+   "kind": "Single",
+   "date": "1997-01-10",
+   "links": []
+  },
+  {
+   "title": "Sorezoreno chiheisen",
+   "kind": "Single",
+   "date": "1997-01-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sorezoreno-chiheisen-single/1804632160"
+    }
+   ]
+  },
+  {
+   "title": "次の夢",
+   "kind": "Single",
+   "date": "1996-10-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6MeqWcO38Pl0HOiPDiX5mW"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1804642987"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/A10302B00115251652/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/733280891"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/426369574"
+    }
+   ]
+  },
+  {
+   "title": "Tsugino yume/Hoshini negaiwo",
+   "kind": "Single",
+   "date": "1996-10-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tsugino-yume-hoshini-negaiwo-single/1804642987"
+    }
+   ]
+  },
+  {
+   "title": "Happy Ever After",
+   "kind": "Single",
+   "date": "1996-08-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/happy-ever-after-ep/1804628853"
+    }
+   ]
+  },
+  {
+   "title": "MUST BE HEAVEN",
+   "kind": "Single",
+   "date": "1996-02-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/must-be-heaven-single/1804621919"
+    }
+   ]
+  },
+  {
+   "title": "Why Goodbye Single mix",
+   "kind": "Single",
+   "date": "1995-11-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/why-goodbye-single-mix-single/1804651376"
+    }
+   ]
+  },
+  {
+   "title": "Why Goodbye",
+   "kind": "Single",
+   "date": "1995-11-22",
+   "links": []
+  },
+  {
+   "title": "graffiti",
+   "kind": "Album",
+   "date": "1995-09-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/graffiti/1804642049"
+    }
+   ]
+  },
+  {
+   "title": "SO BAD",
+   "kind": "Single",
+   "date": "1995-08-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/so-bad-single/1804643241"
+    }
+   ]
+  },
+  {
+   "title": "新しい僕になろう",
+   "kind": "Single",
+   "date": "1995-05-24",
+   "links": []
+  },
+  {
+   "title": "SINGLES",
+   "kind": "Album",
+   "date": "1994-12-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2BEBf2RcBg6TYcv6R24AYN"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1804645051"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/A10302B00115240520/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/733285751"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/426372402"
+    }
+   ]
+  },
+  {
+   "title": "Kiss,Merry X'mas",
+   "kind": "Single",
+   "date": "1994-11-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kiss-merry-xmas-single/1804633248"
+    }
+   ]
+  },
+  {
+   "title": "非常階段",
+   "kind": "Single",
+   "date": "1994-07-27",
+   "links": []
+  },
+  {
+   "title": "Hijou kaidan(Radio MIX)",
+   "kind": "Single",
+   "date": "1994-07-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hijou-kaidan-radio-mix-single/1804634052"
+    }
+   ]
+  },
+  {
+   "title": "Hijou Kaidan(Hyper-Radio MIX)",
+   "kind": "Single",
+   "date": "1994-07-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hijou-kaidan-hyper-radio-mix-single/1804637675"
+    }
+   ]
+  },
+  {
+   "title": "Starting Over",
+   "kind": "Album",
+   "date": "1994-03-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6qzggLMIH3BXZao1sCB6hx"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1804629619"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/A10302B0011531824V/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/733265781"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/426366265"
+    }
+   ]
+  },
+  {
+   "title": "A.C.E.",
+   "kind": "Single",
+   "date": "1994-02-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6wTtxkbN6thF0X1xjrEji1"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1804636040"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/A10302B0011531837J/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/733262871"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/426366285"
+    }
+   ]
+  },
+  {
+   "title": "Tattahitotsunoaiwo",
+   "kind": "Single",
+   "date": "1993-11-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tattahitotsunoaiwo-single/1804629784"
+    }
+   ]
+  },
+  {
+   "title": "Nemurenu omoi",
+   "kind": "Single",
+   "date": "1993-07-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nemurenu-omoi-single/1804620400"
+    }
+   ]
+  },
+  {
+   "title": "Steps",
+   "kind": "Album",
+   "date": "1993-03-03",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3Sz50OBgyLKrwFrw5S0Bin"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1804627418"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/A10302B00115318036/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/733245931"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/426361165"
+    }
+   ]
+  },
+  {
+   "title": "You And I",
+   "kind": "Single",
+   "date": "1993-01-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6hUNXI3iiNmERCsVcCCFgP"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1804619159"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/A10302B0011531800C/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/733237771"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/426358020"
+    }
+   ]
+  },
+  {
+   "title": "Kiminoiruhoshi",
+   "kind": "Single",
+   "date": "1992-10-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kiminoiruhoshi-single/1804596947"
+    }
+   ]
+  },
+  {
+   "title": "Anosorawo wasurenai",
+   "kind": "Single",
+   "date": "1992-10-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/anosorawo-wasurenai-single/1804619686"
+    }
+   ]
+  },
+  {
+   "title": "Ticket To Paradise",
+   "kind": "Single",
+   "date": "1992-07-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7jlGDpoQUL52aE90LWDdIP"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1804621632"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/A10302B00115317949/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/733236461"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/426357979"
+    }
+   ]
+  },
+  {
+   "title": "Yell",
+   "kind": "Album",
+   "date": "1992-03-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1VYZsgA7m4ES6LIeQxbQ79"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1804603221"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/A10302B0011523037D/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/733232301"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/426356404"
+    }
+   ]
+  },
+  {
+   "title": "Woman",
+   "kind": "Single",
+   "date": "1992-01-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/woman-single/1804597687"
+    }
+   ]
+  },
+  {
+   "title": "Kataomoino birthday",
+   "kind": "Single",
+   "date": "1991-11-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kataomoino-birthday-single/1804601942"
+    }
+   ]
+  },
+  {
+   "title": "KEIZO〜かなわない夢もあった〜",
+   "kind": "Album",
+   "date": "1991-05-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7KizKpiJo3wyyKlwlSz97K"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1804594644"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/A10302B0011531777B/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/733224061"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/426351434"
+    }
+   ]
+  },
+  {
+   "title": "KEIZO Kanawanai yumemo atta",
+   "kind": "Album",
+   "date": "1991-05-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/keizo-kanawanai-yumemo-atta/1804594644"
+    }
+   ]
+  },
+  {
+   "title": "Tangerine eyes",
+   "kind": "Single",
+   "date": "1991-03-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tangerine-eyes-single/1804601164"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.keizo.jp/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/keizo1111"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/keizo1111/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/keizo1111"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/73404609"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E8%A5%BF%E5%9C%AD%E4%B8%89"
+  }
+ ],
+ "updated": "2026-12-16",
+ "deezer_tried": "2026-12-16"
+}

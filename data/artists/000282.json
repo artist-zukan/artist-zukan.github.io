@@ -1,0 +1,228 @@
+{
+ "id": 282,
+ "name": "初音",
+ "kana": "はつね",
+ "roma": "Hatsune Okumura",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "大阪府",
+ "qid": "Q1040452",
+ "mbid": "681ebe2b-5ac4-4650-b710-1642e2ed1c70",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "Zutto",
+   "kind": "Single",
+   "date": "2026-05-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/zutto-single/6770159792"
+    }
+   ]
+  },
+  {
+   "title": "Palette",
+   "kind": "Single",
+   "date": "2025-10-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/palette-single/1846496996"
+    }
+   ]
+  },
+  {
+   "title": "Shibuya",
+   "kind": "Single",
+   "date": "2025-07-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shibuya-single/1824096248"
+    }
+   ]
+  },
+  {
+   "title": "Oh My Hero",
+   "kind": "Single",
+   "date": "2024-10-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/oh-my-hero-single/1773731844"
+    }
+   ]
+  },
+  {
+   "title": "Loopout",
+   "kind": "Single",
+   "date": "2024-07-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/loopout-single/1752139164"
+    }
+   ]
+  },
+  {
+   "title": "グンナイ",
+   "kind": "Single",
+   "date": "2022-05-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B0%E3%83%B3%E3%83%8A%E3%82%A4-single/1624463680"
+    }
+   ]
+  },
+  {
+   "title": "水彩とカミナリ",
+   "kind": "Album",
+   "date": "2018-10-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B0%B4%E5%BD%A9%E3%81%A8%E3%82%AB%E3%83%9F%E3%83%8A%E3%83%AA/1496443025"
+    }
+   ]
+  },
+  {
+   "title": "恋ノート1",
+   "kind": "EP",
+   "date": "2015-12-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%81%8B%E3%83%8E%E3%83%BC%E3%83%881-ep/1621005436"
+    }
+   ]
+  },
+  {
+   "title": "風は君の答えを待っている",
+   "kind": "Album",
+   "date": "2015-04-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7Ha7mWCAY7rEHgYwNcfyib"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%A2%A8%E3%81%AF%E5%90%9B%E3%81%AE%E7%AD%94%E3%81%88%E3%82%92%E5%BE%85%E3%81%A3%E3%81%A6%E3%81%84%E3%82%8B/1620863573"
+    }
+   ]
+  },
+  {
+   "title": "音紡ぎ",
+   "kind": "Album",
+   "date": "2011-12-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/486368274"
+    }
+   ]
+  },
+  {
+   "title": "紡ぎ〜あまねく想い〜",
+   "kind": "Single",
+   "date": "2011-11-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%B4%A1%E3%81%8E-%E3%81%82%E3%81%BE%E3%81%AD%E3%81%8F%E6%83%B3%E3%81%84-single/475717424"
+    }
+   ]
+  },
+  {
+   "title": "つよがりソレイユ",
+   "kind": "Single",
+   "date": "2010-11-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%A4%E3%82%88%E3%81%8C%E3%82%8A%E3%82%BD%E3%83%AC%E3%82%A4%E3%83%A6-single/403683082"
+    }
+   ]
+  },
+  {
+   "title": "また逢いたい",
+   "kind": "Single",
+   "date": "2010-02-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%BE%E3%81%9F%E9%80%A2%E3%81%84%E3%81%9F%E3%81%84-single/352562395"
+    }
+   ]
+  },
+  {
+   "title": "アカイ糸",
+   "kind": "Single",
+   "date": "2009-09-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A2%E3%82%AB%E3%82%A4%E7%B3%B8-ep-feat-ken-the-390/328052050"
+    }
+   ]
+  },
+  {
+   "title": "恋に出逢った夏",
+   "kind": "Single",
+   "date": "2009-07-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%81%8B%E3%81%AB%E5%87%BA%E9%80%A2%E3%81%A3%E3%81%9F%E5%A4%8F-ep/320389303"
+    }
+   ]
+  },
+  {
+   "title": "ありがとう",
+   "kind": "Album",
+   "date": "2008-09-03",
+   "links": []
+  },
+  {
+   "title": "ホントはね",
+   "kind": "Single",
+   "date": "2008-07-23",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.hatsune.info/"
+  },
+  {
+   "type": "official",
+   "url": "http://www.ken-on.co.jp/artist/okumura.html"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/koi-tsumugi"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/hatsune1011"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/hatsune_82/"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/320414536"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%88%9D%E9%9F%B3_%28%E6%AD%8C%E6%89%8B%29"
+  }
+ ],
+ "updated": "2026-12-16",
+ "deezer_tried": "2026-12-16"
+}

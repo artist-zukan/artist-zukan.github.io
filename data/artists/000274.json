@@ -1,0 +1,126 @@
+{
+ "id": 274,
+ "name": "後藤まりこ",
+ "kana": "ごとう まりこ",
+ "roma": "Mariko Gotō",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "大阪府",
+ "qid": "Q15109198",
+ "mbid": "67a4fbab-2939-4b39-9ccb-2357bff7d616",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "愛と獣",
+   "kind": "Single",
+   "date": "2023-05-24",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0001025636_hires/"
+    }
+   ]
+  },
+  {
+   "title": "結婚しようよ",
+   "kind": "Single",
+   "date": "2019-10-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2ObpmybAgMiLuMpNevUr74"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/se/album/1482252413"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_mSDNXbZ2eEh9Lwj21nRtovl6NR8FJvrNM"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/113589312"
+    }
+   ]
+  },
+  {
+   "title": "こわれた箱にりなっくす",
+   "kind": "Album",
+   "date": "2014-11-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%93%E3%82%8F%E3%82%8C%E3%81%9F%E7%AE%B1%E3%81%AB%E3%82%8A%E3%81%AA%E3%81%A3%E3%81%8F%E3%81%99/934286579"
+    }
+   ]
+  },
+  {
+   "title": "m@u",
+   "kind": "Album",
+   "date": "2013-12-04",
+   "links": []
+  },
+  {
+   "title": "sound of me",
+   "kind": "EP",
+   "date": "2013-07-24",
+   "links": []
+  },
+  {
+   "title": "299792458",
+   "kind": "Album",
+   "date": "2012-07-25",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e45d1fedfd5a459710e82d03",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://510mariko.com/"
+  },
+  {
+   "type": "official",
+   "url": "https://www.510yavai.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/510yavai"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/510mariko"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/510yavai/"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/510marik0/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/510yavai"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCmI-oklucCz5RkaBcABsRrQ"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/5IsBVSfAEKeTGdlg87f7An"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/499805978"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%BE%8C%E8%97%A4%E3%81%BE%E3%82%8A%E3%81%93"
+  }
+ ],
+ "updated": "2026-12-16"
+}

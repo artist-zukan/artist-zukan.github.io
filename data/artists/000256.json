@@ -1,0 +1,242 @@
+{
+ "id": 256,
+ "name": "シャンティ・スナイダー",
+ "kana": "しゃんてぃ すないだー",
+ "roma": "Shanti Snyder",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "神奈川県",
+ "qid": "Q3067375",
+ "mbid": "8a3efbef-c4a5-4bad-9c63-b569c0b2f6e7",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "Feel",
+   "kind": "Single",
+   "date": "2023-05-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/feel-single/1686247367"
+    }
+   ]
+  },
+  {
+   "title": "Shanti with String Quartet Live",
+   "kind": "Album",
+   "date": "2023-01-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shanti-with-string-quartet-live/1663446774"
+    }
+   ]
+  },
+  {
+   "title": "Shanti Sings Ballads",
+   "kind": "Album",
+   "date": "2016-12-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shanti-sings-ballads/1183620637"
+    }
+   ]
+  },
+  {
+   "title": "SHANTI BEAUTIFUL ORIGINAL COLLECTION",
+   "kind": "Album",
+   "date": "2015-12-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shanti-beautiful-original-collection/1063699166"
+    }
+   ]
+  },
+  {
+   "title": "Kiss the Sun",
+   "kind": "Album",
+   "date": "2015-06-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kiss-the-sun/1003222093"
+    }
+   ]
+  },
+  {
+   "title": "SHANTI'S LULLABY",
+   "kind": "Album",
+   "date": "2014-11-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shantis-lullaby/938062403"
+    }
+   ]
+  },
+  {
+   "title": "Jazz en Rose",
+   "kind": "Album",
+   "date": "2013-03-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/jazz-en-rose/605249386"
+    }
+   ]
+  },
+  {
+   "title": "Cloud 9",
+   "kind": "Album",
+   "date": "2012-12-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cloud9/580124062"
+    }
+   ]
+  },
+  {
+   "title": "Lotus Flower",
+   "kind": "Album",
+   "date": "2012-02-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lotus-flower/501262789"
+    }
+   ]
+  },
+  {
+   "title": "Lovin’ You",
+   "kind": "EP",
+   "date": "2012-02-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1LpOlOipEmXrZJhhznF6Rx"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/495911378"
+    }
+   ]
+  },
+  {
+   "title": "Sunny and Blue ~J-pop'n Jazz~",
+   "kind": "Album",
+   "date": "2011-07-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sunny-and-blue-j-popn-jazz/448265225"
+    }
+   ]
+  },
+  {
+   "title": "ROMANCE WITH ME (Bonus Track Version)",
+   "kind": "Album",
+   "date": "2011-01-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/romance-with-me-bonus-track-version/414192714"
+    }
+   ]
+  },
+  {
+   "title": "ROMANCE WITH ME",
+   "kind": "Album",
+   "date": "2011-01-26",
+   "links": []
+  },
+  {
+   "title": "The Christmas Song",
+   "kind": "Single",
+   "date": "2010-12-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-christmas-song-single/406253331"
+    }
+   ]
+  },
+  {
+   "title": "Born to Sing",
+   "kind": "Album",
+   "date": "2010-06-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/born-to-sing/376996731"
+    }
+   ]
+  },
+  {
+   "title": "BORN TO SING(先行セレクトver.)",
+   "kind": "Album",
+   "date": "2010-05-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/born-to-sing-%E5%85%88%E8%A1%8C%E3%82%BB%E3%83%AC%E3%82%AF%E3%83%88ver-ep/370170231"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a5f8d2583b05c2f970e4e0a1",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.shantisnyder.com"
+  },
+  {
+   "type": "official",
+   "url": "https://www.shanti-sound.com/"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/shantiblog"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/ShantiSnyder"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/SHANTI_NEWS"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/shantimusic/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/shantifriends"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UC1sDsbaacSv1bORpFzMVD4Q"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/69v8ZO0an7EQ1zQB4MP5gQ"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/370284734"
+  },
+  {
+   "type": "tidal",
+   "url": "https://tidal.com/artist/3525124"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%A3%E3%83%B3%E3%83%86%E3%82%A3%E3%83%BB%E3%82%B9%E3%83%8A%E3%82%A4%E3%83%80%E3%83%BC"
+  }
+ ],
+ "updated": "2026-12-16"
+}

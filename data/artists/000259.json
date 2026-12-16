@@ -1,0 +1,608 @@
+{
+ "id": 259,
+ "name": "所ジョージ",
+ "kana": "ところ ジョージ",
+ "roma": "George Tokoro",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "埼玉県",
+ "qid": "Q3544624",
+ "mbid": "f245a0ca-7c6f-4030-b392-1ab2a3fd1139",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "ポツンと謳う",
+   "kind": "Single",
+   "date": "2026-05-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%9D%E3%83%84%E3%83%B3%E3%81%A8%E8%AC%B3%E3%81%86-single/1892924548"
+    }
+   ]
+  },
+  {
+   "title": "満足です",
+   "kind": "Single",
+   "date": "2026-04-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%BA%80%E8%B6%B3%E3%81%A7%E3%81%99-single/1892280789"
+    }
+   ]
+  },
+  {
+   "title": "Television Osaka No Uta",
+   "kind": "Single",
+   "date": "2025-06-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/television-osaka-no-uta-single/1821613517"
+    }
+   ]
+  },
+  {
+   "title": "Bappan",
+   "kind": "Album",
+   "date": "2018-01-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bappan/1333404982"
+    }
+   ]
+  },
+  {
+   "title": "ハーレーの唄",
+   "kind": "Album",
+   "date": "2012-08-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%8F%E3%83%BC%E3%83%AC%E3%83%BC%E3%81%AE%E5%94%84/547543288"
+    }
+   ]
+  },
+  {
+   "title": "Golden☆Best",
+   "kind": "Album",
+   "date": "2011-05-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/golden-best/477086474"
+    }
+   ]
+  },
+  {
+   "title": "Tokage 3 Go From Go!Go!7188 Tribute - Go!Go! A Go!Go!",
+   "kind": "Single",
+   "date": "2011-03-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tokage-3-go-from-go-go-7188-tribute-go-go-a-go-go-single/422558357"
+    }
+   ]
+  },
+  {
+   "title": "現金に手を出せ",
+   "kind": "Album",
+   "date": "2010-03-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%8F%BE%E9%87%91%E3%81%AB%E6%89%8B%E3%82%92%E5%87%BA%E3%81%9B/361612247"
+    }
+   ]
+  },
+  {
+   "title": "成り下がり",
+   "kind": "Album",
+   "date": "2010-03-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%88%90%E3%82%8A%E4%B8%8B%E3%81%8C%E3%82%8A/361550819"
+    }
+   ]
+  },
+  {
+   "title": "ジョージのセロリパセリ",
+   "kind": "Album",
+   "date": "2010-03-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%B8%E3%81%AE%E3%82%BB%E3%83%AD%E3%83%AA%E3%83%91%E3%82%BB%E3%83%AA/361611403"
+    }
+   ]
+  },
+  {
+   "title": "LIVE 追跡",
+   "kind": "Album",
+   "date": "2010-03-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/live-%E8%BF%BD%E8%B7%A1/361549598"
+    }
+   ]
+  },
+  {
+   "title": "FUEL ALBUM",
+   "kind": "Album",
+   "date": "2010-03-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fuel-album/361550506"
+    }
+   ]
+  },
+  {
+   "title": "コケコッコゥ!!~七色の声色~",
+   "kind": "Album",
+   "date": "2010-03-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B3%E3%82%B1%E3%82%B3%E3%83%83%E3%82%B3%E3%82%A5-%E4%B8%83%E8%89%B2%E3%81%AE%E5%A3%B0%E8%89%B2/356348939"
+    }
+   ]
+  },
+  {
+   "title": "本物",
+   "kind": "Album",
+   "date": "2002-05-22",
+   "links": []
+  },
+  {
+   "title": "Honmono",
+   "kind": "Album",
+   "date": "2002-05-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/honmono/1115558448"
+    }
+   ]
+  },
+  {
+   "title": "DISH",
+   "kind": "Album",
+   "date": "2001-02-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dish/1115570114"
+    }
+   ]
+  },
+  {
+   "title": "Tabi no Inu",
+   "kind": "EP",
+   "date": "2000-11-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tabi-no-inu-ep/6767432563"
+    }
+   ]
+  },
+  {
+   "title": "LIVE Zetsumetsu no Kiki",
+   "kind": "Album",
+   "date": "2000-03-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/live-zetsumetsu-no-kiki/6767432115"
+    }
+   ]
+  },
+  {
+   "title": "Aruite Mikka!",
+   "kind": "Single",
+   "date": "2000-01-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/aruite-mikka-single/6767430799"
+    }
+   ]
+  },
+  {
+   "title": "Sentaku Dassui",
+   "kind": "Album",
+   "date": "1999-08-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sentaku-dassui/1115559618"
+    }
+   ]
+  },
+  {
+   "title": "シングル大全集 NOW AND THEN '77〜'82 & '96〜'98",
+   "kind": "Album",
+   "date": "1999-07-23",
+   "links": []
+  },
+  {
+   "title": "Goshinpai Naku (1997 version)",
+   "kind": "Single",
+   "date": "1999-07-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/goshinpai-naku-1997-version-single/6767421161"
+    }
+   ]
+  },
+  {
+   "title": "Noka no Uta",
+   "kind": "EP",
+   "date": "1999-06-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/noka-no-uta-ep/6767432633"
+    }
+   ]
+  },
+  {
+   "title": "明石家さんまさんに聞いてみないとネ",
+   "kind": "Single",
+   "date": "1999-03-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1253831267"
+    }
+   ]
+  },
+  {
+   "title": "トンカチ",
+   "kind": "Single",
+   "date": "1998-09-16",
+   "links": []
+  },
+  {
+   "title": "MUSIC HAMMER Original Soundtrack\"Tonkachi\"",
+   "kind": "Album",
+   "date": "1998-09-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/music-hammer-original-soundtrack-tonkachi/6767421430"
+    }
+   ]
+  },
+  {
+   "title": "ブウェーのビヤビヤ",
+   "kind": "Single",
+   "date": "1998-03-01",
+   "links": []
+  },
+  {
+   "title": "Bwe no Biyabiya",
+   "kind": "Single",
+   "date": "1998-03-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bwe-no-biyabiya-single/6767432440"
+    }
+   ]
+  },
+  {
+   "title": "George Tokoro 20th cAnniversamy 2",
+   "kind": "Album",
+   "date": "1997-12-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/george-tokoro-20th-canniversamy-2/1115577005"
+    }
+   ]
+  },
+  {
+   "title": "わかんない²",
+   "kind": "Single",
+   "date": "1997-11-01",
+   "links": []
+  },
+  {
+   "title": "Wakannai Wakannai",
+   "kind": "Single",
+   "date": "1997-11-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/wakannai-wakannai-single/6767432302"
+    }
+   ]
+  },
+  {
+   "title": "東京BiG CiTY",
+   "kind": "Single",
+   "date": "1997-08-01",
+   "links": []
+  },
+  {
+   "title": "Tokyo BiG CiTY",
+   "kind": "EP",
+   "date": "1997-08-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tokyo-big-city-ep/6767432326"
+    }
+   ]
+  },
+  {
+   "title": "George Tokoro 20th cAnniversamy -VAP Edition-",
+   "kind": "Album",
+   "date": "1997-07-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/george-tokoro-20th-canniversamy-vap-edition/6767420638"
+    }
+   ]
+  },
+  {
+   "title": "PIG & DAIAMOND",
+   "kind": "EP",
+   "date": "1997-02-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/pig-daiamond-ep/1115560634"
+    }
+   ]
+  },
+  {
+   "title": "僕の犬",
+   "kind": "Single",
+   "date": "1996-09-01",
+   "links": []
+  },
+  {
+   "title": "Boku no Inu",
+   "kind": "Album",
+   "date": "1996-09-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/boku-no-inu/1115562419"
+    }
+   ]
+  },
+  {
+   "title": "ラクダの商人",
+   "kind": "Single",
+   "date": "1996-03-01",
+   "links": []
+  },
+  {
+   "title": "Rakuda no Shonin",
+   "kind": "EP",
+   "date": "1996-03-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rakuda-no-shonin-ep/6767431853"
+    }
+   ]
+  },
+  {
+   "title": "銀座アンノン娘",
+   "kind": "Single",
+   "date": "1982-03-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%8A%80%E5%BA%A7%E3%82%A2%E3%83%B3%E3%83%8E%E3%83%B3%E5%A8%98-single/1732195847"
+    }
+   ]
+  },
+  {
+   "title": "まったくやる気がございません",
+   "kind": "Album",
+   "date": "1981-09-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%BE%E3%81%A3%E3%81%9F%E3%81%8F%E3%82%84%E3%82%8B%E6%B0%97%E3%81%8C%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%9B%E3%82%93/1732196752"
+    }
+   ]
+  },
+  {
+   "title": "君と二人で",
+   "kind": "Single",
+   "date": "1981-02-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%90%9B%E3%81%A8%E4%BA%8C%E4%BA%BA%E3%81%A7-single/1732197024"
+    }
+   ]
+  },
+  {
+   "title": "正男という名で小学生 (みんな不良少年だった)",
+   "kind": "Single",
+   "date": "1980-11-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%AD%A3%E7%94%B7%E3%81%A8%E3%81%84%E3%81%86%E5%90%8D%E3%81%A7%E5%B0%8F%E5%AD%A6%E7%94%9F-%E3%81%BF%E3%82%93%E3%81%AA%E4%B8%8D%E8%89%AF%E5%B0%91%E5%B9%B4%E3%81%A0%E3%81%A3%E3%81%9F-single/1732195755"
+    }
+   ]
+  },
+  {
+   "title": "みんな不良少年だった",
+   "kind": "Album",
+   "date": "1980-11-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%BF%E3%82%93%E3%81%AA%E4%B8%8D%E8%89%AF%E5%B0%91%E5%B9%B4%E3%81%A0%E3%81%A3%E3%81%9F/361544580"
+    }
+   ]
+  },
+  {
+   "title": "ご心配なく",
+   "kind": "Single",
+   "date": "1980-05-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%94%E5%BF%83%E9%85%8D%E3%81%AA%E3%81%8F-single/1732197568"
+    }
+   ]
+  },
+  {
+   "title": "ほんとうにいい気持ち",
+   "kind": "Single",
+   "date": "1980-02-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%BB%E3%82%93%E3%81%A8%E3%81%86%E3%81%AB%E3%81%84%E3%81%84%E6%B0%97%E6%8C%81%E3%81%A1-single/1732198113"
+    }
+   ]
+  },
+  {
+   "title": "寿司屋",
+   "kind": "Single",
+   "date": "1979-11-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%AF%BF%E5%8F%B8%E5%B1%8B-single/1732199034"
+    }
+   ]
+  },
+  {
+   "title": "Revenge of Hong Kong ホング・コングの逆襲",
+   "kind": "Album",
+   "date": "1979-07-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/revenge-of-hong-kong-%E3%83%9B%E3%83%B3%E3%82%B0-%E3%82%B3%E3%83%B3%E3%82%B0%E3%81%AE%E9%80%86%E8%A5%B2/361602713"
+    }
+   ]
+  },
+  {
+   "title": "TOKYOナイト&デイ",
+   "kind": "Single",
+   "date": "1979-06-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tokyo%E3%83%8A%E3%82%A4%E3%83%88-%E3%83%87%E3%82%A4-single/1732193071"
+    }
+   ]
+  },
+  {
+   "title": "Do Do Do",
+   "kind": "Single",
+   "date": "1979-03-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/do-do-do-single/1732191967"
+    }
+   ]
+  },
+  {
+   "title": "いい加減にしろよ",
+   "kind": "Single",
+   "date": "1978-11-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%84%E3%81%84%E5%8A%A0%E6%B8%9B%E3%81%AB%E3%81%97%E3%82%8D%E3%82%88-single/1732196075"
+    }
+   ]
+  },
+  {
+   "title": "夢みるジョンジョロリン",
+   "kind": "Single",
+   "date": "1978-08-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%A2%E3%81%BF%E3%82%8B%E3%82%B8%E3%83%A7%E3%83%B3%E3%82%B8%E3%83%A7%E3%83%AD%E3%83%AA%E3%83%B3-single/1732207180"
+    }
+   ]
+  },
+  {
+   "title": "ムーン・ナイト・セレナーデ(月光夜曲)",
+   "kind": "Single",
+   "date": "1977-11-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%A0%E3%83%BC%E3%83%B3-%E3%83%8A%E3%82%A4%E3%83%88-%E3%82%BB%E3%83%AC%E3%83%8A%E3%83%BC%E3%83%87-%E6%9C%88%E5%85%89%E5%A4%9C%E6%9B%B2-single/1732206089"
+    }
+   ]
+  },
+  {
+   "title": "ギャンブル狂騒曲",
+   "kind": "Single",
+   "date": "1977-07-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AE%E3%83%A3%E3%83%B3%E3%83%96%E3%83%AB%E7%8B%82%E9%A8%92%E6%9B%B2-single/1732203277"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.tokoro.co.jp/"
+  },
+  {
+   "type": "official",
+   "url": "https://97ch.tv/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/97ch_official"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/seafinfo"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCsSyUK0dmdBWnpsmy0X3KVg"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/257733839"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/8524590"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E6%89%80%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%B8"
+  }
+ ],
+ "updated": "2026-12-16",
+ "deezer_tried": "2026-12-16",
+ "deezer_id": 8524590,
+ "jp_titles": {},
+ "icon": "https://cdn-images.dzcdn.net/images/artist/02ceb0ded0c94a64e2797e041a515aac/250x250-000000-80-0-0.jpg"
+}

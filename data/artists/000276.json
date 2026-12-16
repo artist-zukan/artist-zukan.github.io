@@ -1,0 +1,135 @@
+{
+ "id": 276,
+ "name": "もんたよしのり",
+ "kana": "もんた よしのり",
+ "roma": "Monta Yoshinori",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q11280215",
+ "mbid": "3cc033f4-765d-44fc-b136-321b791e71bc",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "Goodbye Brother",
+   "kind": "Album",
+   "date": "2024-02-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/goodbye-brother/1731779858"
+    }
+   ]
+  },
+  {
+   "title": "ハレルヤ",
+   "kind": "Album",
+   "date": "1991-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%8F%E3%83%AC%E3%83%AB%E3%83%A4/1537071164"
+    }
+   ]
+  },
+  {
+   "title": "ON THE BORDER",
+   "kind": "Album",
+   "date": "1990-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/on-the-border/1537072727"
+    }
+   ]
+  },
+  {
+   "title": "bitter",
+   "kind": "Album",
+   "date": "1987-03-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1LluSFLTyANRRLv9CUAlDf"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1715265099"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000016/TWEB-591/"
+    }
+   ]
+  },
+  {
+   "title": "Hot Summer Night",
+   "kind": "Album",
+   "date": "1986-05-25",
+   "links": []
+  },
+  {
+   "title": "Natsuonna Sonia",
+   "kind": "Single",
+   "date": "1983-04-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/natsuonna-sonia-single/1751459451"
+    }
+   ]
+  },
+  {
+   "title": "Horizon",
+   "kind": "Album",
+   "date": "1976-08",
+   "links": []
+  },
+  {
+   "title": "Horizon (2015 Remaster)",
+   "kind": "Album",
+   "date": "1976-07-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/horizon-2015-remaster/1714850552"
+    }
+   ]
+  },
+  {
+   "title": "Doko E Mo Yukitakunai Na",
+   "kind": "Single",
+   "date": "1976-07-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/doko-e-mo-yukitakunai-na-single/1723424544"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0201acb239555a08409578cf06",
+ "links": [
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/monta-yoshinori"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/6FvWFGtGvw7FJCvQEW6ilm"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/341403512"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/4898193"
+  }
+ ],
+ "updated": "2026-12-16",
+ "deezer_tried": "2026-12-16",
+ "deezer_id": 4898193,
+ "jp_titles": {}
+}

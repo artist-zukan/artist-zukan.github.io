@@ -58,6 +58,43 @@
      "url": "https://music.apple.com/jp/album/ai-fuon-single/6810631215"
     }
    ]
+  },
+  {
+   "title": "あのね。",
+   "kind": "Single",
+   "date": "2022-02-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%81%AE%E3%81%AD-single/1605748206"
+    }
+   ]
+  },
+  {
+   "title": "未成年",
+   "kind": "Single",
+   "date": "2022-01-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%9C%AA%E6%88%90%E5%B9%B4-single/1603058319"
+    }
+   ]
+  },
+  {
+   "title": "あたし色",
+   "kind": "Single",
+   "date": "2018-06",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=EHc1RZ2eH0M"
+    },
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6kwV2EcnjRceVUUFL98Zxt"
+    }
+   ]
   }
  ],
  "links": [
@@ -100,5 +137,20 @@
   "MARIA"
  ],
  "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e485e7493697136d27a0a485",
- "deezer_tried": "2026-12-16"
+ "deezer_tried": "2026-12-16",
+ "apple_albums": [
+  1605748206,
+  1603058319
+ ],
+ "extra_works": [
+  {
+   "title": "あたし色",
+   "kind": "Single",
+   "date": "2018-06",
+   "links": [
+    "https://open.spotify.com/album/6kwV2EcnjRceVUUFL98Zxt",
+    "https://www.youtube.com/watch?v=EHc1RZ2eH0M"
+   ]
+  }
+ ]
 }

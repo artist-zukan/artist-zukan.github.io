@@ -1,0 +1,807 @@
+{
+ "id": 263,
+ "name": "JASMINE",
+ "kana": null,
+ "roma": "Jasmine",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "東京都",
+ "qid": "Q509814",
+ "mbid": "d172a33f-0368-43d0-922c-26f869f09925",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "Real Love / Reimagined By Sarutobii (Remix)",
+   "kind": "Single",
+   "date": "2026-12-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/real-love-reimagined-by-sarutobii-remix-single/6839061213"
+    }
+   ]
+  },
+  {
+   "title": "Real Love",
+   "kind": "Single",
+   "date": "2026-08-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6m62j8NQCGbSVL5j9QMNh0"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/6796902725"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/1043601952"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/548381688"
+    }
+   ]
+  },
+  {
+   "title": "Lost In Colors",
+   "kind": "EP",
+   "date": "2026-04-09",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4Ee4vHkUY57OocY80WZsIH"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1886936582"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/944711541"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/509110012"
+    }
+   ]
+  },
+  {
+   "title": "Run",
+   "kind": "Single",
+   "date": "2025-08-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/run-single/1835574334"
+    }
+   ]
+  },
+  {
+   "title": "Summer HuSummer Hurtsrts (feat. KASAHARA RYUTO)",
+   "kind": "Single",
+   "date": "2025-08-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/summer-husummer-hurtsrts-feat-kasahara-ryuto-single/1832904015"
+    }
+   ]
+  },
+  {
+   "title": "Brown Sugar",
+   "kind": "Single",
+   "date": "2025-05-31",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2LrxfeL6Xxy8yTRKyvDWqj"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1813889025"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/755559281"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/435447121"
+    }
+   ]
+  },
+  {
+   "title": "ETERNITY",
+   "kind": "Single",
+   "date": "2025-03-03",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3Rp8F2nD6X3QQ8ip076Emc"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1796736425"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/714116601"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/418344971"
+    }
+   ]
+  },
+  {
+   "title": "WinterHurts (feat. KASAHARA RYUTO)",
+   "kind": "Single",
+   "date": "2025-02-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/winterhurts-feat-kasahara-ryuto-single/1794061589"
+    }
+   ]
+  },
+  {
+   "title": "WinterHurts",
+   "kind": "Single",
+   "date": "2025-02-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7lGz8Lyk1koH1hnKhWyXa7"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/br/album/1794061589"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/707071541"
+    }
+   ]
+  },
+  {
+   "title": "Rollin’Out",
+   "kind": "Single",
+   "date": "2024-10-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/07EW2uBQxsCcbS2op6CWmn"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1772511119"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/652726231"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/391645452"
+    }
+   ]
+  },
+  {
+   "title": "Rollin'out (feat. Playsson)",
+   "kind": "Single",
+   "date": "2024-10-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rollinout-feat-playsson-single/1772511119"
+    }
+   ]
+  },
+  {
+   "title": "Don't wanna go Back home",
+   "kind": "Single",
+   "date": "2024-03-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5JaAd6ccLs9TZvj4av5j7a"
+    }
+   ]
+  },
+  {
+   "title": "Everything",
+   "kind": "Single",
+   "date": "2024-02-14",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2tEF48vEoW2WM3uEaDdMOP"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/everything-single/1729301762"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0001134343/"
+    }
+   ]
+  },
+  {
+   "title": "Brand New Day",
+   "kind": "Single",
+   "date": "2023-12-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/brand-new-day-single/1722839681"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0001118995_hires/"
+    }
+   ]
+  },
+  {
+   "title": "FAITH",
+   "kind": "Single",
+   "date": "2023-11-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1716520647"
+    }
+   ]
+  },
+  {
+   "title": "Risk It All",
+   "kind": "Single",
+   "date": "2023-07-12",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4xuuZpVKRh1Wt6QdvygnFu"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1690568143"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/445400255"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/296527061"
+    }
+   ]
+  },
+  {
+   "title": "キミノヨコニ",
+   "kind": "Single",
+   "date": "2023-04-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/67Ws8JdNDkqMAy0bWokkLz"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1682612985"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0001018330/"
+    }
+   ]
+  },
+  {
+   "title": "Kiminoyokoni",
+   "kind": "Single",
+   "date": "2023-04-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0RiBwdeAvThlSN50QU0bMD"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1682612985"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/430271197"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/289374799"
+    }
+   ]
+  },
+  {
+   "title": "Love Is Drug",
+   "kind": "Single",
+   "date": "2022-11-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5GKAofy0Dr4Yvd9l5M26LT"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-is-drug-single/1653107048"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000962639/"
+    }
+   ]
+  },
+  {
+   "title": "STAY",
+   "kind": "Single",
+   "date": "2022-09-30",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7oqJ9bl0yf279bHwlIBJns"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/stay-single/1645852530"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000942836/"
+    }
+   ]
+  },
+  {
+   "title": "Re:Me",
+   "kind": "Album",
+   "date": "2022-01-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/re-me/1603212825"
+    }
+   ]
+  },
+  {
+   "title": "YAMAHA",
+   "kind": "Single",
+   "date": "2021-11-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yamaha-single/1597677027"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000851512_hires/"
+    }
+   ]
+  },
+  {
+   "title": "君はトモダチ",
+   "kind": "Single",
+   "date": "2021-04-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%90%9B%E3%81%AF%E3%83%88%E3%83%A2%E3%83%80%E3%83%81-single/1559145221"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000763079/"
+    }
+   ]
+  },
+  {
+   "title": "Badass (feat. Kira)",
+   "kind": "Single",
+   "date": "2021-03-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/badass-feat-kira-single/1554805220"
+    }
+   ]
+  },
+  {
+   "title": "BADASS",
+   "kind": "Single",
+   "date": "2021-03-01",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000751366/"
+    }
+   ]
+  },
+  {
+   "title": "S",
+   "kind": "EP",
+   "date": "2020-11-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/24oWpgWnTwwExkjjhZT1Yv"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1536134450"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000698907/"
+    }
+   ]
+  },
+  {
+   "title": "M",
+   "kind": "EP",
+   "date": "2020-08-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/m-ep/1527407048"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000674405/"
+    }
+   ]
+  },
+  {
+   "title": "アタシの負け",
+   "kind": "Single",
+   "date": "2020-04-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A2%E3%82%BF%E3%82%B7%E3%81%AE%E8%B2%A0%E3%81%91-single/1504984166"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000607383/"
+    }
+   ]
+  },
+  {
+   "title": "A Whole New World (Cover)",
+   "kind": "Single",
+   "date": "2020-03-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/a-whole-new-world-cover-single/1500364643"
+    }
+   ]
+  },
+  {
+   "title": "A Whole New World",
+   "kind": "Single",
+   "date": "2020-03-07",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000595133/"
+    }
+   ]
+  },
+  {
+   "title": "JASMINE2.0",
+   "kind": "EP",
+   "date": "2019-11-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0Ji2iHOoCGPliLRUyYzaPz"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/jasmine2-0/1486558606"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000566968/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/117894322"
+    }
+   ]
+  },
+  {
+   "title": "FALLIN’ (feat. 5lack)",
+   "kind": "Single",
+   "date": "2019-11-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fallin-feat-5lack-single/1484762859"
+    }
+   ]
+  },
+  {
+   "title": "Road",
+   "kind": "Single",
+   "date": "2019-08-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/road-single/1474962759"
+    }
+   ]
+  },
+  {
+   "title": "Cocorozashi (feat. Ak-69)",
+   "kind": "Single",
+   "date": "2019-08-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cocorozashi-feat-ak-69-single/1474971114"
+    }
+   ]
+  },
+  {
+   "title": "Black Kitty",
+   "kind": "Single",
+   "date": "2018-03-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/black-kitty-single/1353013567"
+    }
+   ]
+  },
+  {
+   "title": "Skylight -Winter For LOVERS Ver.- (TeddyLoid Remix)",
+   "kind": "Single",
+   "date": "2017-02-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1196549250"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366297140/"
+    }
+   ]
+  },
+  {
+   "title": "PURE LOVE BEST",
+   "kind": "Album",
+   "date": "2014-10-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/pure-love-best/1538782613"
+    }
+   ]
+  },
+  {
+   "title": "Welcome to Jas Vegas",
+   "kind": "Album",
+   "date": "2014-03-12",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6lrdCVrsbZbh7U3QQh3kGZ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1538781722"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/151835752"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/144485495"
+    }
+   ]
+  },
+  {
+   "title": "Countdown",
+   "kind": "Single",
+   "date": "2013-12-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/countdown-ep/1538780613"
+    }
+   ]
+  },
+  {
+   "title": "Complexxx",
+   "kind": "Album",
+   "date": "2013-08-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/complexxx/1562617059"
+    }
+   ]
+  },
+  {
+   "title": "I'll be there",
+   "kind": "Single",
+   "date": "2013-08-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ill-be-there-single/1538777738"
+    }
+   ]
+  },
+  {
+   "title": "HERO",
+   "kind": "Single",
+   "date": "2013-07-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hero-single/1538778471"
+    }
+   ]
+  },
+  {
+   "title": "High Flying",
+   "kind": "Single",
+   "date": "2013-05-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/high-flying-single/1538731404"
+    }
+   ]
+  },
+  {
+   "title": "Best Partner",
+   "kind": "Single",
+   "date": "2012-07-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/best-partner-ep/1535526315"
+    }
+   ]
+  },
+  {
+   "title": "ONLY YOU",
+   "kind": "Single",
+   "date": "2011-07-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/only-you-ep/1535520843"
+    }
+   ]
+  },
+  {
+   "title": "ONE",
+   "kind": "Single",
+   "date": "2011-02-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/one-ep/1535518833"
+    }
+   ]
+  },
+  {
+   "title": "GOLD",
+   "kind": "Album",
+   "date": "2010-07-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/gold/1535515448"
+    }
+   ]
+  },
+  {
+   "title": "DREAMIN'",
+   "kind": "Single",
+   "date": "2010-05-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dreamin-single/1535513164"
+    }
+   ]
+  },
+  {
+   "title": "JEALOUS",
+   "kind": "Single",
+   "date": "2010-04-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/jealous-single/1535511556"
+    }
+   ]
+  },
+  {
+   "title": "THIS IS NOT A GAME",
+   "kind": "Single",
+   "date": "2010-03-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/this-is-not-a-game-single/1535510089"
+    }
+   ]
+  },
+  {
+   "title": "No More",
+   "kind": "Single",
+   "date": "2009-10-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/no-more-single/1535507898"
+    }
+   ]
+  },
+  {
+   "title": "sad to say",
+   "kind": "Single",
+   "date": "2009-06-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sad-to-say-ep/1535506012"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174bb05b39f9a40a487cc6f379d",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.jasmine-world.net/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/J_A_S_M_I_N_E_"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/jasmilicious/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/jasminesinger"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/76sRRqpyFhBYjdimBWjmfg"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/643483814"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/124467"
+  },
+  {
+   "type": "tidal",
+   "url": "https://tidal.com/artist/66737"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/JASMINE_%28%E6%AD%8C%E6%89%8B%29"
+  }
+ ],
+ "updated": "2026-12-16"
+}

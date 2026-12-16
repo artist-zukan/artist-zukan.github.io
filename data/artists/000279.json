@@ -1,0 +1,206 @@
+{
+ "id": 279,
+ "name": "marina",
+ "kana": null,
+ "roma": "Marina",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "宮崎県",
+ "qid": "Q9004566",
+ "mbid": "6bd85889-ca13-4d6b-8906-b665e0086e72",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "rock in a cradle",
+   "kind": "Album",
+   "date": "2026-01-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3Fpui0yi75dz6WsGsMbB2e"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1867106008"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/892414282"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/487761466"
+    }
+   ]
+  },
+  {
+   "title": "Vivid Diamond",
+   "kind": "Album",
+   "date": "2026-01-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/08Den4DFEmWxSDUXnHBpxo"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1866862633"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/891801582"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/487531798"
+    }
+   ]
+  },
+  {
+   "title": "rare tracks",
+   "kind": "Single",
+   "date": "2024-12-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5xmnqLMr5hlEZedTYsIo8O"
+    }
+   ]
+  },
+  {
+   "title": "一番の宝物 (Crow Ver.)",
+   "kind": "Single",
+   "date": "2024-02-14",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=RRQg87dPT6w"
+    }
+   ]
+  },
+  {
+   "title": "Awakening Song",
+   "kind": "Single",
+   "date": "2021-12-18",
+   "links": []
+  },
+  {
+   "title": "Split Single of Liber_7",
+   "kind": "Single",
+   "date": "2016-11-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5Zhnri0d9zJSuPFv1Q9ePc"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/6776489963"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/997215641"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/530560048"
+    }
+   ]
+  },
+  {
+   "title": "Symmetric Generation vs History",
+   "kind": "Single",
+   "date": "2015-12-25",
+   "links": []
+  },
+  {
+   "title": "世界は一つの舞台",
+   "kind": "Single",
+   "date": "2015-12-02",
+   "links": []
+  },
+  {
+   "title": "Unite",
+   "kind": "Single",
+   "date": "2014-10-29",
+   "links": []
+  },
+  {
+   "title": "解放少女SIN 主題歌シングル",
+   "kind": "Single",
+   "date": "2014-09-24",
+   "links": []
+  },
+  {
+   "title": "終わらない物語",
+   "kind": "Single",
+   "date": "2014-08-27",
+   "links": []
+  },
+  {
+   "title": "Hug",
+   "kind": "Single",
+   "date": "2014-05-28",
+   "links": []
+  },
+  {
+   "title": "キミはもう、ヒトリじゃない",
+   "kind": "Single",
+   "date": "2013-12-04",
+   "links": []
+  },
+  {
+   "title": "キミ∽ツナグ",
+   "kind": "Single",
+   "date": "2013-05-29",
+   "links": []
+  },
+  {
+   "title": "Last Song",
+   "kind": "Single",
+   "date": "2010-12-08",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ae8516133649945af6b2c8d5",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://nakamuramarina.net/"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/marina-365days/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UChoLEiLEDdWL_vHt-Cq15Ug"
+  },
+  {
+   "type": "niconico",
+   "url": "http://dic.nicovideo.jp/a/marina"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/7b6rtIim1pL93nIh45U0vL"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1170241898"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/14220789"
+  },
+  {
+   "type": "tidal",
+   "url": "https://tidal.com/artist/10629691"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/Marina"
+  }
+ ],
+ "updated": "2026-12-16"
+}

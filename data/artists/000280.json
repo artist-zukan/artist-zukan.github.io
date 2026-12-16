@@ -1,0 +1,84 @@
+{
+ "id": 280,
+ "name": "SEIKIN",
+ "kana": null,
+ "roma": "seikin",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q52717766",
+ "mbid": "756608ea-e956-4bdc-bf4e-b5b765532381",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "Keep Your Head Up",
+   "kind": "Single",
+   "date": "2016-07-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6EO3XDI95bAv7bd6CsIsRf"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1138225554"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_nMvRt_b0eUbrGFJYTBL281n-VDfEzkQIk"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000319192/"
+    }
+   ]
+  },
+  {
+   "title": "Just Do It Now",
+   "kind": "Single",
+   "date": "2015-11-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3to5eDhdcCFNIwIqEwiPCo"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1055969464"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_m44PsmD20PCGE9SdG6DMJTzy6nXKB0DAY"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000279284/"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "x",
+   "url": "https://x.com/SeikinTV"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/seikintv/"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1029707816"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/61882492"
+  }
+ ],
+ "updated": "2026-12-16",
+ "deezer_tried": "2026-12-16",
+ "deezer_id": 61882492,
+ "jp_titles": {},
+ "icon": "https://cdn-images.dzcdn.net/images/artist/b6b0d71365559178664049d623b5e80d/250x250-000000-80-0-0.jpg"
+}

@@ -1,0 +1,129 @@
+{
+ "id": 269,
+ "name": "吉幾三",
+ "kana": "よし いくぞう",
+ "roma": "Ikuzo Yoshi",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "青森県",
+ "qid": "Q848835",
+ "mbid": "b59cce0c-bf28-42d1-8cfe-2545d390e66e",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "50周年記念アルバムⅢ～あなたの町へ吉と～",
+   "kind": "Album",
+   "date": "2022-09-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1644100747"
+    }
+   ]
+  },
+  {
+   "title": "吉幾三のおもちゃ箱 令和エディション",
+   "kind": "Album",
+   "date": "2021-06-09",
+   "links": []
+  },
+  {
+   "title": "スーパー・ベスト",
+   "kind": "Album",
+   "date": "2013-08-23",
+   "links": []
+  },
+  {
+   "title": "芸能生活40周年企画 シングルパーフェクトコレクション",
+   "kind": "Album",
+   "date": "2013-03-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5ZR3wCUhSc0Bbb6V4dRGfT"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/908148757"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/279494712"
+    }
+   ]
+  },
+  {
+   "title": "吉幾三のおもちゃ箱 スペシャルエディション",
+   "kind": "Album",
+   "date": "2012-12-05",
+   "links": []
+  },
+  {
+   "title": "すべての人にありがとうを〜詩の旅へ",
+   "kind": "Album",
+   "date": "2007-06-20",
+   "links": []
+  },
+  {
+   "title": "吉幾三のおもちゃ箱〜TVアニメ・CM&コミック集〜",
+   "kind": "Album",
+   "date": "2004-06-23",
+   "links": []
+  },
+  {
+   "title": "二十五周年記念 吉幾三 全曲集",
+   "kind": "Album",
+   "date": "1998-01-21",
+   "links": []
+  },
+  {
+   "title": "オリジナル撰集",
+   "kind": "Album",
+   "date": "1995-08-25",
+   "links": []
+  },
+  {
+   "title": "酔歌・・・追伸",
+   "kind": "Single",
+   "date": "1994-05-25",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "https://441930.jp/"
+  },
+  {
+   "type": "official",
+   "url": "http://ikuzohouse.jp/"
+  },
+  {
+   "type": "blog",
+   "url": "http://byf.jugem.jp/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/YoshiPromotion"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/ikuzo_yoshi_44193/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCW76XYX7Bzeem1Q_qF1YWxg"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/26467/"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%90%89%E5%B9%BE%E4%B8%89"
+  }
+ ],
+ "updated": "2026-12-16",
+ "deezer_tried": "2026-12-16"
+}

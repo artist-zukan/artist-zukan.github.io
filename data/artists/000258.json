@@ -1,0 +1,73 @@
+{
+ "id": 258,
+ "name": "大和姫呂未",
+ "kana": "まつうら ひろみ",
+ "roma": "Hiromi Matsuura",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "高知県",
+ "qid": "Q3785767",
+ "mbid": "676b4f83-cb64-4dbc-a2fd-6040eb03862d",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "ありがとう",
+   "kind": "Single",
+   "date": "2011-05-11",
+   "links": []
+  },
+  {
+   "title": "落花流水",
+   "kind": "Single",
+   "date": "2010-07-07",
+   "links": []
+  },
+  {
+   "title": "Angel Virgin",
+   "kind": "Album",
+   "date": "2009-04-22",
+   "links": []
+  },
+  {
+   "title": "HAPPY LIFE",
+   "kind": "Single",
+   "date": "2007-09-05",
+   "links": []
+  },
+  {
+   "title": "ROMANTIC FANTAGIC",
+   "kind": "Album",
+   "date": "2006-10-25",
+   "links": []
+  },
+  {
+   "title": "SAVE ME",
+   "kind": "Single",
+   "date": "2006-04-05",
+   "links": []
+  },
+  {
+   "title": "Cruel",
+   "kind": "Single",
+   "date": "2005-09-07",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://yamatohiromi.com/main.html"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/hiroronyamato"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%92%8C%E5%A7%AB%E5%91%82%E6%9C%AA"
+  }
+ ],
+ "updated": "2026-12-16",
+ "deezer_tried": "2026-12-16"
+}

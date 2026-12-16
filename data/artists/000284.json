@@ -1,0 +1,125 @@
+{
+ "id": 284,
+ "name": "惣領智子",
+ "kana": null,
+ "roma": "Sōryō Tomoko",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q11492975",
+ "mbid": "9376dc16-2298-456e-a0b4-242df67329f1",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "RCA Years",
+   "kind": "Album",
+   "date": "2017-03-30",
+   "links": []
+  },
+  {
+   "title": "私の居場所～翼～",
+   "kind": "Single",
+   "date": "2004-04-12",
+   "links": []
+  },
+  {
+   "title": "花〜泣きなさい 笑いなさい〜",
+   "kind": "Single",
+   "date": "1990-12-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/968658273"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000033/A39406/"
+    }
+   ]
+  },
+  {
+   "title": "花",
+   "kind": "Single",
+   "date": "1990-12-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%8A%B1-single/968658273"
+    }
+   ]
+  },
+  {
+   "title": "翼",
+   "kind": "Single",
+   "date": "1989-08-25",
+   "links": []
+  },
+  {
+   "title": "momentary",
+   "kind": "Album",
+   "date": "1989-08-25",
+   "links": []
+  },
+  {
+   "title": "IT’S ABOUT TIME",
+   "kind": "Album",
+   "date": "1981-07-05",
+   "links": []
+  },
+  {
+   "title": "City Lights by the Moonlight",
+   "kind": "Album",
+   "date": "1977-01-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3T28jNrwSvbhytK59y3cAg"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1537204949"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/151872992"
+    }
+   ]
+  },
+  {
+   "title": "やさしく愛して",
+   "kind": "Album",
+   "date": "1976-01-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5QS9nPHsBh3q6Lha3DCeqP"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1537204928"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/151871912"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b53f9c2f23f589799dbd7044",
+ "links": [
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/69L8hpJ0Tvo0jGRCbX3PNb"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/968659085"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/96447912"
+  }
+ ],
+ "updated": "2026-12-16"
+}

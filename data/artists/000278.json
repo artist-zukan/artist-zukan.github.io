@@ -1,0 +1,59 @@
+{
+ "id": 278,
+ "name": "岡林信康",
+ "kana": "おかばやし のぶやす",
+ "roma": "Nobuyasu Okabayashi",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "滋賀県",
+ "qid": "Q849456",
+ "mbid": "c162ab9f-11cb-4581-99fb-b5e460545b64",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "岡林信康URCシングル集+8",
+   "kind": "Album",
+   "date": "2009-03-20",
+   "links": []
+  },
+  {
+   "title": "風詩",
+   "kind": "Album",
+   "date": "1998-01-21",
+   "links": []
+  },
+  {
+   "title": "MADE IN JAPAN",
+   "kind": "Album",
+   "date": "1992-10-28",
+   "links": []
+  },
+  {
+   "title": "岡林信康自作自演コンサート 狂い咲き (Okabayashi Nobuyasu Jisaku Jien Konsāto Kuruizaki )",
+   "kind": "Album",
+   "date": "1971-11",
+   "links": []
+  },
+  {
+   "title": "見る前に飛べ",
+   "kind": "Album",
+   "date": "1970-06",
+   "links": []
+  },
+  {
+   "title": "わたしを断罪せよ",
+   "kind": "Album",
+   "date": "1969",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B2%A1%E6%9E%97%E4%BF%A1%E5%BA%B7"
+  }
+ ],
+ "updated": "2026-12-16",
+ "deezer_tried": "2026-12-16"
+}

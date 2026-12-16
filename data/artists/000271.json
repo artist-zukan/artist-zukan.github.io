@@ -1,0 +1,672 @@
+{
+ "id": 271,
+ "name": "大江千里",
+ "kana": "おおえ せんり",
+ "roma": "Senri Ōe",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "東京都",
+ "qid": "Q11436803",
+ "mbid": "63215327-a08b-4e6d-a9cb-264903e3f96b",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "HOMEWORK",
+   "kind": "Album",
+   "date": "2026-09-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/homework/6776530115"
+    }
+   ]
+  },
+  {
+   "title": "Class of '88",
+   "kind": "Album",
+   "date": "2023-06-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/class-of-88/1687455690"
+    }
+   ]
+  },
+  {
+   "title": "Senri Oe Singles ～First Decade～ (2022 Remastered)",
+   "kind": "Album",
+   "date": "2022-06-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/senri-oe-singles-first-decade-2022-remastered/1628519529"
+    }
+   ]
+  },
+  {
+   "title": "Senri Oe Singles 〜First Decade〜",
+   "kind": "Album",
+   "date": "2022-06-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/76T3swm3BV4xj1Sz7nkYqS"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1628519529"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/MHCL30718B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "Letter to N.Y.",
+   "kind": "Album",
+   "date": "2021-07-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/letter-to-n-y/1575686693"
+    }
+   ]
+  },
+  {
+   "title": "Hmmm",
+   "kind": "Album",
+   "date": "2019-09-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hmmm/1538178701"
+    }
+   ]
+  },
+  {
+   "title": "Boys & Girls (Japanese Ver.)",
+   "kind": "Album",
+   "date": "2018-09-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/boys-girls-japanese-ver/1536798952"
+    }
+   ]
+  },
+  {
+   "title": "Boys & Girls",
+   "kind": "Album",
+   "date": "2018-08-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/boys-girls/1414861110"
+    }
+   ]
+  },
+  {
+   "title": "answer july",
+   "kind": "Album",
+   "date": "2016-09-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/answer-july/1537842324"
+    }
+   ]
+  },
+  {
+   "title": "The Garden Christmas",
+   "kind": "Single",
+   "date": "2016-09-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-garden-christmas-single/1725765420"
+    }
+   ]
+  },
+  {
+   "title": "Tiny Snow",
+   "kind": "Single",
+   "date": "2016-06-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tiny-snow-single/1118904676"
+    }
+   ]
+  },
+  {
+   "title": "Collective Scribble",
+   "kind": "Album",
+   "date": "2015-02-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/collective-scribble/1537842058"
+    }
+   ]
+  },
+  {
+   "title": "Spooky Hotel",
+   "kind": "Album",
+   "date": "2013-09-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/spooky-hotel/1537819031"
+    }
+   ]
+  },
+  {
+   "title": "GOLDEN☆BEST  大江千里",
+   "kind": "Album",
+   "date": "2013-03-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/golden-best-%E5%A4%A7%E6%B1%9F%E5%8D%83%E9%87%8C/1536732810"
+    }
+   ]
+  },
+  {
+   "title": "Boys Mature Slow",
+   "kind": "Album",
+   "date": "2012-09-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/boys-mature-slow/1537817618"
+    }
+   ]
+  },
+  {
+   "title": "ゴールデン☆ベスト",
+   "kind": "Album",
+   "date": "2011-02-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6uCtlJwekKTyjVxg7rn7aZ"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/151891622"
+    }
+   ]
+  },
+  {
+   "title": "静寂の場所",
+   "kind": "Single",
+   "date": "2007-09-19",
+   "links": []
+  },
+  {
+   "title": "うんとこしょ どっこいしょ",
+   "kind": "Album",
+   "date": "2007-05-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%86%E3%82%93%E3%81%A8%E3%81%93%E3%81%97%E3%82%87-%E3%81%A9%E3%81%A3%E3%81%93%E3%81%84%E3%81%97%E3%82%87/1661541366"
+    }
+   ]
+  },
+  {
+   "title": "home at last〜Senri Sings Senri〜",
+   "kind": "Album",
+   "date": "2003-12-03",
+   "links": []
+  },
+  {
+   "title": "Untitled Love Songs",
+   "kind": "Album",
+   "date": "2002-11-07",
+   "links": []
+  },
+  {
+   "title": "イコール",
+   "kind": "Single",
+   "date": "2002-10-09",
+   "links": []
+  },
+  {
+   "title": "Let it be, SWEET",
+   "kind": "Single",
+   "date": "2002-07-24",
+   "links": []
+  },
+  {
+   "title": "おやすみ",
+   "kind": "Single",
+   "date": "2002-05-22",
+   "links": []
+  },
+  {
+   "title": "This Christmas",
+   "kind": "Single",
+   "date": "2001-11-21",
+   "links": []
+  },
+  {
+   "title": "first class",
+   "kind": "Album",
+   "date": "2001-09-05",
+   "links": []
+  },
+  {
+   "title": "Sloppy Joe I & II",
+   "kind": "Album",
+   "date": "2001-08-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5H0dGaO9OPibYkDggshY05"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1536781894"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/MHCL30185B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/151898082"
+    }
+   ]
+  },
+  {
+   "title": "奇跡／ドーナツ",
+   "kind": "Single",
+   "date": "2001-07-18",
+   "links": []
+  },
+  {
+   "title": "ビルボード",
+   "kind": "Single",
+   "date": "2000-08-23",
+   "links": []
+  },
+  {
+   "title": "WINTER JOE",
+   "kind": "Album",
+   "date": "1998-12-02",
+   "links": []
+  },
+  {
+   "title": "ROOM 802",
+   "kind": "Album",
+   "date": "1998-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/room-802/1537093101"
+    }
+   ]
+  },
+  {
+   "title": "さよならも言えずに",
+   "kind": "Single",
+   "date": "1996-02-21",
+   "links": []
+  },
+  {
+   "title": "SENRI HAPPY",
+   "kind": "Album",
+   "date": "1996-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/senri-happy/1537092681"
+    }
+   ]
+  },
+  {
+   "title": "何度も叫んだ / ぼくらの階段",
+   "kind": "Single",
+   "date": "1995-04-21",
+   "links": []
+  },
+  {
+   "title": "白い雪まいおりた",
+   "kind": "Single",
+   "date": "1994-11-21",
+   "links": []
+  },
+  {
+   "title": "きみを求め続けるかぎり",
+   "kind": "Single",
+   "date": "1994-02-21",
+   "links": []
+  },
+  {
+   "title": "Giant Steps",
+   "kind": "Album",
+   "date": "1994-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/giant-steps/1537091522"
+    }
+   ]
+  },
+  {
+   "title": "雪の別れ",
+   "kind": "Single",
+   "date": "1993-11-01",
+   "links": []
+  },
+  {
+   "title": "軍配はどっちにあがる",
+   "kind": "Single",
+   "date": "1993-07-21",
+   "links": []
+  },
+  {
+   "title": "ありがとう",
+   "kind": "Single",
+   "date": "1992-11-06",
+   "links": []
+  },
+  {
+   "title": "HONEST",
+   "kind": "Single",
+   "date": "1992-07-22",
+   "links": []
+  },
+  {
+   "title": "六甲おろしふいた",
+   "kind": "Album",
+   "date": "1992-01-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4jcvMIdoFxTaudC3uIUWCj"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1537091900"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/151875362"
+    }
+   ]
+  },
+  {
+   "title": "格好悪いふられ方／COWBOY BLUES",
+   "kind": "Single",
+   "date": "1991-07-18",
+   "links": []
+  },
+  {
+   "title": "HOMME",
+   "kind": "Album",
+   "date": "1991-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/homme/1537093849"
+    }
+   ]
+  },
+  {
+   "title": "あいたい",
+   "kind": "Single",
+   "date": "1990-12-01",
+   "links": []
+  },
+  {
+   "title": "APOLLO",
+   "kind": "Single",
+   "date": "1990-09-07",
+   "links": []
+  },
+  {
+   "title": "dear／million kiss",
+   "kind": "Single",
+   "date": "1990-07-21",
+   "links": []
+  },
+  {
+   "title": "たわわの果実",
+   "kind": "Single",
+   "date": "1990-04-21",
+   "links": []
+  },
+  {
+   "title": "APOLLO",
+   "kind": "Album",
+   "date": "1990-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/apollo/1537093657"
+    }
+   ]
+  },
+  {
+   "title": "WE ARE TRAVELLIN' BAND",
+   "kind": "Single",
+   "date": "1989-10-25",
+   "links": []
+  },
+  {
+   "title": "redmonkey yellowfish",
+   "kind": "Album",
+   "date": "1989-10-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/red-monkey-yellow-fish/1537093245"
+    }
+   ]
+  },
+  {
+   "title": "YOU",
+   "kind": "Single",
+   "date": "1989-10-21",
+   "links": []
+  },
+  {
+   "title": "Bed Time Stories",
+   "kind": "Single",
+   "date": "1989-10-21",
+   "links": []
+  },
+  {
+   "title": "おねがい天国",
+   "kind": "Single",
+   "date": "1989-07-14",
+   "links": []
+  },
+  {
+   "title": "Sloppy Joe",
+   "kind": "Album",
+   "date": "1989-03-25",
+   "links": []
+  },
+  {
+   "title": "これから",
+   "kind": "Single",
+   "date": "1988-10-21",
+   "links": []
+  },
+  {
+   "title": "Rain (2022 Remastered)",
+   "kind": "Single",
+   "date": "1988-07-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rain-2022-remastered-single/1623756505"
+    }
+   ]
+  },
+  {
+   "title": "1234",
+   "kind": "Album",
+   "date": "1988-07-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5mtcaX7upMWaXZ7PZcK8w1"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1536892724"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/MHCL30989B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/151845802"
+    }
+   ]
+  },
+  {
+   "title": "1 2 3 4 (2024 Remastered)",
+   "kind": "Album",
+   "date": "1988-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1-2-3-4-2024-remastered/1745465939"
+    }
+   ]
+  },
+  {
+   "title": "OLYMPIC",
+   "kind": "Album",
+   "date": "1987-06-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/olympic/1536771086"
+    }
+   ]
+  },
+  {
+   "title": "AVEC",
+   "kind": "Album",
+   "date": "1986-11-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/avec/1536764096"
+    }
+   ]
+  },
+  {
+   "title": "乳房",
+   "kind": "Album",
+   "date": "1985-12-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%B9%B3%E6%88%BF/1536763993"
+    }
+   ]
+  },
+  {
+   "title": "未成年",
+   "kind": "Album",
+   "date": "1985-03-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%9C%AA%E6%88%90%E5%B9%B4/1536763642"
+    }
+   ]
+  },
+  {
+   "title": "Pleasure",
+   "kind": "Album",
+   "date": "1984-03-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/pleasure/1536771277"
+    }
+   ]
+  },
+  {
+   "title": "WAKU WAKU",
+   "kind": "Album",
+   "date": "1983-05-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/waku-waku/1536770535"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051741957659b2756ca62a51286be",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://peaceneverdies.com/"
+  },
+  {
+   "type": "official",
+   "url": "http://www.sma.co.jp/senrioe/"
+  },
+  {
+   "type": "blog",
+   "url": "http://playlog.jp/senri/blog"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/1000hometown"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/senrioe/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/SenriOe"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCi01x9o6K2G44kMw5Pmy1sw"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/41DTvjqwAz1jgZCAZ6KTJG"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/505582175"
+  },
+  {
+   "type": "amazon",
+   "url": "https://music.amazon.com/artists/B007FEKVHQ"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/3210881"
+  },
+  {
+   "type": "soundcloud",
+   "url": "https://soundcloud.com/user-144830564-561904243"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B1%9F%E5%8D%83%E9%87%8C_%28%E3%82%A2%E3%83%BC%E3%83%86%E3%82%A3%E3%82%B9%E3%83%88%29"
+  }
+ ],
+ "updated": "2026-12-16",
+ "deezer_tried": "2026-12-16",
+ "deezer_id": 3210881,
+ "jp_titles": {}
+}

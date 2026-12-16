@@ -1,0 +1,68 @@
+{
+ "id": 267,
+ "name": "三浦祐太朗",
+ "kana": "みうら ゆうたろう",
+ "roma": "Yūtarō Miura",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "東京都",
+ "qid": "Q11356520",
+ "mbid": "afdb8ff3-f4bf-436a-b32a-9769c57b21e7",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "FLOWERS",
+   "kind": "Album",
+   "date": "2018-08-01",
+   "links": []
+  },
+  {
+   "title": "Home Sweet Home!",
+   "kind": "Single",
+   "date": "2018-07-09",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3DVWssaX9SIozewgapGZJT"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1403204842"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/67498122"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.yutaro-miura.com/"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/yutaro-miura/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/yu_riff"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/yutaro_3ura"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/yutaro_3ura/"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E6%B5%A6%E7%A5%90%E5%A4%AA%E6%9C%97"
+  }
+ ],
+ "updated": "2026-12-16",
+ "deezer_tried": "2026-12-16"
+}

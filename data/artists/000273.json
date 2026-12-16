@@ -1,0 +1,37 @@
+{
+ "id": 273,
+ "name": "遼花",
+ "kana": null,
+ "roma": "Haruka",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "東京都",
+ "qid": "Q11642662",
+ "mbid": "4cff8e92-9cf7-4334-8a41-ec61a5ca0d12",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "ムネニキボウヲ",
+   "kind": "Single",
+   "date": "2008-01-16",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://haruka-official.com/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/haruka1112"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E9%81%BC%E8%8A%B1_%28%E6%AD%8C%E6%89%8B%29"
+  }
+ ],
+ "updated": "2026-12-16",
+ "deezer_tried": "2026-12-16"
+}

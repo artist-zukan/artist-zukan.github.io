@@ -1,0 +1,456 @@
+{
+ "id": 261,
+ "name": "やしきたかじん",
+ "kana": "やしき たかじん",
+ "roma": "Yashiki Takajin",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "大阪府",
+ "qid": "Q3545819",
+ "mbid": "350e428f-6990-4f2f-9f73-8a624f84a9cb",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "TAKAJIN remix ALBUM Vol.Ⅱ  acoustic piano ver.",
+   "kind": "Album",
+   "date": "2023-01-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/takajin-remix-album-vol-acoustic-piano-ver/1660491844"
+    }
+   ]
+  },
+  {
+   "title": "TAKAJIN remix ALBUM Vol.1",
+   "kind": "Album",
+   "date": "2020-10-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/takajin-remix-album-vol-1/1531649937"
+    }
+   ]
+  },
+  {
+   "title": "Single Collection1976-1982 (2)[Live]",
+   "kind": "Album",
+   "date": "2014-12-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/single-collection1976-1982-2-live/1708206687"
+    }
+   ]
+  },
+  {
+   "title": "Single Collection1976-1982 (1)",
+   "kind": "Album",
+   "date": "2014-12-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/single-collection1976-1982-1/1708212770"
+    }
+   ]
+  },
+  {
+   "title": "Takajin Yashiki The Best",
+   "kind": "Album",
+   "date": "2014-03-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/takajin-yashiki-the-best/826114944"
+    }
+   ]
+  },
+  {
+   "title": "TAKAJIN DO MY BEST オリジナル・カラオケ",
+   "kind": "Album",
+   "date": "2011-12-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/takajin-do-my-best-%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%8A%E3%83%AB-%E3%82%AB%E3%83%A9%E3%82%AA%E3%82%B1/482884627"
+    }
+   ]
+  },
+  {
+   "title": "Sonotoki No Sora",
+   "kind": "Single",
+   "date": "2010-11-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sonotoki-no-sora-single/399592455"
+    }
+   ]
+  },
+  {
+   "title": "Ballad For Woman",
+   "kind": "Album",
+   "date": "2008-09-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ballad-for-woman/1452875173"
+    }
+   ]
+  },
+  {
+   "title": "Essential Best Takajin Yashiki",
+   "kind": "Album",
+   "date": "2007-08-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/essential-best-takajin-yashiki/382578366"
+    }
+   ]
+  },
+  {
+   "title": "機動戦士ガンダム 劇場版総音楽集",
+   "kind": "Album",
+   "date": "2003-08-27",
+   "links": []
+  },
+  {
+   "title": "YASHIKI TAKAJIN 50Years Old Anniversary Special Concert",
+   "kind": "Album",
+   "date": "2000-01-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yashiki-takajin-50years-old-anniversary-special-concert/496167153"
+    }
+   ]
+  },
+  {
+   "title": "想い出にて",
+   "kind": "EP",
+   "date": "1998-06-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%83%B3%E3%81%84%E5%87%BA%E3%81%AB%E3%81%A6-ep/943355713"
+    }
+   ]
+  },
+  {
+   "title": "PROCESS",
+   "kind": "Album",
+   "date": "1997-09-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/process/496162687"
+    }
+   ]
+  },
+  {
+   "title": "惚れた弱み",
+   "kind": "EP",
+   "date": "1997-07-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%83%9A%E3%82%8C%E3%81%9F%E5%BC%B1%E3%81%BF-ep/943356867"
+    }
+   ]
+  },
+  {
+   "title": "ICHIZU new version'96",
+   "kind": "EP",
+   "date": "1996-11-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ichizu-new-version96-ep/940431962"
+    }
+   ]
+  },
+  {
+   "title": "JINX",
+   "kind": "Album",
+   "date": "1996-04-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/jinx/496161367"
+    }
+   ]
+  },
+  {
+   "title": "もしも夢が叶うならば",
+   "kind": "EP",
+   "date": "1996-03-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%82%E3%81%97%E3%82%82%E5%A4%A2%E3%81%8C%E5%8F%B6%E3%81%86%E3%81%AA%E3%82%89%E3%81%B0-ep/940429303"
+    }
+   ]
+  },
+  {
+   "title": "Ketteiban Takajin Yashiki Original Karaoke Best",
+   "kind": "Album",
+   "date": "1995-02-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ketteiban-takajin-yashiki-original-karaoke-best/665023790"
+    }
+   ]
+  },
+  {
+   "title": "Catch Me",
+   "kind": "Album",
+   "date": "1995-02-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/catch-me/665024601"
+    }
+   ]
+  },
+  {
+   "title": "泣いたら負け",
+   "kind": "EP",
+   "date": "1994-11-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B3%A3%E3%81%84%E3%81%9F%E3%82%89%E8%B2%A0%E3%81%91-ep/940426862"
+    }
+   ]
+  },
+  {
+   "title": "egoism ~天国はまだ待ってくれる~",
+   "kind": "Album",
+   "date": "1994-08-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/egoism-%E5%A4%A9%E5%9B%BD%E3%81%AF%E3%81%BE%E3%81%A0%E5%BE%85%E3%81%A3%E3%81%A6%E3%81%8F%E3%82%8C%E3%82%8B/496160359"
+    }
+   ]
+  },
+  {
+   "title": "優しい女には毒がある",
+   "kind": "EP",
+   "date": "1994-03-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%84%AA%E3%81%97%E3%81%84%E5%A5%B3%E3%81%AB%E3%81%AF%E6%AF%92%E3%81%8C%E3%81%82%E3%82%8B-ep/940430394"
+    }
+   ]
+  },
+  {
+   "title": "決定版 やしきたかじん",
+   "kind": "Album",
+   "date": "1993-11-13",
+   "links": []
+  },
+  {
+   "title": "Mood ~夢見る男のために~",
+   "kind": "EP",
+   "date": "1993-07-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mood-%E5%A4%A2%E8%A6%8B%E3%82%8B%E7%94%B7%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AB-ep/496164862"
+    }
+   ]
+  },
+  {
+   "title": "さよならが言えるまで",
+   "kind": "EP",
+   "date": "1993-06-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%95%E3%82%88%E3%81%AA%E3%82%89%E3%81%8C%E8%A8%80%E3%81%88%E3%82%8B%E3%81%BE%E3%81%A7-ep/940429299"
+    }
+   ]
+  },
+  {
+   "title": "東京",
+   "kind": "EP",
+   "date": "1993-03-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%9D%B1%E4%BA%AC-ep/940418911"
+    }
+   ]
+  },
+  {
+   "title": "泣いてもいいか",
+   "kind": "Album",
+   "date": "1992-04-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B3%A3%E3%81%84%E3%81%A6%E3%82%82%E3%81%84%E3%81%84%E3%81%8B/496163740"
+    }
+   ]
+  },
+  {
+   "title": "The Vocal",
+   "kind": "Album",
+   "date": "1989-04-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-vocal/664995347"
+    }
+   ]
+  },
+  {
+   "title": "Song & Talk Live -Wagahai Wa Kashu De Aru-",
+   "kind": "Album",
+   "date": "1988-03-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/song-talk-live-wagahai-wa-kashu-de-aru/664995192"
+    }
+   ]
+  },
+  {
+   "title": "Ichizu",
+   "kind": "Album",
+   "date": "1987-10-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ichizu/664994212"
+    }
+   ]
+  },
+  {
+   "title": "For You -Yappa Sukiyanen-",
+   "kind": "Album",
+   "date": "1986-10-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/for-you-yappa-sukiyanen/664993802"
+    }
+   ]
+  },
+  {
+   "title": "Profile",
+   "kind": "Album",
+   "date": "1981-12-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/profile/1708205499"
+    }
+   ]
+  },
+  {
+   "title": "Mobile Suit Gundam I",
+   "kind": "Album",
+   "date": "1981-03-14",
+   "links": []
+  },
+  {
+   "title": "砂の十字架",
+   "kind": "Single",
+   "date": "1981-02-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/454701047"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000011/4538182147559/"
+    }
+   ]
+  },
+  {
+   "title": "Asu ni Nareba",
+   "kind": "Album",
+   "date": "1980-01-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/asu-ni-nareba/1708205826"
+    }
+   ]
+  },
+  {
+   "title": "愛しのガール",
+   "kind": "Album",
+   "date": "1977-09-21",
+   "links": []
+  },
+  {
+   "title": "Itoshi no Girl/TAKAJIN 2",
+   "kind": "Album",
+   "date": "1977-09-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/itoshi-no-girl-takajin-2/1708205709"
+    }
+   ]
+  },
+  {
+   "title": "TAKAJIN",
+   "kind": "Album",
+   "date": "1976-10-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/takajin/1708200539"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023c430ebd81e7d2b1fc813a6c",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://yashiki-takajin.jp/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/88himajin88"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/officetakajin/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCuR5Wwh2WCKGNjbAutiOK9A"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/4rxFpYyTzH7n7GHIEgsbrd"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/158972584"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/1418267"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%84%E3%81%97%E3%81%8D%E3%81%9F%E3%81%8B%E3%81%98%E3%82%93"
+  }
+ ],
+ "updated": "2026-12-16",
+ "deezer_tried": "2026-12-16",
+ "deezer_id": 1418267,
+ "jp_titles": {}
+}

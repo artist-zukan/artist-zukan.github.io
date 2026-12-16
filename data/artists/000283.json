@@ -1,0 +1,45 @@
+{
+ "id": 283,
+ "name": "関口和之",
+ "kana": "せきぐち かずゆき",
+ "roma": "Kazuyuki Sekiguchi",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "新潟県",
+ "qid": "Q4263433",
+ "mbid": "127c08fc-f134-4e95-a982-79ffb87e54da",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "101曲桃鉄大行進 ～桃太郎電鉄オリジナル・サウンドトラック～",
+   "kind": "Album",
+   "date": "2010-01-20",
+   "links": []
+  },
+  {
+   "title": "桃太郎電鉄～SOKOZIKARA～",
+   "kind": "Album",
+   "date": "1999-12-08",
+   "links": []
+  },
+  {
+   "title": "砂金",
+   "kind": "Album",
+   "date": "1986",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.nofofon.com/yunomi/"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E9%96%A2%E5%8F%A3%E5%92%8C%E4%B9%8B"
+  }
+ ],
+ "updated": "2026-12-16",
+ "deezer_tried": "2026-12-16"
+}

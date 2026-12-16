@@ -1,0 +1,737 @@
+{
+ "id": 275,
+ "name": "なとり",
+ "kana": "なとり",
+ "roma": "Natori",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q116937090",
+ "mbid": "cad9e169-893d-4432-a23f-3aa16beb9f0e",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "pupa",
+   "kind": "Single",
+   "date": "2026-10-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5wudldAW6cMDy9nilIOT6W"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/6812643009"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRXX05815B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/1080029522"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/561626683"
+    }
+   ]
+  },
+  {
+   "title": "Puppet",
+   "kind": "Single",
+   "date": "2026-06-12",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1ERh69jnQLIhxEj1Apzk09"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/6773687711"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRXX05648B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/992251791"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/528357268"
+    }
+   ]
+  },
+  {
+   "title": "ポルターガイスト",
+   "kind": "Single",
+   "date": "2026-05-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7GNI6jmeP6Zu4LmyLisoE6"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/6769611622"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRXX05635B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/983217101"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/524837997"
+    }
+   ]
+  },
+  {
+   "title": "セレナーデ",
+   "kind": "Single",
+   "date": "2026-02-04",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1ymN40KDBnOELkKAXoGNLG"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1871971722"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRXX05513B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/905042732"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/492834141"
+    }
+   ]
+  },
+  {
+   "title": "深海",
+   "kind": "Album",
+   "date": "2026-01-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5bPtxy1zsivShMZKJVrzfF"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1858168828"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_mkyxMUTskNma8yCWpIwlIg-Gaq88Won9M"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0GGHDFK5F"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRXX05480B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/896281332"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/489241408"
+    }
+   ]
+  },
+  {
+   "title": "にわかには信じがたいものです",
+   "kind": "Single",
+   "date": "2025-10-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5hOSB14ZZ5WnsrlbtONyYo"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1844796296"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0FV85KG9Y"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRXX05421B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "非常口 逃げてみた",
+   "kind": "Single",
+   "date": "2025-08-30",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/59TRLFMumqYTvUagnwi6Zh"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1833214655"
+    }
+   ]
+  },
+  {
+   "title": "プロポーズ",
+   "kind": "Single",
+   "date": "2025-06-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6onUW6AACVL5Fl4HTGmLuq"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1815738385"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0F9FVKPVZ"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1027745596/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRXX05301B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "SPEED",
+   "kind": "Single",
+   "date": "2025-04-18",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=r2BbUBSWBAM"
+    },
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2lE5tqsTkGlvdLxkw1ESnS"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1806276946"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0F3J8NGHW"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1027441983/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRXX05246B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "DRESSING ROOM",
+   "kind": "Single",
+   "date": "2025-02-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/62vPIWYn3mQVY6U4AL7kjb"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1792131907"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/701884711"
+    }
+   ]
+  },
+  {
+   "title": "メーベル",
+   "kind": "Single",
+   "date": "2025-01-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%A1%E3%83%BC%E3%83%99%E3%83%AB-single/1789486799"
+    }
+   ]
+  },
+  {
+   "title": "ライツオフ",
+   "kind": "Single",
+   "date": "2024-12-04",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/601HzhYXeIObvXAZKJXiy3"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1780309804"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_m8gsjQHc3sFtiKN6u6_QjRpKg5rQezaU0"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A1039594734/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000034/TFDS-01105/"
+    }
+   ]
+  },
+  {
+   "title": "IN_MY_HEAD",
+   "kind": "Single",
+   "date": "2024-11-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2mtOtzHRY35jKmmfK3AU9i"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1780766323"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0DNN2HDCC"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1026331021/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRXX05138B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "いらないもの",
+   "kind": "Single",
+   "date": "2024-10-04",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3AFWkTfMAKf5T3rK32Wqhm"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1777007804"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0DLGLCFNQ"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2004925405/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRCL13057B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/663470921"
+    }
+   ]
+  },
+  {
+   "title": "メトロシティ",
+   "kind": "Single",
+   "date": "2024-09-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3CMnxRCZE31EU1UQO571bd"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1767951755"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0DGZGM1XW"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1024825294/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602475213697/"
+    }
+   ]
+  },
+  {
+   "title": "糸電話",
+   "kind": "Single",
+   "date": "2024-09-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7BJiq1ZVbcSpRzfZH6B2qH"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1766653169"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0DG5T7G2D"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1024789261/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRXX05071B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "メロドラマ",
+   "kind": "Single",
+   "date": "2024-08-30",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7qsBdy6BHYRsXg9gaHiLY3"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1764246415"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRXX05062B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/632805521"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/382707609"
+    }
+   ]
+  },
+  {
+   "title": "絶対零度",
+   "kind": "Single",
+   "date": "2024-04-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4cAgsEZlaDdg3PSH3IAgEy"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1737175334"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_lTPhAD97_8tPMGjgsCHHEHJznAhXqWFHE"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0CYPVGRK3"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1023420906/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRXX04931B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/562992732"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/352528465"
+    }
+   ]
+  },
+  {
+   "title": "劇場",
+   "kind": "Album",
+   "date": "2023-12-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2bazvx0V9FTIKmJ9biVQtc"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1718499108"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_kSUDoyyChlX3YI-IqsZnqQF9Hn-Jlknfc"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRXX04847B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/518939092"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/332497408"
+    }
+   ]
+  },
+  {
+   "title": "Sleepwalk",
+   "kind": "Single",
+   "date": "2023-12-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sleepwalk-single/1718200808"
+    }
+   ]
+  },
+  {
+   "title": "Cult.",
+   "kind": "Single",
+   "date": "2023-11-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5LB9Uee8CNhGPEIiyYOk0o"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1714208431"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/album/mb0000000003281d5b"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRXX04816B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/506532791"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/325260498"
+    }
+   ]
+  },
+  {
+   "title": "食卓",
+   "kind": "Single",
+   "date": "2023-10-13",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6oRq5ENvDdVVcn2BwNGamE"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1709430991"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1020120856/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRXX04780B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "金木犀",
+   "kind": "Single",
+   "date": "2023-08-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%87%91%E6%9C%A8%E7%8A%80-single/1701375448"
+    }
+   ]
+  },
+  {
+   "title": "エウレカ",
+   "kind": "Single",
+   "date": "2023-06-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A8%E3%82%A6%E3%83%AC%E3%82%AB-single/1691532880"
+    }
+   ]
+  },
+  {
+   "title": "フライデー・ナイト",
+   "kind": "Single",
+   "date": "2023-03-31",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6gSQqLEZ8GyWUOytxHUpJQ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/au/album/1677741186"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRXX04608B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/418674617"
+    }
+   ]
+  },
+  {
+   "title": "猿芝居",
+   "kind": "Single",
+   "date": "2023-01-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/70T4FWkth5x4r4cAfUSxR7"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1661624342"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/390628977"
+    }
+   ]
+  },
+  {
+   "title": "Overdose",
+   "kind": "Single",
+   "date": "2022-09-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1ieXthJ9zXRWqTU8ROAeJa"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1640410312"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000011/4580789504037/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/347636467"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174494cf503cef48c0439f9907b",
+ "links": [
+  {
+   "type": "x",
+   "url": "https://x.com/siritoriyowai_"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/siritoriyowai_/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@siritoriyowai_"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UC4GXMHCwmONp6XFRB5SayAg"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/6WmXWHmfBMhupyIs8MSqtu"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1645965803"
+  },
+  {
+   "type": "ytmusic",
+   "url": "https://music.youtube.com/channel/UC5hhaaGgz7LKt_abggs0qWQ"
+  },
+  {
+   "type": "amazon",
+   "url": "https://music.amazon.co.jp/artists/B0BB23ZX93"
+  },
+  {
+   "type": "line",
+   "url": "https://music.line.me/artist/mi000000001d0abc59"
+  },
+  {
+   "type": "recochoku",
+   "url": "https://recochoku.jp/artist/2002201884/"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/1731861/"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/59871352"
+  },
+  {
+   "type": "tidal",
+   "url": "https://tidal.com/artist/15078437"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%81%AA%E3%81%A8%E3%82%8A_%28%E3%82%B7%E3%83%B3%E3%82%AC%E3%83%BC%E3%82%BD%E3%83%B3%E3%82%B0%E3%83%A9%E3%82%A4%E3%82%BF%E3%83%BC%29"
+  }
+ ],
+ "updated": "2026-12-16",
+ "deezer_tried": "2026-12-16",
+ "deezer_id": 59871352,
+ "jp_titles": {
+  "2023-01-18": "猿芝居"
+ }
+}

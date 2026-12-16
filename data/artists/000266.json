@@ -1,0 +1,734 @@
+{
+ "id": 266,
+ "name": "向井太一",
+ "kana": null,
+ "roma": "Mukai Taichi",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q27917963",
+ "mbid": "859a8473-b72b-4d12-a637-aadb8efd1b26",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "34",
+   "kind": "Album",
+   "date": "2026-10-14",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/18thOLRfjElOpcs4xwPbPB"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/6808992950"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_kfmBLjH0wmmXDjiaa7n18NosNL4VzvY7Q"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/1071750862"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/558722501"
+    }
+   ]
+  },
+  {
+   "title": "Run!",
+   "kind": "Single",
+   "date": "2026-09-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/run-single/6808984419"
+    }
+   ]
+  },
+  {
+   "title": "End Roll",
+   "kind": "Single",
+   "date": "2026-03-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/end-roll-single/1880398276"
+    }
+   ]
+  },
+  {
+   "title": "404",
+   "kind": "Single",
+   "date": "2025-10-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/65T9kuDy9sSixyS7y81zMF"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1846338848"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/838405832"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/467106483"
+    }
+   ]
+  },
+  {
+   "title": "Eyes on you",
+   "kind": "Single",
+   "date": "2025-08-13",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2mrdhBxM6zmvMhWVz9AqV1"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1828626409"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/793341111"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/450001642"
+    }
+   ]
+  },
+  {
+   "title": "THE LAST",
+   "kind": "Album",
+   "date": "2023-10-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-last/1709592851"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2003802712/"
+    }
+   ]
+  },
+  {
+   "title": "ルージュ",
+   "kind": "Single",
+   "date": "2023-10-11",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1nUWMtWcOHFLlzVjFHOlIQ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1708556972"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_nbXMJAM37p-BZQ15WWHsSJAlZ3beHQ2mw"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0CJLGWRDH"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/album/mb000000000319517e"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A1029720621/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VEAWA-42036/"
+    }
+   ]
+  },
+  {
+   "title": "ソウル・ギャラクシー/Cosmos",
+   "kind": "Single",
+   "date": "2023-07-26",
+   "links": []
+  },
+  {
+   "title": "CANVAS",
+   "kind": "Album",
+   "date": "2023-06-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/canvas-ep/1692528318"
+    }
+   ]
+  },
+  {
+   "title": "Cosmos",
+   "kind": "Single",
+   "date": "2023-04-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cosmos-single/1682190690"
+    }
+   ]
+  },
+  {
+   "title": "Pilot",
+   "kind": "Single",
+   "date": "2022-10-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/pilot-single/1646171031"
+    }
+   ]
+  },
+  {
+   "title": "Fun!",
+   "kind": "Single",
+   "date": "2022-08-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fun-single/1636800509"
+    }
+   ]
+  },
+  {
+   "title": "ANTIDOTE",
+   "kind": "Album",
+   "date": "2022-05-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1617067011"
+    }
+   ]
+  },
+  {
+   "title": "Special Seat",
+   "kind": "Single",
+   "date": "2022-03-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1612435663"
+    }
+   ]
+  },
+  {
+   "title": "GIMME THAT",
+   "kind": "Single",
+   "date": "2021-11-12",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/68fgyMmy2hdpAa0rqzCUFE"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1592037628"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/584373742"
+    }
+   ]
+  },
+  {
+   "title": "Bravest",
+   "kind": "Single",
+   "date": "2021-10-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1588026139"
+    }
+   ]
+  },
+  {
+   "title": "DOORS",
+   "kind": "EP",
+   "date": "2021-09-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1582946021"
+    }
+   ]
+  },
+  {
+   "title": "Don't Lie (English ver.)",
+   "kind": "Single",
+   "date": "2021-07-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dont-lie-english-ver-single/1575516014"
+    }
+   ]
+  },
+  {
+   "title": "PARK",
+   "kind": "EP",
+   "date": "2021-06-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2mjPclwpjwdXZCTKYkKbrg"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1569109426"
+    }
+   ]
+  },
+  {
+   "title": "COLORLESS",
+   "kind": "Album",
+   "date": "2021-04-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/colorless/1556776965"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000100/TFXX86755B00Z_48/"
+    }
+   ]
+  },
+  {
+   "title": "Colorless",
+   "kind": "Single",
+   "date": "2021-03-17",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000100/TFXX00659B00Z_48/"
+    }
+   ]
+  },
+  {
+   "title": "BABY CAKES",
+   "kind": "Single",
+   "date": "2021-02-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/baby-cakes-single/1553515780"
+    }
+   ]
+  },
+  {
+   "title": "Love Is Life",
+   "kind": "Single",
+   "date": "2021-01-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-is-life-single/1549192590"
+    }
+   ]
+  },
+  {
+   "title": "Get Loud",
+   "kind": "Single",
+   "date": "2020-12-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/get-loud-single/1551586899"
+    }
+   ]
+  },
+  {
+   "title": "Supplement",
+   "kind": "EP",
+   "date": "2020-07-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5jU3YXoizgn34ejHwGxJQ6"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1551586661"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/204319772"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/171870904"
+    }
+   ]
+  },
+  {
+   "title": "tell me tell me (remix e.p.)",
+   "kind": "EP",
+   "date": "2020-07-03",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5DIH2kDUIxz86VfU1uGcBJ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1519143306"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/ANTCD-A0000001843/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/503982431"
+    }
+   ]
+  },
+  {
+   "title": "Savage Tour 2019 (Video Album)",
+   "kind": "Album",
+   "date": "2020-06-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/savage-tour-2019-video-album/1517378810"
+    }
+   ]
+  },
+  {
+   "title": "SAVAGE TOUR 2019",
+   "kind": "Album",
+   "date": "2020-06-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/savage-tour-2019/1551591309"
+    }
+   ]
+  },
+  {
+   "title": "tell me tell me",
+   "kind": "Single",
+   "date": "2020-03-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1504610896"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/ANTCD-A0000001301_F/"
+    }
+   ]
+  },
+  {
+   "title": "SAVAGE",
+   "kind": "Album",
+   "date": "2019-08-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0xayxf1WqzW8OsRPxordHF"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/savage/1551590137"
+    }
+   ]
+  },
+  {
+   "title": "27",
+   "kind": "EP",
+   "date": "2019-06-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6FmoYHyGQeP3UX2SshiKaZ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/27/1463489966"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/TFDS00539B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "道",
+   "kind": "Single",
+   "date": "2019-02-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%81%93-single/1551586675"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000034/TFDS-00520_F/"
+    }
+   ]
+  },
+  {
+   "title": "PURE",
+   "kind": "Album",
+   "date": "2018-10-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/pure/1551590122"
+    }
+   ]
+  },
+  {
+   "title": "Rock Wit'cha",
+   "kind": "Single",
+   "date": "2018-10-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rock-witcha-single/1436660500"
+    }
+   ]
+  },
+  {
+   "title": "リセット",
+   "kind": "Single",
+   "date": "2018-09-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%AA%E3%82%BB%E3%83%83%E3%83%88-single/1551586009"
+    }
+   ]
+  },
+  {
+   "title": "Reset",
+   "kind": "Single",
+   "date": "2018-09-26",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7t25ExbOaZGwNRn96WRpft"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1551586009"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/204316542"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/171865192"
+    }
+   ]
+  },
+  {
+   "title": "Crazy",
+   "kind": "Single",
+   "date": "2018-08-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/crazy-single/1551586671"
+    }
+   ]
+  },
+  {
+   "title": "Love",
+   "kind": "EP",
+   "date": "2018-06-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-ep/1551586817"
+    }
+   ]
+  },
+  {
+   "title": "Siren",
+   "kind": "Single",
+   "date": "2018-05-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/siren-single/1551586667"
+    }
+   ]
+  },
+  {
+   "title": "Period(過程)",
+   "kind": "Single",
+   "date": "2018-03-28",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3N7RPchk7SE5zHGxPbB2Ij"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1478104492"
+    }
+   ]
+  },
+  {
+   "title": "Blue",
+   "kind": "Album",
+   "date": "2017-11-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/blue/1551589309"
+    }
+   ]
+  },
+  {
+   "title": "空 (feat. SALU)",
+   "kind": "Single",
+   "date": "2017-10-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%A9%BA-feat-salu-single/1551586765"
+    }
+   ]
+  },
+  {
+   "title": "PLAY",
+   "kind": "EP",
+   "date": "2017-07-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7DsVqC86fLKmKz5EFI4KFa"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1268565593"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/204319672"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/171870894"
+    }
+   ]
+  },
+  {
+   "title": "FLY",
+   "kind": "Single",
+   "date": "2017-07-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fly-single/1551586002"
+    }
+   ]
+  },
+  {
+   "title": "24",
+   "kind": "EP",
+   "date": "2016-11-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4hjLQ8EXoOGWZ9h4TpBW5k"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1551586195"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_lii3TWgyn103OA_oKTQ5S4eeiiEO497n8"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.com/albums/B073LR2DD3"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/204316672"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/171869373"
+    }
+   ]
+  },
+  {
+   "title": "POOL",
+   "kind": "EP",
+   "date": "2016-03-30",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051742e28bb67900953623ad13eb2",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://taichimukai.com/"
+  },
+  {
+   "type": "official",
+   "url": "http://www.toysfactory.co.jp/artist/taichimukai"
+  },
+  {
+   "type": "blog",
+   "url": "http://mukaitaichi.tumblr.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/taichi313"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/taichi313/"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/2oNStf3CKKLM5lnzELWMcH"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1171325640"
+  },
+  {
+   "type": "ytmusic",
+   "url": "https://music.youtube.com/channel/UCdKKyyzAEzwV6cLcYetJcmQ"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/13678539"
+  },
+  {
+   "type": "soundcloud",
+   "url": "https://soundcloud.com/taichi-mukai"
+  }
+ ],
+ "updated": "2026-12-16",
+ "deezer_tried": "2026-12-16",
+ "deezer_id": 13678539,
+ "jp_titles": {}
+}

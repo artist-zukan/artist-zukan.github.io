@@ -1,0 +1,734 @@
+{
+ "id": 260,
+ "name": "冨岡愛",
+ "kana": null,
+ "roma": "Tomioka Ai",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q128839563",
+ "mbid": "08989226-0b4a-489e-9227-870d057f381e",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "君の名前は僕の運命",
+   "kind": "EP",
+   "date": "2026-12-09",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4AI3sNEGRvEAwDB5crS8YX"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/6837174756"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VEAWA-46145/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/1155965311"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/582508136"
+    }
+   ]
+  },
+  {
+   "title": "Kimi no Namae wa Boku no Unmei",
+   "kind": "EP",
+   "date": "2026-12-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kimi-no-namae-wa-boku-no-unmei-ep/6837174756"
+    }
+   ]
+  },
+  {
+   "title": "dream catcher",
+   "kind": "Single",
+   "date": "2026-10-14",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2wQ2QRfl6DinYvIFccJcIK"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/6815903166"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/1110743412"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/566075893"
+    }
+   ]
+  },
+  {
+   "title": "ジレンマ",
+   "kind": "Single",
+   "date": "2026-07-08",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1h502uHuskoBcH4OVXDgrL"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/6781959651"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/1013113631"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/536673604"
+    }
+   ]
+  },
+  {
+   "title": "dilemma",
+   "kind": "Single",
+   "date": "2026-07-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dilemma-single/6781959651"
+    }
+   ]
+  },
+  {
+   "title": "soulmate",
+   "kind": "Single",
+   "date": "2026-05-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7IvRAnzxwgSEotdaZW4BmR"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/6767479115"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/981801081"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/524542422"
+    }
+   ]
+  },
+  {
+   "title": "Ai ga Tokenai Uchini",
+   "kind": "Album",
+   "date": "2026-02-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ai-ga-tokenai-uchini/1875776789"
+    }
+   ]
+  },
+  {
+   "title": "愛'sCREAM",
+   "kind": "Album",
+   "date": "2025-11-12",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2I62hjBzWalinKVugFqV9C"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1844258684"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-66102_F/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/846379142"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/470272111"
+    }
+   ]
+  },
+  {
+   "title": "Ai'sCREAM",
+   "kind": "Album",
+   "date": "2025-11-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/aiscream/1844258684"
+    }
+   ]
+  },
+  {
+   "title": "We Wish You a Merry Christmas",
+   "kind": "Single",
+   "date": "2025-11-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1847768674"
+    }
+   ]
+  },
+  {
+   "title": "beat up",
+   "kind": "Single",
+   "date": "2025-10-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6kp2Nv24kf6nWdpm92EUVL"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/beat-up-single/1839397068"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/461344166"
+    }
+   ]
+  },
+  {
+   "title": "delulu",
+   "kind": "Single",
+   "date": "2025-09-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/ca/album/1834861290"
+    }
+   ]
+  },
+  {
+   "title": "HEART BEAT",
+   "kind": "Single",
+   "date": "2025-07-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1kG2S3SMYAeLSmZnmHu9L5"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/heart-beat-single/1823578069"
+    }
+   ]
+  },
+  {
+   "title": "New Style",
+   "kind": "Single",
+   "date": "2025-04-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4mx79mEF8LR3zhBj3PBqws"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/new-style-single/1806982653"
+    }
+   ]
+  },
+  {
+   "title": "ホ食堂~時空を超えた恋のシェフ (Original Television Soundtrack) Pt.4",
+   "kind": "Single",
+   "date": "2025-04-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%9B%E9%A3%9F%E5%A0%82-%E6%99%82%E7%A9%BA%E3%82%92%E8%B6%85%E3%81%88%E3%81%9F%E6%81%8B%E3%81%AE%E3%82%B7%E3%82%A7%E3%83%95-original-television-soundtrack-pt-4/1805798526"
+    }
+   ]
+  },
+  {
+   "title": "Heo's Diner (Original Television Soundtrack) Pt.4",
+   "kind": "Single",
+   "date": "2025-04-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/58xR37cltDjvD8UBHT5iRk"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1805800633"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/735997331"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/427497471"
+    }
+   ]
+  },
+  {
+   "title": "強く儚い者たち",
+   "kind": "Single",
+   "date": "2025-03-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0ipQwAQgbHjJ6cYMblZ2eZ"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/722471711"
+    }
+   ]
+  },
+  {
+   "title": "Tsuyoku Hakanai Mono Tachi",
+   "kind": "Single",
+   "date": "2025-03-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tsuyoku-hakanai-mono-tachi-single/1799628756"
+    }
+   ]
+  },
+  {
+   "title": "Karoyakani",
+   "kind": "Single",
+   "date": "2025-02-26",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/64tPner7mjMdAa9rdh3snq"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/karoyakani-single/1795359623"
+    }
+   ]
+  },
+  {
+   "title": "劣り",
+   "kind": "Single",
+   "date": "2025-01-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1TJBWBQNX5pSmA8FO6PK7f"
+    }
+   ]
+  },
+  {
+   "title": "Otori",
+   "kind": "Single",
+   "date": "2025-01-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/otori-single/1789739086"
+    }
+   ]
+  },
+  {
+   "title": "MAYBE",
+   "kind": "Single",
+   "date": "2024-11-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4gaItpJGeLgMwj0qDF4EXc"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1778120937"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VE3WT-11368/"
+    }
+   ]
+  },
+  {
+   "title": "Blue Spot",
+   "kind": "Album",
+   "date": "2024-10-08",
+   "links": []
+  },
+  {
+   "title": "Missing you",
+   "kind": "Single",
+   "date": "2024-09-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3ybq9eU0eKGGdLHIJBIMY5"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/missing-you-single/1766011334"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VE3WT-11253/"
+    }
+   ]
+  },
+  {
+   "title": "グッバイバイ",
+   "kind": "Single",
+   "date": "2024-09-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1765051924"
+    }
+   ]
+  },
+  {
+   "title": "Good bye-bye (feat. BIG Naughty)",
+   "kind": "Single",
+   "date": "2024-09-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/good-bye-bye-feat-big-naughty-single/1765051924"
+    }
+   ]
+  },
+  {
+   "title": "Good bye-bye",
+   "kind": "EP",
+   "date": "2024-08-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/good-bye-bye-ep/1760719588"
+    }
+   ]
+  },
+  {
+   "title": "ジェラシー",
+   "kind": "Single",
+   "date": "2024-07-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0TNG30qasdYyxHrkUdNdwn"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VE3WT-11154/"
+    }
+   ]
+  },
+  {
+   "title": "Jealousy",
+   "kind": "Single",
+   "date": "2024-07-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/jealousy-single/1757978527"
+    }
+   ]
+  },
+  {
+   "title": "Ashes",
+   "kind": "Single",
+   "date": "2024-05-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6LmkkkXUI3esLEAEdJYUA3"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1747479100"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/589448782"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/364219004"
+    }
+   ]
+  },
+  {
+   "title": "アイワナ",
+   "kind": "Single",
+   "date": "2024-05-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4gQj6lDm5qp4EcQT5vpXT4"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VE3WT-11016/"
+    }
+   ]
+  },
+  {
+   "title": "I Wanna",
+   "kind": "Single",
+   "date": "2024-05-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-wanna-single/1743889869"
+    }
+   ]
+  },
+  {
+   "title": "恋する惑星「アナタ」",
+   "kind": "Single",
+   "date": "2024-02-14",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5TNZnI8zAugK1q0hdhjSvx"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1727966226"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VEAHD-13052_F/"
+    }
+   ]
+  },
+  {
+   "title": "Koi suru Wakusei \"Anata\"",
+   "kind": "Single",
+   "date": "2024-02-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/koi-suru-wakusei-anata-single/1727966226"
+    }
+   ]
+  },
+  {
+   "title": "愛 need your love",
+   "kind": "Single",
+   "date": "2023-11-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7aNVI1dGbfpGZUQV0zkPRa"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VE3WT-10722/"
+    }
+   ]
+  },
+  {
+   "title": "Ai Need Your Love",
+   "kind": "Single",
+   "date": "2023-11-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ai-need-your-love-single/1716297395"
+    }
+   ]
+  },
+  {
+   "title": "グッバイバイ",
+   "kind": "Single",
+   "date": "2023-09-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0FEsV7e0t6gkGx3BONPDXa"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1760719588"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VE3WT-10599/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/485385085"
+    }
+   ]
+  },
+  {
+   "title": "Good bye-bye",
+   "kind": "Single",
+   "date": "2023-09-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/good-bye-bye-single/1705659334"
+    }
+   ]
+  },
+  {
+   "title": "ぷれぜんと。",
+   "kind": "Single",
+   "date": "2022-08-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6NHx7AxKxgKwdlsZHky4h0"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VE3WA-19904/"
+    }
+   ]
+  },
+  {
+   "title": "Present",
+   "kind": "Single",
+   "date": "2022-08-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/present-single/1638643039"
+    }
+   ]
+  },
+  {
+   "title": "らしくないよね。",
+   "kind": "Single",
+   "date": "2022-06-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0gsjcCxHtB1RsMRd0R9hnB"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VE3WA-19756/"
+    }
+   ]
+  },
+  {
+   "title": "Rashikunaiyone.",
+   "kind": "Single",
+   "date": "2022-06-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rashikunaiyone-single/1628041121"
+    }
+   ]
+  },
+  {
+   "title": "ラプンツェル",
+   "kind": "Single",
+   "date": "2022-04-28",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4U0iZAEJ0yg0FPE9gtSSmp"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1611517924"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000186/4582648872028/"
+    }
+   ]
+  },
+  {
+   "title": "あなたは懐メロ",
+   "kind": "Single",
+   "date": "2022-02-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4NZ4HEPE8RUZKJHHyy4Flu"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VE3WA-19609/"
+    }
+   ]
+  },
+  {
+   "title": "Anata wa Natsumelo",
+   "kind": "Single",
+   "date": "2022-02-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/anata-wa-natsumelo-single/1608866793"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051744cf5b439d89eb359be8504e2",
+ "links": [
+  {
+   "type": "x",
+   "url": "https://x.com/tomiokaai_1006"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/tomiokaai/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@tomiokaai"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCrHlC-EYZcMfXUa50CiYFHQ"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/28uwiPI48qGWTiPz6Zgnwi"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1607806781"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/1538663/"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/199334787"
+  },
+  {
+   "type": "tidal",
+   "url": "https://tidal.com/artist/45439801"
+  }
+ ],
+ "updated": "2026-12-16",
+ "deezer_tried": "2026-12-16",
+ "deezer_id": 199334787,
+ "jp_titles": {
+  "2022-04-28": "ラプンツェル"
+ }
+}

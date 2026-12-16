@@ -1,0 +1,60 @@
+{
+ "id": 264,
+ "name": "藤井尚之",
+ "kana": "ふじい なおゆき",
+ "roma": "Fujii Naoyuki",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q11622763",
+ "mbid": "523e98d2-ac8d-4d32-9c5a-2833ed0c71e3",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "Rainy Street Blues",
+   "kind": "Single",
+   "date": "1999-04-21",
+   "links": []
+  },
+  {
+   "title": "BLOW SESSION",
+   "kind": "Album",
+   "date": "1989-02-28",
+   "links": []
+  },
+  {
+   "title": "クローム・メタリック",
+   "kind": "Single",
+   "date": "1988-12-27",
+   "links": []
+  },
+  {
+   "title": "Manhatten",
+   "kind": "Single",
+   "date": "1988-04-21",
+   "links": []
+  },
+  {
+   "title": "NATURALLY",
+   "kind": "Album",
+   "date": "1987-10-21",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0284960e96c4f18056703cdc88",
+ "links": [
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/0Z7JM0rEJJAKuuBQIJZr1E"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/11413344"
+  }
+ ],
+ "updated": "2026-12-16",
+ "deezer_tried": "2026-12-16",
+ "deezer_id": 11413344,
+ "jp_titles": {}
+}
