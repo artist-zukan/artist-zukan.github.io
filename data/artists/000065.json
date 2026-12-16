@@ -1,0 +1,747 @@
+{
+ "id": 65,
+ "name": "鬼束ちひろ",
+ "kana": "おにつか ちひろ",
+ "roma": "Chihiro Onitsuka",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "宮崎県",
+ "qid": "Q435525",
+ "mbid": "e7dc32a7-4bdf-428e-bcd5-b2c3c1ccf0a1",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "UN AMNESIAC GIRL -First Code [2000-2003]-",
+   "kind": "Album",
+   "date": "2024-03-27",
+   "links": []
+  },
+  {
+   "title": "BLACK FANTASIA",
+   "kind": "Album",
+   "date": "2024-03-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/black-fantasia/1779673488"
+    }
+   ]
+  },
+  {
+   "title": "青春の影",
+   "kind": "Single",
+   "date": "2024-03-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5Fz5wQMoGgR56woB2osZwZ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1733158925"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602465263299/"
+    }
+   ]
+  },
+  {
+   "title": "Seishun No Kage",
+   "kind": "Single",
+   "date": "2024-03-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/seishun-no-kage-single/1733158925"
+    }
+   ]
+  },
+  {
+   "title": "スロウダンス",
+   "kind": "Single",
+   "date": "2021-02-24",
+   "links": []
+  },
+  {
+   "title": "Slow Dance",
+   "kind": "Single",
+   "date": "2021-02-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/slow-dance-single/1552343066"
+    }
+   ]
+  },
+  {
+   "title": "HYSTERIA",
+   "kind": "Album",
+   "date": "2020-11-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hysteria/1537047147"
+    }
+   ]
+  },
+  {
+   "title": "Yakeru Kawa",
+   "kind": "Single",
+   "date": "2020-10-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yakeru-kawa-single/1533615869"
+    }
+   ]
+  },
+  {
+   "title": "Yuutsu Na Taiyou Taikutsu Na Tsuki",
+   "kind": "Single",
+   "date": "2020-09-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yuutsu-na-taiyou-taikutsu-na-tsuki-single/1529587823"
+    }
+   ]
+  },
+  {
+   "title": "Kakikakenotegami",
+   "kind": "Single",
+   "date": "2020-06-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kakikakenotegami-single/1516980142"
+    }
+   ]
+  },
+  {
+   "title": "REQUIEM AND SILENCE",
+   "kind": "Album",
+   "date": "2020-02-20",
+   "links": []
+  },
+  {
+   "title": "End of the World",
+   "kind": "Single",
+   "date": "2019-03-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/end-of-the-world-single/1455815536"
+    }
+   ]
+  },
+  {
+   "title": "ヒナギク",
+   "kind": "Single",
+   "date": "2018-08-22",
+   "links": []
+  },
+  {
+   "title": "Hinagiku",
+   "kind": "EP",
+   "date": "2018-08-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hinagiku-ep/1421783791"
+    }
+   ]
+  },
+  {
+   "title": "Tiny Screams",
+   "kind": "Album",
+   "date": "2017-06-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tiny-screams/1244709410"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VIZL-1193_F/"
+    }
+   ]
+  },
+  {
+   "title": "シンドローム",
+   "kind": "Album",
+   "date": "2017-02-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1195745019"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-64691_F/"
+    }
+   ]
+  },
+  {
+   "title": "Syndrome",
+   "kind": "Album",
+   "date": "2017-02-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/syndrome/1195745019"
+    }
+   ]
+  },
+  {
+   "title": "good bye my love",
+   "kind": "Single",
+   "date": "2016-11-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/good-bye-my-love-ep/1166782251"
+    }
+   ]
+  },
+  {
+   "title": "スター・ライト・レター",
+   "kind": "Single",
+   "date": "2015-04-30",
+   "links": []
+  },
+  {
+   "title": "TRICKY SISTERS MAGIC BURGER",
+   "kind": "Album",
+   "date": "2014-09-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tricky-sisters-magic-burger/906978173"
+    }
+   ]
+  },
+  {
+   "title": "祈りが言葉に変わる頃",
+   "kind": "Single",
+   "date": "2014-05-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%A5%88%E3%82%8A%E3%81%8C%E8%A8%80%E8%91%89%E3%81%AB%E5%A4%89%E3%82%8F%E3%82%8B%E9%A0%83-single/877475606"
+    }
+   ]
+  },
+  {
+   "title": "This Silence Is Mine／あなたとSciencE",
+   "kind": "Single",
+   "date": "2013-12-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/this-silence-is-mine-%E3%81%82%E3%81%AA%E3%81%9F%E3%81%A8science-single/770331637"
+    }
+   ]
+  },
+  {
+   "title": "Insomnia (Deluxe Edition)",
+   "kind": "Album",
+   "date": "2013-12-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/insomnia-deluxe-edition/1445885064"
+    }
+   ]
+  },
+  {
+   "title": "GOOD BYE TRAIN 〜All Time Best 2000-2013",
+   "kind": "Album",
+   "date": "2013-12-18",
+   "links": []
+  },
+  {
+   "title": "The Best 3 Onitsuka Chihiro",
+   "kind": "Single",
+   "date": "2013-07-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-best-3-onitsuka-chihiro-single/1445313092"
+    }
+   ]
+  },
+  {
+   "title": "悪戯道化師",
+   "kind": "Single",
+   "date": "2013-05-08",
+   "links": []
+  },
+  {
+   "title": "悪戯道化師(いたずらピエロ)",
+   "kind": "Single",
+   "date": "2013-03-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%82%AA%E6%88%AF%E9%81%93%E5%8C%96%E5%B8%AB-%E3%81%84%E3%81%9F%E3%81%9A%E3%82%89%E3%83%94%E3%82%A8%E3%83%AD-single/615935714"
+    }
+   ]
+  },
+  {
+   "title": "FAMOUS MICROPHONE",
+   "kind": "Album",
+   "date": "2012-05-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/famous-microphone/528222563"
+    }
+   ]
+  },
+  {
+   "title": "剣と楓",
+   "kind": "Album",
+   "date": "2011-04-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%89%A3%E3%81%A8%E6%A5%93/429392024"
+    }
+   ]
+  },
+  {
+   "title": "青い鳥",
+   "kind": "Single",
+   "date": "2011-04-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%9D%92%E3%81%84%E9%B3%A5-single/426335338"
+    }
+   ]
+  },
+  {
+   "title": "ONE OF PILLARS 〜BEST OF CHIHIRO ONITSUKA 2000-2010〜",
+   "kind": "Album",
+   "date": "2010-04-28",
+   "links": []
+  },
+  {
+   "title": "陽炎",
+   "kind": "Single",
+   "date": "2009-09-02",
+   "links": []
+  },
+  {
+   "title": "帰り路をなくして",
+   "kind": "Single",
+   "date": "2009-07-22",
+   "links": []
+  },
+  {
+   "title": "X / ラストメロディー",
+   "kind": "Single",
+   "date": "2009-05-20",
+   "links": []
+  },
+  {
+   "title": "X / Last Melody",
+   "kind": "Single",
+   "date": "2009-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/x-last-melody-single/1444854369"
+    }
+   ]
+  },
+  {
+   "title": "Kagerou",
+   "kind": "Single",
+   "date": "2009-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kagerou-single/1444842831"
+    }
+   ]
+  },
+  {
+   "title": "Kaerimichiwo Nakushite",
+   "kind": "Single",
+   "date": "2009-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kaerimichiwo-nakushite-single/1444998476"
+    }
+   ]
+  },
+  {
+   "title": "DOROTHY",
+   "kind": "Album",
+   "date": "2009-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dorothy/1443716300"
+    }
+   ]
+  },
+  {
+   "title": "蛍",
+   "kind": "Single",
+   "date": "2008-07-09",
+   "links": []
+  },
+  {
+   "title": "Hotaru",
+   "kind": "Single",
+   "date": "2008-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hotaru-single/1444312218"
+    }
+   ]
+  },
+  {
+   "title": "LAS VEGAS",
+   "kind": "Album",
+   "date": "2007-10-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/las-vegas/1444210027"
+    }
+   ]
+  },
+  {
+   "title": "僕等 バラ色の日々",
+   "kind": "Single",
+   "date": "2007-09-19",
+   "links": []
+  },
+  {
+   "title": "Bokura Barairono Hibi",
+   "kind": "Single",
+   "date": "2007-09-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bokura-barairono-hibi-single/1445017188"
+    }
+   ]
+  },
+  {
+   "title": "everyhome",
+   "kind": "Single",
+   "date": "2007-05-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/everyhome-ep/1446592156"
+    }
+   ]
+  },
+  {
+   "title": "SINGLES 2000-2003",
+   "kind": "Album",
+   "date": "2005-09-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/28Of4NVBtca4ZCGdODXgnA"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1440627632"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/52295802"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/191214324"
+    }
+   ]
+  },
+  {
+   "title": "育つ雑草",
+   "kind": "EP",
+   "date": "2005-07-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%82%B2%E3%81%A4%E9%9B%91%E8%8D%89-ep/1444874031"
+    }
+   ]
+  },
+  {
+   "title": "the ultimate collection",
+   "kind": "Album",
+   "date": "2004-12-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-ultimate-collection/1440785199"
+    }
+   ]
+  },
+  {
+   "title": "育つ雑草",
+   "kind": "Single",
+   "date": "2004-10-27",
+   "links": []
+  },
+  {
+   "title": "私とワルツを",
+   "kind": "Single",
+   "date": "2003-11-27",
+   "links": []
+  },
+  {
+   "title": "Watashi To Waltz Wo",
+   "kind": "Single",
+   "date": "2003-11-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/watashi-to-waltz-wo-single/1444320310"
+    }
+   ]
+  },
+  {
+   "title": "いい日旅立ち・西へ",
+   "kind": "Single",
+   "date": "2003-10-29",
+   "links": []
+  },
+  {
+   "title": "Ii Hi Tabidachi - Nishi E",
+   "kind": "Single",
+   "date": "2003-10-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ii-hi-tabidachi-nishi-e-single/1444320529"
+    }
+   ]
+  },
+  {
+   "title": "Beautiful Fighter",
+   "kind": "Single",
+   "date": "2003-08-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/beautiful-fighter-ep/1445308111"
+    }
+   ]
+  },
+  {
+   "title": "Sign",
+   "kind": "Single",
+   "date": "2003-05-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sign-single/1444435144"
+    }
+   ]
+  },
+  {
+   "title": "Sugar High",
+   "kind": "Album",
+   "date": "2002-12-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sugar-high/1444161601"
+    }
+   ]
+  },
+  {
+   "title": "This Armor",
+   "kind": "Album",
+   "date": "2002-03-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/this-armor/1444170926"
+    }
+   ]
+  },
+  {
+   "title": "流星群",
+   "kind": "Single",
+   "date": "2002-02-06",
+   "links": []
+  },
+  {
+   "title": "Ryuseigun",
+   "kind": "Single",
+   "date": "2002-02-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ryuseigun-single/1445303414"
+    }
+   ]
+  },
+  {
+   "title": "infection / LITTLE BEAT RIFLE",
+   "kind": "Single",
+   "date": "2001-09-07",
+   "links": []
+  },
+  {
+   "title": "Infection",
+   "kind": "Single",
+   "date": "2001-09-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/infection-single/1445312947"
+    }
+   ]
+  },
+  {
+   "title": "INSOMNIA",
+   "kind": "Album",
+   "date": "2001-03-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/insomnia/1444158901"
+    }
+   ]
+  },
+  {
+   "title": "眩暈／edge",
+   "kind": "Single",
+   "date": "2001-02-09",
+   "links": []
+  },
+  {
+   "title": "Memai",
+   "kind": "EP",
+   "date": "2001-02-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/memai-ep/1444320315"
+    }
+   ]
+  },
+  {
+   "title": "Cage",
+   "kind": "Single",
+   "date": "2000-11-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cage-single/1445312359"
+    }
+   ]
+  },
+  {
+   "title": "月光",
+   "kind": "Single",
+   "date": "2000-08-09",
+   "links": []
+  },
+  {
+   "title": "Gekkou",
+   "kind": "Single",
+   "date": "2000-08-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/gekkou-single/1445312602"
+    }
+   ]
+  },
+  {
+   "title": "シャイン",
+   "kind": "Single",
+   "date": "2000-02-09",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5t5vHQw0kP4i9QBz5tOZ23"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1445302072"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/52316372"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/191214369"
+    }
+   ]
+  },
+  {
+   "title": "Shine",
+   "kind": "Single",
+   "date": "2000-02-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shine-single/1445302072"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051742396c494607b88ff1cf265d4",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://www.onitsuka-chihiro.jp/"
+  },
+  {
+   "type": "official",
+   "url": "https://www.universal-music.co.jp/chihiro-onitsuka/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/CHIHIROID1980"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/onitsukachihiro"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/onitsukachihiro/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/onitsukachihiro.official"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCugqe_jjVjIOVgDdtBLAVjA"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/4NXiJRheKGsTycUmPwtwSP"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/74569179"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E9%AC%BC%E6%9D%9F%E3%81%A1%E3%81%B2%E3%82%8D"
+  }
+ ],
+ "updated": "2026-12-16"
+}

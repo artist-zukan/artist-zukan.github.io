@@ -1,0 +1,371 @@
+{
+ "id": 88,
+ "name": "米倉利紀",
+ "kana": "よねくらとしのり",
+ "roma": "Yonekura Toshinori",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q3543896",
+ "mbid": "c7b5d567-cc03-4b92-a909-9131e21c5e24",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "yone's BODY & SOUL",
+   "kind": "Album",
+   "date": "2025-03-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5mUIAfEdgftDvG4CEGewpg"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1804641978"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/A10302B0011540963W/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/733353851"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/426392552"
+    }
+   ]
+  },
+  {
+   "title": "Single Collection I 1992-1996",
+   "kind": "Album",
+   "date": "2025-03-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/09HgmyWQjMpf4B4pr1Ld4d"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1804640063"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/A10302B00115263485/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/733281651"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/426369798"
+    }
+   ]
+  },
+  {
+   "title": "orange GORILLA",
+   "kind": "Album",
+   "date": "2025-02-26",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1FLDg0m4JFuOb6rBcB0Ubz"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1786532230"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/686394201"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/406984086"
+    }
+   ]
+  },
+  {
+   "title": "green GIRAFFE",
+   "kind": "Album",
+   "date": "2021-01-20",
+   "links": []
+  },
+  {
+   "title": "pink ELEPHANT",
+   "kind": "Album",
+   "date": "2020-01-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7nAUGu8bwg4wWQcMlJQ1pj"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1492254002"
+    }
+   ]
+  },
+  {
+   "title": "analog",
+   "kind": "Album",
+   "date": "2019-01-23",
+   "links": []
+  },
+  {
+   "title": "smoky rich",
+   "kind": "Album",
+   "date": "2017-02-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1190007737"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000016/TKCA-74468/"
+    }
+   ]
+  },
+  {
+   "title": "switch",
+   "kind": "Album",
+   "date": "2016-02-03",
+   "links": []
+  },
+  {
+   "title": "うたびと",
+   "kind": "Album",
+   "date": "2015-08-26",
+   "links": []
+  },
+  {
+   "title": "streamline",
+   "kind": "Album",
+   "date": "2015-01-21",
+   "links": []
+  },
+  {
+   "title": "rough lux",
+   "kind": "Album",
+   "date": "2014-02-12",
+   "links": []
+  },
+  {
+   "title": "sTYle72",
+   "kind": "Album",
+   "date": "2013-02-13",
+   "links": []
+  },
+  {
+   "title": "through you",
+   "kind": "Album",
+   "date": "2012-06-27",
+   "links": []
+  },
+  {
+   "title": "sensitive sources",
+   "kind": "Album",
+   "date": "2009-10-21",
+   "links": []
+  },
+  {
+   "title": "samurai quality",
+   "kind": "Album",
+   "date": "2007-09-19",
+   "links": []
+  },
+  {
+   "title": "fall back",
+   "kind": "Album",
+   "date": "2006-08-23",
+   "links": []
+  },
+  {
+   "title": "sang my thang",
+   "kind": "Album",
+   "date": "2005-08-24",
+   "links": []
+  },
+  {
+   "title": "with you",
+   "kind": "Album",
+   "date": "2003-02-26",
+   "links": []
+  },
+  {
+   "title": "roots of style",
+   "kind": "Album",
+   "date": "2002-03-13",
+   "links": []
+  },
+  {
+   "title": "passióne",
+   "kind": "Album",
+   "date": "2001-07-25",
+   "links": []
+  },
+  {
+   "title": "O",
+   "kind": "Album",
+   "date": "2001-02-15",
+   "links": []
+  },
+  {
+   "title": "sweet kisses",
+   "kind": "Album",
+   "date": "2000-09-13",
+   "links": []
+  },
+  {
+   "title": "power",
+   "kind": "Album",
+   "date": "2000-02-23",
+   "links": []
+  },
+  {
+   "title": "flava",
+   "kind": "Album",
+   "date": "1999-02-10",
+   "links": []
+  },
+  {
+   "title": "i",
+   "kind": "Album",
+   "date": "1998-01-21",
+   "links": []
+  },
+  {
+   "title": "mad phat natural things sideB",
+   "kind": "Album",
+   "date": "1997-03-26",
+   "links": []
+  },
+  {
+   "title": "mad phat natural thi",
+   "kind": "Album",
+   "date": "1996-10-10",
+   "links": []
+  },
+  {
+   "title": "愛してる 愛してない",
+   "kind": "Single",
+   "date": "1996-04-24",
+   "links": []
+  },
+  {
+   "title": "無邪気な君が愛しい",
+   "kind": "Single",
+   "date": "1995-10-25",
+   "links": []
+  },
+  {
+   "title": "cool jamz",
+   "kind": "Album",
+   "date": "1995-03-22",
+   "links": []
+  },
+  {
+   "title": "adesso",
+   "kind": "Album",
+   "date": "1994-07-27",
+   "links": []
+  },
+  {
+   "title": "Emergency",
+   "kind": "Single",
+   "date": "1994-06-25",
+   "links": []
+  },
+  {
+   "title": "きっとできないじっとしない",
+   "kind": "Single",
+   "date": "1993-09-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/572z4dLZP6m1Bkd0PN7LGn"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1804622008"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/A10302B0011523863F/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/733245521"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/426361198"
+    }
+   ]
+  },
+  {
+   "title": "Liberta",
+   "kind": "Album",
+   "date": "1993-03-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3caHNcOm5Umf5VmfD3gsvS"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1804626273"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/733245761"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/426361153"
+    }
+   ]
+  },
+  {
+   "title": "触れられると困る",
+   "kind": "Single",
+   "date": "1993-02-25",
+   "links": []
+  },
+  {
+   "title": "Nasty Groove",
+   "kind": "Single",
+   "date": "1992-07-22",
+   "links": []
+  },
+  {
+   "title": "bella donna",
+   "kind": "Album",
+   "date": "1992-05-25",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.toshinoriyonekura.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/toshi_YONEKURA"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/toshi_yonekura/"
+  },
+  {
+   "type": "tidal",
+   "url": "https://tidal.com/artist/29708060"
+  }
+ ],
+ "updated": "2026-12-16"
+}

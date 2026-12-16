@@ -1,0 +1,1443 @@
+{
+ "id": 80,
+ "name": "SAICO",
+ "kana": "すずき さいこ",
+ "roma": "SAICO",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q3461614",
+ "mbid": "43f01d75-1efb-4cfd-9954-fa9dd26e5ec0",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "ALL TIME BEST ALBUM",
+   "kind": "Album",
+   "date": "2020-05-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5RhS7NjA4AICymdZYDQZO1"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1512389824"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B088CYY3Q4"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb0000000001c43e95"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/3028d93f2bbb82719060"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2001732034/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-65386/"
+    }
+   ]
+  },
+  {
+   "title": "HIKARI",
+   "kind": "Single",
+   "date": "2010-11-15",
+   "links": []
+  },
+  {
+   "title": "Numb",
+   "kind": "Album",
+   "date": "2007-06-06",
+   "links": []
+  },
+  {
+   "title": "CEREAL",
+   "kind": "Album",
+   "date": "2005-07-27",
+   "links": []
+  },
+  {
+   "title": "MOTHER",
+   "kind": "Single",
+   "date": "2003-08-30",
+   "links": []
+  },
+  {
+   "title": "この道の上",
+   "kind": "Single",
+   "date": "2001-01-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3CUpasn2ifi7yObckexw1U"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1557163632"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/399843057"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/351666645"
+    }
+   ]
+  },
+  {
+   "title": "Konomichi No Ue",
+   "kind": "Single",
+   "date": "2001-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/konomichi-no-ue-single/1557163632"
+    }
+   ]
+  },
+  {
+   "title": "天国",
+   "kind": "Single",
+   "date": "2000-09-06",
+   "links": []
+  },
+  {
+   "title": "サイコ",
+   "kind": "Album",
+   "date": "2000-06-21",
+   "links": []
+  },
+  {
+   "title": "インコ",
+   "kind": "Single",
+   "date": "2000-06-07",
+   "links": []
+  },
+  {
+   "title": "DOWN-UP",
+   "kind": "Single",
+   "date": "1999-02-24",
+   "links": []
+  },
+  {
+   "title": "9-nine-",
+   "kind": "Album",
+   "date": "1998-10-07",
+   "links": []
+  },
+  {
+   "title": "心臓",
+   "kind": "Single",
+   "date": "1998-09-23",
+   "links": []
+  },
+  {
+   "title": "自分自身の証明",
+   "kind": "Single",
+   "date": "1998-02-21",
+   "links": []
+  },
+  {
+   "title": "だけどここには愛がある",
+   "kind": "Single",
+   "date": "1997-11-21",
+   "links": []
+  },
+  {
+   "title": "罪深き英雄",
+   "kind": "Album",
+   "date": "1997-08-21",
+   "links": []
+  },
+  {
+   "title": "最後の抵抗",
+   "kind": "Single",
+   "date": "1997-08-21",
+   "links": []
+  },
+  {
+   "title": "Tsumibukaki Eiyu",
+   "kind": "Album",
+   "date": "1997-08-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tsumibukaki-eiyu/1557163428"
+    }
+   ]
+  },
+  {
+   "title": "THE HISTORY OF SAIKO SUZUKI Vol.1",
+   "kind": "Album",
+   "date": "1996-11-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4M2hnfJMJ2fXxpRaL7hkuY"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1515096630"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0895LR9YY"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb0000000001c8b73a"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/778096dee294b2030087"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2001745533/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VEAWA-37417/"
+    }
+   ]
+  },
+  {
+   "title": "迷子の子猫",
+   "kind": "Single",
+   "date": "1996-10-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/53VybOmbcMtY0LL2ODIqtX"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1515093999"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0895PBSL2"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb0000000001c8b72e"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/6c6d0fa3227646056d78"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2001745569/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VEAWA-37408/"
+    }
+   ]
+  },
+  {
+   "title": "24の誓い",
+   "kind": "Album",
+   "date": "1996-07-03",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5qfrROcLuqlvQ5qZeCBVkx"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1515096396"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0895RH3VN"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb0000000001c8b73b"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/bc14987819f54d4ce886"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2001745535/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VEAWA-37416/"
+    }
+   ]
+  },
+  {
+   "title": "地平線",
+   "kind": "Single",
+   "date": "1996-06-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1VdU00ja3hfzTNdqJ1Hkc4"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1515093961"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0895PQ51C"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb0000000001c8b729"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/1c18d47daecb76383377"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2001745570/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VEAWA-37407/"
+    }
+   ]
+  },
+  {
+   "title": "あの日に帰ろう",
+   "kind": "Album",
+   "date": "1996-03-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2NyMFYRpNlnNcuoI7ZJCv5"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1515095925"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0895R68PD"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb0000000001c8b734"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/3ab00e8bab90d5262085"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2001745540/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VEAWA-37415/"
+    }
+   ]
+  },
+  {
+   "title": "あの素晴らしい愛をもう一度",
+   "kind": "Single",
+   "date": "1996-02-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/21aEea5yRXHGlqXb8qTA2M"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1515093939"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0895Q7W87"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb0000000001c8b724"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/09d39ff82e12d5d07b76"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2001745563/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VEAWA-37406/"
+    }
+   ]
+  },
+  {
+   "title": "Maigo No Koneko",
+   "kind": "Single",
+   "date": "1996-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/maigo-no-koneko-single/1515093999"
+    }
+   ]
+  },
+  {
+   "title": "Chiheisen",
+   "kind": "Single",
+   "date": "1996-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/chiheisen-single/1515093961"
+    }
+   ]
+  },
+  {
+   "title": "Ano Subarashii Ai O Mo Ichido",
+   "kind": "Single",
+   "date": "1996-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ano-subarashii-ai-o-mo-ichido-single/1515093939"
+    }
+   ]
+  },
+  {
+   "title": "Ano Hi Ni Kaero",
+   "kind": "Album",
+   "date": "1996-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ano-hi-ni-kaero/1515095925"
+    }
+   ]
+  },
+  {
+   "title": "24 No Chikai",
+   "kind": "Album",
+   "date": "1996-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/24-no-chikai/1515096396"
+    }
+   ]
+  },
+  {
+   "title": "長い放課後",
+   "kind": "Single",
+   "date": "1995-10-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7CkfEdOjBFHmg6uQKSKKsd"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1515093610"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0895NTLMJ"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb0000000001c8b723"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/c540a494d8b42f31c975"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2001745564/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VEAWA-37405/"
+    }
+   ]
+  },
+  {
+   "title": "愛があるなら",
+   "kind": "Album",
+   "date": "1995-06-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/35ZCWvGvLxQEK2QyW8HUYF"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1515095882"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B08954YFVG"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb0000000001c8b73d"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/9b1bb1ff230c8b188f84"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2001745549/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VEAWA-37414/"
+    }
+   ]
+  },
+  {
+   "title": "情熱",
+   "kind": "Single",
+   "date": "1995-05-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1W8PSdnMJeZKnykAMtV8nz"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1515093732"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0895P72G1"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb0000000001c8b722"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/36a7440920c02fd90874"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2001745627/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VEAWA-37404/"
+    }
+   ]
+  },
+  {
+   "title": "Nagai Hokago",
+   "kind": "Single",
+   "date": "1995-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nagai-hokago-single/1515093610"
+    }
+   ]
+  },
+  {
+   "title": "Jonetsu",
+   "kind": "Single",
+   "date": "1995-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/jonetsu-single/1515093732"
+    }
+   ]
+  },
+  {
+   "title": "Ai Ga Arunara",
+   "kind": "Album",
+   "date": "1995-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ai-ga-arunara/1515095882"
+    }
+   ]
+  },
+  {
+   "title": "罪",
+   "kind": "Single",
+   "date": "1994-10-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/76KumkblzlaGodQr5l7KMz"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1515093484"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0895PKX31"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb0000000001c8b71f"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/1b9415941515b9ce8073"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2001745629/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VEAWA-37403/"
+    }
+   ]
+  },
+  {
+   "title": "希望の鐘",
+   "kind": "Single",
+   "date": "1994-07-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7dC46wJfPmk1DV7JTIT6tg"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1515093413"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0895NLPRN"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb0000000001c8b72c"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/8f7a3018a6fff26ce572"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2001745625/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VEAWA-37402/"
+    }
+   ]
+  },
+  {
+   "title": "Tsumi",
+   "kind": "Single",
+   "date": "1994-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tsumi-single/1515093484"
+    }
+   ]
+  },
+  {
+   "title": "Kibo No Kane",
+   "kind": "Single",
+   "date": "1994-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kibo-no-kane-single/1515093413"
+    }
+   ]
+  },
+  {
+   "title": "HELP",
+   "kind": "Single",
+   "date": "1994-01-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5aO5Y7jJyyUjg6Jyxda3JQ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1515093448"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0895NHT7N"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb0000000001c8b720"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/ee5bda110bfe3d0e4f71"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2001745626/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VEAWA-37401/"
+    }
+   ]
+  },
+  {
+   "title": "BORO BORO",
+   "kind": "Album",
+   "date": "1994-01-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/20vIHvXeLyPdvO2B1l0PSs"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1515095651"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0895R1GGG"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb0000000001c8b739"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/d9a466a5b011b76aa983"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2001745546/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VEAWA-37413/"
+    }
+   ]
+  },
+  {
+   "title": "月光",
+   "kind": "Single",
+   "date": "1993-11-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1qI1RTyiwFV4faYJn2UO0P"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1515093094"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0895LJZLD"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb0000000001c8b730"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/b5dc9c12a372c2171e70"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2001745536/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VEAWA-37400/"
+    }
+   ]
+  },
+  {
+   "title": "けがれなき大人への道",
+   "kind": "Album",
+   "date": "1993-07-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/49FBh046i0PE06T0u8wAga"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1515095379"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0895LKZFL"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb0000000001c8b73c"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/9be91621a3da803e8382"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2001745552/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VEAWA-37412/"
+    }
+   ]
+  },
+  {
+   "title": "葛藤",
+   "kind": "Single",
+   "date": "1993-06-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3DbZhwPvi5s7xiT2layDsG"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1515093161"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0895NBD9C"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb0000000001c8b726"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/ab337201ef598a59a869"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2001745537/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VEAWA-37399/"
+    }
+   ]
+  },
+  {
+   "title": "それぞれの探しもの",
+   "kind": "Single",
+   "date": "1993-03-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6hqiMZxdXaCCXIuyuKcBDX"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1515092854"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0895PL1R7"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb0000000001c8b72a"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/fd122749928060632868"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2001745541/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VEAWA-37398/"
+    }
+   ]
+  },
+  {
+   "title": "Sorezore No Sagashimono",
+   "kind": "Single",
+   "date": "1993-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sorezore-no-sagashimono-single/1515092854"
+    }
+   ]
+  },
+  {
+   "title": "Kegarenaki Otona E No Michi",
+   "kind": "Album",
+   "date": "1993-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kegarenaki-otona-e-no-michi/1515095379"
+    }
+   ]
+  },
+  {
+   "title": "Katto",
+   "kind": "Single",
+   "date": "1993-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/katto-single/1515093161"
+    }
+   ]
+  },
+  {
+   "title": "Gekko",
+   "kind": "Single",
+   "date": "1993-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/gekko-single/1515093094"
+    }
+   ]
+  },
+  {
+   "title": "私の約束",
+   "kind": "Single",
+   "date": "1992-12-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4CVOBgZFnR7NNPp34VbbiP"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1515092848"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0895PY14K"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb0000000001c8b71c"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/b8e3e5814dd6b8844567"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2001745542/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VEAWA-37397/"
+    }
+   ]
+  },
+  {
+   "title": "旅立つ朝に",
+   "kind": "Single",
+   "date": "1992-07-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2MBAj6yRv9hYaaGgTgSeEt"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1515092789"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0895P4KN5"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb0000000001c8b728"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/02fa67f3a37bfc116666"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2001745544/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VEAWA-37396/"
+    }
+   ]
+  },
+  {
+   "title": "風に吹かれて",
+   "kind": "Single",
+   "date": "1992-05-08",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4sDt8vKJ4ZUBQaIzDSBpdD"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1515092694"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0895LJWFP"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb0000000001c8b72b"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/c641b36872889116d265"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2001745547/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VEAWA-37395/"
+    }
+   ]
+  },
+  {
+   "title": "19才の鼓動",
+   "kind": "Album",
+   "date": "1992-03-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3N7NR2o2C1e3Uyh3Z7dSU1"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1515094889"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0895RKHRD"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb0000000001c8b738"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/a7bf5abefa4600e0f681"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2001745567/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VEAWA-37411/"
+    }
+   ]
+  },
+  {
+   "title": "ひとりぼっちの意味",
+   "kind": "Single",
+   "date": "1992-02-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6QSCgfviiHZhvOkNxhYIWZ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1515092740"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0895LBMYS"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb0000000001c8b72d"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/1882733f673af45b5364"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2001745553/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VEAWA-37394/"
+    }
+   ]
+  },
+  {
+   "title": "Watashi No Yakusoku",
+   "kind": "Single",
+   "date": "1992-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/watashi-no-yakusoku-single/1515092848"
+    }
+   ]
+  },
+  {
+   "title": "Tabidatsu Asa Ni",
+   "kind": "Single",
+   "date": "1992-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tabidatsu-asa-ni-single/1515092789"
+    }
+   ]
+  },
+  {
+   "title": "Kaze Ni Fukarete",
+   "kind": "Single",
+   "date": "1992-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kaze-ni-fukarete-single/1515092694"
+    }
+   ]
+  },
+  {
+   "title": "Hitoribotchi No Imi",
+   "kind": "Single",
+   "date": "1992-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hitoribotchi-no-imi-single/1515092740"
+    }
+   ]
+  },
+  {
+   "title": "19 Sai No Kodo",
+   "kind": "Album",
+   "date": "1992-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/19-sai-no-kodo/1515094889"
+    }
+   ]
+  },
+  {
+   "title": "恋ってさ",
+   "kind": "Single",
+   "date": "1991-10-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3ny73dCyeeIP3Cn1VE0eGG"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1515092531"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0895RFS3Q"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb0000000001c8b721"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/3a82afc3cbca3f13a863"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2001745554/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VEAWA-37393/"
+    }
+   ]
+  },
+  {
+   "title": "明日へつながる道",
+   "kind": "Album",
+   "date": "1991-07-03",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2OYwztAJP4WkUW7XQcU6nH"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1515094678"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0895Q9L5T"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb0000000001c8b736"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/462f6cf9b9e34f94a580"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2001745562/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VEAWA-37410/"
+    }
+   ]
+  },
+  {
+   "title": "Koittesa",
+   "kind": "Single",
+   "date": "1991-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/koittesa-single/1515092531"
+    }
+   ]
+  },
+  {
+   "title": "GOAL",
+   "kind": "Single",
+   "date": "1991-01-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7G6bRWzqB74qhpET1I9Gz8"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1515092394"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0895WRZ7N"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb0000000001c8b725"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/62fa4d6dd04f28c74862"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2001745556/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VEAWA-37392/"
+    }
+   ]
+  },
+  {
+   "title": "Ashita E Tsunagaru Michi",
+   "kind": "Album",
+   "date": "1991-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ashita-e-tsunagaru-michi/1515094678"
+    }
+   ]
+  },
+  {
+   "title": "黄金時代",
+   "kind": "Single",
+   "date": "1990-11-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5ZcbEcAEMBNTBIA7dmkyNe"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1515092180"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0895RW83M"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb0000000001c8b71d"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/5fe292f41f3cf8bc7361"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2001745557/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VEAWA-37391/"
+    }
+   ]
+  },
+  {
+   "title": "天地創造",
+   "kind": "Album",
+   "date": "1990-06-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7wlBqRfyH1a4NHTKfxUOum"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1515094197"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0895LYC4L"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb0000000001c8b737"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/95087e8a9128ef540379"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2001745632/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VEAWA-37409/"
+    }
+   ]
+  },
+  {
+   "title": "独立戦争",
+   "kind": "Single",
+   "date": "1990-05-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1IOZMoEtvtLqHEjY5Q4orw"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1515092169"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0895Q92VY"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb0000000001c8b71e"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/3028d93d21bd86719060"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2001745560/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VEAWA-37390/"
+    }
+   ]
+  },
+  {
+   "title": "Tenchi Sozo",
+   "kind": "Album",
+   "date": "1990-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tenchi-sozo/1515094197"
+    }
+   ]
+  },
+  {
+   "title": "Ogon Jidai",
+   "kind": "Single",
+   "date": "1990-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ogon-jidai-single/1515092180"
+    }
+   ]
+  },
+  {
+   "title": "Dokuritsu Senso",
+   "kind": "Single",
+   "date": "1990-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dokuritsu-senso-single/1515092169"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e022ae82ad99f1df5f29a03647d",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://saico315.com/"
+  },
+  {
+   "type": "official",
+   "url": "https://www.jvcmusic.co.jp/-/Artist/A000367.html"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/29LJXDz3qOdpC02mESJnjy"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/269528928"
+  }
+ ],
+ "updated": "2026-12-16"
+}

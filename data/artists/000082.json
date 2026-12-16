@@ -1,0 +1,118 @@
+{
+ "id": 82,
+ "name": "中村中",
+ "kana": "なかむら あたる",
+ "roma": "Ataru Nakamura",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "東京都",
+ "qid": "Q918835",
+ "mbid": "38aceeb2-7d14-4bd1-93dc-802fe12f5064",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "「スメルズ ライク グリーン スピリット」オリジナル・サウンドトラック",
+   "kind": "Album",
+   "date": "2025-07-04",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0P71op3CIC5WR23tOtRzfl"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1820363912"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-06650/"
+    }
+   ]
+  },
+  {
+   "title": "世界のみかた",
+   "kind": "Album",
+   "date": "2014-09-03",
+   "links": []
+  },
+  {
+   "title": "若気の至り",
+   "kind": "Album",
+   "date": "2011-05-11",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3AOnUBOogYFKs7wPABdyo1"
+    }
+   ]
+  },
+  {
+   "title": "少年少女",
+   "kind": "Album",
+   "date": "2010-09-22",
+   "links": []
+  },
+  {
+   "title": "あしたは晴れますように",
+   "kind": "Album",
+   "date": "2009-02-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1Sp6WCCmD12UL9rSl39WnS"
+    }
+   ]
+  },
+  {
+   "title": "風立ちぬ",
+   "kind": "Single",
+   "date": "2008-07-09",
+   "links": []
+  },
+  {
+   "title": "私を抱いて下さい",
+   "kind": "Album",
+   "date": "2007-12-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0RhoCv56XVcX4P2ALvK8vr"
+    }
+   ]
+  },
+  {
+   "title": "天までとどけ",
+   "kind": "Album",
+   "date": "2007-01-01",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "https://atarunakamura.com/"
+  },
+  {
+   "type": "official",
+   "url": "http://ataru-atariya.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/ataru_nakamura"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/nakamuraataru"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCw55swo42Nus3FxWqgHDulQ"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E6%9D%91%E4%B8%AD"
+  }
+ ],
+ "updated": "2026-12-16"
+}

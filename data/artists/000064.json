@@ -1,0 +1,364 @@
+{
+ "id": 64,
+ "name": "吉川晃司",
+ "kana": "きっかわ こうじ",
+ "roma": "Kikkawa Kouji",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q1114137",
+ "mbid": "c4c42ed5-eabb-440e-a2e0-2c0e193c7109",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "OVER THE 9",
+   "kind": "Album",
+   "date": "2022-11-02",
+   "links": []
+  },
+  {
+   "title": "WILD LIPS",
+   "kind": "Album",
+   "date": "2016-05-18",
+   "links": []
+  },
+  {
+   "title": "SINGLES+",
+   "kind": "Album",
+   "date": "2014-06-25",
+   "links": []
+  },
+  {
+   "title": "SAMURAI ROCK",
+   "kind": "Album",
+   "date": "2013-04-17",
+   "links": []
+  },
+  {
+   "title": "SAMURAI ROCK",
+   "kind": "Single",
+   "date": "2013-02-13",
+   "links": []
+  },
+  {
+   "title": "KEEP ON SINGIN'!!!!!〜日本一心〜",
+   "kind": "Album",
+   "date": "2011-09-21",
+   "links": []
+  },
+  {
+   "title": "KEEP ON KICKIN'!!!!!〜吉川晃司ビギナーにススメる入門ベスト!",
+   "kind": "Album",
+   "date": "2011-04-13",
+   "links": []
+  },
+  {
+   "title": "Double-edged sword",
+   "kind": "Album",
+   "date": "2009-07-22",
+   "links": []
+  },
+  {
+   "title": "傷だらけのダイヤモンド",
+   "kind": "Single",
+   "date": "2009-05-20",
+   "links": []
+  },
+  {
+   "title": "光と影",
+   "kind": "Single",
+   "date": "2008-04-16",
+   "links": []
+  },
+  {
+   "title": "TARZAN",
+   "kind": "Album",
+   "date": "2007-04-11",
+   "links": []
+  },
+  {
+   "title": "ベイビージェーン/ジャスミン",
+   "kind": "Single",
+   "date": "2007-03-07",
+   "links": []
+  },
+  {
+   "title": "Disco K2〜Kikkawa Koji Dance Remix Best〜",
+   "kind": "Album",
+   "date": "2007-01-31",
+   "links": []
+  },
+  {
+   "title": "THE EMI BOX",
+   "kind": "Album",
+   "date": "2006-12-13",
+   "links": []
+  },
+  {
+   "title": "ONE WORLD",
+   "kind": "Single",
+   "date": "2006-08-09",
+   "links": []
+  },
+  {
+   "title": "サバンナの夜",
+   "kind": "Single",
+   "date": "2006-07-12",
+   "links": []
+  },
+  {
+   "title": "BEST BEST BEST 1996-2005",
+   "kind": "Album",
+   "date": "2005-02-23",
+   "links": []
+  },
+  {
+   "title": "BEST BEST BEST 1989-1995",
+   "kind": "Album",
+   "date": "2005-02-23",
+   "links": []
+  },
+  {
+   "title": "BEST BEST BEST 1984-1988",
+   "kind": "Album",
+   "date": "2005-02-23",
+   "links": []
+  },
+  {
+   "title": "狂った太陽",
+   "kind": "Single",
+   "date": "2005-02-01",
+   "links": []
+  },
+  {
+   "title": "20th Anniversary SELF COVER BEST ALBUM「Thank You」",
+   "kind": "Album",
+   "date": "2004-09-08",
+   "links": []
+  },
+  {
+   "title": "Jellyfish & Chips",
+   "kind": "Album",
+   "date": "2003-08-21",
+   "links": []
+  },
+  {
+   "title": "PANDORA",
+   "kind": "Album",
+   "date": "2002-08-07",
+   "links": []
+  },
+  {
+   "title": "Spirit×ナイフ 〜GOLDEN YEARS MILLENNIUM EDITION〜",
+   "kind": "Album",
+   "date": "2000-12-20",
+   "links": []
+  },
+  {
+   "title": "ナイフ",
+   "kind": "Single",
+   "date": "2000-09-27",
+   "links": []
+  },
+  {
+   "title": "HOT ROD",
+   "kind": "Album",
+   "date": "1999-08-25",
+   "links": []
+  },
+  {
+   "title": "ギラギラ",
+   "kind": "Single",
+   "date": "1999-07-07",
+   "links": []
+  },
+  {
+   "title": "Glow In The Dark",
+   "kind": "Single",
+   "date": "1999-02-24",
+   "links": []
+  },
+  {
+   "title": "GOLDEN YEARS Vol.4",
+   "kind": "Album",
+   "date": "1999-02-24",
+   "links": []
+  },
+  {
+   "title": "HEROIC Rendezvous",
+   "kind": "Album",
+   "date": "1998-05-27",
+   "links": []
+  },
+  {
+   "title": "KEY〜胸のドアを暴け",
+   "kind": "Single",
+   "date": "1998-04-08",
+   "links": []
+  },
+  {
+   "title": "PASSAGE:K2 SINGLE COLLECTION 1984-1996",
+   "kind": "Album",
+   "date": "1998-03-25",
+   "links": []
+  },
+  {
+   "title": "ランナウェイ",
+   "kind": "Single",
+   "date": "1997-12-03",
+   "links": []
+  },
+  {
+   "title": "DON'T STOP ME NOW",
+   "kind": "Album",
+   "date": "1997-10-01",
+   "links": []
+  },
+  {
+   "title": "エロス",
+   "kind": "Single",
+   "date": "1997-08-27",
+   "links": []
+  },
+  {
+   "title": "BEAT∞SPEED",
+   "kind": "Album",
+   "date": "1996-10-16",
+   "links": []
+  },
+  {
+   "title": "SPEED",
+   "kind": "Single",
+   "date": "1996-09-30",
+   "links": []
+  },
+  {
+   "title": "アクセル",
+   "kind": "Single",
+   "date": "1996-07-01",
+   "links": []
+  },
+  {
+   "title": "GOLDEN YEARS VOL.III",
+   "kind": "Album",
+   "date": "1996-03-20",
+   "links": []
+  },
+  {
+   "title": "FOREVER ROAD",
+   "kind": "Album",
+   "date": "1995-06-21",
+   "links": []
+  },
+  {
+   "title": "Cloudy Heart",
+   "kind": "Album",
+   "date": "1994-01-31",
+   "links": []
+  },
+  {
+   "title": "GOLDEN YEARS VOL.II",
+   "kind": "Album",
+   "date": "1993-04-07",
+   "links": []
+  },
+  {
+   "title": "GOLDEN YEARS VOL.I",
+   "kind": "Album",
+   "date": "1993-04-07",
+   "links": []
+  },
+  {
+   "title": "Brain SUGAR",
+   "kind": "Single",
+   "date": "1992-10-14",
+   "links": []
+  },
+  {
+   "title": "Shyness Overdrive",
+   "kind": "Album",
+   "date": "1992-09-09",
+   "links": []
+  },
+  {
+   "title": "TOO MUCH LOVE",
+   "kind": "Album",
+   "date": "1992-03-11",
+   "links": []
+  },
+  {
+   "title": "LUNATIC LION",
+   "kind": "Album",
+   "date": "1991-05-17",
+   "links": []
+  },
+  {
+   "title": "FAVORITE SOUNDS ...1988",
+   "kind": "Album",
+   "date": "1988-12-28",
+   "links": []
+  },
+  {
+   "title": "beat goes on",
+   "kind": "Album",
+   "date": "1988-04-21",
+   "links": []
+  },
+  {
+   "title": "GLAMOROUS JUMP",
+   "kind": "Album",
+   "date": "1987-06-10",
+   "links": []
+  },
+  {
+   "title": "A-LA-BA・LA-M-BA",
+   "kind": "Album",
+   "date": "1987-03-05",
+   "links": []
+  },
+  {
+   "title": "MODERN TIME",
+   "kind": "Album",
+   "date": "1986-02-21",
+   "links": []
+  },
+  {
+   "title": "INNOCENT SKY",
+   "kind": "Album",
+   "date": "1985-03-30",
+   "links": []
+  },
+  {
+   "title": "LA VIE EN ROSE",
+   "kind": "Album",
+   "date": "1984-10-05",
+   "links": []
+  },
+  {
+   "title": "パラシュートが落ちた夏",
+   "kind": "Album",
+   "date": "1984-03-01",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://k2m.jp/"
+  },
+  {
+   "type": "official",
+   "url": "http://wmg.jp/kikkawa/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/kikkawa_staff"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/kikkawakoji"
+  }
+ ],
+ "updated": "2026-12-16"
+}

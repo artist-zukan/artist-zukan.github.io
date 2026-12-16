@@ -1,0 +1,944 @@
+{
+ "id": 86,
+ "name": "BONNIE PINK",
+ "kana": "ボニピン",
+ "roma": "BONNIE PINK",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "京都府",
+ "qid": "Q271100",
+ "mbid": "ffa25bb8-a082-4b47-aa4c-9ef48df98dc6",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "Grow (Selected Edition)",
+   "kind": "Album",
+   "date": "2026-08-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/grow-selected-edition/6800716071"
+    }
+   ]
+  },
+  {
+   "title": "Like Gravity",
+   "kind": "Single",
+   "date": "2025-09-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2prnZSlMBaKUD6NJmkZVb1"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1837830759"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/816447171"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/458574514"
+    }
+   ]
+  },
+  {
+   "title": "Infinity",
+   "kind": "Album",
+   "date": "2023-09-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1qD4ejkktMiSpnvlFtQfsl"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/mx/album/id1704193538"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/479974805"
+    }
+   ]
+  },
+  {
+   "title": "HANABI Delight",
+   "kind": "Single",
+   "date": "2023-07-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hanabi-delight-single/1693472182"
+    }
+   ]
+  },
+  {
+   "title": "Like a Tattoo",
+   "kind": "Single",
+   "date": "2023-04-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4ChcKPvO7ZaItfidmhnxs9"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1678716207"
+    }
+   ]
+  },
+  {
+   "title": "Elegy",
+   "kind": "Single",
+   "date": "2022-08-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/elegy-single/1635731819"
+    }
+   ]
+  },
+  {
+   "title": "宝さがし",
+   "kind": "Single",
+   "date": "2022-06-10",
+   "links": []
+  },
+  {
+   "title": "Takara Sagashi",
+   "kind": "Single",
+   "date": "2022-06-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/takara-sagashi-single/1626768899"
+    }
+   ]
+  },
+  {
+   "title": "プラチナムベスト BONNIE PINK～BONNIE'S KITCHEN",
+   "kind": "Album",
+   "date": "2017-07-19",
+   "links": []
+  },
+  {
+   "title": "We Belong",
+   "kind": "Single",
+   "date": "2016-03-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1090467297"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/190295978969/"
+    }
+   ]
+  },
+  {
+   "title": "Spin Big",
+   "kind": "Single",
+   "date": "2015-09-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/spin-big-single/1036857790"
+    }
+   ]
+  },
+  {
+   "title": "Twinkle of My Eyes",
+   "kind": "Single",
+   "date": "2013-01-30",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5W3ObmznmDE2NPJ7ywNt1L"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/598341099"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/825646468201/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/52930692"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/35133970"
+    }
+   ]
+  },
+  {
+   "title": "Chasing Hope",
+   "kind": "Album",
+   "date": "2012-07-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/chasing-hope/543079689"
+    }
+   ]
+  },
+  {
+   "title": "街の名前",
+   "kind": "Single",
+   "date": "2012-07-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%A1%97%E3%81%AE%E5%90%8D%E5%89%8D-single/537028835"
+    }
+   ]
+  },
+  {
+   "title": "My Ever Changing Moods",
+   "kind": "Single",
+   "date": "2012-07-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/my-ever-changing-moods-single/537036144"
+    }
+   ]
+  },
+  {
+   "title": "Machi No Namae",
+   "kind": "EP",
+   "date": "2012-07-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/machi-no-namae-ep/1578916364"
+    }
+   ]
+  },
+  {
+   "title": "冷たい雨",
+   "kind": "Single",
+   "date": "2012-02-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%86%B7%E3%81%9F%E3%81%84%E9%9B%A8-ep/502428114"
+    }
+   ]
+  },
+  {
+   "title": "Back Room-BONNIE PINK Remakes-",
+   "kind": "Album",
+   "date": "2011-09-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/back-room-bonnie-pink-remakes/461392671"
+    }
+   ]
+  },
+  {
+   "title": "Dear Diary",
+   "kind": "Album",
+   "date": "2010-10-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dear-diary/393067533"
+    }
+   ]
+  },
+  {
+   "title": "カイト",
+   "kind": "Single",
+   "date": "2010-09-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AB%E3%82%A4%E3%83%88-ep/390336239"
+    }
+   ]
+  },
+  {
+   "title": "Is This Love?",
+   "kind": "Single",
+   "date": "2010-05-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/is-this-love-single/369055448"
+    }
+   ]
+  },
+  {
+   "title": "Morning Glory",
+   "kind": "Single",
+   "date": "2010-01-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/morning-glory-single/348260827"
+    }
+   ]
+  },
+  {
+   "title": "ONE",
+   "kind": "Album",
+   "date": "2009-05-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/one/312088043"
+    }
+   ]
+  },
+  {
+   "title": "Joy/Happy Ending",
+   "kind": "Single",
+   "date": "2009-04-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/joy-happy-ending-ep/309580432"
+    }
+   ]
+  },
+  {
+   "title": "Fed Up (feat. Craig David)",
+   "kind": "Single",
+   "date": "2009-04-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fed-up-feat-craig-david-single/309075675"
+    }
+   ]
+  },
+  {
+   "title": "Joy",
+   "kind": "Single",
+   "date": "2009-03-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/joy-single/306979713"
+    }
+   ]
+  },
+  {
+   "title": "CHAIN",
+   "kind": "Single",
+   "date": "2008-11-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/chain/296215218"
+    }
+   ]
+  },
+  {
+   "title": "鐘を鳴らして",
+   "kind": "Single",
+   "date": "2008-04-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1Ac6TZeDyiYZf0vM5qccFX"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/286127435"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/89161402"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/34419288"
+    }
+   ]
+  },
+  {
+   "title": "Ring a Bell",
+   "kind": "Single",
+   "date": "2008-04-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/us/album/id277636838"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/825646953561/"
+    }
+   ]
+  },
+  {
+   "title": "TOUR2007 \"Thinking Out Loud\" Final at Nippon Budoukan (Live)",
+   "kind": "Album",
+   "date": "2008-04-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tour2007-thinking-out-loud-final-at-nippon-budoukan-live/1580951905"
+    }
+   ]
+  },
+  {
+   "title": "TOUR2007 \"Thinking Out Loud\" Final At Nippon Budokan",
+   "kind": "Album",
+   "date": "2008-04-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tour2007-thinking-out-loud-final-at-nippon-budokan/279026621"
+    }
+   ]
+  },
+  {
+   "title": "Thinking Out Loud",
+   "kind": "Album",
+   "date": "2007-07-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/thinking-out-loud/260035565"
+    }
+   ]
+  },
+  {
+   "title": "Water Me",
+   "kind": "Single",
+   "date": "2007-06-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/water-me-ep/255910586"
+    }
+   ]
+  },
+  {
+   "title": "Anything for You",
+   "kind": "Single",
+   "date": "2007-03-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/anything-for-you-ep/251546440"
+    }
+   ]
+  },
+  {
+   "title": "Love Song",
+   "kind": "Single",
+   "date": "2006-11-08",
+   "links": []
+  },
+  {
+   "title": "A Perfect Sky",
+   "kind": "Single",
+   "date": "2006-06-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/a-perfect-sky-single/160682991"
+    }
+   ]
+  },
+  {
+   "title": "LOVE IS BUBBLE",
+   "kind": "Single",
+   "date": "2006-05-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-is-bubble-single/156856855"
+    }
+   ]
+  },
+  {
+   "title": "Every Single Day: Complete BONNIE PINK (1995–2006)",
+   "kind": "Album",
+   "date": "2006-05-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/every-single-day-complete-bonnie-pink-1995-2006/547115246"
+    }
+   ]
+  },
+  {
+   "title": "Golden Tears",
+   "kind": "Album",
+   "date": "2005-09-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/golden-tears/256410971"
+    }
+   ]
+  },
+  {
+   "title": "So Wonderful",
+   "kind": "Single",
+   "date": "2005-08-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/so-wonderful-ep/1578909514"
+    }
+   ]
+  },
+  {
+   "title": "REMINISCENCE",
+   "kind": "Album",
+   "date": "2005-06-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/reminiscence/1581846606"
+    }
+   ]
+  },
+  {
+   "title": "Even So",
+   "kind": "Album",
+   "date": "2004-05-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/even-so/72227715"
+    }
+   ]
+  },
+  {
+   "title": "Last Kiss",
+   "kind": "Single",
+   "date": "2004-04-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/last-kiss-ep/1579553380"
+    }
+   ]
+  },
+  {
+   "title": "Private Laughter",
+   "kind": "Single",
+   "date": "2004-01-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/private-laughter-ep/1578916053"
+    }
+   ]
+  },
+  {
+   "title": "Pink in Red (BONNIE PINK LIVE 2003 \"Tonight, the Night\" at AKASAKA BLITZ)",
+   "kind": "Album",
+   "date": "2003-08-06",
+   "links": []
+  },
+  {
+   "title": "Pink In Red (Live)",
+   "kind": "Album",
+   "date": "2003-08-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/pink-in-red-live/76202680"
+    }
+   ]
+  },
+  {
+   "title": "Present",
+   "kind": "Album",
+   "date": "2003-02-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/present/72225395"
+    }
+   ]
+  },
+  {
+   "title": "Tonight, the Night",
+   "kind": "Single",
+   "date": "2003-01-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tonight-the-night-single/1579667975"
+    }
+   ]
+  },
+  {
+   "title": "re*PINK (BONNIE PINK REMIXES)",
+   "kind": "Album",
+   "date": "2002-02-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/re-pink-bonnie-pink-remixes/1579082981"
+    }
+   ]
+  },
+  {
+   "title": "re*PINK",
+   "kind": "Album",
+   "date": "2002-02-27",
+   "links": []
+  },
+  {
+   "title": "Just a Girl",
+   "kind": "Album",
+   "date": "2001-10-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/just-a-girl/72231702"
+    }
+   ]
+  },
+  {
+   "title": "眠れない夜",
+   "kind": "Single",
+   "date": "2001-08-29",
+   "links": []
+  },
+  {
+   "title": "Nemurenai Yoru",
+   "kind": "Single",
+   "date": "2001-08-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nemurenai-yoru-single/1579556097"
+    }
+   ]
+  },
+  {
+   "title": "Thinking of You",
+   "kind": "Single",
+   "date": "2001-05-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/thinking-of-you-single/1579553589"
+    }
+   ]
+  },
+  {
+   "title": "Take Me ln",
+   "kind": "Single",
+   "date": "2001-02-07",
+   "links": []
+  },
+  {
+   "title": "Take Me In",
+   "kind": "Single",
+   "date": "2001-02-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/take-me-in-single/1579546829"
+    }
+   ]
+  },
+  {
+   "title": "Sleeping Child",
+   "kind": "Single",
+   "date": "2000-07-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sleeping-child-ep/1579057019"
+    }
+   ]
+  },
+  {
+   "title": "過去と現実",
+   "kind": "Single",
+   "date": "2000-06-07",
+   "links": []
+  },
+  {
+   "title": "Kako To Genjitsu",
+   "kind": "Single",
+   "date": "2000-06-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kako-to-genjitsu-single/1579056961"
+    }
+   ]
+  },
+  {
+   "title": "Let go",
+   "kind": "Album",
+   "date": "2000-04-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/let-go/255920759"
+    }
+   ]
+  },
+  {
+   "title": "You Are Blue, So Am I",
+   "kind": "Single",
+   "date": "2000-03-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/you-are-blue-so-am-i-single/1579057050"
+    }
+   ]
+  },
+  {
+   "title": "Bonnie's Kitchen #2",
+   "kind": "Album",
+   "date": "2000-01-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bonnies-kitchen-2/254876971"
+    }
+   ]
+  },
+  {
+   "title": "Blue Jam [Remaster]",
+   "kind": "Album",
+   "date": "1999-12-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/blue-jam-remaster/1147090041"
+    }
+   ]
+  },
+  {
+   "title": "Bonnie's Kitchen #1",
+   "kind": "Album",
+   "date": "1999-12-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bonnies-kitchen-1/254959942"
+    }
+   ]
+  },
+  {
+   "title": "Daisy",
+   "kind": "Single",
+   "date": "1999-10-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/daisy-ep/1578909451"
+    }
+   ]
+  },
+  {
+   "title": "Forget Me Not",
+   "kind": "Single",
+   "date": "1998-03-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/forget-me-not-single/254785321"
+    }
+   ]
+  },
+  {
+   "title": "金魚",
+   "kind": "Single",
+   "date": "1998-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%87%91%E9%AD%9A-ep/254981033"
+    }
+   ]
+  },
+  {
+   "title": "犬と月",
+   "kind": "Single",
+   "date": "1998-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%8A%AC%E3%81%A8%E6%9C%88-ep/254747575"
+    }
+   ]
+  },
+  {
+   "title": "evil and flowers [Remaster]",
+   "kind": "Album",
+   "date": "1998-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/evil-and-flowers-remaster/1147099486"
+    }
+   ]
+  },
+  {
+   "title": "evil and flowers",
+   "kind": "Album",
+   "date": "1998-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/evil-and-flowers/254782420"
+    }
+   ]
+  },
+  {
+   "title": "Lie Lie Lie",
+   "kind": "Album",
+   "date": "1997-09-19",
+   "links": []
+  },
+  {
+   "title": "It's Gonna Rain!",
+   "kind": "Single",
+   "date": "1997-06-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/its-gonna-rain-single/254877843"
+    }
+   ]
+  },
+  {
+   "title": "Heaven's Kitchen [Remaster]",
+   "kind": "Album",
+   "date": "1997-04-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/heavens-kitchen-remaster/1147090069"
+    }
+   ]
+  },
+  {
+   "title": "Heaven's Kitchen",
+   "kind": "Album",
+   "date": "1997-04-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/heavens-kitchen/254476170"
+    }
+   ]
+  },
+  {
+   "title": "Do You Crash?",
+   "kind": "Single",
+   "date": "1996-09-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/do-you-crash-ep/254764159"
+    }
+   ]
+  },
+  {
+   "title": "Surprise!",
+   "kind": "Single",
+   "date": "1996-04-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/surprise-ep/254741889"
+    }
+   ]
+  },
+  {
+   "title": "Blue Jam",
+   "kind": "Album",
+   "date": "1995-09-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/blue-jam/254477786"
+    }
+   ]
+  },
+  {
+   "title": "オレンジ",
+   "kind": "Single",
+   "date": "1995-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AA%E3%83%AC%E3%83%B3%E3%82%B8-single/254968608"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174184f9913e472611a00ba6103",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.bonniepink.jp"
+  },
+  {
+   "type": "official",
+   "url": "https://wmg.jp/bonniepink"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/BONNIE_official"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/bonniepink_official/"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/bonniepink_staff/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@bonnie_pink_official"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/bonniepinkofficial"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCePRgCwFswNXcPhQsiJp6Zw"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/0ogtEa0KT8kmWr6n0UoAqu"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/263246221"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/4045"
+  },
+  {
+   "type": "tidal",
+   "url": "https://tidal.com/artist/3524908"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/BONNIE_PINK"
+  }
+ ],
+ "updated": "2026-12-16"
+}

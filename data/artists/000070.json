@@ -1,0 +1,123 @@
+{
+ "id": 70,
+ "name": "多田葵",
+ "kana": "ただ あおい",
+ "roma": "Aoi Tada",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "東京都",
+ "qid": "Q1935002",
+ "mbid": "6068580c-2fc4-4687-9439-bf718c8cee36",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "Word of Dawn",
+   "kind": "Single",
+   "date": "2016-09-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1167345782"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_k9U3752t2MhJCEYIsdGLMEgGp29TGHRrQ"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000330094/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/655373951"
+    }
+   ]
+  },
+  {
+   "title": "Bravely You / 灼け落ちない翼",
+   "kind": "Single",
+   "date": "2015-08-26",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1mLwKCmq9IUaUqbhAhPhlx"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1047176678"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_mxoZV08Yy-kDkYqyhOq6kmaYIudHJAb24"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000232006/"
+    }
+   ]
+  },
+  {
+   "title": "ホップミュージック",
+   "kind": "Album",
+   "date": "2013-10-09",
+   "links": []
+  },
+  {
+   "title": "君と彼女と彼女の恋。 Song Collection 『君と彼女と彼女の歌。』",
+   "kind": "Album",
+   "date": "2013-08-28",
+   "links": []
+  },
+  {
+   "title": "幸せになる番",
+   "kind": "Single",
+   "date": "2012-07-29",
+   "links": []
+  },
+  {
+   "title": "星海のアーキペラゴ",
+   "kind": "Album",
+   "date": "2012-05-19",
+   "links": []
+  },
+  {
+   "title": "Glitter",
+   "kind": "Single",
+   "date": "2012-03-09",
+   "links": []
+  },
+  {
+   "title": "メルヘン",
+   "kind": "Album",
+   "date": "2010-12-10",
+   "links": []
+  },
+  {
+   "title": "My Soul, Your Beats! / Brave Song",
+   "kind": "Single",
+   "date": "2010-05-26",
+   "links": []
+  }
+ ],
+ "icon": null,
+ "links": [
+  {
+   "type": "official",
+   "url": "http://yaplog.jp/tada_aoi/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/tada_aoi"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/1sVrR1dGO8THq6snzJTkc8"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A4%9A%E7%94%B0%E8%91%B5"
+  }
+ ],
+ "updated": "2026-12-16"
+}

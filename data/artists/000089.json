@@ -1,0 +1,1164 @@
+{
+ "id": 89,
+ "name": "加藤登紀子",
+ "kana": "かとう ときこ",
+ "roma": "Tokiko Katō",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q1078163",
+ "mbid": "8c057dbb-8d15-4101-996d-5c26987c5ea9",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "future",
+   "kind": "EP",
+   "date": "2026-12-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/future-ep/6837157146"
+    }
+   ]
+  },
+  {
+   "title": "明日への讃歌",
+   "kind": "Single",
+   "date": "2025-10-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%98%8E%E6%97%A5%E3%81%B8%E3%81%AE%E8%AE%83%E6%AD%8C-single/1846576251"
+    }
+   ]
+  },
+  {
+   "title": "幸せのために生きているだけさ",
+   "kind": "Single",
+   "date": "2025-10-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%B9%B8%E3%81%9B%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AB%E7%94%9F%E3%81%8D%E3%81%A6%E3%81%84%E3%82%8B%E3%81%A0%E3%81%91%E3%81%95-single/1842060775"
+    }
+   ]
+  },
+  {
+   "title": "Sardana",
+   "kind": "Single",
+   "date": "2025-04-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sardana-single/1808860341"
+    }
+   ]
+  },
+  {
+   "title": "Kanpai!",
+   "kind": "EP",
+   "date": "2022-11-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kanpai-ep/1650493312"
+    }
+   ]
+  },
+  {
+   "title": "果てなき大地の上に",
+   "kind": "EP",
+   "date": "2022-05-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%9E%9C%E3%81%A6%E3%81%AA%E3%81%8D%E5%A4%A7%E5%9C%B0%E3%81%AE%E4%B8%8A%E3%81%AB-ep/1631977868"
+    }
+   ]
+  },
+  {
+   "title": "Kono Te Ni Dakishimetai",
+   "kind": "Single",
+   "date": "2021-07-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kono-te-ni-dakishimetai-single/1574416333"
+    }
+   ]
+  },
+  {
+   "title": "ゴールデン☆ベスト TOKIKO’S HISTORY",
+   "kind": "Album",
+   "date": "2018-04-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B4%E3%83%BC%E3%83%AB%E3%83%87%E3%83%B3-%E3%83%99%E3%82%B9%E3%83%88-tokikos-history/1653530243"
+    }
+   ]
+  },
+  {
+   "title": "ともだち あなた 戦う心",
+   "kind": "Single",
+   "date": "2016-11-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%A8%E3%82%82%E3%81%A0%E3%81%A1-%E3%81%82%E3%81%AA%E3%81%9F-%E6%88%A6%E3%81%86%E5%BF%83-single/1181795790"
+    }
+   ]
+  },
+  {
+   "title": "山はふるさと",
+   "kind": "EP",
+   "date": "2016-08-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%B1%B1%E3%81%AF%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8-ep/1133375188"
+    }
+   ]
+  },
+  {
+   "title": "Ookina Kino Monogatari / Begin Again",
+   "kind": "Single",
+   "date": "2016-04-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ookina-kino-monogatari-begin-again-single/1444439844"
+    }
+   ]
+  },
+  {
+   "title": "Hyakka Hyakue",
+   "kind": "Album",
+   "date": "2015-11-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hyakka-hyakue/1443331318"
+    }
+   ]
+  },
+  {
+   "title": "Hyakumanbonno Bara Concert (Live)",
+   "kind": "Album",
+   "date": "2015-10-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hyakumanbonno-bara-concert-live/1443321875"
+    }
+   ]
+  },
+  {
+   "title": "Ningendamono",
+   "kind": "Single",
+   "date": "2015-09-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ningendamono-single/1444856147"
+    }
+   ]
+  },
+  {
+   "title": "終わりなき歌 加藤登紀子半世紀BEST 50th ANNIVERSARY",
+   "kind": "Album",
+   "date": "2014-11-05",
+   "links": []
+  },
+  {
+   "title": "愛を耕すものたちよ",
+   "kind": "Album",
+   "date": "2014-07-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%84%9B%E3%82%92%E8%80%95%E3%81%99%E3%82%82%E3%81%AE%E3%81%9F%E3%81%A1%E3%82%88/894578266"
+    }
+   ]
+  },
+  {
+   "title": "Hiroshima Aino Kawa",
+   "kind": "EP",
+   "date": "2014-06-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hiroshima-aino-kawa-ep/1445134017"
+    }
+   ]
+  },
+  {
+   "title": "富士山だ",
+   "kind": "Single",
+   "date": "2014-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%AF%8C%E5%A3%AB%E5%B1%B1%E3%81%A0-single/771654886"
+    }
+   ]
+  },
+  {
+   "title": "加藤 登紀子 GOLDEN SELECTION",
+   "kind": "Album",
+   "date": "2014-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%8A%A0%E8%97%A4-%E7%99%BB%E7%B4%80%E5%AD%90-golden-selection/1538894819"
+    }
+   ]
+  },
+  {
+   "title": "Something Special Hana-Hen",
+   "kind": "Album",
+   "date": "2013-12-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/something-special-hana-hen/1443186186"
+    }
+   ]
+  },
+  {
+   "title": "Nihon Aikashu (Shiretoko Ryojo)",
+   "kind": "Album",
+   "date": "2013-12-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nihon-aikashu-shiretoko-ryojo/1442848871"
+    }
+   ]
+  },
+  {
+   "title": "Kazewo Tsumugu Uta",
+   "kind": "Album",
+   "date": "2013-12-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kazewo-tsumugu-uta/1443118758"
+    }
+   ]
+  },
+  {
+   "title": "LIVE",
+   "kind": "Album",
+   "date": "2013-07-03",
+   "links": []
+  },
+  {
+   "title": "Sugishi Hino Love Letter",
+   "kind": "EP",
+   "date": "2013-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sugishi-hino-love-letter-ep/1445057998"
+    }
+   ]
+  },
+  {
+   "title": "Kazeuta/Aoi Koinoborito Shiroi Carnation",
+   "kind": "Single",
+   "date": "2012-11-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kazeuta-aoi-koinoborito-shiroi-carnation-single/1444897525"
+    }
+   ]
+  },
+  {
+   "title": "ふくしま・うた語り",
+   "kind": "EP",
+   "date": "2012-05-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%B5%E3%81%8F%E3%81%97%E3%81%BE-%E3%81%86%E3%81%9F%E8%AA%9E%E3%82%8A-ep/530095722"
+    }
+   ]
+  },
+  {
+   "title": "Nuchiyui",
+   "kind": "Album",
+   "date": "2011-09-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nuchiyui/1443136882"
+    }
+   ]
+  },
+  {
+   "title": "パーマ屋ゆんた",
+   "kind": "Single",
+   "date": "2011-02-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%91%E3%83%BC%E3%83%9E%E5%B1%8B%E3%82%86%E3%82%93%E3%81%9F-single/415819358"
+    }
+   ]
+  },
+  {
+   "title": "君が生まれたあの日",
+   "kind": "Single",
+   "date": "2010-04-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id366805840"
+    }
+   ]
+  },
+  {
+   "title": "Kimiga Umareta Anohi",
+   "kind": "EP",
+   "date": "2010-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kimiga-umareta-anohi-ep/1444619833"
+    }
+   ]
+  },
+  {
+   "title": "Songs Utaga Machini Nagareteita Special Edition",
+   "kind": "Album",
+   "date": "2008-04-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/songs-utaga-machini-nagareteita-special-edition/1443299713"
+    }
+   ]
+  },
+  {
+   "title": "Chanteuse2 -Nobarano Yume-",
+   "kind": "Album",
+   "date": "2007-05-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/chanteuse2-nobarano-yume/1443351187"
+    }
+   ]
+  },
+  {
+   "title": "Senno Kazeni Natte",
+   "kind": "Single",
+   "date": "2007-05-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/senno-kazeni-natte-single/1445171381"
+    }
+   ]
+  },
+  {
+   "title": "Ikiteryaiisa",
+   "kind": "Single",
+   "date": "2006-11-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ikiteryaiisa-single/1445863952"
+    }
+   ]
+  },
+  {
+   "title": "Chanteuse Tokiko - France Joka",
+   "kind": "Album",
+   "date": "2006-05-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/chanteuse-tokiko-france-joka/1443289480"
+    }
+   ]
+  },
+  {
+   "title": "Tokiniwa Mukashino Hanashiwo",
+   "kind": "Single",
+   "date": "2006-04-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tokiniwa-mukashino-hanashiwo-single/1445294303"
+    }
+   ]
+  },
+  {
+   "title": "Imaga Ashitato Deau Toki",
+   "kind": "Album",
+   "date": "2004-12-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/imaga-ashitato-deau-toki/1443336420"
+    }
+   ]
+  },
+  {
+   "title": "Shiretoko Ryojo the 40th Anniversary",
+   "kind": "EP",
+   "date": "2004-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shiretoko-ryojo-the-40th-anniversary-ep/1445059765"
+    }
+   ]
+  },
+  {
+   "title": "Kizuna",
+   "kind": "EP",
+   "date": "2004-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kizuna-ep/1444895015"
+    }
+   ]
+  },
+  {
+   "title": "Okinawa Jouka",
+   "kind": "Album",
+   "date": "2003-06-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/okinawa-jouka/1442876034"
+    }
+   ]
+  },
+  {
+   "title": "Anatani",
+   "kind": "EP",
+   "date": "2003-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/anatani-ep/1444895291"
+    }
+   ]
+  },
+  {
+   "title": "GOLDEN☆BEST",
+   "kind": "Album",
+   "date": "2002-06-19",
+   "links": []
+  },
+  {
+   "title": "Hanagatami",
+   "kind": "Album",
+   "date": "2002-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hanagatami/1443280150"
+    }
+   ]
+  },
+  {
+   "title": "Tokiko Life Songs",
+   "kind": "Album",
+   "date": "2001-08-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tokiko-life-songs/1443454584"
+    }
+   ]
+  },
+  {
+   "title": "Tokiko Aiuta",
+   "kind": "Album",
+   "date": "2001-08-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tokiko-aiuta/1443091230"
+    }
+   ]
+  },
+  {
+   "title": "TOKIKO SONGSベスト・ヒッツ・コレクション",
+   "kind": "Album",
+   "date": "2001-08-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tokiko-songs%E3%83%99%E3%82%B9%E3%83%88-%E3%83%92%E3%83%83%E3%83%84-%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3/1536906191"
+    }
+   ]
+  },
+  {
+   "title": "Paikaji -南風-",
+   "kind": "Single",
+   "date": "2001-06-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/paikaji-%E5%8D%97%E9%A2%A8-single/288217590"
+    }
+   ]
+  },
+  {
+   "title": "My Best Album",
+   "kind": "Album",
+   "date": "2001-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/my-best-album/1443135295"
+    }
+   ]
+  },
+  {
+   "title": "TOKIKO SKY 蒼空 soku",
+   "kind": "Album",
+   "date": "2000-08-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tokiko-sky-%E8%92%BC%E7%A9%BA-soku/288224168"
+    }
+   ]
+  },
+  {
+   "title": "TOKIKO POESIE -春街草-",
+   "kind": "Album",
+   "date": "2000-04-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tokiko-poesie-%E6%98%A5%E8%A1%97%E8%8D%89/288218910"
+    }
+   ]
+  },
+  {
+   "title": "TOKIKO・JOURNEY BORN ON THE EARTH",
+   "kind": "Album",
+   "date": "1999-10-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tokiko-journey-born-on-the-earth/288235559"
+    }
+   ]
+  },
+  {
+   "title": "TOKIKO・L'AMOUR-II 愛の歌を",
+   "kind": "Album",
+   "date": "1999-04-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tokiko-lamour-ii-%E6%84%9B%E3%81%AE%E6%AD%8C%E3%82%92/288239708"
+    }
+   ]
+  },
+  {
+   "title": "TOKIKO・L'AMOUR-I 愛の讃歌",
+   "kind": "Album",
+   "date": "1999-04-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tokiko-lamour-i-%E6%84%9B%E3%81%AE%E8%AE%83%E6%AD%8C/288237631"
+    }
+   ]
+  },
+  {
+   "title": "TOKIKO・BALLAD-II まっすぐ見つめたい",
+   "kind": "Album",
+   "date": "1998-11-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tokiko-ballad-ii-%E3%81%BE%E3%81%A3%E3%81%99%E3%81%90%E8%A6%8B%E3%81%A4%E3%82%81%E3%81%9F%E3%81%84/288231309"
+    }
+   ]
+  },
+  {
+   "title": "TOKIKO・BALLAD-I バラ色のハンカチ",
+   "kind": "Album",
+   "date": "1998-11-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tokiko-ballad-i-%E3%83%90%E3%83%A9%E8%89%B2%E3%81%AE%E3%83%8F%E3%83%B3%E3%82%AB%E3%83%81/288227802"
+    }
+   ]
+  },
+  {
+   "title": "TOKIKO・DANCE 踊れ時を忘れて",
+   "kind": "Album",
+   "date": "1998-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tokiko-dance-%E8%B8%8A%E3%82%8C%E6%99%82%E3%82%92%E5%BF%98%E3%82%8C%E3%81%A6/1536905869"
+    }
+   ]
+  },
+  {
+   "title": "トキコ ロマンティック 百万本のバラ",
+   "kind": "Album",
+   "date": "1997-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%88%E3%82%AD%E3%82%B3-%E3%83%AD%E3%83%9E%E3%83%B3%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF-%E7%99%BE%E4%B8%87%E6%9C%AC%E3%81%AE%E3%83%90%E3%83%A9/1536905687"
+    }
+   ]
+  },
+  {
+   "title": "TOKIKO・CRY 美しい昔",
+   "kind": "Album",
+   "date": "1997-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tokiko-cry-%E7%BE%8E%E3%81%97%E3%81%84%E6%98%94/1536903620"
+    }
+   ]
+  },
+  {
+   "title": "全曲集「百万本のバラ」",
+   "kind": "Album",
+   "date": "1996-09-01",
+   "links": []
+  },
+  {
+   "title": "晴れ上がる空のように",
+   "kind": "Album",
+   "date": "1996-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%99%B4%E3%82%8C%E4%B8%8A%E3%81%8C%E3%82%8B%E7%A9%BA%E3%81%AE%E3%82%88%E3%81%86%E3%81%AB/1536903530"
+    }
+   ]
+  },
+  {
+   "title": "ファシネイション",
+   "kind": "Album",
+   "date": "1996-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%95%E3%82%A1%E3%82%B7%E3%83%8D%E3%82%A4%E3%82%B7%E3%83%A7%E3%83%B3/1536906608"
+    }
+   ]
+  },
+  {
+   "title": "シパンゴ",
+   "kind": "Album",
+   "date": "1996-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B7%E3%83%91%E3%83%B3%E3%82%B4/1536906446"
+    }
+   ]
+  },
+  {
+   "title": "エロティシ〜謎〜",
+   "kind": "Album",
+   "date": "1996-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A8%E3%83%AD%E3%83%86%E3%82%A3%E3%82%B7-%E8%AC%8E/1536905914"
+    }
+   ]
+  },
+  {
+   "title": "Zenkyokushuu -Hyakumanbonno Bara-",
+   "kind": "Album",
+   "date": "1996-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/zenkyokushuu-hyakumanbonno-bara/1443302165"
+    }
+   ]
+  },
+  {
+   "title": "TOKIKO-LOVE LOVE LOVE",
+   "kind": "Album",
+   "date": "1996-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tokiko-love-love-love/1536906162"
+    }
+   ]
+  },
+  {
+   "title": "花 HANA",
+   "kind": "Album",
+   "date": "1995-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%8A%B1-hana/1538894138"
+    }
+   ]
+  },
+  {
+   "title": "Russia Nostalgie",
+   "kind": "Album",
+   "date": "1994-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/russia-nostalgie/1443297369"
+    }
+   ]
+  },
+  {
+   "title": "島唄",
+   "kind": "Single",
+   "date": "1993-08-21",
+   "links": []
+  },
+  {
+   "title": "モンスーン -祈りの歌を呼びもどす-",
+   "kind": "Album",
+   "date": "1993-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%A2%E3%83%B3%E3%82%B9%E3%83%BC%E3%83%B3-%E7%A5%88%E3%82%8A%E3%81%AE%E6%AD%8C%E3%82%92%E5%91%BC%E3%81%B3%E3%82%82%E3%81%A9%E3%81%99/1537342201"
+    }
+   ]
+  },
+  {
+   "title": "さくらんぼの実る頃",
+   "kind": "Single",
+   "date": "1992-07-01",
+   "links": []
+  },
+  {
+   "title": "HYAKUMANBONNO BARA / AINO KURASHI",
+   "kind": "EP",
+   "date": "1992-05-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hyakumanbonno-bara-aino-kurashi-ep/1636625001"
+    }
+   ]
+  },
+  {
+   "title": "さくらんぼの実る頃",
+   "kind": "Album",
+   "date": "1992-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%95%E3%81%8F%E3%82%89%E3%82%93%E3%81%BC%E3%81%AE%E5%AE%9F%E3%82%8B%E9%A0%83/1536906493"
+    }
+   ]
+  },
+  {
+   "title": "Tokiko Songs",
+   "kind": "Album",
+   "date": "1991-11-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id743707135"
+    }
+   ]
+  },
+  {
+   "title": "加藤登紀子・谷村新司",
+   "kind": "Album",
+   "date": "1988-11-25",
+   "links": []
+  },
+  {
+   "title": "愛さずにはいられない",
+   "kind": "Single",
+   "date": "1988-05-21",
+   "links": []
+  },
+  {
+   "title": "My Story",
+   "kind": "Album",
+   "date": "1987-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/my-story/1443337299"
+    }
+   ]
+  },
+  {
+   "title": "Yumeto Shiriseba Something Special Europa-Hen",
+   "kind": "Album",
+   "date": "1986-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yumeto-shiriseba-something-special-europa-hen/1443231840"
+    }
+   ]
+  },
+  {
+   "title": "Kazeno Manimani Something Special Shinrabansho-Hen",
+   "kind": "Album",
+   "date": "1986-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kazeno-manimani-something-special-shinrabansho-hen/1443217502"
+    }
+   ]
+  },
+  {
+   "title": "Je suis comme je suis",
+   "kind": "Album",
+   "date": "1986-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/je-suis-comme-je-suis/1442845106"
+    }
+   ]
+  },
+  {
+   "title": "Ethnic Dance",
+   "kind": "Album",
+   "date": "1986-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ethnic-dance/1442947112"
+    }
+   ]
+  },
+  {
+   "title": "Carmen Carmen Tokiko Kato Shibai Jikakeno Ongakukai 3",
+   "kind": "Album",
+   "date": "1986-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/carmen-carmen-tokiko-kato-shibai-jikakeno-ongakukai-3/1443155574"
+    }
+   ]
+  },
+  {
+   "title": "Last Dance Party",
+   "kind": "Album",
+   "date": "1984-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/last-dance-party/1443085250"
+    }
+   ]
+  },
+  {
+   "title": "Deracine",
+   "kind": "EP",
+   "date": "1984-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/deracine-ep/1442900631"
+    }
+   ]
+  },
+  {
+   "title": "愛はすべてを赦す",
+   "kind": "Album",
+   "date": "1982-11",
+   "links": []
+  },
+  {
+   "title": "Rising",
+   "kind": "Album",
+   "date": "1982-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rising/1442844365"
+    }
+   ]
+  },
+  {
+   "title": "Out of Border",
+   "kind": "Album",
+   "date": "1981-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/out-of-border/1442932906"
+    }
+   ]
+  },
+  {
+   "title": "Kanashimino Tsudoi",
+   "kind": "Album",
+   "date": "1979-09-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kanashimino-tsudoi/1421593093"
+    }
+   ]
+  },
+  {
+   "title": "Tokiko Kato Kiyoshi Hasegawa Live (Live)",
+   "kind": "Album",
+   "date": "1978-06-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tokiko-kato-kiyoshi-hasegawa-live-live/1648606183"
+    }
+   ]
+  },
+  {
+   "title": "愛する人",
+   "kind": "Album",
+   "date": "1978",
+   "links": []
+  },
+  {
+   "title": "Sabita Sharin",
+   "kind": "Album",
+   "date": "1977-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sabita-sharin/1443193177"
+    }
+   ]
+  },
+  {
+   "title": "さびた車輪",
+   "kind": "Album",
+   "date": "1977",
+   "links": []
+  },
+  {
+   "title": "回帰船",
+   "kind": "Album",
+   "date": "1976-12-21",
+   "links": []
+  },
+  {
+   "title": "Kaikisen",
+   "kind": "Album",
+   "date": "1976-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kaikisen/1443158398"
+    }
+   ]
+  },
+  {
+   "title": "いく時代かがありまして",
+   "kind": "Album",
+   "date": "1975",
+   "links": []
+  },
+  {
+   "title": "灰色の瞳",
+   "kind": "Single",
+   "date": "1974-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%81%B0%E8%89%B2%E3%81%AE%E7%9E%B3-single/305446538"
+    }
+   ]
+  },
+  {
+   "title": "Konoyoni Umaretekitara",
+   "kind": "Album",
+   "date": "1974-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/konoyoni-umaretekitara/1442994582"
+    }
+   ]
+  },
+  {
+   "title": "Akai Kutsu - Subarashiki Shijintachi",
+   "kind": "Album",
+   "date": "1974-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/akai-kutsu-subarashiki-shijintachi/1443291389"
+    }
+   ]
+  },
+  {
+   "title": "この世に生まれてきたら",
+   "kind": "Album",
+   "date": "1974",
+   "links": []
+  },
+  {
+   "title": "Nihon Ryoukashuu",
+   "kind": "Album",
+   "date": "1972-10-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nihon-ryoukashuu/1452787786"
+    }
+   ]
+  },
+  {
+   "title": "色即是空",
+   "kind": "Album",
+   "date": "1972-09-01",
+   "links": []
+  },
+  {
+   "title": "Shikisokuzeku",
+   "kind": "Album",
+   "date": "1972-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shikisokuzeku/1443071479"
+    }
+   ]
+  },
+  {
+   "title": "Paris In Beautiful May",
+   "kind": "Album",
+   "date": "1971-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/paris-in-beautiful-may/1443179073"
+    }
+   ]
+  },
+  {
+   "title": "ロシアのすたるじい",
+   "kind": "Album",
+   "date": "1971",
+   "links": []
+  },
+  {
+   "title": "Watashino Nakano Hitori",
+   "kind": "Album",
+   "date": "1970-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/watashino-nakano-hitori/1443122450"
+    }
+   ]
+  },
+  {
+   "title": "私の中のひとり",
+   "kind": "Album",
+   "date": "1970",
+   "links": []
+  },
+  {
+   "title": "ひとり寝の子守唄",
+   "kind": "Album",
+   "date": "1969-12-05",
+   "links": []
+  },
+  {
+   "title": "Hitorineno Komoriuta",
+   "kind": "Album",
+   "date": "1969-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hitorineno-komoriuta/1443224346"
+    }
+   ]
+  },
+  {
+   "title": "Guitar Wo Hikou",
+   "kind": "Album",
+   "date": "1967-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/guitar-wo-hikou/1443164171"
+    }
+   ]
+  },
+  {
+   "title": "Akai Fusen",
+   "kind": "Album",
+   "date": "1967-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/akai-fusen/1443206595"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c4d841e0c7b3390f853ced26",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://www.tokiko.com/"
+  },
+  {
+   "type": "blog",
+   "url": "http://greenz.jp/tokiko/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/TokikoKato"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/tokiko1965/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/TokikoKato"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UChAlhNjnyxWVFH6Qf6nbCCA"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/7mRR1ujyKMatcj5CjqGYAW"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/76122580"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%8A%A0%E8%97%A4%E7%99%BB%E7%B4%80%E5%AD%90"
+  }
+ ],
+ "updated": "2026-12-16"
+}

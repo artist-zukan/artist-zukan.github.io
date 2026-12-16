@@ -1,0 +1,467 @@
+{
+ "id": 62,
+ "name": "石川智晶",
+ "kana": "いしかわ ちあき",
+ "roma": "Chiaki Ishikawa",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "東京都",
+ "qid": "Q271881",
+ "mbid": "3bf73b3e-f952-448d-90ca-1d8cab0c72e0",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "Uninstall (Acoustic Version)",
+   "kind": "Single",
+   "date": "2025-02-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/uninstall-acoustic-version-single/1791034812"
+    }
+   ]
+  },
+  {
+   "title": "理由がないのが理由",
+   "kind": "EP",
+   "date": "2021-10-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1581369697"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_n2KnoeG4rSOfqLQ7VlFONzTHAzvf1fues"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B09CPFNV18"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb000000000233e520"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000011/4538182977064/"
+    }
+   ]
+  },
+  {
+   "title": "Riyuu Ga Nainoga Riyuu",
+   "kind": "EP",
+   "date": "2021-10-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/riyuu-ga-nainoga-riyuu-ep/1581369697"
+    }
+   ]
+  },
+  {
+   "title": "スワンの夢が意味するものは",
+   "kind": "EP",
+   "date": "2017-03-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B9%E3%83%AF%E3%83%B3%E3%81%AE%E5%A4%A2%E3%81%8C%E6%84%8F%E5%91%B3%E3%81%99%E3%82%8B%E3%82%82%E3%81%AE%E3%81%AF-ep/1205353194"
+    }
+   ]
+  },
+  {
+   "title": "物語の最初と最後はいらない",
+   "kind": "Album",
+   "date": "2015-09-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%89%A9%E8%AA%9E%E3%81%AE%E6%9C%80%E5%88%9D%E3%81%A8%E6%9C%80%E5%BE%8C%E3%81%AF%E3%81%84%E3%82%89%E3%81%AA%E3%81%84/1035197100"
+    }
+   ]
+  },
+  {
+   "title": "私のココロはそう言ってない",
+   "kind": "EP",
+   "date": "2014-09-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%A7%81%E3%81%AE%E3%82%B3%E3%82%B3%E3%83%AD%E3%81%AF%E3%81%9D%E3%81%86%E8%A8%80%E3%81%A3%E3%81%A6%E3%81%AA%E3%81%84-ep/912260078"
+    }
+   ]
+  },
+  {
+   "title": "北極星 〜ポラリス〜",
+   "kind": "Single",
+   "date": "2014-09-03",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000037/HISN-00813_F/"
+    }
+   ]
+  },
+  {
+   "title": "前夜",
+   "kind": "EP",
+   "date": "2014-02-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%89%8D%E5%A4%9C-ep/808086170"
+    }
+   ]
+  },
+  {
+   "title": "サヨナラっていう",
+   "kind": "Single",
+   "date": "2013-04-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B5%E3%83%A8%E3%83%8A%E3%83%A9%E3%81%A3%E3%81%A6%E3%81%84%E3%81%86-ep/977921946"
+    }
+   ]
+  },
+  {
+   "title": "この世界を誰にも語らせないように",
+   "kind": "Album",
+   "date": "2012-04-25",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VTCL-60293_F/"
+    }
+   ]
+  },
+  {
+   "title": "Kono Sekai O Dare Nimo Katarasenai Yo Ni",
+   "kind": "Album",
+   "date": "2012-04-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kono-sekai-o-dare-nimo-katarasenai-yo-ni/517673361"
+    }
+   ]
+  },
+  {
+   "title": "不完全燃焼 / スイッチが入ったら",
+   "kind": "Single",
+   "date": "2011-07-27",
+   "links": []
+  },
+  {
+   "title": "\"Kamisama Dolls\" Opening Theme - Fukanzen Nenshou",
+   "kind": "Single",
+   "date": "2011-07-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kamisama-dolls-opening-theme-fukanzen-nenshou-single/449825503"
+    }
+   ]
+  },
+  {
+   "title": "もう何も怖くない、怖くはない",
+   "kind": "Single",
+   "date": "2010-10-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6CdqYjmh3B7mR7e9560L2j"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1690121852"
+    }
+   ]
+  },
+  {
+   "title": "Mobile Suit Gundam 00 -A Wakening Of The Trailblazer The Movie - Insert Song Mou Nanimo Kowakunai, Kowakuwanai",
+   "kind": "Single",
+   "date": "2010-10-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mobile-suit-gundam-00-a-wakening-of-the/1535172231"
+    }
+   ]
+  },
+  {
+   "title": "逆光",
+   "kind": "Single",
+   "date": "2010-08-04",
+   "links": []
+  },
+  {
+   "title": "PS3 / Wii \"SENGOKU BASARA 3\" Ending Theme - Gyakko",
+   "kind": "Single",
+   "date": "2010-08-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ps3-wii-sengoku-basara-3-ending-theme-gyakko-single/381471979"
+    }
+   ]
+  },
+  {
+   "title": "evolution 〜for beloved one〜",
+   "kind": "Single",
+   "date": "2010-06-23",
+   "links": []
+  },
+  {
+   "title": "誰も教えてくれなかったこと",
+   "kind": "Album",
+   "date": "2009-09-30",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VTCL-60140_F/"
+    }
+   ]
+  },
+  {
+   "title": "Dare Mo Oshiete Kurenakatta Koto",
+   "kind": "Album",
+   "date": "2009-09-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dare-mo-oshiete-kurenakatta-koto/1068075434"
+    }
+   ]
+  },
+  {
+   "title": "First Pain",
+   "kind": "Single",
+   "date": "2009-07-29",
+   "links": []
+  },
+  {
+   "title": "RE:BRIDGE〜Return to oneself〜",
+   "kind": "Single",
+   "date": "2009-06-24",
+   "links": []
+  },
+  {
+   "title": "Prototype",
+   "kind": "Single",
+   "date": "2008-12-03",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3CqqeLF5Xx8I1ciKnfu6xe"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1688522780"
+    }
+   ]
+  },
+  {
+   "title": "Mobile Suit Gundam 00 Ending Theme Prototype",
+   "kind": "Album",
+   "date": "2008-12-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mobile-suit-gundam-00-ending-theme-prototype/500650844"
+    }
+   ]
+  },
+  {
+   "title": "You're Under Arrest Full Throttle  Ending Theme \"1/2\"",
+   "kind": "Single",
+   "date": "2008-01-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/youre-under-arrest-full-throttle-ending-theme-1-2-single/270868929"
+    }
+   ]
+  },
+  {
+   "title": "1／2",
+   "kind": "Single",
+   "date": "2007-11-21",
+   "links": []
+  },
+  {
+   "title": "僕はまだ何も知らない。",
+   "kind": "Album",
+   "date": "2007-08-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2DHImeHO36YQIkQcvD6qPd"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/994027984"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/398615657"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/350302468"
+    }
+   ]
+  },
+  {
+   "title": "Boku Wa Mada Nanimo Shiranai.",
+   "kind": "Album",
+   "date": "2007-08-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/boku-wa-mada-nanimo-shiranai/994027984"
+    }
+   ]
+  },
+  {
+   "title": "アンインストール",
+   "kind": "Single",
+   "date": "2007-06-13",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-36284_F/"
+    }
+   ]
+  },
+  {
+   "title": "Bokurano  Opening Theme \"Uninstall\"",
+   "kind": "Single",
+   "date": "2007-06-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bokurano-opening-theme-uninstall-single/256502490"
+    }
+   ]
+  },
+  {
+   "title": "涙",
+   "kind": "Single",
+   "date": "2007-03-21",
+   "links": []
+  },
+  {
+   "title": "OUTRIDE",
+   "kind": "Single",
+   "date": "2006-06-09",
+   "links": []
+  },
+  {
+   "title": "Utsukushikereba Sore De Ii (\"Simoun\" Opening Theme)",
+   "kind": "Single",
+   "date": "2006-05-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/utsukushikereba-sore-de-ii-simoun-opening-theme-single/149209680"
+    }
+   ]
+  },
+  {
+   "title": "美しければそれでいい",
+   "kind": "Single",
+   "date": "2006-04-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3UF1vzgc1YoFizL0ONkv7o"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/149209680"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/398615597"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/350268769"
+    }
+   ]
+  },
+  {
+   "title": "Like an angel / 雨の日に恋をした",
+   "kind": "Single",
+   "date": "2004-02-04",
+   "links": []
+  },
+  {
+   "title": "Inner Garden",
+   "kind": "Album",
+   "date": "2003-12-03",
+   "links": []
+  },
+  {
+   "title": "マグノリア",
+   "kind": "Album",
+   "date": "1999-06-23",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02c4f9a24aba723a0c91b2c55f",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.chiakiishikawa.com/"
+  },
+  {
+   "type": "official",
+   "url": "http://www.jvcmusic.co.jp/chiaki/"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/chiakiishikawa/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/ishikawachiaki3"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/ishikawachiaki/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/ishikawachiaki.music"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/user/Chikaiishikawa"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/4S7mAJFFsYYZE3gTYuf254"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/276208054"
+  },
+  {
+   "type": "amazon",
+   "url": "https://music.amazon.co.jp/artists/B007WG2P4Y"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/4663499"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E5%B7%9D%E6%99%BA%E6%99%B6"
+  }
+ ],
+ "updated": "2026-12-16"
+}

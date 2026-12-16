@@ -1,0 +1,630 @@
+{
+ "id": 74,
+ "name": "島みやえい子",
+ "kana": "しまみや えいこ",
+ "roma": "Eiko Shimamiya",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "北海道",
+ "qid": "Q1192899",
+ "mbid": "246b42a0-6cb3-4f6e-af6d-31b72b6fd42c",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "Like We Used to Be",
+   "kind": "Single",
+   "date": "2025-10-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/like-we-used-to-be-single/1845054013"
+    }
+   ]
+  },
+  {
+   "title": "奈落の花 (TV size)",
+   "kind": "Single",
+   "date": "2025-05-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1812879600"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/A10302B0011708712G/"
+    }
+   ]
+  },
+  {
+   "title": "春MONIA",
+   "kind": "EP",
+   "date": "2024-04-28",
+   "links": []
+  },
+  {
+   "title": "First Contact",
+   "kind": "EP",
+   "date": "2022-10-30",
+   "links": []
+  },
+  {
+   "title": "指先の熱",
+   "kind": "Single",
+   "date": "2021-12-11",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0r0gOzBjNf86l4uuo4TkGI"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1598533517"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_lCS-fZ-afMPHDocToRSU7Iukelfap7rzE"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B09N7JQVCC"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb00000000024cafc6"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/277922942"
+    }
+   ]
+  },
+  {
+   "title": "quantum",
+   "kind": "EP",
+   "date": "2021-11-21",
+   "links": []
+  },
+  {
+   "title": "Aquarius",
+   "kind": "Album",
+   "date": "2021-04-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7hh6JYfy1Fxwa2f2GaI0Jr"
+    }
+   ]
+  },
+  {
+   "title": "Photon",
+   "kind": "Single",
+   "date": "2019-10-27",
+   "links": []
+  },
+  {
+   "title": "蛇香のライラ 〜Allure of MUSK〜 主題歌&サウンドトラック",
+   "kind": "Album",
+   "date": "2019-09-20",
+   "links": []
+  },
+  {
+   "title": "Asura",
+   "kind": "Single",
+   "date": "2019-07-09",
+   "links": []
+  },
+  {
+   "title": "えこバラ (Eiko Shimamiya's Team Selection of Ballads)",
+   "kind": "Album",
+   "date": "2016-04-24",
+   "links": []
+  },
+  {
+   "title": "黒蝶のサイケデリカ(PS Vita専用ソフト『黒蝶のサイケデリカ』エンディングテーマ)",
+   "kind": "Single",
+   "date": "2015-01-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%BB%92%E8%9D%B6%E3%81%AE%E3%82%B5%E3%82%A4%E3%82%B1%E3%83%87%E3%83%AA%E3%82%AB-ps-vita%E5%B0%82%E7%94%A8%E3%82%BD%E3%83%95%E3%83%88-%E9%BB%92%E8%9D%B6%E3%81%AE%E3%82%B5%E3%82%A4%E3%82%B1%E3%83%87%E3%83%AA%E3%82%AB-%E3%82%A8%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%86%E3%83%BC%E3%83%9E-single/6829669627"
+    }
+   ]
+  },
+  {
+   "title": "黒蝶のサイケデリカ",
+   "kind": "Single",
+   "date": "2015-01-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/956127822"
+    }
+   ]
+  },
+  {
+   "title": "島みやえい子/黒蝶のサイケデリカ(PS Vita専用ソフト『黒蝶のサイケデリカ』エンディングテーマ)",
+   "kind": "Single",
+   "date": "2015-01-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%B3%B6%E3%81%BF%E3%82%84%E3%81%88%E3%81%84%E5%AD%90-%E9%BB%92%E8%9D%B6%E3%81%AE%E3%82%B5%E3%82%A4%E3%82%B1%E3%83%87%E3%83%AA%E3%82%AB-ps-vita%E5%B0%82%E7%94%A8%E3%82%BD%E3%83%95%E3%83%88-%E9%BB%92%E8%9D%B6%E3%81%AE%E3%82%B5%E3%82%A4%E3%82%B1%E3%83%87%E3%83%AA%E3%82%AB-%E3%82%A8%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%86%E3%83%BC%E3%83%9E-single/956127822"
+    }
+   ]
+  },
+  {
+   "title": "5TEARS Vol.3 〜SWEET DRAGON〜",
+   "kind": "EP",
+   "date": "2013-12-29",
+   "links": []
+  },
+  {
+   "title": "JAIKO",
+   "kind": "Single",
+   "date": "2013-10-27",
+   "links": []
+  },
+  {
+   "title": "島みや学園校歌",
+   "kind": "Single",
+   "date": "2013-10-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/716399104"
+    }
+   ]
+  },
+  {
+   "title": "Shimamiya Gakuen Koka",
+   "kind": "Single",
+   "date": "2013-10-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shimamiya-gakuen-koka-single/716399104"
+    }
+   ]
+  },
+  {
+   "title": "5TEARS Vol.2",
+   "kind": "EP",
+   "date": "2012-12-29",
+   "links": []
+  },
+  {
+   "title": "YELLOW",
+   "kind": "Single",
+   "date": "2012-10-28",
+   "links": []
+  },
+  {
+   "title": "Onkalo",
+   "kind": "Single",
+   "date": "2012-06-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/onkalo-single/541496341"
+    }
+   ]
+  },
+  {
+   "title": "5TEARS",
+   "kind": "EP",
+   "date": "2011-12-29",
+   "links": []
+  },
+  {
+   "title": "E.P.S -Eiko PRIMARY SELECTION-",
+   "kind": "Album",
+   "date": "2011-06-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5xBgeefnPgPhf3p3VkDgLE"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/e-p-s-eiko-primary-selection/1804618213"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B086J8HY3R"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000186/4988102015206/"
+    }
+   ]
+  },
+  {
+   "title": "Perfect World",
+   "kind": "EP",
+   "date": "2010-04-28",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1LJVI9egWV5sRqXp33U4xC"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B086JCB4LM"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000186/4988102350154/"
+    }
+   ]
+  },
+  {
+   "title": "Paranoia",
+   "kind": "Single",
+   "date": "2009-07-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1zJ0J6tQ1IpPvZro1zti8K"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/paranoia-single/1801630026"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B086JD1GTJ"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000186/4988102339159/"
+    }
+   ]
+  },
+  {
+   "title": "Super scription of data",
+   "kind": "Single",
+   "date": "2009-06-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0GQ4BapiHKTETGXofG5Mm7"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/super-scription-of-data-ep/1804599283"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B086JDSYS3"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000186/4580143039946/"
+    }
+   ]
+  },
+  {
+   "title": "誓い",
+   "kind": "Single",
+   "date": "2009-04-08",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/77LQyxkVIAmMQVFwnEL31y"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B086JC662C"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000186/4562207970341/"
+    }
+   ]
+  },
+  {
+   "title": "Chikai",
+   "kind": "EP",
+   "date": "2009-04-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/chikai-ep/1804594491"
+    }
+   ]
+  },
+  {
+   "title": "WHEEL OF FORTUNE (運命の輪)",
+   "kind": "Single",
+   "date": "2008-04-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5HeLAUx2eqT829LM5iAPOx"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B086JCQZFR"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000186/4580143036334/"
+    }
+   ]
+  },
+  {
+   "title": "WHEEL OF FORTUNE",
+   "kind": "EP",
+   "date": "2008-04-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/wheel-of-fortune-ep/1804598752"
+    }
+   ]
+  },
+  {
+   "title": "ひかりなでしこ",
+   "kind": "Album",
+   "date": "2008-04-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/00NlKVYBo8d8DFBJwfHg7c"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B086JCTT4F"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000186/4988102311254/"
+    }
+   ]
+  },
+  {
+   "title": "Hikarinadeshiko",
+   "kind": "Album",
+   "date": "2008-04-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hikarinadeshiko/1804666557"
+    }
+   ]
+  },
+  {
+   "title": "WHEEL OF FORTUNE (運命の輪) short ver.",
+   "kind": "Single",
+   "date": "2007-12-15",
+   "links": []
+  },
+  {
+   "title": "奈落の花",
+   "kind": "Single",
+   "date": "2007-08-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6xFUP6vXTZExCV842PkQ2p"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B086JBP24T"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000186/4580143033425/"
+    }
+   ]
+  },
+  {
+   "title": "Naraku no Hana (TV size)",
+   "kind": "Single",
+   "date": "2007-08-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/naraku-no-hana-tv-size-single/1812879600"
+    }
+   ]
+  },
+  {
+   "title": "Naraku no Hana",
+   "kind": "EP",
+   "date": "2007-08-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/naraku-no-hana-ep/1804599579"
+    }
+   ]
+  },
+  {
+   "title": "O",
+   "kind": "Album",
+   "date": "2006-10-04",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/42pBOWK9BzuHI7trtKYZaI"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/o/1804654986"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B086JBV37L"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000186/4988102472726/"
+    }
+   ]
+  },
+  {
+   "title": "ひぐらしのなく頃に",
+   "kind": "Single",
+   "date": "2006-05-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5h57CUJ3MSYcgQCZ2nS3Oe"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1804597550"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B086JC5CSN"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000025/FCCM-0135/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/733208961"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/426348654"
+    }
+   ]
+  },
+  {
+   "title": "Higurashi no naku Koro ni",
+   "kind": "EP",
+   "date": "2006-05-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/higurashi-no-naku-koro-ni-ep/1804597550"
+    }
+   ]
+  },
+  {
+   "title": "Endless Loop",
+   "kind": "EP",
+   "date": "2005-12-14",
+   "links": []
+  },
+  {
+   "title": "ULYSSES",
+   "kind": "EP",
+   "date": "2005-03-16",
+   "links": []
+  },
+  {
+   "title": "Ozone",
+   "kind": "EP",
+   "date": "2003-12-28",
+   "links": []
+  },
+  {
+   "title": "青い果実 / スカボロフェア",
+   "kind": "Single",
+   "date": "2003-01-01",
+   "links": []
+  },
+  {
+   "title": "VANILLA",
+   "kind": "EP",
+   "date": "2002-08-10",
+   "links": []
+  },
+  {
+   "title": "hologram",
+   "kind": "EP",
+   "date": "2001-12-25",
+   "links": []
+  },
+  {
+   "title": "Perfect World",
+   "kind": "Album",
+   "date": "2001-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/perfect-world/1804651411"
+    }
+   ]
+  },
+  {
+   "title": "SnowDrop",
+   "kind": "Single",
+   "date": "2000-07-20",
+   "links": []
+  },
+  {
+   "title": "Snow Drop Original Song CD",
+   "kind": "Single",
+   "date": "2000-07-20",
+   "links": []
+  },
+  {
+   "title": "Around the mind",
+   "kind": "Single",
+   "date": "2000-04-28",
+   "links": []
+  },
+  {
+   "title": "十弦のリラ",
+   "kind": "Single",
+   "date": "",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02de35eae8548d8d6f604dd5de",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://www.eiko-shimamiya.com/"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/ise-hokkai-do/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/eikoshimamiya"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/eikoshimamiya"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCWHhS1bV2elLyNL60jej0cw"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/6kfYlGEez4g2EsdjKu9YpJ"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/367566526"
+  },
+  {
+   "type": "ytmusic",
+   "url": "https://music.youtube.com/channel/UCLZE_lBmyJxE1pkIW5ZvRJQ"
+  },
+  {
+   "type": "amazon",
+   "url": "https://music.amazon.co.jp/artists/B008SFLDCI"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/2111587/"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B3%B6%E3%81%BF%E3%82%84%E3%81%88%E3%81%84%E5%AD%90"
+  }
+ ],
+ "updated": "2026-12-16"
+}

@@ -1,0 +1,550 @@
+{
+ "id": 67,
+ "name": "新居昭乃",
+ "kana": "あらい あきの",
+ "roma": "Akino Arai",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "東京都",
+ "qid": "Q609469",
+ "mbid": "fac271b8-b340-440a-9938-3d59d0f90b97",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "Botanical Note",
+   "kind": "Album",
+   "date": "2025-09-01",
+   "links": []
+  },
+  {
+   "title": "ZEGAPAIN STA \"Kimi e Mukau Hikari 2024\" / \"Kimi to.\"",
+   "kind": "Single",
+   "date": "2024-08-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/zegapain-sta-kimi-e-mukau-hikari-2024-kimi-to-single/1759508697"
+    }
+   ]
+  },
+  {
+   "title": "ミツバチの羽音",
+   "kind": "Album",
+   "date": "2022-09-07",
+   "links": []
+  },
+  {
+   "title": "月明かりのMonologue",
+   "kind": "Single",
+   "date": "2020-05-13",
+   "links": []
+  },
+  {
+   "title": "TV Anime \"The 8th Son? Are You Kidding Me?\" ED Theme \"Tsukiakari No Monologue\"",
+   "kind": "Single",
+   "date": "2020-05-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tv-anime-the-8th-son-are-you-kidding-me-ed-theme/1510294036"
+    }
+   ]
+  },
+  {
+   "title": "ツバメ",
+   "kind": "Album",
+   "date": "2019-12-18",
+   "links": []
+  },
+  {
+   "title": "Tsubame",
+   "kind": "Album",
+   "date": "2019-12-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tsubame/1489890378"
+    }
+   ]
+  },
+  {
+   "title": "Another Planet",
+   "kind": "Album",
+   "date": "2019-12-18",
+   "links": []
+  },
+  {
+   "title": "Ohayo Chikyu",
+   "kind": "Single",
+   "date": "2017-09-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ohayo-chikyu-single/1278258755"
+    }
+   ]
+  },
+  {
+   "title": "Smile",
+   "kind": "EP",
+   "date": "2017-06-14",
+   "links": []
+  },
+  {
+   "title": "ユメミル雨",
+   "kind": "Single",
+   "date": "2017-02-22",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VEAHD-11558_F/"
+    }
+   ]
+  },
+  {
+   "title": "Yumemiru Ame",
+   "kind": "Single",
+   "date": "2017-02-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yumemiru-ame-single/1203183360"
+    }
+   ]
+  },
+  {
+   "title": "ZEGAPAIN ADP Theme Song Hane yo Senaka ni",
+   "kind": "Album",
+   "date": "2016-08-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/zegapain-adp-theme-song-hane-yo-senaka-ni/1142075907"
+    }
+   ]
+  },
+  {
+   "title": "リトルピアノ・プラス",
+   "kind": "Album",
+   "date": "2016-08-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1139998907"
+    }
+   ]
+  },
+  {
+   "title": "Little Piano +",
+   "kind": "Album",
+   "date": "2016-08-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/little-piano/1139998907"
+    }
+   ]
+  },
+  {
+   "title": "LostArea",
+   "kind": "Single",
+   "date": "2014-05-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lostarea-single/876275882"
+    }
+   ]
+  },
+  {
+   "title": "Unknown Vision",
+   "kind": "Single",
+   "date": "2013-01-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/unknown-vision-single/592661353"
+    }
+   ]
+  },
+  {
+   "title": "Red Planet",
+   "kind": "Album",
+   "date": "2012-04-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/red-planet/518597153"
+    }
+   ]
+  },
+  {
+   "title": "Blue Planet",
+   "kind": "Album",
+   "date": "2012-04-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/blue-planet/518654141"
+    }
+   ]
+  },
+  {
+   "title": "Spice and Wolf 2 Opening Theme   Mitsu no Yoake",
+   "kind": "EP",
+   "date": "2009-08-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/spice-and-wolf-2-opening-theme-mitsu-no-yoake-ep/324973239"
+    }
+   ]
+  },
+  {
+   "title": "蜜の夜明け",
+   "kind": "Single",
+   "date": "2009-08-05",
+   "links": []
+  },
+  {
+   "title": "ソラノスフィア",
+   "kind": "Album",
+   "date": "2009-04-29",
+   "links": []
+  },
+  {
+   "title": "ARIA The ORIGINATION Ending Theme Kin no Nami Sen no Nami",
+   "kind": "Single",
+   "date": "2008-03-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/aria-the-origination-ending-theme-kin-no-nami-sen-no/275397199"
+    }
+   ]
+  },
+  {
+   "title": "金の波 千の波",
+   "kind": "Single",
+   "date": "2008-01-23",
+   "links": []
+  },
+  {
+   "title": "VHmusic2 the first euro tour",
+   "kind": "Album",
+   "date": "2006-07-18",
+   "links": []
+  },
+  {
+   "title": "ゼーガペイン Original Soundtrack 1",
+   "kind": "Album",
+   "date": "2006-06-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%BC%E3%83%BC%E3%82%AC%E3%83%9A%E3%82%A4%E3%83%B3-original-soundtrack-1/1582038562"
+    }
+   ]
+  },
+  {
+   "title": "キミヘ ムカウ ヒカリ",
+   "kind": "Single",
+   "date": "2006-05-24",
+   "links": []
+  },
+  {
+   "title": "Zegapain Opening Theme Kimi e Mukau Hikarui",
+   "kind": "Single",
+   "date": "2006-05-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/zegapain-opening-theme-kimi-e-mukau-hikarui-single/496464484"
+    }
+   ]
+  },
+  {
+   "title": "Sora no sphere",
+   "kind": "Album",
+   "date": "2006-03-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sora-no-sphere/311757351"
+    }
+   ]
+  },
+  {
+   "title": "sora no uta",
+   "kind": "Album",
+   "date": "2005-11-23",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VTCL-60157_F/"
+    }
+   ]
+  },
+  {
+   "title": "Sora No Uta - 20th Anniversary Album",
+   "kind": "Album",
+   "date": "2005-11-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sora-no-uta-20th-anniversary-album/479163800"
+    }
+   ]
+  },
+  {
+   "title": "VHmusic",
+   "kind": "Album",
+   "date": "2005-05-20",
+   "links": []
+  },
+  {
+   "title": "エデン",
+   "kind": "Album",
+   "date": "2004-09-08",
+   "links": []
+  },
+  {
+   "title": "Eden",
+   "kind": "Album",
+   "date": "2004-09-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/eden/477657770"
+    }
+   ]
+  },
+  {
+   "title": "懐かしい宇宙",
+   "kind": "Single",
+   "date": "2004-08-04",
+   "links": []
+  },
+  {
+   "title": "覚醒都市",
+   "kind": "Single",
+   "date": "2002-05-22",
+   "links": []
+  },
+  {
+   "title": "Tokyo Underground Opening Theme Kakusei Toshi",
+   "kind": "Single",
+   "date": "2002-05-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tokyo-underground-opening-theme-kakusei-toshi-single/579546817"
+    }
+   ]
+  },
+  {
+   "title": "RGB: Collection Album",
+   "kind": "Album",
+   "date": "2002-04-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rgb-collection-album/479164568"
+    }
+   ]
+  },
+  {
+   "title": "RGB",
+   "kind": "Album",
+   "date": "2002-04-24",
+   "links": []
+  },
+  {
+   "title": "鉱石ラジオ",
+   "kind": "Album",
+   "date": "2001-05-23",
+   "links": []
+  },
+  {
+   "title": "Kouseki Radio",
+   "kind": "Album",
+   "date": "2001-05-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kouseki-radio/479205479"
+    }
+   ]
+  },
+  {
+   "title": "花のかたち",
+   "kind": "Single",
+   "date": "2001-02-21",
+   "links": []
+  },
+  {
+   "title": "降るプラチナ",
+   "kind": "Album",
+   "date": "2000-05-24",
+   "links": []
+  },
+  {
+   "title": "Furu Platinum",
+   "kind": "Album",
+   "date": "2000-05-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/furu-platinum/479165080"
+    }
+   ]
+  },
+  {
+   "title": "人形草紙 あやつり左近 オリジナルサウンドトラックⅠ",
+   "kind": "Album",
+   "date": "1999-12-16",
+   "links": []
+  },
+  {
+   "title": "叶えて",
+   "kind": "Single",
+   "date": "1999-11-20",
+   "links": []
+  },
+  {
+   "title": "月の家",
+   "kind": "Single",
+   "date": "1998-04-22",
+   "links": []
+  },
+  {
+   "title": "昼の月",
+   "kind": "Single",
+   "date": "1998-01-21",
+   "links": []
+  },
+  {
+   "title": "Seihou Bukyou Outlaw Star Ending Theme Tsuki No Ie",
+   "kind": "Single",
+   "date": "1998-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/seihou-bukyou-outlaw-star-ending-theme-tsuki-no-ie-single/1535177709"
+    }
+   ]
+  },
+  {
+   "title": "Seihou Bukyou Outlaw Star Ending Theme Hiru No Tsuki",
+   "kind": "Single",
+   "date": "1998-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/seihou-bukyou-outlaw-star-ending-theme-hiru-no-tsuki-single/1535177458"
+    }
+   ]
+  },
+  {
+   "title": "そらの庭",
+   "kind": "Album",
+   "date": "1997-10-22",
+   "links": []
+  },
+  {
+   "title": "Sora no Niwa",
+   "kind": "Album",
+   "date": "1997-10-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sora-no-niwa/479170272"
+    }
+   ]
+  },
+  {
+   "title": "空の森",
+   "kind": "Album",
+   "date": "1997-08-21",
+   "links": []
+  },
+  {
+   "title": "Sora No Mori",
+   "kind": "Album",
+   "date": "1997-08-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sora-no-mori/479165324"
+    }
+   ]
+  },
+  {
+   "title": "少年の羽",
+   "kind": "Single",
+   "date": "1994-04-24",
+   "links": []
+  },
+  {
+   "title": "凍る砂",
+   "kind": "Single",
+   "date": "1992-11-21",
+   "links": []
+  },
+  {
+   "title": "風と鳥と空〜reincarnation〜",
+   "kind": "Single",
+   "date": "1992-01-21",
+   "links": []
+  },
+  {
+   "title": "懐かしい未来",
+   "kind": "Album",
+   "date": "1986-10-21",
+   "links": []
+  },
+  {
+   "title": "約束",
+   "kind": "Single",
+   "date": "1986-07-05",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024dfa0b01a8b6030787e3f41f",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.jvcmusic.co.jp/akino/"
+  },
+  {
+   "type": "official",
+   "url": "https://araiakino.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/akinoarai"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/akinoarai/"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/3zMt382ZuNuMaof7OZGbjC"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/311757352"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/4866375"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%B1%85%E6%98%AD%E4%B9%83"
+  }
+ ],
+ "updated": "2026-12-16"
+}

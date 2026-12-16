@@ -1,0 +1,271 @@
+{
+ "id": 69,
+ "name": "持田香織",
+ "kana": "もちだ かおり",
+ "roma": "Kaori Mochida",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "東京都",
+ "qid": "Q1318527",
+ "mbid": "edf772a0-814c-4b94-b013-4d531d0277a1",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "qq",
+   "kind": "EP",
+   "date": "2025-05-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/qq-ep/1810420803"
+    }
+   ]
+  },
+  {
+   "title": "{siesta}/Reincarnation",
+   "kind": "Single",
+   "date": "2024-09-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/siesta-reincarnation-single/1763758523"
+    }
+   ]
+  },
+  {
+   "title": "せん",
+   "kind": "EP",
+   "date": "2021-06-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/42ZeJQsT1r1qY0TZB33mDg"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1570183773"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/ANTCD-A0000004465/"
+    }
+   ]
+  },
+  {
+   "title": "ジャスミン",
+   "kind": "Single",
+   "date": "2020-04-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B8%E3%83%A3%E3%82%B9%E3%83%9F%E3%83%B3-single/1506770244"
+    }
+   ]
+  },
+  {
+   "title": "まだスイミー",
+   "kind": "Single",
+   "date": "2019-10-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/album/id1481444802"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1008445785/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/ANTCD-A0000000381/"
+    }
+   ]
+  },
+  {
+   "title": "てんとてん",
+   "kind": "EP",
+   "date": "2019-01-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%A6%E3%82%93%E3%81%A8%E3%81%A6%E3%82%93-ep/1450776318"
+    }
+   ]
+  },
+  {
+   "title": "FIND THE WAY",
+   "kind": "Single",
+   "date": "2017-02-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/find-the-way-single/1203589168"
+    }
+   ]
+  },
+  {
+   "title": "少しだけ",
+   "kind": "Single",
+   "date": "2015-09-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1036047389"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/ANTCD-15929/"
+    }
+   ]
+  },
+  {
+   "title": "manu a manu",
+   "kind": "Album",
+   "date": "2012-08-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/545607388"
+    }
+   ]
+  },
+  {
+   "title": "ハピネス",
+   "kind": "Single",
+   "date": "2012-07-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%8F%E3%83%94%E3%83%8D%E3%82%B9-single/541798720"
+    }
+   ]
+  },
+  {
+   "title": "美しき麗しき日々",
+   "kind": "Single",
+   "date": "2012-06-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%BE%8E%E3%81%97%E3%81%8D%E9%BA%97%E3%81%97%E3%81%8D%E6%97%A5%E3%80%85-single/529407823"
+    }
+   ]
+  },
+  {
+   "title": "めぐみ / 悲しいときも嬉しいときも",
+   "kind": "Single",
+   "date": "2012-05-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%81%E3%81%90%E3%81%BF-%E6%82%B2%E3%81%97%E3%81%84%E3%81%A8%E3%81%8D%E3%82%82%E5%AC%89%E3%81%97%E3%81%84%E3%81%A8%E3%81%8D%E3%82%82-single/521632332"
+    }
+   ]
+  },
+  {
+   "title": "Top Of The World",
+   "kind": "Single",
+   "date": "2010-11-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/top-of-the-world-single/398952942"
+    }
+   ]
+  },
+  {
+   "title": "to",
+   "kind": "Single",
+   "date": "2010-09-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/392902684"
+    }
+   ]
+  },
+  {
+   "title": "NIU",
+   "kind": "Album",
+   "date": "2010-08-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/niu/386121385"
+    }
+   ]
+  },
+  {
+   "title": "空いろのくれよん",
+   "kind": "Single",
+   "date": "2010-05-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%A9%BA%E3%81%84%E3%82%8D%E3%81%AE%E3%81%8F%E3%82%8C%E3%82%88%E3%82%93-single/369126918"
+    }
+   ]
+  },
+  {
+   "title": "moka",
+   "kind": "Album",
+   "date": "2009-08-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/moka/325528279"
+    }
+   ]
+  },
+  {
+   "title": "静かな夜 / weather",
+   "kind": "Single",
+   "date": "2009-07-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%9D%99%E3%81%8B%E3%81%AA%E5%A4%9C-weather-ep/323854155"
+    }
+   ]
+  },
+  {
+   "title": "雨のワルツ",
+   "kind": "Single",
+   "date": "2009-01-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%9B%A8%E3%81%AE%E3%83%AF%E3%83%AB%E3%83%84-ep/302153686"
+    }
+   ]
+  },
+  {
+   "title": "いつのまにか少女は",
+   "kind": "Single",
+   "date": "2004-10-20",
+   "links": []
+  },
+  {
+   "title": "もう一度",
+   "kind": "Single",
+   "date": "1993-11-05",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.avexnet.or.jp/mochida/"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/215943309"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E6%8C%81%E7%94%B0%E9%A6%99%E7%B9%94"
+  }
+ ],
+ "updated": "2026-12-16"
+}

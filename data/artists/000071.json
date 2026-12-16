@@ -1,0 +1,48 @@
+{
+ "id": 71,
+ "name": "ken",
+ "kana": "ケン",
+ "roma": "Ken",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "滋賀県",
+ "qid": "Q1361450",
+ "mbid": "718ecddc-fa92-4fe3-bd95-12dc86f71773",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "In Phyiscal",
+   "kind": "Album",
+   "date": "2009-04-22",
+   "links": []
+  },
+  {
+   "title": "Deeper",
+   "kind": "Single",
+   "date": "2009-03-04",
+   "links": []
+  },
+  {
+   "title": "Speed",
+   "kind": "Single",
+   "date": "2006-08-23",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.ken-curlyhair.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/CHLionRagbaby"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/Ken"
+  }
+ ],
+ "updated": "2026-12-16"
+}

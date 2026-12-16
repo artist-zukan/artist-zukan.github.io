@@ -1,0 +1,66 @@
+{
+ "id": 73,
+ "name": "堂本光一",
+ "kana": "どうもと こういち",
+ "roma": "Koichi Domoto",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "兵庫県",
+ "qid": "Q1151427",
+ "mbid": "28637e1f-f695-4026-a3af-b73fad518db7",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "RAISE",
+   "kind": "Album",
+   "date": "2025-09-10",
+   "links": []
+  },
+  {
+   "title": "Spiral",
+   "kind": "Album",
+   "date": "2015-07-08",
+   "links": []
+  },
+  {
+   "title": "Gravity",
+   "kind": "Album",
+   "date": "2012-10-03",
+   "links": []
+  },
+  {
+   "title": "BPM",
+   "kind": "Album",
+   "date": "2010-09-01",
+   "links": []
+  },
+  {
+   "title": "mirror",
+   "kind": "Album",
+   "date": "2006-09-13",
+   "links": []
+  },
+  {
+   "title": "Endless Shock",
+   "kind": "Album",
+   "date": "2006-01-11",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "https://koichidomoto-fc.net/"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/koichi.domoto_kd_51/"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A0%82%E6%9C%AC%E5%85%89%E4%B8%80"
+  }
+ ],
+ "updated": "2026-12-16"
+}

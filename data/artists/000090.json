@@ -1,0 +1,261 @@
+{
+ "id": 90,
+ "name": "野田洋次郎",
+ "kana": "のだ ようじろう",
+ "roma": "Yojiro Noda",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "神奈川県",
+ "qid": "Q8054533",
+ "mbid": "0a5c4b33-b2a8-4127-a3b5-f4f8b9a14d85",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "Hey phone",
+   "kind": "Single",
+   "date": "2025-02-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/42eD73zTg3bdNE6nqoBzI0"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1794158401"
+    }
+   ]
+  },
+  {
+   "title": "WONDER BOY'S AKUMU CLUB",
+   "kind": "Album",
+   "date": "2024-09-25",
+   "links": []
+  },
+  {
+   "title": "PAIN KILLER",
+   "kind": "Single",
+   "date": "2024-09-12",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7dZK9rI6hBSqnaUNM1epP1"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/637832621"
+    }
+   ]
+  },
+  {
+   "title": "LAST LOVE LETTER",
+   "kind": "Single",
+   "date": "2024-07-12",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5jMeVRXPkfx6JPXs92tPdB"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/602811632"
+    }
+   ]
+  },
+  {
+   "title": "EVERGREEN",
+   "kind": "Single",
+   "date": "2024-03-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1FsSbVECGxs7ZYr5dA0Qa6"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602465353464/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/578045841"
+    }
+   ]
+  },
+  {
+   "title": "\"パレード\" 〜Original Soundtrack〜",
+   "kind": "Album",
+   "date": "2024-02-28",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0DHG7ng7n1ozU9xbOVZSqE"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.com.au/albums/B0CW71Q659"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602465234664/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/551425532"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/346799621"
+    }
+   ]
+  },
+  {
+   "title": "P.Y.L (Deluxe Edition)",
+   "kind": "Album",
+   "date": "2017-07-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/p-y-l-deluxe-edition/1697310943"
+    }
+   ]
+  },
+  {
+   "title": "Banka",
+   "kind": "Single",
+   "date": "2017-07-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/banka-single/1697302758"
+    }
+   ]
+  },
+  {
+   "title": "Miracle",
+   "kind": "Single",
+   "date": "2017-01-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/miracle-single/1697300100"
+    }
+   ]
+  },
+  {
+   "title": "P.Y.L",
+   "kind": "Album",
+   "date": "2016-10-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/p-y-l/1697316292"
+    }
+   ]
+  },
+  {
+   "title": "Told U So",
+   "kind": "Single",
+   "date": "2016-09-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/told-u-so-single/1697305578"
+    }
+   ]
+  },
+  {
+   "title": "Hilight (feat. 5lack) [Extended Version]",
+   "kind": "Single",
+   "date": "2016-09-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hilight-feat-5lack-extended-version-single/1697304163"
+    }
+   ]
+  },
+  {
+   "title": "Water Lily",
+   "kind": "Single",
+   "date": "2016-07-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/water-lily-single/1697310604"
+    }
+   ]
+  },
+  {
+   "title": "バイ・マイ・サイ",
+   "kind": "Single",
+   "date": "2016-04-28",
+   "links": []
+  },
+  {
+   "title": "Ubu",
+   "kind": "Album",
+   "date": "2013-02-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ubu/1697302449"
+    }
+   ]
+  },
+  {
+   "title": "Brain Drain / Mahoroba",
+   "kind": "Single",
+   "date": "2013-01-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/brain-drain-mahoroba-single/1697305141"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab6761610000517418651945d04986c666af9a08",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.illion-web.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/illion_official"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/YojiNoda1"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/yoji_noda/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@yoji_noda1"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/illion.official"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCDTp3j1HLmhUCe2-gXqA40w"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/6PcCgi0ladfogWN4ZEAwn1"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/482699950"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E9%87%8E%E7%94%B0%E6%B4%8B%E6%AC%A1%E9%83%8E"
+  }
+ ],
+ "updated": "2026-12-16"
+}

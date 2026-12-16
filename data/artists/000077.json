@@ -1,0 +1,645 @@
+{
+ "id": 77,
+ "name": "桑田佳祐",
+ "kana": "くわた けいすけ",
+ "roma": "Keisuke Kuwata",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "神奈川県",
+ "qid": "Q1197175",
+ "mbid": "361886fd-f49f-4cf5-82b7-3a41f9a1e322",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "Kamigami no Tasuki",
+   "kind": "Single",
+   "date": "2026-11-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kamigami-no-tasuki-single/6831421655"
+    }
+   ]
+  },
+  {
+   "title": "なごり雪",
+   "kind": "Single",
+   "date": "2026-10-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6w87m6AzjxlsbLF01WuXcE"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/1112064672"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/566509117"
+    }
+   ]
+  },
+  {
+   "title": "AKANE On My Mind~Scared of Manju",
+   "kind": "Single",
+   "date": "2026-06-08",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0UJK7mHkX2DhOuuE4mXgvM"
+    }
+   ]
+  },
+  {
+   "title": "人誑し / ひとたらし",
+   "kind": "Single",
+   "date": "2026-04-03",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=Z64yOA5CNFE"
+    },
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2KVDgP3SSBGjCRNtnF8dza"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1884851701"
+    }
+   ]
+  },
+  {
+   "title": "HITOTARASHI",
+   "kind": "Album",
+   "date": "2026-04-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hitotarashi/6775422354"
+    }
+   ]
+  },
+  {
+   "title": "Kissin' Christmas (Christmas Dakarajanai) 2023",
+   "kind": "Single",
+   "date": "2023-11-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kissin-christmas-christmas-dakarajanai-2023-single/1717041759"
+    }
+   ]
+  },
+  {
+   "title": "いつも何処かで",
+   "kind": "Album",
+   "date": "2022-11-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6AZoPAUs9xfsXqQvwlCRE1"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1653945578"
+    }
+   ]
+  },
+  {
+   "title": "Itsumo Dokokade",
+   "kind": "Album",
+   "date": "2022-11-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/itsumo-dokokade/1653945578"
+    }
+   ]
+  },
+  {
+   "title": "時代遅れのRock’n’Roll Band",
+   "kind": "Single",
+   "date": "2022-05-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/34880OhTzI2pjzQW05ooka"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1624649640"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0B1JDJXNM"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1014704189/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VE3WA-19766/"
+    }
+   ]
+  },
+  {
+   "title": "Jidaiokure no Rock'n'Roll Band (feat. Motoharu Sano, Masanori Sera, Char & Goro Noguchi)",
+   "kind": "Single",
+   "date": "2022-05-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/jidaiokure-no-rocknroll-band-feat-motoharu-sano-masanori/1624649640"
+    }
+   ]
+  },
+  {
+   "title": "ごはん味噌汁海苔お漬物卵焼き feat. 梅干し",
+   "kind": "EP",
+   "date": "2021-09-15",
+   "links": []
+  },
+  {
+   "title": "Gohan Misoshiru Nori Otsukemono Tamagoyaki (feat. Umeboshi)",
+   "kind": "EP",
+   "date": "2021-09-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/gohan-misoshiru-nori-otsukemono-tamagoyaki-feat-umeboshi/1584590573"
+    }
+   ]
+  },
+  {
+   "title": "Soul Cobra Twist - Tamashii no Monzetsu",
+   "kind": "Single",
+   "date": "2021-08-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/soul-cobra-twist-tamashii-no-monzetsu-single/1582130007"
+    }
+   ]
+  },
+  {
+   "title": "Hono no Seikatai (Choir)",
+   "kind": "Single",
+   "date": "2021-08-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hono-no-seikatai-choir-single/1579673645"
+    }
+   ]
+  },
+  {
+   "title": "SMILE~Harewataru Sora no Yoni~",
+   "kind": "Single",
+   "date": "2021-07-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/smile-harewataru-sora-no-yoni-single/1574879810"
+    }
+   ]
+  },
+  {
+   "title": "がらくた",
+   "kind": "Album",
+   "date": "2017-08-23",
+   "links": []
+  },
+  {
+   "title": "Garakuta",
+   "kind": "Album",
+   "date": "2017-08-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/garakuta/1250905199"
+    }
+   ]
+  },
+  {
+   "title": "Kimi he no Tegami",
+   "kind": "EP",
+   "date": "2016-11-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kimi-he-no-tegami-ep/1172741653"
+    }
+   ]
+  },
+  {
+   "title": "Yoshiko-San",
+   "kind": "EP",
+   "date": "2016-06-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yoshiko-san-ep/1125412369"
+    }
+   ]
+  },
+  {
+   "title": "Yin Yang(イヤン)/涙をぶっとばせ!!/おいしい秘密",
+   "kind": "Single",
+   "date": "2013-03-13",
+   "links": []
+  },
+  {
+   "title": "Yin Yang",
+   "kind": "Single",
+   "date": "2013-03-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yin-yang-single/1082931506"
+    }
+   ]
+  },
+  {
+   "title": "I LOVE YOU -now & forever-",
+   "kind": "Album",
+   "date": "2012-07-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-love-you-now-forever/1083793678"
+    }
+   ]
+  },
+  {
+   "title": "明日へのマーチ/Let's try again～kuwata keisuke ver.～/ハダカ DE 音頭 ～祭りだ!! Naked～",
+   "kind": "Single",
+   "date": "2011-08-17",
+   "links": []
+  },
+  {
+   "title": "Marching Towards Tomorrow",
+   "kind": "Single",
+   "date": "2011-08-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/marching-towards-tomorrow-single/1082741959"
+    }
+   ]
+  },
+  {
+   "title": "MUSICMAN",
+   "kind": "Album",
+   "date": "2011-02-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/musicman/1082735316"
+    }
+   ]
+  },
+  {
+   "title": "本当は怖い愛とロマンス",
+   "kind": "Single",
+   "date": "2010-08-25",
+   "links": []
+  },
+  {
+   "title": "Honto wa Kowai Ai to Romannce",
+   "kind": "Single",
+   "date": "2010-08-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/honto-wa-kowai-ai-to-romannce-single/1083421517"
+    }
+   ]
+  },
+  {
+   "title": "君にサヨナラを",
+   "kind": "Single",
+   "date": "2009-12-09",
+   "links": []
+  },
+  {
+   "title": "Kimi ni Sayonara wo",
+   "kind": "EP",
+   "date": "2009-12-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kimi-ni-sayonara-wo-ep/1082738793"
+    }
+   ]
+  },
+  {
+   "title": "桑田さんのお仕事 07/08 〜魅惑のAVマリアージュ〜",
+   "kind": "Album",
+   "date": "2008-03-12",
+   "links": []
+  },
+  {
+   "title": "Dear My Friend",
+   "kind": "Single",
+   "date": "2008-03-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dear-my-friend-single/1218296846"
+    }
+   ]
+  },
+  {
+   "title": "ダーリン",
+   "kind": "Single",
+   "date": "2007-12-05",
+   "links": []
+  },
+  {
+   "title": "Darling",
+   "kind": "Single",
+   "date": "2007-12-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/darling-single/1082737401"
+    }
+   ]
+  },
+  {
+   "title": "風の詩を聴かせて",
+   "kind": "Single",
+   "date": "2007-08-22",
+   "links": []
+  },
+  {
+   "title": "Kaze no Uta wo Kikasete",
+   "kind": "Single",
+   "date": "2007-08-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kaze-no-uta-wo-kikasete-single/1082736860"
+    }
+   ]
+  },
+  {
+   "title": "明日晴れるかな",
+   "kind": "Single",
+   "date": "2007-05-16",
+   "links": []
+  },
+  {
+   "title": "Ashita Harerukana",
+   "kind": "Single",
+   "date": "2007-05-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ashita-harerukana-single/1082738065"
+    }
+   ]
+  },
+  {
+   "title": "TOP OF THE POPS",
+   "kind": "Album",
+   "date": "2002-11-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/top-of-the-pops/1082741348"
+    }
+   ]
+  },
+  {
+   "title": "ROCK AND ROLL HERO",
+   "kind": "Album",
+   "date": "2002-09-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rock-and-roll-hero/1082932442"
+    }
+   ]
+  },
+  {
+   "title": "東京",
+   "kind": "Single",
+   "date": "2002-06-26",
+   "links": []
+  },
+  {
+   "title": "Tokyo",
+   "kind": "EP",
+   "date": "2002-06-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tokyo-ep/1082735999"
+    }
+   ]
+  },
+  {
+   "title": "白い恋人達",
+   "kind": "Single",
+   "date": "2001-10-24",
+   "links": []
+  },
+  {
+   "title": "Shiroi Koibitotachi",
+   "kind": "Single",
+   "date": "2001-10-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shiroi-koibitotachi-single/1083421424"
+    }
+   ]
+  },
+  {
+   "title": "波乗りジョニー",
+   "kind": "Single",
+   "date": "2001-07-04",
+   "links": []
+  },
+  {
+   "title": "Naminori Johnny",
+   "kind": "Single",
+   "date": "2001-07-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/naminori-johnny-single/1083422435"
+    }
+   ]
+  },
+  {
+   "title": "奇跡の地球",
+   "kind": "Single",
+   "date": "1995-01-23",
+   "links": []
+  },
+  {
+   "title": "祭りのあと",
+   "kind": "Single",
+   "date": "1994-10-31",
+   "links": []
+  },
+  {
+   "title": "Matsuri no Ato",
+   "kind": "Single",
+   "date": "1994-10-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/matsuri-no-ato-single/1082741838"
+    }
+   ]
+  },
+  {
+   "title": "孤独の太陽",
+   "kind": "Album",
+   "date": "1994-09-23",
+   "links": []
+  },
+  {
+   "title": "Kodoku no Taiyo",
+   "kind": "Album",
+   "date": "1994-09-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kodoku-no-taiyo/1082743590"
+    }
+   ]
+  },
+  {
+   "title": "月",
+   "kind": "Single",
+   "date": "1994-08-24",
+   "links": []
+  },
+  {
+   "title": "Tsuki",
+   "kind": "Single",
+   "date": "1994-08-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tsuki-single/1082738001"
+    }
+   ]
+  },
+  {
+   "title": "真夜中のダンディー",
+   "kind": "Single",
+   "date": "1993-10-06",
+   "links": []
+  },
+  {
+   "title": "Mayonaka no Dandy",
+   "kind": "Single",
+   "date": "1993-10-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mayonaka-no-dandy-single/1082737103"
+    }
+   ]
+  },
+  {
+   "title": "フロム　イエスタデイ",
+   "kind": "Album",
+   "date": "1992-06-27",
+   "links": []
+  },
+  {
+   "title": "From Yesterday",
+   "kind": "Album",
+   "date": "1992-06-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/from-yesterday/1082741089"
+    }
+   ]
+  },
+  {
+   "title": "Keisuke Kuwata",
+   "kind": "Album",
+   "date": "1988-07-09",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5CLzyaBEYRrRZe8foN2r9c"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1082673822"
+    }
+   ]
+  },
+  {
+   "title": "いつか何処かで(I FEEL THE ECHO)",
+   "kind": "Single",
+   "date": "1988-03-16",
+   "links": []
+  },
+  {
+   "title": "Ituska Dokokade (I Feel the Echo)",
+   "kind": "Single",
+   "date": "1988-03-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ituska-dokokade-i-feel-the-echo-single/1082741484"
+    }
+   ]
+  },
+  {
+   "title": "悲しい気持ち（JUST A MAN IN LOVE）",
+   "kind": "Single",
+   "date": "1987-10-06",
+   "links": []
+  },
+  {
+   "title": "Kanashii Kimochi (Just a Man in Love)",
+   "kind": "Single",
+   "date": "1987-10-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kanashii-kimochi-just-a-man-in-love-single/1082737211"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174a531eecd445b423f997543eb",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.jvcmusic.co.jp/sas/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCaZ17KNeiVkQkeG7i2WDOnQ"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/6YIqgghQqnkNne8BKQpW6v"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/74493979"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E6%A1%91%E7%94%B0%E4%BD%B3%E7%A5%90"
+  }
+ ],
+ "updated": "2026-12-16"
+}
