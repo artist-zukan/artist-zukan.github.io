@@ -1582,7 +1582,7 @@
    ]
   }
  ],
- "icon": null,
+ "icon": "https://cdn-images.dzcdn.net/images/artist/cf0da60524ed2689137fb5bd0de2ad13/250x250-000000-80-0-0.jpg",
  "links": [
   {
    "type": "official",
@@ -1645,5 +1645,7 @@
    "url": "https://soundcloud.com/reolch"
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-16",
+ "icon_tried": "2026-12-16",
+ "deezer_id": 49469512
 }

@@ -1,0 +1,250 @@
+{
+ "id": 172,
+ "name": "タイナカ彩智",
+ "kana": "タイナカ さち",
+ "roma": "Sachi Tainaka",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "兵庫県",
+ "qid": "Q1325230",
+ "mbid": "39bd50bc-abcd-44da-be59-c10cc8c81afd",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "Autumn Moods",
+   "kind": "Single",
+   "date": "2021-09-08",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=Q9niH21_mac"
+    }
+   ]
+  },
+  {
+   "title": "呼空",
+   "kind": "Album",
+   "date": "2021-06-09",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0LdzD2xj8xOL54nJnLgA6o"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1569517779"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000011/4538182951569/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/233447672"
+    }
+   ]
+  },
+  {
+   "title": "キャッツクレイドル",
+   "kind": "Album",
+   "date": "2018-05-23",
+   "links": []
+  },
+  {
+   "title": "蒼い背中",
+   "kind": "Album",
+   "date": "2016-10-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1161288385"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000011/4538182654590/"
+    }
+   ]
+  },
+  {
+   "title": "tomori",
+   "kind": "Album",
+   "date": "2015-05-27",
+   "links": []
+  },
+  {
+   "title": "1 2 3",
+   "kind": "Album",
+   "date": "2013-07-10",
+   "links": []
+  },
+  {
+   "title": "ひとつぶ",
+   "kind": "Single",
+   "date": "2012-12-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id585095965"
+    }
+   ]
+  },
+  {
+   "title": "Flower Dance",
+   "kind": "Album",
+   "date": "2012-02-22",
+   "links": []
+  },
+  {
+   "title": "innocent",
+   "kind": "Album",
+   "date": "2011-03-02",
+   "links": []
+  },
+  {
+   "title": "LOVE×BEST",
+   "kind": "Album",
+   "date": "2010-09-30",
+   "links": []
+  },
+  {
+   "title": "disillusion -2010-",
+   "kind": "Single",
+   "date": "2010-01-22",
+   "links": []
+  },
+  {
+   "title": "Voice〜辿りつく場所〜",
+   "kind": "Single",
+   "date": "2010-01-20",
+   "links": []
+  },
+  {
+   "title": "Mariage -tribute to Fate-",
+   "kind": "Album",
+   "date": "2009-12-23",
+   "links": []
+  },
+  {
+   "title": "Destiny",
+   "kind": "Album",
+   "date": "2009-09-16",
+   "links": []
+  },
+  {
+   "title": "運命人",
+   "kind": "Single",
+   "date": "2009-08-26",
+   "links": []
+  },
+  {
+   "title": "また明日ね / code",
+   "kind": "Single",
+   "date": "2008-10-22",
+   "links": []
+  },
+  {
+   "title": "もう キスされちゃった",
+   "kind": "Single",
+   "date": "2008-07-23",
+   "links": []
+  },
+  {
+   "title": "Love is…",
+   "kind": "Album",
+   "date": "2008-02-13",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2n5pok3iPT50qAgXt2Ji8Q"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1804682075"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/733383651"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/426412227"
+    }
+   ]
+  },
+  {
+   "title": "Visit of love",
+   "kind": "Single",
+   "date": "2008-01-23",
+   "links": []
+  },
+  {
+   "title": "Lipstick / 一番星",
+   "kind": "Single",
+   "date": "2007-11-07",
+   "links": []
+  },
+  {
+   "title": "愛しい人へ",
+   "kind": "Single",
+   "date": "2007-06-06",
+   "links": []
+  },
+  {
+   "title": "Dear…",
+   "kind": "Album",
+   "date": "2007-03-07",
+   "links": []
+  },
+  {
+   "title": "会いたいよ。 / 君との明日",
+   "kind": "Single",
+   "date": "2007-02-07",
+   "links": []
+  },
+  {
+   "title": "最高の片想い",
+   "kind": "Single",
+   "date": "2006-08-30",
+   "links": []
+  },
+  {
+   "title": "きらめく涙は星に",
+   "kind": "Single",
+   "date": "2006-05-31",
+   "links": []
+  },
+  {
+   "title": "disillusion",
+   "kind": "Single",
+   "date": "2006-02-22",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://tainakasachi.net/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/tainakasachi"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/sachitainaka/"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/1327417"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%BF%E3%82%A4%E3%83%8A%E3%82%AB%E5%BD%A9%E6%99%BA"
+  }
+ ],
+ "updated": "2026-12-16",
+ "icon_tried": "2026-12-16",
+ "deezer_id": 1327417,
+ "icon": "https://cdn-images.dzcdn.net/images/artist/b0deaa592929c5a6470c0d7f18c4f104/250x250-000000-80-0-0.jpg"
+}

@@ -58,9 +58,16 @@
    "url": "https://www.instagram.com/koichi.domoto_kd_51/"
   },
   {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/310160561"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E5%A0%82%E6%9C%AC%E5%85%89%E4%B8%80"
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-16",
+ "icon_tried": "2026-12-16",
+ "deezer_id": 310160561,
+ "icon": "https://cdn-images.dzcdn.net/images/artist/770f63e759d7f751a54cf01f43971287/250x250-000000-80-0-0.jpg"
 }

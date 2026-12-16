@@ -1,0 +1,1153 @@
+{
+ "id": 169,
+ "name": "森山直太朗",
+ "kana": "もりやま なおたろう",
+ "roma": "Naotarō Moriyama",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "東京都",
+ "qid": "Q1141804",
+ "mbid": "2fe7735c-1f4f-4029-86e2-c56302a20813",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "Aiai",
+   "kind": "Single",
+   "date": "2026-04-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/aiai-single/1891036475"
+    }
+   ]
+  },
+  {
+   "title": "弓弦葉",
+   "kind": "Album",
+   "date": "2025-10-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3BoUzt5sasGPKS1HfeqTFs"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1843791047"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/466021780"
+    }
+   ]
+  },
+  {
+   "title": "Yuzuruha",
+   "kind": "Album",
+   "date": "2025-10-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yuzuruha/1843791047"
+    }
+   ]
+  },
+  {
+   "title": "Yeeeehaaaaw",
+   "kind": "Album",
+   "date": "2025-10-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1v05n9UsLFI98xMr0FV8SX"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1843791077"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/466021830"
+    }
+   ]
+  },
+  {
+   "title": "Anoyodene",
+   "kind": "Single",
+   "date": "2025-09-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/anoyodene-single/1833386766"
+    }
+   ]
+  },
+  {
+   "title": "Bye Bye",
+   "kind": "Single",
+   "date": "2025-05-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bye-bye-single/1812860587"
+    }
+   ]
+  },
+  {
+   "title": "Ano Umini Kakaru Nijiwo Kimiwa Mitaka",
+   "kind": "Single",
+   "date": "2025-05-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ano-umini-kakaru-nijiwo-kimiwa-mitaka-single/1812860902"
+    }
+   ]
+  },
+  {
+   "title": "The New World",
+   "kind": "Single",
+   "date": "2025-03-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-new-world-single/1801420213"
+    }
+   ]
+  },
+  {
+   "title": "20th Anniversary Subarashii Sekai in Ryougokukokugikan",
+   "kind": "Album",
+   "date": "2024-11-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/20th-anniversary-subarashii-sekai-in-ryougokukokugikan/1769413826"
+    }
+   ]
+  },
+  {
+   "title": "Romantique (Takuro Okada Remix)",
+   "kind": "Single",
+   "date": "2024-02-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/romantique-takuro-okada-remix-single/1729963181"
+    }
+   ]
+  },
+  {
+   "title": "Romantique (feat. Yayako Uchida, Hanaregumi & Olaibi)",
+   "kind": "Single",
+   "date": "2024-01-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/romantique-feat-yayako-uchida-hanaregumi-olaibi-single/1725042718"
+    }
+   ]
+  },
+  {
+   "title": "Samoarinan",
+   "kind": "Single",
+   "date": "2023-03-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/samoarinan-single/1671915198"
+    }
+   ]
+  },
+  {
+   "title": "Akane",
+   "kind": "Single",
+   "date": "2022-08-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/akane-single/1633032535"
+    }
+   ]
+  },
+  {
+   "title": "Wonderful World",
+   "kind": "Album",
+   "date": "2022-03-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1610666451"
+    }
+   ]
+  },
+  {
+   "title": "Aishiterutte Ittemina",
+   "kind": "Single",
+   "date": "2022-02-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/aishiterutte-ittemina-single/1607772572"
+    }
+   ]
+  },
+  {
+   "title": "Sorewashirokuteyawarakai",
+   "kind": "Single",
+   "date": "2021-11-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sorewashirokuteyawarakai-single/1594474696"
+    }
+   ]
+  },
+  {
+   "title": "Kakuiubokumo",
+   "kind": "Single",
+   "date": "2021-10-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kakuiubokumo-single/1590055176"
+    }
+   ]
+  },
+  {
+   "title": "Tookue Ikitai",
+   "kind": "Single",
+   "date": "2021-09-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tookue-ikitai-single/1585907594"
+    }
+   ]
+  },
+  {
+   "title": "Sakura (2020 Gasshou) / Saiakuna Haru",
+   "kind": "EP",
+   "date": "2021-03-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sakura-2020-gasshou-saiakuna-haru-ep/1556346485"
+    }
+   ]
+  },
+  {
+   "title": "Sakura (2020 Gasshou)",
+   "kind": "Single",
+   "date": "2021-02-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sakura-2020-gasshou-single/1550863547"
+    }
+   ]
+  },
+  {
+   "title": "Rakujitsu",
+   "kind": "Single",
+   "date": "2020-10-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rakujitsu-single/1533024485"
+    }
+   ]
+  },
+  {
+   "title": "Sugusokoni New Days",
+   "kind": "Single",
+   "date": "2020-07-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sugusokoni-new-days-single/1521950721"
+    }
+   ]
+  },
+  {
+   "title": "Saiakuna Haru (Acoustic)",
+   "kind": "Single",
+   "date": "2020-05-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/saiakuna-haru-acoustic-single/1514321327"
+    }
+   ]
+  },
+  {
+   "title": "ありがとうはこっちの言葉",
+   "kind": "Single",
+   "date": "2020-03-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1499916697"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602508784873/"
+    }
+   ]
+  },
+  {
+   "title": "Arigatouwa Kocchino Kotoba",
+   "kind": "Single",
+   "date": "2020-03-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/arigatouwa-kocchino-kotoba-single/1499916697"
+    }
+   ]
+  },
+  {
+   "title": "Arigatouwa Kocchino Kotoba (TV Version)",
+   "kind": "Single",
+   "date": "2020-01-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/arigatouwa-kocchino-kotoba-tv-version-single/1494403415"
+    }
+   ]
+  },
+  {
+   "title": "Sakura (2019)",
+   "kind": "Single",
+   "date": "2019-10-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sakura-2019-single/1484306949"
+    }
+   ]
+  },
+  {
+   "title": "822",
+   "kind": "Album",
+   "date": "2018-08-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/49fgXppyjFC4DYUbWuTf4r"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1423436918"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/70936982"
+    }
+   ]
+  },
+  {
+   "title": "Ningen No Mori",
+   "kind": "Single",
+   "date": "2018-06-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ningen-no-mori-single/1388140880"
+    }
+   ]
+  },
+  {
+   "title": "Kate",
+   "kind": "Single",
+   "date": "2018-03-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kate-single/1356379651"
+    }
+   ]
+  },
+  {
+   "title": "15th Anniversary Tour \"Zettai Daijoubu\"",
+   "kind": "Album",
+   "date": "2017-10-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3NRJx9Wq2OCejXEacQTOCS"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1442243152"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/45114571"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/76607703"
+    }
+   ]
+  },
+  {
+   "title": "Zettai Daijobu",
+   "kind": "Single",
+   "date": "2017-06-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/zettai-daijobu-single/1444271557"
+    }
+   ]
+  },
+  {
+   "title": "Tsumi No Aji",
+   "kind": "Single",
+   "date": "2017-06-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tsumi-no-aji-single/1444591941"
+    }
+   ]
+  },
+  {
+   "title": "Minna Onnaji",
+   "kind": "Single",
+   "date": "2016-12-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/minna-onnaji-single/1444277183"
+    }
+   ]
+  },
+  {
+   "title": "大傑作撰",
+   "kind": "Album",
+   "date": "2016-09-21",
+   "links": []
+  },
+  {
+   "title": "Daikessakusen",
+   "kind": "Album",
+   "date": "2016-09-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2ux8uz7ujIF8TO0a7KwkHW"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1440740078"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/14082568"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/64873289"
+    }
+   ]
+  },
+  {
+   "title": "嗚呼",
+   "kind": "Album",
+   "date": "2016-06-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6jFbS82Aan6ahjOotlm9sq"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1442538944"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/13238257"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/61120101"
+    }
+   ]
+  },
+  {
+   "title": "Aa",
+   "kind": "Album",
+   "date": "2016-06-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/aa/1442538944"
+    }
+   ]
+  },
+  {
+   "title": "生きる(って言い切る)",
+   "kind": "Album",
+   "date": "2015-09-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1444275246"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/11050186"
+    }
+   ]
+  },
+  {
+   "title": "Ikiru (tteiikiru)",
+   "kind": "Album",
+   "date": "2015-08-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ikiru-tteiikiru/1444275246"
+    }
+   ]
+  },
+  {
+   "title": "黄金の心",
+   "kind": "Album",
+   "date": "2014-11-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3JPd620JVqCC51kNl6FPhO"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1442519914"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/9038101"
+    }
+   ]
+  },
+  {
+   "title": "Ougon No Kokoro",
+   "kind": "Album",
+   "date": "2014-11-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ougon-no-kokoro/1442519914"
+    }
+   ]
+  },
+  {
+   "title": "Gosenfuwohikoukinisite",
+   "kind": "Single",
+   "date": "2014-10-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/gosenfuwohikoukinisite-single/1444397735"
+    }
+   ]
+  },
+  {
+   "title": "若者たち",
+   "kind": "Single",
+   "date": "2014-08-13",
+   "links": []
+  },
+  {
+   "title": "Wakamonotachi",
+   "kind": "EP",
+   "date": "2014-08-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/wakamonotachi-ep/1445125324"
+    }
+   ]
+  },
+  {
+   "title": "自由の限界",
+   "kind": "Album",
+   "date": "2013-12-11",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4BjJahyevwEya7XkYqKUxR"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1443325041"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/52321852"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/134108626"
+    }
+   ]
+  },
+  {
+   "title": "Jyuuno Genkai",
+   "kind": "Album",
+   "date": "2013-12-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/jyuuno-genkai/1443325041"
+    }
+   ]
+  },
+  {
+   "title": "とある物語",
+   "kind": "Album",
+   "date": "2013-04-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/20IgYBEgQr8rYbIwATY3C8"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1443402061"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/136483292"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/134410190"
+    }
+   ]
+  },
+  {
+   "title": "Toarumonogatari",
+   "kind": "Album",
+   "date": "2013-04-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/toarumonogatari/1443402061"
+    }
+   ]
+  },
+  {
+   "title": "Hibi",
+   "kind": "Single",
+   "date": "2013-03-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hibi-single/1445158708"
+    }
+   ]
+  },
+  {
+   "title": "素敵なサムシング",
+   "kind": "Album",
+   "date": "2012-04-11",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5dIOdymNwpih1mWhbC9Biy"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1443231597"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/1677286"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/134115560"
+    }
+   ]
+  },
+  {
+   "title": "Sutekina Something",
+   "kind": "Album",
+   "date": "2012-04-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sutekina-something/1443231597"
+    }
+   ]
+  },
+  {
+   "title": "レア・トラックス vol.1",
+   "kind": "Album",
+   "date": "2010-12-15",
+   "links": []
+  },
+  {
+   "title": "Rare Tracks, Vol. 1",
+   "kind": "Album",
+   "date": "2010-12-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4V94OqKT8gpAXP2ZGDvIOB"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1443132784"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/2375091"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/134115462"
+    }
+   ]
+  },
+  {
+   "title": "Kacyoufuugetsu / Kotobanisureba",
+   "kind": "Single",
+   "date": "2010-09-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kacyoufuugetsu-kotobanisureba-single/1445115742"
+    }
+   ]
+  },
+  {
+   "title": "あらゆるものの真ん中で",
+   "kind": "Album",
+   "date": "2010-06-09",
+   "links": []
+  },
+  {
+   "title": "Arayuru Monono Mannakade",
+   "kind": "Album",
+   "date": "2010-06-09",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3qFTU5p7IHXJ3wmGYOpGNY"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1443412987"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/2308101"
+    }
+   ]
+  },
+  {
+   "title": "Namida",
+   "kind": "Single",
+   "date": "2009-10-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/namida-single/1445117351"
+    }
+   ]
+  },
+  {
+   "title": "Ikiteru Kotoga Tsurainara",
+   "kind": "Single",
+   "date": "2008-08-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ikiteru-kotoga-tsurainara-single/1445124116"
+    }
+   ]
+  },
+  {
+   "title": "諸君!!",
+   "kind": "Album",
+   "date": "2008-03-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0nCrIV2gv3cpWXKoVvo8zw"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1434629228"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/72539802"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/134106639"
+    }
+   ]
+  },
+  {
+   "title": "Syokun!!",
+   "kind": "Album",
+   "date": "2008-03-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/syokun/1434629228"
+    }
+   ]
+  },
+  {
+   "title": "Snowdrop",
+   "kind": "Single",
+   "date": "2008-01-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/snowdrop-single/1445293762"
+    }
+   ]
+  },
+  {
+   "title": "Taiyouno Nihohi",
+   "kind": "EP",
+   "date": "2007-08-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/taiyouno-nihohi-ep/1445153725"
+    }
+   ]
+  },
+  {
+   "title": "Mirai Kazeno Tsuyoi Gogoni Umareta Sonnet",
+   "kind": "Single",
+   "date": "2007-05-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mirai-kazeno-tsuyoi-gogoni-umareta-sonnet-single/1444393650"
+    }
+   ]
+  },
+  {
+   "title": "風待ち交差点",
+   "kind": "Album",
+   "date": "2006-11-29",
+   "links": []
+  },
+  {
+   "title": "Kazemachi Kousaten",
+   "kind": "Album",
+   "date": "2006-11-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6jVDtKZOimuSnq4CMzhw8Q"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1434633074"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/72539352"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/94833177"
+    }
+   ]
+  },
+  {
+   "title": "Koishikute/Yumemitai Dakara Kumoni Akogareta",
+   "kind": "Single",
+   "date": "2006-10-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/koishikute-yumemitai-dakara-kumoni-akogareta-single/1445295017"
+    }
+   ]
+  },
+  {
+   "title": "Kazeni Natte",
+   "kind": "Single",
+   "date": "2006-09-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kazeni-natte-single/1445297567"
+    }
+   ]
+  },
+  {
+   "title": "Kimiha Gobanmeno Kisetsu",
+   "kind": "Single",
+   "date": "2006-03-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kimiha-gobanmeno-kisetsu-single/1445160537"
+    }
+   ]
+  },
+  {
+   "title": "12Gatsu",
+   "kind": "Single",
+   "date": "2005-12-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/12gatsu-single/1445120643"
+    }
+   ]
+  },
+  {
+   "title": "風花",
+   "kind": "Single",
+   "date": "2005-11-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%A2%A8%E8%8A%B1-single/1445120507"
+    }
+   ]
+  },
+  {
+   "title": "傑作撰 2001〜2005",
+   "kind": "Album",
+   "date": "2005-06-15",
+   "links": []
+  },
+  {
+   "title": "Kessakusen 2001-2005",
+   "kind": "Album",
+   "date": "2005-06-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3ummsJlE64a2gB9cTqrspf"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1444128852"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/52327162"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/131129955"
+    }
+   ]
+  },
+  {
+   "title": "Chiisana Koino Yuumagure",
+   "kind": "Single",
+   "date": "2005-06-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/chiisana-koino-yuumagure-single/1445116008"
+    }
+   ]
+  },
+  {
+   "title": "時の行方 〜序・春の空〜",
+   "kind": "Single",
+   "date": "2005-02-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%99%82%E3%81%AE%E8%A1%8C%E6%96%B9-%E5%BA%8F-%E6%98%A5%E3%81%AE%E7%A9%BA-single/1444314795"
+    }
+   ]
+  },
+  {
+   "title": "新たなる香辛料を求めて",
+   "kind": "Album",
+   "date": "2004-05-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%96%B0%E3%81%9F%E3%81%AA%E3%82%8B%E9%A6%99%E8%BE%9B%E6%96%99%E3%82%92%E6%B1%82%E3%82%81%E3%81%A6/1443346991"
+    }
+   ]
+  },
+  {
+   "title": "生きとし生ける物へ",
+   "kind": "Single",
+   "date": "2004-03-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%94%9F%E3%81%8D%E3%81%A8%E3%81%97%E7%94%9F%E3%81%91%E3%82%8B%E7%89%A9%E3%81%B8-single/1445118880"
+    }
+   ]
+  },
+  {
+   "title": "太陽/声",
+   "kind": "Single",
+   "date": "2004-01-10",
+   "links": []
+  },
+  {
+   "title": "Taiyou / Koe",
+   "kind": "EP",
+   "date": "2004-01-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/taiyou-koe-ep/1445181541"
+    }
+   ]
+  },
+  {
+   "title": "夏の終わり",
+   "kind": "Single",
+   "date": "2003-08-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%8F%E3%81%AE%E7%B5%82%E3%82%8F%E3%82%8A-single/1445024515"
+    }
+   ]
+  },
+  {
+   "title": "いくつもの川を越えて生まれた言葉たち",
+   "kind": "Album",
+   "date": "2003-06-18",
+   "links": []
+  },
+  {
+   "title": "さくら (独唱)",
+   "kind": "Single",
+   "date": "2003-03-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/48nvzOoUpetCHI0gNxwW6d"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1445297207"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/52336802"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/189728943"
+    }
+   ]
+  },
+  {
+   "title": "Hoshikuzuno Serenade",
+   "kind": "EP",
+   "date": "2002-11-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hoshikuzuno-serenade-ep/1445294843"
+    }
+   ]
+  },
+  {
+   "title": "乾いた唱は魚の餌にちょうどいい",
+   "kind": "Album",
+   "date": "2002-10-02",
+   "links": []
+  },
+  {
+   "title": "Kawaita Utawa Sakanano Esani Choudoii",
+   "kind": "Album",
+   "date": "2002-10-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5RB6sgkU7cTbtSw7L1eP8g"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1444128263"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/52303432"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/134106632"
+    }
+   ]
+  },
+  {
+   "title": "直太朗/ワスレモノ",
+   "kind": "Single",
+   "date": "2001-11-10",
+   "links": []
+  },
+  {
+   "title": "直太朗",
+   "kind": "Album",
+   "date": "2001-03-07",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174423f5bb0633477ae86fa47d7",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://naotaro.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/naotaroofficial"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/naotaro_staff"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/moriyamanaotaro_staff/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@naotaro76"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/NaotaroMoriyamaOfficial"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCy8x8bq_4PSAKd3--r73VOA"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/31VPfrPEa86aKpD2LT3Ued"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/73405968"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E6%A3%AE%E5%B1%B1%E7%9B%B4%E5%A4%AA%E6%9C%97"
+  }
+ ],
+ "updated": "2026-12-16"
+}

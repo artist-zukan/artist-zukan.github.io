@@ -479,9 +479,16 @@
    "url": "https://music.apple.com/jp/artist/256671013"
   },
   {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/1264673"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/Tetsuya"
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-16",
+ "icon_tried": "2026-12-16",
+ "deezer_id": 1264673,
+ "icon": "https://cdn-images.dzcdn.net/images/artist/0f30c77f7ab08d0b4b299692c2b02379/250x250-000000-80-0-0.jpg"
 }

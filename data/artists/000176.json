@@ -1,0 +1,268 @@
+{
+ "id": 176,
+ "name": "ツジコノリコ",
+ "kana": "つじこ のりこ",
+ "roma": "Tujiko Noriko",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "大阪府",
+ "qid": "Q450422",
+ "mbid": "79051997-aa72-4c72-8993-33e78fe72668",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "PON",
+   "kind": "Album",
+   "date": "2026-06-12",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0cDGLLFa8TlIymfDUUl1CI"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/6769126401"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000033/PA00216526-0-1/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/982196391"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/524393782"
+    },
+    {
+     "type": "bandcamp",
+     "url": "https://tujikonoriko1.bandcamp.com/album/pon-3"
+    }
+   ]
+  },
+  {
+   "title": "Echoes on the Hem",
+   "kind": "Single",
+   "date": "2025-02-11",
+   "links": [
+    {
+     "type": "bandcamp",
+     "url": "https://longformeditions.bandcamp.com/track/echoes-on-the-hem"
+    }
+   ]
+  },
+  {
+   "title": "Crépuscule I & II",
+   "kind": "Album",
+   "date": "2023-01-13",
+   "links": [
+    {
+     "type": "bandcamp",
+     "url": "https://tujikonoriko1.bandcamp.com/album/cr-puscule-i-ii"
+    }
+   ]
+  },
+  {
+   "title": "Surge (Original Motion Picture Soundtrack)",
+   "kind": "Album",
+   "date": "2022-10-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1639809068"
+    }
+   ]
+  },
+  {
+   "title": "Kuro (Original Motion Picture Soundtrack)",
+   "kind": "Album",
+   "date": "2019-04-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/album/kuro-ost/1457397176"
+    },
+    {
+     "type": "bandcamp",
+     "url": "https://p-a-n.bandcamp.com/album/kuro-ost"
+    }
+   ]
+  },
+  {
+   "title": "天窓",
+   "kind": "Album",
+   "date": "2015-11-24",
+   "links": []
+  },
+  {
+   "title": "My Ghost Comes Back",
+   "kind": "Album",
+   "date": "2014-11-24",
+   "links": []
+  },
+  {
+   "title": "EAST FACING BALCONY",
+   "kind": "Album",
+   "date": "2012-06-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/us/album/id532780293"
+    }
+   ]
+  },
+  {
+   "title": "GYU",
+   "kind": "Album",
+   "date": "2011-12-21",
+   "links": [
+    {
+     "type": "bandcamp",
+     "url": "https://tujikonoriko1.bandcamp.com/album/gyu"
+    }
+   ]
+  },
+  {
+   "title": "U",
+   "kind": "Album",
+   "date": "2008-08-15",
+   "links": []
+  },
+  {
+   "title": "Trust",
+   "kind": "Album",
+   "date": "2008-03-08",
+   "links": []
+  },
+  {
+   "title": "Solo",
+   "kind": "Album",
+   "date": "2007-02-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/71hbXLIenMTEfyDfPRfq2r"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1799282282"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/720624261"
+    }
+   ]
+  },
+  {
+   "title": "28",
+   "kind": "Album",
+   "date": "2005-08-22",
+   "links": [
+    {
+     "type": "bandcamp",
+     "url": "https://tujikonoriko1.bandcamp.com/album/28"
+    }
+   ]
+  },
+  {
+   "title": "Blurred in My Mirror",
+   "kind": "Album",
+   "date": "2005-08-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1bBKSV5qraAyb9IcnG8Vvq"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/250961079"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/1040444"
+    }
+   ]
+  },
+  {
+   "title": "From Tokyo to Naiagara",
+   "kind": "Album",
+   "date": "2003-06-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2BXtcZwb7AcR5wYokJza6D"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1733554676"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/553849702"
+    }
+   ]
+  },
+  {
+   "title": "Hard Ni Sasete",
+   "kind": "Album",
+   "date": "2002-10",
+   "links": []
+  },
+  {
+   "title": "I Forgot the Title",
+   "kind": "EP",
+   "date": "2002-06",
+   "links": []
+  },
+  {
+   "title": "少女都市",
+   "kind": "Album",
+   "date": "2001-05",
+   "links": []
+  },
+  {
+   "title": "Keshou to Heitai",
+   "kind": "Album",
+   "date": "2000",
+   "links": []
+  },
+  {
+   "title": "Melancholic Beat",
+   "kind": "EP",
+   "date": "",
+   "links": []
+  }
+ ],
+ "icon": "https://cdn-images.dzcdn.net/images/artist/438f0c7f899eee832286532f10dbaa1e/250x250-000000-80-0-0.jpg",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.tujikonoriko.com"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/tujiko_noriko"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/5zQF5j2eqVXUPMdP8F0ak7"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/63871"
+  },
+  {
+   "type": "bandcamp",
+   "url": "https://tujikonoriko1.bandcamp.com/"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%84%E3%82%B8%E3%82%B3%E3%83%8E%E3%83%AA%E3%82%B3"
+  }
+ ],
+ "updated": "2026-12-16",
+ "icon_tried": "2026-12-16",
+ "deezer_id": 63871
+}

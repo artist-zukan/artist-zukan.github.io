@@ -1,0 +1,1188 @@
+{
+ "id": 173,
+ "name": "milet",
+ "kana": null,
+ "roma": "Milet",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "東京都",
+ "qid": "Q61989561",
+ "mbid": "906c39c0-e839-43db-a644-ea1a0101e8f8",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "milet×Toru",
+   "kind": "EP",
+   "date": "2026-11-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2PNoCnP8fyfBgy9McGCBwN"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/6828291702"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000188/SEXX03376B00Z/"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/574151377"
+    }
+   ]
+  },
+  {
+   "title": "My Voice, My Life",
+   "kind": "Single",
+   "date": "2026-10-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4NiJVPtaGpQkIfOYfI1VaB"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/au/album/6822135636"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SEXX03330B00Z/"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/570089963"
+    }
+   ]
+  },
+  {
+   "title": "Flame",
+   "kind": "Single",
+   "date": "2026-09-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/kr/album/6804593248"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00881061460237/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/1064232511"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/556023104"
+    }
+   ]
+  },
+  {
+   "title": "Made of Glass",
+   "kind": "Album",
+   "date": "2026-08-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0uVgcnVehPQxQAEoxo5jXV"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/6793972638"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SECL03339B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/1036354652"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/548727746"
+    }
+   ]
+  },
+  {
+   "title": "Hurricane",
+   "kind": "Single",
+   "date": "2026-08-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1EzoKpnHJrFqMv8yMYZ6Ej"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/music-video/6810071094"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SEXY05157200Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/1036287242"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/545732729"
+    }
+   ]
+  },
+  {
+   "title": "Sunny",
+   "kind": "Single",
+   "date": "2026-07-12",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6dKA5LfNGimTv9IAyHhVPp"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/au/music-video/6798359738"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SEXY05057200Z/"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/536736001"
+    }
+   ]
+  },
+  {
+   "title": "milet Live at Nippon Budokan “Ray of Water”",
+   "kind": "Album",
+   "date": "2026-05-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3uWVxVHhCuxWKKQTwaUycS"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1895706562"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SEXX03169B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/971136231"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/519740447"
+    }
+   ]
+  },
+  {
+   "title": "The Story of Us",
+   "kind": "Single",
+   "date": "2026-01-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2MTlaXlJD4aTeh1XaAeqzV"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1863631186"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0GP136167"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SEXX03093B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/883423422"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/484318290"
+    }
+   ]
+  },
+  {
+   "title": "Goddess / Waterproof / Swamp",
+   "kind": "Single",
+   "date": "2025-12-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/664g5Wm5dsC1eMJ11FOrV6"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1853488067"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_leSQHRXZSogfmulLcVvWijLSodhxo5-U0"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/858020032"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/474544478"
+    }
+   ]
+  },
+  {
+   "title": "milet 5th anniversary live \"GREEN LIGHTS\"",
+   "kind": "Album",
+   "date": "2025-07-23",
+   "links": []
+  },
+  {
+   "title": "I still / Nobody Knows",
+   "kind": "Single",
+   "date": "2025-02-26",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4OeZlhYN40oXF6bUfJTl1A"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1795856931"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0DWWYS9CH"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2005186030/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SECL03192B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "I still",
+   "kind": "Single",
+   "date": "2025-01-31",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0hlxF4vy9CmGLliY9pvFbR"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1790641199"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SEXX02772B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/697912811"
+    }
+   ]
+  },
+  {
+   "title": "HALFWAY",
+   "kind": "Single",
+   "date": "2024-12-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3sKA5XlOxy8QoXcCldu4QE"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1785129189"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/693728081"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/405528372"
+    }
+   ]
+  },
+  {
+   "title": "Out of the Loop",
+   "kind": "Single",
+   "date": "2024-10-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2wUva48Jciq4Jp5xXSMAg7"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/hk/album/1774715158"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/658613021"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/394120149"
+    }
+   ]
+  },
+  {
+   "title": "Cheat Day",
+   "kind": "Single",
+   "date": "2024-10-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7rj8rZbGTg3oaQ0NHLnatM"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/hk/album/1772509280"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/652713071"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/391644229"
+    }
+   ]
+  },
+  {
+   "title": "milet live at 日本武道館",
+   "kind": "Album",
+   "date": "2024-07-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0MkALnXF0G73nohxA1W0ag"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1756865181"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0D9B8VN1V"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2004618421/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SEXX02679B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/614480542"
+    }
+   ]
+  },
+  {
+   "title": "We All Lie",
+   "kind": "Single",
+   "date": "2024-07-26",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/49CnHwBiS216An5m4r81qL"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1756837373"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0D99WKLB1"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1024488180/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SEXX02673B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/614379812"
+    }
+   ]
+  },
+  {
+   "title": "hanataba",
+   "kind": "Single",
+   "date": "2024-04-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/36zDYE8DjvghcwUSAHNind"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1747837590"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0D4YL7WLG"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2004500086/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SECL02979B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/590887992"
+    }
+   ]
+  },
+  {
+   "title": "勝利の鳴動 ～絆ノ奇跡 & 竈門禰豆子のうたREMIX～ (From THE FIRST TAKE)",
+   "kind": "Single",
+   "date": "2024-02-14",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000100/ANXX01218B00Z_96/"
+    }
+   ]
+  },
+  {
+   "title": "Anytime Anywhere",
+   "kind": "EP",
+   "date": "2024-01-31",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0yiK7Xlg6Fbhn7UtxrWzxa"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1726309390"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_lmL9D1axUI5CHFxJbWEKw-6yV7gm5EVwk"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0CSN4MS1H"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2004098719/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SECL02939B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/536395522"
+    }
+   ]
+  },
+  {
+   "title": "Anytime Anywhere",
+   "kind": "Single",
+   "date": "2023-09-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3mr5xDW2B8m5O8NtpFGqtY"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/music-video/1711732853"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0CJH9857Q"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1020042177/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SEXY03410200Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/490721125"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/video/321538477"
+    }
+   ]
+  },
+  {
+   "title": "5am",
+   "kind": "Album",
+   "date": "2023-08-30",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1dLcTY0iMPyX7i6yrz5KjP"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1698949327"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SEXX02537B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/468655225"
+    }
+   ]
+  },
+  {
+   "title": "Living My Life",
+   "kind": "Single",
+   "date": "2023-07-31",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000100/SEXX02536B00Z_48/"
+    }
+   ]
+  },
+  {
+   "title": "絆ノ奇跡 / コイコガレ",
+   "kind": "Single",
+   "date": "2023-05-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1678949877"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000100/SRCL12512B00Z_48/"
+    }
+   ]
+  },
+  {
+   "title": "コイコガレ",
+   "kind": "Single",
+   "date": "2023-04-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/71gRqLVrm4OMLRUYXMkWbu"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000100/SRXX04624B00Z_48/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/426035857"
+    }
+   ]
+  },
+  {
+   "title": "絆ノ奇跡",
+   "kind": "Single",
+   "date": "2023-04-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1xml9CR90tJdvTESDk4Q4s"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000100/SRXX04623B00Z_48/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/420943177"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/285513857"
+    }
+   ]
+  },
+  {
+   "title": "milet 3rd anniversary live “INTO THE MIRROR”",
+   "kind": "Album",
+   "date": "2023-03-08",
+   "links": []
+  },
+  {
+   "title": "Final Call",
+   "kind": "Single",
+   "date": "2022-10-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/final-call-single/1646234178"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000100/SEXX02420B00Z_96/"
+    }
+   ]
+  },
+  {
+   "title": "Always You",
+   "kind": "Single",
+   "date": "2022-08-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7guVLDOnrdCJSkC05ILakb"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1635087077"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SECL02782B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "Walkin’ In My Lane",
+   "kind": "Single",
+   "date": "2022-05-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0LBO1KTMTKbwsZEU30o0im"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1618750243"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SECL02767B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/317052327"
+    }
+   ]
+  },
+  {
+   "title": "Walkin’ In My Lane",
+   "kind": "Single",
+   "date": "2022-04-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/02KI6B3EHutDYnZHSLnIkf"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1014447061/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SEXX02343B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/310032237"
+    }
+   ]
+  },
+  {
+   "title": "Flare (FAULHABER & Crazy Donkey Remix) - SACRA BEATS Singles",
+   "kind": "Single",
+   "date": "2022-03-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/flare-faulhaber-crazy-donkey-remix-sacra-beats-singles/1612445160"
+    }
+   ]
+  },
+  {
+   "title": "Flare (FAULHABER & Crazy Donkey Remix)",
+   "kind": "Single",
+   "date": "2022-03-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1612445160"
+    }
+   ]
+  },
+  {
+   "title": "Flare",
+   "kind": "EP",
+   "date": "2022-03-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1jWRsactv8G8RGne0ukMtk"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1610685500"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_lpFt_QEbOVZ67G_hdl_nrOCE3NF_cLnkA"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B09SWFK34G"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb00000000025cdb22"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/ab327e07ec508e59a869"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SECL02752B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/296728862"
+    }
+   ]
+  },
+  {
+   "title": "visions",
+   "kind": "Album",
+   "date": "2022-02-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1SawHGXZXBBST8mGV0uJgK"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1596199239"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B09PJLQNNP"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SECL02694B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/287217422"
+    }
+   ]
+  },
+  {
+   "title": "Wake Me Up",
+   "kind": "Single",
+   "date": "2022-01-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6xJFirsM4D5bLB4K99N6Ag"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/283224172"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/210489481"
+    }
+   ]
+  },
+  {
+   "title": "Flare",
+   "kind": "Single",
+   "date": "2022-01-14",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2GUZuMzXynqvT2uG34qvxz"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1601419193"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_neKx5d1VM_fqpaGXHk0LPEMJl8Z59_nsE"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B09NYHQPVK"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb00000000024fdf2a"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/b5bf4f7783bbf680a916"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SEXX02305B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/281919532"
+    }
+   ]
+  },
+  {
+   "title": "おもかげ (produced by Vaundy)",
+   "kind": "Single",
+   "date": "2021-12-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%8A%E3%82%82%E3%81%8B%E3%81%92-produced-by-vaundy-single/1598330550"
+    }
+   ]
+  },
+  {
+   "title": "おもかげ",
+   "kind": "Single",
+   "date": "2021-12-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3PQH45Tw7K3IzTLsGze9UE"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1598330550"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/launch?target=album&item=mb00000000024bd932&cc=JP&v=1"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1013083240/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/VVXX01132B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/277062592"
+    }
+   ]
+  },
+  {
+   "title": "Fly High",
+   "kind": "Single",
+   "date": "2021-11-30",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1M9qZianzqEvnaW8tBROT2"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/273553392"
+    }
+   ]
+  },
+  {
+   "title": "us - From THE FIRST TAKE",
+   "kind": "Single",
+   "date": "2021-11-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1POhfVvyM3vhNWXOy0tVZQ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1592088451"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000100/SEXX02277B00Z_48/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/268227182"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/203152775"
+    }
+   ]
+  },
+  {
+   "title": "Ordinary days",
+   "kind": "EP",
+   "date": "2021-08-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ordinary-days-ep/1574860054"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000100/SECL02587B00Z_48/"
+    }
+   ]
+  },
+  {
+   "title": "checkmate",
+   "kind": "Single",
+   "date": "2021-04-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0pVAYisjUTtomI9g8H5LEQ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1562830230"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/222528432"
+    }
+   ]
+  },
+  {
+   "title": "inside you - From THE FIRST TAKE",
+   "kind": "Single",
+   "date": "2020-12-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1543143499"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366489545/"
+    }
+   ]
+  },
+  {
+   "title": "Who I Am",
+   "kind": "EP",
+   "date": "2020-11-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1539123877"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366483628/"
+    }
+   ]
+  },
+  {
+   "title": "eyes",
+   "kind": "Album",
+   "date": "2020-06-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/eyes/1538265322"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000100/SEXX02013B00Z_48/"
+    }
+   ]
+  },
+  {
+   "title": "Prover / Tell me",
+   "kind": "EP",
+   "date": "2020-02-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1544028152"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366443400/"
+    }
+   ]
+  },
+  {
+   "title": "Drown / You & I",
+   "kind": "EP",
+   "date": "2019-11-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1544028342"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366491241/"
+    }
+   ]
+  },
+  {
+   "title": "us -acoustic ver.-",
+   "kind": "Single",
+   "date": "2019-08-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/us-acoustic-ver-single/1537278534"
+    }
+   ]
+  },
+  {
+   "title": "us",
+   "kind": "EP",
+   "date": "2019-07-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/us-ep/1544029149"
+    }
+   ]
+  },
+  {
+   "title": "Wonderland",
+   "kind": "EP",
+   "date": "2019-05-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/wonderland-ep/1544028406"
+    }
+   ]
+  },
+  {
+   "title": "Wonderland EP",
+   "kind": "EP",
+   "date": "2019-05-13",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2a7YKoiPUUL73PPvoQbE5g"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1476081445"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366491234/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/106911352"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/114722888"
+    }
+   ]
+  },
+  {
+   "title": "inside you EP",
+   "kind": "EP",
+   "date": "2019-03-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/inside-you-ep/1538261020"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab6761610000517463fa6e129c9a9dd43af5cbc4",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://www.milet.jp"
+  },
+  {
+   "type": "official",
+   "url": "https://www.sonymusic.co.jp/artist/milet_music/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/milet_music"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/milet_music/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCpgxgkifUGSKg9dNFE5Vo7Q"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/45ft4DyTCEJfQwTBHXpdhM"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/880638079"
+  },
+  {
+   "type": "amazon",
+   "url": "https://music.amazon.co.jp/artists/B00KGILTZQ"
+  },
+  {
+   "type": "recochoku",
+   "url": "https://recochoku.jp/artist/2001119811/"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/1103556/"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/5879939"
+  },
+  {
+   "type": "tidal",
+   "url": "https://tidal.com/artist/9186837"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/Milet"
+  }
+ ],
+ "updated": "2026-12-16"
+}

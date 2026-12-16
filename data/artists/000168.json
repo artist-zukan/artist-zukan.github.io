@@ -1,0 +1,863 @@
+{
+ "id": 168,
+ "name": "Cocco",
+ "kana": "こっこちゃん",
+ "roma": "Cocco",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "沖縄県",
+ "qid": "Q615129",
+ "mbid": "7f28f385-a591-4f66-80ea-a81a0f2abb54",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "ハナウムイ",
+   "kind": "Album",
+   "date": "2026-09-23",
+   "links": []
+  },
+  {
+   "title": "Hanaumui",
+   "kind": "Album",
+   "date": "2026-09-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hanaumui/6808475442"
+    }
+   ]
+  },
+  {
+   "title": "Tsuyoku Hakanai Monotachi from Okinawa",
+   "kind": "Single",
+   "date": "2026-08-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tsuyoku-hakanai-monotachi-from-okinawa-single/6797793275"
+    }
+   ]
+  },
+  {
+   "title": "Hana",
+   "kind": "Single",
+   "date": "2026-08-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hana-single/6797792905"
+    }
+   ]
+  },
+  {
+   "title": "ビアトリス",
+   "kind": "Album",
+   "date": "2024-02-14",
+   "links": []
+  },
+  {
+   "title": "Beatrice",
+   "kind": "Album",
+   "date": "2024-02-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/beatrice/1727967942"
+    }
+   ]
+  },
+  {
+   "title": "飛花落花",
+   "kind": "Single",
+   "date": "2024-01-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5nAEZ6iFcUxS7yFvXfn0Tj"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1722567994"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VE5HD-42352_F/"
+    }
+   ]
+  },
+  {
+   "title": "Hikarakka",
+   "kind": "Single",
+   "date": "2024-01-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hikarakka-single/1722567994"
+    }
+   ]
+  },
+  {
+   "title": "Cocco 25th Anniversary Best Tour 2022-2023 - Part1,Part2,Part3 - (Live)",
+   "kind": "Album",
+   "date": "2023-09-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cocco-25th-anniversary-best-tour-2022-2023-part1-part2/1706789611"
+    }
+   ]
+  },
+  {
+   "title": "Fantasy",
+   "kind": "Single",
+   "date": "2023-06-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fantasy-single/1692138738"
+    }
+   ]
+  },
+  {
+   "title": "Kujira no Stage",
+   "kind": "Single",
+   "date": "2023-02-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kujira-no-stage-single/1666791118"
+    }
+   ]
+  },
+  {
+   "title": "Onozomidori",
+   "kind": "Single",
+   "date": "2022-11-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/onozomidori-single/1654634302"
+    }
+   ]
+  },
+  {
+   "title": "Prom",
+   "kind": "Album",
+   "date": "2022-03-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/prom/1612010684"
+    }
+   ]
+  },
+  {
+   "title": "プロム",
+   "kind": "Album",
+   "date": "2022-03-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2U0GDd8Wn4TqPLGtgqFgDK"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1612010684"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-65665/"
+    }
+   ]
+  },
+  {
+   "title": "クチナシ",
+   "kind": "Album",
+   "date": "2021-02-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0tCHc4Q4Gzv4dKP0BxAs3q"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/us/album/id1551590757"
+    }
+   ]
+  },
+  {
+   "title": "Kuchinashi",
+   "kind": "Album",
+   "date": "2021-02-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kuchinashi/1551590757"
+    }
+   ]
+  },
+  {
+   "title": "Shiomichinu",
+   "kind": "Single",
+   "date": "2021-02-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shiomichinu-single/1549505768"
+    }
+   ]
+  },
+  {
+   "title": "スターシャンク",
+   "kind": "Album",
+   "date": "2019-10-02",
+   "links": []
+  },
+  {
+   "title": "Star Shank",
+   "kind": "Album",
+   "date": "2019-10-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/star-shank/1480336033"
+    }
+   ]
+  },
+  {
+   "title": "When my wish comes true",
+   "kind": "Single",
+   "date": "2019-10-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/when-my-wish-comes-true-single/1479351600"
+    }
+   ]
+  },
+  {
+   "title": "The story of the rose blooming on the shore",
+   "kind": "Single",
+   "date": "2019-09-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-story-of-the-rose-blooming-on-the-shore-single/1477593797"
+    }
+   ]
+  },
+  {
+   "title": "Good Bye",
+   "kind": "Single",
+   "date": "2018-06-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/good-bye-single/1387346627"
+    }
+   ]
+  },
+  {
+   "title": "Cocco 20周年記念 Special Live at 日本武道館 2days ～一の巻×二の巻～",
+   "kind": "Album",
+   "date": "2017-12-08",
+   "links": []
+  },
+  {
+   "title": "Cocco 20 Shunen Kinen Special Live At Nippon Budokan 2days -Ichi No Makixni No Maki-",
+   "kind": "Album",
+   "date": "2017-12-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cocco-20-shunen-kinen-special-live-at-nippon-budokan/1315946435"
+    }
+   ]
+  },
+  {
+   "title": "20周年リクエストベスト+レアトラクス",
+   "kind": "Album",
+   "date": "2017-03-22",
+   "links": []
+  },
+  {
+   "title": "20 Shunen Request Best + Rare Tracks",
+   "kind": "Album",
+   "date": "2017-03-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/20-shunen-request-best-rare-tracks/1211045893"
+    }
+   ]
+  },
+  {
+   "title": "アダンバレエ",
+   "kind": "Album",
+   "date": "2016-08-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A2%E3%83%80%E3%83%B3%E3%83%90%E3%83%AC%E3%82%A8/1136174643"
+    }
+   ]
+  },
+  {
+   "title": "CoccoシングルCDスペシャルパンチプロジェクト",
+   "kind": "Single",
+   "date": "2014-11-26",
+   "links": []
+  },
+  {
+   "title": "Coccoシングル スペシャルパンチ",
+   "kind": "Single",
+   "date": "2014-11-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cocco%E3%82%B7%E3%83%B3%E3%82%B0%E3%83%AB-%E3%82%B9%E3%83%9A%E3%82%B7%E3%83%A3%E3%83%AB%E3%83%91%E3%83%B3%E3%83%81-single/939962392"
+    }
+   ]
+  },
+  {
+   "title": "プランC",
+   "kind": "Album",
+   "date": "2014-10-08",
+   "links": []
+  },
+  {
+   "title": "Plan C",
+   "kind": "Album",
+   "date": "2014-10-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/plan-c/921450061"
+    }
+   ]
+  },
+  {
+   "title": "パ・ド・ブレ",
+   "kind": "Album",
+   "date": "2014-03-12",
+   "links": []
+  },
+  {
+   "title": "Pas De Bourree",
+   "kind": "EP",
+   "date": "2014-03-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/pas-de-bourree-ep/818184231"
+    }
+   ]
+  },
+  {
+   "title": "キラ星",
+   "kind": "Single",
+   "date": "2013-12-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AD%E3%83%A9%E6%98%9F-single/773170923"
+    }
+   ]
+  },
+  {
+   "title": "Tokyo Dream",
+   "kind": "Single",
+   "date": "2013-10-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tokyo-dream-single/720737182"
+    }
+   ]
+  },
+  {
+   "title": "ザ・ベスト盤",
+   "kind": "Album",
+   "date": "2011-08-15",
+   "links": []
+  },
+  {
+   "title": "The Best Ban",
+   "kind": "Album",
+   "date": "2011-08-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-best-ban/452650138"
+    }
+   ]
+  },
+  {
+   "title": "Inspired movies",
+   "kind": "Album",
+   "date": "2011-06-08",
+   "links": []
+  },
+  {
+   "title": "エメラルド",
+   "kind": "Album",
+   "date": "2010-08-11",
+   "links": []
+  },
+  {
+   "title": "Emerald",
+   "kind": "Album",
+   "date": "2010-08-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/emerald/383586649"
+    }
+   ]
+  },
+  {
+   "title": "ニライカナイ",
+   "kind": "Single",
+   "date": "2010-06-09",
+   "links": []
+  },
+  {
+   "title": "Niraikanai",
+   "kind": "Single",
+   "date": "2010-06-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/niraikanai-single/373514918"
+    }
+   ]
+  },
+  {
+   "title": "こっこさんの台所",
+   "kind": "Single",
+   "date": "2009-09-16",
+   "links": []
+  },
+  {
+   "title": "Cocco San No Daidokoro",
+   "kind": "EP",
+   "date": "2009-08-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cocco-san-no-daidokoro-ep/324972044"
+    }
+   ]
+  },
+  {
+   "title": "ジュゴンの見える丘",
+   "kind": "Single",
+   "date": "2007-11-21",
+   "links": []
+  },
+  {
+   "title": "Heaven's Hell",
+   "kind": "Single",
+   "date": "2007-09-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/heavens-hell-single/262802248"
+    }
+   ]
+  },
+  {
+   "title": "きらきら",
+   "kind": "Album",
+   "date": "2007-07-25",
+   "links": []
+  },
+  {
+   "title": "Zansaian",
+   "kind": "Album",
+   "date": "2007-07-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/zansaian/259548152"
+    }
+   ]
+  },
+  {
+   "title": "Yakenogahara",
+   "kind": "EP",
+   "date": "2007-07-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yakenogahara-ep/259553999"
+    }
+   ]
+  },
+  {
+   "title": "Tsuyoku Hakanai Mono Tachi",
+   "kind": "Single",
+   "date": "2007-07-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tsuyoku-hakanai-mono-tachi-single/259538547"
+    }
+   ]
+  },
+  {
+   "title": "Poromeria",
+   "kind": "Single",
+   "date": "2007-07-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/poromeria-single/259561927"
+    }
+   ]
+  },
+  {
+   "title": "Mizukagami",
+   "kind": "Single",
+   "date": "2007-07-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mizukagami-single/259561046"
+    }
+   ]
+  },
+  {
+   "title": "Kumoji No Hate",
+   "kind": "Single",
+   "date": "2007-07-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kumoji-no-hate-single/259535238"
+    }
+   ]
+  },
+  {
+   "title": "Kirakira",
+   "kind": "Album",
+   "date": "2007-07-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kirakira/259552035"
+    }
+   ]
+  },
+  {
+   "title": "Kemonomichi",
+   "kind": "Single",
+   "date": "2007-07-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kemonomichi-single/259554976"
+    }
+   ]
+  },
+  {
+   "title": "Jukai No Ito",
+   "kind": "Single",
+   "date": "2007-07-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/jukai-no-ito-single/259544304"
+    }
+   ]
+  },
+  {
+   "title": "Hane -Lay Down My Arms-",
+   "kind": "Single",
+   "date": "2007-07-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hane-lay-down-my-arms-single/259535728"
+    }
+   ]
+  },
+  {
+   "title": "Countdown",
+   "kind": "Single",
+   "date": "2007-07-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/countdown-single/259552966"
+    }
+   ]
+  },
+  {
+   "title": "ザンサイアン",
+   "kind": "Album",
+   "date": "2006-06-21",
+   "links": []
+  },
+  {
+   "title": "Hi No Terinagara Ame No Furu",
+   "kind": "Single",
+   "date": "2006-05-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hi-no-terinagara-ame-no-furu-single/259538312"
+    }
+   ]
+  },
+  {
+   "title": "陽の照りながら雨の降る",
+   "kind": "Single",
+   "date": "2006-05-24",
+   "links": []
+  },
+  {
+   "title": "Onsoku Punch",
+   "kind": "Single",
+   "date": "2006-02-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/onsoku-punch-single/259556275"
+    }
+   ]
+  },
+  {
+   "title": "音速パンチ",
+   "kind": "Single",
+   "date": "2006-02-22",
+   "links": []
+  },
+  {
+   "title": "SING A SONG 〜NO MUSIC, NO LOVE LIFE〜",
+   "kind": "Single",
+   "date": "2004-11-23",
+   "links": []
+  },
+  {
+   "title": "ガーネット / セレストブルー",
+   "kind": "Single",
+   "date": "2004-08-15",
+   "links": []
+  },
+  {
+   "title": "ベスト+裏ベスト+未発表曲集",
+   "kind": "Album",
+   "date": "2001-09-05",
+   "links": []
+  },
+  {
+   "title": "Best+Ura Best+Mihappyo Kyokushu",
+   "kind": "Album",
+   "date": "2001-09-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/best-ura-best-mihappyo-kyokushu/259543696"
+    }
+   ]
+  },
+  {
+   "title": "焼け野が原",
+   "kind": "Single",
+   "date": "2001-04-18",
+   "links": []
+  },
+  {
+   "title": "サングローズ",
+   "kind": "Album",
+   "date": "2001-04-18",
+   "links": []
+  },
+  {
+   "title": "Sangurozu",
+   "kind": "Album",
+   "date": "2001-04-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sangurozu/259534357"
+    }
+   ]
+  },
+  {
+   "title": "羽根 〜lay down my arms〜",
+   "kind": "Single",
+   "date": "2001-02-21",
+   "links": []
+  },
+  {
+   "title": "Hoshi Ni Negai O",
+   "kind": "Single",
+   "date": "2001-01-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hoshi-ni-negai-o-single/259732423"
+    }
+   ]
+  },
+  {
+   "title": "星に願いを",
+   "kind": "Single",
+   "date": "2000-07-26",
+   "links": []
+  },
+  {
+   "title": "けもの道",
+   "kind": "Single",
+   "date": "2000-06-28",
+   "links": []
+  },
+  {
+   "title": "ラプンツェル",
+   "kind": "Album",
+   "date": "2000-06-14",
+   "links": []
+  },
+  {
+   "title": "Rapunzel",
+   "kind": "Album",
+   "date": "2000-06-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rapunzel/259559853"
+    }
+   ]
+  },
+  {
+   "title": "水鏡",
+   "kind": "Single",
+   "date": "2000-04-26",
+   "links": []
+  },
+  {
+   "title": "ポロメリア",
+   "kind": "Single",
+   "date": "1999-10-11",
+   "links": []
+  },
+  {
+   "title": "樹海の糸",
+   "kind": "Single",
+   "date": "1999-04-14",
+   "links": []
+  },
+  {
+   "title": "雲路の果て",
+   "kind": "Single",
+   "date": "1998-10-07",
+   "links": []
+  },
+  {
+   "title": "クムイウタ",
+   "kind": "Album",
+   "date": "1998-05-13",
+   "links": []
+  },
+  {
+   "title": "Kumui Uta",
+   "kind": "Album",
+   "date": "1998-05-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kumui-uta/259565848"
+    }
+   ]
+  },
+  {
+   "title": "Raining",
+   "kind": "Single",
+   "date": "1998-03-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/raining-single/259543928"
+    }
+   ]
+  },
+  {
+   "title": "強く儚い者たち",
+   "kind": "Single",
+   "date": "1997-11-21",
+   "links": []
+  },
+  {
+   "title": "ブーゲンビリア",
+   "kind": "Album",
+   "date": "1997-05-21",
+   "links": []
+  },
+  {
+   "title": "Bougainvillea",
+   "kind": "Album",
+   "date": "1997-05-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bougainvillea/259607820"
+    }
+   ]
+  },
+  {
+   "title": "カウントダウン",
+   "kind": "Single",
+   "date": "1997-03-21",
+   "links": []
+  },
+  {
+   "title": "Cocko",
+   "kind": "EP",
+   "date": "1996-11-21",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174c8881d295322508b4af2cb24",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://www.cocco.co.jp"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/coccoofficialt"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/coccoofficial/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@cocco_official_tiktok"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/CoccoOfficialFB"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UC-JDndHxD9_dQLCeU-Voj0g"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/3SBG08XwrIxXSPTxsbM0b6"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/259534359"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/Cocco"
+  }
+ ],
+ "updated": "2026-12-16"
+}

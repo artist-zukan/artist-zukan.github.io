@@ -1,0 +1,373 @@
+{
+ "id": 194,
+ "name": "ハナレグミ",
+ "kana": "はなれぐみ",
+ "roma": "Hanare Gumi",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q11326576",
+ "mbid": "af211ac3-06f6-48ce-b9c8-e8a53b025c51",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "THE MOMENT",
+   "kind": "EP",
+   "date": "2025-12-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7EaaBtZMQngjr58ZcssxKk"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1856180477"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/864960682"
+    }
+   ]
+  },
+  {
+   "title": "Good Day",
+   "kind": "Album",
+   "date": "2024-09-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/good-day/1767293963"
+    }
+   ]
+  },
+  {
+   "title": "Ainiikou",
+   "kind": "Single",
+   "date": "2024-03-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ainiikou-single/1733819000"
+    }
+   ]
+  },
+  {
+   "title": "MY Muchu",
+   "kind": "Single",
+   "date": "2023-11-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/my-muchu-single/1714202370"
+    }
+   ]
+  },
+  {
+   "title": "that place is burning",
+   "kind": "Single",
+   "date": "2023-06-28",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000011/4580789556005/"
+    }
+   ]
+  },
+  {
+   "title": "発光帯",
+   "kind": "Album",
+   "date": "2021-03-31",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4EM9FpRkrygJs9I2GVenvX"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/mx/album/id1558066157"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/399843317"
+    }
+   ]
+  },
+  {
+   "title": "Hakkotai",
+   "kind": "Album",
+   "date": "2021-03-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hakkotai/1558066157"
+    }
+   ]
+  },
+  {
+   "title": "Dokuji No Life",
+   "kind": "Single",
+   "date": "2021-02-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dokuji-no-life-single/1552342891"
+    }
+   ]
+  },
+  {
+   "title": "Quiet Light",
+   "kind": "Single",
+   "date": "2021-01-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/quiet-light-single/1546440475"
+    }
+   ]
+  },
+  {
+   "title": "The Merry Days",
+   "kind": "Single",
+   "date": "2020-11-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-merry-days-single/1536361403"
+    }
+   ]
+  },
+  {
+   "title": "SHINJITERU",
+   "kind": "Album",
+   "date": "2017-10-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/17wK4RXzdKxK13VIyOyQHU"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/mx/album/id1294670754"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/399901067"
+    }
+   ]
+  },
+  {
+   "title": "Live What Are You Looking For",
+   "kind": "Album",
+   "date": "2016-09-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/live-what-are-you-looking-for/1150321390"
+    }
+   ]
+  },
+  {
+   "title": "Shin-Kokyu",
+   "kind": "EP",
+   "date": "2016-05-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shin-kokyu-ep/1107829952"
+    }
+   ]
+  },
+  {
+   "title": "What are you looking for",
+   "kind": "Album",
+   "date": "2015-08-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/what-are-you-looking-for/1026656900"
+    }
+   ]
+  },
+  {
+   "title": "Flavor of Life",
+   "kind": "Single",
+   "date": "2014-12-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/flavor-of-life-single/941033002"
+    }
+   ]
+  },
+  {
+   "title": "だれそかれそ",
+   "kind": "Album",
+   "date": "2013-05-22",
+   "links": []
+  },
+  {
+   "title": "Daresokareso",
+   "kind": "Album",
+   "date": "2013-05-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/daresokareso/641482597"
+    }
+   ]
+  },
+  {
+   "title": "Whisky Ga, Osuki Desho",
+   "kind": "Single",
+   "date": "2012-08-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/whisky-ga-osuki-desho-single/548735310"
+    }
+   ]
+  },
+  {
+   "title": "オアシス",
+   "kind": "Album",
+   "date": "2011-09-07",
+   "links": []
+  },
+  {
+   "title": "Oasis",
+   "kind": "Album",
+   "date": "2011-09-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/oasis/458577809"
+    }
+   ]
+  },
+  {
+   "title": "あいのわ",
+   "kind": "Album",
+   "date": "2009-06-24",
+   "links": []
+  },
+  {
+   "title": "Ainowa",
+   "kind": "Album",
+   "date": "2009-06-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ainowa/318923785"
+    }
+   ]
+  },
+  {
+   "title": "Hikari To Kage",
+   "kind": "Single",
+   "date": "2009-05-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hikari-to-kage-single/314784936"
+    }
+   ]
+  },
+  {
+   "title": "hana-uta",
+   "kind": "Album",
+   "date": "2005-09-19",
+   "links": []
+  },
+  {
+   "title": "サヨナラCOLOR〜映画のためのうたと音楽〜",
+   "kind": "Album",
+   "date": "2005-08-06",
+   "links": []
+  },
+  {
+   "title": "サヨナラCOLOR (feat. 忌野清志郎)",
+   "kind": "Single",
+   "date": "2005-08-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B5%E3%83%A8%E3%83%8A%E3%83%A9color-feat-%E5%BF%8C%E9%87%8E%E6%B8%85%E5%BF%97%E9%83%8E-single/1548466729"
+    }
+   ]
+  },
+  {
+   "title": "帰ってから、歌いたくなってもいいようにと思ったのだ。",
+   "kind": "Album",
+   "date": "2005-01-26",
+   "links": []
+  },
+  {
+   "title": "Kaette Kara Utaitaku Nattemo Ii Youni To Omotta Noda",
+   "kind": "Album",
+   "date": "2005-01-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kaette-kara-utaitaku-nattemo-ii-youni-to-omotta-noda/1292145210"
+    }
+   ]
+  },
+  {
+   "title": "カな",
+   "kind": "Single",
+   "date": "2004-10-20",
+   "links": []
+  },
+  {
+   "title": "日々のあわ",
+   "kind": "Album",
+   "date": "2004-01-21",
+   "links": []
+  },
+  {
+   "title": "Hibi No Awa",
+   "kind": "Album",
+   "date": "2004-01-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hibi-no-awa/1292146020"
+    }
+   ]
+  },
+  {
+   "title": "音タイム",
+   "kind": "Album",
+   "date": "2002-11-27",
+   "links": []
+  },
+  {
+   "title": "On Time",
+   "kind": "Album",
+   "date": "2002-11-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/on-time/1292146681"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174ea6cf2bc6660e7ed27fd1fd9",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.laughin.co.jp/hanare/"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/2nyUb9foGvK7AlESn5DCte"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/74572627"
+  }
+ ],
+ "updated": "2026-12-16"
+}

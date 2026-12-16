@@ -1,0 +1,871 @@
+{
+ "id": 180,
+ "name": "藤井フミヤ",
+ "kana": "ふじい フミヤ",
+ "roma": "Fumiya Fujii",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "福岡県",
+ "qid": "Q2407643",
+ "mbid": "5ebbed2d-4c83-46e2-9a15-1b90e216a89c",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "ココロ",
+   "kind": "Single",
+   "date": "2026-05-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B3%E3%82%B3%E3%83%AD-single/1891321627"
+    }
+   ]
+  },
+  {
+   "title": "僕の胸でおやすみ",
+   "kind": "Single",
+   "date": "2025-09-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%83%95%E3%81%AE%E8%83%B8%E3%81%A7%E3%81%8A%E3%82%84%E3%81%99%E3%81%BF-single/1836315632"
+    }
+   ]
+  },
+  {
+   "title": "水色と空色",
+   "kind": "Album",
+   "date": "2022-05-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/00eoc0kDtruIK5u4ZYYaBw"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1648315820"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/363006157"
+    }
+   ]
+  },
+  {
+   "title": "Teno Naru Houhe",
+   "kind": "Single",
+   "date": "2020-08-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/teno-naru-houhe-single/1525475020"
+    }
+   ]
+  },
+  {
+   "title": "フジイロック",
+   "kind": "Album",
+   "date": "2019-07-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1468222827"
+    }
+   ]
+  },
+  {
+   "title": "Fujii Rock",
+   "kind": "Album",
+   "date": "2019-07-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fujii-rock/1468222827"
+    }
+   ]
+  },
+  {
+   "title": "ミラクルスマイル",
+   "kind": "Single",
+   "date": "2016-12-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%9F%E3%83%A9%E3%82%AF%E3%83%AB%E3%82%B9%E3%83%9E%E3%82%A4%E3%83%AB-single/1181907156"
+    }
+   ]
+  },
+  {
+   "title": "大人ロック",
+   "kind": "Album",
+   "date": "2016-07-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%A7%E4%BA%BA%E3%83%AD%E3%83%83%E3%82%AF/1119442768"
+    }
+   ]
+  },
+  {
+   "title": "友よ",
+   "kind": "Single",
+   "date": "2015-06-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%8F%8B%E3%82%88-single/998463540"
+    }
+   ]
+  },
+  {
+   "title": "FUMIYA FUJII SYMPHONIC CONCERT",
+   "kind": "Album",
+   "date": "2014-09-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fumiya-fujii-symphonic-concert/1535536748"
+    }
+   ]
+  },
+  {
+   "title": "青春",
+   "kind": "Single",
+   "date": "2013-07-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%9D%92%E6%98%A5-ep/1535532709"
+    }
+   ]
+  },
+  {
+   "title": "孤独のDreamer",
+   "kind": "Single",
+   "date": "2013-06-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%AD%A4%E7%8B%AC%E3%81%AEdreamer-single/1535616017"
+    }
+   ]
+  },
+  {
+   "title": "GO BACK HOME",
+   "kind": "Single",
+   "date": "2013-05-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/go-back-home-single/1535615954"
+    }
+   ]
+  },
+  {
+   "title": "夜明けの街",
+   "kind": "Single",
+   "date": "2013-04-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%9C%E6%98%8E%E3%81%91%E3%81%AE%E8%A1%97-single/1535615793"
+    }
+   ]
+  },
+  {
+   "title": "Winter String",
+   "kind": "Album",
+   "date": "2012-10-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/winter-string/1535528717"
+    }
+   ]
+  },
+  {
+   "title": "Life is Beautiful",
+   "kind": "Album",
+   "date": "2012-07-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/life-is-beautiful/1535526000"
+    }
+   ]
+  },
+  {
+   "title": "突然に完全な空前の一目惚れ",
+   "kind": "Single",
+   "date": "2011-11-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%AA%81%E7%84%B6%E3%81%AB%E5%AE%8C%E5%85%A8%E3%81%AA%E7%A9%BA%E5%89%8D%E3%81%AE%E4%B8%80%E7%9B%AE%E6%83%9A%E3%82%8C-single/1538447091"
+    }
+   ]
+  },
+  {
+   "title": "僕らの人生",
+   "kind": "Single",
+   "date": "2011-10-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%83%95%E3%82%89%E3%81%AE%E4%BA%BA%E7%94%9F-single/1538446828"
+    }
+   ]
+  },
+  {
+   "title": "今、君に言っておこう",
+   "kind": "Single",
+   "date": "2010-09-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%BB%8A-%E5%90%9B%E3%81%AB%E8%A8%80%E3%81%A3%E3%81%A6%E3%81%8A%E3%81%93%E3%81%86-single/1535515784"
+    }
+   ]
+  },
+  {
+   "title": "F's シネマ",
+   "kind": "Album",
+   "date": "2009-09-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fs-%E3%82%B7%E3%83%8D%E3%83%9E/1535508461"
+    }
+   ]
+  },
+  {
+   "title": "FUMIYA FUJII ANNIVERSARY BEST 15/25",
+   "kind": "Album",
+   "date": "2008-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fumiya-fujii-anniversary-best-15-25/1538447875"
+    }
+   ]
+  },
+  {
+   "title": "F's KITCHEN",
+   "kind": "Album",
+   "date": "2008-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fs-kitchen/1535606205"
+    }
+   ]
+  },
+  {
+   "title": "Snow Crystal",
+   "kind": "Single",
+   "date": "2007-08-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/snow-crystal-single/260828671"
+    }
+   ]
+  },
+  {
+   "title": "GET UP BOY",
+   "kind": "Single",
+   "date": "2007-08-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/get-up-boy-single/260826309"
+    }
+   ]
+  },
+  {
+   "title": "Order Made",
+   "kind": "Album",
+   "date": "2007-06-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/order-made/1535495657"
+    }
+   ]
+  },
+  {
+   "title": "君になる",
+   "kind": "Single",
+   "date": "2007-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%90%9B%E3%81%AB%E3%81%AA%E3%82%8B-ep/1535494195"
+    }
+   ]
+  },
+  {
+   "title": "下北以上 原宿未満",
+   "kind": "Single",
+   "date": "2006-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%B8%8B%E5%8C%97%E4%BB%A5%E4%B8%8A-%E5%8E%9F%E5%AE%BF%E6%9C%AA%E6%BA%80-single/1535613260"
+    }
+   ]
+  },
+  {
+   "title": "WITH THE RAWGUNS",
+   "kind": "Album",
+   "date": "2006-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/with-the-rawguns/1535605920"
+    }
+   ]
+  },
+  {
+   "title": "勝利の空へ",
+   "kind": "Single",
+   "date": "2005-04-27",
+   "links": []
+  },
+  {
+   "title": "奇妙な果実",
+   "kind": "Album",
+   "date": "2005-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A5%87%E5%A6%99%E3%81%AA%E6%9E%9C%E5%AE%9F/1535486139"
+    }
+   ]
+  },
+  {
+   "title": "君が僕を想う夜",
+   "kind": "Single",
+   "date": "2005-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%90%9B%E3%81%8C%E5%83%95%E3%82%92%E6%83%B3%E3%81%86%E5%A4%9C-single/1535613049"
+    }
+   ]
+  },
+  {
+   "title": "Thrill up",
+   "kind": "Single",
+   "date": "2004-04-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/thrill-up-single/1535484428"
+    }
+   ]
+  },
+  {
+   "title": "木漏れ日の風に吹かれ",
+   "kind": "Single",
+   "date": "2004-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%9C%A8%E6%BC%8F%E3%82%8C%E6%97%A5%E3%81%AE%E9%A2%A8%E3%81%AB%E5%90%B9%E3%81%8B%E3%82%8C-single/1535484743"
+    }
+   ]
+  },
+  {
+   "title": "POP★STAR",
+   "kind": "Album",
+   "date": "2004-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/pop-star/1535491785"
+    }
+   ]
+  },
+  {
+   "title": "Cloverfield",
+   "kind": "Album",
+   "date": "2004-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cloverfield/1535491489"
+    }
+   ]
+  },
+  {
+   "title": "RIGHT HERE! RIGHT NOW!",
+   "kind": "Album",
+   "date": "2003-06-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/right-here-right-now/1535480485"
+    }
+   ]
+  },
+  {
+   "title": "BOY’S HEART",
+   "kind": "Single",
+   "date": "2003-05-21",
+   "links": []
+  },
+  {
+   "title": "MY CAROL",
+   "kind": "Album",
+   "date": "2003-03-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/my-carol/1535479546"
+    }
+   ]
+  },
+  {
+   "title": "LADY SISTER BABY",
+   "kind": "Album",
+   "date": "2003-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lady-sister-baby/1535484175"
+    }
+   ]
+  },
+  {
+   "title": "ReTake",
+   "kind": "Album",
+   "date": "2002-10-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/retake/1535479025"
+    }
+   ]
+  },
+  {
+   "title": "THE PARTY REMIX",
+   "kind": "Album",
+   "date": "2002-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-party-remix/1535479001"
+    }
+   ]
+  },
+  {
+   "title": "SEVEN WONDERS",
+   "kind": "Single",
+   "date": "2002-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/seven-wonders-single/1535478085"
+    }
+   ]
+  },
+  {
+   "title": "EQUAL",
+   "kind": "Album",
+   "date": "2002-01-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2nBy7b6I9KSuXW5K6TTzw3"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1535478436"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/151843302"
+    }
+   ]
+  },
+  {
+   "title": "明日天気にしておくれ",
+   "kind": "Single",
+   "date": "2001-07-18",
+   "links": []
+  },
+  {
+   "title": "CLUB F",
+   "kind": "Album",
+   "date": "2001-06-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/club-f/1535554321"
+    }
+   ]
+  },
+  {
+   "title": "UPSIDE DOWN",
+   "kind": "Single",
+   "date": "2001-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/upside-down-single/1535553895"
+    }
+   ]
+  },
+  {
+   "title": "ALL THIS LOVE",
+   "kind": "Single",
+   "date": "2001-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/all-this-love-single/1535613075"
+    }
+   ]
+  },
+  {
+   "title": "IN AND OUT",
+   "kind": "Album",
+   "date": "2000-07-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/in-and-out/1535553766"
+    }
+   ]
+  },
+  {
+   "title": "Stay with me.",
+   "kind": "Single",
+   "date": "2000-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/stay-with-me-single/1535553337"
+    }
+   ]
+  },
+  {
+   "title": "INSIDE",
+   "kind": "Single",
+   "date": "2000-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/inside-single/1535552940"
+    }
+   ]
+  },
+  {
+   "title": "風の時代",
+   "kind": "Single",
+   "date": "1999-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%A2%A8%E3%81%AE%E6%99%82%E4%BB%A3-single/1535611554"
+    }
+   ]
+  },
+  {
+   "title": "Moonlight magic",
+   "kind": "Single",
+   "date": "1999-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/moonlight-magic-single/1535552763"
+    }
+   ]
+  },
+  {
+   "title": "2000-1",
+   "kind": "Album",
+   "date": "1999-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/2000-1/1535552627"
+    }
+   ]
+  },
+  {
+   "title": "Singles",
+   "kind": "Album",
+   "date": "1998-11-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/singles/260632820"
+    }
+   ]
+  },
+  {
+   "title": "ソラモヨウ",
+   "kind": "Album",
+   "date": "1998-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%BD%E3%83%A9%E3%83%A2%E3%83%A8%E3%82%A6/1535552261"
+    }
+   ]
+  },
+  {
+   "title": "わらの犬",
+   "kind": "Single",
+   "date": "1998-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%8F%E3%82%89%E3%81%AE%E7%8A%AC-single/1535611508"
+    }
+   ]
+  },
+  {
+   "title": "Go the Distance",
+   "kind": "Single",
+   "date": "1997-07-18",
+   "links": []
+  },
+  {
+   "title": "Pure Red",
+   "kind": "Album",
+   "date": "1997-06-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/pure-red/260789011"
+    }
+   ]
+  },
+  {
+   "title": "DO NOT",
+   "kind": "Single",
+   "date": "1997-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/do-not-single/260815202"
+    }
+   ]
+  },
+  {
+   "title": "TEARS",
+   "kind": "Album",
+   "date": "1996-09-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tears/260647239"
+    }
+   ]
+  },
+  {
+   "title": "STANDARD",
+   "kind": "Album",
+   "date": "1996-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/standard/260781637"
+    }
+   ]
+  },
+  {
+   "title": "GIRL FRIEND",
+   "kind": "Single",
+   "date": "1996-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/girl-friend-single/260837523"
+    }
+   ]
+  },
+  {
+   "title": "Another Orion",
+   "kind": "Single",
+   "date": "1996-01-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3ybSK6yJQb5zNK7WoF3trR"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/another-orion-single/260812000"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCDA-00885/"
+    }
+   ]
+  },
+  {
+   "title": "ロックンロール",
+   "kind": "Album",
+   "date": "1995-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%AD%E3%83%83%E3%82%AF%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%AB/260706558"
+    }
+   ]
+  },
+  {
+   "title": "ハートブレイク",
+   "kind": "Single",
+   "date": "1995-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%8F%E3%83%BC%E3%83%88%E3%83%96%E3%83%AC%E3%82%A4%E3%82%AF-single/260818050"
+    }
+   ]
+  },
+  {
+   "title": "タイムマシーン",
+   "kind": "Single",
+   "date": "1995-01-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2RwZZAQZRMwI5ViFdqs4VS"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%BF%E3%82%A4%E3%83%A0%E3%83%9E%E3%82%B7%E3%83%BC%E3%83%B3-single/260659754"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCDA-00711/"
+    }
+   ]
+  },
+  {
+   "title": "DAYS",
+   "kind": "Single",
+   "date": "1994-11-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5vY975Q4jCbht5583R9kVI"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/260654190"
+    }
+   ]
+  },
+  {
+   "title": "女神 (エロス)",
+   "kind": "Single",
+   "date": "1994-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A5%B3%E7%A5%9E-%E3%82%A8%E3%83%AD%E3%82%B9-single/260650491"
+    }
+   ]
+  },
+  {
+   "title": "エンジェル",
+   "kind": "Album",
+   "date": "1994-01-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/08ZdkdD7eUAIj3t0LRXHx9"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/260698495"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCCA-00554/"
+    }
+   ]
+  },
+  {
+   "title": "TRUE LOVE",
+   "kind": "Single",
+   "date": "1993-11-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/true-love-single/260832527"
+    }
+   ]
+  },
+  {
+   "title": "Mother’s Touch",
+   "kind": "Single",
+   "date": "1988-12-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/58BfKvRZwWjscbo9ZwvNi1"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/S10A-00224/"
+    }
+   ]
+  },
+  {
+   "title": "Mother's Touch/悲しきトリッキー・ガール",
+   "kind": "Single",
+   "date": "1988-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mothers-touch-%E6%82%B2%E3%81%97%E3%81%8D%E3%83%88%E3%83%AA%E3%83%83%E3%82%AD%E3%83%BC-%E3%82%AC%E3%83%BC%E3%83%AB-single/260829815"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051749429cf98bfcec695957cdcc8",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.fumiyafujii.net/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/FFM_official"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/fumiya_fujii_ff/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCcIm-YLtzgsZFLFr36oQzDA"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/5uDMiTt5fxXmUyPS5HPwvS"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/262982498"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/4430342"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E8%97%A4%E4%BA%95%E3%83%95%E3%83%9F%E3%83%A4"
+  }
+ ],
+ "updated": "2026-12-16"
+}

@@ -1,0 +1,753 @@
+{
+ "id": 193,
+ "name": "森山良子",
+ "kana": "もりやま りょうこ",
+ "roma": "Ryōko Moriyama",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "東京都",
+ "qid": "Q3273243",
+ "mbid": "fb9df002-f711-44ce-85f4-eb023580b7a9",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "森山良子の10曲",
+   "kind": "Album",
+   "date": "2023-10-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%A3%AE%E5%B1%B1%E8%89%AF%E5%AD%90%E3%81%AE10%E6%9B%B2/1710705903"
+    }
+   ]
+  },
+  {
+   "title": "ゴロワーズを吸ったことがあるかい",
+   "kind": "Single",
+   "date": "2023-07-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B4%E3%83%AD%E3%83%AF%E3%83%BC%E3%82%BA%E3%82%92%E5%90%B8%E3%81%A3%E3%81%9F%E3%81%93%E3%81%A8%E3%81%8C%E3%81%82%E3%82%8B%E3%81%8B%E3%81%84-single/1694907269"
+    }
+   ]
+  },
+  {
+   "title": "人生はカクテルレシピ",
+   "kind": "Single",
+   "date": "2022-08-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%BA%BA%E7%94%9F%E3%81%AF%E3%82%AB%E3%82%AF%E3%83%86%E3%83%AB%E3%83%AC%E3%82%B7%E3%83%94-single/1639470720"
+    }
+   ]
+  },
+  {
+   "title": "Ryoko Classics Ⅱ",
+   "kind": "Album",
+   "date": "2018-09-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ryoko-classics/1434392214"
+    }
+   ]
+  },
+  {
+   "title": "Touch me...",
+   "kind": "Album",
+   "date": "2016-04-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/touch-me/1097002475"
+    }
+   ]
+  },
+  {
+   "title": "フォークソングの時代",
+   "kind": "Album",
+   "date": "2015-04-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%95%E3%82%A9%E3%83%BC%E3%82%AF%E3%82%BD%E3%83%B3%E3%82%B0%E3%81%AE%E6%99%82%E4%BB%A3/979120632"
+    }
+   ]
+  },
+  {
+   "title": "森山良子グレイテスト・ヒッツ",
+   "kind": "Album",
+   "date": "2014-04-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%A3%AE%E5%B1%B1%E8%89%AF%E5%AD%90%E3%82%B0%E3%83%AC%E3%82%A4%E3%83%86%E3%82%B9%E3%83%88-%E3%83%92%E3%83%83%E3%83%84/849013196"
+    }
+   ]
+  },
+  {
+   "title": "GOLDEN SELECTION 森山良子 さとうきび畑",
+   "kind": "Album",
+   "date": "2013-06-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2pdkAmD9iSObVCxBDh0vUD"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1536894496"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/182930012"
+    }
+   ]
+  },
+  {
+   "title": "Ryoko Classics",
+   "kind": "Album",
+   "date": "2013-02-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ryoko-classics/595952784"
+    }
+   ]
+  },
+  {
+   "title": "すべてが歌になっていった",
+   "kind": "Album",
+   "date": "2011-09-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%99%E3%81%B9%E3%81%A6%E3%81%8C%E6%AD%8C%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%A6%E3%81%84%E3%81%A3%E3%81%9F/459688519"
+    }
+   ]
+  },
+  {
+   "title": "6つの来し方行く末/Verse~ほほえみに包まれて~",
+   "kind": "Single",
+   "date": "2011-07-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/6%E3%81%A4%E3%81%AE%E6%9D%A5%E3%81%97%E6%96%B9%E8%A1%8C%E3%81%8F%E6%9C%AB-verse-%E3%81%BB%E3%81%BB%E3%81%88%E3%81%BF%E3%81%AB%E5%8C%85%E3%81%BE%E3%82%8C%E3%81%A6-single/450100250"
+    }
+   ]
+  },
+  {
+   "title": "candy",
+   "kind": "Single",
+   "date": "2009-04-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/candy-single/312024928"
+    }
+   ]
+  },
+  {
+   "title": "Living",
+   "kind": "Album",
+   "date": "2009-02-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/living/305400991"
+    }
+   ]
+  },
+  {
+   "title": "森山良子コンサートツアー 2007-2008 ~2008.1.30 鎌倉芸術館大ホール~",
+   "kind": "Album",
+   "date": "2008-06-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%A3%AE%E5%B1%B1%E8%89%AF%E5%AD%90%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%BC%E3%83%88%E3%83%84%E3%82%A2%E3%83%BC-2007-2008-2008-1-30-%E9%8E%8C%E5%80%89%E8%8A%B8%E8%A1%93%E9%A4%A8%E5%A4%A7%E3%83%9B%E3%83%BC%E3%83%AB/282198333"
+    }
+   ]
+  },
+  {
+   "title": "春夏秋冬",
+   "kind": "Album",
+   "date": "2008-03-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC/277585504"
+    }
+   ]
+  },
+  {
+   "title": "ねがい",
+   "kind": "EP",
+   "date": "2008-02-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%AD%E3%81%8C%E3%81%84-ep/272692340"
+    }
+   ]
+  },
+  {
+   "title": "君にありがとう",
+   "kind": "Single",
+   "date": "2007-11-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%90%9B%E3%81%AB%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86-single/267220937"
+    }
+   ]
+  },
+  {
+   "title": "フジテレビ系ドラマ「拝啓、父上様」オリジナル・サウンドトラック",
+   "kind": "Album",
+   "date": "2007-02-14",
+   "links": []
+  },
+  {
+   "title": "パピエ",
+   "kind": "EP",
+   "date": "2007-01-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%91%E3%83%94%E3%82%A8-ep/212664370"
+    }
+   ]
+  },
+  {
+   "title": "森山良子 40th アニバーサリーベスト",
+   "kind": "Album",
+   "date": "2006-10-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%A3%AE%E5%B1%B1%E8%89%AF%E5%AD%90-40th-%E3%82%A2%E3%83%8B%E3%83%90%E3%83%BC%E3%82%B5%E3%83%AA%E3%83%BC%E3%83%99%E3%82%B9%E3%83%88/203063479"
+    }
+   ]
+  },
+  {
+   "title": "30年を2時間半で… 〜06年ヴァージョン〜 Single",
+   "kind": "Single",
+   "date": "2006-10-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/30%E5%B9%B4%E3%82%922%E6%99%82%E9%96%93%E5%8D%8A%E3%81%A7-06%E5%B9%B4%E3%83%B4%E3%82%A1%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3-single-single/202321718"
+    }
+   ]
+  },
+  {
+   "title": "あなたが好きで",
+   "kind": "Album",
+   "date": "2006-06-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%81%AA%E3%81%9F%E3%81%8C%E5%A5%BD%E3%81%8D%E3%81%A7/159227714"
+    }
+   ]
+  },
+  {
+   "title": "森山良子 韓流アルバム Tears",
+   "kind": "Album",
+   "date": "2006-03-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%A3%AE%E5%B1%B1%E8%89%AF%E5%AD%90-%E9%9F%93%E6%B5%81%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0-tears/128100746"
+    }
+   ]
+  },
+  {
+   "title": "マザーアース",
+   "kind": "Single",
+   "date": "2005-12-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%9E%E3%82%B6%E3%83%BC%E3%82%A2%E3%83%BC%E3%82%B9-single/101701453"
+    }
+   ]
+  },
+  {
+   "title": "ことばは風",
+   "kind": "Single",
+   "date": "2005-12-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%93%E3%81%A8%E3%81%B0%E3%81%AF%E9%A2%A8-single/101699447"
+    }
+   ]
+  },
+  {
+   "title": "あなたが好きで ('04年シングル・ヴァージョン)",
+   "kind": "Single",
+   "date": "2005-12-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%81%AA%E3%81%9F%E3%81%8C%E5%A5%BD%E3%81%8D%E3%81%A7-04%E5%B9%B4%E3%82%B7%E3%83%B3%E3%82%B0%E3%83%AB-%E3%83%B4%E3%82%A1%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3-single/101700425"
+    }
+   ]
+  },
+  {
+   "title": "Best of the Best",
+   "kind": "Album",
+   "date": "2004-09-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4t3rUyraQB4JoHxOgmRpw7"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/159226412"
+    }
+   ]
+  },
+  {
+   "title": "風",
+   "kind": "Album",
+   "date": "2004-06-23",
+   "links": []
+  },
+  {
+   "title": "空",
+   "kind": "Album",
+   "date": "2004-06-23",
+   "links": []
+  },
+  {
+   "title": "幸せの場所",
+   "kind": "Single",
+   "date": "2004-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%B9%B8%E3%81%9B%E3%81%AE%E5%A0%B4%E6%89%80-single/101699705"
+    }
+   ]
+  },
+  {
+   "title": "The Jazz Singer",
+   "kind": "Album",
+   "date": "2003-11-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-jazz-singer/160352391"
+    }
+   ]
+  },
+  {
+   "title": "ことばは風",
+   "kind": "Album",
+   "date": "2003-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%93%E3%81%A8%E3%81%B0%E3%81%AF%E9%A2%A8/159917528"
+    }
+   ]
+  },
+  {
+   "title": "森山良子 ベスト",
+   "kind": "Album",
+   "date": "2002-??-27",
+   "links": []
+  },
+  {
+   "title": "さとうきび畑",
+   "kind": "Album",
+   "date": "2002-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%95%E3%81%A8%E3%81%86%E3%81%8D%E3%81%B3%E7%95%91/159224311"
+    }
+   ]
+  },
+  {
+   "title": "さとうきび畑",
+   "kind": "Single",
+   "date": "2001-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%95%E3%81%A8%E3%81%86%E3%81%8D%E3%81%B3%E7%95%91-single/101699037"
+    }
+   ]
+  },
+  {
+   "title": "シングルズ&ヒット・コレクション",
+   "kind": "Album",
+   "date": "1999-08-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B7%E3%83%B3%E3%82%B0%E3%83%AB%E3%82%BA-%E3%83%92%E3%83%83%E3%83%88-%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3/449818305"
+    }
+   ]
+  },
+  {
+   "title": "禁じられた恋",
+   "kind": "Album",
+   "date": "1998-11-21",
+   "links": []
+  },
+  {
+   "title": "アイドルを歌う",
+   "kind": "Album",
+   "date": "1998-09-23",
+   "links": []
+  },
+  {
+   "title": "明日こそ、子供たちが・・・",
+   "kind": "Single",
+   "date": "1998-02-11",
+   "links": []
+  },
+  {
+   "title": "Time Is Lonely",
+   "kind": "Album",
+   "date": "1998-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/time-is-lonely/1443207011"
+    }
+   ]
+  },
+  {
+   "title": "Complete Single Collection",
+   "kind": "Album",
+   "date": "1997-12-21",
+   "links": []
+  },
+  {
+   "title": "今、思い出してみて",
+   "kind": "Album",
+   "date": "1992-10-21",
+   "links": []
+  },
+  {
+   "title": "My Memories –Ryoko Moriyama 25th Anniversary–",
+   "kind": "Album",
+   "date": "1991-12-12",
+   "links": []
+  },
+  {
+   "title": "風にゆられて／トレード・ウィンド",
+   "kind": "Single",
+   "date": "1988-06-01",
+   "links": []
+  },
+  {
+   "title": "ハートの10",
+   "kind": "Album",
+   "date": "1977-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%8F%E3%83%BC%E3%83%88%E3%81%AE10/264586703"
+    }
+   ]
+  },
+  {
+   "title": "日付のないカレンダー",
+   "kind": "Album",
+   "date": "1976-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%97%A5%E4%BB%98%E3%81%AE%E3%81%AA%E3%81%84%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC/305459065"
+    }
+   ]
+  },
+  {
+   "title": "やすらぎ",
+   "kind": "Album",
+   "date": "1975-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%84%E3%81%99%E3%82%89%E3%81%8E/305455005"
+    }
+   ]
+  },
+  {
+   "title": "森山良子 ニュー・フォーク・アルバム",
+   "kind": "Album",
+   "date": "1974-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%A3%AE%E5%B1%B1%E8%89%AF%E5%AD%90-%E3%83%8B%E3%83%A5%E3%83%BC-%E3%83%95%E3%82%A9%E3%83%BC%E3%82%AF-%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0/264605509"
+    }
+   ]
+  },
+  {
+   "title": "ある日の午後",
+   "kind": "Single",
+   "date": "1974",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%82%8B%E6%97%A5%E3%81%AE%E5%8D%88%E5%BE%8C/305450650"
+    }
+   ]
+  },
+  {
+   "title": "森山良子 シングス・フォー・ユー",
+   "kind": "Album",
+   "date": "1973-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%A3%AE%E5%B1%B1%E8%89%AF%E5%AD%90-%E3%82%B7%E3%83%B3%E3%82%B0%E3%82%B9-%E3%83%95%E3%82%A9%E3%83%BC-%E3%83%A6%E3%83%BC/264588493"
+    }
+   ]
+  },
+  {
+   "title": "森山良子 イン・ロンドン",
+   "kind": "Album",
+   "date": "1973-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%A3%AE%E5%B1%B1%E8%89%AF%E5%AD%90-%E3%82%A4%E3%83%B3-%E3%83%AD%E3%83%B3%E3%83%89%E3%83%B3/264600354"
+    }
+   ]
+  },
+  {
+   "title": "森山良子 旅立ち~RYOKO NOW",
+   "kind": "Album",
+   "date": "1972-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%A3%AE%E5%B1%B1%E8%89%AF%E5%AD%90-%E6%97%85%E7%AB%8B%E3%81%A1-ryoko-now/265571398"
+    }
+   ]
+  },
+  {
+   "title": "森山良子 ビートルズ、サイモン&ガーファンクルを歌う",
+   "kind": "Album",
+   "date": "1971-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%A3%AE%E5%B1%B1%E8%89%AF%E5%AD%90-%E3%83%93%E3%83%BC%E3%83%88%E3%83%AB%E3%82%BA-%E3%82%B5%E3%82%A4%E3%83%A2%E3%83%B3-%E3%82%AC%E3%83%BC%E3%83%95%E3%82%A1%E3%83%B3%E3%82%AF%E3%83%AB%E3%82%92%E6%AD%8C%E3%81%86/264606941"
+    }
+   ]
+  },
+  {
+   "title": "幸せのすきま／いつも通るこの道",
+   "kind": "Single",
+   "date": "1971",
+   "links": []
+  },
+  {
+   "title": "森山良子/1970… FROM RYOKO WITH LOVE",
+   "kind": "Album",
+   "date": "1970-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%A3%AE%E5%B1%B1%E8%89%AF%E5%AD%90-1970-from-ryoko-with-love/264590884"
+    }
+   ]
+  },
+  {
+   "title": "良子のクリスマス",
+   "kind": "Album",
+   "date": "1969-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%89%AF%E5%AD%90%E3%81%AE%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9/305462260"
+    }
+   ]
+  },
+  {
+   "title": "森山良子 禁じられた恋",
+   "kind": "Album",
+   "date": "1969-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%A3%AE%E5%B1%B1%E8%89%AF%E5%AD%90-%E7%A6%81%E3%81%98%E3%82%89%E3%82%8C%E3%81%9F%E6%81%8B/284737446"
+    }
+   ]
+  },
+  {
+   "title": "森山良子 カレッジ・フォーク・アルバム",
+   "kind": "Album",
+   "date": "1969-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%A3%AE%E5%B1%B1%E8%89%AF%E5%AD%90-%E3%82%AB%E3%83%AC%E3%83%83%E3%82%B8-%E3%83%95%E3%82%A9%E3%83%BC%E3%82%AF-%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0/264602132"
+    }
+   ]
+  },
+  {
+   "title": "森山良子 イン・ナッシュビル",
+   "kind": "Album",
+   "date": "1969-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%A3%AE%E5%B1%B1%E8%89%AF%E5%AD%90-%E3%82%A4%E3%83%B3-%E3%83%8A%E3%83%83%E3%82%B7%E3%83%A5%E3%83%93%E3%83%AB/264599405"
+    }
+   ]
+  },
+  {
+   "title": "森山良子 アイドルを歌う",
+   "kind": "Album",
+   "date": "1969-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%A3%AE%E5%B1%B1%E8%89%AF%E5%AD%90-%E3%82%A2%E3%82%A4%E3%83%89%E3%83%AB%E3%82%92%E6%AD%8C%E3%81%86/264592036"
+    }
+   ]
+  },
+  {
+   "title": "さとうきび畑/森山良子 カレッジ・フォーク・アルバムNo.2",
+   "kind": "Album",
+   "date": "1969-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%95%E3%81%A8%E3%81%86%E3%81%8D%E3%81%B3%E7%95%91-%E6%A3%AE%E5%B1%B1%E8%89%AF%E5%AD%90-%E3%82%AB%E3%83%AC%E3%83%83%E3%82%B8-%E3%83%95%E3%82%A9%E3%83%BC%E3%82%AF-%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0no-2/265280995"
+    }
+   ]
+  },
+  {
+   "title": "良子の子守唄",
+   "kind": "Album",
+   "date": "1968-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%89%AF%E5%AD%90%E3%81%AE%E5%AD%90%E5%AE%88%E5%94%84/264608337"
+    }
+   ]
+  },
+  {
+   "title": "愛する人に歌わせないで/森山良子 アルバムNo.2",
+   "kind": "Album",
+   "date": "1968-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%84%9B%E3%81%99%E3%82%8B%E4%BA%BA%E3%81%AB%E6%AD%8C%E3%82%8F%E3%81%9B%E3%81%AA%E3%81%84%E3%81%A7-%E6%A3%AE%E5%B1%B1%E8%89%AF%E5%AD%90-%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0no-2/264597934"
+    }
+   ]
+  },
+  {
+   "title": "この広い野原いっぱい/森山良子 フォーク・アルバムNo.1",
+   "kind": "Album",
+   "date": "1967-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%93%E3%81%AE%E5%BA%83%E3%81%84%E9%87%8E%E5%8E%9F%E3%81%84%E3%81%A3%E3%81%B1%E3%81%84-%E6%A3%AE%E5%B1%B1%E8%89%AF%E5%AD%90-%E3%83%95%E3%82%A9%E3%83%BC%E3%82%AF-%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0no-1/265279705"
+    }
+   ]
+  },
+  {
+   "title": "夏の恋人",
+   "kind": "Single",
+   "date": "",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1nVFIWcvs8qJRm8F4IL0kQ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1686864364"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/438723307"
+    }
+   ]
+  },
+  {
+   "title": "TINT BLUE",
+   "kind": "Album",
+   "date": "",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5TwjzBRtmBvuvPp7t4OH8O"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1686867706"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/438722157"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174e6bb0630c2d6c9f48c523b44",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://www.ryoko-moriyama.jp/"
+  },
+  {
+   "type": "official",
+   "url": "http://www.xn--fbkdt.com/"
+  },
+  {
+   "type": "fanclub",
+   "url": "https://fanicon.net/fancommunities/3907"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/ryoko_moriyama"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/ryoko5699/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/RyokoMoriyamaOfficial"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/1nw3JzV7O0FpOLcwmZ2IMP"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/76045388"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/4788125"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E6%A3%AE%E5%B1%B1%E8%89%AF%E5%AD%90"
+  }
+ ],
+ "updated": "2026-12-16"
+}

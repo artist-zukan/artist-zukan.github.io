@@ -106,7 +106,14 @@
   {
    "type": "mora",
    "url": "https://mora.jp/artist/1080993/"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/53962302"
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-16",
+ "icon_tried": "2026-12-16",
+ "deezer_id": 53962302,
+ "icon": "https://cdn-images.dzcdn.net/images/artist/2e3b41c4a5c2888f8ecd44dcaf6ccb4e/250x250-000000-80-0-0.jpg"
 }

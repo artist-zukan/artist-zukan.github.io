@@ -402,7 +402,14 @@
   {
    "type": "official",
    "url": "http://www.moto.co.jp/"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/4898623"
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-16",
+ "icon_tried": "2026-12-16",
+ "deezer_id": 4898623,
+ "icon": "https://cdn-images.dzcdn.net/images/artist/5c5f2891585f0a72c159421362ef1656/250x250-000000-80-0-0.jpg"
 }

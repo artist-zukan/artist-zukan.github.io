@@ -1,0 +1,63 @@
+{
+ "id": 192,
+ "name": "西村朋紘",
+ "kana": "にしむら ともひろ",
+ "roma": "Tomohiro Nishimura",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "北海道",
+ "qid": "Q3276229",
+ "mbid": "eee2e036-17fd-4ff9-8652-b4d37690bc63",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "ペ・ペ・ペのペ",
+   "kind": "Single",
+   "date": "2020-02-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0VkqXUGSsSX6U0QhLhG4yj"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1690325914"
+    }
+   ]
+  },
+  {
+   "title": "SDガンダムパラダイス",
+   "kind": "Single",
+   "date": "2020-02-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1HCAPPCvl3xJjIm95n62kj"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1690331207"
+    }
+   ]
+  },
+  {
+   "title": "アディオス・DE・ガンダム / ペ・ペ・ペのぺ",
+   "kind": "Single",
+   "date": "1989-08-05",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e025c1386a84f5729c16c5ed0b6",
+ "links": [
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/5VKWWBP3telgAF3xusmNTP"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E6%9D%91%E6%9C%8B%E7%B4%98"
+  }
+ ],
+ "updated": "2026-12-16"
+}

@@ -1,0 +1,29 @@
+{
+ "id": 165,
+ "name": "桜井和寿",
+ "kana": "さくらい かずとし",
+ "roma": "Kazutoshi Sakurai",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "東京都",
+ "qid": "Q1370870",
+ "mbid": "64a530b6-108c-4faf-acdc-df14607c57da",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "手を出すな！",
+   "kind": "Single",
+   "date": "2006-05-31",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E6%A1%9C%E4%BA%95%E5%92%8C%E5%AF%BF"
+  }
+ ],
+ "updated": "2026-12-16",
+ "icon_tried": "2026-12-16"
+}

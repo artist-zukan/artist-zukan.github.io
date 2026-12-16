@@ -1,0 +1,162 @@
+{
+ "id": 189,
+ "name": "日向めぐみ",
+ "kana": "ひなた めぐみ",
+ "roma": "Megumi Hinata",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "熊本県",
+ "qid": "Q2699021",
+ "mbid": "84a87594-8c48-4865-9ac2-5d8aa29c800a",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "twinkle, sparkle",
+   "kind": "Single",
+   "date": "2015-12-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1068426788"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000284984_hires/"
+    }
+   ]
+  },
+  {
+   "title": "ラブボ",
+   "kind": "Album",
+   "date": "2009-08-26",
+   "links": []
+  },
+  {
+   "title": "笑顔の理由",
+   "kind": "Single",
+   "date": "2009-01-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%AC%91%E9%A1%94%E3%81%AE%E7%90%86%E7%94%B1-single/314785671"
+    }
+   ]
+  },
+  {
+   "title": "君のこと",
+   "kind": "Single",
+   "date": "2008-10-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%90%9B%E3%81%AE%E3%81%93%E3%81%A8-single/314926981"
+    }
+   ]
+  },
+  {
+   "title": "mighty roller coaster",
+   "kind": "Album",
+   "date": "2008-02-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mighty-roller-coaster/1182216196"
+    }
+   ]
+  },
+  {
+   "title": "incl.",
+   "kind": "Single",
+   "date": "2006-05-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/incl-single/1182215414"
+    }
+   ]
+  },
+  {
+   "title": "clover",
+   "kind": "Single",
+   "date": "2005-11-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/clover-single/1182215894"
+    }
+   ]
+  },
+  {
+   "title": "「円盤皇女ワるきゅーレ 星霊節の花嫁」 夏の向こう側 / 宇宙の花",
+   "kind": "Single",
+   "date": "2005-06-22",
+   "links": []
+  },
+  {
+   "title": "ベビーローテンション",
+   "kind": "Single",
+   "date": "2005-02-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%99%E3%83%93%E3%83%BC%E3%83%AD%E3%83%BC%E3%83%86%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%B3-single/1182215565"
+    }
+   ]
+  },
+  {
+   "title": "TVアニメーション「円盤皇女ワるきゅーレ 十二月の夜想曲」 オープニングテーマ めぐり逢い 劇中歌 ALL IN ALL / メロキュア (岡崎律子&日向めぐみ)",
+   "kind": "Single",
+   "date": "2003-10-22",
+   "links": []
+  },
+  {
+   "title": "カードキャプターさくら オリジナルドラマアルバム1",
+   "kind": "Album",
+   "date": "1998-07-23",
+   "links": []
+  },
+  {
+   "title": "Catch You Catch Me",
+   "kind": "Single",
+   "date": "1998-04-22",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.megrock.com/index.html"
+  },
+  {
+   "type": "official",
+   "url": "http://www.megrock.com/"
+  },
+  {
+   "type": "blog",
+   "url": "http://mgrck.tumblr.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/mgrck"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/mgrck/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/mgrck"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/268831887"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E5%90%91%E3%82%81%E3%81%90%E3%81%BF"
+  }
+ ],
+ "updated": "2026-12-16",
+ "icon_tried": "2026-12-16"
+}

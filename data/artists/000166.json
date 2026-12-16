@@ -1,0 +1,126 @@
+{
+ "id": 166,
+ "name": "馬渡松子",
+ "kana": "まわたり まつこ",
+ "roma": "Mawatari Matsuko",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q3273184",
+ "mbid": "255d0a52-ed64-4568-a67e-1b7ff6ab98d0",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "THE BEST OF MAWATARI MATSUKO",
+   "kind": "Album",
+   "date": "2013-11-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/44c06tDsxtmfrHTRnLgo5p"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B00JB8CKW8"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/58911852"
+    }
+   ]
+  },
+  {
+   "title": "微笑みの爆弾 / アンバランスなkissをして",
+   "kind": "Single",
+   "date": "2005-01-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3jTxp6W3zuQ5f3aKeb2WN0"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B092ZLX6HN"
+    }
+   ]
+  },
+  {
+   "title": "デイドリームジェネレーション",
+   "kind": "Single",
+   "date": "1994-10-21",
+   "links": []
+  },
+  {
+   "title": "nice unbalance",
+   "kind": "Album",
+   "date": "1993-04-21",
+   "links": []
+  },
+  {
+   "title": "幽☆遊☆白書〜collective songs〜",
+   "kind": "Album",
+   "date": "1993-03-17",
+   "links": []
+  },
+  {
+   "title": "微笑みの爆弾",
+   "kind": "Single",
+   "date": "1992-11-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/02toRpjp3se7rEWYYGmxFA"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1457287221"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/197089162"
+    }
+   ]
+  },
+  {
+   "title": "逢いたし学なりがたし",
+   "kind": "Album",
+   "date": "1992-06-19",
+   "links": []
+  },
+  {
+   "title": "君は今心臓破り",
+   "kind": "Single",
+   "date": "1992-05-21",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02668afd5e8abde91f295382e7",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.opensaloon.net/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/mawatarimatsuko"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/mawatarimatsuko"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/4uXVncHzrGNwBaQHOWLGG5"
+  },
+  {
+   "type": "amazon",
+   "url": "https://music.amazon.co.jp/artists/B007RXQKTI"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/1708344"
+  }
+ ],
+ "updated": "2026-12-16"
+}

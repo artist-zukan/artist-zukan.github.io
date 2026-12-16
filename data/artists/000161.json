@@ -658,9 +658,16 @@
    "url": "https://music.apple.com/jp/artist/206066059"
   },
   {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/11413328"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%9C%A8%E5%A0%B4%E4%BF%8A%E4%BB%8B"
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-16",
+ "icon_tried": "2026-12-16",
+ "deezer_id": 11413328,
+ "icon": "https://cdn-images.dzcdn.net/images/artist/9703b182e9fee695ccef12b81453fde6/250x250-000000-80-0-0.jpg"
 }

@@ -242,7 +242,14 @@
   {
    "type": "x",
    "url": "https://x.com/mimori_yusa"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/4878124"
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-16",
+ "icon_tried": "2026-12-16",
+ "deezer_id": 4878124,
+ "icon": "https://cdn-images.dzcdn.net/images/artist/07f19de3240a9f2242e8112efd5411b3/250x250-000000-80-0-0.jpg"
 }

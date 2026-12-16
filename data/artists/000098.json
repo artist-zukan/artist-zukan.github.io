@@ -28,7 +28,30 @@
  },
  "name": "水谷真利亜",
  "kana": "みずたに まりあ",
- "releases": [],
+ "releases": [
+  {
+   "title": "When You Wish Upon a Star",
+   "kind": "Single",
+   "date": "2026-12-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/when-you-wish-upon-a-star-single/6846697982"
+    }
+   ]
+  },
+  {
+   "title": "Ai?Fuon",
+   "kind": "Single",
+   "date": "2026-10-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ai-fuon-single/6810631215"
+    }
+   ]
+  }
+ ],
  "links": [
   {
    "type": "x",
@@ -45,12 +68,24 @@
   {
    "type": "youtube",
    "url": "https://www.youtube.com/channel/UCsMM4PIYeepd2CViKRRtClA"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/6810588985"
   }
  ],
  "updated": "2026-12-16",
  "works": [
   "愛？不穏",
-  "未成年"
+  "未成年",
+  "あのね。",
+  "AI?FUON"
  ],
- "apple_ids": []
+ "apple_ids": [
+  6810588985
+ ],
+ "aka": [
+  "MARIA"
+ ],
+ "icon_tried": "2026-12-16"
 }

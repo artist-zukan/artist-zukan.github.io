@@ -1,0 +1,122 @@
+{
+ "id": 188,
+ "name": "阪本奨悟",
+ "kana": "さかもと しょうご",
+ "roma": "Shōgo Sakamoto",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "兵庫県",
+ "qid": "Q975680",
+ "mbid": "0fe0704e-5ef8-482f-8d9e-d3ec62529a2c",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "カラカラな心",
+   "kind": "Single",
+   "date": "2018-04-12",
+   "links": [
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1006602104/"
+    }
+   ]
+  },
+  {
+   "title": "それを強さと呼びたい 〜2017ver.〜",
+   "kind": "Single",
+   "date": "2017-06-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1245052142"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000029/4943566231722/"
+    }
+   ]
+  },
+  {
+   "title": "鼻声 / しょっぱい涙",
+   "kind": "Single",
+   "date": "2017-04-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1237507914"
+    }
+   ]
+  },
+  {
+   "title": "Fly",
+   "kind": "Single",
+   "date": "2016-06-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1119878332"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000026/AZNT-28_F/"
+    }
+   ]
+  },
+  {
+   "title": "それを強さと呼びたい 〜2015ver.〜",
+   "kind": "Single",
+   "date": "2015-07-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1021530687"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000029/4943566170229/"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051741685cdb391622e4586968faf",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://www.doncrew.com/shogo-sakamoto/"
+  },
+  {
+   "type": "official",
+   "url": "http://www.sakamotoshogo.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/Sakamoto_Shogo"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/shogo.0613/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@shogo.sakamoto"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCkYrbmIlyH5Aaky2Web5Yeg"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/3efpLfA6xTMlINKZ9thDLw"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/691189/"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E9%98%AA%E6%9C%AC%E5%A5%A8%E6%82%9F"
+  }
+ ],
+ "updated": "2026-12-16"
+}

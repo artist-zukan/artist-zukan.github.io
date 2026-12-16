@@ -1,0 +1,45 @@
+{
+ "id": 191,
+ "name": "吉田美和",
+ "kana": "よしだ みわ",
+ "roma": "Miwa Yoshida",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "北海道",
+ "qid": "Q3113501",
+ "mbid": "024f0dcd-6ab3-4b79-90e9-7ed0fff30f10",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "涙の万華鏡",
+   "kind": "Single",
+   "date": "2003-05-06",
+   "links": []
+  },
+  {
+   "title": "beauty & harmony 2",
+   "kind": "Album",
+   "date": "2003-05-06",
+   "links": []
+  },
+  {
+   "title": "beauty and* harmony",
+   "kind": "Album",
+   "date": "1995-12-18",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.dctgarden.com/MIWA/index.html"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%90%89%E7%94%B0%E7%BE%8E%E5%92%8C"
+  }
+ ],
+ "updated": "2026-12-16",
+ "icon_tried": "2026-12-16"
+}

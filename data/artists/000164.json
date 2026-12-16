@@ -1,0 +1,140 @@
+{
+ "id": 164,
+ "added": "2026-12-16",
+ "genres": [
+  "ssw"
+ ],
+ "works": [
+  "Sing It"
+ ],
+ "submitted_links": [],
+ "fixed": {
+  "name": "CJ Li",
+  "kana": "しーじぇー りー"
+ },
+ "name": "CJ Li",
+ "kana": "しーじぇー りー",
+ "apple_ids": [
+  160888413
+ ],
+ "releases": [
+  {
+   "title": "Runaway Heart",
+   "kind": "Single",
+   "date": "2023-11-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/runaway-heart-single/1711312790"
+    }
+   ]
+  },
+  {
+   "title": "Kids' Dance Anthem (Love! Soul!)",
+   "kind": "Single",
+   "date": "2023-06-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kids-dance-anthem-love-soul-single/1675130669"
+    }
+   ]
+  },
+  {
+   "title": "Enjoy the Now",
+   "kind": "Single",
+   "date": "2023-05-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/enjoy-the-now-single/1681697850"
+    }
+   ]
+  },
+  {
+   "title": "Sing It",
+   "kind": "EP",
+   "date": "2023-03-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sing-it-ep/1672779916"
+    }
+   ]
+  },
+  {
+   "title": "Coming Home",
+   "kind": "Album",
+   "date": "2021-08-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/coming-home/1573047756"
+    }
+   ]
+  },
+  {
+   "title": "JP x CJ",
+   "kind": "Album",
+   "date": "2018-07-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/jp-x-cj/1403012440"
+    }
+   ]
+  },
+  {
+   "title": "Best Collection, Vol. 1",
+   "kind": "Album",
+   "date": "2018-07-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/best-collection-vol-1/1403005066"
+    }
+   ]
+  },
+  {
+   "title": "ありがとう",
+   "kind": "EP",
+   "date": "2017-11-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86-ep/1301131918"
+    }
+   ]
+  },
+  {
+   "title": "Butterflies",
+   "kind": "EP",
+   "date": "2017-01-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/butterflies-ep/1189600878"
+    }
+   ]
+  },
+  {
+   "title": "TRY",
+   "kind": "Album",
+   "date": "2015-05-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/try/991662398"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/160888413"
+  }
+ ],
+ "updated": "2026-12-16",
+ "icon_tried": "2026-12-16"
+}

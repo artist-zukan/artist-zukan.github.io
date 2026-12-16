@@ -1,0 +1,543 @@
+{
+ "id": 187,
+ "name": "岡村靖幸",
+ "kana": "おかむら やすゆき",
+ "roma": "Yasuyuki Okamura",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "兵庫県",
+ "qid": "Q11261712",
+ "mbid": "da3d15ea-4011-4cc7-bd73-b4192891c1d4",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "瞬発的に恋しよう",
+   "kind": "Single",
+   "date": "2026-04-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2EXnrIEvdWP7W6RsFs35Va"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/6769671131"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/MHCL31280B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/983336271"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/524915182"
+    }
+   ]
+  },
+  {
+   "title": "Gu Gu Choki Choki",
+   "kind": "Single",
+   "date": "2021-03-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/gu-gu-choki-choki-single/1565462683"
+    }
+   ]
+  },
+  {
+   "title": "操",
+   "kind": "Album",
+   "date": "2020-04-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3YEdPbwMYU11y6YffN1Z1R"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1510430422"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/165656652"
+    }
+   ]
+  },
+  {
+   "title": "Misao",
+   "kind": "Album",
+   "date": "2020-04-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/misao/1510430422"
+    }
+   ]
+  },
+  {
+   "title": "マクガフィン",
+   "kind": "Single",
+   "date": "2019-11-27",
+   "links": []
+  },
+  {
+   "title": "MacGuffin",
+   "kind": "Single",
+   "date": "2019-11-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/macguffin-single/1486990176"
+    }
+   ]
+  },
+  {
+   "title": "少年サタデー",
+   "kind": "Single",
+   "date": "2019-01-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6aSIAMAi5HUMUtwowDyHKp"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/277601012"
+    }
+   ]
+  },
+  {
+   "title": "Shonen Saturday",
+   "kind": "EP",
+   "date": "2019-01-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shonen-saturday-ep/1449085391"
+    }
+   ]
+  },
+  {
+   "title": "住所",
+   "kind": "Single",
+   "date": "2018-08-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/04NhBpzIGdpOTo7kWapEZO"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1425755544"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-37422/"
+    }
+   ]
+  },
+  {
+   "title": "忘らんないよ",
+   "kind": "Single",
+   "date": "2017-10-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1293043358"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000011/4538182722305/"
+    }
+   ]
+  },
+  {
+   "title": "ステップアップLOVE",
+   "kind": "Single",
+   "date": "2017-10-08",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000034/TFDS-00435_F/"
+    }
+   ]
+  },
+  {
+   "title": "幸福",
+   "kind": "Album",
+   "date": "2016-01-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2Lr5UgmI5i8IZhBEGNfycT"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1449088999"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/277601332"
+    }
+   ]
+  },
+  {
+   "title": "Koufuku",
+   "kind": "Album",
+   "date": "2016-01-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/koufuku/1449088999"
+    }
+   ]
+  },
+  {
+   "title": "ラブメッセージ",
+   "kind": "Single",
+   "date": "2015-09-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%A9%E3%83%96%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8-single/1027200341"
+    }
+   ]
+  },
+  {
+   "title": "東京音頭: Tokyo Rhythm",
+   "kind": "Single",
+   "date": "2015-04-26",
+   "links": []
+  },
+  {
+   "title": "彼氏になって優しくなって",
+   "kind": "Single",
+   "date": "2014-11-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%BD%BC%E6%B0%8F%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%A6%E5%84%AA%E3%81%97%E3%81%8F%E3%81%AA%E3%81%A3%E3%81%A6-single/933043625"
+    }
+   ]
+  },
+  {
+   "title": "愛はおしゃれじゃない",
+   "kind": "Single",
+   "date": "2014-04-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%84%9B%E3%81%AF%E3%81%8A%E3%81%97%E3%82%83%E3%82%8C%E3%81%98%E3%82%83%E3%81%AA%E3%81%84-single/852076620"
+    }
+   ]
+  },
+  {
+   "title": "ビバナミダ(スペース☆ダンディ盤)",
+   "kind": "EP",
+   "date": "2014-01-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%93%E3%83%90%E3%83%8A%E3%83%9F%E3%83%80-%E3%82%B9%E3%83%9A%E3%83%BC%E3%82%B9-%E3%83%80%E3%83%B3%E3%83%87%E3%82%A3%E7%9B%A4-ep/797434623"
+    }
+   ]
+  },
+  {
+   "title": "Viva Namida (Space Dandy Version)",
+   "kind": "Album",
+   "date": "2014-01-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/gb/album/id808108895"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/7358394"
+    }
+   ]
+  },
+  {
+   "title": "ビバナミダ",
+   "kind": "Single",
+   "date": "2013-10-02",
+   "links": []
+  },
+  {
+   "title": "エチケット (ピンクジャケット)",
+   "kind": "Album",
+   "date": "2011-08-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A8%E3%83%81%E3%82%B1%E3%83%83%E3%83%88-%E3%83%94%E3%83%B3%E3%82%AF%E3%82%B8%E3%83%A3%E3%82%B1%E3%83%83%E3%83%88/6795514755"
+    }
+   ]
+  },
+  {
+   "title": "エチケット (パープルジャケット)",
+   "kind": "Album",
+   "date": "2011-08-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A8%E3%83%81%E3%82%B1%E3%83%83%E3%83%88-%E3%83%91%E3%83%BC%E3%83%97%E3%83%AB%E3%82%B8%E3%83%A3%E3%82%B1%E3%83%83%E3%83%88/6795514854"
+    }
+   ]
+  },
+  {
+   "title": "エチケット",
+   "kind": "Album",
+   "date": "2011-08-24",
+   "links": []
+  },
+  {
+   "title": "エチケット",
+   "kind": "Album",
+   "date": "2011-08-24",
+   "links": []
+  },
+  {
+   "title": "はっきりもっと勇敢になって",
+   "kind": "Single",
+   "date": "2007-09-05",
+   "links": []
+  },
+  {
+   "title": "Hakkiri Motto Yuukanninatte",
+   "kind": "EP",
+   "date": "2007-09-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hakkiri-motto-yuukanninatte-ep/1445286544"
+    }
+   ]
+  },
+  {
+   "title": "ビジネス",
+   "kind": "EP",
+   "date": "2005-03-30",
+   "links": []
+  },
+  {
+   "title": "ミラクルジャンプ",
+   "kind": "Single",
+   "date": "2004-07-28",
+   "links": []
+  },
+  {
+   "title": "モン・シロ",
+   "kind": "Single",
+   "date": "2004-05-19",
+   "links": []
+  },
+  {
+   "title": "Me-imi",
+   "kind": "Album",
+   "date": "2004-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/me-imi/1443998106"
+    }
+   ]
+  },
+  {
+   "title": "Come Baby",
+   "kind": "EP",
+   "date": "2002-10-25",
+   "links": []
+  },
+  {
+   "title": "come baby",
+   "kind": "Single",
+   "date": "2002-09-19",
+   "links": []
+  },
+  {
+   "title": "マシュマロハネムーン",
+   "kind": "Single",
+   "date": "2001-03-28",
+   "links": []
+  },
+  {
+   "title": "OH!ベスト",
+   "kind": "Album",
+   "date": "2001-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1536219646"
+    }
+   ]
+  },
+  {
+   "title": "Sexes〜セクシーズ",
+   "kind": "Single",
+   "date": "2000-06-21",
+   "links": []
+  },
+  {
+   "title": "真夜中のサイクリング",
+   "kind": "Single",
+   "date": "2000-04-19",
+   "links": []
+  },
+  {
+   "title": "セックス",
+   "kind": "Single",
+   "date": "1999-11-20",
+   "links": []
+  },
+  {
+   "title": "Peach X'mas",
+   "kind": "Single",
+   "date": "1995-12-23",
+   "links": []
+  },
+  {
+   "title": "チャームポイント",
+   "kind": "Single",
+   "date": "1995-10-21",
+   "links": []
+  },
+  {
+   "title": "禁じられた生きがい",
+   "kind": "Album",
+   "date": "1995-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%A6%81%E3%81%98%E3%82%89%E3%82%8C%E3%81%9F%E7%94%9F%E3%81%8D%E3%81%8C%E3%81%84/1536760280"
+    }
+   ]
+  },
+  {
+   "title": "ターザンボーイ",
+   "kind": "Single",
+   "date": "1991-07-25",
+   "links": []
+  },
+  {
+   "title": "あの娘ぼくがロングシュートを決めたら",
+   "kind": "Single",
+   "date": "1990-10-10",
+   "links": []
+  },
+  {
+   "title": "Peach Time",
+   "kind": "Single",
+   "date": "1990-02-21",
+   "links": []
+  },
+  {
+   "title": "早熟",
+   "kind": "Album",
+   "date": "1990-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%97%A9%E7%86%9F/1538963306"
+    }
+   ]
+  },
+  {
+   "title": "家庭教師",
+   "kind": "Album",
+   "date": "1990-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1536759903"
+    }
+   ]
+  },
+  {
+   "title": "靖幸",
+   "kind": "Album",
+   "date": "1989-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%9D%96%E5%B9%B8/1536760122"
+    }
+   ]
+  },
+  {
+   "title": "DATE",
+   "kind": "Album",
+   "date": "1988-03-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1536759872"
+    }
+   ]
+  },
+  {
+   "title": "yellow",
+   "kind": "Album",
+   "date": "1987-03-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1538962891"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051745439987a264a81cba3639555",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://okamurayasuyuki.info/"
+  },
+  {
+   "type": "official",
+   "url": "http://okamurayasuyuki.jp/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/yasuyuki_info"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/Okamura_Staff"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/yasuyuki_okamura/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/100044597972114"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UC5Yq1a-Y8omggUrgBuEhqYg"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/6ZaIdsp9xfWC1QJlxR1TBL"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/260591594"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/5494618"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B2%A1%E6%9D%91%E9%9D%96%E5%B9%B8"
+  }
+ ],
+ "updated": "2026-12-16"
+}

@@ -1,0 +1,799 @@
+{
+ "id": 186,
+ "name": "そらる",
+ "kana": "そらる",
+ "roma": "Soraru",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q28690011",
+ "mbid": "f364431f-4732-4732-8375-5cbe44c3f088",
+ "added": "2026-12-16",
+ "releases": [
+  {
+   "title": "愁いに白雨",
+   "kind": "Single",
+   "date": "2026-10-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%84%81%E3%81%84%E3%81%AB%E7%99%BD%E9%9B%A8-single/6822589013"
+    }
+   ]
+  },
+  {
+   "title": "ハロウナイトトリップ",
+   "kind": "Single",
+   "date": "2026-10-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%8F%E3%83%AD%E3%82%A6%E3%83%8A%E3%82%A4%E3%83%88%E3%83%88%E3%83%AA%E3%83%83%E3%83%97-single/6822634119"
+    }
+   ]
+  },
+  {
+   "title": "TRICK or LOVE?",
+   "kind": "Single",
+   "date": "2026-10-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/trick-or-love-single/6822571267"
+    }
+   ]
+  },
+  {
+   "title": "そらるの歌ってみた[2022-2025]",
+   "kind": "Album",
+   "date": "2026-02-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%9D%E3%82%89%E3%82%8B%E3%81%AE%E6%AD%8C%E3%81%A3%E3%81%A6%E3%81%BF%E3%81%9F-2022-2025/1874177536"
+    }
+   ]
+  },
+  {
+   "title": "偽物の流星",
+   "kind": "Single",
+   "date": "2025-11-14",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=iE3GIFcmy08"
+    }
+   ]
+  },
+  {
+   "title": "ユメトキ",
+   "kind": "Album",
+   "date": "2025-02-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1791471237"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/700189441"
+    }
+   ]
+  },
+  {
+   "title": "Solve the dream",
+   "kind": "Album",
+   "date": "2025-02-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/solve-the-dream/1791471237"
+    }
+   ]
+  },
+  {
+   "title": "Anti-Pop Doll",
+   "kind": "Single",
+   "date": "2024-12-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/anti-pop-doll-single/1783228735"
+    }
+   ]
+  },
+  {
+   "title": "ツギハギの翼",
+   "kind": "Single",
+   "date": "2024-09-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1dBdvGlbL5yOxhen1k7qKd"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1767597925"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-06030/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/641575491"
+    }
+   ]
+  },
+  {
+   "title": "オーロラ",
+   "kind": "Single",
+   "date": "2024-05-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AA%E3%83%BC%E3%83%AD%E3%83%A9-single/1742127908"
+    }
+   ]
+  },
+  {
+   "title": "ユウマガドキ",
+   "kind": "EP",
+   "date": "2023-10-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5HjBHw6gFDGDkrR0e694mn"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1711127832"
+    }
+   ]
+  },
+  {
+   "title": "Collaboration Single \"Yumagadoki\" -TV Anime \"Migi & Dali\" OpeningTheme-",
+   "kind": "EP",
+   "date": "2023-10-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/collaboration-single-yumagadoki-tv-anime-migi-dali/1711127832"
+    }
+   ]
+  },
+  {
+   "title": "ぼくにまる",
+   "kind": "Single",
+   "date": "2023-10-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%BC%E3%81%8F%E3%81%AB%E3%81%BE%E3%82%8B-single/1709225160"
+    }
+   ]
+  },
+  {
+   "title": "TV Anime \"Migi & Dali\" Opening Theme \"Yumagadoki\"",
+   "kind": "Single",
+   "date": "2023-10-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tv-anime-migi-dali-opening-theme-yumagadoki-single/1707513031"
+    }
+   ]
+  },
+  {
+   "title": "そらるの歌ってみた[2016-2018]",
+   "kind": "Album",
+   "date": "2023-05-03",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7eFzQXn3hVCbHyv6aH52EQ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%9D%E3%82%89%E3%82%8B%E3%81%AE%E6%AD%8C%E3%81%A3%E3%81%A6%E3%81%BF%E3%81%9F-2016-2018/1682476150"
+    }
+   ]
+  },
+  {
+   "title": "青い蕾",
+   "kind": "Single",
+   "date": "2023-04-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%9D%92%E3%81%84%E8%95%BE-single/1678660589"
+    }
+   ]
+  },
+  {
+   "title": "青い蕾(short ver.)",
+   "kind": "Single",
+   "date": "2022-12-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%9D%92%E3%81%84%E8%95%BE-short-ver-single/1656668850"
+    }
+   ]
+  },
+  {
+   "title": "彗星列車のベルが鳴る (SORARU LIVE TOUR 2022 -Aozora To Märchen Sanka",
+   "kind": "Single",
+   "date": "2022-11-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%BD%97%E6%98%9F%E5%88%97%E8%BB%8A%E3%81%AE%E3%83%99%E3%83%AB%E3%81%8C%E9%B3%B4%E3%82%8B-soraru-live-tour-2022-aozora-to-m%C3%A4rchen/1656627453"
+    }
+   ]
+  },
+  {
+   "title": "午前零時、ガラスの靴は (SORARU LIVE TOUR 2022 -Aozora To Märchen Sanka",
+   "kind": "Single",
+   "date": "2022-11-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%8D%88%E5%89%8D%E9%9B%B6%E6%99%82-%E3%82%AC%E3%83%A9%E3%82%B9%E3%81%AE%E9%9D%B4%E3%81%AF-soraru-live-tour-2022-aozora-to-m%C3%A4rchen/1656627723"
+    }
+   ]
+  },
+  {
+   "title": "セパレイト (SORARU LIVE TOUR 2022 -Aozora To Märchen Sanka",
+   "kind": "Single",
+   "date": "2022-11-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%BB%E3%83%91%E3%83%AC%E3%82%A4%E3%83%88-soraru-live-tour-2022-aozora-to-m%C3%A4rchen-sanka/1656627158"
+    }
+   ]
+  },
+  {
+   "title": "創空とメルヒェン讃歌",
+   "kind": "Album",
+   "date": "2022-10-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%89%B5%E7%A9%BA%E3%81%A8%E3%83%A1%E3%83%AB%E3%83%92%E3%82%A7%E3%83%B3%E8%AE%83%E6%AD%8C/1644639845"
+    }
+   ]
+  },
+  {
+   "title": "そらるの歌ってみた[2013-2015]",
+   "kind": "Album",
+   "date": "2022-09-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6MDkne4wWVx5idktkCYY7z"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%9D%E3%82%89%E3%82%8B%E3%81%AE%E6%AD%8C%E3%81%A3%E3%81%A6%E3%81%BF%E3%81%9F-2013-2015/1641050461"
+    }
+   ]
+  },
+  {
+   "title": "そらるの歌ってみた[2011-2012]",
+   "kind": "Album",
+   "date": "2021-12-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%9D%E3%82%89%E3%82%8B%E3%81%AE%E6%AD%8C%E3%81%A3%E3%81%A6%E3%81%BF%E3%81%9F-2011-2012/1600032468"
+    }
+   ]
+  },
+  {
+   "title": "ゆめをきかせて",
+   "kind": "Album",
+   "date": "2021-09-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6N8hzy0h66G3ljuNlDGolJ"
+    }
+   ]
+  },
+  {
+   "title": "Boku Wo Shikatte",
+   "kind": "Single",
+   "date": "2021-09-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/boku-wo-shikatte-single/1585776760"
+    }
+   ]
+  },
+  {
+   "title": "Jiko Saiten",
+   "kind": "Single",
+   "date": "2021-09-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/jiko-saiten-single/1584620511"
+    }
+   ]
+  },
+  {
+   "title": "Yume Wo Kikasete",
+   "kind": "Album",
+   "date": "2021-09-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yume-wo-kikasete/1585585653"
+    }
+   ]
+  },
+  {
+   "title": "そらるの歌ってみた[2009-2010]",
+   "kind": "Album",
+   "date": "2021-07-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%9D%E3%82%89%E3%82%8B%E3%81%AE%E6%AD%8C%E3%81%A3%E3%81%A6%E3%81%BF%E3%81%9F-2009-2010/1575573264"
+    }
+   ]
+  },
+  {
+   "title": "Blue Pallet",
+   "kind": "Single",
+   "date": "2021-06-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/blue-pallet-single/1572769273"
+    }
+   ]
+  },
+  {
+   "title": "ワンダー",
+   "kind": "Album",
+   "date": "2019-07-17",
+   "links": []
+  },
+  {
+   "title": "Wonder",
+   "kind": "Album",
+   "date": "2019-07-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/wonder/1471246412"
+    }
+   ]
+  },
+  {
+   "title": "I Fake Me",
+   "kind": "Single",
+   "date": "2019-05-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-fake-me-single/1460404019"
+    }
+   ]
+  },
+  {
+   "title": "ユーリカ",
+   "kind": "Single",
+   "date": "2019-01-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1449661303"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602577419522/"
+    }
+   ]
+  },
+  {
+   "title": "Eureka",
+   "kind": "EP",
+   "date": "2019-01-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/eureka-ep/1453615606"
+    }
+   ]
+  },
+  {
+   "title": "銀の祈誓",
+   "kind": "Single",
+   "date": "2018-11-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/47UUDGF7irtUG1zqJDjidU"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1439416556"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602577204593/"
+    }
+   ]
+  },
+  {
+   "title": "Gin No Kisei",
+   "kind": "Single",
+   "date": "2018-10-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/gin-no-kisei-single/1436815115"
+    }
+   ]
+  },
+  {
+   "title": "夢見るたまごの育て方",
+   "kind": "Album",
+   "date": "2017-11-08",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3Gj697pcWyslXubdAeYZhn"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1439521370"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/76955612"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/97439922"
+    }
+   ]
+  },
+  {
+   "title": "Yumemiru Tamagono Sodatekata",
+   "kind": "Album",
+   "date": "2017-11-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yumemiru-tamagono-sodatekata/1439521370"
+    }
+   ]
+  },
+  {
+   "title": "ヒバナ",
+   "kind": "Single",
+   "date": "2017-09-04",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=UVHZm80y7Fo"
+    }
+   ]
+  },
+  {
+   "title": "リバース・イン・ワンダーランド",
+   "kind": "Album",
+   "date": "2017-07-21",
+   "links": []
+  },
+  {
+   "title": "Reverse In Wonderland",
+   "kind": "Album",
+   "date": "2017-07-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/reverse-in-wonderland/1439537453"
+    }
+   ]
+  },
+  {
+   "title": "ビー玉の中の宇宙",
+   "kind": "Album",
+   "date": "2016-07-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6vdj8scTJLnfjyR9srCnPT"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1439531486"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/76958252"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/97439947"
+    }
+   ]
+  },
+  {
+   "title": "Biidamano Nakano Uchuu",
+   "kind": "Album",
+   "date": "2016-07-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/biidamano-nakano-uchuu/1439531486"
+    }
+   ]
+  },
+  {
+   "title": "TVアニメ『霊剣山 星屑たちの宴』OP&EDテーマソング",
+   "kind": "Single",
+   "date": "2016-01-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1073304419"
+    }
+   ]
+  },
+  {
+   "title": "言ノ葉カルマ -言ノ葉Project ORIGINAL SOUND TRACK- 第一章",
+   "kind": "EP",
+   "date": "2015-12-29",
+   "links": []
+  },
+  {
+   "title": "夕溜まりのしおり",
+   "kind": "Album",
+   "date": "2015-04-22",
+   "links": []
+  },
+  {
+   "title": "A Bookmark of Melting Sunset",
+   "kind": "Album",
+   "date": "2015-04-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/a-bookmark-of-melting-sunset/983941860"
+    }
+   ]
+  },
+  {
+   "title": "ランパンマン (ver.そらる )",
+   "kind": "Single",
+   "date": "2015-03-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%A9%E3%83%B3%E3%83%91%E3%83%B3%E3%83%9E%E3%83%B3-ver-%E3%81%9D%E3%82%89%E3%82%8B-single/973419826"
+    }
+   ]
+  },
+  {
+   "title": "お星さま列車 (ver.そらる)",
+   "kind": "Single",
+   "date": "2014-09-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%8A%E6%98%9F%E3%81%95%E3%81%BE%E5%88%97%E8%BB%8A-ver-%E3%81%9D%E3%82%89%E3%82%8B-single/1027759288"
+    }
+   ]
+  },
+  {
+   "title": "絶望性:ヒーロー治療薬",
+   "kind": "Single",
+   "date": "2013-09-04",
+   "links": []
+  },
+  {
+   "title": "cLick cRack",
+   "kind": "Single",
+   "date": "2013-07-22",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=z2xd9_MZtvQ"
+    }
+   ]
+  },
+  {
+   "title": "ドリーマイーター (ver.そらる)",
+   "kind": "Single",
+   "date": "2013-06-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%89%E3%83%AA%E3%83%BC%E3%83%9E%E3%82%A4%E3%83%BC%E3%82%BF%E3%83%BC-ver-%E3%81%9D%E3%82%89%E3%82%8B-single/660605250"
+    }
+   ]
+  },
+  {
+   "title": "林檎売りの泡沫少女 ver.そらる",
+   "kind": "Single",
+   "date": "2013-04-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%9E%97%E6%AA%8E%E5%A3%B2%E3%82%8A%E3%81%AE%E6%B3%A1%E6%B2%AB%E5%B0%91%E5%A5%B3-ver-%E3%81%9D%E3%82%89%E3%82%8B-single/622509354"
+    }
+   ]
+  },
+  {
+   "title": "独りんぼエンヴィー ver.そらる",
+   "kind": "Single",
+   "date": "2013-03-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%8B%AC%E3%82%8A%E3%82%93%E3%81%BC%E3%82%A8%E3%83%B3%E3%83%B4%E3%82%A3%E3%83%BC-ver-%E3%81%9D%E3%82%89%E3%82%8B-single/619015409"
+    }
+   ]
+  },
+  {
+   "title": "カミサマネジマキ ver.そらる",
+   "kind": "Single",
+   "date": "2013-03-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AB%E3%83%9F%E3%82%B5%E3%83%9E%E3%83%8D%E3%82%B8%E3%83%9E%E3%82%AD-ver-%E3%81%9D%E3%82%89%E3%82%8B-single/619004813"
+    }
+   ]
+  },
+  {
+   "title": "11回目の宇宙とラヴェレ ver.そらる×イナカモノ",
+   "kind": "Single",
+   "date": "2013-03-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/11%E5%9B%9E%E7%9B%AE%E3%81%AE%E5%AE%87%E5%AE%99%E3%81%A8%E3%83%A9%E3%83%B4%E3%82%A7%E3%83%AC-ver-%E3%81%9D%E3%82%89%E3%82%8B-%E3%82%A4%E3%83%8A%E3%82%AB%E3%83%A2%E3%83%8E-single/619013425"
+    }
+   ]
+  },
+  {
+   "title": "アイロニ ver.そらる",
+   "kind": "Single",
+   "date": "2013-02-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A2%E3%82%A4%E3%83%AD%E3%83%8B-ver-%E3%81%9D%E3%82%89%E3%82%8B-single/599891909"
+    }
+   ]
+  },
+  {
+   "title": "ネコミミアーカイブ ver.そらる×みーちゃん",
+   "kind": "Single",
+   "date": "2012-12-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%8D%E3%82%B3%E3%83%9F%E3%83%9F%E3%82%A2%E3%83%BC%E3%82%AB%E3%82%A4%E3%83%96-ver-%E3%81%9D%E3%82%89%E3%82%8B-%E3%81%BF%E3%83%BC%E3%81%A1%E3%82%83%E3%82%93-single/580481041"
+    }
+   ]
+  },
+  {
+   "title": "そらあい ジャケットイラストレーター:MACCO",
+   "kind": "Album",
+   "date": "2012-06-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%9D%E3%82%89%E3%81%82%E3%81%84-%E3%82%B8%E3%83%A3%E3%82%B1%E3%83%83%E3%83%88%E3%82%A4%E3%83%A9%E3%82%B9%E3%83%88%E3%83%AC%E3%83%BC%E3%82%BF%E3%83%BC-macco/979483385"
+    }
+   ]
+  },
+  {
+   "title": "そらあい",
+   "kind": "Album",
+   "date": "2012-06-06",
+   "links": []
+  },
+  {
+   "title": "ニビョウカン ver.そらる",
+   "kind": "Single",
+   "date": "2012-05-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%8B%E3%83%93%E3%83%A7%E3%82%A6%E3%82%AB%E3%83%B3-ver-%E3%81%9D%E3%82%89%E3%82%8B-single/520013250"
+    }
+   ]
+  },
+  {
+   "title": "ゆるふわ樹海ガール ver.そらる",
+   "kind": "Single",
+   "date": "2012-04-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%86%E3%82%8B%E3%81%B5%E3%82%8F%E6%A8%B9%E6%B5%B7%E3%82%AC%E3%83%BC%E3%83%AB-ver-%E3%81%9D%E3%82%89%E3%82%8B-single/511899346"
+    }
+   ]
+  },
+  {
+   "title": "Hallows",
+   "kind": "Album",
+   "date": "2011-11-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hallows/539891189"
+    }
+   ]
+  },
+  {
+   "title": "ユウアイスウ",
+   "kind": "Album",
+   "date": "2011-05-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%A6%E3%82%A6%E3%82%A2%E3%82%A4%E3%82%B9%E3%82%A6/484532721"
+    }
+   ]
+  }
+ ],
+ "icon": "https://cdn-images.dzcdn.net/images/artist/243fb4e546b26f8fd3818408ff4ab0c2/250x250-000000-80-0-0.jpg",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://soraruru.jp/"
+  },
+  {
+   "type": "official",
+   "url": "https://www.universal-music.co.jp/soraru/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/soraru_info"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/soraruru"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/soraru_official/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/user/soraruYT"
+  },
+  {
+   "type": "niconico",
+   "url": "https://www.nicovideo.jp/user/1796335"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/0kS4hE0jkScu3WRKt5wLiY"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/986715657"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/53295022"
+  }
+ ],
+ "updated": "2026-12-16",
+ "icon_tried": "2026-12-16",
+ "deezer_id": 53295022
+}

@@ -1,0 +1,571 @@
+{
+ "id": 163,
+ "added": "2026-12-16",
+ "genres": [
+  "ssw"
+ ],
+ "aka": [
+  "光井芙美香"
+ ],
+ "works": [
+  "アオイトリ",
+  "たいせつな光",
+  "POP SISTER"
+ ],
+ "submitted_links": [],
+ "fixed": {
+  "name": "fumika",
+  "kana": "ふみか",
+  "pref": "福岡県"
+ },
+ "name": "fumika",
+ "kana": "ふみか",
+ "pref": "福岡県",
+ "apple_ids": [
+  685285412
+ ],
+ "releases": [
+  {
+   "title": "Strawberry Morning",
+   "kind": "Single",
+   "date": "2025-11-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/strawberry-morning-single/1848245854"
+    }
+   ]
+  },
+  {
+   "title": "雪のような恋だった (feat. 海蔵亮太)",
+   "kind": "Single",
+   "date": "2025-11-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%9B%AA%E3%81%AE%E3%82%88%E3%81%86%E3%81%AA%E6%81%8B%E3%81%A0%E3%81%A3%E3%81%9F-feat-%E6%B5%B7%E8%94%B5%E4%BA%AE%E5%A4%AA-single/1847312944"
+    }
+   ]
+  },
+  {
+   "title": "ぬくもり",
+   "kind": "Single",
+   "date": "2023-12-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%AC%E3%81%8F%E3%82%82%E3%82%8A-single/1716491880"
+    }
+   ]
+  },
+  {
+   "title": "Ring The Bell",
+   "kind": "Single",
+   "date": "2023-09-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ring-the-bell-single/1706799267"
+    }
+   ]
+  },
+  {
+   "title": "きっと、ずっと。",
+   "kind": "Single",
+   "date": "2023-06-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%8D%E3%81%A3%E3%81%A8-%E3%81%9A%E3%81%A3%E3%81%A8-single/1691042465"
+    }
+   ]
+  },
+  {
+   "title": "MY LIFE - Hello Again",
+   "kind": "Single",
+   "date": "2023-06-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/my-life-hello-again-single/1691042685"
+    }
+   ]
+  },
+  {
+   "title": "ボクとキミを繋ぐモノ",
+   "kind": "Single",
+   "date": "2022-03-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%9C%E3%82%AF%E3%81%A8%E3%82%AD%E3%83%9F%E3%82%92%E7%B9%8B%E3%81%90%E3%83%A2%E3%83%8E-single/1613267347"
+    }
+   ]
+  },
+  {
+   "title": "あかね空",
+   "kind": "Single",
+   "date": "2021-12-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%81%8B%E3%81%AD%E7%A9%BA-single/1598247024"
+    }
+   ]
+  },
+  {
+   "title": "ハピバ!",
+   "kind": "Single",
+   "date": "2020-04-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%8F%E3%83%94%E3%83%90-single/1505198850"
+    }
+   ]
+  },
+  {
+   "title": "Free feat. MOP of HEAD",
+   "kind": "Single",
+   "date": "2020-01-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/free-feat-mop-of-head-single/1492799267"
+    }
+   ]
+  },
+  {
+   "title": "VARIOUSELF",
+   "kind": "Album",
+   "date": "2019-10-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/variouself/1482876265"
+    }
+   ]
+  },
+  {
+   "title": "んなら、またね。",
+   "kind": "Single",
+   "date": "2019-10-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%93%E3%81%AA%E3%82%89-%E3%81%BE%E3%81%9F%E3%81%AD-single/1479963030"
+    }
+   ]
+  },
+  {
+   "title": "ピリッと大スキ♡",
+   "kind": "Single",
+   "date": "2019-08-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%94%E3%83%AA%E3%83%83%E3%81%A8%E5%A4%A7%E3%82%B9%E3%82%AD-single/1475101997"
+    }
+   ]
+  },
+  {
+   "title": "アマリリス",
+   "kind": "Single",
+   "date": "2019-07-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A2%E3%83%9E%E3%83%AA%E3%83%AA%E3%82%B9-single/1470027253"
+    }
+   ]
+  },
+  {
+   "title": "無理かもって思ったら それより先に進めない",
+   "kind": "Single",
+   "date": "2019-03-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%84%A1%E7%90%86%E3%81%8B%E3%82%82%E3%81%A3%E3%81%A6%E6%80%9D%E3%81%A3%E3%81%9F%E3%82%89-%E3%81%9D%E3%82%8C%E3%82%88%E3%82%8A%E5%85%88%E3%81%AB%E9%80%B2%E3%82%81%E3%81%AA%E3%81%84-single/1456728540"
+    }
+   ]
+  },
+  {
+   "title": "冬物語",
+   "kind": "Single",
+   "date": "2018-12-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%86%AC%E7%89%A9%E8%AA%9E-single/1443991615"
+    }
+   ]
+  },
+  {
+   "title": "COVER LIFE",
+   "kind": "Album",
+   "date": "2018-11-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cover-life/1440422529"
+    }
+   ]
+  },
+  {
+   "title": "夏の終わり",
+   "kind": "Single",
+   "date": "2018-09-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%8F%E3%81%AE%E7%B5%82%E3%82%8F%E3%82%8A-single/1434163003"
+    }
+   ]
+  },
+  {
+   "title": "secret base ~君がくれたもの~",
+   "kind": "Single",
+   "date": "2018-08-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/secret-base-%E5%90%9B%E3%81%8C%E3%81%8F%E3%82%8C%E3%81%9F%E3%82%82%E3%81%AE-single/1425598896"
+    }
+   ]
+  },
+  {
+   "title": "海の声",
+   "kind": "Single",
+   "date": "2018-08-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B5%B7%E3%81%AE%E5%A3%B0-single/1419124796"
+    }
+   ]
+  },
+  {
+   "title": "ベイビー・アイラブユー",
+   "kind": "Single",
+   "date": "2018-07-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%99%E3%82%A4%E3%83%93%E3%83%BC-%E3%82%A2%E3%82%A4%E3%83%A9%E3%83%96%E3%83%A6%E3%83%BC-single/1414870102"
+    }
+   ]
+  },
+  {
+   "title": "鱗(うろこ)",
+   "kind": "Single",
+   "date": "2018-06-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%B1%97-%E3%81%86%E3%82%8D%E3%81%93-single/1405530211"
+    }
+   ]
+  },
+  {
+   "title": "100万回の「I love you」",
+   "kind": "Single",
+   "date": "2018-06-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/100%E4%B8%87%E5%9B%9E%E3%81%AE-i-love-you-single/1402595538"
+    }
+   ]
+  },
+  {
+   "title": "ありがとう",
+   "kind": "Single",
+   "date": "2018-06-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86-single/1389047538"
+    }
+   ]
+  },
+  {
+   "title": "アンマー",
+   "kind": "Single",
+   "date": "2018-05-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A2%E3%83%B3%E3%83%9E%E3%83%BC-single/1381368236"
+    }
+   ]
+  },
+  {
+   "title": "花束に込めて",
+   "kind": "Single",
+   "date": "2017-11-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%8A%B1%E6%9D%9F%E3%81%AB%E8%BE%BC%E3%82%81%E3%81%A6-single/1317598020"
+    }
+   ]
+  },
+  {
+   "title": "紡ぎノ島",
+   "kind": "Single",
+   "date": "2017-10-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%B4%A1%E3%81%8E%E3%83%8E%E5%B3%B6-single/1289249123"
+    }
+   ]
+  },
+  {
+   "title": "あなたのいない、この世界で。 / DANGEROUS feat.RG",
+   "kind": "EP",
+   "date": "2017-07-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%81%AA%E3%81%9F%E3%81%AE%E3%81%84%E3%81%AA%E3%81%84-%E3%81%93%E3%81%AE%E4%B8%96%E7%95%8C%E3%81%A7-dangerous-feat-rg-ep/1258026715"
+    }
+   ]
+  },
+  {
+   "title": "You're my Hero / FIGHTER",
+   "kind": "Album",
+   "date": "2016-11-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/youre-my-hero-fighter/1174855688"
+    }
+   ]
+  },
+  {
+   "title": "Story / akari",
+   "kind": "Single",
+   "date": "2015-11-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/story-akari-single/1053817445"
+    }
+   ]
+  },
+  {
+   "title": "POWER OF VOICE",
+   "kind": "Album",
+   "date": "2015-01-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/power-of-voice/957627503"
+    }
+   ]
+  },
+  {
+   "title": "消せない約束",
+   "kind": "EP",
+   "date": "2014-08-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B6%88%E3%81%9B%E3%81%AA%E3%81%84%E7%B4%84%E6%9D%9F-ep/897030350"
+    }
+   ]
+  },
+  {
+   "title": "Calendar Girl",
+   "kind": "Single",
+   "date": "2014-05-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/calendar-girl-single/872478658"
+    }
+   ]
+  },
+  {
+   "title": "Endless Road",
+   "kind": "Single",
+   "date": "2014-03-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/endless-road-single/834744900"
+    }
+   ]
+  },
+  {
+   "title": "泣きたい僕ら",
+   "kind": "EP",
+   "date": "2014-01-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B3%A3%E3%81%8D%E3%81%9F%E3%81%84%E5%83%95%E3%82%89-ep/784435413"
+    }
+   ]
+  },
+  {
+   "title": "Feel It",
+   "kind": "EP",
+   "date": "2013-10-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/feel-it-ep/723417064"
+    }
+   ]
+  },
+  {
+   "title": "うれしい!たのしい!大好き!",
+   "kind": "Single",
+   "date": "2013-10-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%86%E3%82%8C%E3%81%97%E3%81%84-%E3%81%9F%E3%81%AE%E3%81%97%E3%81%84-%E5%A4%A7%E5%A5%BD%E3%81%8D-single/708955024"
+    }
+   ]
+  },
+  {
+   "title": "遠く遠く",
+   "kind": "Single",
+   "date": "2013-09-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%81%A0%E3%81%8F%E9%81%A0%E3%81%8F-single/685285125"
+    }
+   ]
+  },
+  {
+   "title": "POP SISTER",
+   "kind": "Album",
+   "date": "2013-02-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/pop-sister/1535817042"
+    }
+   ]
+  },
+  {
+   "title": "旅立ちのベル (feat. 福田桃代)",
+   "kind": "Album",
+   "date": "2013-01-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%97%85%E7%AB%8B%E3%81%A1%E3%81%AE%E3%83%99%E3%83%AB-feat-%E7%A6%8F%E7%94%B0%E6%A1%83%E4%BB%A3/1539153341"
+    }
+   ]
+  },
+  {
+   "title": "海風のブレイブ",
+   "kind": "EP",
+   "date": "2012-11-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B5%B7%E9%A2%A8%E3%81%AE%E3%83%96%E3%83%AC%E3%82%A4%E3%83%96-ep/1535815971"
+    }
+   ]
+  },
+  {
+   "title": "海風のブレイブ アニメサイズ",
+   "kind": "Single",
+   "date": "2012-11-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B5%B7%E9%A2%A8%E3%81%AE%E3%83%96%E3%83%AC%E3%82%A4%E3%83%96-%E3%82%A2%E3%83%8B%E3%83%A1%E3%82%B5%E3%82%A4%E3%82%BA-single/1536008164"
+    }
+   ]
+  },
+  {
+   "title": "隣にいたかった (feat. Wise)",
+   "kind": "Album",
+   "date": "2012-06-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%9A%A3%E3%81%AB%E3%81%84%E3%81%9F%E3%81%8B%E3%81%A3%E3%81%9F-feat-wise/1535814856"
+    }
+   ]
+  },
+  {
+   "title": "Change the world",
+   "kind": "Single",
+   "date": "2012-03-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/change-the-world-single/1538448548"
+    }
+   ]
+  },
+  {
+   "title": "たいせつな光",
+   "kind": "EP",
+   "date": "2011-09-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%9F%E3%81%84%E3%81%9B%E3%81%A4%E3%81%AA%E5%85%89-ep/1535812762"
+    }
+   ]
+  },
+  {
+   "title": "アオイトリ",
+   "kind": "EP",
+   "date": "2011-06-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A2%E3%82%AA%E3%82%A4%E3%83%88%E3%83%AA-ep/1535811744"
+    }
+   ]
+  },
+  {
+   "title": "snowflakes",
+   "kind": "Single",
+   "date": "2010-12-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/snowflakes-single/1536006114"
+    }
+   ]
+  },
+  {
+   "title": "天国のドア〜Winter Mix〜",
+   "kind": "Single",
+   "date": "2010-12-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%A9%E5%9B%BD%E3%81%AE%E3%83%89%E3%82%A2-winter-mix-single/1538448497"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/685285412"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/8452206"
+  }
+ ],
+ "updated": "2026-12-16",
+ "icon_tried": "2026-12-16",
+ "deezer_id": 8452206,
+ "icon": "https://cdn-images.dzcdn.net/images/artist/225ffd17248c2f4e04b88dfaffd09e42/250x250-000000-80-0-0.jpg"
+}
