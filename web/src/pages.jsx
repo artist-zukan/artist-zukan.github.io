@@ -175,7 +175,7 @@ export function Artist({ data: a }) {
           {e.spotify && <iframe title="Spotifyプレーヤー" loading="lazy" height="352" src={`https://open.spotify.com/embed/artist/${e.spotify}`} allow="encrypted-media; fullscreen" />}
           {e.youtube && <iframe className="yt" title="YouTubeの最新動画" loading="lazy" src={`https://www.youtube-nocookie.com/embed/videoseries?list=UU${e.youtube.slice(2)}`}
             allow="encrypted-media; fullscreen; picture-in-picture" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen />}
-          {e.instagram && (insta ? <iframe title="Instagram" height="480" src={`https://www.instagram.com/${e.instagram}/embed/`} />
+          {e.instagram && (insta ? <div className="ig"><iframe title="Instagram" src={`https://www.instagram.com/${e.instagram}/embed/`} /></div>
             : <button type="button" className="btn wide" onClick={() => setInsta(true)}><Icon name="camera" />Instagramをここに表示</button>)}
         </div></section>}
       <section><div className="head"><h2>作品一覧</h2>{a.releases.length > 0 && <span className="count">{a.releases.length}作品</span>}</div>
