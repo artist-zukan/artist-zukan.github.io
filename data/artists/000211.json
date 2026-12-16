@@ -167,6 +167,10 @@
    "url": "https://www.youtube.com/channel/UCd8jHMCgJGL_ap5VkFgt_Gw"
   },
   {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/353351032"
+  },
+  {
    "type": "soundcloud",
    "url": "https://soundcloud.com/zicca-net"
   },
@@ -175,5 +179,9 @@
    "url": "https://ja.wikipedia.org/wiki/Char"
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-16",
+ "deezer_tried": "2026-12-16",
+ "deezer_id": 353351032,
+ "jp_titles": {},
+ "icon": "https://cdn-images.dzcdn.net/images/artist/92eae15683bd7e29714c728a23ea44b6/250x250-000000-80-0-0.jpg"
 }

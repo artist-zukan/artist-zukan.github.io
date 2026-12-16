@@ -368,9 +368,17 @@
    "url": "https://www.instagram.com/ayako_fuji_official/"
   },
   {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/5563007"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E8%97%A4%E3%81%82%E3%82%84%E5%AD%90"
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-16",
+ "deezer_tried": "2026-12-16",
+ "deezer_id": 5563007,
+ "jp_titles": {},
+ "icon": "https://cdn-images.dzcdn.net/images/artist/dc6a34c4d73deda9fe82079c177af0f4/250x250-000000-80-0-0.jpg"
 }

@@ -367,7 +367,14 @@
   {
    "type": "apple",
    "url": "https://music.apple.com/jp/artist/74572627"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/5212643"
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-16",
+ "deezer_tried": "2026-12-16",
+ "deezer_id": 5212643,
+ "jp_titles": {}
 }

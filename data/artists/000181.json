@@ -515,9 +515,16 @@
    "url": "https://music.apple.com/jp/artist/75165483"
   },
   {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/4896428"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E5%BF%8C%E9%87%8E%E6%B8%85%E5%BF%97%E9%83%8E"
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-16",
+ "deezer_tried": "2026-12-16",
+ "deezer_id": 4896428,
+ "jp_titles": {}
 }

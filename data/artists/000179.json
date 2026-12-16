@@ -1066,9 +1066,16 @@
    "url": "https://mora.jp/artist/123061/"
   },
   {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/5743033"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E5%AE%B6%E5%85%A5%E3%83%AC%E3%82%AA"
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-16",
+ "deezer_tried": "2026-12-16",
+ "deezer_id": 5743033,
+ "jp_titles": {}
 }

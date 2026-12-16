@@ -112,8 +112,15 @@
   {
    "type": "x",
    "url": "https://x.com/masayan987"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/6969431"
   }
  ],
  "updated": "2026-12-16",
- "icon_tried": "2026-12-16"
+ "deezer_tried": "2026-12-16",
+ "deezer_id": 6969431,
+ "jp_titles": {},
+ "icon": "https://cdn-images.dzcdn.net/images/artist/143ade028f837f97499626d36b145830/250x250-000000-80-0-0.jpg"
 }

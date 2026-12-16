@@ -114,9 +114,17 @@
    "url": "https://www.facebook.com/akinorinakagawa.jp"
   },
   {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/9904552"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%B7%9D%E6%99%83%E6%95%99"
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-16",
+ "deezer_tried": "2026-12-16",
+ "deezer_id": 9904552,
+ "jp_titles": {},
+ "icon": "https://cdn-images.dzcdn.net/images/artist/97fc4c248fdf499d6276bca6327d63c7/250x250-000000-80-0-0.jpg"
 }

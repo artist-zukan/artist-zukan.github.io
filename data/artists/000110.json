@@ -6,7 +6,7 @@
  "genres": [
   "ssw"
  ],
- "pref": null,
+ "pref": "広島県",
  "qid": "Q11368349",
  "mbid": "f597824d-41c7-4d3b-a81e-d769274b7fdb",
  "added": "2026-12-16",
@@ -237,6 +237,10 @@
    "url": "https://www.facebook.com/marumotoriko"
   },
   {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/77eSRhgEKs7ews9HGstZtt"
+  },
+  {
    "type": "apple",
    "url": "https://music.apple.com/jp/artist/494817394"
   },
@@ -246,5 +250,17 @@
   }
  ],
  "updated": "2026-12-16",
- "deezer_tried": "2026-12-16"
+ "deezer_tried": "2026-12-16",
+ "submitted_links": [
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/77eSRhgEKs7ews9HGstZtt"
+  }
+ ],
+ "fixed": {
+  "name": "丸本莉子",
+  "kana": "まるもと りこ",
+  "pref": "広島県"
+ },
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a4ea6a00de78d7fb453a397e"
 }
