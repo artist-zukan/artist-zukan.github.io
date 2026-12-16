@@ -5,7 +5,7 @@ from common import *
 
 REPO = os.environ.get("GITHUB_REPOSITORY", "")
 UA = f"ArtistZukan/1.0 (https://github.com/{REPO or 'example/artist-zukan'})"
-WAIT = {"musicbrainz.org": 1.2, "itunes.apple.com": 3.5, "open.spotify.com": 1.0,
+WAIT = {"musicbrainz.org": 1.2, "itunes.apple.com": 3.5, "open.spotify.com": 1.0, "api.deezer.com": 0.3,
         "query.wikidata.org": 2.0, "www.wikidata.org": 1.0, "ja.wikipedia.org": 1.0}
 _last, errors = {}, []
 TODAY = dt.datetime.now(dt.timezone(dt.timedelta(hours=9))).date().isoformat()
@@ -227,6 +227,50 @@ def plain_title(t):
     return m.group(1) if m else t
 
 
+def deezer_artist(a):
+    """Spotifyの画像が無い人のための控え。名前に加えて作品名の一致も確かめ、(番号, 画像URL) を返す。"""
+    did = a.get("deezer_id") or next((m.group(1) for l in a["links"] if (m := re.search(r"deezer\.com/(?:\w+/)?artist/(\d+)", l["url"]))), None)
+    if did:
+        hits = [get(f"https://api.deezer.com/artist/{did}") or {}]
+    else:
+        roma = (a.get("roma") or "").split()
+        names = {norm(x) for x in (a["name"], *a.get("aka", []), "".join(roma), "".join(roma[::-1])) if norm(x)}
+        mine = {norm(r["title"]) for r in a["releases"]}
+        hits = []
+        for x in ((get("https://api.deezer.com/search/artist", {"q": a["name"], "limit": 10}) or {}).get("data") or []):
+            if norm(x.get("name")) not in names:
+                continue
+            albums = (get(f"https://api.deezer.com/artist/{x['id']}/albums", {"limit": 200}) or {}).get("data") or []
+            theirs = {norm(re.sub(r"\s+-\s+(Single|EP)$", "", y.get("title", ""))) for y in albums}
+            if len(mine & theirs) >= min(2, len(mine)) and mine:
+                hits.append(x)
+    for x in hits:
+        pic = safe_url(x.get("picture_medium")) or ""
+        if x.get("id") and pic and "/artist//" not in pic and urlparse(pic).hostname.endswith((".dzcdn.net", ".deezer.com")):
+            return x["id"], pic
+    return None
+
+
+def fill_icons(artists, deadline, limit=80):
+    """画像が無い人を調べる。見つからなかった人は30日おいてからまた調べる。"""
+    old = (dt.date.fromisoformat(TODAY) - dt.timedelta(days=30)).isoformat()
+    todo = [a for a in artists if not a.get("icon") and a.get("icon_tried", "") < old][:limit]
+    found = 0
+    for a in todo:
+        if time.monotonic() > deadline:
+            break
+        hit = attempt(deezer_artist, a)
+        a["icon_tried"] = TODAY
+        if hit:
+            a["deezer_id"], a["icon"] = hit
+            add_link(a["links"], f"https://www.deezer.com/artist/{hit[0]}")
+            a["links"].sort(key=lambda l: ORDER[l["type"]])
+            found += 1
+        save(a)
+    if todo:
+        print(f"画像の控え: {len(todo)}人中 {found}人で見つかりました")
+
+
 def merge_releases(groups, links, apple):
     out = []
     for g in groups:
@@ -299,7 +343,7 @@ def enrich(a):
     if not a.get("kana") and re.fullmatch(r"[ぁ-ゖァ-ヶー・\s]+", a["name"]):
         a["kana"] = to_hira(a["name"]).replace("・", " ")
     a.update(a.get("fixed", {}))       # ご本人の申請を優先する
-    if not ent and not mb and not sub:
+    if not ent and not mb and not sub and not a.get("works"):
         return old if old.get("links") else None
 
     groups = attempt(mb_release_groups, a["mbid"], default=[]) if a.get("mbid") else []
@@ -317,6 +361,8 @@ def enrich(a):
     sid = next((spotify_id(l["url"]) for l in links if l["type"] == "spotify" and spotify_id(l["url"])), None)
     if sid:
         a["icon"] = attempt(spotify_icon, sid) or a.get("icon")
+    if a.get("deezer_id"):
+        add_link(links, f"https://www.deezer.com/artist/{a['deezer_id']}")
     a["links"] = sorted(links, key=lambda l: ORDER[l["type"]])
     a["updated"] = TODAY
     return a
@@ -555,6 +601,7 @@ def main():
         r = attempt(enrich, a)
         if r:
             save(r); refreshed += 1
+    fill_icons(artists, deadline)
     write_checklist(load_artists())
     skip_path.write_text(json.dumps(sorted(skipped)), "utf-8")
     print(f"完了: 追加 {added} / 更新 {refreshed} / 合計 {len(artists)} / 通信エラー {len(errors)}")

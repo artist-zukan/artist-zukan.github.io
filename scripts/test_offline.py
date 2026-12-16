@@ -43,6 +43,11 @@ def fake(url, params=None, headers=None):
         return {"results": [al("夜明けの歌 - Song of Dawn - Single", "2021-04-02T07:00:00Z"), al("はじめの一枚", "2023-01-01T08:00:00Z")]}
     if "oembed" in url:
         return {"thumbnail_url": "https://i.scdn.co/image/abc"}
+    if "deezer" in url:
+        pic = lambda h: f"https://cdn-images.dzcdn.net/images/artist/{h}/250x250-000000-80-0-0.jpg"
+        if "/search/" in url:
+            return {"data": [{"id": 7, "name": p["q"], "picture_medium": pic("wrong")}, {"id": 8, "name": p["q"], "picture_medium": pic("right")}]}
+        return {"data": [{"title": "夜明けの歌"}, {"title": "はじめの一枚"}] if "/8/" in url else [{"title": "別の人の歌"}]}
     raise AssertionError(url)
 
 
@@ -81,6 +86,9 @@ with tempfile.TemporaryDirectory() as t:
     assert [x["name"] for x in sorted(c.load_artists(), key=lambda x: x["id"])] == ["見本 うた子", "次の人", "手動 花"]
     h = next(x for x in c.load_artists() if x["name"] == "手動 花")
     assert h["apple_ids"] == [123456789] and len(h["releases"]) == 2 and h["aka"] == ["旧 花"], h
+    assert h["icon"].endswith("right/250x250-000000-80-0-0.jpg") and h["deezer_id"] == 8, h
+    n = next(x for x in c.load_artists() if x["name"] == "次の人")
+    assert not n.get("icon"), "作品が無い人は照合できないので画像を付けない"
     (c.DATA / "priority.txt").write_text("後の人\n", "utf-8")
     (c.DATA / "queue.json").write_text(c.json.dumps({"updated": c.TODAY, "items": [{"qid": "Q8", "mbid": None, "genre": "ssw", "name": "先の人"}, {"qid": "Q9", "mbid": None, "genre": "ssw", "name": "後の人"}]}), "utf-8")
     assert [x["qid"] for x in c.load_queue()] == ["Q9", "Q8"]
