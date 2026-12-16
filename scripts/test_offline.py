@@ -47,7 +47,7 @@ def fake(url, params=None, headers=None):
         pic = lambda h: f"https://cdn-images.dzcdn.net/images/artist/{h}/250x250-000000-80-0-0.jpg"
         if "/search/" in url:
             return {"data": [{"id": 7, "name": p["q"], "picture_medium": pic("wrong")}, {"id": 8, "name": p["q"], "picture_medium": pic("right")}]}
-        return {"data": [{"title": "夜明けの歌"}, {"title": "はじめの一枚"}] if "/8/" in url else [{"title": "別の人の歌"}]}
+        return {"data": [{"title": "夜明けの歌", "release_date": "2021-04-02"}, {"title": "はじめの一枚", "release_date": "2023-01-01"}] if "/8/" in url else [{"title": "別の人の歌", "release_date": "1999-01-01"}]}
     raise AssertionError(url)
 
 
@@ -89,6 +89,9 @@ with tempfile.TemporaryDirectory() as t:
     assert h["icon"].endswith("right/250x250-000000-80-0-0.jpg") and h["deezer_id"] == 8, h
     n = next(x for x in c.load_artists() if x["name"] == "次の人")
     assert not n.get("icon"), "作品が無い人は照合できないので画像を付けない"
+    z = {"jp_titles": {"2023-01-01": "はじめの一枚"}, "releases": []}
+    assert c.jp_titles(z, [{"title": "Hajime no Ichimai", "date": "2023-01-01"}])[0]["title"] == "はじめの一枚"
+    assert "新作の確認" and c.fresh_releases([h], c.time.monotonic() + 9) is None and len(h["releases"]) == 2, h["releases"]
     (c.DATA / "priority.txt").write_text("後の人\n", "utf-8")
     (c.DATA / "queue.json").write_text(c.json.dumps({"updated": c.TODAY, "items": [{"qid": "Q8", "mbid": None, "genre": "ssw", "name": "先の人"}, {"qid": "Q9", "mbid": None, "genre": "ssw", "name": "後の人"}]}), "utf-8")
     assert [x["qid"] for x in c.load_queue()] == ["Q9", "Q8"]

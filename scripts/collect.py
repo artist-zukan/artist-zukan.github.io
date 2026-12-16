@@ -221,6 +221,93 @@ def spotify_icon(sid):
     return u if u and urlparse(u).hostname.endswith((".scdn.co", ".spotifycdn.com")) else None
 
 
+def deezer_artist(a):
+    """Spotifyの画像が無い人のための控え。同名の別人を避けるため、作品名か発売日の一致も確かめる。
+    (番号, 画像URL, {発売日: 日本語の作品名}) を返す。"""
+    strip = lambda t: plain_title(re.sub(r"\s+-\s+(Single|EP)$", "", t or ""))
+    did = a.get("deezer_id") or next((m.group(1) for l in a["links"] if (m := re.search(r"deezer\.com/(?:\w+/)?artist/(\d+)", l["url"]))), None)
+    roma = (a.get("roma") or "").split()
+    names = {norm(x) for x in (a["name"], *a.get("aka", []), "".join(roma), "".join(roma[::-1])) if norm(x)}
+    found = [get(f"https://api.deezer.com/artist/{did}") or {}] if did else [
+        x for x in ((get("https://api.deezer.com/search/artist", {"q": a["name"], "limit": 10}) or {}).get("data") or []) if norm(x.get("name")) in names]
+    titles, dates = {norm(r["title"]) for r in a["releases"]}, {r["date"] for r in a["releases"] if len(r["date"]) == 10}
+    for x in found:
+        if not x.get("id"):
+            continue
+        albums = (get(f"https://api.deezer.com/artist/{x['id']}/albums", {"limit": 200}) or {}).get("data") or []
+        same = sum(norm(strip(y.get("title"))) in titles or y.get("release_date") in dates for y in albums)
+        if not did and (not titles or same < min(2, len(titles))):
+            continue
+        days = [y.get("release_date") for y in albums]
+        jp = {y["release_date"]: strip(y["title"]) for y in albums
+              if days.count(y.get("release_date")) == 1 and re.search(r"[ぁ-ヶ一-龠]", y.get("title", ""))}
+        pic = safe_url(x.get("picture_medium")) or ""
+        if "/artist//" in pic or not pic or not urlparse(pic).hostname.endswith((".dzcdn.net", ".deezer.com")):
+            pic = ""
+        return x["id"], pic, jp
+    return None
+
+
+def jp_titles(a, releases):
+    """Apple Musicがローマ字で返した作品名を、同じ発売日の日本語名に置き換える。"""
+    for r in releases:
+        if r["title"].isascii() and r["date"] in a.get("jp_titles", {}) and sum(x["date"] == r["date"] for x in a["releases"] + releases) <= 2:
+            r["title"] = a["jp_titles"][r["date"]]
+    return releases
+
+
+def fresh_releases(artists, deadline):
+    """全員の新しい作品だけを、50人ずつまとめてApple Musicに聞く。全体の更新を待たずに新作が載る。"""
+    who = {}
+    for a in artists:
+        for i in [apple_id(l["url"]) for l in a["links"] if l["type"] == "apple"] + a.get("apple_ids", []):
+            if i:
+                who.setdefault(str(i), a)
+    ids, new = list(who), 0
+    for k in range(0, len(ids), 50):
+        if time.monotonic() > deadline:
+            break
+        r = attempt(get, "https://itunes.apple.com/lookup", {"id": ",".join(ids[k:k + 50]), "entity": "album", "country": "jp",
+                    "lang": "ja_jp", "limit": 5, "sort": "recent"}, default={})
+        got = {}
+        for x in r.get("results", []):
+            if x.get("wrapperType") == "collection" and str(x.get("artistId")) in who:
+                got.setdefault(str(x["artistId"]), []).append(x)
+        for i, xs in got.items():
+            a = who[i]
+            have = {norm(r["title"]) for r in a["releases"]}
+            add = [r for r in jp_titles(a, merge_releases([], {}, xs)) if norm(r["title"]) not in have]
+            if add:
+                a["releases"] = sorted(a["releases"] + add, key=lambda r: (r["date"], r["title"]), reverse=True)
+                save(a)
+                new += len(add)
+    print(f"新作の確認: {len(ids)}人、追加 {new}作品")
+
+
+def fill_icons(artists, deadline, limit=80):
+    """画像が無い人と、作品名がローマ字ばかりの人を調べる。見つからなければ30日おいてからまた調べる。"""
+    old = (dt.date.fromisoformat(TODAY) - dt.timedelta(days=30)).isoformat()
+    roman = lambda a: not a["name"].isascii() and sum(r["title"].isascii() for r in a["releases"]) > len(a["releases"]) / 2
+    todo = [a for a in artists if a.get("deezer_tried", "") < old and (not a.get("icon") or roman(a))][:limit]
+    found = 0
+    for a in todo:
+        if time.monotonic() > deadline:
+            break
+        hit = attempt(deezer_artist, a)
+        a.pop("icon_tried", None)
+        a["deezer_tried"] = TODAY
+        if hit:
+            a["deezer_id"], pic, a["jp_titles"] = hit
+            found += bool(pic and not a.get("icon"))
+            a["icon"] = a.get("icon") or pic
+            jp_titles(a, a["releases"])
+            add_link(a["links"], f"https://www.deezer.com/artist/{hit[0]}")
+            a["links"].sort(key=lambda l: ORDER[l["type"]])
+        save(a)
+    if todo:
+        print(f"画像の控え: {len(todo)}人を確認、{found}人に画像を追加")
+
+
 def merge_releases(groups, links, apple):
     out = []
     for g in groups:
@@ -307,6 +394,7 @@ def enrich(a):
     for i in [aid] if aid else a.get("apple_ids", []):
         apple += attempt(itunes_albums, i, default=[])
     rel = merge_releases(groups, rlinks, apple)
+    rel = jp_titles({**a, "releases": []}, rel)
     a["releases"] = rel if len(rel) >= len(old.get("releases", [])) * 0.7 else old["releases"]
     sid = next((spotify_id(l["url"]) for l in links if l["type"] == "spotify" and spotify_id(l["url"])), None)
     if sid:
