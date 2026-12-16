@@ -304,6 +304,78 @@ def fresh_releases(artists, deadline):
     print(f"新作の確認: {len(ids)}人、追加 {new}作品")
 
 
+def album_id(r):
+    return next((i for l in r["links"] if l["type"] == "apple" and (i := apple_id(l["url"]))), None)
+
+
+def fill_tracks(artists, deadline, limit=240):
+    """アルバムやシングルの収録曲を、20枚ずつまとめてApple Musicに聞く。一度取れたら聞き直さない。"""
+    todo = [(i, a) for a in artists for r in a["releases"] if (i := album_id(r)) and i not in a.get("tracks", {})]
+    done = 0
+    for k in range(0, min(len(todo), limit * 20), 20):
+        if time.monotonic() > deadline:
+            break
+        part, got = todo[k:k + 20], {}
+        r = attempt(get, "https://itunes.apple.com/lookup", {"id": ",".join(dict.fromkeys(i for i, _ in part)), "entity": "song",
+                    "country": "jp", "lang": "ja_jp", "limit": 200})
+        if r is None:
+            continue
+        for x in r.get("results", []):
+            if x.get("wrapperType") == "track" and x.get("kind") == "song" and x.get("trackName"):
+                got.setdefault(str(x.get("collectionId")), []).append((x.get("discNumber") or 1, x.get("trackNumber") or 0, plain_title(x["trackName"])))
+        for i, a in part:
+            a.setdefault("tracks", {})[i] = list(dict.fromkeys(t for _, _, t in sorted(got.get(i, []))))
+            done += 1
+        for a in {a["id"]: a for _, a in part}.values():
+            save(a)
+    print(f"収録曲: {done}枚を確認、残り {len(todo) - done}枚")
+
+
+def add_albums(a, xs):
+    """Apple Musicの作品のうち、まだ無いものだけを足す。足した数を返す。"""
+    have = {norm(r["title"]): r for r in a["releases"]}
+    new = []
+    for r in jp_titles(a, merge_releases([], {}, xs)):
+        if norm(r["title"]) not in have:
+            new.append(r)
+        elif not album_id(have[norm(r["title"])]):
+            add_link(have[norm(r["title"])]["links"], next(l["url"] for l in r["links"]))
+    a["releases"] = sorted(a["releases"] + new, key=lambda r: (r["date"], r["title"]), reverse=True)
+    return len(new)
+
+
+def fill_apple(artists, deadline, limit=60):
+    """Apple Musicのページが分からない人を、名前と作品名2つ以上の一致で探し、足りない作品を補う。"""
+    old = (dt.date.fromisoformat(TODAY) - dt.timedelta(days=60)).isoformat()
+    todo = [a for a in artists if a["releases"] and not a.get("apple_ids") and a.get("apple_tried", "") < old
+            and not any(l["type"] == "apple" for l in a["links"])][:limit]
+    found = new = 0
+    for a in todo:
+        if time.monotonic() > deadline:
+            break
+        titles, hits, fine = {norm(r["title"]) for r in a["releases"] if len(norm(r["title"])) >= 2}, {}, True
+        for name in dict.fromkeys([a["name"], *a.get("aka", [])]):
+            r = attempt(get, "https://itunes.apple.com/search", {"term": name, "entity": "album", "attribute": "artistTerm", "country": "jp", "lang": "ja_jp", "limit": 200})
+            fine = fine and r is not None
+            for x in (r or {}).get("results", []):
+                t = norm(plain_title(re.sub(r"\s+-\s+(Single|EP)$", "", x.get("collectionName", ""))))
+                if norm(x.get("artistName")) == norm(name) and t in titles:
+                    hits.setdefault(x["artistId"], set()).add(t)
+        if fine:
+            a["apple_tried"] = TODAY
+        best = max(hits, key=lambda i: len(hits[i]), default=None)
+        if best and len(hits[best]) >= min(2, len(titles)) and (len(hits[best]) >= 2 or len(next(iter(hits[best]))) >= 4):
+            a["apple_ids"] = [best]
+            add_link(a["links"], f"https://music.apple.com/jp/artist/{best}")
+            a["links"].sort(key=lambda l: ORDER[l["type"]])
+            n = add_albums(a, attempt(itunes_albums, best, default=[]))
+            found += 1; new += n
+            print(f"  Apple Musicのページが判明: {a['name']}（+{n}作品）")
+        save(a)
+    if todo:
+        print(f"Apple Musicのページ探し: {len(todo)}人中 {found}人、追加 {new}作品")
+
+
 def fill_icons(artists, deadline, limit=80):
     """画像が無い人と、日本語の作品名が分からない人を調べる。見つからなければ30日おいてからまた調べる。"""
     old = (dt.date.fromisoformat(TODAY) - dt.timedelta(days=30)).isoformat()
@@ -410,6 +482,8 @@ def enrich(a):
         a["apple_ids"] = attempt(find_apple, [a["name"], *a.get("aka", [])], a["works"]) or a.get("apple_ids", [])
         if a["apple_ids"]:
             add_link(links, f"https://music.apple.com/jp/artist/{a['apple_ids'][0]}")
+    if not aid and a.get("apple_ids"):
+        add_link(links, f"https://music.apple.com/jp/artist/{a['apple_ids'][0]}")
     apple = []
     for i in [aid] if aid else a.get("apple_ids", []):
         apple += attempt(itunes_albums, i, default=[])
@@ -667,6 +741,8 @@ def main():
         if r:
             save(r); refreshed += 1
     attempt(fresh_releases, artists, deadline)
+    attempt(fill_apple, artists, deadline)
+    attempt(fill_tracks, artists, deadline)
     fill_icons(artists, deadline)
     write_checklist(load_artists())
     skip_path.write_text(json.dumps(sorted(skipped)), "utf-8")

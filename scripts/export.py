@@ -3,7 +3,7 @@ import datetime as dt
 import os
 from urllib.parse import unquote
 from common import *
-from titles import fold, rename
+from titles import fold, from_tracks, rename
 
 S = CONFIG
 REPO = os.environ.get("GITHUB_REPOSITORY", "artist-zukan/artist-zukan.github.io")
@@ -27,6 +27,12 @@ def slim(links):
     return [{"t": l["type"], "l": LABEL[l["type"]], "g": GROUP[l["type"]], "u": l["url"], "s": short(l["url"])} for l in ls]
 
 
+def songs(a, r):
+    """収録曲。題名と同じ1曲だけのシングルなら出さない。"""
+    ts = next((a.get("tracks", {}).get(i) for l in r["links"] if l["type"] == "apple" and (i := apple_id(l["url"]))), None) or []
+    return [] if len(ts) == 1 and norm(ts[0]) == norm(r["title"]) else ts
+
+
 def about(a, people):
     """人となり: 本人の言葉（申請フォーム）、編集部のひとこと、取材記事（題名は載せず、自前の紹介文とリンクだけ）。"""
     p = people.get(str(a["id"]), {})
@@ -41,7 +47,7 @@ def detail(a):
             "aka": a.get("aka", []), "genres": [g["label"] for g in S["genres"] if g["key"] in a["genres"]], "updated": a["updated"],
             "icon": safe_url(a.get("icon")) or "", "links": slim(a["links"]),
             "embed": {"spotify": first(spotify_id), "youtube": first(youtube_channel), "instagram": ig},
-            "releases": [{"t": r["title"], "k": r["kind"], "y": r["date"][:4], "l": slim(r["links"])} for r in a["releases"]]}
+            "releases": [{"t": r["title"], "k": r["kind"], "y": r["date"][:4], "l": slim(r["links"]), **({"s": ts} if (ts := songs(a, r)) else {})} for r in a["releases"]]}
 
 
 def main():
@@ -49,6 +55,7 @@ def main():
     arts = [a for a in load_artists() if not {f"site:{a['id']}", a.get("qid"), a.get("mbid")} & blocked]
     names = json.loads((DATA / "titles.json").read_text("utf-8")) if (DATA / "titles.json").exists() else {}
     for a in arts:      # 元データはそのまま残し、見せる時だけ整える
+        from_tracks(a["releases"], lambda r: songs(a, r))
         a["releases"] = fold(rename(a["releases"], names.get(str(a["id"]))))
     people = json.loads((DATA / "people.json").read_text("utf-8")) if (DATA / "people.json").exists() else {}
     life = {a["id"]: about(a, people) for a in arts}

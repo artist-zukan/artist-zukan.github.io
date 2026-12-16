@@ -94,3 +94,14 @@ def rename(releases, titles):
         else:
             out[k] = r
     return list(out.values())
+
+
+def from_tracks(releases, tracks_of):
+    """題名だけローマ字で、中の曲は日本語（Palette → パレット）という作品を、曲名のほうに直す。"""
+    if _kks:
+        for r in releases:
+            if r["title"].isascii() and re.search("[A-Za-z]{2}", r["title"]):
+                ts = tracks_of(r)
+                hit = next((t for t in ts if JA.search(t) and (len(ts) == 1 or _same(r["title"], t))), None)
+                r["title"] = hit or r["title"]
+    return releases
