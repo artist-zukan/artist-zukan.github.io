@@ -185,5 +185,80 @@
    "url": "https://www.deezer.com/artist/4455107"
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-16",
+ "tracks": {
+  "1536782794": [
+   "I Got You Inside Out",
+   "I wanna Be With You",
+   "Cosmic Love",
+   "Just Go Up",
+   "Take A Little Bit Of My Love",
+   "Counting Down The Days",
+   "In Your Eyes",
+   "Margarita",
+   "You Are Love For Me",
+   "流れるままに〜落花流水〜",
+   "リフレイン"
+  ],
+  "1536783700": [
+   "Silent Moon",
+   "One More Chance",
+   "Saturday Nite",
+   "遠い夜明け",
+   "私にだけForever",
+   "I Love You",
+   "It's A Destiny",
+   "Moment Of Summer",
+   "It's A Party",
+   "It's Hard To Say Good-Bye 〜さよならは愛の言葉",
+   "Whisperin'",
+   "I Love You (English Version)",
+   "Easy Love"
+  ],
+  "1536783553": [
+   "Sweet Dreams",
+   "奇蹟だね",
+   "明日へ続く愛のために",
+   "Reservations For Two",
+   "Ai ga afureteru",
+   "Move On Up",
+   "悲しい現実",
+   "死んでもいい 〜nothing lasts forever",
+   "Smooth Sailing",
+   "EVERYTIME I THINK OF YOU",
+   "死んでもいい 〜nothing lasts forever (Single Version)"
+  ],
+  "1631776364": [
+   "雨が降ればいいのに",
+   "愛したいのに",
+   "私のために",
+   "主役の居ないテーブルで",
+   "風に吹かれて",
+   "虹を架けよう",
+   "もう誰も愛せない",
+   "もう一度",
+   "Everyday I love you",
+   "こんなにも幸せ",
+   "Whisper Whisper"
+  ],
+  "1536777011": [
+   "スノッブな夜へ",
+   "恋の横顔",
+   "Weekend Love",
+   "Love Song",
+   "とばしてTaxi Man",
+   "回転扉",
+   "Dancing Tonight",
+   "パーティーにひとり",
+   "Just a Joke",
+   "Last Woman"
+  ]
+ },
+ "album_names": {
+  "1536782794": "",
+  "1536783700": "",
+  "1536783553": "",
+  "1631776364": "",
+  "1536777011": ""
+ }
 }

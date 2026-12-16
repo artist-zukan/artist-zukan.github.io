@@ -2,11 +2,11 @@
  "id": 36,
  "name": "坂本真綾",
  "kana": "さかもと まあや",
- "roma": "Sakamoto Maaya",
+ "roma": "Maaya Sakamoto",
  "genres": [
   "ssw"
  ],
- "pref": null,
+ "pref": "東京都",
  "qid": "Q235216",
  "mbid": "b6c18308-82c7-4ec1-a42d-e8488bce6618",
  "added": "2026-12-16",
@@ -1508,19 +1508,27 @@
    ]
   }
  ],
- "icon": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051747a0c098b852dc2bc5faf410a",
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051747a0c098b852dc2bc5faf410a",
  "links": [
   {
    "type": "official",
-   "url": "http://www.jvcmusic.co.jp/maaya/"
+   "url": "http://www.jvcmusic.co.jp/maaya"
   },
   {
    "type": "x",
    "url": "https://x.com/maaya_ids"
   },
   {
+   "type": "instagram",
+   "url": "https://www.instagram.com/maayasakamoto_official/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@maayasakamoto_official"
+  },
+  {
    "type": "youtube",
-   "url": "https://www.youtube.com/maayasakamotoCh"
+   "url": "https://www.youtube.com/channel/UCjUuomyNoRHG3fwv8DHgWjw"
   },
   {
    "type": "spotify",
@@ -1541,9 +1549,13 @@
   {
    "type": "deezer",
    "url": "https://www.deezer.com/artist/4892953"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%9D%82%E6%9C%AC%E7%9C%9F%E7%B6%BE"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "deezer_tried": "2026-12-16",
  "deezer_id": 4892953,
  "jp_titles": {},

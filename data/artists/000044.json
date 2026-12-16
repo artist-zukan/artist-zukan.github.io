@@ -6,7 +6,7 @@
  "genres": [
   "ssw"
  ],
- "pref": null,
+ "pref": "徳島県",
  "qid": "Q29855173",
  "mbid": "66bdd1c9-d1c5-40b7-a487-5061fffbd87d",
  "added": "2026-12-16",
@@ -1663,11 +1663,15 @@
   },
   {
    "type": "x",
-   "url": "https://x.com/oo0eve0oo"
+   "url": "https://x.com/oO0Eve0Oo"
   },
   {
    "type": "instagram",
    "url": "https://www.instagram.com/eve_harapeco/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@nonsense_eye"
   },
   {
    "type": "youtube",
@@ -1708,9 +1712,13 @@
   {
    "type": "tidal",
    "url": "https://tidal.com/artist/10752170"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/Eve_%28%E6%AD%8C%E6%89%8B%29"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "tracks": {
   "6833893324": [
    "AIYOU",

@@ -158,5 +158,83 @@
  "deezer_tried": "2026-12-16",
  "deezer_id": 1597584,
  "jp_titles": {},
- "icon": "https://cdn-images.dzcdn.net/images/artist/1fdb11564847866c659db289d091a990/250x250-000000-80-0-0.jpg"
+ "icon": "https://cdn-images.dzcdn.net/images/artist/1fdb11564847866c659db289d091a990/250x250-000000-80-0-0.jpg",
+ "tracks": {
+  "1536379474": [
+   "I'm On Earth",
+   "金魚",
+   "サイハテ",
+   "Remember",
+   "Make Up",
+   "New Days",
+   "Come Now",
+   "Ice Way",
+   "Bridge To Heaven",
+   "Day Sleep",
+   "Chain Reaction",
+   "Amore",
+   "Star Pain",
+   "Harmony"
+  ],
+  "1591246642": [
+   "サイハテ",
+   "サイハテ(TOWA TEI REMIX)"
+  ],
+  "316116926": [
+   "B.B.W. remixed by The Apples in stereo",
+   "Freaky Rider remixed by Aa (a.k.a. Big A Little A)",
+   "C.Stereo remixed by Jimanica",
+   "ジョナサン remixed by Daedelus",
+   "Luminous Wind remixed by Kudu",
+   "Jet Coaster remixed by Salmon",
+   "ブルーのスワロー remixed by iLL",
+   "La La La remixed by GONNO",
+   "Long Hair remixed by Y.Sunahara",
+   "B.B.W. remixed by De De Mouse",
+   "Oct.24 remixed by Ametsub",
+   "C.Stereo remixed by Fumiya Tanaka"
+  ],
+  "485530287": [],
+  "1587822892": [
+   "Candy Girl",
+   "...Mr.X",
+   "Candy Girl remixed by TV ON THE RADIO",
+   "Coffee & SingingGirl!!! ～Relax for Daedelus remix"
+  ],
+  "1587822483": [
+   "サイコアメリカ",
+   "くたびれて",
+   "サイコアメリカ Remixed by Frank"
+  ],
+  "1587823220": [
+   "OVER YOU",
+   "世界のささやき",
+   "Rain song",
+   "I ラブ U",
+   "Freedom leaf",
+   "Coffee & SingingGirl!!!",
+   "7STARS",
+   "Mutter of Metal",
+   "ALABAMA",
+   "Chick, Shick Radio",
+   "Step by step",
+   "Sunburst"
+  ],
+  "1587823050": [
+   "Coffee & SingingGirl!!!",
+   "SUMMER",
+   "Coffee & SingingGirl!!! (Coffee remixed by moodman)",
+   "Coffee & SingingGirl!!! (Coffee remixed by broadcast)"
+  ]
+ },
+ "album_names": {
+  "1536379474": "",
+  "1591246642": "サイハテ",
+  "316116926": "",
+  "485530287": "",
+  "1587822892": "",
+  "1587822483": "サイコアメリカ",
+  "1587823220": "",
+  "1587823050": ""
+ }
 }

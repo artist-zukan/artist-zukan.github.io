@@ -80,5 +80,23 @@
  "deezer_tried": "2026-12-16",
  "deezer_id": 61882492,
  "jp_titles": {},
- "icon": "https://cdn-images.dzcdn.net/images/artist/b6b0d71365559178664049d623b5e80d/250x250-000000-80-0-0.jpg"
+ "icon": "https://cdn-images.dzcdn.net/images/artist/b6b0d71365559178664049d623b5e80d/250x250-000000-80-0-0.jpg",
+ "tracks": {
+  "1138225554": [
+   "Keep Your Head Up",
+   "Keep Your Head Up (House Remix)",
+   "Keep Your Head Up (インスト)",
+   "Keep Your Head Up (カラオケ)"
+  ],
+  "1055969464": [
+   "Just Do It Now",
+   "Just Do It Now(Dubstep Remix)",
+   "Just Do It Now(インスト)",
+   "Just Do It Now(カラオケ)"
+  ]
+ },
+ "album_names": {
+  "1138225554": "",
+  "1055969464": ""
+ }
 }

@@ -1,12 +1,12 @@
 {
  "id": 32,
  "name": "藍井エイル",
- "kana": "えいる",
- "roma": "Aoi Eir",
+ "kana": "あおい エイル",
+ "roma": "Eir Aoi",
  "genres": [
   "ssw"
  ],
- "pref": null,
+ "pref": "北海道",
  "qid": "Q4021857",
  "mbid": "9e190e5d-3612-43c6-9381-d4972efca5c3",
  "added": "2026-12-16",
@@ -1200,11 +1200,11 @@
  "links": [
   {
    "type": "official",
-   "url": "https://aoieir.jp/"
+   "url": "http://www.aoieir.com/"
   },
   {
    "type": "official",
-   "url": "http://www.aoieir.com/"
+   "url": "https://aoieir.jp/"
   },
   {
    "type": "ameblo",
@@ -1257,9 +1257,13 @@
   {
    "type": "soundcloud",
    "url": "https://soundcloud.com/eir-aoi-official"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E8%97%8D%E4%BA%95%E3%82%A8%E3%82%A4%E3%83%AB"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "deezer_tried": "2026-12-16",
  "deezer_id": 8002046,
  "jp_titles": {},

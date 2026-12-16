@@ -6,7 +6,7 @@
  "genres": [
   "ssw"
  ],
- "pref": null,
+ "pref": "神奈川県",
  "qid": "Q2761128",
  "mbid": "2e178faf-fbe6-44b3-8339-1b13e8ecc754",
  "added": "2026-12-16",
@@ -1685,7 +1685,7 @@
  "links": [
   {
    "type": "official",
-   "url": "https://anri-music.com/"
+   "url": "http://anri-music.com/"
   },
   {
    "type": "x",
@@ -1726,9 +1726,13 @@
   {
    "type": "tidal",
    "url": "https://tidal.com/artist/18531100"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E6%9D%8F%E9%87%8C"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "deezer_tried": "2026-12-16",
  "deezer_id": 4552301,
  "jp_titles": {},
