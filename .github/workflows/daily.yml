@@ -1,7 +1,11 @@
 name: 毎日の収集と公開
 on:
   schedule:
-    - cron: "23 18 * * *"   # 毎日 3:23（日本時間）
+    # GitHubの定時実行は遅れたり抜けたりするので、1日4回の枠を置き、その日まだなら動かす（日本時間 3:23 / 5:41 / 8:07 / 12:52）
+    - cron: "23 18 * * *"
+    - cron: "41 20 * * *"
+    - cron: "7 23 * * *"
+    - cron: "52 3 * * *"
   workflow_dispatch:
     inputs:
       new:
@@ -19,7 +23,22 @@ concurrency:
   group: daily
   cancel-in-progress: false
 jobs:
+  check:
+    runs-on: ubuntu-latest
+    outputs:
+      go: ${{ steps.c.outputs.go }}
+    steps:
+      - uses: actions/checkout@v7
+      - id: c
+        name: 今日の収集がまだか確かめる
+        env:
+          EVENT: ${{ github.event_name }}
+        run: |
+          last=$(python3 -c "import json;print(json.load(open('data/status.json'))['date'])" 2>/dev/null || true)
+          if [ "$EVENT" = schedule ] && [ "$last" = "$(TZ=Asia/Tokyo date +%F)" ]; then echo "go=no" >> "$GITHUB_OUTPUT"; else echo "go=yes" >> "$GITHUB_OUTPUT"; fi
   run:
+    needs: check
+    if: needs.check.outputs.go == 'yes'
     runs-on: ubuntu-latest
     timeout-minutes: 75
     environment:
@@ -27,6 +46,8 @@ jobs:
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
+        with:
+          ref: main
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"

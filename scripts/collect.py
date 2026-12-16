@@ -507,10 +507,10 @@ def main():
     write_checklist(load_artists())
     skip_path.write_text(json.dumps(sorted(skipped)), "utf-8")
     print(f"完了: 追加 {added} / 更新 {refreshed} / 合計 {len(artists)} / 通信エラー {len(errors)}")
+    if added == refreshed == 0 and errors:
+        sys.exit("1件も取得できませんでした: " + ", ".join(sorted(set(errors))))      # 日付を進めないので、次の枠でやり直す
     (DATA / "status.json").write_text(json.dumps({"date": TODAY, "added": added, "refreshed": refreshed,
         "total": len(artists), "errors": len(errors)}, ensure_ascii=False), "utf-8")
-    if added == refreshed == 0 and errors:
-        sys.exit("1件も取得できませんでした: " + ", ".join(sorted(set(errors))))
 
 
 if __name__ == "__main__":
