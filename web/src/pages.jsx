@@ -1,4 +1,4 @@
-import { useContext, useEffect, useMemo, useState } from 'react'
+import { useContext, useEffect, useMemo, useRef, useState } from 'react'
 import { getIndex, indexNow } from './router.js'
 import { Avatar, Icon, ICON, Link, Nav, Out, Sheet, morph, toggleFav, useFavs } from './ui.jsx'
 
@@ -144,6 +144,35 @@ export function Home({ data, hydrating }) {
   )
 }
 
+// YouTube公式の操作用スクリプト。動画が画面に近づいた時に一度だけ読み込む
+let api
+const youtubeApi = () => (api ??= new Promise((ok, ng) => {
+  if (window.YT?.Player) return ok(window.YT)
+  window.onYouTubeIframeAPIReady = () => ok(window.YT)
+  document.head.append(Object.assign(document.createElement('script'), { src: 'https://www.youtube.com/iframe_api', onerror: () => { api = null; ng() } }))
+}))
+
+// 最新の動画。外部サイトでの再生が許可されていない動画は、自動で次へ進む
+function YouTube({ channel, origin }) {
+  const ref = useRef(null)
+  useEffect(() => {
+    let live = true, skips = 0
+    const seen = new IntersectionObserver(([x]) => {
+      if (!x.isIntersecting) return
+      seen.disconnect()
+      youtubeApi().then((YT) => live && new YT.Player(ref.current, { events: {
+        onError: (ev) => { if (live && skips++ < 10) ev.target.nextVideo() },
+        onStateChange: (ev) => { if (ev.data === 1) skips = 0 },
+      } })).catch(() => {})
+    }, { rootMargin: '400px' })
+    seen.observe(ref.current)
+    return () => { live = false; seen.disconnect() }
+  }, [channel])
+  return <iframe key={channel} ref={ref} id={`yt-${channel}`} className="yt" title="YouTubeの最新動画" loading="lazy"
+    src={`https://www.youtube-nocookie.com/embed/videoseries?list=UU${channel.slice(2)}&enablejsapi=1&playsinline=1&origin=${encodeURIComponent(origin)}`}
+    allow="autoplay; encrypted-media; fullscreen; picture-in-picture" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen />
+}
+
 export function Artist({ data: a }) {
   const { site } = useContext(Nav)
   const [sheet, setSheet] = useState(null), [insta, setInsta] = useState(false), [every, setEvery] = useState(false)
@@ -173,8 +202,7 @@ export function Artist({ data: a }) {
       {(e.spotify || e.youtube || e.instagram) && <section><h2>まずは聴いてみる</h2>
         <div className="embeds">
           {e.spotify && <iframe title="Spotifyプレーヤー" loading="lazy" height="352" src={`https://open.spotify.com/embed/artist/${e.spotify}`} allow="encrypted-media; fullscreen" />}
-          {e.youtube && <iframe className="yt" title="YouTubeの最新動画" loading="lazy" src={`https://www.youtube-nocookie.com/embed/videoseries?list=UU${e.youtube.slice(2)}`}
-            allow="encrypted-media; fullscreen; picture-in-picture" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen />}
+          {e.youtube && <YouTube channel={e.youtube} origin={site.origin} />}
           {e.instagram && (insta ? <div className="ig"><iframe title="Instagram" src={`https://www.instagram.com/${e.instagram}/embed/`} /></div>
             : <button type="button" className="btn wide" onClick={() => setInsta(true)}><Icon name="camera" />Instagramをここに表示</button>)}
         </div></section>}
