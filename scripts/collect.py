@@ -201,6 +201,25 @@ def itunes_albums(aid):
             if x.get("wrapperType") == "collection" and str(x.get("artistId")) == str(aid)]
 
 
+def picked_albums(ids):
+    """別の人の曲も混ざっているページから、本人の作品だけを番号で選んで取る。"""
+    r = get("https://itunes.apple.com/lookup", {"id": ",".join(map(str, ids)), "country": "jp", "lang": "ja_jp"})
+    return [x for x in (r or {}).get("results", []) if x.get("wrapperType") == "collection"]
+
+
+def add_works(rel, works):
+    """手で確かめた作品を足す。同じ題名があればリンクだけ補う。"""
+    for w in works:
+        hit = next((r for r in rel if norm(r["title"]) == norm(w["title"])), None)
+        if not hit:
+            hit = {"title": w["title"], "kind": w.get("kind", "Single"), "date": w.get("date", ""), "links": []}
+            rel.append(hit)
+        for u in w.get("links", []):
+            add_link(hit["links"], u)
+        hit["links"].sort(key=lambda l: ORDER[l["type"]])
+    return sorted(rel, key=lambda r: (r["date"], r["title"]), reverse=True)
+
+
 def find_apple(names, works):
     """名前と代表曲の両方が一致する、Apple Musicのアーティスト番号。同名の別人を拾わないための照合。"""
     ids = []
@@ -394,8 +413,10 @@ def enrich(a):
     apple = []
     for i in [aid] if aid else a.get("apple_ids", []):
         apple += attempt(itunes_albums, i, default=[])
+    if a.get("apple_albums"):
+        apple += attempt(picked_albums, a["apple_albums"], default=[])
     rel = merge_releases(groups, rlinks, apple)
-    rel = jp_titles({**a, "releases": []}, rel)
+    rel = add_works(jp_titles({**a, "releases": []}, rel), a.get("extra_works", []))
     a["releases"] = rel if len(rel) >= len(old.get("releases", [])) * 0.7 else old["releases"]
     sid = next((spotify_id(l["url"]) for l in links if l["type"] == "spotify" and spotify_id(l["url"])), None)
     if sid:
@@ -567,7 +588,7 @@ def manual_entries(artists, next_id):
         page_id = e.get("id") or next((x["id"] for x in artists if e.get("qid") and x.get("qid") == e["qid"]), None)
         try:
             n += apply_submission(artists, s, next_id + n, page_id, e.get("qid"),
-                                  {k: e[k] for k in ("aka", "works") if e.get(k)})
+                                  {k: e[k] for k in ("aka", "works", "apple_albums", "extra_works") if e.get(k)})
         except Exception as x:
             print(f"  ! 手動の追加: {type(x).__name__}: {x}")
             continue

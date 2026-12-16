@@ -104,6 +104,8 @@ for k, n, r, want in [("まつもと ひでと", "Hide", "Hide", 0), ("いしは
     assert common.kana_fits(k, n, r) == bool(want), (k, n)
 s = c.parse_issue("### アーティスト名\n\n見本\n\n### よみがな\n\n_No response_\n\n### リンク\n\nhttps://lit.link/a\nhttps://a.example/")
 assert s["name"] == "見本" and s["kana"] is None and [l["type"] for l in s["submitted_links"]] == ["litlink", "official"], s
+w = c.add_works([{"title": "ある曲", "date": "2020-01-01", "kind": "Single", "links": []}], [{"title": "昔の曲", "date": "2018-06", "links": ["https://open.spotify.com/album/6kwV2EcnjRceVUUFL98Zxt", "https://www.youtube.com/watch?v=EHc1RZ2eH0M"]}])
+assert [x["title"] for x in w] == ["ある曲", "昔の曲"] and len(w[1]["links"]) == 2, w
 import titles
 R = lambda t, d="2020-01-01", l="apple": {"title": t, "date": d, "kind": "Single", "links": [{"type": l, "url": "https://a.example/" + l}]}
 got = titles.fold([R("Himawari No Yakusoku"), R("ひまわりの約束", l="spotify"), R("Rain"), R("雨のち晴れ", "2020-01-02"), R("Live Vol. 1", "2020-01-03"), R("ライブ vol.2", "2020-01-03")])
