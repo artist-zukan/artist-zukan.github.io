@@ -519,6 +519,10 @@ def fetch_approved(url):
         return list(csv.DictReader(io.StringIO(r.read().decode("utf-8-sig"))))
 
 
+# 申請フォームの質問の書き出し → ページに出す見出し
+VOICE = {"歌い始めた": "歌い始めたきっかけ", "最初に聴いて": "最初に聴いてほしい1曲", "ステージを降り": "ステージを降りると、どんな人？"}
+
+
 def parse_row(row):
     """見出しは前方一致で読む（フォーム側で補足を書き足しても動くように）。"""
     col = lambda k: next(((v or "").strip() for h, v in row.items() if h and h.strip().startswith(k)), "")
@@ -528,7 +532,8 @@ def parse_row(row):
     pref = re.search(r"北海道|東京都|京都府|大阪府|[一-龠]{2,3}県", col("出身"))
     page = re.search(r"/artist/(\d+)", col("掲載ページ"))
     return {"name": col("アーティスト名").split("\n")[0][:80], "kana": to_hira(col("よみがな").split("\n")[0])[:80],
-            "pref": pref.group(0) if pref else "", "submitted_links": links}, col("依頼"), int(page.group(1)) if page else None
+            "pref": pref.group(0) if pref else "", "submitted_links": links,
+            "voice": [[q, col(k)[:600]] for k, q in VOICE.items() if col(k)]}, col("依頼"), int(page.group(1)) if page else None
 
 
 def remove(artists, a):
@@ -561,7 +566,7 @@ def form_submissions(artists, next_id):
                 if page_id and not same_artist(artists, s, page_id):
                     print("  ! 修正依頼の対象ページが見つかりません")
                     continue
-                n += apply_submission(artists, s, next_id + n, page_id)
+                n += apply_submission(artists, s, next_id + n, page_id, extra={"voice": s["voice"]} if s["voice"] else None)
             else:
                 continue
         except Exception as e:

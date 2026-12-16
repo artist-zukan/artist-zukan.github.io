@@ -126,6 +126,10 @@ export function Home({ data, hydrating }) {
           <ul className="rail">{data.recent.map((a) => (
             <li key={a.i}><Link to={`artist/${a.i}/`} className="card tile" onOpen={morph}><Avatar id={a.i} name={a.n} icon={a.v} size="l" />
               <b>{a.n}</b><small>{[a.p, a.y.slice(0, 4)].filter(Boolean).join(' ・ ')}</small></Link></li>))}</ul></section>
+        {data.faces?.length > 0 && <section><div className="head"><h2>この人を知る</h2><span className="count">日替わり</span></div>
+          <ul className="list">{data.faces.map((a) => (
+            <li key={a.i}><Link to={`artist/${a.i}/`} className="card row" onOpen={morph}><Avatar id={a.i} name={a.n} icon={a.v} />
+              <span className="grow"><b>{a.n}</b><small>{a.t}</small></span><Icon name="next" /></Link></li>))}</ul></section>}
         {data.news.length > 0 && <section><div className="head"><h2>新作</h2><span className="count">最近リリースされた作品</span></div>
           <NewsList items={data.news} withDate /><Link to="new/" className="btn wide more">新作をもっと見る</Link></section>}
       </>}
@@ -181,6 +185,7 @@ function YouTube({ channel, origin }) {
       src={`https://www.youtube-nocookie.com/embed/videoseries?list=${LISTS[n]}${channel.slice(2)}&enablejsapi=1&playsinline=1&origin=${encodeURIComponent(origin)}`}
       allow="autoplay; encrypted-media; fullscreen; picture-in-picture" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen />}
     <Out className="btn wide" href={video && n < LISTS.length ? `https://www.youtube.com/watch?v=${video}` : `https://www.youtube.com/channel/${channel}`}><Icon name="video" />{video && n < LISTS.length ? 'この動画をYouTubeで見る' : 'YouTubeで見る'}</Out>
+    <Out className="btn wide" href={`https://www.youtube.com/channel/${channel}/shorts`}><Icon name="video" />ショート動画をYouTubeで見る</Out>
   </div>
 }
 
@@ -210,6 +215,11 @@ export function Artist({ data: a }) {
         <ul className="linkgrid">{links.map((l) => (
           <li key={l.u}><Out href={l.u} className="card linkbtn"><Icon name={ICON[l.t] ?? 'globe'} /><span><b>{l.l}</b>{(twice(l.t) || l.s[0] === '@') && <small>{l.s}</small>}</span></Out></li>))}</ul>
       </section>
+      {(a.voice?.length > 0 || a.note || a.arts?.length > 0) && <section><h2>この人を知る</h2><div className="stack">
+        {a.voice?.length > 0 && <dl className="card voice">{a.voice.map(([q, t]) => <div key={q}><dt>{q}</dt><dd>{t}</dd></div>)}<p className="note">本人の回答</p></dl>}
+        {a.note && <div className="card voice"><p>{a.note}</p><p className="note">編集部のひとこと</p></div>}
+        {a.arts?.map((x) => <Out key={x.u} href={x.u} className="card row"><Icon name="book" /><span className="grow"><b>{x.t}</b><small>{[x.m, x.y && `${x.y}年`].filter(Boolean).join(' ・ ')}</small></span><Icon name="next" /></Out>)}
+      </div></section>}
       {(e.spotify || e.youtube || e.instagram) && <section><h2>まずは聴いてみる</h2>
         <div className="embeds">
           {e.spotify && <iframe title="Spotifyプレーヤー" loading="lazy" height="352" src={`https://open.spotify.com/embed/artist/${e.spotify}`} allow="encrypted-media; fullscreen" />}

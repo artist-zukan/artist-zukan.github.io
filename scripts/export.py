@@ -27,6 +27,13 @@ def slim(links):
     return [{"t": l["type"], "l": LABEL[l["type"]], "g": GROUP[l["type"]], "u": l["url"], "s": short(l["url"])} for l in ls]
 
 
+def about(a, people):
+    """人となり: 本人の言葉（申請フォーム）、編集部のひとこと、取材記事（題名は載せず、自前の紹介文とリンクだけ）。"""
+    p = people.get(str(a["id"]), {})
+    return {"voice": a.get("voice", []), "note": p.get("note", ""),
+            "arts": [{"t": x["about"], "m": x["media"], "y": str(x.get("year") or ""), "u": x["url"]} for x in p.get("articles", []) if safe_url(x["url"])]}
+
+
 def detail(a):
     first = lambda fn: next((fn(l["url"]) for l in a["links"] if fn(l["url"])), None)
     ig = first(lambda u: (re.fullmatch(r"https://www\.instagram\.com/([\w.]+)/?", u) or [None, None])[1])
@@ -43,6 +50,8 @@ def main():
     names = json.loads((DATA / "titles.json").read_text("utf-8")) if (DATA / "titles.json").exists() else {}
     for a in arts:      # 元データはそのまま残し、見せる時だけ整える
         a["releases"] = fold(rename(a["releases"], names.get(str(a["id"]))))
+    people = json.loads((DATA / "people.json").read_text("utf-8")) if (DATA / "people.json").exists() else {}
+    life = {a["id"]: about(a, people) for a in arts}
     index = [{"i": a["id"], "n": a["name"], "k": a.get("kana") or "", "r": a.get("roma") or "", "a": " ".join(a.get("aka", [])),
               "w": row_of(a.get("kana"), a["name"], a.get("roma")), "p": a.get("pref") or "", "g": a["genres"],
               "v": safe_url(a.get("icon")) or "", "y": max([r["date"] for r in a["releases"]], default=""), "d": a["added"]}
@@ -51,6 +60,12 @@ def main():
     since = (today - dt.timedelta(days=120)).isoformat()
     news = [{"i": a["id"], "n": a["name"], "v": safe_url(a.get("icon")) or "", "t": r["title"], "k": r["kind"], "d": r["date"], "l": slim(r["links"])}
             for a in arts for r in a["releases"] if len(r["date"]) == 10 and since <= r["date"] <= today.isoformat()]
+    # トップに出す「人となり」。日ごとに顔ぶれを入れ替える
+    faces = [{"i": a["id"], "n": a["name"], "v": safe_url(a.get("icon")) or "", "t": w["voice"][0][1][:60] if w["voice"] else w["note"][:60] or w["arts"][0]["t"],
+              "m": "本人の言葉" if w["voice"] else "編集部のひとこと" if w["note"] else "取材記事"}
+             for a in arts if any((w := life[a["id"]]).values())]
+    k = today.toordinal() * 4 % max(len(faces), 1)
+    faces = (faces[k:] + faces[:k])[:4]
     best = {}       # 同じ日の「夜鷹」と「夜鷹 - Yodaka」は、リンクの多いほうだけ残す
     for x in news:
         x["t"] = plain_title(x["t"])
@@ -65,7 +80,7 @@ def main():
     out.write_text(json.dumps({"site": {"name": S["site_name"], "tagline": S["tagline"], "origin": ORIGIN, "base": BASE, "repo": REPO, "form": safe_url(S.get("form_url")) or "",
         "genres": [{"key": g["key"], "label": g["label"]} for g in S["genres"]],
         "updated": json.loads(st.read_text("utf-8"))["date"] if st.exists() else ""},
-        "index": index, "news": news[:200], "artists": [detail(a) for a in arts]}, ensure_ascii=False), "utf-8")
+        "index": index, "faces": faces, "news": news[:200], "artists": [{**detail(a), **life[a["id"]]} for a in arts]}, ensure_ascii=False), "utf-8")
     print(f"{len(arts)}組 → {ORIGIN}{BASE}")
 
 

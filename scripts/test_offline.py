@@ -69,11 +69,11 @@ with tempfile.TemporaryDirectory() as t:
 
     # 申請フォーム: 新規、同じ行の再取り込み、修正、削除
     row = lambda **k: {"依頼の種類": "新しく載せたい", "アーティスト名（必須）": "", "よみがな": "", "出身の都道府県": "", "リンク": "", "掲載ページのURL": "", **k}
-    rows = [row(**{"アーティスト名（必須）": "路上 歌", "よみがな": "ロジョウ ウタ", "出身の都道府県": "三重県", "リンク": "https://x.com/rojo\nhttps://lit.link/rojo"})]
+    rows = [row(**{"アーティスト名（必須）": "路上 歌", "よみがな": "ロジョウ ウタ", "出身の都道府県": "三重県", "リンク": "https://x.com/rojo\nhttps://lit.link/rojo", "歌い始めたきっかけは？": "駅前で聴いた歌", "ステージを降りると、どんな人？": ""})]
     c.CONFIG["approved_csv"] = "x"; c.fetch_approved = lambda url: rows
     c.main(); c.main()
     b = [x for x in c.load_artists() if x["id"] == 2]
-    assert len(c.load_artists()) == 2 and b[0]["name"] == "路上 歌" and b[0]["kana"] == "ろじょう うた" and b[0]["pref"] == "三重県", b
+    assert len(c.load_artists()) == 2 and b[0]["name"] == "路上 歌" and b[0]["kana"] == "ろじょう うた" and b[0]["pref"] == "三重県" and b[0]["voice"] == [["歌い始めたきっかけ", "駅前で聴いた歌"]], b
     rows.append(row(**{"依頼の種類": "掲載内容を直したい", "アーティスト名（必須）": "見本 うた子", "よみがな": "みほん うたよ", "掲載ページのURL": "https://artist-zukan.github.io/artist/1/"}))
     c.main()
     assert next(x for x in c.load_artists() if x["id"] == 1)["kana"] == "みほん うたよ"
