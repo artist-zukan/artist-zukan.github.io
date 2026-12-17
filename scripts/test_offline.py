@@ -1,5 +1,5 @@
 """通信なしの動作確認。架空のアーティストで収集から書き出しの手前までを通す。"""
-import sys, tempfile
+import json, sys, tempfile
 from pathlib import Path
 import common, collect as c
 
@@ -140,3 +140,9 @@ got = titles.fold([R("Himawari No Yakusoku"), R("ひまわりの約束", l="spot
 assert [x["title"] for x in got] == ["ひまわりの約束", "Rain", "雨のち晴れ", "Live Vol. 1", "ライブ vol.2"] and len(got[0]["links"]) == 2, got
 assert [x["title"] for x in titles.rename([R("Ai?Fuon")], {"AI?FUON": "愛?不穏"})] == ["愛?不穏"]
 print("テストOK")
+
+# 会場の住所やサイトがまだ無い予定のお知らせ(失敗にはしない)。公式サイトで確かめて data/live.json に足す
+_ev = [e for x in json.loads((Path(__file__).resolve().parent.parent / "data/live.json").read_text()).values() for e in x.get("events", []) if e.get("venue")]
+_ok = {e["venue"] for e in _ev if e.get("address")}
+if _no := sorted({e["venue"] for e in _ev} - _ok):
+    print("お知らせ：住所（address）と公式サイト（venue_url）を調べて足してほしい会場:", "、".join(_no))

@@ -117,7 +117,7 @@ def youtube_channel(url):
 
 def add_link(links, url, default=None):
     c = classify(url, default)
-    if not c or re.search(r"(^|\.)(lineblog\.me|plus\.google\.com|vine\.co|ustream\.tv)$", urlparse(url).hostname.lower()):
+    if not c or re.search(r"(^|\.)(lineblog\.me|plus\.google\.com|vine\.co|ustream\.tv|tosp\.co\.jp)$", urlparse(url).hostname.lower()):
         return      # 分類できないもの、終了したサービス
     key, u = c
     canon = lambda s: re.sub(r"^https?://(www\.)?", "", s).rstrip("/").lower()
