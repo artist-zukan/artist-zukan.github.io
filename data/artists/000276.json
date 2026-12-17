@@ -2,11 +2,11 @@
  "id": 276,
  "name": "もんたよしのり",
  "kana": "もんた よしのり",
- "roma": "Monta Yoshinori",
+ "roma": "Yoshinori Monta",
  "genres": [
   "ssw"
  ],
- "pref": null,
+ "pref": "兵庫県",
  "qid": "Q11280215",
  "mbid": "3cc033f4-765d-44fc-b136-321b791e71bc",
  "added": "2026-12-16",
@@ -121,14 +121,18 @@
   },
   {
    "type": "apple",
-   "url": "https://music.apple.com/jp/artist/341403512"
+   "url": "https://music.apple.com/jp/artist/405896313"
   },
   {
    "type": "deezer",
    "url": "https://www.deezer.com/artist/4898193"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%82%E3%82%93%E3%81%9F%E3%82%88%E3%81%97%E3%81%AE%E3%82%8A"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "deezer_tried": "2026-12-16",
  "deezer_id": 4898193,
  "jp_titles": {},
@@ -213,5 +217,6 @@
   "1751459451": "夏女ソニア",
   "1714850552": "",
   "1723424544": "どこへもゆきたくないな"
- }
+ },
+ "passed": true
 }

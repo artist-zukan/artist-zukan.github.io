@@ -1,12 +1,12 @@
 {
  "id": 268,
- "name": "富田裕子",
- "kana": null,
- "roma": "Tomita Yuko",
+ "name": "とみたゆう子",
+ "kana": "とみた ゆうこ",
+ "roma": "Yūko Tomita",
  "genres": [
   "ssw"
  ],
- "pref": null,
+ "pref": "愛知県",
  "qid": "Q17222543",
  "mbid": "569887a0-fd34-49e5-8663-3a80af359448",
  "added": "2026-12-16",
@@ -78,8 +78,13 @@
    "links": []
   }
  ],
- "links": [],
- "updated": "2026-12-16",
+ "links": [
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%81%A8%E3%81%BF%E3%81%9F%E3%82%86%E3%81%86%E5%AD%90"
+  }
+ ],
+ "updated": "2026-12-17",
  "deezer_tried": "2026-12-16",
  "apple_tried": "2026-12-17"
 }

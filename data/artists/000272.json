@@ -2,26 +2,15 @@
  "id": 272,
  "name": "濱田金吾",
  "kana": "はまだ きんご",
- "roma": "Hamada Kingo",
+ "roma": "Kingo Hamada",
  "genres": [
   "ssw"
  ],
- "pref": null,
+ "pref": "東京都",
  "qid": "Q11566242",
  "mbid": "a5763091-3ebf-4604-8c01-94ffbd085703",
  "added": "2026-12-16",
  "releases": [
-  {
-   "title": "Golden Best Kingo Hamada Best Collection: Moon Years",
-   "kind": "Album",
-   "date": "2025-07-30",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/golden-best-kingo-hamada-best-collection-moon-years/1825596558"
-    }
-   ]
-  },
   {
    "title": "“INK BLUE” best AOR selection 作曲は全て濱田金吾",
    "kind": "Album",
@@ -75,10 +64,6 @@
      "url": "https://open.spotify.com/album/0xCcYdyj39O1vzU6XLlZRJ"
     },
     {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/fall-in-love/720293184"
-    },
-    {
      "type": "deezer",
      "url": "https://www.deezer.com/album/53662322"
     }
@@ -100,17 +85,6 @@
     {
      "type": "deezer",
      "url": "https://www.deezer.com/album/53638152"
-    }
-   ]
-  },
-  {
-   "title": "Mugshot (2020 Remastered)",
-   "kind": "Album",
-   "date": "1983-08-24",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/mugshot-2020-remastered/1556669536"
     }
    ]
   },
@@ -161,17 +135,6 @@
     {
      "type": "tidal",
      "url": "https://tidal.com/album/100420958"
-    }
-   ]
-  },
-  {
-   "title": "Midnight Crusin' (2020 Remastered)",
-   "kind": "Album",
-   "date": "1982-10-21",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/midnight-crusin-2020-remastered/1556453123"
     }
    ]
   },
@@ -256,12 +219,20 @@
    "url": "https://kingohamada.com/"
   },
   {
+   "type": "facebook",
+   "url": "https://www.facebook.com/kingo.hamada.3"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCyAhDMyAbZImeHU_DiV-wfA"
+  },
+  {
    "type": "spotify",
    "url": "https://open.spotify.com/artist/2FdiOm1d5IVBdLlobhzlTF"
   },
   {
    "type": "apple",
-   "url": "https://music.apple.com/jp/artist/75155796"
+   "url": "https://music.apple.com/jp/artist/220141687"
   },
   {
    "type": "ytmusic",
@@ -278,9 +249,13 @@
   {
    "type": "tidal",
    "url": "https://tidal.com/artist/12627"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E6%BF%B1%E7%94%B0%E9%87%91%E5%90%BE"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "tracks": {
   "1825596558": [
    "midnight cruisin' (2025 Remaster)",
