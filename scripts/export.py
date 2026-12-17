@@ -4,7 +4,7 @@ import hashlib
 import os
 from urllib.parse import unquote
 from common import *
-from titles import fold, from_names, rename, unite
+from titles import fold, from_names, rename, unite, yomi
 
 S = CONFIG
 REPO = os.environ.get("GITHUB_REPOSITORY", "artist-zukan/artist-zukan.github.io")
@@ -247,7 +247,7 @@ def main():
     since3 = f"{today.year - 3}{today.isoformat()[4:]}"
     now = lambda a: not a.get("passed") and not a.get("ended") and max([r["date"] for r in a["releases"]], default="") >= since3      # いま活動している人
     staff = lambda a: " ".join(list(dict.fromkeys(n for n in a.get("credit_ids", {}) if norm(n) != norm(a["name"])))[:60])
-    index = [{"i": a["id"], "n": a["name"], "k": a.get("kana") or "", "r": a.get("roma") or "", "a": " ".join(a.get("aka", [])),
+    index = [{"i": a["id"], "n": a["name"], "k": a.get("kana") or "", "r": a.get("roma") or "", "a": " ".join(x for n in a.get("aka", []) for x in (n, yomi(n)) if x), **({"old": a["aka"]} if a.get("aka") else {}),
               "w": row_of(a.get("kana"), a["name"], a.get("roma")), "p": a.get("pref") or "", "g": a["genres"],
               "v": safe_url(a.get("icon")) or "", "y": max([r["date"] for r in a["releases"]], default=""), "d": a["added"], **({"u": 1} if now(a) else {}),
               **({"s": x} if (x := " ".join([words(life[a["id"]]), *(u["name"] for u in a.get("units", [])), staff(a)]).strip()) else {}), **({"t": t} if (t := life[a["id"]]["tags"]) else {})}

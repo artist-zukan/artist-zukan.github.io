@@ -118,3 +118,8 @@ def unite(releases):
         else:
             out.setdefault(norm(r["title"]), []).append(r)
     return sorted((r for rs in out.values() for r in rs), key=lambda r: (r["date"], r["title"]), reverse=True)
+
+
+def yomi(name):
+    """旧名義を、よみがなでも探せるように。「中村舞子」→「なかむらまいこ」"""
+    return "".join(x["hira"] for x in _kks.convert(name)) if _kks and re.search(r"[一-龥]", name) else ""

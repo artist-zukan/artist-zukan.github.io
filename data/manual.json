@@ -207,8 +207,17 @@
    "Answer"
   ],
   "links": [
+   "https://open.spotify.com/artist/5EWSKhcaz6vJKeV9ftqTkH",
    "https://x.com/mame_no_yomi",
    "https://www.instagram.com/mame_no_yomi/"
+  ],
+  "id": 132,
+  "extra_works": [
+   {
+    "title": "人生予約",
+    "kind": "Single",
+    "date": "2022-02-27"
+   }
   ]
  },
  {
@@ -807,5 +816,36 @@
    "https://www.instagram.com/niiyamashioriofficial/"
   ],
   "id": 106
+ },
+ {
+  "name": "まつりか",
+  "kana": "まつりか",
+  "links": [
+   "https://www.youtube.com/channel/UCtexqBzLunCuf3Ymz-wE1Cg",
+   "https://www.instagram.com/jsmn_jakajaka/",
+   "https://www.tiktok.com/@jsmn_jakajaka"
+  ]
+ },
+ {
+  "name": "risa",
+  "kana": "りさ",
+  "pref": "鹿児島県",
+  "works": [
+   "かいほう",
+   "解放"
+  ],
+  "links": [
+   "https://www.instagram.com/riryyyy25/"
+  ],
+  "shops": [
+   "https://riiiisa.thebase.in/"
+  ],
+  "extra_works": [
+   {
+    "title": "かいほう",
+    "kind": "Album",
+    "date": "2021-04"
+   }
+  ]
  }
 ]

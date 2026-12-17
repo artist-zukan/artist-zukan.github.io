@@ -24,7 +24,7 @@ const sub = (a) => [a.p, a.y && `最新作 ${a.y.slice(0, 4)}年`].filter(Boolea
 const Row = ({ a, hit }) => (
   <li><Link to={`artist/${a.i}/`} className="card row" onOpen={morph}>
     <Avatar id={a.i} name={a.n} icon={a.v} />
-    <span className="grow"><b>{a.n}</b><small>{sub(a)}</small>{hit && <small className="hit">{hit}</small>}</span><Icon name="next" />
+    <span className="grow"><b>{a.n}</b>{a.old && <small>旧名義：{a.old.join('、')}</small>}<small>{sub(a)}</small>{hit && <small className="hit">{hit}</small>}</span><Icon name="next" />
   </Link></li>
 )
 // 一覧の見せ方: 名前を読む「リスト」と、写真が並ぶ「タイル」。選んだほうを、この端末で覚えておく
