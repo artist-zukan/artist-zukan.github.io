@@ -239,5 +239,17 @@
    }
   ],
   "events": []
+ },
+ "青山楓": {
+  "name": "青山楓",
+  "style": "",
+  "streams": [
+   {
+    "app": "stand.fm",
+    "when": "",
+    "url": "https://stand.fm/channels/5fe84bb11f63b1cf681a1d0e"
+   }
+  ],
+  "events": []
  }
 }
