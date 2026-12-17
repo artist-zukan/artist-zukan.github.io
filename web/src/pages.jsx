@@ -83,7 +83,7 @@ function Live({ a }) {
     <section><h2>ライブ</h2><div className="stack">
       {l.style && <div className="card voice"><p><b>いまの活動</b><br />{l.style}</p></div>}
       {l.ev?.length > 0 && <ul className="list">{l.ev.map((g) => <Gig key={g.d + g.t} g={g} />)}</ul>}
-      {l.page && <Out href={l.page} className="btn wide"><Icon name="clock" />公式のライブ予定を見る</Out>}
+      {l.page && <Out href={l.page} className="btn wide"><Icon name="clock" />{/^https:\/\/x\.com\//.test(l.page) ? '最新の告知を本人のXで見る' : '公式のライブ予定を見る'}</Out>}
       <button type="button" className="btn wide" onClick={() => setSheet(true)}><Icon name="ticket" />チケットをさがす</button>
       {l.c && <p className="note">{l.c.replaceAll('-', '/')} に確認。日時や会場は変わることがあるので、出かける前に公式の案内を確かめてください。</p>}
     </div>

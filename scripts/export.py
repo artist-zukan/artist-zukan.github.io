@@ -135,6 +135,8 @@ def main():
     for a in arts:
         if x := live(a, lives, picked, today):
             life[a["id"]]["live"] = x
+            if "路上" in x.get("style", "") and "路上ライブ" not in life[a["id"]]["tags"]:
+                life[a["id"]]["tags"] = [*life[a["id"]]["tags"], "路上ライブ"]      # キーワード検索でも見つかるように
     gigs = sorted(({"i": a["id"], "n": a["name"], "v": safe_url(a.get("icon")) or "", **e} for a in arts for e in life[a["id"]].get("live", {}).get("ev", [])), key=lambda e: e["d"])
     index = [{"i": a["id"], "n": a["name"], "k": a.get("kana") or "", "r": a.get("roma") or "", "a": " ".join(a.get("aka", [])),
               "w": row_of(a.get("kana"), a["name"], a.get("roma")), "p": a.get("pref") or "", "g": a["genres"],
