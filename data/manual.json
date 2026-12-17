@@ -665,6 +665,11 @@
     "title": "Precious days",
     "kind": "Single",
     "date": "2005-02-09"
+   },
+   {
+    "title": "LOVE SONGS 4 YOU",
+    "kind": "EP",
+    "date": "2008-02-14"
    }
   ],
   "units": [
@@ -829,23 +834,107 @@
  {
   "name": "risa",
   "kana": "りさ",
-  "pref": "鹿児島県",
-  "works": [
-   "かいほう",
-   "解放"
-  ],
   "links": [
    "https://www.instagram.com/riryyyy25/"
-  ],
-  "shops": [
-   "https://riiiisa.thebase.in/"
-  ],
-  "extra_works": [
+  ]
+ },
+ {
+  "id": 2,
+  "name": "YUI",
+  "links": [],
+  "units": [
    {
-    "title": "かいほう",
-    "kind": "Album",
-    "date": "2021-04"
+    "name": "FLOWER FLOWER",
+    "page": "FLOWER FLOWER",
+    "about": "YUIさんが「yui」の名前で、ボーカルとギターをつとめるロックバンド。2013年から活動。"
    }
+  ]
+ },
+ {
+  "name": "FLOWER FLOWER",
+  "kana": "ふらわー ふらわー",
+  "genres": [
+   "band"
+  ],
+  "works": [
+   "実",
+   "スポットライト",
+   "ターゲット",
+   "色",
+   "宝物",
+   "はなうた"
+  ],
+  "links": [
+   "https://www.flowerflower-net.jp/",
+   "https://www.sonymusic.co.jp/artist/FLOWERFLOWER/",
+   "https://x.com/FFLOWER_STAFF",
+   "https://open.spotify.com/artist/1l34dKPJr1a9QOBCeedC6Y",
+   "https://ja.wikipedia.org/wiki/FLOWER_FLOWER"
+  ],
+  "units": [
+   {
+    "name": "YUI",
+    "page": "YUI",
+    "about": "ボーカルとギターのyuiさんの、ソロでの名前。"
+   }
+  ]
+ },
+ {
+  "name": "万登香",
+  "kana": "まどか",
+  "pref": "埼玉県",
+  "works": [
+   "余所見",
+   "ターミナル",
+   "Snow melt",
+   "お兄ちゃんへ"
+  ],
+  "links": [
+   "https://madokaoribi.wixsite.com/madoka",
+   "https://x.com/madoka_oribi",
+   "https://www.instagram.com/madoka_da4/",
+   "https://www.tiktok.com/@madoka_oribi",
+   "https://www.youtube.com/channel/UCwiPi8k6L9ZZDSJfqkEkKUA",
+   "https://open.spotify.com/artist/3yPxp1EMYVD5wLl8eArq5i",
+   "https://music.apple.com/jp/artist/1635098246"
+  ]
+ },
+ {
+  "name": "H!dE",
+  "kana": "ひで",
+  "pref": "岡山県",
+  "works": [
+   "STORIES",
+   "うたものがたり",
+   "うたものがたりコレクション",
+   "DAIJOBU",
+   "PinkyRing",
+   "君色",
+   "1日遅れのバレンタイン feat. erica"
+  ],
+  "links": [
+   "https://x.com/HidE_228",
+   "https://www.youtube.com/channel/UCY3TSQx_V72xR6be_Lva2lQ",
+   "https://open.spotify.com/artist/67ic8z5AlLcWCD9mXvEkkr",
+   "https://ameblo.jp/hide-228/",
+   "https://ja.wikipedia.org/wiki/H!dE"
+  ],
+  "units": [
+   {
+    "name": "ChocolatDog",
+    "about": "H!dEさんの、2024年12月からの新しい名前（ショコラドッグ）。",
+    "links": [
+     "https://x.com/ChocolatDoghide",
+     "https://www.instagram.com/chocolatdoghide/"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 116,
+  "name": "ハジ→",
+  "links": [
+   "https://open.spotify.com/artist/087QaLOI8MKeT9yHgjPu7P"
   ]
  }
 ]

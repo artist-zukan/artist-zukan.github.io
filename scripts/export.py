@@ -28,6 +28,15 @@ def slim(links):
     return [{"t": l["type"], "l": LABEL[l["type"]], "g": GROUP[l["type"]], "u": l["url"], "s": short(l["url"])} for l in ls]
 
 
+def inside(a, r):
+    """配信のリンクが無いシングルは、その曲が入っているアルバムから聴けるようにする。"""
+    if r["links"]:
+        return None
+    for x in sorted(a["releases"], key=lambda x: (abs(int(x["date"][:4] or 0) - int(r["date"][:4] or 0)), x["date"])):
+        if x["links"] and norm(r["title"]) in map(norm, songs(a, x)):
+            return {"t": x["title"], "l": slim(x["links"])}
+
+
 def songs(a, r):
     """収録曲。題名と同じ1曲だけのシングルなら出さない。"""
     ts = next((a.get("tracks", {}).get(i) for l in r["links"] if l["type"] == "apple" and (i := apple_id(l["url"]))), None) or []
@@ -177,7 +186,7 @@ def detail(a, pages, ties, mbids, hand):
             "aka": a.get("aka", []), "units": units(a, pages, ties, mbids), "genres": [g["label"] for g in S["genres"] if g["key"] in a["genres"]], "updated": a["updated"],
             "icon": safe_url(a.get("icon")) or "", "links": slim(a["links"]),
             "embed": {"spotify": first(spotify_id), "youtube": first(youtube_channel), "instagram": ig},
-            "releases": [{"t": r["title"], "k": r["kind"], "y": r["date"][:4], "l": slim(r["links"]), **({"b": r["by"]} if r.get("by") else {}), **({"s": ts} if (ts := songs(a, r)) else {}), **credits(a, r, hand)} for r in a["releases"]]}
+            "releases": [{"t": r["title"], "k": r["kind"], "y": r["date"][:4], "l": slim(r["links"]), **({"a": x} if (x := inside(a, r)) else {}), **({"b": r["by"]} if r.get("by") else {}), **({"s": ts} if (ts := songs(a, r)) else {}), **credits(a, r, hand)} for r in a["releases"]]}
 
 
 def chronicle(arts, today):
