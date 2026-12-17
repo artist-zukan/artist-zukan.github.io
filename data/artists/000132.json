@@ -15,6 +15,10 @@
  ],
  "submitted_links": [
   {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/5EWSKhcaz6vJKeV9ftqTkH"
+  },
+  {
    "type": "x",
    "url": "https://x.com/mame_no_yomi"
   },
@@ -77,6 +81,12 @@
      "url": "https://music.apple.com/jp/album/%E3%83%96%E3%83%AB%E3%83%BC%E3%82%AA%E3%83%B3%E3%83%96%E3%83%AB%E3%83%BC-ep/1615259439"
     }
    ]
+  },
+  {
+   "title": "人生予約",
+   "kind": "Single",
+   "date": "2022-02-27",
+   "links": []
   },
   {
    "title": "ゆらりらりら",
@@ -331,6 +341,10 @@
    "url": "https://www.instagram.com/mame_no_yomi/"
   },
   {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/5EWSKhcaz6vJKeV9ftqTkH"
+  },
+  {
    "type": "apple",
    "url": "https://music.apple.com/jp/artist/1615257146"
   }
@@ -489,5 +503,13 @@
   "1700386518": "",
   "1675301248": "",
   "1480896079": ""
- }
+ },
+ "extra_works": [
+  {
+   "title": "人生予約",
+   "kind": "Single",
+   "date": "2022-02-27"
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174112f2e427f7fc4e0a418f914"
 }

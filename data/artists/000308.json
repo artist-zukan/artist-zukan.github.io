@@ -75,5 +75,37 @@
  },
  "album_names": {
   "1072680165": ""
- }
+ },
+ "bands": [
+  {
+   "name": "サカナクション",
+   "mbid": "01830cc1-8a04-4dfb-9e4a-d557dfda6a93",
+   "member": true,
+   "ended": false
+  },
+  {
+   "name": "ダッチマン",
+   "mbid": "ff976f7c-8e1b-4cde-a047-67c0f07bded5",
+   "member": true,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {},
+  "songs": {
+   "怪獣生歌唱": {
+    "作曲": [
+     "サカナクション"
+    ],
+    "作詞": [
+     "山口一郎"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "サカナクション": "01830cc1-8a04-4dfb-9e4a-d557dfda6a93",
+  "山口一郎": "5c6c0b41-67f3-4866-ba27-04fd0b4a1265"
+ },
+ "credits_tried": "2026-12-17"
 }

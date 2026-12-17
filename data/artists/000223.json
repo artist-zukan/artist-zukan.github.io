@@ -127,5 +127,39 @@
  "jp_titles": {},
  "icon": "https://cdn-images.dzcdn.net/images/artist/97fc4c248fdf499d6276bca6327d63c7/250x250-000000-80-0-0.jpg",
  "apple_tried": "2026-12-17",
- "deezer_tried": "2026-12-17"
+ "deezer_tried": "2026-12-17",
+ "bands": [],
+ "credits": {
+  "works": {},
+  "songs": {
+   "セルの恋みんなのうたversion": {
+    "作曲": [
+     "MICKEY-T"
+    ],
+    "作詞": [
+     "MICKEY-T"
+    ]
+   },
+   "セルの恋": {
+    "作曲": [
+     "MICKEY-T"
+    ],
+    "作詞": [
+     "MICKEY-T"
+    ]
+   },
+   "セルの恋instrumentalversion": {
+    "作曲": [
+     "MICKEY-T"
+    ],
+    "作詞": [
+     "MICKEY-T"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "MICKEY-T": "f41d8891-bfc3-41ce-bbe7-9947f897aa5e"
+ },
+ "credits_tried": "2026-12-17"
 }

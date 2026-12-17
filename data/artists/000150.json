@@ -1366,5 +1366,141 @@
   "6836749429": "",
   "6836758673": "",
   "6836746512": ""
- }
+ },
+ "bands": [
+  {
+   "name": "BOØWY",
+   "mbid": "e4042709-8b47-40af-ba30-391d9c81008f",
+   "member": true,
+   "ended": true
+  }
+ ],
+ "credits": {
+  "works": {},
+  "songs": {
+   "calling": {
+    "編曲": [
+     "氷室京介"
+    ],
+    "作曲": [
+     "氷室京介"
+    ],
+    "作詞": [
+     "氷室京介",
+     "松井五郎"
+    ]
+   },
+   "calling2014719yokohamastadium": {
+    "作曲": [
+     "氷室京介"
+    ],
+    "作詞": [
+     "氷室京介",
+     "松井五郎"
+    ]
+   },
+   "keepthefaith": {
+    "作曲": [
+     "氷室京介"
+    ],
+    "作詞": [
+     "SPIN"
+    ]
+   },
+   "northofeden藁の楯主題歌": {
+    "作曲": [
+     "氷室京介"
+    ],
+    "作詞": [
+     "森雪之丞"
+    ]
+   },
+   "jealousyを眠らせて": {
+    "編曲": [
+     "氷室京介",
+     "西平彰"
+    ],
+    "作曲": [
+     "氷室京介"
+    ],
+    "作詞": [
+     "氷室京介",
+     "松井五郎"
+    ]
+   },
+   "northofeden": {
+    "作曲": [
+     "氷室京介"
+    ],
+    "作詞": [
+     "森雪之丞"
+    ]
+   },
+   "kissme": {
+    "作曲": [
+     "氷室京介"
+    ],
+    "作詞": [
+     "松井五郎"
+    ]
+   },
+   "missmurderduetversion": {
+    "作詞・作曲": [
+     "Hunter Burgan",
+     "Adam Carson",
+     "David Marchand",
+     "Jade Puget"
+    ]
+   },
+   "onelife": {
+    "作曲": [
+     "氷室京介"
+    ],
+    "作詞": [
+     "GK",
+     "松井五郎"
+    ]
+   },
+   "missmurder": {
+    "作詞・作曲": [
+     "Hunter Burgan",
+     "Adam Carson",
+     "David Marchand",
+     "Jade Puget"
+    ]
+   },
+   "sweetmotion": {
+    "作曲": [
+     "Steve Stevens"
+    ],
+    "作詞": [
+     "松井五郎"
+    ],
+    "作詞・作曲": [
+     "Donnie Vie"
+    ]
+   },
+   "safeandsound": {
+    "作詞・作曲": [
+     "Gerard Way"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "氷室京介": "46e52e27-6b7f-4522-9d3b-35b40cf5e782",
+  "松井五郎": "b816d2f2-e72b-40eb-8a13-91cad4c3eb23",
+  "SPIN": "4d1736f3-1950-442b-beb6-dfa4d2f7fd52",
+  "森雪之丞": "eab0cd8d-b868-4c97-b946-ac9a8d757744",
+  "西平彰": "d42debf4-8e3e-43cb-9ed9-0a5e87c0244b",
+  "Hunter Burgan": "4583b0e6-a258-4eaf-9941-3b145ae4763a",
+  "Adam Carson": "3f15e2a3-cbb3-4de9-b167-ff0b50b265a0",
+  "David Marchand": "15e639cd-03cd-4077-99ab-b108e92cacad",
+  "Jade Puget": "535ae49b-d6a5-4527-a375-3a7d96022194",
+  "GK": "a1150405-1bf6-4c4b-be63-27d16e2f1e8f",
+  "Steve Stevens": "51cc88e9-657b-4cda-bcb7-0a8faa753b02",
+  "Donnie Vie": "0d2ce1a4-11eb-4cbb-88de-24e09ee55c11",
+  "Gerard Way": "53dc88bd-cdcb-440d-81aa-51a40ef07848"
+ },
+ "credits_tried": "2026-12-17"
 }

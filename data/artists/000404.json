@@ -1,0 +1,58 @@
+{
+ "id": 404,
+ "added": "2026-12-17",
+ "genres": [
+  "ssw"
+ ],
+ "works": [
+  "かいほう",
+  "解放"
+ ],
+ "extra_works": [
+  {
+   "title": "かいほう",
+   "kind": "Album",
+   "date": "2021-04"
+  }
+ ],
+ "submitted_links": [
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/riryyyy25/"
+  },
+  {
+   "type": "shop",
+   "url": "https://riiiisa.thebase.in/"
+  }
+ ],
+ "fixed": {
+  "name": "risa",
+  "kana": "りさ",
+  "pref": "鹿児島県"
+ },
+ "name": "risa",
+ "kana": "りさ",
+ "pref": "鹿児島県",
+ "apple_ids": [],
+ "releases": [
+  {
+   "title": "かいほう",
+   "kind": "Album",
+   "date": "2021-04",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "shop",
+   "url": "https://riiiisa.thebase.in/"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/riryyyy25/"
+  }
+ ],
+ "updated": "2026-12-17",
+ "apple_tried": "2026-12-17",
+ "deezer_tried": "2026-12-17"
+}
