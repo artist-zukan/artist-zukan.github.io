@@ -270,8 +270,141 @@
    "url": "https://ja.wikipedia.org/wiki/Origa"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "deezer_tried": "2026-12-16",
  "deezer_id": 1842,
- "jp_titles": {}
+ "jp_titles": {},
+ "tracks": {
+  "1088508462": [
+   "Freedom",
+   "My Way",
+   "Freedom (In Memory Remix)",
+   "Freedom (Instrumental)",
+   "My Way (Instrumental)"
+  ],
+  "1719978420": [
+   "Cradle, Cradle",
+   "Chance (Russian version)",
+   "花の散るとき (remake 2008)",
+   "こわれた夢 (remake 2008)",
+   "カピタン (remake 2008)",
+   "私の太陽 (remake 2008)",
+   "We Can Hear Your Pulse (remake 2008)"
+  ],
+  "263642854": [],
+  "208198125": [
+   "水のまどろみ",
+   "水のまどろみ(Russian Version)"
+  ],
+  "173357065": [],
+  "174138869": [],
+  "174023933": [],
+  "256050491": [
+   "Aurora",
+   "Chance",
+   "Promise",
+   "Kalinka",
+   "Polyushko-pole",
+   "朝に満ちて",
+   "Don't Let Me Go",
+   "Aney,Unborn Child",
+   "Shine, My Star",
+   "Mona Lisa (メドレー)"
+  ],
+  "256036441": [
+   "Ouverture",
+   "Diva",
+   "Lullaby",
+   "Dimanche",
+   "Era of Queens",
+   "Moment",
+   "Tersicore",
+   "Electra's Song",
+   "Serenata",
+   "Queste Saranno"
+  ],
+  "720415051": [
+   "風の中のソリテア",
+   "リリカ",
+   "空の端で",
+   "We Can Hear Your Pulse",
+   "雨",
+   "ルナ・パーク",
+   "リラの街から",
+   "あなたがいるから",
+   "ぱにまゆ ~私ダケニ判ル~",
+   "ポーリュシカ・ポーレ",
+   "川よ、私の川よ",
+   "花の散るとき",
+   "ラ・ロンド・リュネール ~La Ronde Lunaire~",
+   "我が心のマリア"
+  ],
+  "720365491": [
+   "リラの街から",
+   "別離のとき",
+   "Sineva -藍-",
+   "ルナ・パーク",
+   "初雪",
+   "呼ばないで",
+   "神の裁き",
+   "空の端で",
+   "夜のメロディ",
+   "白い炎"
+  ],
+  "720333391": [
+   "Aria",
+   "ロシアの森",
+   "川よ、私の川よ (Traditional)",
+   "リリカ (’96 Version)"
+  ],
+  "720365729": [
+   "風の中のソリテア",
+   "アレルヤ",
+   "あなたがいるから",
+   "星降る夜",
+   "ゆりかごの記憶 ~父に捧ぐ~",
+   "雫のささやき ~The Whispers of Dew~",
+   "紅い花",
+   "空の扉",
+   "カピタン ~A Voyage with The Odessa",
+   "雲の住人",
+   "ラ・ロンド・リュネール ~La Ronde Lunaire~"
+  ],
+  "720386910": [
+   "ベリョーザ",
+   "We Can Hear Your Pulse",
+   "Baby Alone In Babylone",
+   "忘れないで",
+   "There Must Be An Angel"
+  ],
+  "720368719": [
+   "リリカ",
+   "青い瞳",
+   "My Angel~天使の白いつぼみ~",
+   "愛のかけら",
+   "蝶々さん~Live at St.Petersburg Jazz Society in 2042",
+   "文字のない手紙",
+   "茜色の光線",
+   "夢のあとに雨が降る",
+   "ぱにまゆ~私ダケニ判ル~",
+   "海~月のほとり~"
+  ]
+ },
+ "album_names": {
+  "1088508462": "",
+  "1719978420": "",
+  "263642854": "",
+  "208198125": "『ファンタジック・チルドレン』エンディングテーマ「水のまどろみ」",
+  "173357065": "",
+  "174138869": "",
+  "174023933": "",
+  "256050491": "",
+  "256036441": "",
+  "720415051": "ザ・ベスト・オブ・オリガ",
+  "720365491": "リラからの風",
+  "720333391": "",
+  "720365729": "",
+  "720386910": "",
+  "720368719": ""
+ }
 }

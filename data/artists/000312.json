@@ -1,0 +1,549 @@
+{
+ "id": 312,
+ "name": "山崎ハコ",
+ "kana": "やまさき ハコ",
+ "roma": "Hako Yamasaki",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "大分県",
+ "qid": "Q11467934",
+ "mbid": "eadfbf08-7656-4e77-a45c-b06603feee2d",
+ "added": "2026-12-17",
+ "releases": [
+  {
+   "title": "1975 デビューライブ 〜飛・び・ま・す",
+   "kind": "Album",
+   "date": "2026-07-08",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/19H3EGNEgoX0ptvgxe2yfm"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/6781616050"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-07394/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/1008702191"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/534528282"
+    }
+   ]
+  },
+  {
+   "title": "私のうた",
+   "kind": "Album",
+   "date": "2016-09-21",
+   "links": []
+  },
+  {
+   "title": "ハ・コ・で・す 1975-2014",
+   "kind": "Album",
+   "date": "2014-10-01",
+   "links": []
+  },
+  {
+   "title": "山崎ハコ ライブセット",
+   "kind": "Album",
+   "date": "2013-12-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2SgrHGSpY2Occ3auZLdvyi"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/770391290"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCCA-03957/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/195869372"
+    }
+   ]
+  },
+  {
+   "title": "縁 ーえにしー",
+   "kind": "Album",
+   "date": "2012-03-07",
+   "links": []
+  },
+  {
+   "title": "未・発・表",
+   "kind": "Album",
+   "date": "2009-11-04",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5G8smjmPlNBXSCFoqjER28"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/341543556"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/484104455"
+    }
+   ]
+  },
+  {
+   "title": "山崎ハコ ベスト・コレクション",
+   "kind": "Album",
+   "date": "2008-07-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3dfoiSVkHMCG59AYxy53Tt"
+    }
+   ]
+  },
+  {
+   "title": "ゴールデン☆ベスト",
+   "kind": "Album",
+   "date": "2006-03-01",
+   "links": []
+  },
+  {
+   "title": "やさしい歌",
+   "kind": "Single",
+   "date": "2002-08-28",
+   "links": []
+  },
+  {
+   "title": "飛びます・・・17歳",
+   "kind": "EP",
+   "date": "2001-11-28",
+   "links": []
+  },
+  {
+   "title": "たずね人–冒険者–",
+   "kind": "Single",
+   "date": "1997-08-25",
+   "links": []
+  },
+  {
+   "title": "わっしょいニッポン",
+   "kind": "Single",
+   "date": "1997-05-25",
+   "links": []
+  },
+  {
+   "title": "たどりついたらいつも雨ふり",
+   "kind": "Single",
+   "date": "1997-02-10",
+   "links": []
+  },
+  {
+   "title": "ベストアルバム",
+   "kind": "Album",
+   "date": "1996-11-21",
+   "links": []
+  },
+  {
+   "title": "唯心",
+   "kind": "Album",
+   "date": "1996-06-21",
+   "links": []
+  },
+  {
+   "title": "ハコのお箱",
+   "kind": "Album",
+   "date": "1995-09-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/12Obk8FrTQWIwiYSeY7OcS"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1267757020"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/402226947"
+    }
+   ]
+  },
+  {
+   "title": "私が生まれた日",
+   "kind": "Album",
+   "date": "1995-05-24",
+   "links": []
+  },
+  {
+   "title": "十八番",
+   "kind": "Album",
+   "date": "1994-09-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1267760265"
+    }
+   ]
+  },
+  {
+   "title": "メンフィスまで",
+   "kind": "Album",
+   "date": "1992-05-21",
+   "links": []
+  },
+  {
+   "title": "流行歌（はやりうた）が聞こえる",
+   "kind": "Album",
+   "date": "1991-12-16",
+   "links": []
+  },
+  {
+   "title": "山崎ハコ BEST",
+   "kind": "Album",
+   "date": "1990-08-29",
+   "links": []
+  },
+  {
+   "title": "日本詩集〜遠い町 遠い空〜",
+   "kind": "Album",
+   "date": "1990-04-25",
+   "links": []
+  },
+  {
+   "title": "SA･SU･GA（流石）",
+   "kind": "Album",
+   "date": "1990-02-23",
+   "links": []
+  },
+  {
+   "title": "アルバムコレクション",
+   "kind": "Album",
+   "date": "1988-01-21",
+   "links": []
+  },
+  {
+   "title": "スーパーベスト14",
+   "kind": "Album",
+   "date": "1986-12-05",
+   "links": []
+  },
+  {
+   "title": "私の幸せ",
+   "kind": "Album",
+   "date": "1986-11-25",
+   "links": []
+  },
+  {
+   "title": "なわとび",
+   "kind": "Album",
+   "date": "1986-06-01",
+   "links": []
+  },
+  {
+   "title": "時は流れて",
+   "kind": "Album",
+   "date": "1985-11-25",
+   "links": []
+  },
+  {
+   "title": "光る夢",
+   "kind": "Album",
+   "date": "1985-05-25",
+   "links": []
+  },
+  {
+   "title": "てっせんの花",
+   "kind": "Album",
+   "date": "1984",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id924399121"
+    }
+   ]
+  },
+  {
+   "title": "ダージリン",
+   "kind": "Album",
+   "date": "1983-09-21",
+   "links": []
+  },
+  {
+   "title": "風の色",
+   "kind": "Album",
+   "date": "1983-02-21",
+   "links": []
+  },
+  {
+   "title": "硝子の景色",
+   "kind": "Album",
+   "date": "1982-10-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/923952353"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCCA-04107/"
+    }
+   ]
+  },
+  {
+   "title": "幻想旅行II",
+   "kind": "Album",
+   "date": "1982-04-05",
+   "links": []
+  },
+  {
+   "title": "幻想旅行",
+   "kind": "Album",
+   "date": "1981-11-05",
+   "links": []
+  },
+  {
+   "title": "茜",
+   "kind": "Album",
+   "date": "1981-04-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/307263106"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCCA-50072/"
+    }
+   ]
+  },
+  {
+   "title": "軌跡",
+   "kind": "Album",
+   "date": "1980-07-05",
+   "links": []
+  },
+  {
+   "title": "歩いて",
+   "kind": "Album",
+   "date": "1980",
+   "links": []
+  },
+  {
+   "title": "人間まがい",
+   "kind": "Album",
+   "date": "1979-05-21",
+   "links": []
+  },
+  {
+   "title": "流れ酔い唄",
+   "kind": "Album",
+   "date": "1978-06-10",
+   "links": []
+  },
+  {
+   "title": "ファーストライブ",
+   "kind": "Album",
+   "date": "1977-11-10",
+   "links": []
+  },
+  {
+   "title": "藍色の詩",
+   "kind": "Album",
+   "date": "1977-03-18",
+   "links": []
+  },
+  {
+   "title": "綱渡り",
+   "kind": "Album",
+   "date": "1976-05-25",
+   "links": []
+  },
+  {
+   "title": "飛・び・ま・す",
+   "kind": "Album",
+   "date": "1975-10-01",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174cffde7efbde07168002ccda5",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.hako.esy.es/"
+  },
+  {
+   "type": "official",
+   "url": "http://teichiku.co.jp/teichiku/artist/hako/"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/271VKuMFfkvkOARw07aM3H"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/676772556"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/175777977"
+  },
+  {
+   "type": "tidal",
+   "url": "https://tidal.com/artist/34895467"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%B4%8E%E3%83%8F%E3%82%B3"
+  }
+ ],
+ "updated": "2026-12-17",
+ "tracks": {
+  "6781616050": [
+   "望郷 (1975 デビューライブ)",
+   "橋向こうの家 (1975 デビューライブ)",
+   "ハーモニカ吹きの男 (1975 デビューライブ)",
+   "竹とんぼ (1975 デビューライブ)",
+   "かざぐるま (1975 デビューライブ)",
+   "トーク 1 (1975 デビューライブ)",
+   "ひまわり (1975 デビューライブ)",
+   "子守唄 (1975 デビューライブ)",
+   "さすらい (1975 デビューライブ)",
+   "気分を変えて (1975 デビューライブ)",
+   "影が見えない (1975 デビューライブ)",
+   "街 (1975 デビューライブ)",
+   "サヨナラの鐘 (1975 デビューライブ)",
+   "トーク 2 (1975 デビューライブ)",
+   "飛びます (1975 デビューライブ)",
+   "気分を変えて (アンコール/1975 デビューライブ)"
+  ],
+  "770391290": [
+   "ハーモニカ吹きの男 (LIVE Version)",
+   "ききょうの花 (LIVE Version)",
+   "クレイジーラブ (LIVE Version)",
+   "水割り (LIVE Version)",
+   "二日酔 (LIVE Version)",
+   "ひとり唄 (LIVE Version)",
+   "気分を変えて (LIVE Version)",
+   "サヨナラの鐘 (LIVE Version)",
+   "帰ってこい (LIVE Version)",
+   "向かい風 (LIVE Version)",
+   "島原地方の子守唄",
+   "ひえつき節",
+   "檜原ふるさと",
+   "望郷歌",
+   "こきりこ",
+   "花嫁人形",
+   "ソーラン節",
+   "佐渡おけさ",
+   "五木の子守唄",
+   "テンポイントの詩",
+   "ヨコハマ",
+   "ボロボロ",
+   "心の中は何かでいっぱい",
+   "日没",
+   "望郷",
+   "二丁目の子守唄",
+   "白い花",
+   "向かい風",
+   "水割り",
+   "ハーモニカ吹きの男",
+   "気分を変えて",
+   "心だけ愛して"
+  ],
+  "341543556": [
+   "BEETLE",
+   "ヨコハマ",
+   "白い花",
+   "織江の唄",
+   "新宿子守唄",
+   "あなたの景色",
+   "リンゴ追分",
+   "横浜ホンキートンク・ブルース",
+   "気分を変えて",
+   "未来の花",
+   "会えない時でも",
+   "飛びます",
+   "BEETLE(Acoustic Ver.)"
+  ],
+  "1267757020": [
+   "望郷",
+   "橋向こうの家",
+   "ヨコハマ",
+   "歌いたいの",
+   "白い花",
+   "冬の東京",
+   "気分を変えて",
+   "綱渡り",
+   "水車の都",
+   "織江の唄",
+   "夢",
+   "私が生まれた日(サウンドトラック・バージョン)",
+   "呪い"
+  ],
+  "1267760265": [
+   "アカシアの雨がやむとき",
+   "今夜は踊ろう",
+   "みんな夢の中",
+   "上を向いて歩こう",
+   "再会",
+   "圭子の夢は夜ひらく",
+   "さらば恋人",
+   "本牧メルヘン",
+   "時の過ぎゆくままに"
+  ],
+  "924399121": [
+   "てっせん子守唄",
+   "水車の都",
+   "町よ",
+   "百人の私",
+   "もう一度",
+   "時の扉",
+   "ライライライ",
+   "くちなし",
+   "鍵とコイン",
+   "町よ(ボーナストラック/シングル・ヴァージョン)"
+  ],
+  "923952353": [
+   "ピノキオ",
+   "わたぼうし",
+   "荒野にShinkiro",
+   "自業自得",
+   "風の吹く日",
+   "マイ・灰スクール",
+   "気ままなランナー",
+   "姫鏡台",
+   "白い絵本",
+   "硝子の夕暮れ"
+  ],
+  "307263106": [
+   "夕陽のふるさと",
+   "ごめんしてね",
+   "小さな星の中で",
+   "やすらいで",
+   "繰り言",
+   "何度めかのグッバイ",
+   "命隠すな",
+   "母のような子守唄",
+   "さらば良き時代",
+   "夢のおろろん"
+  ]
+ },
+ "album_names": {
+  "6781616050": "1975 デビューライブ ～飛・び・ま・す",
+  "770391290": "山崎ハコ ライブセット",
+  "341543556": "未発表",
+  "1267757020": "ハコのお箱",
+  "1267760265": "十八番",
+  "924399121": "てっせんの花",
+  "923952353": "硝子の景色",
+  "307263106": "茜 <デジタルリマスター盤>"
+ }
+}

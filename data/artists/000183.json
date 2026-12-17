@@ -19,6 +19,32 @@
     {
      "type": "mora",
      "url": "https://mora.jp/package/43000087/MHXX03819B00Z/"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%B2%E3%81%8B%E3%82%8A-%E6%A1%9C%E6%97%A5%E5%92%8C-best%E3%82%BF%E3%83%83%E3%82%B0-single/1613475671"
+    }
+   ]
+  },
+  {
+   "title": "MySelection2010-2013",
+   "kind": "Album",
+   "date": "2020-12-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/myselection2010-2013/1545525169"
+    }
+   ]
+  },
+  {
+   "title": "Omohide",
+   "kind": "Single",
+   "date": "2017-10-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/omohide-single/1297130844"
     }
    ]
   },
@@ -26,7 +52,12 @@
    "title": "Good Today",
    "kind": "Single",
    "date": "2013-10-22",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/goodtoday-ep/1545525635"
+    }
+   ]
   },
   {
    "title": "evergreen",
@@ -56,19 +87,34 @@
    "title": "いちばん星",
    "kind": "Single",
    "date": "2010-03-10",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%84%E3%81%A1%E3%81%B0%E3%82%93%E6%98%9F-ep/365871265"
+    }
+   ]
   },
   {
    "title": "PIANO & BEST",
    "kind": "Album",
    "date": "2009-03-11",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/piano-best/1538964841"
+    }
+   ]
   },
   {
    "title": "MY LIFE",
    "kind": "Album",
    "date": "2008-09-17",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/my-life/1537237345"
+    }
+   ]
   },
   {
    "title": "ひかり",
@@ -146,7 +192,12 @@
    "title": "SOUP",
    "kind": "Album",
    "date": "2003-07-09",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/soup/1535480366"
+    }
+   ]
   },
   {
    "title": "GET HAPPY",
@@ -199,6 +250,10 @@
    "url": "https://www.youtube.com/channel/UCOGhkYKhABCFJDPSguD3c1w"
   },
   {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/318507915"
+  },
+  {
    "type": "deezer",
    "url": "https://www.deezer.com/artist/5200026"
   },
@@ -211,5 +266,108 @@
  "deezer_id": 5200026,
  "icon": "https://cdn-images.dzcdn.net/images/artist/45fdf33778d3386264b92665195f2b75/250x250-000000-80-0-0.jpg",
  "deezer_tried": "2026-12-16",
- "jp_titles": {}
+ "jp_titles": {},
+ "apple_tried": "2026-12-17",
+ "apple_ids": [
+  318507915
+ ],
+ "tracks": {
+  "1613475671": [
+   "ひかり",
+   "桜日和"
+  ],
+  "1545525169": [
+   "いちばん星",
+   "木洩れ日デイズ",
+   "Candy",
+   "夏模様",
+   "今日が笑顔であるように",
+   "幸せのカタチ",
+   "Christmas to you",
+   "DokiDoki",
+   "You",
+   "Honey",
+   "くにびき大橋",
+   "共鳴",
+   "熱帯魚",
+   "オレンジ",
+   "Good today",
+   "BabyBaby"
+  ],
+  "1297130844": [
+   "おもひで。"
+  ],
+  "1545525635": [
+   "Good today",
+   "Maybe love",
+   "星屑",
+   "Happy birthday",
+   "Panorama",
+   "手紙"
+  ],
+  "365871265": [
+   "いちばん星",
+   "木洩れ日デイズ",
+   "Love&Peace"
+  ],
+  "1538964841": [
+   "I miss you",
+   "ひかり",
+   "regret -PIANO-",
+   "素直になれない 2",
+   "ひまわり",
+   "ストーリー",
+   "好きなんです",
+   "regret",
+   "かけがえのない人へ",
+   "瞬間、ストロボ。",
+   "桜日和",
+   "Merry Go Round",
+   "素直になれない",
+   "EVERY",
+   "Melodea",
+   "ビリーヴァー",
+   "GET HAPPY",
+   "Cherish",
+   "Stay With You"
+  ],
+  "1537237345": [
+   "青空スケッチ",
+   "瞬間、ストロボ。",
+   "ひかり",
+   "The Best Of My Life",
+   "Popping",
+   "桜日和",
+   "ゆびきり",
+   "Crash!",
+   "regret",
+   "Flower",
+   "かけがえのない人へ",
+   "そっと、さよなら"
+  ],
+  "1535480366": [
+   "Stay With You",
+   "Love is trouble",
+   "GET HAPPY",
+   "a day in the life",
+   "ふたり",
+   "マイベンション",
+   "VACATION",
+   "Cherish",
+   "恋ノチカラ",
+   "マイフォニア",
+   "家族",
+   "ストーリー"
+  ]
+ },
+ "album_names": {
+  "1613475671": "ひかり / 桜日和 BESTタッグ",
+  "1545525169": "",
+  "1297130844": "おもひで。",
+  "1545525635": "",
+  "365871265": "いちばん星",
+  "1538964841": "",
+  "1537237345": "",
+  "1535480366": ""
+ }
 }

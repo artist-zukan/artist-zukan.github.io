@@ -12,6 +12,94 @@
  "added": "2026-12-16",
  "releases": [
   {
+   "title": "Outside from Inside",
+   "kind": "Single",
+   "date": "2021-12-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/outside-from-inside-single/1596886201"
+    }
+   ]
+  },
+  {
+   "title": "いつも私たちがいるよ",
+   "kind": "Single",
+   "date": "2021-06-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%84%E3%81%A4%E3%82%82%E7%A7%81%E3%81%9F%E3%81%A1%E3%81%8C%E3%81%84%E3%82%8B%E3%82%88-single/1568666848"
+    }
+   ]
+  },
+  {
+   "title": "Urban Nature",
+   "kind": "Single",
+   "date": "2021-03-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/urban-nature-single/1556696454"
+    }
+   ]
+  },
+  {
+   "title": "アニコネ「Song provided by the award」集",
+   "kind": "Album",
+   "date": "2021-03-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A2%E3%83%8B%E3%82%B3%E3%83%8D-song-provided-by-the-award-%E9%9B%86/1556989363"
+    }
+   ]
+  },
+  {
+   "title": "ラビリンス (feat. Kaho & T",
+   "kind": "Single",
+   "date": "2016-09-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%A9%E3%83%93%E3%83%AA%E3%83%B3%E3%82%B9-feat-kaho-t-da-single/1585530605"
+    }
+   ]
+  },
+  {
+   "title": "ネクタイ on the beat",
+   "kind": "EP",
+   "date": "2016-08-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%8D%E3%82%AF%E3%82%BF%E3%82%A4-on-the-beat-ep/1563617057"
+    }
+   ]
+  },
+  {
+   "title": "Break a theory 〜縁〜",
+   "kind": "Album",
+   "date": "2015-10-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/break-a-theory-%E7%B8%81/1578579242"
+    }
+   ]
+  },
+  {
+   "title": "馬渡 松子 THE BEST OF MAWATARI MATSUKO",
+   "kind": "Album",
+   "date": "2013-11-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%A6%AC%E6%B8%A1-%E6%9D%BE%E5%AD%90-the-best-of-mawatari-matsuko/850194048"
+    }
+   ]
+  },
+  {
    "title": "THE BEST OF MAWATARI MATSUKO",
    "kind": "Album",
    "date": "2013-11-19",
@@ -31,6 +119,28 @@
    ]
   },
   {
+   "title": "KISEKI",
+   "kind": "Album",
+   "date": "2012-05-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kiseki/1574075128"
+    }
+   ]
+  },
+  {
+   "title": "POPS+",
+   "kind": "Album",
+   "date": "2005-03-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/pops/1559852263"
+    }
+   ]
+  },
+  {
    "title": "微笑みの爆弾 / アンバランスなkissをして",
    "kind": "Single",
    "date": "2005-01-06",
@@ -46,16 +156,82 @@
    ]
   },
   {
+   "title": "バラブシュカ",
+   "kind": "Album",
+   "date": "1995-04-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%90%E3%83%A9%E3%83%96%E3%82%B7%E3%83%A5%E3%82%AB/1457287324"
+    }
+   ]
+  },
+  {
+   "title": "帰りたい",
+   "kind": "Single",
+   "date": "1995-03-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%B8%B0%E3%82%8A%E3%81%9F%E3%81%84-single/1457287391"
+    }
+   ]
+  },
+  {
    "title": "デイドリームジェネレーション",
    "kind": "Single",
    "date": "1994-10-21",
    "links": []
   },
   {
+   "title": "AMACHAN",
+   "kind": "Album",
+   "date": "1994-05-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/amachan/1457286713"
+    }
+   ]
+  },
+  {
+   "title": "基",
+   "kind": "Single",
+   "date": "1993-11-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%9F%BA-motoi-single/1457287657"
+    }
+   ]
+  },
+  {
+   "title": "ナイス アンバランス",
+   "kind": "Album",
+   "date": "1993-04-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%8A%E3%82%A4%E3%82%B9-%E3%82%A2%E3%83%B3%E3%83%90%E3%83%A9%E3%83%B3%E3%82%B9/1457286536"
+    }
+   ]
+  },
+  {
    "title": "nice unbalance",
    "kind": "Album",
    "date": "1993-04-21",
    "links": []
+  },
+  {
+   "title": "P-U",
+   "kind": "Single",
+   "date": "1993-03-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/p-u-single/1457286955"
+    }
+   ]
   },
   {
    "title": "幽☆遊☆白書〜collective songs〜",
@@ -86,13 +262,23 @@
    "title": "逢いたし学なりがたし",
    "kind": "Album",
    "date": "1992-06-19",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%80%A2%E3%81%84%E3%81%9F%E3%81%97%E5%AD%A6%E3%81%AA%E3%82%8A%E3%81%8C%E3%81%9F%E3%81%97/1457287799"
+    }
+   ]
   },
   {
    "title": "君は今心臓破り",
    "kind": "Single",
    "date": "1992-05-21",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%90%9B%E3%81%AF%E4%BB%8A%E5%BF%83%E8%87%93%E7%A0%B4%E3%82%8A-single/1457288097"
+    }
+   ]
   }
  ],
  "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02668afd5e8abde91f295382e7",
@@ -114,6 +300,10 @@
    "url": "https://open.spotify.com/artist/4uXVncHzrGNwBaQHOWLGG5"
   },
   {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/131858457"
+  },
+  {
    "type": "amazon",
    "url": "https://music.amazon.co.jp/artists/B007RXQKTI"
   },
@@ -122,5 +312,194 @@
    "url": "https://www.deezer.com/artist/1708344"
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-16",
+ "apple_tried": "2026-12-17",
+ "apple_ids": [
+  131858457
+ ],
+ "deezer_tried": "2026-12-17",
+ "deezer_id": 1708344,
+ "jp_titles": {},
+ "tracks": {
+  "1596886201": [
+   "Outside from Inside"
+  ],
+  "1568666848": [
+   "いつも私たちがいるよ"
+  ],
+  "1556696454": [
+   "Urban nature"
+  ],
+  "1556989363": [
+   "宇宙の中へ (feat. 岩崎和々花)",
+   "みゅーじっく 〜いつも頑張っているあなたへ〜 (feat. 黒木まい)",
+   "果てない空へ (feat. サオリ)",
+   "Electric shock! (feat. MAshiro)",
+   "CALL TO MY SOUL (feat. ヒダカ ダイキ)",
+   "Break yourself (feat. 桑 & 月)",
+   "Do it Now! 〜アニコネテーマソング〜"
+  ],
+  "1585530605": [
+   "ラビリンス (feat. Kaho & T"
+  ],
+  "1563617057": [
+   "Tight Crazy",
+   "ネクタイ on the beat",
+   "キラーチューン",
+   "だからいつもwalking",
+   "Dear South World〜Querido Mundo do Sul"
+  ],
+  "1578579242": [
+   "Punk",
+   "What made you do?",
+   "free life",
+   "未来のseed",
+   "リスク",
+   "Chain",
+   "光の前に",
+   "ターコイズ",
+   "明日への余韻",
+   "Smooth (feat. T-da) [DJ Meek Remix Ver.]",
+   "Life Style",
+   "hair cut",
+   "Luminous Pop",
+   "性",
+   "縁",
+   "Smooth (feat. T-da)"
+  ],
+  "850194048": [
+   "帰りたい (Single Ver.)",
+   "ついてかない",
+   "ホームワークが終わらない",
+   "MONKEY BITES (Drivin' Ver.)",
+   "甘ちゃん",
+   "微笑みの爆弾",
+   "さよならbyebye",
+   "曖昧な季節",
+   "基",
+   "P-U (Single Ver.)",
+   "Mr.プレッシャー (Single Ver.)",
+   "君は今心臓破り (Single Ver.)",
+   "さんざんな恋をしても (Album Ver.)",
+   "デイドリームジェネレーション (Album Ver.)",
+   "あなたを愛してやまず",
+   "それいいかもしんない (BAND STYLE  Ver.)"
+  ],
+  "1574075128": [
+   "PCだけが知っている",
+   "Precious",
+   "熱",
+   "MIDDLE VOICE",
+   "心工場",
+   "Time on Time",
+   "B型",
+   "Only Place",
+   "Let me return again",
+   "AIR"
+  ],
+  "1559852263": [
+   "CLEAN on the SMILE 〜分散〜",
+   "限りある日常",
+   "P-U (time limit version)",
+   "風のかたち",
+   "SCIENCE OF LOVE",
+   "Let's be human",
+   "Forest",
+   "子宮で愛してる",
+   "WHO",
+   "BEES WAX"
+  ],
+  "1457287324": [
+   "バラブシュカ",
+   "Woman Woman",
+   "無題",
+   "さんざんな恋をしても",
+   "星の数",
+   "PREMONITION",
+   "バースデイがのしかかる",
+   "デイドリーム ジェネレーション",
+   "ペナルティ",
+   "帰りたい (remix)",
+   "甘ちゃん (OMAKE SPECIAL)"
+  ],
+  "1457287391": [
+   "星の数",
+   "帰りたい (インストゥルメンタル)"
+  ],
+  "1457286713": [
+   "甘ちゃん",
+   "Mr.プレッシャー (remix)",
+   "MONKEY BITES (drivin' version)",
+   "まじめになる",
+   "フリー",
+   "愛を責めないで",
+   "涙腺の彼方から",
+   "基",
+   "ZIP",
+   "悲しいオトナ",
+   "あなたを愛してやまず",
+   "こころのままに"
+  ],
+  "1457287657": [
+   "基"
+  ],
+  "1457286536": [
+   "ナイスアンバランス",
+   "知らん顔",
+   "さよならbyebye",
+   "曖昧な季節",
+   "P-U (プータローMIX)",
+   "Forgive me,my kah-chan!",
+   "GLASSICA",
+   "嘘がきらいな時",
+   "わるい虫",
+   "微笑みの爆弾",
+   "らしくもないね"
+  ],
+  "1457286955": [
+   "P-U",
+   "知らん顔"
+  ],
+  "1457287221": [
+   "微笑みの爆弾",
+   "ホームワークが終わらない"
+  ],
+  "1457287799": [
+   "逢いたし学なりがたし",
+   "君は今心臓破り",
+   "フォーチュンテラー",
+   "ついてかない",
+   "ぴりぴり",
+   "さまあだすと",
+   "+,-,0(プラス、マイナス、ゼロ)",
+   "男友達",
+   "エンゲル係数の夜",
+   "ホームワークが終わらない"
+  ],
+  "1457288097": [
+   "君は今心臓破り",
+   "+,-,0(プラス、マイナス、ゼロ)"
+  ]
+ },
+ "album_names": {
+  "1596886201": "",
+  "1568666848": "いつも私たちがいるよ",
+  "1556696454": "",
+  "1556989363": "アニコネ「Song provided by the award」集",
+  "1585530605": "ラビリンス (feat. Kaho & T",
+  "1563617057": "ネクタイ on the beat",
+  "1578579242": "Break a theory 〜縁〜",
+  "850194048": "馬渡 松子 THE BEST OF MAWATARI MATSUKO",
+  "1574075128": "",
+  "1559852263": "",
+  "1457287324": "バラブシュカ",
+  "1457287391": "帰りたい",
+  "1457286713": "",
+  "1457287657": "基",
+  "1457286536": "ナイス アンバランス",
+  "1457286955": "",
+  "1457287221": "微笑みの爆弾",
+  "1457287799": "逢いたし学なりがたし",
+  "1457288097": "君は今心臓破り"
+ }
 }

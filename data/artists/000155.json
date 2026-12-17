@@ -12,16 +12,70 @@
  "added": "2026-12-16",
  "releases": [
   {
+   "title": "Golden Best Ginji Ito Deadly Drive 2025",
+   "kind": "Album",
+   "date": "2025-07-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/golden-best-ginji-ito-deadly-drive-2025/1825851782"
+    }
+   ]
+  },
+  {
+   "title": "RAINBOW CHASER",
+   "kind": "Album",
+   "date": "2019-12-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rainbow-chaser/1487601546"
+    }
+   ]
+  },
+  {
+   "title": "MAGIC TIME",
+   "kind": "Album",
+   "date": "2017-10-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/magic-time/1294538243"
+    }
+   ]
+  },
+  {
+   "title": "THE BEST OF GINJI Sony Music Edition 1982-1985, 1993",
+   "kind": "Album",
+   "date": "2014-08-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-best-of-ginji-sony-music-edition-1982-1985-1993/1536913294"
+    }
+   ]
+  },
+  {
    "title": "I STAND ALONE Vol.4",
    "kind": "Album",
    "date": "2013-06-05",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-stand-alone-vol-4-ep/674534540"
+    }
+   ]
   },
   {
    "title": "I STAND ALONE Vol.3",
    "kind": "Album",
    "date": "2013-06-05",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-stand-alone-vol-3-ep/674492533"
+    }
+   ]
   },
   {
    "title": "山羊座の魂",
@@ -93,19 +147,34 @@
    "title": "POP STEADY #8",
    "kind": "Album",
    "date": "2007-10-24",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/pop-steady-8/1536976866"
+    }
+   ]
   },
   {
    "title": "PERSON TO PERSON",
    "kind": "Album",
    "date": "2007-10-24",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/person-to-person/1536977980"
+    }
+   ]
   },
   {
    "title": "BEAT CITY",
    "kind": "Album",
    "date": "2007-10-24",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/beat-city/1536977639"
+    }
+   ]
   },
   {
    "title": "デッドリイ・ドライブ",
@@ -117,7 +186,89 @@
    "title": "LOVE PARADE",
    "kind": "Album",
    "date": "1993-07-21",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-parade/1536977296"
+    }
+   ]
+  },
+  {
+   "title": "Dream Arabesque+1",
+   "kind": "Album",
+   "date": "1989-04-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dream-arabesque-1/715860050"
+    }
+   ]
+  },
+  {
+   "title": "Hyper/Hyper +1",
+   "kind": "Album",
+   "date": "1988-03-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hyper-hyper-1/720304972"
+    }
+   ]
+  },
+  {
+   "title": "GET HAPPY +1",
+   "kind": "Album",
+   "date": "1986-07-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/get-happy-1/716436339"
+    }
+   ]
+  },
+  {
+   "title": "WINTER WONDERLAND",
+   "kind": "Album",
+   "date": "1983-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/winter-wonderland/1536976981"
+    }
+   ]
+  },
+  {
+   "title": "STARDUST SYMPHONY '65-'83",
+   "kind": "Album",
+   "date": "1983-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/stardust-symphony-65-83/1536977059"
+    }
+   ]
+  },
+  {
+   "title": "SUGAR BOY BLUES",
+   "kind": "Album",
+   "date": "1982-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sugar-boy-blues/1536976662"
+    }
+   ]
+  },
+  {
+   "title": "BABY BLUE",
+   "kind": "Album",
+   "date": "1982-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/baby-blue/1536976145"
+    }
+   ]
   },
   {
    "title": "Deadly Drive",
@@ -137,9 +288,277 @@
    "url": "https://open.spotify.com/artist/5bYp8QsjOW6NAkb9FQCjjY"
   },
   {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/75148529"
+  },
+  {
    "type": "deezer",
    "url": "https://www.deezer.com/artist/4876949"
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-16",
+ "apple_tried": "2026-12-17",
+ "apple_ids": [
+  75148529
+ ],
+ "tracks": {
+  "1825851782": [
+   "風になれるなら (2025 Remaster)",
+   "I'm Telling You Now (好きなんだ) [2025 Remaster]",
+   "Deadly Drive (2025 Remaster)",
+   "こぬか雨 (2025 Remaster)",
+   "King Kong (2025 Remaster)",
+   "あの時はどしゃぶり (2025 Remaster)",
+   "Sweet Daddy (2025 Remaster)",
+   "Hobo's Lullaby (2025 Remaster)",
+   "風になれるなら (シングル・ヴァージョン) [2025 Remaster]",
+   "デッドリイ・ドライブ (シングル・ヴァージョン) [2025 Remaster]",
+   "風になれるなら (2017 Re",
+   "Deadly Drive (2017 Re-Mix “No SE\" Long Version) [2025 Remaster]",
+   "こぬか雨 (2017 Re",
+   "風になれるなら (Live at 渋谷SONGLINES, 2012/11/11) [2025 Remaster]",
+   "こぬか雨 (Live at 渋谷SONGLINES, 2012/11/11) [2025 Remaster]"
+  ],
+  "1487601546": [
+   "誰もがきっと~想い出に守られて~",
+   "RAINBOW CHASER",
+   "Try to Remember",
+   "愛をつかまえて",
+   "生まれ変わっても",
+   "こぬか雨 (Live version)",
+   "Down Town (Live version)"
+  ],
+  "1294538243": [
+   "二人のGROOVY LOVE",
+   "今夜はGET UP&GO!!",
+   "青空のように",
+   "恋をもう一度~Let's Fall In Love Again~",
+   "堕落の夏",
+   "さみしいときには",
+   "虹",
+   "トワイライト・ガール",
+   "2017年のBABY BLUE",
+   "星降る夜に",
+   "涙がとまらない",
+   "誕生日がクリスマス",
+   "ビバーチェな夜だから"
+  ],
+  "1536913294": [
+   "BABY BLUE",
+   "雨のステラ",
+   "SHADE OF SUMMER",
+   "まっ赤なビキニのサンタクロース",
+   "恋のリーズン",
+   "Night Pretenders",
+   "Dear Yesterday",
+   "トワイライト・シンフォニー",
+   "ディズニー・ガール",
+   "泣きやまないで、LOVE AGAIN",
+   "パパラプドゥ・ピピラプドゥ",
+   "あの娘のビッグ・ウェンズデー",
+   "雪は空から降ってくる",
+   "白い恋人たち (SPRING MIX)",
+   "彼女のミステイク",
+   "夜を駆けぬけて",
+   "フラワーズ・イン・ザ・レイン 〜心わけあいたいエンジェル〜",
+   "DREAM TIME",
+   "涙の理由を",
+   "今でも君を忘れない",
+   "ウキウキWATCHING"
+  ],
+  "674534540": [
+   "Sugar Boy Blues",
+   "こぬか雨",
+   "いつでもここにいる",
+   "ワン・サマー・ナイト",
+   "星を見あげて"
+  ],
+  "674492533": [
+   "トワイライト・シンフォニー",
+   "恋のリーズン",
+   "彼女のミステイク",
+   "ビート・シティー",
+   "愛をあきらめないで"
+  ],
+  "1536976866": [
+   "白い恋人たち (SPRING MIX)",
+   "TIME WAITS FOR NO ONE",
+   "WINTER WONDERLAND MEDLEY (CONCERT STYLE)",
+   "風になれるなら (Live Version)",
+   "幸せにさよなら (Live Version)",
+   "Audio-Video (Live Version)",
+   "プラネット・ガール (Live Version)",
+   "BABY BLUE (Acoustic Live Version)",
+   "フラワーズ・イン・ザ・レイン〜心わけあいたいエンジェル〜 (Acoustic Live Version)",
+   "幸せにさよなら (Acoustic Live Version)"
+  ],
+  "1536977980": [
+   "夜を駆けぬけて",
+   "ノー・モア・ブルース・トゥナイト",
+   "サイレント・ダンサー",
+   "フラワーズ・イン・ザ・レイン 〜心わけあいたいエンジェル〜",
+   "いつでもここにいる",
+   "ニュー・ライフ",
+   "フューチュア・ショック",
+   "愛をあきらめないで",
+   "ロックン・ロール・ドクター",
+   "星を見あげて",
+   "夜を駆けぬけて (Live Version)",
+   "ノー・モア・ブルース・トゥナイト (Live Version)",
+   "フラワーズ・イン・ザ・レイン 〜心わけあいたいエンジェル〜 (Live Version)"
+  ],
+  "1536977639": [
+   "彼女のミステイク",
+   "インタヴュー",
+   "サマー・イン・ザ・シティー",
+   "愛のゆくえ",
+   "ビート・シティー",
+   "ドント・メイク・ミー・ブルー",
+   "恋の予感",
+   "ウィークエンド・フラッパー",
+   "サンタ・カタリナ島にて",
+   "1984年のオリンピック",
+   "ビート・シティー (Extended Fun Mix)",
+   "彼女のミステイク (Instrumental)",
+   "ウィークエンド・フラッパー (Live Version)"
+  ],
+  "1536977296": [
+   "Love Parade",
+   "DREAM TIME",
+   "幸せが始まる",
+   "涙の理由を",
+   "今でも君を忘れない",
+   "飛べないペガサス",
+   "When You Grow Up",
+   "HELLO AGAIN",
+   "FLOWERS IN THE RAIN",
+   "BABY BLUE (Moto's '93 Version)",
+   "涙の理由を ('94 Mix)",
+   "HELLO AGAIN (Live Version)",
+   "Dream Time (Live Version)",
+   "涙の理由を (Alternate Guitar Mix)"
+  ],
+  "715860050": [
+   "ロックスターの悲劇-I’m A Rock’n roll Star",
+   "COSMIC BLUEBIRD",
+   "Good bye Cruel World",
+   "Help me,Help me,Help me",
+   "悲しみのグリーングラス",
+   "Little Games",
+   "Cyber Jungle",
+   "Monday Monday",
+   "僕は恐竜",
+   "いちご色の窓",
+   "パッション天国",
+   "Sincerely~いつか何処かで~",
+   "雨のステラ~Oh stay Stella (1990ヴァージョン)"
+  ],
+  "720304972": [
+   "Welcome(インストゥルメンタル)",
+   "Wild Dreamer",
+   "Sunflower",
+   "Love In the Air",
+   "Suspicious Suspicious",
+   "Girl In Blue",
+   "Journy To the Hyper World(インストゥルメンタル)",
+   "Precious Time",
+   "Melancholy Days of Mr.Gray Man",
+   "Psy-Co-Motion",
+   "I'M Ready",
+   "Lucy In the Sky With Diamonds"
+  ],
+  "716436339": [
+   "チェリー・ナイト",
+   "7月のオーロラ",
+   "ラヴ・イズ・ヤング・ハート",
+   "破りとられたハッピー・エンド",
+   "夏のシャングリラ",
+   "キッズ・アー・オールライト",
+   "ティナ",
+   "ダンスの雨に打たれて",
+   "フラッシュ・イン・ザ・ダーク",
+   "Angel",
+   "IMAGINE"
+  ],
+  "1536976981": [
+   "パーティー・トーク",
+   "パリッシュブルーの朝に",
+   "あの娘のビッグ・ウェンズデー",
+   "白い恋人たち",
+   "雪は空から降ってくる",
+   "Skylightにポプラの枯葉",
+   "誰のものでもない BABY",
+   "47丁目の恋人",
+   "僕と彼女のショート・ストーリー",
+   "フェアウェル・ブルー・クリスマス",
+   "あの娘のビッグ・ウェンズデー (Live Version)",
+   "雪は空から降ってくる (Live Version)"
+  ],
+  "1536977059": [
+   "ハートブレイク片手にダンスに夢中",
+   "トワイライト・シンフォニー",
+   "ME & YOU, YOU & ME",
+   "ディズニー・ガール",
+   "スターダスト・トレイン",
+   "泣きやまないで、LOVE AGAIN",
+   "風のプール",
+   "ワン・サマー・ナイト",
+   "ビューティフル・ナイト",
+   "パパラプドゥ・ピピラプドゥ",
+   "泣きやまないで、LOVE AGAIN (Live Version)",
+   "パパラプドゥ・ピピラプドゥ (Live Version)",
+   "ディズニー・ガール (Live Version)"
+  ],
+  "1536976662": [
+   "恋のリーズン",
+   "Night Pretenders",
+   "ちがうんだよ",
+   "シンデレラリバティなんて恐くない",
+   "恋のソルジャー",
+   "真冬のコパトーン",
+   "フールズ・パラダイス",
+   "Sugar Boy Blues",
+   "Dear Yesterday",
+   "Audio-Video",
+   "Hang On To Your Dream",
+   "ちがうんだよ (Live Version)",
+   "Night Pretenders (Live Version)",
+   "Audio-Video (Live Version)"
+  ],
+  "1536976145": [
+   "BABY BLUE",
+   "雨のステラ",
+   "TAPPIN' and CLAPPIN'",
+   "プラネット・ガール",
+   "センチメンタルにやってくれ",
+   "CONGRATULATIONS",
+   "ONE WAY TICKET TO THE MOON",
+   "そして誰のせいでもない",
+   "JUST A LITTLE LOVE",
+   "SHADE OF SUMMER",
+   "まっ赤なビキニのサンタクロース",
+   "BABY BLUE (Live Version)",
+   "雨のステラ (Live Version)",
+   "JUST A LITTLE LOVE (Live Version)"
+  ]
+ },
+ "album_names": {
+  "1825851782": "ゴールデン☆ベスト Deadly Drive 2025",
+  "1487601546": "",
+  "1294538243": "",
+  "1536913294": "",
+  "674534540": "",
+  "674492533": "",
+  "1536976866": "",
+  "1536977980": "",
+  "1536977639": "",
+  "1536977296": "",
+  "715860050": "",
+  "720304972": "",
+  "716436339": "",
+  "1536976981": "",
+  "1536977059": "",
+  "1536976662": "",
+  "1536976145": ""
+ }
 }

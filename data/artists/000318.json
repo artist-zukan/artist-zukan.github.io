@@ -1,0 +1,40 @@
+{
+ "id": 318,
+ "name": "TARAKO",
+ "kana": null,
+ "roma": "TARAKO",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q2568655",
+ "mbid": "991ad9c4-2d01-48a3-b6c6-61b3e457ae21",
+ "added": "2026-12-17",
+ "releases": [
+  {
+   "title": "JUST LIKE A MOTHER",
+   "kind": "Single",
+   "date": "1995-01-25",
+   "links": []
+  },
+  {
+   "title": "まじかる☆タルるートくん",
+   "kind": "Single",
+   "date": "1990-10-01",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0241a15276eccdc2a7f9bac9b6",
+ "links": [
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/tarako-official/"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/5ay968XT3vsxKiJPnFgViu"
+  }
+ ],
+ "updated": "2026-12-17",
+ "apple_tried": "2026-12-17"
+}

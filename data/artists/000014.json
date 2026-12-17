@@ -581,30 +581,7 @@
    ]
   },
   {
-   "title": "バニラ - With ensemble",
-   "kind": "Single",
-   "date": "2023-03-22",
-   "links": [
-    {
-     "type": "spotify",
-     "url": "https://open.spotify.com/album/2p7RssCOU2kfePme8qupkX"
-    },
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/gb/album/1676206251"
-    },
-    {
-     "type": "deezer",
-     "url": "https://www.deezer.com/album/415269087"
-    },
-    {
-     "type": "tidal",
-     "url": "https://tidal.com/album/280662383"
-    }
-   ]
-  },
-  {
-   "title": "ハミダシモノ - With ensemble",
+   "title": "ハミダシモノ",
    "kind": "Single",
    "date": "2023-03-22",
    "links": [
@@ -755,7 +732,7 @@
    ]
   },
   {
-   "title": "極光彩色 -shine for us-",
+   "title": "極光彩色",
    "kind": "Single",
    "date": "2022-06-22",
    "links": [
@@ -791,8 +768,20 @@
    "date": "2022-06-06",
    "links": [
     {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2p7RssCOU2kfePme8qupkX"
+    },
+    {
      "type": "apple",
-     "url": "https://music.apple.com/jp/album/%E3%83%90%E3%83%8B%E3%83%A9-with-ensemble-single/1676206251"
+     "url": "https://music.apple.com/gb/album/1676206251"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/415269087"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/280662383"
     }
    ]
   },
@@ -1242,10 +1231,6 @@
    "date": "2020-07-12",
    "links": [
     {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/%E3%83%8F%E3%83%9F%E3%83%80%E3%82%B7%E3%83%A2%E3%83%8E-with-ensemble-single/1676207001"
-    },
-    {
      "type": "mora",
      "url": "https://mora.jp/package/43000001/4547366464078/"
     }
@@ -1331,7 +1316,7 @@
    ]
   }
  ],
- "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174f770bfededd6fbd9f6996402",
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174f770bfededd6fbd9f6996402",
  "links": [
   {
    "type": "official",
@@ -1378,5 +1363,371 @@
    "url": "https://ja.wikipedia.org/wiki/%E6%A5%A0%E6%9C%A8%E3%81%A8%E3%82%82%E3%82%8A"
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-17",
+ "tracks": {
+  "6820414673": [
+   "よりみち (Acoustic Live \"LESS is MORE\" in Studio)",
+   "青天の霹靂 (Acoustic Live \"LESS is MORE\" in Studio)",
+   "それを僕は強さと呼びたい (Acoustic Live \"LESS is MORE\" in Studio)"
+  ],
+  "6797380433": [
+   "twelve (Live at EX THEATER ROPPONGI 2025.12.22)",
+   "風前の灯火 (Live at EX THEATER ROPPONGI 2025.12.22)",
+   "BONE ASH (Live at EX THEATER ROPPONGI 2025.12.22)",
+   "Nemesia (Live at EX THEATER ROPPONGI 2025.12.22)",
+   "優等生 (Live at EX THEATER ROPPONGI 2025.12.22)",
+   "NoTE (Live at EX THEATER ROPPONGI 2025.12.22)",
+   "DOLL (Live at EX THEATER ROPPONGI 2025.12.22)",
+   "遣らずの雨 (Live at EX THEATER ROPPONGI 2025.12.22)",
+   "MAYBLUES (Live at EX THEATER ROPPONGI 2025.12.22)",
+   "浮遊 (Live at EX THEATER ROPPONGI 2025.12.22)",
+   "それでも (Live at EX THEATER ROPPONGI 2025.12.22)",
+   "熾火 (Live at EX THEATER ROPPONGI 2025.12.22)",
+   "turquoise blue (Live at EX THEATER ROPPONGI 2025.12.22)",
+   "シンゲツ (Live at EX THEATER ROPPONGI 2025.12.22)",
+   "バニラ (Live at EX THEATER ROPPONGI 2025.12.22)",
+   "back to back (Live at EX THEATER ROPPONGI 2025.12.22)"
+  ],
+  "1849172518": [
+   "turquoise blue"
+  ],
+  "1852746165": [
+   "twelve",
+   "浮遊",
+   "シンゲツ",
+   "DOLL",
+   "優等生",
+   "MAYBLUES",
+   "Nemesia",
+   "back to back",
+   "風前の灯火",
+   "それでも",
+   "turquoise blue"
+  ],
+  "1782470506": [
+   "ハミダシモノ (Live at パシフィコ横浜 国立大ホール 2023.12.22)",
+   "熾火 (Live at パシフィコ横浜 国立大ホール 2023.12.22)",
+   "presence (Live at パシフィコ横浜 国立大ホール 2023.12.22)",
+   "StrangeX (Live at パシフィコ横浜 国立大ホール 2023.12.22)",
+   "もうひとくち (Live at パシフィコ横浜 国立大ホール 2023.12.22)",
+   "narrow (Live at パシフィコ横浜 国立大ホール 2023.12.22)",
+   "BONE ASH (Live at パシフィコ横浜 国立大ホール 2023.12.22)",
+   "バニラ (Live at パシフィコ横浜 国立大ホール 2023.12.22)",
+   "back to back (Live at パシフィコ横浜 国立大ホール 2023.12.22)",
+   "僕の見る世界、君の見る世界 (Live at パシフィコ横浜 国立大ホール 2023.12.22)",
+   "タルヒ (Live at パシフィコ横浜 国立大ホール 2023.12.22)",
+   "眠れない (feat. Tomori Kusunoki) [Live at パシフィコ横浜 国立大ホール 2023.12.22]",
+   "よりみち (Live at パシフィコ横浜 国立大ホール 2023.12.22)",
+   "それを僕は強さと呼びたい (Live at パシフィコ横浜 国立大ホール 2023.12.22)"
+  ],
+  "1771799888": [
+   "風前の灯火",
+   "DOLL",
+   "NoTE",
+   "最低だ、僕は。",
+   "風前の灯火 (Instrumental)",
+   "DOLL (Instrumental)",
+   "NoTE (Instrumental)",
+   "最低だ、僕は。 (Instrumental)"
+  ],
+  "1770240353": [
+   "Little Dancer"
+  ],
+  "1748029687": [
+   "Stargazer"
+  ],
+  "1741934489": [
+   "presence (Live at TOKYO DOME CITY HALL 2023.9.2)",
+   "青天の霹靂 (Live at TOKYO DOME CITY HALL 2023.9.2)",
+   "ハミダシモノ (Live at TOKYO DOME CITY HALL 2023.9.2)",
+   "BONE ASH (Live at TOKYO DOME CITY HALL 2023.9.2)",
+   "バニラ (Live at TOKYO DOME CITY HALL 2023.9.2)",
+   "absence (Live at TOKYO DOME CITY HALL 2023.9.2)",
+   "もうひとくち (Live at TOKYO DOME CITY HALL 2023.9.2)",
+   "StrangeX (Live at TOKYO DOME CITY HALL 2023.9.2)",
+   "Forced Shutdown (Live at TOKYO DOME CITY HALL 2023.9.2)",
+   "遣らずの雨 (Live at TOKYO DOME CITY HALL 2023.9.2)",
+   "それを僕は強さと呼びたい (Live at TOKYO DOME CITY HALL 2023.9.2)",
+   "アカトキ (Live at TOKYO DOME CITY HALL 2023.9.2)",
+   "眺めの空 (Live at TOKYO DOME CITY HALL 2023.9.2)",
+   "僕の見る世界、君の見る世界 (Live at TOKYO DOME CITY HALL 2023.9.2)"
+  ],
+  "1739504699": [
+   "シンゲツ",
+   "MAYBLUES",
+   "シンゲツ (Instrumental)",
+   "MAYBLUES (Instrumental)"
+  ],
+  "1719033801": [
+   "back to back"
+  ],
+  "1717750792": [
+   "narrow (Live at 昭和女子大学 人見記念講堂 2022.12.22)",
+   "熾火 (Live at 昭和女子大学 人見記念講堂 2022.12.22)",
+   "アカトキ (Live at 昭和女子大学 人見記念講堂 2022.12.22)",
+   "よりみち (Live at 昭和女子大学 人見記念講堂 2022.12.22)",
+   "山荷葉 (Live at 昭和女子大学 人見記念講堂 2022.12.22)",
+   "タルヒ (Live at 昭和女子大学 人見記念講堂 2022.12.22)",
+   "遣らずの雨 (Live at 昭和女子大学 人見記念講堂 2022.12.22)",
+   "ロマンロン (Live at 昭和女子大学 人見記念講堂 2022.12.22)",
+   "absence (Live at 昭和女子大学 人見記念講堂 2022.12.22)",
+   "alive (Live at 昭和女子大学 人見記念講堂 2022.12.22)",
+   "バニラ (Live at 昭和女子大学 人見記念講堂 2022.12.22)",
+   "もうひとくち (Live at 昭和女子大学 人見記念講堂 2022.12.22)",
+   "僕の見る世界、君の見る世界 (Live at 昭和女子大学 人見記念講堂 2022.12.22)"
+  ],
+  "1710321432": [
+   "Pureness×Careless",
+   "花の日",
+   "Pureness×Careless(instrumental)",
+   "花の日(instrumental)"
+  ],
+  "1709245536": [
+   "眠れない (feat. 楠木ともり)",
+   "眠れない - Instrumental (feat. 楠木ともり)"
+  ],
+  "1689690001": [
+   "言花Letter(s)!",
+   "言花Letter(s)! (Off Vocal)"
+  ],
+  "1682199460": [
+   "presence",
+   "アカトキ",
+   "もうひとくち",
+   "青天の霹靂",
+   "ロマンロン",
+   "sketchbook",
+   "BONE ASH",
+   "ハミダシモノ",
+   "バニラ",
+   "タルヒ",
+   "alive"
+  ],
+  "1682197773": [
+   "僕の見る世界、君の見る世界",
+   "眺めの空",
+   "山荷葉",
+   "Forced Shutdown",
+   "StrangeX",
+   "遣らずの雨",
+   "熾火",
+   "よりみち",
+   "narrow",
+   "それを僕は強さと呼びたい",
+   "absence"
+  ],
+  "1676207001": [
+   "ハミダシモノ"
+  ],
+  "1715826392": [
+   "sketchbook (Live at Zepp DiverCity 2022.8.13)",
+   "僕の見る世界、君の見る世界 (Live at Zepp DiverCity 2022.8.13)",
+   "ロマンロン (Live at Zepp DiverCity 2022.8.13)",
+   "クローバー (Live at Zepp DiverCity 2022.8.13)",
+   "Forced Shutdown (Live at Zepp DiverCity 2022.8.13)",
+   "山荷葉 (Live at Zepp DiverCity 2022.8.13)",
+   "眺めの空 (Live at Zepp DiverCity 2022.8.13)",
+   "よりみち (Live at Zepp DiverCity 2022.8.13)",
+   "熾火 (Live at Zepp DiverCity 2022.8.13)",
+   "遣らずの雨 (Live at Zepp DiverCity 2022.8.13)",
+   "もうひとくち (Live at Zepp DiverCity 2022.8.13)",
+   "タルヒ (Live at Zepp DiverCity 2022.8.13)",
+   "alive (Live at Zepp DiverCity 2022.8.13)",
+   "ハミダシモノ (Live at Zepp DiverCity 2022.8.13)"
+  ],
+  "1638230343": [
+   "見えない翼 (feat. bassy)",
+   "見えない翼 (feat. bassy) [Off Vocal]"
+  ],
+  "1634188553": [
+   "アカトキ (Live at 豊洲PIT 2021.12.22)",
+   "ハミダシモノ (Live at 豊洲PIT 2021.12.22)",
+   "眺めの空 (Live at 豊洲PIT 2021.12.22)",
+   "よりみち (Live at 豊洲PIT 2021.12.22)",
+   "sketchbook (Live at 豊洲PIT 2021.12.22)",
+   "未来(cover) [Live at 豊洲PIT 2021.12.22]",
+   "くちなしの言葉(cover) [Live at 豊洲PIT 2021.12.22]",
+   "Forced Shutdown (Live at 豊洲PIT 2021.12.22)",
+   "ロマンロン (Live at 豊洲PIT 2021.12.22)",
+   "熾火 (Live at 豊洲PIT 2021.12.22)",
+   "バニラ (Live at 豊洲PIT 2021.12.22)",
+   "narrow (Live at 豊洲PIT 2021.12.22)",
+   "タルヒ (Live at 豊洲PIT 2021.12.22)",
+   "僕の見る世界、君の見る世界 (Live at 豊洲PIT 2021.12.22)"
+  ],
+  "1631126233": [
+   "全方向迷子カタログ"
+  ],
+  "1630886269": [
+   "極光彩色"
+  ],
+  "1676206251": [
+   "バニラ"
+  ],
+  "1623743026": [
+   "遣らずの雨",
+   "山荷葉",
+   "もうひとくち",
+   "alive",
+   "遣らずの雨 (Instrumental)",
+   "山荷葉 (Instrumental)",
+   "もうひとくち (Instrumental)",
+   "alive (Instrumental)"
+  ],
+  "1619994598": [
+   "もうひとくち"
+  ],
+  "1614579384": [
+   "山荷葉"
+  ],
+  "1609765853": [
+   "Floating Flower(s)!",
+   "Floating Flower(s)! (Off Vocal)"
+  ],
+  "1602234616": [
+   "よあけのあやめ (feat. Tomggg)",
+   "よあけのあやめ (feat. Tomggg) [off vocal]"
+  ],
+  "1592247918": [
+   "narrow",
+   "よりみち",
+   "熾火",
+   "タルヒ",
+   "narrow (Instrumental)",
+   "よりみち (Instrumental)",
+   "熾火 (Instrumental)",
+   "タルヒ (Instrumental)"
+  ],
+  "1592088492": [
+   "アカトキ -朗読- (2021 LIVE「LOOM-ROOM #725」ver.)",
+   "アカトキ (2021 LIVE「LOOM-ROOM #725」ver.)",
+   "sketchbook -朗読- (2021 LIVE「LOOM-ROOM #725」ver.)",
+   "sketchbook (2021 LIVE「LOOM-ROOM #725」ver.)",
+   "眺めの空 -朗読- (2021 LIVE「LOOM-ROOM #725」ver.)",
+   "眺めの空 (2021 LIVE「LOOM-ROOM #725」ver.)",
+   "Forced Shutdown -朗読- (2021 LIVE「LOOM-ROOM #725」ver.)",
+   "Forced Shutdown (2021 LIVE「LOOM-ROOM #725」ver.)",
+   "僕の見る世界、君の見る世界 -朗読- (2021 LIVE「LOOM-ROOM #725」ver.)",
+   "僕の見る世界、君の見る世界 (2021 LIVE「LOOM-ROOM #725」ver.)",
+   "バニラ (2021 LIVE「LOOM-ROOM #725」ver.)"
+  ],
+  "1586756083": [
+   "アノーイング!さんさんウィーク!",
+   "アイドルソングうたってみた",
+   "アノーイング!さんさんウィーク! (off vocal version)",
+   "アイドルソングうたってみた (off vocal version)"
+  ],
+  "1580693139": [
+   "タルヒ"
+  ],
+  "1569293759": [
+   "Spring Letter(s)!",
+   "Spring Letter(s)! (Off Vocal)"
+  ],
+  "1562807715": [
+   "ハミダシモノ (2020 LIVE「MELTWIST」ver.)",
+   "眺めの空 (2020 LIVE「MELTWIST」ver.)",
+   "ロマンロン (2020 LIVE「MELTWIST」ver.)",
+   "僕の見る世界、君の見る世界 (2020 LIVE「MELTWIST」ver.)",
+   "バニラ (2020 LIVE「MELTWIST」ver.)",
+   "アカトキ (2020 LIVE「MELTWIST」ver.)"
+  ],
+  "1562807661": [
+   "Forced Shutdown",
+   "sketchbook",
+   "アカトキ",
+   "バニラ",
+   "Forced Shutdown (Instrumental)",
+   "sketchbook (Instrumental)",
+   "アカトキ (Instrumental)",
+   "バニラ (Instrumental)"
+  ],
+  "1559490552": [
+   "水茎あやめの話",
+   "水茎あやめの話(Off Vocal)"
+  ],
+  "1549656644": [
+   "sketchbook"
+  ],
+  "1547754049": [
+   "Prologue",
+   "Chapter1-再会-",
+   "Chapter2-夢中-",
+   "Chapter3-星空-",
+   "オーディオドラマ『夜に駆ける』"
+  ],
+  "1543352788": [
+   "アカトキ"
+  ],
+  "1538392944": [],
+  "1520358731": [],
+  "1526095093": [
+   "ハミダシモノ",
+   "眺めの空",
+   "ロマンロン",
+   "僕の見る世界、君の見る世界",
+   "ハミダシモノ (Instrumental)",
+   "眺めの空 (Instrumental)",
+   "ロマンロン (Instrumental)",
+   "僕の見る世界、君の見る世界 (Instrumental)"
+  ],
+  "1487531392": [
+   "異人たちの時間",
+   "lesson L",
+   "異人たちの時間 Instrumental",
+   "lesson L Instrumental"
+  ],
+  "1364365792": [],
+  "1754151780": [
+   "Lucky Girl"
+  ]
+ },
+ "album_names": {
+  "6820414673": "",
+  "6797380433": "",
+  "1849172518": "",
+  "1852746165": "",
+  "1782470506": "",
+  "1771799888": "吐露",
+  "1770240353": "",
+  "1748029687": "",
+  "1741934489": "",
+  "1739504699": "シンゲツ",
+  "1719033801": "",
+  "1717750792": "",
+  "1710321432": "TVアニメ「スパイ教室」スペシャルエンディングテーマCD File.04",
+  "1709245536": "眠れない (feat. 楠木ともり)",
+  "1689690001": "Princess Letter(s)! フロムアイドル 言花Letter(s)!",
+  "1682199460": "",
+  "1682197773": "",
+  "1676207001": "ハミダシモノ",
+  "1715826392": "",
+  "1638230343": "Princess Letter(s)! フロムアイドル 見えない翼 [feat. bassy]",
+  "1634188553": "",
+  "1631126233": "全方向迷子カタログ",
+  "1630886269": "極光彩色",
+  "1676206251": "バニラ",
+  "1623743026": "遣らずの雨",
+  "1619994598": "もうひとくち",
+  "1614579384": "山荷葉",
+  "1609765853": "Princess Letter(s)! フロムアイドル Floating Flower(s)!",
+  "1602234616": "Princess Letter(s)! フロムアイドル よあけのあやめ [feat. Tomggg]",
+  "1592247918": "",
+  "1592088492": "",
+  "1586756083": "アノーイング!さんさんウィーク!",
+  "1580693139": "タルヒ",
+  "1569293759": "Princess Letter(s)! フロムアイドル  Spring Letter(s)!",
+  "1562807715": "",
+  "1562807661": "",
+  "1559490552": "Princess Letter(s)! フロムアイドル 水茎あやめの話",
+  "1549656644": "",
+  "1547754049": "オーディオドラマ『夜に駆ける』",
+  "1543352788": "アカトキ",
+  "1538392944": "",
+  "1520358731": "",
+  "1526095093": "ハミダシモノ",
+  "1487531392": "異人たちの時間",
+  "1364365792": "",
+  "1754151780": ""
+ }
 }

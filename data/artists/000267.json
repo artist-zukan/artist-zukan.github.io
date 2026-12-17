@@ -12,10 +12,81 @@
  "added": "2026-12-16",
  "releases": [
   {
+   "title": "Utai Tsugarete Yuku Uta No You Ni",
+   "kind": "Album",
+   "date": "2024-02-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/utai-tsugarete-yuku-uta-no-you-ni/1730924648"
+    }
+   ]
+  },
+  {
+   "title": "90’s Drip - J-pop Cover Album -",
+   "kind": "Album",
+   "date": "2022-03-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/90s-drip-j-pop-cover-album/1611255587"
+    }
+   ]
+  },
+  {
+   "title": "Nibiiro No Yoake",
+   "kind": "Single",
+   "date": "2020-07-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nibiiro-no-yoake-single/1521760424"
+    }
+   ]
+  },
+  {
+   "title": "Blooming Hearts",
+   "kind": "Album",
+   "date": "2019-10-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/blooming-hearts/1480461193"
+    }
+   ]
+  },
+  {
+   "title": "Arigatou Anata (Chinese Version)",
+   "kind": "Single",
+   "date": "2019-07-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/arigatou-anata-chinese-version-single/1473206220"
+    }
+   ]
+  },
+  {
+   "title": "Arigatou Anata",
+   "kind": "Single",
+   "date": "2019-07-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/arigatou-anata-single/1473206230"
+    }
+   ]
+  },
+  {
    "title": "FLOWERS",
    "kind": "Album",
    "date": "2018-08-01",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/flowers/1413540431"
+    }
+   ]
   },
   {
    "title": "Home Sweet Home!",
@@ -33,6 +104,61 @@
     {
      "type": "deezer",
      "url": "https://www.deezer.com/album/67498122"
+    }
+   ]
+  },
+  {
+   "title": "Hataraku Watashie",
+   "kind": "Single",
+   "date": "2018-04-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hataraku-watashie-single/1367750498"
+    }
+   ]
+  },
+  {
+   "title": "I'm Home",
+   "kind": "Album",
+   "date": "2017-07-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/im-home/1440884216"
+    }
+   ]
+  },
+  {
+   "title": "星屑メリーゴーランド",
+   "kind": "Album",
+   "date": "2015-01-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%98%9F%E5%B1%91%E3%83%A1%E3%83%AA%E3%83%BC%E3%82%B4%E3%83%BC%E3%83%A9%E3%83%B3%E3%83%89/1579279823"
+    }
+   ]
+  },
+  {
+   "title": "And You",
+   "kind": "Album",
+   "date": "2013-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/and-you/1443267606"
+    }
+   ]
+  },
+  {
+   "title": "Tabidachi",
+   "kind": "EP",
+   "date": "2012-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tabidachi-ep/1444850140"
     }
    ]
   }
@@ -59,10 +185,131 @@
    "url": "https://www.instagram.com/yutaro_3ura/"
   },
   {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/62360591"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E6%B5%A6%E7%A5%90%E5%A4%AA%E6%9C%97"
   }
  ],
  "updated": "2026-12-16",
- "deezer_tried": "2026-12-16"
+ "deezer_tried": "2026-12-16",
+ "apple_tried": "2026-12-17",
+ "apple_ids": [
+  62360591
+ ],
+ "tracks": {
+  "1730924648": [
+   "絶体絶命",
+   "Tell Me Now",
+   "JOY",
+   "ありがとうあなた",
+   "いい日旅立ち",
+   "ハタラクワタシへ",
+   "Home Sweet Home !",
+   "Powder Snow",
+   "消えない虹",
+   "さよならの向う側",
+   "月と木星の距離",
+   "RAINY SLUMBER",
+   "BLOSSOM",
+   "横須賀ストーリー",
+   "心の花",
+   "THE WALK (KI 335 ver.)",
+   "歌い継がれてゆく歌のように"
+  ],
+  "1611255587": [
+   "決戦は金曜日",
+   "ESCAPE",
+   "長い間",
+   "悲しみは雪のように (Single Version)",
+   "Time goes by",
+   "Hello, Again 〜昔からある場所〜",
+   "太陽がまた輝くとき",
+   "誕生",
+   "いかれたBaby"
+  ],
+  "1521760424": [
+   "鈍色の夜明け"
+  ],
+  "1480461193": [
+   "Tell Me Now",
+   "しなやかに歌って -80年代に向って-",
+   "横須賀ストーリー",
+   "小さな手",
+   "RAINY SLUMBER",
+   "ロックンロール・ウィドウ",
+   "MELODY",
+   "ありがとうあなた"
+  ],
+  "1473206220": [
+   "ありがとうあなた (中国語バージョン)"
+  ],
+  "1473206230": [
+   "ありがとうあなた"
+  ],
+  "1413540431": [
+   "あさってのほうへ",
+   "Home Sweet Home !",
+   "月と木星の距離",
+   "届かない歌",
+   "凍てつく太陽",
+   "WITH (10 years after Ver.)",
+   "ハタラクワタシへ",
+   "菩提樹"
+  ],
+  "1403204842": [
+   "Home Sweet Home !"
+  ],
+  "1367750498": [
+   "ハタラクワタシへ"
+  ],
+  "1440884216": [
+   "さよならの向う側",
+   "秋桜",
+   "謝肉祭",
+   "イミテイション・ゴールド",
+   "夢先案内人",
+   "プレイバックpart2",
+   "曼珠沙華",
+   "いい日旅立ち"
+  ],
+  "1579279823": [
+   "星屑メリーゴーランド",
+   "Powder Snow"
+  ],
+  "1443267606": [
+   "サナギ",
+   "月になって",
+   "消えない虹",
+   "季節の中で",
+   "BLOSSOM",
+   "永遠の細胞",
+   "旅立ち"
+  ],
+  "1444850140": [
+   "旅立ち",
+   "季節の中で",
+   "永遠の細胞",
+   "旅立ち(instrumental) [Instrumental]",
+   "季節の中で(instrumental) [Instrumental]",
+   "永遠の細胞(instrumental) [Instrumental]"
+  ]
+ },
+ "album_names": {
+  "1730924648": "歌い継がれてゆく歌のように",
+  "1611255587": "",
+  "1521760424": "鈍色の夜明け",
+  "1480461193": "",
+  "1473206220": "ありがとうあなた (中国語バージョン)",
+  "1473206230": "ありがとうあなた",
+  "1413540431": "",
+  "1403204842": "",
+  "1367750498": "ハタラクワタシへ",
+  "1440884216": "",
+  "1579279823": "星屑メリーゴーランド",
+  "1443267606": "",
+  "1444850140": "旅立ち"
+ }
 }

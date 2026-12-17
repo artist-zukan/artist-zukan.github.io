@@ -280,5 +280,139 @@
    "url": "https://tidal.com/artist/12627"
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-16",
+ "tracks": {
+  "1825596558": [
+   "midnight cruisin' (2025 Remaster)",
+   "街のドルフィン (2025 Remaster)",
+   "横顔のタクシー・ドライバー (2025 Remaster)",
+   "GATSBY WOMAN (2025 Remaster)",
+   "POOL & SUNGLASSES (2025 Remaster)",
+   "抱かれに来た女 (2025 Remaster)",
+   "インク・ブルーの夜明け (2025 Remaster)",
+   "RAINY HEART (2025 Remaster)",
+   "真夜中のテニスコート (2025 Remaster)",
+   "せめてからりと晴れてくれ (2025 Remaster)",
+   "WASTED SUMMER LOVE (2025 Remaster)",
+   "シャワールームのある風景 (2025 Remaster)",
+   "GIRLS (2025 Remaster)",
+   "ほのかなイリュージョン (2025 Remaster)",
+   "midnight cruisin' (2002 version) [2025 Remaster]",
+   "Dear Song (2025 Remaster)"
+  ],
+  "1446781099": [
+   "横顔のタクシー・ドライバー",
+   "GATSBY WOMAN",
+   "POOL & SUNGLASSES",
+   "抱かれに来た女",
+   "インク・ブルーの夜明け",
+   "RAINY HEART",
+   "真夜中のテニスコート",
+   "せめてからりと晴れてくれ",
+   "WASTED SUMMER LOVE",
+   "シャワールームのある風景",
+   "GIRLS",
+   "ほのかなイリュージョン",
+   "midnight cruisin' (2002 version)",
+   "Dear Song"
+  ],
+  "720293184": [
+   "Fool In the City",
+   "モーニングコールはマービンゲイ",
+   "シャレード",
+   "コールド・スケッチ",
+   "ダイヤル045",
+   "心のままにOnce Again",
+   "Gipsy",
+   "悲しきByーPlayer",
+   "ビリーホリデイに背を向けて"
+  ],
+  "720318718": [
+   "クールハート",
+   "夜風のインフォメーション",
+   "エイプリル・フール",
+   "夕映えのDown Town Kid",
+   "Silent Rouge",
+   "SISTER MY LOVE",
+   "GOOD-BYE,AGAIN",
+   "昼下がりのセレクション",
+   "東京Come&Gone"
+  ],
+  "1556669536": [
+   "ギャツビー・ウーマン (2020 Remaster)",
+   "トロピカル・フィッシュ (2020 Remaster)",
+   "レイニー・ハート (2020 Remaster)",
+   "プール&サングラス (2020 Remaster)",
+   "ガールズ (2020 Remaster)",
+   "グッド・ラック・シティ・ロマンス (2020 Remaster)",
+   "WASTED SUMMER LOVE (2020 Remaster)",
+   "インク・ブルーの夜明け (2020 Remaster)"
+  ],
+  "1445981452": [
+   "抱かれに来た女",
+   "横顔のタクシー・ドライバー",
+   "SO, I LOVE YOU",
+   "街のドルフィン",
+   "ほのかなイリュージョン",
+   "midnight cruisin'",
+   "せめてからりと晴れてくれ",
+   "シャワールームのある風景",
+   "真夜中のテニスコート"
+  ],
+  "1556453123": [
+   "抱かれに来た女 (2020 Remaster)",
+   "横顔のタクシー・ドライバー (2020 Remaster)",
+   "SO, I LOVE YOU (2020 Remaster)",
+   "街のドルフィン (2020 Remaster)",
+   "ほのかなイリュージョン (2020 Remaster)",
+   "midnight cruisin' (2020 Remaster)",
+   "せめてからりと晴れてくれ (2020 Remaster)",
+   "シャワールームのある風景 (2020 Remaster)",
+   "真夜中のテニスコート (2020 Remaster)"
+  ],
+  "1536702611": [
+   "Portrait Woman",
+   "Listen, Baby",
+   "American Night",
+   "Hardboiled Again",
+   "裏窓",
+   "Rodeo Road Again",
+   "避暑地の出来事",
+   "Bedside Moon",
+   "オンディーヌ"
+  ],
+  "1536702680": [
+   "N.Y. CITY MARATHON",
+   "PIANO MAN",
+   "BYE BYE MRS. DECEMBER",
+   "WHISPERING NIGHT",
+   "SENTIMENTAL MOMENT",
+   "RUN THRU THE NIGHT",
+   "JAZZ SINGER",
+   "海風通信"
+  ],
+  "1536702356": [
+   "May Sick",
+   "Hotel Surf-rider",
+   "Midnight Boxer",
+   "Modern Times",
+   "Game Is Over",
+   "Lonely Wind",
+   "Rainyday Cowboy",
+   "Holiday",
+   "Sunrise-Sunset"
+  ]
+ },
+ "album_names": {
+  "1825596558": "ゴールデン☆ベスト 濱田金吾 BEST COLLECTION ~MOON YEARS~",
+  "1446781099": "",
+  "720293184": "",
+  "720318718": "ハートカクテル",
+  "1556669536": "",
+  "1445981452": "",
+  "1556453123": "",
+  "1536702611": "",
+  "1536702680": "",
+  "1536702356": ""
+ }
 }

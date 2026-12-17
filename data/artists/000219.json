@@ -26,7 +26,12 @@
    "title": "The Reborn Songs〜LEGEND〜",
    "kind": "Album",
    "date": "2013-05-29",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-reborn-songs-legend/652804764"
+    }
+   ]
   },
   {
    "title": "HOME RECORDING DEMO ARCHIVE SERIES VOL.8",
@@ -44,7 +49,12 @@
    "title": "HOME RECORDING DEMO ARCHIVE SERIES VOL.6",
    "kind": "Album",
    "date": "2011-02-23",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/home-recording-demo-archive-series-vol-6/6782861318"
+    }
+   ]
   },
   {
    "title": "HOME RECORDING DEMO ARCHIVE SERIES VOL.5",
@@ -62,31 +72,62 @@
    "title": "HOME RECORDING DEMO ARCHIVE SERIES VOL.3",
    "kind": "Album",
    "date": "2010-10-20",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/home-recording-demo-archive-series-vol-3/6782861718"
+    }
+   ]
   },
   {
    "title": "HOME RECORDING DEMO ARCHIVE SERIES VOL.2",
    "kind": "Album",
    "date": "2010-09-22",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/home-recording-demo-archive-series-vol-2/6782860864"
+    }
+   ]
   },
   {
    "title": "HOME RECORDING DEMO ARCHIVE SERIES VOL.1",
    "kind": "Album",
    "date": "2010-08-25",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/home-recording-demo-archive-series-vol-1/6782861942"
+    }
+   ]
   },
   {
    "title": "CHRONICLE 5&6+2",
    "kind": "Album",
    "date": "2010-01-30",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/chronicle5-6-2/386556996"
+    }
+   ]
   },
   {
    "title": "CHRONICLE 3&4+2",
    "kind": "Album",
    "date": "2009-02-18",
    "links": []
+  },
+  {
+   "title": "THANK YOU / HUNGRY",
+   "kind": "Single",
+   "date": "2009-02-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/thank-you-hungry-single/305301859"
+    }
+   ]
   },
   {
    "title": "レナ",
@@ -105,6 +146,182 @@
    "kind": "Album",
    "date": "2008-11-21",
    "links": []
+  },
+  {
+   "title": "CHRONICLE~vol.4",
+   "kind": "EP",
+   "date": "2008-09-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/chronicle-vol-4-ep/290783066"
+    }
+   ]
+  },
+  {
+   "title": "CHRONICLE ~ Vol. 3",
+   "kind": "EP",
+   "date": "2008-07-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/chronicle-vol-3-ep/284454861"
+    }
+   ]
+  },
+  {
+   "title": "GOOD",
+   "kind": "Single",
+   "date": "2008-03-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/good-single/275264823"
+    }
+   ]
+  },
+  {
+   "title": "LOVE",
+   "kind": "Single",
+   "date": "2008-01-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-single/273008823"
+    }
+   ]
+  },
+  {
+   "title": "HAPPY",
+   "kind": "Single",
+   "date": "2008-01-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/happy-single/272044028"
+    }
+   ]
+  },
+  {
+   "title": "CHRONICLE~vol.2",
+   "kind": "EP",
+   "date": "2007-05-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/chronicle-vol-2-ep/254007816"
+    }
+   ]
+  },
+  {
+   "title": "CHRONICLE ~クロニクル",
+   "kind": "EP",
+   "date": "2007-03-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/chronicle-%E3%82%AF%E3%83%AD%E3%83%8B%E3%82%AF%E3%83%AB-ep/217020634"
+    }
+   ]
+  },
+  {
+   "title": "希望のまち",
+   "kind": "Single",
+   "date": "2007-01-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%B8%8C%E6%9C%9B%E3%81%AE%E3%81%BE%E3%81%A1-single/212904918"
+    }
+   ]
+  },
+  {
+   "title": "Tantra (Japanese)",
+   "kind": "Single",
+   "date": "2006-09-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tantra-japanese-single/182193615"
+    }
+   ]
+  },
+  {
+   "title": "Tantra (English)",
+   "kind": "Single",
+   "date": "2006-09-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tantra-english-single/182218100"
+    }
+   ]
+  },
+  {
+   "title": "A Happy Life (Theme from \"Aoitori-No Tristar)",
+   "kind": "Single",
+   "date": "2006-05-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/a-happy-life-theme-from-aoitori-no-tristar-single/153387340"
+    }
+   ]
+  },
+  {
+   "title": "Encore Best 1995-2",
+   "kind": "Album",
+   "date": "2006-03-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/encore-best-1995-2/145523760"
+    }
+   ]
+  },
+  {
+   "title": "アンコール・ベスト・1995-1",
+   "kind": "Album",
+   "date": "2006-02-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A2%E3%83%B3%E3%82%B3%E3%83%BC%E3%83%AB-%E3%83%99%E3%82%B9%E3%83%88-1995-1/121598851"
+    }
+   ]
+  },
+  {
+   "title": "Gandhara (Tantra Ver.) [Japanese]",
+   "kind": "Single",
+   "date": "2006-02-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/gandhara-tantra-ver-japanese-single/121066618"
+    }
+   ]
+  },
+  {
+   "title": "Gandhara (Tantra Version) [English Version]",
+   "kind": "Single",
+   "date": "2006-01-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/gandhara-tantra-version-english-version-single/110549667"
+    }
+   ]
+  },
+  {
+   "title": "銀河鉄道999 BEST 4 SONGS",
+   "kind": "EP",
+   "date": "2005-07-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%8A%80%E6%B2%B3%E9%89%84%E9%81%93999-best-4-songs-ep/110550666"
+    }
+   ]
   },
   {
    "title": "「蒼い海のトリスティア」エンディングテーマソング〜A Happy Life/タケカワユキヒデ",
@@ -137,6 +354,28 @@
    "links": []
   },
   {
+   "title": "Lyena",
+   "kind": "Album",
+   "date": "1993-11-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lyena/1713017075"
+    }
+   ]
+  },
+  {
+   "title": "Hashiri Saru Romance",
+   "kind": "Album",
+   "date": "1993-10-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hashiri-saru-romance/1713016964"
+    }
+   ]
+  },
+  {
    "title": "誇りの報酬 MUSIC FILE",
    "kind": "Album",
    "date": "1993-07-01",
@@ -155,10 +394,43 @@
    "links": []
   },
   {
+   "title": "予感",
+   "kind": "Album",
+   "date": "1990-09-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%BA%88%E6%84%9F/1844791954"
+    }
+   ]
+  },
+  {
+   "title": "I LOVE YOU",
+   "kind": "Album",
+   "date": "1989-07-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-love-you/1844792549"
+    }
+   ]
+  },
+  {
    "title": "ドント・ターン・バック",
    "kind": "Album",
    "date": "1986-03-31",
    "links": []
+  },
+  {
+   "title": "Don't Turn Back",
+   "kind": "Album",
+   "date": "1986-01-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dont-turn-back/1713007097"
+    }
+   ]
   },
   {
    "title": "泥棒日記",
@@ -215,10 +487,339 @@
    "url": "https://x.com/takekawa_staff"
   },
   {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/110549317"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E3%82%BF%E3%82%B1%E3%82%AB%E3%83%AF%E3%83%A6%E3%82%AD%E3%83%92%E3%83%87"
   }
  ],
  "updated": "2026-12-16",
- "deezer_tried": "2026-12-16"
+ "deezer_tried": "2026-12-16",
+ "apple_tried": "2026-12-17",
+ "apple_ids": [
+  110549317
+ ],
+ "tracks": {
+  "979818045": [],
+  "652804764": [
+   "異邦人",
+   "ルビーの指環",
+   "銀河鉄道999",
+   "ふれあい",
+   "モンキー・マジック",
+   "STAR",
+   "キャンディ",
+   "ビューティフル ネーム",
+   "ドラマティック・レイン",
+   "ガンダーラ"
+  ],
+  "6782861318": [
+   "A WARM WIND'S BLOWING",
+   "BUILDING BLOCKS",
+   "IN THE QUEST OF THE NORTHERN SUN (Type1)",
+   "IN THE QUEST OF THE NORTHERN SUN (Type2)",
+   "IN THE QUEST OF THE NORTHERN SUN (Type3)",
+   "IN THE QUEST OF THE NORTHERN SUN (Type4)",
+   "IT DON'T HAVE MERCY",
+   "LIFE IS A MYSTERY",
+   "LIFE IS A MYSTERY (Another Version)",
+   "REACH THE HORIZON",
+   "REACH THE HORIZON (Another Version)",
+   "TO BE CLOSE (Another Version)",
+   "TIME FOR YOU TO GO"
+  ],
+  "6782861718": [
+   "CLOWNS",
+   "NOW YOUR DAYS",
+   "NOW YOUR DAYS (Another Version)",
+   "WHEN I THINK OF HOME",
+   "GOT ENOUGH LOVE",
+   "THANKS FOR SAYING NO",
+   "CLOSE YOUR EYES",
+   "MR.WIND",
+   "WE ARE DUST",
+   "APPLE CANDY",
+   "WOULDN'T IT BE NICE",
+   "SOMEWHERE ALONG THE WAY",
+   "CHESTA",
+   "THE BOW SHALL BE SEEN IN THE WORLD",
+   "SYMFONICA (Another Version)",
+   "SYMFONICA"
+  ],
+  "6782860864": [
+   "IT'S GOOD TO BE HOME AGAIN",
+   "SALAD GIRL",
+   "SALAD GIRL (Another Version Type1)",
+   "SALAD GIRL (Another Version Type2)",
+   "30",
+   "JUST TO FLY",
+   "CAT-NAPPIN'",
+   "2 ROADS",
+   "WHAT IS LIFE",
+   "EVEN IF",
+   "WHO IS THIS GIRL",
+   "JAPANESE MUSIC BUSINESS",
+   "INFINITY",
+   "WHAT DO YOU REALLY WANT",
+   "MAGIC PAINTING",
+   "CATCH THE SUN",
+   "SPRINTER LIFTBACK",
+   "YOU WON'T FIND ME",
+   "HERE'S A STORY"
+  ],
+  "6782861942": [
+   "WATER SHE WORE",
+   "HAPPINESS",
+   "IT'S A JOY",
+   "YOU KNOW",
+   "CRIME",
+   "BYE BYE CLAUDIA",
+   "SMOKING",
+   "WASN'T SHE HAPPY",
+   "TWAIN SHADOWS",
+   "DANCE",
+   "YOU'RE MY BABE",
+   "DON'T YOU SYMPHASIZE WITH ME",
+   "GENIUS",
+   "STUDYING SO HARD EMPTY'S MY HEART",
+   "TIME",
+   "IF YOU WANT TO FEEL",
+   "BIRTHDAY",
+   "FRAGMENTS",
+   "TWO PEOPLE TOGETHER",
+   "HEAVEN",
+   "PASSING PICTURES",
+   "I CAN BE IN LOVE, TOO",
+   "WHAT DO YOU WANT TO SAY TO ME",
+   "CAN'T GET YOU"
+  ],
+  "386556996": [
+   "All My Loving",
+   "Here There And Everywhere",
+   "Magical Mystery Tour",
+   "Norwegian Wood",
+   "Yesterday",
+   "You Can't Do That",
+   "Love Me Do",
+   "With A Little Help From My Friend",
+   "Martha My Dear",
+   "Nowhere Man",
+   "All You Need Is Love",
+   "Eleanor Rigby",
+   "Holy And Bright(日本語版)",
+   "Holy And Bright(英語版)"
+  ],
+  "305301859": [
+   "THANK YOU",
+   "HUNGRY"
+  ],
+  "290783066": [
+   "I'm happy just to dance with you",
+   "Michelle",
+   "Lady madonna",
+   "No reply",
+   "Hey bulldog",
+   "Can't buy me love"
+  ],
+  "284454861": [
+   "AND I LOVE HER",
+   "ROLL OVER BEETHOVEN",
+   "FROM ME TO YOU",
+   "HELLO GOODBYE",
+   "LONG TALL SALLY",
+   "THIS BOY"
+  ],
+  "275264823": [
+   "GOOD",
+   "バーミヤン"
+  ],
+  "273008823": [
+   "LOVE",
+   "PRIMIX"
+  ],
+  "272044028": [
+   "HAPPY",
+   "こころのうた"
+  ],
+  "254007816": [
+   "I need you",
+   "Penny Lane",
+   "Your mother should know",
+   "You've got to hide your love away",
+   "Lucy in the sky with diamonds",
+   "She loves you"
+  ],
+  "217020634": [
+   "BABY IT'S YOU",
+   "THE LONG AND WINDING ROAD",
+   "EIGHT DAYS A WEEK",
+   "FOR NO ONE",
+   "BLACKBIRD",
+   "A HARD DAYS NIGHT"
+  ],
+  "212904918": [
+   "希望のまち",
+   "A Big Rock & Roll Star"
+  ],
+  "182193615": [
+   "TANTRA (日本語版)"
+  ],
+  "182218100": [
+   "TANTRA(英語版)"
+  ],
+  "153387340": [
+   "A HAPPY LIFE (『蒼い海のトリスティア』テーマソング)",
+   "MIRAMARE"
+  ],
+  "145523760": [
+   "LUCKY JOE",
+   "TELL ME WHY",
+   "TWO PEOPLE TOGETHER",
+   "TRULY ME",
+   "Mr. MOONLIGHT",
+   "WATER SHE WORE",
+   "CASABLANCA LADY",
+   "SYNPHONICA",
+   "夢のクリスマス",
+   "CELEBRATION",
+   "PIANO BLUE",
+   "NAMASTE"
+  ],
+  "121598851": [
+   "NOW AND FOREVER",
+   "白い彷徨",
+   "I CAN BE IN LOVE",
+   "WAVE GOOD BYE",
+   "I LOVE YOU",
+   "SWEET LITTLE TROPICAL GIRL",
+   "HAZY NUN",
+   "IN YOUR EYES",
+   "WHAT DID YOU DO FOR TOMORROW",
+   "LYRIC",
+   "SUN IS SETTING ON THE WEST",
+   "SALAD GIRL (僕のサラダガール)"
+  ],
+  "121066618": [
+   "ガンダーラ ~TANTRA VER.~ (日本語版)"
+  ],
+  "110549667": [
+   "ガンダーラ~TANTRA VER. (英語版)"
+  ],
+  "110550666": [
+   "銀河鉄道999",
+   "Taking off!",
+   "Keep On Loving You~大いなる夢",
+   "そのために生きていけるから"
+  ],
+  "1713017075": [
+   "SOMEWHERE ALONG THE WAY",
+   "SLEEP MY ANGELS, SLEEP",
+   "LYENA",
+   "CASA BLANCA LADY",
+   "DON'T WANT TO SAY I LOVE YOU",
+   "THE FINAL SHOW",
+   "AFTER THE RAIN",
+   "THERE'LL ALWAYS BE A CHORUS"
+  ],
+  "1713016964": [
+   "ぼくのドリーム",
+   "いつもふたり",
+   "夜の都会",
+   "走り去るロマン",
+   "ラッキー・ジョー",
+   "雨に踊る少女",
+   "ふたりの童話",
+   "霧の尼僧",
+   "君のひとこと",
+   "ぼくらの幸せ",
+   "スポット・ライト",
+   "白い小鳥"
+  ],
+  "1844791954": [
+   "GAME -opening-",
+   "DANCE! DANCE! DANCE!",
+   "二人寝のララバイ",
+   "GOOD OLD DAYS",
+   "EXTRA",
+   "別れの予感・・・アリ",
+   "今夜",
+   "LET ME TAKE YOUR HAND",
+   "星の数程の愛",
+   "NO NO NO",
+   "ルール無用じゃないさ",
+   "GAME -closing-"
+  ],
+  "1844792549": [
+   "HIGH LIFE",
+   "君のために",
+   "I LOVE YOU",
+   "KISS もういちど",
+   "君だけ",
+   "TRAGEDY OF LOVE",
+   "WELCOME TO MY PARADISE",
+   "あの娘はSEXY",
+   "LET THE SPIRIT WALK IN",
+   "HAPPY BIRTHDAY"
+  ],
+  "1713007097": [
+   "Winter Green And Summer Blue",
+   "Love Is For Free",
+   "Turn Back",
+   "Rock The Planet (For Everyone)",
+   "Duet",
+   "Born To Be Free",
+   "This Time - It's Forever",
+   "I'm Missing You",
+   "You Bring The Rain"
+  ],
+  "110585033": [
+   "SOMEWHERE ALONG the WAY (あの頃)",
+   "THE MORNING AFTER",
+   "THINKING of YOU",
+   "THE LAST HOUR",
+   "DON'T WANT to SAY I LOVE YOU (愛のフィーリング)",
+   "COMING TOGETHER IN KATHMANDU",
+   "A FACE IN the CROWD (孤独の面影)",
+   "PRETTY WHITE BIRD (白い小鳥)",
+   "PRELUDE",
+   "YELLOW CENTER LINE",
+   "白い街角 (EMPTIEST FEELING)",
+   "SIGHTS and SOUNDS",
+   "LOVER'S LAMENT"
+  ]
+ },
+ "album_names": {
+  "979818045": "",
+  "652804764": "",
+  "6782861318": "",
+  "6782861718": "",
+  "6782860864": "",
+  "6782861942": "",
+  "386556996": "",
+  "305301859": "",
+  "290783066": "",
+  "284454861": "",
+  "275264823": "",
+  "273008823": "",
+  "272044028": "",
+  "254007816": "",
+  "217020634": "CHRONICLE ~クロニクル",
+  "212904918": "希望のまち",
+  "182193615": "",
+  "182218100": "",
+  "153387340": "A HAPPY LIFE (『蒼い海のトリスティア』テーマソング)",
+  "145523760": "アンコール・ベスト・1995-2",
+  "121598851": "アンコール・ベスト・1995-1",
+  "121066618": "",
+  "110549667": "ガンダーラ~TANTRA VER.~ (英語版)",
+  "110550666": "銀河鉄道999 BEST 4 SONGS",
+  "1713017075": "",
+  "1713016964": "走り去るロマン",
+  "1844791954": "予感",
+  "1844792549": "",
+  "1713007097": "",
+  "110585033": "アンコール・ベスト・1994"
+ }
 }

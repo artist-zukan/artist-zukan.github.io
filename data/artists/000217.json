@@ -18,16 +18,70 @@
    "links": []
   },
   {
+   "title": "Fujin no Shozo (Portrait of a Lady)",
+   "kind": "Album",
+   "date": "2022-10-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fujin-no-shozo-portrait-of-a-lady/1645517576"
+    }
+   ]
+  },
+  {
+   "title": "Yabaine Ai te Yatsuha",
+   "kind": "Single",
+   "date": "2022-08-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yabaine-ai-te-yatsuha-single/1637823454"
+    }
+   ]
+  },
+  {
+   "title": "Heaven",
+   "kind": "Single",
+   "date": "2019-12-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/heaven-single/1490539385"
+    }
+   ]
+  },
+  {
+   "title": "Uruwashi Mahoroba - Utsukushiki Basho",
+   "kind": "Single",
+   "date": "2012-04-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/uruwashi-mahoroba-utsukushiki-basho-single/1082735278"
+    }
+   ]
+  },
+  {
    "title": "ハラッド",
    "kind": "Album",
    "date": "2010-06-03",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%8F%E3%83%A9%E3%83%83%E3%83%89/1082975274"
+    }
+   ]
   },
   {
    "title": "夢をアリガトウ",
    "kind": "Single",
    "date": "2009-08-19",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yume-wo-arigato-single/1181416965"
+    }
+   ]
   },
   {
    "title": "東京タムレ",
@@ -36,10 +90,37 @@
    "links": []
   },
   {
+   "title": "Tokyo Tamure",
+   "kind": "Album",
+   "date": "2002-03-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tokyo-tamure/1083421587"
+    }
+   ]
+  },
+  {
+   "title": "Namida no Tenshi ni Hohoemi wo",
+   "kind": "Single",
+   "date": "2002-03-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/namida-no-tenshi-ni-hohoemi-wo-single/1084269680"
+    }
+   ]
+  },
+  {
    "title": "Loving You",
    "kind": "Album",
    "date": "1998-02-25",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/loving-you/1083420309"
+    }
+   ]
   },
   {
    "title": "涙の天使に微笑みを",
@@ -51,13 +132,89 @@
    "title": "負けるな女の子!",
    "kind": "Single",
    "date": "1991-11-01",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/makeruna-onnanoko-single/1082734803"
+    }
+   ]
   },
   {
    "title": "MOTHER",
    "kind": "Album",
    "date": "1991-06-01",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mother/1082749175"
+    }
+   ]
+  },
+  {
+   "title": "じんじん",
+   "kind": "Single",
+   "date": "1991-05-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/jin-jin-single/1082740396"
+    }
+   ]
+  },
+  {
+   "title": "ハートせつなく",
+   "kind": "Single",
+   "date": "1991-03-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/heart-setsunaku-single/1082736042"
+    }
+   ]
+  },
+  {
+   "title": "ためいきのベルが鳴るとき",
+   "kind": "Single",
+   "date": "1989-05-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tameiki-no-bell-ga-naru-toki-single/1082746371"
+    }
+   ]
+  },
+  {
+   "title": "かいじゅうのうた",
+   "kind": "Single",
+   "date": "1989-04-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kaiju-no-uta-single/1082739692"
+    }
+   ]
+  },
+  {
+   "title": "ガール（GIRL）",
+   "kind": "Single",
+   "date": "1988-04-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/girl-single/1082735408"
+    }
+   ]
+  },
+  {
+   "title": "あじさいのうた",
+   "kind": "Single",
+   "date": "1987-08-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ajisai-no-uta-single/1082745977"
+    }
+   ]
   },
   {
    "title": "Miss YOKOHAMADULT",
@@ -66,13 +223,94 @@
    "links": []
   },
   {
+   "title": "Miss Yokohamadult Yuko Hara 2nd",
+   "kind": "Album",
+   "date": "1983-11-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/miss-yokohamadult-yuko-hara-2nd/1082745265"
+    }
+   ]
+  },
+  {
+   "title": "横浜 Lady Blues",
+   "kind": "Single",
+   "date": "1983-11-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yokohama-lady-blues-single/1082733918"
+    }
+   ]
+  },
+  {
+   "title": "恋は、ご多忙申し上げます",
+   "kind": "Single",
+   "date": "1983-08-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/koi-wa-gotabo-mohshiagemasu-single/1082739308"
+    }
+   ]
+  },
+  {
+   "title": "誕生日の夜",
+   "kind": "Single",
+   "date": "1982-03-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tanjohbi-no-yoru-single/1082735116"
+    }
+   ]
+  },
+  {
+   "title": "うさぎの唄",
+   "kind": "Single",
+   "date": "1981-07-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/usagi-no-uta-single/1180895297"
+    }
+   ]
+  },
+  {
    "title": "はらゆうこが語るひととき",
    "kind": "Album",
    "date": "1981-04-21",
    "links": []
+  },
+  {
+   "title": "I Love You wa Hitorigoto",
+   "kind": "Single",
+   "date": "1981-04-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-love-you-wa-hitorigoto-single/1180895194"
+    }
+   ]
+  },
+  {
+   "title": "Hara Yuko ga Kataru Hitotoki",
+   "kind": "Album",
+   "date": "1981-04-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hara-yuko-ga-kataru-hitotoki/1180893965"
+    }
+   ]
   }
  ],
  "links": [
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/415907571"
+  },
   {
    "type": "deezer",
    "url": "https://www.deezer.com/artist/96331642"
@@ -106,5 +344,230 @@
   "1981-07-21": "うさぎの唄",
   "1981-04-12": "I Love You はひとりごと"
  },
- "icon": "https://cdn-images.dzcdn.net/images/artist/f6d8ccfbfe575cceaafa3b04ba097936/250x250-000000-80-0-0.jpg"
+ "icon": "https://cdn-images.dzcdn.net/images/artist/f6d8ccfbfe575cceaafa3b04ba097936/250x250-000000-80-0-0.jpg",
+ "apple_tried": "2026-12-17",
+ "apple_ids": [
+  415907571
+ ],
+ "tracks": {
+  "1645517576": [
+   "千の扉～Thousand Doors",
+   "オモタイキズナ",
+   "Good Times～あの空は何を語る",
+   "旅情",
+   "スローハンドに抱かれて (Oh Love!!)",
+   "ぐでたま行進曲",
+   "夜の訪問者",
+   "ヤバいね愛てえ奴は",
+   "鎌倉 On The Beach",
+   "初恋のメロディ"
+  ],
+  "1637823454": [
+   "ヤバいね愛てえ奴は"
+  ],
+  "1490539385": [
+   "ヘヴン"
+  ],
+  "1082735278": [
+   "ウルワシマホロバ~美しき場所~"
+  ],
+  "1082975274": [
+   "京都物語",
+   "恋は、ご多忙申し上げます",
+   "鎌倉物語",
+   "私はピアノ",
+   "流れる雲を追いかけて",
+   "Loving You",
+   "そんなヒロシに騙されて",
+   "I Love You はひとりごと",
+   "シャボン",
+   "横浜Lady Blues",
+   "いちょう並木のセレナーデ",
+   "あじさいのうた",
+   "ためいきのベルが鳴るとき",
+   "ナチカサヌ恋歌",
+   "愛して愛して愛しちゃったのよ",
+   "第三の男",
+   "ハートせつなく",
+   "恋の歌を唄いましょう",
+   "じんじん",
+   "花咲く旅路",
+   "少女時代",
+   "ポカンポカンと雨が降る(レイニー ナイト イン ブルー)",
+   "みんないい子(わるい子ヴァージョン)",
+   "唐人物語(ラシャメンのうた)",
+   "涙の天使に微笑みを",
+   "いつでも夢を",
+   "リボンの騎士",
+   "夢を誓った木の下で",
+   "潮風のエトランゼ",
+   "夢をアリガトウ",
+   "想い出のリボン"
+  ],
+  "1181416965": [
+   "夢をアリガトウ",
+   "潮風のエトランゼ"
+  ],
+  "1083421587": [
+   "太陽は泣いている",
+   "愛のさざなみ",
+   "私と私",
+   "東京タムレ",
+   "夏の日の想い出",
+   "生きがい",
+   "夜霧のわかれ道",
+   "学生時代",
+   "花のように",
+   "いつでも夢を",
+   "川は流れる",
+   "天使の誘惑",
+   "今日の日はさようなら",
+   "もいちどタムレ",
+   "花咲く旅路"
+  ],
+  "1084269680": [
+   "涙の天使に微笑みを",
+   "悲しき口笛"
+  ],
+  "1083420309": [
+   "恋のメモリー:三昧編",
+   "Loving You",
+   "うさぎの唄",
+   "いちょう並木のセレナーデ",
+   "恋は、ご多忙申し上げます",
+   "I'll Be Good To You",
+   "あじさいのうた",
+   "ガール(GIRL)",
+   "じんじん",
+   "ハートせつなく",
+   "ためいきのベルが鳴るとき",
+   "花咲く旅路",
+   "想い出のリボン",
+   "少女時代",
+   "涙の天使に微笑みを",
+   "みんないい子(わるい子ヴァージョン)"
+  ],
+  "1082734803": [
+   "負けるな女の子!",
+   "少女時代"
+  ],
+  "1082749175": [
+   "ハートせつなく",
+   "東京ラブコール",
+   "少女時代",
+   "星のハーモニー",
+   "じんじん",
+   "使い古された諺を信じて",
+   "Good Luck, Lovers!",
+   "かいじゅうのうた",
+   "UFO(僕らの銀河系)",
+   "花咲く旅路",
+   "お涙ちょうだい",
+   "イロイロのパー",
+   "あじさいのうた",
+   "夜空を見上げれば",
+   "Anneの街",
+   "終幕(フィナーレ)",
+   "春待ちロマン",
+   "ためいきのベルが鳴るとき",
+   "キューピーはきっと来る",
+   "想い出のリボン"
+  ],
+  "1082740396": [
+   "じんじん",
+   "使い古された諺を信じて"
+  ],
+  "1082736042": [
+   "ハートせつなく",
+   "Anneの街"
+  ],
+  "1082746371": [
+   "ためいきのベルが鳴るとき",
+   "星のハーモニー"
+  ],
+  "1082739692": [
+   "かいじゅうのうた",
+   "星のハーモニー"
+  ],
+  "1082735408": [
+   "ガール(GIRL)",
+   "春待ちロマン"
+  ],
+  "1082745977": [
+   "あじさいのうた",
+   "Tonight's the night"
+  ],
+  "1082745265": [
+   "夕方Friend",
+   "Rimbaud(ランボオ)",
+   "Misty Morning",
+   "横浜Lady Blues",
+   "新・野毛山模様",
+   "恋のメモリー:三昧編",
+   "嵐の第三京浜",
+   "女優",
+   "恋は、ご多忙申し上げます",
+   "冷たい月曜日",
+   "いちょう並木のセレナーデ",
+   "ヨコハマ・モガ"
+  ],
+  "1082733918": [
+   "横浜Lady Blues",
+   "Misty Morning"
+  ],
+  "1082739308": [
+   "恋は、ご多忙申し上げます",
+   "Dandelionて、タンポポのことなんです"
+  ],
+  "1082735116": [
+   "誕生日の夜",
+   "I'll Be Good To You"
+  ],
+  "1180895297": [
+   "うさぎの唄",
+   "Loving You"
+  ],
+  "1180895194": [
+   "I Love You はひとりごと",
+   "しっかりJohn"
+  ],
+  "1180893965": [
+   "My Baby Shines On Me",
+   "おしゃれな女(Sight of my court)",
+   "I Love You はひとりごと",
+   "しっかりJohn",
+   "うさぎの唄",
+   "がんばれアミューズ",
+   "いにしえのトランペッター",
+   "Loving You",
+   "幸わせなルースター",
+   "Last Single X'mas"
+  ]
+ },
+ "album_names": {
+  "1645517576": "婦人の肖像 (Portrait of a Lady)",
+  "1637823454": "ヤバいね愛てえ奴は",
+  "1490539385": "ヘヴン",
+  "1082735278": "ウルワシマホロバ ~美しき場所~",
+  "1082975274": "ハラッド",
+  "1181416965": "夢をアリガトウ",
+  "1083421587": "東京タムレ",
+  "1084269680": "涙の天使に微笑みを",
+  "1083420309": "",
+  "1082734803": "負けるな女の子!",
+  "1082749175": "",
+  "1082740396": "じんじん",
+  "1082736042": "ハートせつなく",
+  "1082746371": "ためいきのベルが鳴るとき",
+  "1082739692": "かいじゅうのうた",
+  "1082735408": "ガール(GIRL)",
+  "1082745977": "あじさいのうた",
+  "1082745265": "",
+  "1082733918": "横浜 Lady Blues",
+  "1082739308": "恋は、ご多忙申し上げます",
+  "1082735116": "誕生日の夜",
+  "1180895297": "うさぎの唄",
+  "1180895194": "I Love You はひとりごと",
+  "1180893965": "はらゆうこが語るひととき"
+ }
 }

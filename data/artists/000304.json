@@ -1,0 +1,628 @@
+{
+ "id": 304,
+ "name": "トータス松本",
+ "kana": "トータス まつもと",
+ "roma": "Tortoise Matsumoto",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "兵庫県",
+ "qid": "Q3550850",
+ "mbid": "f5989e42-11b9-49d2-a752-7768ac2d4b3c",
+ "added": "2026-12-17",
+ "releases": [
+  {
+   "title": "Superhero",
+   "kind": "Single",
+   "date": "2026-03-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/superhero-single/1877554169"
+    }
+   ]
+  },
+  {
+   "title": "Tadaima!",
+   "kind": "Single",
+   "date": "2024-04-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tadaima-single/1740040701"
+    }
+   ]
+  },
+  {
+   "title": "ハリマドライブ",
+   "kind": "Single",
+   "date": "2018-08-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%8F%E3%83%AA%E3%83%9E%E3%83%89%E3%83%A9%E3%82%A4%E3%83%96-single/1537846788"
+    }
+   ]
+  },
+  {
+   "title": "目抜き通り",
+   "kind": "Single",
+   "date": "2017-04-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1225843233"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602557622096/"
+    }
+   ]
+  },
+  {
+   "title": "L-O-V-E",
+   "kind": "Single",
+   "date": "2015-11-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1050999091"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00600406662026/"
+    }
+   ]
+  },
+  {
+   "title": "わーっ!/ チャリダー",
+   "kind": "Single",
+   "date": "2014-06-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%8F%E3%83%BC%E3%81%A3-%E3%83%81%E3%83%A3%E3%83%AA%E3%83%80%E3%83%BC-single/892310790"
+    }
+   ]
+  },
+  {
+   "title": "ニューフェイス",
+   "kind": "Album",
+   "date": "2012-08-22",
+   "links": []
+  },
+  {
+   "title": "NEW FACE",
+   "kind": "Album",
+   "date": "2012-08-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/new-face/550928877"
+    }
+   ]
+  },
+  {
+   "title": "STARS",
+   "kind": "Single",
+   "date": "2012-07-25",
+   "links": []
+  },
+  {
+   "title": "ブランコ",
+   "kind": "Single",
+   "date": "2012-03-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%96%E3%83%A9%E3%83%B3%E3%82%B3-single/505204328"
+    }
+   ]
+  },
+  {
+   "title": "TWISTIN' THE NIGHT AWAY",
+   "kind": "Album",
+   "date": "2012-02-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/twistin-the-night-away/497247297"
+    }
+   ]
+  },
+  {
+   "title": "上を向いて歩こう",
+   "kind": "Single",
+   "date": "2011-09-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%B8%8A%E3%82%92%E5%90%91%E3%81%84%E3%81%A6%E6%AD%A9%E3%81%93%E3%81%86-single/463945526"
+    }
+   ]
+  },
+  {
+   "title": "わいもくん えかきうた",
+   "kind": "Single",
+   "date": "2011-08-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%8F%E3%81%84%E3%82%82%E3%81%8F%E3%82%93-%E3%81%88%E3%81%8B%E3%81%8D%E3%81%86%E3%81%9F-single/454004628"
+    }
+   ]
+  },
+  {
+   "title": "あっというまっ!",
+   "kind": "Single",
+   "date": "2011-07-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%81%A3%E3%81%A8%E3%81%84%E3%81%86%E3%81%BE%E3%81%A3-ep/446846347"
+    }
+   ]
+  },
+  {
+   "title": "ア・カペラ!! in 東京 2011.6.3",
+   "kind": "Album",
+   "date": "2011-06-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A2-%E3%82%AB%E3%83%9A%E3%83%A9-in-%E6%9D%B1%E4%BA%AC-2011-6-3/442015868"
+    }
+   ]
+  },
+  {
+   "title": "ア・カペラ!! in 札幌 2011.6.10",
+   "kind": "Album",
+   "date": "2011-06-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A2-%E3%82%AB%E3%83%9A%E3%83%A9-in-%E6%9C%AD%E5%B9%8C-2011-6-10/441262813"
+    }
+   ]
+  },
+  {
+   "title": "ア・カペラ!! in 名古屋 2011.5.31",
+   "kind": "Album",
+   "date": "2011-06-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A2-%E3%82%AB%E3%83%9A%E3%83%A9-in-%E5%90%8D%E5%8F%A4%E5%B1%8B-2011-5-31/441351082"
+    }
+   ]
+  },
+  {
+   "title": "ア・カペラ!! in 大阪 2011.5.30",
+   "kind": "Album",
+   "date": "2011-05-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A2-%E3%82%AB%E3%83%9A%E3%83%A9-in-%E5%A4%A7%E9%98%AA-2011-5-30/441146790"
+    }
+   ]
+  },
+  {
+   "title": "ア・カペラ!! in 福岡 2011.5.27",
+   "kind": "Album",
+   "date": "2011-05-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A2-%E3%82%AB%E3%83%9A%E3%83%A9-in-%E7%A6%8F%E5%B2%A1-2011-5-27/437847195"
+    }
+   ]
+  },
+  {
+   "title": "マイウェイ ハイウェイ",
+   "kind": "Album",
+   "date": "2010-09-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%9E%E3%82%A4%E3%82%A6%E3%82%A7%E3%82%A4-%E3%83%8F%E3%82%A4%E3%82%A6%E3%82%A7%E3%82%A4/388916581"
+    }
+   ]
+  },
+  {
+   "title": "ハッピー アワー",
+   "kind": "Single",
+   "date": "2010-08-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%8F%E3%83%83%E3%83%94%E3%83%BC-%E3%82%A2%E3%83%AF%E3%83%BC-single/386542032"
+    }
+   ]
+  },
+  {
+   "title": "クリア!/どれだけの朝と夜を〜シュアリー・サムデイ〜",
+   "kind": "Single",
+   "date": "2010-07-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AF%E3%83%AA%E3%82%A2-%E3%81%A9%E3%82%8C%E3%81%A0%E3%81%91%E3%81%AE%E6%9C%9D%E3%81%A8%E5%A4%9C%E3%82%92-%E3%82%B7%E3%83%A5%E3%82%A2%E3%83%AA%E3%83%BC-%E3%82%B5%E3%83%A0%E3%83%87%E3%82%A4-single/378960227"
+    }
+   ]
+  },
+  {
+   "title": "クリア!",
+   "kind": "Single",
+   "date": "2010-06-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AF%E3%83%AA%E3%82%A2-single/377828428"
+    }
+   ]
+  },
+  {
+   "title": "ストレイト/ポーチライト",
+   "kind": "Single",
+   "date": "2010-02-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B9%E3%83%88%E3%83%AC%E3%82%A4%E3%83%88-%E3%83%9D%E3%83%BC%E3%83%81%E3%83%A9%E3%82%A4%E3%83%88/352423741"
+    }
+   ]
+  },
+  {
+   "title": "ストレイト",
+   "kind": "Single",
+   "date": "2010-01-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B9%E3%83%88%E3%83%AC%E3%82%A4%E3%83%88-single/350395510"
+    }
+   ]
+  },
+  {
+   "title": "FIRST",
+   "kind": "Album",
+   "date": "2009-07-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/first/321982281"
+    }
+   ]
+  },
+  {
+   "title": "明星",
+   "kind": "Single",
+   "date": "2009-05-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%98%8E%E6%98%9F-single/316149265"
+    }
+   ]
+  },
+  {
+   "title": "僕がついてる",
+   "kind": "Single",
+   "date": "2009-03-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%83%95%E3%81%8C%E3%81%A4%E3%81%84%E3%81%A6%E3%82%8B-single/308050021"
+    }
+   ]
+  },
+  {
+   "title": "花のように 星のように",
+   "kind": "Single",
+   "date": "2008-10-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%8A%B1%E3%81%AE%E3%82%88%E3%81%86%E3%81%AB-%E6%98%9F%E3%81%AE%E3%82%88%E3%81%86%E3%81%AB-single/293840329"
+    }
+   ]
+  },
+  {
+   "title": "涙をとどけて",
+   "kind": "Single",
+   "date": "2008-05-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B6%99%E3%82%92%E3%81%A8%E3%81%A9%E3%81%91%E3%81%A6-single/280602779"
+    }
+   ]
+  },
+  {
+   "title": "トラベラー",
+   "kind": "Album",
+   "date": "2003-02-19",
+   "links": []
+  },
+  {
+   "title": "Traveller",
+   "kind": "Album",
+   "date": "2003-02-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/traveller/1443333019"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051746cc81058d81cd2455caabc68",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.tortoisematsumoto.com/"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/tortoise_matsumoto_official/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCJdXNM9y6jSp_3ubD4oH2Ww"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/50MDyQulQMbVbC4wf8T9kz"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/74494386"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/4019983"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%BC%E3%82%BF%E3%82%B9%E6%9D%BE%E6%9C%AC"
+  }
+ ],
+ "updated": "2026-12-17",
+ "tracks": {
+  "1877554169": [
+   "スーパーヒーロー"
+  ],
+  "1740040701": [
+   "ただいま!"
+  ],
+  "1537846788": [
+   "ハリマドライブ"
+  ],
+  "1225843233": [],
+  "1050999091": [],
+  "892310790": [
+   "わーっ!",
+   "チャリダー"
+  ],
+  "550928877": [
+   "ロッケンロール",
+   "笑ってみ",
+   "チェンジ",
+   "好きだと言え",
+   "プールサイド",
+   "大阪のオッサンブギ",
+   "知りたーい",
+   "東京ニューフェイス",
+   "生まれ変わっても",
+   "わかってるやろ",
+   "いつもの道をゆく",
+   "バババーン",
+   "あっというまっ!",
+   "ふたりでいたい",
+   "無我夢中",
+   "ひとりになればわかること",
+   "ブランコ",
+   "STARS"
+  ],
+  "505204328": [
+   "ブランコ",
+   "ふたりでいたい"
+  ],
+  "497247297": [
+   "Twistin' the Night Away",
+   "Sugar Dumpling",
+   "Twistin' In the Kitchen with Dinah",
+   "Somebody's Gonna Miss Me",
+   "A Whole Lotta Woman",
+   "The Twist",
+   "Twistin' in the Old Town Tonight",
+   "Movin' and A'Groovin'",
+   "Camptown Twist",
+   "Somebody Have Mercy",
+   "Soothe Me",
+   "That's It - I Quit - I'm Movin' On"
+  ],
+  "463945526": [
+   "上を向いて歩こう"
+  ],
+  "454004628": [
+   "わいもくん えかきうた"
+  ],
+  "446846347": [
+   "あっというまっ!",
+   "みいつけた!",
+   "あっというまっ! (オリジナル・カラオケ)",
+   "みいつけた! (オリジナル・カラオケ)"
+  ],
+  "442015868": [
+   "愛がなくちゃ(ア・カペラ!! in 東京 2011.6.3)",
+   "僕は海じゃない(ア・カペラ!! in 東京 2011.6.3)",
+   "エビデイ(ア・カペラ!! in 東京 2011.6.3)",
+   "生まれ変わっても(ア・カペラ!! in 東京 2011.6.3)",
+   "MC(ア・カペラ!! in 東京 2011.6.3)",
+   "明星(ア・カペラ!! in 東京 2011.6.3)",
+   "ハッピー アワー(ア・カペラ!! in 東京 2011.6.3)",
+   "Amazing Grace ~We Are The World(ア・カペラ!! in 東京 2011.6.3)",
+   "ガッツだぜ!!(ア・カペラ!! in 東京 2011.6.3)"
+  ],
+  "441262813": [
+   "バンザイ~好きでよかった~(ア・カペラ!! in 札幌 2011.6.10)",
+   "いつもの笑顔で(ア・カペラ!! in 札幌 2011.6.10)",
+   "のぞみ(ア・カペラ!! in 札幌 2011.6.10)",
+   "エビデイ(ア・カペラ!! in 札幌 2011.6.10)",
+   "生まれ変わっても(ア・カペラ!! in 札幌 2011.6.10)",
+   "MC(ア・カペラ!! in 札幌 2011.6.10)",
+   "明星~クリア!(ア・カペラ!! in 札幌 2011.6.10)",
+   "ハッピー アワー(ア・カペラ!! in 札幌 2011.6.10)",
+   "ガッツだぜ!!(ア・カペラ!! in 札幌 2011.6.10)"
+  ],
+  "441351082": [
+   "バンザイ~好きでよかった~(ア・カペラ!! in 名古屋 2011.5.31)",
+   "いつもの笑顔で(ア・カペラ!! in 名古屋 2011.5.31)",
+   "僕は海じゃない(ア・カペラ!! in 名古屋 2011.5.31)",
+   "ワンダフル・ワールド(ア・カペラ!! in 名古屋 2011.5.31)",
+   "生まれ変わっても(ア・カペラ!! in 名古屋 2011.5.31)",
+   "MC(ア・カペラ!! in 名古屋 2011.5.31)",
+   "クリア!(ア・カペラ!! in 名古屋 2011.5.31)",
+   "ハッピー アワー(ア・カペラ!! in 名古屋 2011.5.31)",
+   "ガッツだぜ!!(ア・カペラ!! in 名古屋 2011.5.31)"
+  ],
+  "441146790": [
+   "バンザイ~好きでよかった~(ア・カペラ!! in 大阪 2011.5.30)",
+   "いつもの笑顔で(ア・カペラ!! in 大阪 2011.5.30)",
+   "愛がなくちゃ(ア・カペラ!! in 大阪 2011.5.30)",
+   "のぞみ(ア・カペラ!! in 大阪 2011.5.30)",
+   "MC(ア・カペラ!! in 大阪 2011.5.30)",
+   "生まれ変わっても(ア・カペラ!! in 大阪 2011.5.30)",
+   "明星(ア・カペラ!! in 大阪 2011.5.30)",
+   "クリア!(ア・カペラ!! in 大阪 2011.5.30)",
+   "Amazing Grace~We Are The World(ア・カペラ!! in 大阪 2011.5.30)"
+  ],
+  "437847195": [
+   "いつもの笑顔で(ア・カペラ!! in 福岡 2011.5.27)",
+   "愛がなくちゃ(ア・カペラ!! in 福岡 2011.5.27)",
+   "僕は海じゃない(ア・カペラ!! in 福岡 2011.5.27)",
+   "ワンダフル・ワールド(ア・カペラ!! in 福岡 2011.5.27)",
+   "生まれ変わっても(ア・カペラ!! in 福岡 2011.5.27)",
+   "MC(ア・カペラ!! in 福岡 2011.5.27)",
+   "明星(ア・カペラ!! in 福岡 2011.5.27)",
+   "クリア!(ア・カペラ!! in 福岡 2011.5.27)",
+   "ハッピー アワー(ア・カペラ!! in 福岡 2011.5.27)"
+  ],
+  "388916581": [
+   "ドラゴンパレス",
+   "なにをやってもケチがつく",
+   "マイウェイ ハイウェイ",
+   "クリア!",
+   "よしゃいいのに",
+   "どれだけの朝と夜を〜シュアリー・サムデイ〜",
+   "あいたいひとは誰?",
+   "No Way",
+   "ポーチライト",
+   "ストレイト",
+   "僕は海じゃない",
+   "ハッピー アワー"
+  ],
+  "386542032": [
+   "ハッピー アワー"
+  ],
+  "378960227": [
+   "クリア!",
+   "どれだけの朝と夜を~シュアリー・サムデイ~"
+  ],
+  "377828428": [
+   "クリア!"
+  ],
+  "352423741": [
+   "ストレイト",
+   "ポーチライト"
+  ],
+  "350395510": [
+   "ストレイト"
+  ],
+  "321982281": [
+   "はじめに",
+   "明星",
+   "僕がついてる",
+   "エビデイ",
+   "ねむらないぜ",
+   "ゴースト",
+   "のぞみ",
+   "映画",
+   "花のように 星のように",
+   "夢ならさめないで",
+   "涙をとどけて",
+   "いつもの笑顔で",
+   "ミュージック",
+   "This Little Light of Mine",
+   "おやすみ",
+   "みいつけた!"
+  ],
+  "316149265": [
+   "明星"
+  ],
+  "308050021": [
+   "僕がついてる"
+  ],
+  "293840329": [
+   "花のように 星のように"
+  ],
+  "280602779": [
+   "涙をとどけて"
+  ],
+  "1443333019": [
+   "HOME IN YOUR HEART",
+   "STUBBORN KIND OF FELLOW",
+   "LOOKIN' FOR A LOVE",
+   "I'M YOUR HOOCHIE COOCHIE MAN",
+   "GIVE ME BACK MY WIG",
+   "LAWDY MISS CLAWDY",
+   "SUGAR DUMPLING",
+   "HARD TO HANDLE",
+   "JOHNNY COME HOME",
+   "TALK TO ME BABY",
+   "ONE WAY OUT",
+   "LUCILLE",
+   "TIRED OF BEING ALONE",
+   "BRING IT ON HOME TO ME",
+   "I JUST WANT A LITTLE BIT",
+   "PRECIOUS,PRECIOUS",
+   "Over The Rainbow~Yahho !"
+  ]
+ },
+ "album_names": {
+  "1877554169": "スーパーヒーロー",
+  "1740040701": "ただいま!",
+  "1537846788": "ハリマドライブ",
+  "1225843233": "",
+  "1050999091": "",
+  "892310790": "わーっ!/ チャリダー",
+  "550928877": "",
+  "505204328": "ブランコ",
+  "497247297": "",
+  "463945526": "上を向いて歩こう",
+  "454004628": "わいもくん えかきうた",
+  "446846347": "あっというまっ!",
+  "442015868": "ア・カペラ!! in 東京 2011.6.3",
+  "441262813": "ア・カペラ!! in 札幌 2011.6.10",
+  "441351082": "ア・カペラ!! in 名古屋 2011.5.31",
+  "441146790": "ア・カペラ!! in 大阪 2011.5.30",
+  "437847195": "ア・カペラ!! in 福岡 2011.5.27",
+  "388916581": "マイウェイ ハイウェイ",
+  "386542032": "ハッピー アワー",
+  "378960227": "クリア!/どれだけの朝と夜を〜シュアリー・サムデイ〜",
+  "377828428": "クリア!",
+  "352423741": "ストレイト/ポーチライト",
+  "350395510": "ストレイト",
+  "321982281": "",
+  "316149265": "明星",
+  "308050021": "僕がついてる",
+  "293840329": "花のように 星のように",
+  "280602779": "涙をとどけて",
+  "1443333019": ""
+ },
+ "deezer_tried": "2026-12-17",
+ "deezer_id": 4019983,
+ "jp_titles": {}
+}

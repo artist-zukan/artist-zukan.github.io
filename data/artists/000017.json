@@ -19,6 +19,10 @@
     {
      "type": "spotify",
      "url": "https://open.spotify.com/album/5jQoMwiuUWNO7Kn54ZsDvL"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/wish-reimagined-single/6803366412"
     }
    ]
   },
@@ -26,19 +30,45 @@
    "title": "GREATEST HITS",
    "kind": "Album",
    "date": "2010-10-13",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/greatest-hits/395476594"
+    }
+   ]
   },
   {
    "title": "Sailing free",
    "kind": "Single",
    "date": "2009-04-15",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sailing-free-single/1641724898"
+    }
+   ]
   },
   {
    "title": "Trinka Trinka",
    "kind": "EP",
    "date": "2008-09-17",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/trinka-trinka-ep/995121902"
+    }
+   ]
+  },
+  {
+   "title": "If you only knew (world's end girlfriend remix)",
+   "kind": "Single",
+   "date": "2007-07-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/if-you-only-knew-worlds-end-girlfriend-remix-single/260608731"
+    }
+   ]
   },
   {
    "title": "OLIVIA inspi' REIRA (TRAPNEST)",
@@ -54,6 +84,10 @@
     {
      "type": "spotify",
      "url": "https://open.spotify.com/album/6b1zh36ZUgpxNnxg1FqU6I"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-cloudy-dreamer/210483918"
     }
    ]
   },
@@ -83,7 +117,12 @@
    "title": "The Lost Lolli",
    "kind": "Album",
    "date": "2004-02-18",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-lost-lolli/992336849"
+    }
+   ]
   },
   {
    "title": "The Return of the Chlorophyll Bunny",
@@ -92,16 +131,37 @@
    "links": []
   },
   {
+   "title": "The Return Of Chlorophyll Bunny",
+   "kind": "EP",
+   "date": "2003-12-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-return-of-chlorophyll-bunny-ep/992335946"
+    }
+   ]
+  },
+  {
    "title": "Comatose Bunny Butcher",
    "kind": "EP",
    "date": "2003-09-12",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/comatose-bunny-butcher-ep/992336051"
+    }
+   ]
   },
   {
    "title": "Merry & Hell Go Round",
    "kind": "EP",
    "date": "2003-06-27",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/merry-hell-go-round-ep/992335902"
+    }
+   ]
   },
   {
    "title": "Internal Bleeding Strawberry",
@@ -113,7 +173,12 @@
    "title": "Into the Stars",
    "kind": "Single",
    "date": "2002-09-04",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/into-the-stars-single/992337044"
+    }
+   ]
   },
   {
    "title": "Video Clips",
@@ -125,49 +190,89 @@
    "title": "Sea me",
    "kind": "Single",
    "date": "2001-12-05",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sea-me-single/1641724580"
+    }
+   ]
   },
   {
    "title": "Synchronicity",
    "kind": "Album",
    "date": "2000-12-06",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/synchronicity/1641723882"
+    }
+   ]
   },
   {
    "title": "Color of Your Spoon",
    "kind": "Single",
    "date": "2000-10-04",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/color-of-your-spoon-single/1641722234"
+    }
+   ]
   },
   {
    "title": "できない",
    "kind": "Single",
    "date": "2000-07-26",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%A7%E3%81%8D%E3%81%AA%E3%81%84-single/994107112"
+    }
+   ]
   },
   {
    "title": "Dress Me Up",
    "kind": "Single",
    "date": "2000-04-19",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dress-me-up-ep/1641721790"
+    }
+   ]
   },
   {
    "title": "Dear Angel",
    "kind": "Single",
    "date": "1999-10-06",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dear-angel-ep/1641720890"
+    }
+   ]
   },
   {
    "title": "re-ACT",
    "kind": "Single",
    "date": "1999-05-12",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/re-act-ep/1641720146"
+    }
+   ]
   },
   {
    "title": "I.L.Y. 〜欲望〜",
    "kind": "Single",
    "date": "1999-02-03",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-l-y-%E6%AC%B2%E6%9C%9B-ep/1641719076"
+    }
+   ]
   },
   {
    "title": "Trinka Trinka - Sailing Free",
@@ -203,9 +308,199 @@
    "url": "https://open.spotify.com/artist/4XuUqXQeScMw8BYbefhlCE"
   },
   {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/213240025"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/OLIVIA_%28%E6%97%A5%E6%9C%AC%E3%81%AE%E6%AD%8C%E6%89%8B%29"
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-17",
+ "apple_tried": "2026-12-17",
+ "apple_ids": [
+  213240025
+ ],
+ "tracks": {
+  "6803366412": [
+   "Wish -Reimagined-"
+  ],
+  "395476594": [
+   "Stars shining out",
+   "Color of your Spoon",
+   "Rain",
+   "Dream Catcher",
+   "a little pain",
+   "Sunlight",
+   "Sea me",
+   "Wish",
+   "SpidERSpins(Lost Lolli Mix)",
+   "Sailing free",
+   "Into The Stars",
+   "Winter sleep",
+   "Ballerina",
+   "let go",
+   "Be your friend",
+   "Space Halo",
+   "Cut me free",
+   "Under Your Waves",
+   "Cupid",
+   "Alone in our Castle",
+   "Celestial Delinquent",
+   "If you only knew",
+   "Trinka trinka",
+   "tears & rainbows"
+  ],
+  "1641724898": [
+   "Sailing free",
+   "Love Love Love",
+   "Undress"
+  ],
+  "995121902": [
+   "Trinka trinka",
+   "RAIN",
+   "Because",
+   "Collecting Sparkles",
+   "I miss you",
+   "Your smile"
+  ],
+  "260608731": [
+   "If you only knew (world's end girlfriend remix)"
+  ],
+  "210483918": [
+   "If you only knew",
+   "Stars shining out",
+   "Dream Catcher",
+   "Who's gonna stop it?",
+   "Cloudy world",
+   "Cut me free",
+   "Wish (English ver.)",
+   "a little pain"
+  ],
+  "200778545": [
+   "Wish",
+   "Starless Night",
+   "Close your eyes"
+  ],
+  "994122611": [
+   "a little pain",
+   "tears & rainbows",
+   "let go"
+  ],
+  "992336849": [
+   "Alone in our Castle",
+   "Fake Flowers",
+   "Blind unicorn",
+   "Devil's in me",
+   "Celestial Delinquent",
+   "Space Halo",
+   "SpidERSpins(Lost Lolli Mix)",
+   "026unconscious333",
+   "Under Your Waves",
+   "Dreamcamp",
+   "Denial",
+   "Sea me(English version)",
+   "Into the Stars(Live Arrangement Version)"
+  ],
+  "992335946": [
+   "Dreamcamp",
+   "Skip to e little#",
+   "Purple Box",
+   "Under Your Waves",
+   "Space Halo"
+  ],
+  "992336051": [
+   "Celestial Delinquent",
+   "026unconscious333",
+   "57StoЯM03",
+   "Devil's in me",
+   "Bliss Forest"
+  ],
+  "992335902": [
+   "SPIDERSPINS",
+   "Denial",
+   "Blind unicorn",
+   "Cupid",
+   "Sugarbloodsuckers"
+  ],
+  "992337044": [
+   "Into The Stars",
+   "Ballerina"
+  ],
+  "1641724580": [
+   "Sea me",
+   "Africa"
+  ],
+  "1641723882": [
+   "solarhalfbreed",
+   "walk on by",
+   "Dear Angel",
+   "Color of your Spoon",
+   "Escape the Flames",
+   "Dress me Up (English Version)",
+   "soulmate",
+   "できない",
+   "Grapefruit Tea",
+   "crystalline",
+   "liquid skies",
+   "re-ACT (Alubum Mix)",
+   "I.L.Y.～欲望～ (Alubum Mix)"
+  ],
+  "1641722234": [
+   "Color of your Spoon",
+   "Grapefruit Tea",
+   "Lettuce Garden"
+  ],
+  "994107112": [
+   "できない"
+  ],
+  "1641721790": [
+   "Dress me Up",
+   "So Beautiful",
+   "Pass me the Sugar",
+   "Dress me Up (English Version)",
+   "Pass me the Sugar (English Version)"
+  ],
+  "1641720890": [
+   "Dear Angel",
+   "Remember Me?",
+   "Dear Angel (English Version)",
+   "Dear Angel (Instrumental)"
+  ],
+  "1641720146": [
+   "re-ACT",
+   "Rolling Stone",
+   "re-ACT (Instrumental)",
+   "Rolling Stone (Instrumental)"
+  ],
+  "1641719076": [
+   "I.L.Y.～欲望～",
+   "花弁",
+   "I.L.Y.～欲望～ (Instrumental)",
+   "花弁 (Instrumental)"
+  ]
+ },
+ "album_names": {
+  "6803366412": "",
+  "395476594": "",
+  "1641724898": "",
+  "995121902": "",
+  "260608731": "",
+  "210483918": "",
+  "200778545": "",
+  "994122611": "",
+  "992336849": "",
+  "992335946": "",
+  "992336051": "",
+  "992335902": "",
+  "992337044": "",
+  "1641724580": "",
+  "1641723882": "",
+  "1641722234": "",
+  "994107112": "できない",
+  "1641721790": "",
+  "1641720890": "",
+  "1641720146": "",
+  "1641719076": "I.L.Y.～欲望～"
+ }
 }

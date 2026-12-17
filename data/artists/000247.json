@@ -12,6 +12,72 @@
  "added": "2026-12-16",
  "releases": [
   {
+   "title": "高木麻早 with Four Menスタジオ・ライブ",
+   "kind": "Album",
+   "date": "2022-07-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%AB%98%E6%9C%A8%E9%BA%BB%E6%97%A9-with-four-men%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%AA-%E3%83%A9%E3%82%A4%E3%83%96/1629870559"
+    }
+   ]
+  },
+  {
+   "title": "愛は貴方のぬくもり",
+   "kind": "Single",
+   "date": "2007-08-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%84%9B%E3%81%AF%E8%B2%B4%E6%96%B9%E3%81%AE%E3%81%AC%E3%81%8F%E3%82%82%E3%82%8A-single/261185518"
+    }
+   ]
+  },
+  {
+   "title": "想い出が多すぎて",
+   "kind": "Single",
+   "date": "2007-08-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%83%B3%E3%81%84%E5%87%BA%E3%81%8C%E5%A4%9A%E3%81%99%E3%81%8E%E3%81%A6-single/261187051"
+    }
+   ]
+  },
+  {
+   "title": "不思議な気分",
+   "kind": "Single",
+   "date": "2007-08-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%B8%8D%E6%80%9D%E8%AD%B0%E3%81%AA%E6%B0%97%E5%88%86-single/261188578"
+    }
+   ]
+  },
+  {
+   "title": "コーラが少し",
+   "kind": "Single",
+   "date": "2007-08-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B3%E3%83%BC%E3%83%A9%E3%81%8C%E5%B0%91%E3%81%97-single/261128834"
+    }
+   ]
+  },
+  {
+   "title": "すりガラス",
+   "kind": "Single",
+   "date": "2007-08-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%99%E3%82%8A%E3%82%AC%E3%83%A9%E3%82%B9-single/261130046"
+    }
+   ]
+  },
+  {
    "title": "マイ・リコメンド 高木麻早",
    "kind": "Album",
    "date": "2006-12-21",
@@ -22,6 +88,17 @@
    "kind": "Album",
    "date": "2004-11-17",
    "links": []
+  },
+  {
+   "title": "ポプコン スーパー・セレクション 高木麻早 ベスト",
+   "kind": "Album",
+   "date": "2003-03-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%9D%E3%83%97%E3%82%B3%E3%83%B3-%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC-%E3%82%BB%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3-%E9%AB%98%E6%9C%A8%E9%BA%BB%E6%97%A9-%E3%83%99%E3%82%B9%E3%83%88/387850458"
+    }
+   ]
   },
   {
    "title": "ベスト",
@@ -42,6 +119,39 @@
    "links": []
   },
   {
+   "title": "はじめて女になったとき",
+   "kind": "Album",
+   "date": "1978-11-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E5%A5%B3%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%9F%E3%81%A8%E3%81%8D/1661740121"
+    }
+   ]
+  },
+  {
+   "title": "DREAM ON",
+   "kind": "Album",
+   "date": "1977-09-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dream-on/1661760256"
+    }
+   ]
+  },
+  {
+   "title": "Silhouette",
+   "kind": "Album",
+   "date": "1976-11-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/silhouette/1661740559"
+    }
+   ]
+  },
+  {
    "title": "高木麻早ライヴ",
    "kind": "Album",
    "date": "1976-02-04",
@@ -51,7 +161,12 @@
    "title": "麻早 こころの扉",
    "kind": "Album",
    "date": "1975-07-05",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%BA%BB%E6%97%A9-%E3%81%93%E3%81%93%E3%82%8D%E3%81%AE%E6%89%89/74867959"
+    }
+   ]
   },
   {
    "title": "TAKE A TEN",
@@ -63,16 +178,222 @@
    "title": "麻早",
    "kind": "Album",
    "date": "1974-05-10",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%BA%BB%E6%97%A9/75735293"
+    }
+   ]
+  },
+  {
+   "title": "TAKE A TEN/MASA",
+   "kind": "Album",
+   "date": "1974-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/take-a-ten-masa/75724003"
+    }
+   ]
   },
   {
    "title": "高木麻早",
    "kind": "Album",
    "date": "1973-10-10",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%AB%98%E6%9C%A8%E9%BA%BB%E6%97%A9/75718781"
+    }
+   ]
+  },
+  {
+   "title": "ひとりぼっちの部屋",
+   "kind": "Single",
+   "date": "1973-09-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%B2%E3%81%A8%E3%82%8A%E3%81%BC%E3%81%A3%E3%81%A1%E3%81%AE%E9%83%A8%E5%B1%8B-single/261127257"
+    }
+   ]
   }
  ],
- "links": [],
+ "links": [
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/74866326"
+  }
+ ],
  "updated": "2026-12-16",
- "deezer_tried": "2026-12-16"
+ "deezer_tried": "2026-12-16",
+ "apple_tried": "2026-12-17",
+ "apple_ids": [
+  74866326
+ ],
+ "tracks": {
+  "1629870559": [
+   "不思議な気分 (with Four Men) [Studio Live Ver.]",
+   "ひとりぼっちの部屋 (with Four Men) [Studio Live Ver.]",
+   "好きだと言えないの (with Four Men) [Studio Live Ver.]",
+   "コーラが少し (with Four Men) [Studio Live Ver.]",
+   "ピー・カー・ブー (with Four Men) [Studio Live Ver.]",
+   "恋時計 (with Four Men) [Studio Live Ver.]",
+   "すりガラス (with Four Men) [Studio Live Ver.]",
+   "会者定離 (with Four Men) [Studio Live Ver.]",
+   "忘れたいのに (with Four Men) [Studio Live Ver.]",
+   "想い出が多すぎて (with Four Men) [Studio Live Ver.]",
+   "ひとりぼっちの部屋(カラオケ) (with Four Men) [Studio Live Ver.]",
+   "コーラが少し(カラオケ) (with Four Men) [Studio Live Ver.]",
+   "ピー・カー・ブー(カラオケ) (with Four Men) [Studio Live Ver.]",
+   "想い出が多すぎて(カラオケ) (with Four Men) [Studio Live Ver.]"
+  ],
+  "261185518": [
+   "愛は貴方のぬくもり",
+   "愛の誘い"
+  ],
+  "261187051": [
+   "想い出が多すぎて",
+   "道を求めて"
+  ],
+  "261188578": [
+   "不思議な気分",
+   "恋のグリーティングカード"
+  ],
+  "261128834": [
+   "コーラが少し",
+   "二人だけのもの"
+  ],
+  "261130046": [
+   "すりガラス",
+   "君のいない部屋"
+  ],
+  "387850458": [
+   "ひとりぼっちの部屋",
+   "好きだと言えないの",
+   "シーハイル",
+   "花ふぶき",
+   "いもうと",
+   "コーラが少し",
+   "愛だからいい",
+   "風の色は何色",
+   "恋時計",
+   "おとずれた春",
+   "そうして今",
+   "不思議な気分",
+   "すりガラス",
+   "愛は貴方のぬくもり",
+   "想い出が多すぎて"
+  ],
+  "1661740121": [
+   "ひとり案内",
+   "ふられた女",
+   "LOST LOVE",
+   "愛を食べ残して",
+   "人待ち顔",
+   "騙され上手",
+   "私小説",
+   "愚痴",
+   "朝は来ない",
+   "忘れたいのに"
+  ],
+  "1661760256": [
+   "夢のバラード ( I LIKE DREAMIN' )",
+   "歩道橋",
+   "掛け時計",
+   "モデラートカンタービレ",
+   "ドライフラワー",
+   "真昼の夢",
+   "昨夜から今朝へ",
+   "文月ついたち",
+   "愛のとりこ",
+   "DREAM ON",
+   "おやすみなさい"
+  ],
+  "1661740559": [
+   "私だけのエピローグ",
+   "忘れたいのに",
+   "悲しみを私にも",
+   "あいつってさ",
+   "何も終らない",
+   "空を駆ける白馬のように",
+   "とざされた心より",
+   "愛のシルエット",
+   "あなたに伝えたい",
+   "あなた追いかけて"
+  ],
+  "74867959": [
+   "すりガラス",
+   "六時の待ち合わせ",
+   "For Tomorrow",
+   "君のいない部屋",
+   "二十才",
+   "恋のグリーティングカード",
+   "不思議な気分",
+   "そうして今",
+   "旅じたく",
+   "さよならの詩",
+   "お散歩",
+   "Song Is My Love"
+  ],
+  "75735293": [
+   "明日に向って",
+   "愛だからいい",
+   "いつも二人で",
+   "花ふぶき",
+   "いもうと",
+   "コーラが少し",
+   "トボトボ歩きの歌",
+   "思い出橋",
+   "あなたに寄せて",
+   "あなたに捧げる私の歌"
+  ],
+  "75724003": [
+   "おとずれた春",
+   "ビートセブン",
+   "私の街",
+   "1人で暮らしてみたら",
+   "ピカピカの自転車",
+   "風の色は何色",
+   "別れの時夕暮れを",
+   "雨あがり",
+   "恋時計",
+   "何故に"
+  ],
+  "75718781": [
+   "思い出が多すぎて",
+   "好きだと言えないの",
+   "ひとりぼっちの旅",
+   "片想いなんてつまらない",
+   "風が吹いてくれば",
+   "振りかえってごらん",
+   "ひとりぼっちの部屋",
+   "知らない町で",
+   "違うあなたに",
+   "シーハイル",
+   "愛することを知ったから",
+   "Oh, My Love"
+  ],
+  "261127257": [
+   "ひとりぼっちの部屋",
+   "振り返ってごらん"
+  ]
+ },
+ "album_names": {
+  "1629870559": "高木麻早 with Four Menスタジオ・ライブ",
+  "261185518": "愛は貴方のぬくもり",
+  "261187051": "想い出が多すぎて",
+  "261188578": "不思議な気分",
+  "261128834": "コーラが少し",
+  "261130046": "すりガラス",
+  "387850458": "ポプコン スーパー・セレクション 高木麻早 ベスト",
+  "1661740121": "はじめて女になったとき",
+  "1661760256": "",
+  "1661740559": "",
+  "74867959": "麻早 こころの扉",
+  "75735293": "麻早",
+  "75724003": "",
+  "75718781": "高木麻早",
+  "261127257": "ひとりぼっちの部屋"
+ }
 }

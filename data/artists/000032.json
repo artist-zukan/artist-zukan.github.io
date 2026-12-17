@@ -1,12 +1,12 @@
 {
  "id": 32,
  "name": "藍井エイル",
- "kana": "えいる",
- "roma": "Aoi Eir",
+ "kana": "あおい エイル",
+ "roma": "Eir Aoi",
  "genres": [
   "ssw"
  ],
- "pref": null,
+ "pref": "北海道",
  "qid": "Q4021857",
  "mbid": "9e190e5d-3612-43c6-9381-d4972efca5c3",
  "added": "2026-12-16",
@@ -1200,11 +1200,11 @@
  "links": [
   {
    "type": "official",
-   "url": "https://aoieir.jp/"
+   "url": "http://www.aoieir.com/"
   },
   {
    "type": "official",
-   "url": "http://www.aoieir.com/"
+   "url": "https://aoieir.jp/"
   },
   {
    "type": "ameblo",
@@ -1257,10 +1257,356 @@
   {
    "type": "soundcloud",
    "url": "https://soundcloud.com/eir-aoi-official"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E8%97%8D%E4%BA%95%E3%82%A8%E3%82%A4%E3%83%AB"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "deezer_tried": "2026-12-16",
  "deezer_id": 8002046,
- "jp_titles": {}
+ "jp_titles": {},
+ "tracks": {
+  "6823024830": [
+   "Scrapping and Building"
+  ],
+  "6811766087": [
+   "嵐の中でも",
+   "MONSTER",
+   "KICK IT LOUD",
+   "ハナムケ",
+   "タイムトラベラー",
+   "カリギュラ・カリキュラム",
+   "靉靆",
+   "絵空事",
+   "SYNTHESIS",
+   "Our Horizon"
+  ],
+  "6793927003": [
+   "ハナムケ"
+  ],
+  "6779131546": [
+   "Walk on your way"
+  ],
+  "1892267492": [
+   "MONSTER",
+   "絵空事",
+   "DRUM",
+   "Decay",
+   "MONSTER (Instrumental)",
+   "絵空事 (Instrumental)",
+   "DRUM (Instrumental)",
+   "Decay (Instrumental)"
+  ],
+  "1882330234": [
+   "絵空事"
+  ],
+  "1882328007": [
+   "MONSTER"
+  ],
+  "1781870707": [
+   "POLYHEDRA"
+  ],
+  "1762284679": [
+   "空のカタチ"
+  ],
+  "1752926322": [
+   "BEYOND GAZE"
+  ],
+  "1719941615": [
+   "青く、青く"
+  ],
+  "1658729306": [
+   "Kaleidoscope",
+   "心臓",
+   "星が降るユメ",
+   "ANSWER",
+   "HELLO HELLO HELLO",
+   "PHOENIX PRAYER",
+   "ロゼ",
+   "月を追う真夜中",
+   "アトック",
+   "Campanula",
+   "鼓動",
+   "I will...",
+   "YeLL"
+  ],
+  "1652473145": [
+   "心臓 (DubVision Remix)"
+  ],
+  "1649507774": [
+   "蒼穹のファンファーレ (feat. 藍井エイル, ASCA & ReoNa)"
+  ],
+  "1648858413": [
+   "心臓",
+   "EVIL",
+   "Dance with me",
+   "EVIL -Instrumental",
+   "Dance with me -Instrumental"
+  ],
+  "1636628292": [
+   "HELLO HELLO HELLO",
+   "Resonance",
+   "CaCO",
+   "HELLO HELLO HELLO -TV size ver",
+   "HELLO HELLO HELLO -Instrumental",
+   "Resonance -Instrumental",
+   "CaCO -Instrumental"
+  ],
+  "1616442660": [
+   "アトック (Live at Sony Music AnimeSongs ONLINE 2022)"
+  ],
+  "1616442296": [
+   "INNOCENCE (Live at Sony Music AnimeSongs ONLINE 2022)"
+  ],
+  "1607997782": [
+   "PHOENIX PRAYER",
+   "蝋燭メトロノーム",
+   "Discord",
+   "PHOENIX PRAYER -TV size ver-",
+   "PHOENIX PRAYER -Instrumental-"
+  ],
+  "1599252377": [
+   "PHOENIX PRAYER"
+  ],
+  "1590131560": [
+   "IGNITE (Fairlane Remix) - SACRA BEATS Singles"
+  ],
+  "1573714336": [
+   "アトック"
+  ],
+  "1559030713": [
+   "鼓動"
+  ],
+  "1543161440": [
+   "IGNITE - From THE FIRST TAKE"
+  ],
+  "1543172953": [
+   "I will... - From THE FIRST TAKE"
+  ],
+  "1648834535": [
+   "I will... (LIVE TOUR 2020)",
+   "月を追う真夜中 (LIVE TOUR 2020)",
+   "流星 (LIVE TOUR 2020)",
+   "アカツキ (LIVE TOUR 2020)",
+   "GENESIS (LIVE TOUR 2020)",
+   "クロイウタ (LIVE TOUR 2020)",
+   "CRIMSON EYES (LIVE TOUR 2020)",
+   "星が降るユメ (LIVE TOUR 2020)",
+   "青の世界 (LIVE TOUR 2020)",
+   "Raspberry Moon (LIVE TOUR 2020)",
+   "シンシアの光 (LIVE TOUR 2020)",
+   "IGNITE (LIVE TOUR 2020)",
+   "シリウス (LIVE TOUR 2020)",
+   "INNOCENCE (LIVE TOUR 2020)",
+   "レイニーデイ (LIVE TOUR 2020)"
+  ],
+  "1524251190": [],
+  "1480465801": [],
+  "1470202086": [],
+  "1538287016": [
+   "約束",
+   "SINGULARITY",
+   "流星",
+   "UNLIMITED",
+   "グローアップ",
+   "螺旋世界",
+   "パズルテレパシー",
+   "FROATIN'",
+   "アイリス",
+   "今",
+   "フラグメント",
+   "シンシアの光 RE BLUE LIVE ver."
+  ],
+  "1455961859": [],
+  "1450480725": [],
+  "1437950683": [],
+  "1391471745": [],
+  "1371313836": [],
+  "1648647584": [
+   "～ Theme of LAST BLUE ～ LIVE version",
+   "シリウス",
+   "AURORA -LAST BLUE LIVE version-",
+   "コバルト・スカイ",
+   "アヴァロン・ブルー",
+   "GENESIS -LAST BLUE LIVE version-",
+   "アカツキ",
+   "クロイウタ",
+   "KASUMI -LAST BLUE LIVE version-",
+   "Lament -LAST BLUE LIVE version-",
+   "MEMORIA -LAST BLUE LIVE version-",
+   "HaNaZaKaRi -LAST BLUE LIVE version-",
+   "アクセンティア",
+   "レイニーデイ",
+   "シューゲイザー",
+   "シンシアの光",
+   "ラピスラズリ",
+   "IGNITE -LAST BLUE LIVE version-",
+   "Bright Future -LAST BLUE LIVE version-",
+   "サンビカ",
+   "翼",
+   "INNOCENCE -LAST BLUE LIVE version-",
+   "frozen eyez -LAST BLUE LIVE version-",
+   "ツナガルオモイ",
+   "虹の音"
+  ],
+  "1162126666": [],
+  "1162127859": [],
+  "1130824754": [],
+  "1085401647": [],
+  "1049338243": [],
+  "1005683142": [],
+  "1537267578": [
+   "Bright Future"
+  ],
+  "1537253304": [
+   "ラピスラズリ",
+   "空蝉アルティメット",
+   "リンドウの花",
+   "ラピスラズリ (Instrumental)"
+  ],
+  "973412309": [],
+  "96438035": [],
+  "1537266024": [
+   "BREAK OUT!"
+  ],
+  "931887787": [],
+  "904543586": [],
+  "797235351": [],
+  "1537264648": [
+   "虹の音",
+   "ユメセカイ",
+   "INNOCENCE(Live at 渋谷公会堂)",
+   "虹の音(TV size ver.)",
+   "虹の音(Instrumental)"
+  ],
+  "768573246": [],
+  "754129301": [],
+  "1537263634": [
+   "クロイウタ"
+  ],
+  "749454042": [],
+  "1537263972": [
+   "シリウス(TV Size ver.)"
+  ],
+  "665148069": [],
+  "1537262284": [
+   "overture",
+   "AURORA",
+   "INNOCENCE",
+   "サテライト",
+   "閃光前夜",
+   "HIGH & HIGH",
+   "アヴァロン・ブルー",
+   "frozen eyez",
+   "夢の終わり",
+   "Lament",
+   "フェイスレス",
+   "Reunion",
+   "空を歩く",
+   "MEMORIA",
+   "GLORIA"
+  ],
+  "797275557": [],
+  "1539168762": [
+   "アヴァロン・ブルー"
+  ],
+  "1006267265": [],
+  "1537260227": [
+   "AURORA",
+   "Gleam In Twilight",
+   "enigmatic karma",
+   "AURORA(TV Size Ver.)"
+  ],
+  "1537250268": [
+   "AURORA",
+   "Gleam In Twilight",
+   "enigmatic karma",
+   "AURORA(Instrumental)"
+  ],
+  "1537249130": [
+   "Lament",
+   "Roses",
+   "Under The Mask",
+   "End Of The Earth",
+   "Lapse From Virtue",
+   "Fade Into Black",
+   "Crimson Eyes",
+   "MEMORIA orchestra ver."
+  ],
+  "1537248340": [
+   "MEMORIA",
+   "Back To Zero",
+   "white world",
+   "MEMORIA(Instrumental)"
+  ]
+ },
+ "album_names": {
+  "6823024830": "",
+  "6811766087": "",
+  "6793927003": "ハナムケ",
+  "6779131546": "",
+  "1892267492": "MONSTER / 絵空事",
+  "1882330234": "絵空事",
+  "1882328007": "",
+  "1781870707": "",
+  "1762284679": "空のカタチ",
+  "1752926322": "",
+  "1719941615": "青く、青く",
+  "1658729306": "",
+  "1652473145": "心臓 (DubVision Remix)",
+  "1649507774": "蒼穹のファンファーレ (feat. 藍井エイル, ASCA & ReoNa)",
+  "1648858413": "心臓",
+  "1636628292": "",
+  "1616442660": "アトック (Live at Sony Music AnimeSongs ONLINE 2022)",
+  "1616442296": "",
+  "1607997782": "",
+  "1599252377": "",
+  "1590131560": "",
+  "1573714336": "アトック",
+  "1559030713": "鼓動",
+  "1543161440": "",
+  "1543172953": "",
+  "1648834535": "藍井エイル LIVE TOUR 2020 \"I will...\" ～have hope～",
+  "1524251190": "",
+  "1480465801": "",
+  "1470202086": "",
+  "1538287016": "",
+  "1455961859": "",
+  "1450480725": "",
+  "1437950683": "",
+  "1391471745": "",
+  "1371313836": "",
+  "1648647584": "Eir Aoi 5th Anniversary Special Live 2016 ～LAST BLUE～ at 日本武道館",
+  "1162126666": "",
+  "1162127859": "",
+  "1130824754": "",
+  "1085401647": "",
+  "1049338243": "",
+  "1005683142": "",
+  "1537267578": "",
+  "1537253304": "ラピスラズリ",
+  "973412309": "",
+  "96438035": "",
+  "1537266024": "",
+  "931887787": "",
+  "904543586": "",
+  "797235351": "",
+  "1537264648": "虹の音",
+  "768573246": "",
+  "754129301": "",
+  "1537263634": "クロイウタ",
+  "749454042": "",
+  "1537263972": "シリウス(TV Size ver.)",
+  "665148069": "",
+  "1537262284": "",
+  "797275557": "",
+  "1539168762": "アヴァロン・ブルー",
+  "1006267265": "",
+  "1537260227": "",
+  "1537250268": "",
+  "1537249130": "",
+  "1537248340": ""
+ }
 }

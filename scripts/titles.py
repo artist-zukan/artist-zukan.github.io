@@ -96,12 +96,25 @@ def rename(releases, titles):
     return list(out.values())
 
 
-def from_tracks(releases, tracks_of):
-    """題名だけローマ字で、中の曲は日本語（Palette → パレット）という作品を、曲名のほうに直す。"""
-    if _kks:
-        for r in releases:
-            if r["title"].isascii() and re.search("[A-Za-z]{2}", r["title"]):
-                ts = tracks_of(r)
-                hit = next((t for t in ts if JA.search(t) and (len(ts) == 1 or _same(r["title"], t))), None)
-                r["title"] = hit or r["title"]
+def from_names(releases, name_of):
+    """ローマ字で入っている題名を、Apple Musicの日本語の作品名に直す。"""
+    for r in releases:
+        if not JA.search(r["title"]) and (n := name_of(r)) and JA.search(n):
+            r["title"] = n
     return releases
+
+
+def unite(releases):
+    """同じ題名で、発売日も近いものは1つにまとめる。"""
+    out = {}
+    for r in sorted(releases, key=lambda r: (r["date"], -len(r["links"]))):
+        near = next((x for x in out.get(norm(r["title"]), []) if x["date"][:4] == r["date"][:4] and
+                     (not _day(x) or not _day(r) or abs((_day(x) - _day(r)).days) <= 45)), None) if norm(r["title"]) else None
+        if near:
+            have = {l["type"] for l in near["links"]}
+            near["links"] = sorted(near["links"] + [l for l in r["links"] if l["type"] not in have], key=lambda l: ORDER[l["type"]])
+            if r["kind"] == "Album":
+                near["kind"] = "Album"
+        else:
+            out.setdefault(norm(r["title"]), []).append(r)
+    return sorted((r for rs in out.values() for r in rs), key=lambda r: (r["date"], r["title"]), reverse=True)

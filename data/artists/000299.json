@@ -1,0 +1,177 @@
+{
+ "id": 299,
+ "name": "来生たかお",
+ "kana": "きすぎ たかお",
+ "roma": "Takao Kisugi",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "東京都",
+ "qid": "Q7677221",
+ "mbid": "5c45e24b-b812-4567-a374-71806a1fbe5d",
+ "added": "2026-12-17",
+ "releases": [
+  {
+   "title": "Goodbye Day／夢の途中",
+   "kind": "Single",
+   "date": "2015-04-15",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00600406577207/"
+    }
+   ]
+  },
+  {
+   "title": "ザ・プレミアム・ベスト",
+   "kind": "Album",
+   "date": "2009-03-18",
+   "links": []
+  },
+  {
+   "title": "Essential Best",
+   "kind": "Album",
+   "date": "2007-08-22",
+   "links": []
+  },
+  {
+   "title": "Best 10",
+   "kind": "Album",
+   "date": "2005-11-09",
+   "links": []
+  },
+  {
+   "title": "GOLDEN☆BEST 来生たかお バイオグラフィー",
+   "kind": "Album",
+   "date": "2003-11-26",
+   "links": []
+  },
+  {
+   "title": "The Best of TAKAO KISUGI 〜夢の途中に…〜",
+   "kind": "Album",
+   "date": "1997-05-25",
+   "links": []
+  },
+  {
+   "title": "オーロラのアダージョ",
+   "kind": "Single",
+   "date": "1997-04-19",
+   "links": []
+  },
+  {
+   "title": "夢より遠くへ",
+   "kind": "Album",
+   "date": "1995-11-01",
+   "links": []
+  },
+  {
+   "title": "永遠の瞬間",
+   "kind": "Album",
+   "date": "1991-04-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/67Z8mSrtDh8aVNawj3GltO"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1444179469"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/199934980"
+    }
+   ]
+  },
+  {
+   "title": "Goodbye Day -TAKAO KISUGI GREATEST HITS-",
+   "kind": "Album",
+   "date": "1989-07-01",
+   "links": []
+  },
+  {
+   "title": "ORACIÓN —祈り—",
+   "kind": "Single",
+   "date": "1988-06-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1454618692"
+    }
+   ]
+  },
+  {
+   "title": "あした晴れるか / 来生たかお",
+   "kind": "Single",
+   "date": "1986-04-25",
+   "links": []
+  },
+  {
+   "title": "夢の途中",
+   "kind": "Album",
+   "date": "1981-12-10",
+   "links": []
+  },
+  {
+   "title": "夢の途中 〜セーラー服と機関銃",
+   "kind": "Single",
+   "date": "1981-11-10",
+   "links": []
+  },
+  {
+   "title": "Sparkle",
+   "kind": "Album",
+   "date": "1981-07-21",
+   "links": []
+  },
+  {
+   "title": "浅い夢",
+   "kind": "Album",
+   "date": "1976-10-21",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02bb393b7cbdddc6d93a69ebec",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.kisugitakao.com/"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/0fzFpiDDFQspynZvGDlGC6"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/4688774"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E6%9D%A5%E7%94%9F%E3%81%9F%E3%81%8B%E3%81%8A"
+  }
+ ],
+ "updated": "2026-12-17",
+ "apple_tried": "2026-12-17",
+ "tracks": {
+  "1444179469": [
+   "君の選択",
+   "夢より遠くへ",
+   "Your Days",
+   "1/2の二人",
+   "鏡の風",
+   "はかなさのしくみ",
+   "永遠の瞬間",
+   "片思いのLunch",
+   "まばゆさの余韻",
+   "風のいろどり"
+  ],
+  "1454618692": [
+   "ORACION -祈り-",
+   "花嵐"
+  ]
+ },
+ "album_names": {
+  "1444179469": "永遠の瞬間",
+  "1454618692": "ORACION-祈り-"
+ }
+}

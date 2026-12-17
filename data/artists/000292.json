@@ -1,0 +1,1331 @@
+{
+ "id": 292,
+ "name": "カジヒデキ",
+ "kana": "カジ ヒデキ",
+ "roma": "Hideki Kaji",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "千葉県",
+ "qid": "Q951406",
+ "mbid": "6ecb4081-8fdf-4665-8711-a3a4132629cc",
+ "added": "2026-12-17",
+ "releases": [
+  {
+   "title": "Oblivious",
+   "kind": "Single",
+   "date": "2026-10-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/oblivious-single/6822527274"
+    }
+   ]
+  },
+  {
+   "title": "SMASHING TIME",
+   "kind": "Single",
+   "date": "2026-10-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/smashing-time-single/6822114859"
+    }
+   ]
+  },
+  {
+   "title": "みんなでサンタにキスをした!",
+   "kind": "Single",
+   "date": "2025-12-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%BF%E3%82%93%E3%81%AA%E3%81%A7%E3%82%B5%E3%83%B3%E3%82%BF%E3%81%AB%E3%82%AD%E3%82%B9%E3%82%92%E3%81%97%E3%81%9F-single/1855720301"
+    }
+   ]
+  },
+  {
+   "title": "Summer Girl",
+   "kind": "Single",
+   "date": "2025-07-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/summer-girl-single/1820704872"
+    }
+   ]
+  },
+  {
+   "title": "START A SUMMER",
+   "kind": "EP",
+   "date": "2025",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/start-a-summer-ep/1825017181"
+    }
+   ]
+  },
+  {
+   "title": "BEING PURE AT HEART〜ありのままでいいんじゃない",
+   "kind": "Album",
+   "date": "2024-03-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/being-pure-at-heart-%E3%81%82%E3%82%8A%E3%81%AE%E3%81%BE%E3%81%BE%E3%81%A7%E3%81%84%E3%81%84%E3%82%93%E3%81%98%E3%82%83%E3%81%AA%E3%81%84/1735257604"
+    }
+   ]
+  },
+  {
+   "title": "WINTER SONGS FOR YOU!",
+   "kind": "Album",
+   "date": "2023-12-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/winter-songs-for-you/1717390128"
+    }
+   ]
+  },
+  {
+   "title": "きみのいない部屋",
+   "kind": "Single",
+   "date": "2022-12-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%8D%E3%81%BF%E3%81%AE%E3%81%84%E3%81%AA%E3%81%84%E9%83%A8%E5%B1%8B-single/1655612499"
+    }
+   ]
+  },
+  {
+   "title": "SUMMER SUNDAY SMILE",
+   "kind": "Single",
+   "date": "2022-07-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4dLoKqs1Ps94cjSxlGoLNH"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1632858140"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000011/4580789484018/"
+    }
+   ]
+  },
+  {
+   "title": "APRIL FOOL",
+   "kind": "Single",
+   "date": "2022-04-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/april-fool-single/1616378232"
+    }
+   ]
+  },
+  {
+   "title": "(I WISH IT COULD BE) CHRISTMAS EVERYDAY",
+   "kind": "EP",
+   "date": "2021-12-12",
+   "links": []
+  },
+  {
+   "title": "冬の野原を疾走する子供たち",
+   "kind": "Single",
+   "date": "2021-12-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%86%AC%E3%81%AE%E9%87%8E%E5%8E%9F%E3%82%92%E7%96%BE%E8%B5%B0%E3%81%99%E3%82%8B%E5%AD%90%E4%BE%9B%E3%81%9F%E3%81%A1-single/1595543737"
+    }
+   ]
+  },
+  {
+   "title": "クレールの膝",
+   "kind": "Single",
+   "date": "2021-11-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%AB%E3%81%AE%E8%86%9D-single/1595919429"
+    }
+   ]
+  },
+  {
+   "title": "Naked Coffee Affogato",
+   "kind": "Single",
+   "date": "2021-09-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/naked-coffee-affogato-single/1581371197"
+    }
+   ]
+  },
+  {
+   "title": "Dreams Never End",
+   "kind": "Single",
+   "date": "2021-06-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dreams-never-end-single/1567488842"
+    }
+   ]
+  },
+  {
+   "title": "The Perfect Day E.P.",
+   "kind": "Album",
+   "date": "2020-04-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-perfect-day-e-p/1502987110"
+    }
+   ]
+  },
+  {
+   "title": "Goth Romance",
+   "kind": "Album",
+   "date": "2019-06-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/goth-romance/1463423900"
+    }
+   ]
+  },
+  {
+   "title": "Non Non Song",
+   "kind": "Single",
+   "date": "2019-05-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/non-non-song-single/1462987033"
+    }
+   ]
+  },
+  {
+   "title": "Spray and Fanfare",
+   "kind": "Single",
+   "date": "2019-05-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/spray-and-fanfare-single/1461442469"
+    }
+   ]
+  },
+  {
+   "title": "Autumn Olive",
+   "kind": "EP",
+   "date": "2018-09-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/autumn-olive-ep/1429786381"
+    }
+   ]
+  },
+  {
+   "title": "Peacam Ondo",
+   "kind": "Single",
+   "date": "2018-07-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/peacam-ondo-single/1408967135"
+    }
+   ]
+  },
+  {
+   "title": "The Blue Boy",
+   "kind": "Album",
+   "date": "2016-05-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-blue-boy/1109935969"
+    }
+   ]
+  },
+  {
+   "title": "young folks",
+   "kind": "Single",
+   "date": "2015-06-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/young-folks-single/6789315234"
+    }
+   ]
+  },
+  {
+   "title": "Ice Cream Man",
+   "kind": "Album",
+   "date": "2014-08-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ice-cream-man/898669735"
+    }
+   ]
+  },
+  {
+   "title": "SWEET SWEDISH WINTER",
+   "kind": "Album",
+   "date": "2013-02-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sweet-swedish-winter/598540173"
+    }
+   ]
+  },
+  {
+   "title": "Blue Heart",
+   "kind": "Album",
+   "date": "2012-05-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/blue-heart/520733945"
+    }
+   ]
+  },
+  {
+   "title": "STRAWBERRIES AND CREAM",
+   "kind": "Album",
+   "date": "2009-10-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/strawberries-and-cream/334651949"
+    }
+   ]
+  },
+  {
+   "title": "Blue Boys Don't Cry",
+   "kind": "EP",
+   "date": "2009-05-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/blue-boys-dont-cry-ep/513702175"
+    }
+   ]
+  },
+  {
+   "title": "BLUE BOYS DON'T CRY e.p.",
+   "kind": "Album",
+   "date": "2009-05-20",
+   "links": []
+  },
+  {
+   "title": "ロリポップ",
+   "kind": "Album",
+   "date": "2008-10-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%AD%E3%83%AA%E3%83%9D%E3%83%83%E3%83%97/513694883"
+    }
+   ]
+  },
+  {
+   "title": "lolipop",
+   "kind": "Album",
+   "date": "2008-10-22",
+   "links": []
+  },
+  {
+   "title": "Towns and Streets",
+   "kind": "Album",
+   "date": "2007-10-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/towns-and-streets/1503106246"
+    }
+   ]
+  },
+  {
+   "title": "LA BOUM ~MY BOOM IS ME~ Single",
+   "kind": "Album",
+   "date": "2007-04-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/la-boum-my-boom-is-me-single/251318461"
+    }
+   ]
+  },
+  {
+   "title": "Mini Skirt - Deluxe Edition",
+   "kind": "Album",
+   "date": "2007-01-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mini-skirt-deluxe-edition/1459209436"
+    }
+   ]
+  },
+  {
+   "title": "NEW PRETTY",
+   "kind": "Album",
+   "date": "2006-06-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/new-pretty/1460094990"
+    }
+   ]
+  },
+  {
+   "title": "lov Songs",
+   "kind": "Album",
+   "date": "2004-07-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lov-songs/1460095370"
+    }
+   ]
+  },
+  {
+   "title": "Good Morning Call Song",
+   "kind": "Album",
+   "date": "2004-03-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/good-morning-call-song-ep/1460096152"
+    }
+   ]
+  },
+  {
+   "title": "Enjoy The Game",
+   "kind": "Album",
+   "date": "2003-07-02",
+   "links": []
+  },
+  {
+   "title": "Fantastic Game",
+   "kind": "Single",
+   "date": "2003-05-08",
+   "links": []
+  },
+  {
+   "title": "Fantastic Game / Here Is Our Street!!",
+   "kind": "EP",
+   "date": "2003-05-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fantastic-game-here-is-our-street-ep/290716029"
+    }
+   ]
+  },
+  {
+   "title": "A Long Week-End",
+   "kind": "Album",
+   "date": "2002-05-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/a-long-week-end/1460095328"
+    }
+   ]
+  },
+  {
+   "title": "フットボーリング・ウィークエンダーズ",
+   "kind": "Single",
+   "date": "2002-03-06",
+   "links": []
+  },
+  {
+   "title": "Footballing Weekenders",
+   "kind": "Single",
+   "date": "2002-03-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/footballing-weekenders-single/1460096015"
+    }
+   ]
+  },
+  {
+   "title": "SEPARATE WAYS",
+   "kind": "Single",
+   "date": "2001-07-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/separate-ways-ep/1460096376"
+    }
+   ]
+  },
+  {
+   "title": "From Cafe Scandinavia with Love for Cafe Apress-Midi",
+   "kind": "Album",
+   "date": "2001-06-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/from-cafe-scandinavia-with-love-for-cafe-apress-midi/1460094813"
+    }
+   ]
+  },
+  {
+   "title": "FROM CAFE SCANDINAVIA WITH LOVE〜FOR CAFE APRES-MIDI",
+   "kind": "Album",
+   "date": "2001-06-27",
+   "links": []
+  },
+  {
+   "title": "My Love,My Milk〜僕の恋,僕のミルク",
+   "kind": "Single",
+   "date": "2001-03-23",
+   "links": []
+  },
+  {
+   "title": "My Love, My Milk",
+   "kind": "EP",
+   "date": "2001-03-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/my-love-my-milk-ep/1460095969"
+    }
+   ]
+  },
+  {
+   "title": "This is still OK",
+   "kind": "Single",
+   "date": "2000-11-29",
+   "links": []
+  },
+  {
+   "title": "You will Love me",
+   "kind": "Album",
+   "date": "2000-08-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/you-will-love-me/1460099139"
+    }
+   ]
+  },
+  {
+   "title": "アイビー・アイボリー・アイビー",
+   "kind": "Single",
+   "date": "2000-07-12",
+   "links": []
+  },
+  {
+   "title": "Ivy Ivory Ivy",
+   "kind": "Single",
+   "date": "2000-07-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ivy-ivory-ivy-single/1460095435"
+    }
+   ]
+  },
+  {
+   "title": "This is still ok",
+   "kind": "Album",
+   "date": "2000",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/this-is-still-ok-ep/1460095660"
+    }
+   ]
+  },
+  {
+   "title": "the fireworks candy+puppydog store",
+   "kind": "Album",
+   "date": "1999-09-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-fireworks-candy-puppydog-store/1459346680"
+    }
+   ]
+  },
+  {
+   "title": "15人の怒れる男たち",
+   "kind": "Album",
+   "date": "1999-07-01",
+   "links": []
+  },
+  {
+   "title": "15 Angry Men",
+   "kind": "Album",
+   "date": "1999-07-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/15-angry-men/1459207636"
+    }
+   ]
+  },
+  {
+   "title": "MR.SWEDEN",
+   "kind": "Single",
+   "date": "1999-06-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mr-sweden-ep/1459209522"
+    }
+   ]
+  },
+  {
+   "title": "クイーン・サウンド・バブルス・アゲイン|死ぬほど恋して",
+   "kind": "Single",
+   "date": "1999-02-01",
+   "links": []
+  },
+  {
+   "title": "Queen Sound Babbles Again / Johnny Johnny",
+   "kind": "Single",
+   "date": "1999-02-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/queen-sound-babbles-again-johnny-johnny-single/1459207530"
+    }
+   ]
+  },
+  {
+   "title": "オーガストE.P.",
+   "kind": "Album",
+   "date": "1998-07-29",
+   "links": []
+  },
+  {
+   "title": "August  E.P.",
+   "kind": "Album",
+   "date": "1998-07-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/august-e-p/1459207468"
+    }
+   ]
+  },
+  {
+   "title": "カローラⅡに恋をした",
+   "kind": "Single",
+   "date": "1998-02-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AB%E3%83%AD%E3%83%BC%E3%83%A9-%E3%81%AB%E6%81%8B%E3%82%92%E3%81%97%E3%81%9F-single/948646304"
+    }
+   ]
+  },
+  {
+   "title": "カローラ2に恋をした",
+   "kind": "Single",
+   "date": "1998-02-11",
+   "links": []
+  },
+  {
+   "title": "TEA",
+   "kind": "Album",
+   "date": "1998-01-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tea/1459210472"
+    }
+   ]
+  },
+  {
+   "title": "シヴィラはある日突然に",
+   "kind": "Single",
+   "date": "1998-01-07",
+   "links": []
+  },
+  {
+   "title": "SUDDENLY. SIBYLLA シヴィラはある日突然に",
+   "kind": "Single",
+   "date": "1998-01-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/suddenly-sibylla-%E3%82%B7%E3%83%B4%E3%82%A3%E3%83%A9%E3%81%AF%E3%81%82%E3%82%8B%E6%97%A5%E7%AA%81%E7%84%B6%E3%81%AB-single/948643494"
+    }
+   ]
+  },
+  {
+   "title": "GREEN ROAD グリーン・ロード",
+   "kind": "Single",
+   "date": "1997-11-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/green-road-%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3-%E3%83%AD%E3%83%BC%E3%83%89-single/948644292"
+    }
+   ]
+  },
+  {
+   "title": "GREEN ROAD",
+   "kind": "Single",
+   "date": "1997-11-19",
+   "links": []
+  },
+  {
+   "title": "恋人が待っている/ヘイ・ヘイ・ベイビー・ポップ",
+   "kind": "EP",
+   "date": "1997-06-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%81%8B%E4%BA%BA%E3%81%8C%E5%BE%85%E3%81%A3%E3%81%A6%E3%81%84%E3%82%8B-%E3%83%98%E3%82%A4-%E3%83%98%E3%82%A4-%E3%83%99%E3%82%A4%E3%83%93%E3%83%BC-%E3%83%9D%E3%83%83%E3%83%97-ep/948645152"
+    }
+   ]
+  },
+  {
+   "title": "恋人が待っている",
+   "kind": "Single",
+   "date": "1997-06-18",
+   "links": []
+  },
+  {
+   "title": "たまごの中の欲望",
+   "kind": "Album",
+   "date": "1997-05-14",
+   "links": []
+  },
+  {
+   "title": "夏物語(シングル・ヴァージョン)HERE IS OUR STREET!!",
+   "kind": "EP",
+   "date": "1997-04-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%8F%E7%89%A9%E8%AA%9E-%E3%82%B7%E3%83%B3%E3%82%B0%E3%83%AB-%E3%83%B4%E3%82%A1%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3-here-is-our-street-ep/948644416"
+    }
+   ]
+  },
+  {
+   "title": "夏物語 HERE IS OUR STREET!!",
+   "kind": "Single",
+   "date": "1997-04-16",
+   "links": []
+  },
+  {
+   "title": "MINI SKIRT",
+   "kind": "Album",
+   "date": "1997-01-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mini-skirt/1459212074"
+    }
+   ]
+  },
+  {
+   "title": "ラ・ブーム 〜だってMY BOOM IS ME〜",
+   "kind": "Single",
+   "date": "1996-12-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%A9-%E3%83%96%E3%83%BC%E3%83%A0-%E3%81%A0%E3%81%A3%E3%81%A6-my-boom-is-me-ep/948641889"
+    }
+   ]
+  },
+  {
+   "title": "MUSCAT E.P.",
+   "kind": "EP",
+   "date": "1996-08-09",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174be743446f452d3bb8b1a5c61",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://hidekikaji.net/"
+  },
+  {
+   "type": "blog",
+   "url": "http://hidekikaji.net/20-diary/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/hidekikaji"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/3k4ycHN6hzulnvkSe5IOTf"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/76115703"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/1992941"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%82%B8%E3%83%92%E3%83%87%E3%82%AD"
+  }
+ ],
+ "updated": "2026-12-17",
+ "apple_tried": "2026-12-17",
+ "apple_ids": [
+  76115703
+ ],
+ "tracks": {
+  "6822527274": [
+   "Oblivious"
+  ],
+  "6822114859": [
+   "Smashing Time",
+   "Our Love Remains The Same ~ Old Blue Suspenders",
+   "Music Is Here"
+  ],
+  "1855720301": [
+   "みんなでサンタにキスをした!"
+  ],
+  "1820704872": [
+   "Summer Girl",
+   "Summer Girl (Instrumental)"
+  ],
+  "1825017181": [
+   "夏がはじまる -1996年の夏休み",
+   "仲なおり / Friends Again",
+   "ブルーなきみに / Baby Maybe Blue",
+   "ハッピーアワーがやって来る! / Happy Hour Is Coming Back!"
+  ],
+  "1735257604": [
+   "BEING PURE AT HEART〜ありのままでいいんじゃない",
+   "WE ARE THE BORDERS",
+   "APRIL FOOL",
+   "Preppy Peach",
+   "NAKED COFFEE AFFOGATO",
+   "Looking For A Girl Like You",
+   "Don’t Wanna Wake Up!!",
+   "SUMMER SUNDAY SMILE",
+   "クレールの膝",
+   "Walkin’ After Dinner",
+   "きみのいない部屋",
+   "DREAMS NEVER END"
+  ],
+  "1717390128": [
+   "WE ARE THE BORDERS",
+   "ユーモアが行方不明",
+   "ミルク ウォーク",
+   "そばかすミルク",
+   "ホワイトシューズ",
+   "ハローとスマイル",
+   "ブルージーンズ",
+   "チョコレートの音楽",
+   "99%のクリスマス",
+   "冬の野原を疾走する子供たち"
+  ],
+  "1655612499": [
+   "きみのいない部屋",
+   "きみのいない部屋 (INSTRUMENTAL)"
+  ],
+  "1632858140": [
+   "SUMMER SUNDAY SMILE",
+   "SUMMER SUNDAY SMILE (INSTRUMENTAL)"
+  ],
+  "1616378232": [
+   "APRIL FOOL",
+   "APRIL FOOL (INSTRUMENTAL)"
+  ],
+  "1595543737": [
+   "冬の野原を疾走する子供たち"
+  ],
+  "1595919429": [
+   "クレールの膝",
+   "クレールの膝 (INSTRUMENTAL)"
+  ],
+  "1581371197": [
+   "NAKED COFFEE AFFOGATO",
+   "NAKED COFFEE AFFOGATO (INSTRUMENTAL)"
+  ],
+  "1567488842": [
+   "DREAMS NEVER END",
+   "DREAMS NEVER END (INSTRUMENTAL)"
+  ],
+  "1502987110": [
+   "A Perfect Day for Earl Grey / アールグレイ日和",
+   "さんでーべいべー(THE PERFECT DAY E.P. version)",
+   "Blue Pink Red Mellow Yellow / メローイエロー",
+   "Unhappy Holiday / スミス氏の休日"
+  ],
+  "1463423900": [
+   "フランス映画にしようよ",
+   "水飛沫とファンファーレ",
+   "さんでーべいべー",
+   "秘密の夜会",
+   "そばかすミルク",
+   "5時から7時までのマキ",
+   "ノンノン・ソング",
+   "夏の終わりのセシルカット",
+   "青春のブライトサイド",
+   "想ひでサマーぶりーず",
+   "ユーモアが行方不明",
+   "チョコレートの音楽"
+  ],
+  "1462987033": [
+   "ノンノン・ソング"
+  ],
+  "1461442469": [
+   "水飛沫とファンファーレ"
+  ],
+  "1429786381": [
+   "夏の終わりのセシルカット",
+   "秋のオリーブ",
+   "きみはちから",
+   "大好きな街",
+   "ピーキャン音頭"
+  ],
+  "1408967135": [
+   "ピーキャン音頭"
+  ],
+  "1109935969": [
+   "メロディ",
+   "ヒーローは君と僕",
+   "東京 CITY セレナーデ",
+   "なつやすみを待っている",
+   "キケンなサマーブリーズ",
+   "サマー・ディサイプルズ",
+   "5時の渋谷で!",
+   "はじめての初夏の恋",
+   "ブルーボーイの場合 パート3",
+   "恋はLOVE ME DO ~ すべてのことが起こることを信じる君に",
+   "真夜中のカフェ・ブリュ"
+  ],
+  "6789315234": [
+   "young folks"
+  ],
+  "898669735": [
+   "灼熱少女",
+   "続・新しい歌",
+   "アイスクリーム・マン",
+   "そしてライフはつづく",
+   "スマイル&ティー",
+   "雨降り都市",
+   "HEY HEY GIRL! HEY DJ!",
+   "ハッピー・マンチェスター",
+   "サマーキャンプ",
+   "プールサイド・コーリング",
+   "ブランニュー・ブーツ",
+   "僕らのスタンドバイミー"
+  ],
+  "598540173": [
+   "スウィート スウェディッシュ ウィンター",
+   "ミルク ウォーク",
+   "気高きウィンターズ スカイ",
+   "セムラ ソング",
+   "真夜中のハッピーサウナ",
+   "黄色い帽子を買いにいこう",
+   "イルミナム ソング",
+   "コンコスによるセムラ ソング",
+   "ハローとスマイル",
+   "99%のクリスマス"
+  ],
+  "520733945": [
+   "トリコロール フィーバー",
+   "ビーチボーイのジャームッシュ",
+   "君とサマーと太陽がいっぱい",
+   "ヒツジ君とミツバチ君",
+   "春風がフュー",
+   "君は君を見てるだけ",
+   "ブルージーンズ",
+   "ホワイトシューズ",
+   "小さな光、新しい光",
+   "フットボールの無い土曜日",
+   "クローバーに囲まれた日"
+  ],
+  "334651949": [
+   "ミニスカート / Mini Skirt",
+   "パッション・フルーツ / Passion Fruits",
+   "秘密のウィキッド / Wicked, Smashing, Action",
+   "泡いっぱいの恋の中 / Here Comes the Sunny Beat!",
+   "明日は明日の風が吹け / Brave Our Hearts",
+   "ハヴァ・ラブリー・デイ / Have a Lovely Day!",
+   "雨のちブルー・ブルー・ボーイ / Heaven Only knows",
+   "恋はCheck This Out / Koi wa Check This Out",
+   "スウィーテスト・ラブ",
+   "スカ・ヴィ・フィーカ? / Ska Vi Fika?",
+   "もう大丈夫 / Alright!",
+   "苺とクリーム / Strawberries and Cream",
+   "ラブ・イズ・オール / Love Is All",
+   "波打ち際ダッフル・コート / Duffle Coat ~ Here Comes the Winter"
+  ],
+  "513702175": [
+   "Passion Fruits",
+   "The Sweetest Love",
+   "Favourite Shirts (Boy Meets Girl)",
+   "Sally My Love"
+  ],
+  "513694883": [
+   "甘い恋人 (Album New Mix)",
+   "いとしのファニー・ガール",
+   "キス・キス・キッス",
+   "ロリポップ・キャンディー",
+   "エンジェリック・シンフォニー",
+   "Half time",
+   "ラズベリー・キッス",
+   "ハートは1つだけ",
+   "Too Much Too Young",
+   "ホーリー・ナイト",
+   "ありがとうはママンのぬくもり"
+  ],
+  "1503106246": [
+   "You Are the Only One / ユー・アー・ジ・オンリー・ワン",
+   "Painting and Splashing / 雨上がりのCity Girl with ペティコート",
+   "Banana Boy Peach Girl / バナナボーイ・ピーチガール",
+   "Fish and Chips / ジェイミー、なんて素晴らしい青空",
+   "Top / いつだってシャウト・トゥ・ダ・トップ",
+   "Walking on the Holloway Road / ホロウェイ・ロードはカラフルなパニック",
+   "Feel Like the Good Shoes / 暑い夏午後3時、庭で君を待ってた",
+   "Romantic Galaxy 2007 / 半径20km以内のギャラクシー",
+   "Peach Syrup / ピーチ・シロップの季節",
+   "Reset and Baby Dance With Me / 天使のハープをかき鳴らせ",
+   "The Platform on Christmas Day / クリスマスのプラットフォーム"
+  ],
+  "251318461": [
+   "LA BOUM ~MY BOOM IS ME~ (HALFBY Sound of momo's chain REMIX)"
+  ],
+  "1459209436": [
+   "LA BOUM ~MY BOOM IS ME / ラ・ブーム ~だってMY BOOM IS ME~",
+   "MUSCAT / マスカット",
+   "BABY BABY,ME ME ME / ベイビー・ベイビー、ミー・ミー・ミー",
+   "FOREVER YOUNG / ポニーテールの頃",
+   "TOKYO TO LONDON / トウキョウ・トゥ・ロンドン",
+   "LIPSTEREO / ボブの匂い",
+   "WEEKENDERS / ウィークエンダーズ",
+   "HEART / ハートじかけのオンガク",
+   "POP! CUTE! SWEET! / ポップ・ソングをつくろう",
+   "YOU AND ME SONG (FOR KINKS) / ブルー",
+   "EGGSTONE / たまごの中の欲望 ~IRAIZA AND THE MUSCAT SMILE",
+   "SIESTA / 君のハートのナチュラル",
+   "GREEN RAMBLER / ランブラーでランデブー",
+   "HERE IS OUR STREET!! / 夏物語",
+   "WATER / 水",
+   "BROTHER ~STEVE MARTIN AND THE AMAZING DANCING MONKEY~ / ブラザー ~スティーヴ・マーチンと踊る猿",
+   "A SMALL,GOOD THING / ささやかだけれど、役にたつこと",
+   "THEME FROM THE FIRST QUESTION AWARD ~SCHOOL'S OUT~ / ファースト・クエスチョン・アワードのテーマ ~ハイ・スクール登校編~",
+   "SEVENTY-SEVEN / 77人分のコーヒー代",
+   "A SMALL GOOD THING - ACOUSTIC VERSION / ささやかだけれど、役にたつこと -アコースティック・ヴァージョン-",
+   "HEY HEY BABY POP / ヘイ・ヘイ・ベイビー・ポップ",
+   "恋人が待っている"
+  ],
+  "1460094990": [
+   "WELCOME BACK THE HAPPY NIGHT / おかえりなさい、ハッピー・ナイト!",
+   "LOVESICK / ミッド・サマーまでのラブシック",
+   "CATERPILLAR GIRL / 泣かないでキャタピラー・ガール",
+   "TYPICAL ME, TYPICAL YOU / ティピカル・ミー、ティピカル・ユー",
+   "LOOKING GOOD! / ルッキン・グッド!",
+   "FORTHCOMING LOVE / フォースカミング・ラブ",
+   "TWO ISLANDS / 二つのアイランド",
+   "SUGAR SHACK / 噂好きのシュガー・シャック",
+   "POSTCARD PINUP GIRL / ポストカード・ピンナップ・ガール",
+   "SIOUXIE AND THE CHERRY COKES / スージーとチェリー・コーク",
+   "24 FACTORIES / 24 ファクトリーズ",
+   "JOY OF FRESHNESS / もぎたてのジョイ",
+   "NEW MONDAYS / ニュー・マンデーズ",
+   "SEE YOU LATER, FAIRY ROSY / シー・ユー・レイター、薔薇色のフェアリー"
+  ],
+  "1460095370": [
+   "Holiday In Milan",
+   "Protest Song",
+   "Good Morning Call Song",
+   "Missing Summer -lov song-",
+   "Shops -Hotdog song-",
+   "Polite Song",
+   "Illuminum Song",
+   "Lillian Gish Love (very short version)",
+   "Gary Hume's Peppermint Stripe",
+   "Old Street ~a vibrato song",
+   "Beautiful Song",
+   "Ljus Song (youth song)",
+   "3:00pm Curve Song"
+  ],
+  "1460096152": [
+   "Good Morning Call Song / グッド・モーニング・コール・ソング",
+   "Clock Dressing / クロック・ドレッシング",
+   "Gary Hume's Peppermint Stripe / ガリー・ヒュームズ・ペパーミント・ストライプ",
+   "Happiness to you / ハピネス・トゥ・ユー",
+   "Pass The Paz / パス・ザ・パス"
+  ],
+  "290716029": [
+   "Fantastic Game",
+   "Here is our street!! / 夏物語 (シングル・バージョン)",
+   "Siesta / 君のハートのナチュラル"
+  ],
+  "1460095328": [
+   "Young Guns & Young Girls",
+   "The Last Week-End",
+   "Footballing Weekenders",
+   "Strawberry / Rainy Season",
+   "Separate Ways (Acoustic Version)",
+   "Lentils Salad & Cream",
+   "Summer On The China Dress",
+   "Merci, We Heard The Marine Girls Songs",
+   "Running My Hands Throught Her Hair",
+   "Gentle Waves",
+   "Everything In My Life, Joanna",
+   "Center Of The World",
+   "My Love, My Milk (Week-End Album New-Mix)"
+  ],
+  "1460096015": [
+   "FOOTBALLING WEEKENDERS",
+   "FOOTBALLING WEEKENDERS DJ CELORY RE-WORK",
+   "FOOTBALLING WEEKENDERS I.N.M.T INSTRUMENTAL"
+  ],
+  "1460096376": [
+   "SEPARATE WAYS",
+   "キレイナ恋のユクエ",
+   "SEPARATE WAYS (instrumental)",
+   "キレイナ恋のユクエ (instrumental)"
+  ],
+  "1460094813": [
+   "WALLPAPER+UPDIKE",
+   "MY LOVE,MY MILK PART.2",
+   "TOKYO TO LONDON",
+   "ALL YOU NEED IS TEA",
+   "MADE IN SWEDEN",
+   "RAMLOSA",
+   "15 ANGRY MEN",
+   "FOREVER YOUNG",
+   "MARIMEKKO SONG",
+   "(WHAT A)FAIRDAY,TODAY",
+   "YOU ARE A BIG GIRL NOW",
+   "COFFEE MILK CRAZY",
+   "el",
+   "LIFE IN THE NORTHERN CITY",
+   "A SMALL,GOOD THING"
+  ],
+  "1460095969": [
+   "My Love,My Milk / 僕の恋、僕のミルク",
+   "Disco Madonna / ディスコ・マドンナ",
+   "The Great Party / 偉大なるギャッツビー",
+   "My Love,My Milk / 僕の恋、僕のミルク(Instrumental)"
+  ],
+  "1460099139": [
+   "THIS IS STILL OK",
+   "MY BLUE HEAVEN",
+   "IVY IVORY IVY",
+   "EBONY",
+   "APRIL STORIES / 4月のある夜出会った100%の女の子について",
+   "WATER-BLUE-TEMPO / 水色テンポ",
+   "PARSLEY / パセリと港",
+   "PUZZLE TODAY",
+   "FRIENDSHIP SUNFLOWER / ひまわりゆれた",
+   "HELLO HEARTLY / ハロー・ハートリー",
+   "PHOTOGENIC ORDINARY DAY",
+   "SPRING / 春を待つ"
+  ],
+  "1460095435": [
+   "IVY IVORY IVY",
+   "IVY IVORY IVY (ESCAPE MIX)",
+   "IVY IVORY IVY (INSTRUMENTAL)"
+  ],
+  "1460095660": [
+   "This is still OK (Single SM Mix)",
+   "Pretty & Vacant",
+   "VERY (Summer to winter 2000)",
+   "This is still OK (feat. Helena Josefsson)",
+   "Sunday (Cafe live sesssion)"
+  ],
+  "1459346680": [
+   "すてきなサンデー",
+   "フォーリング & ラヴィング",
+   "Star Shopper Saint-germain-des Pres / スター・ショッパー",
+   "自然な風に身をまかせて",
+   "ウォールペーパー・アンド・アップダイク",
+   "ティアーズ・フォー・フィアーズ",
+   "プリーズ,プリーズ,プリーズ,プリーズ",
+   "ツナフィッシュ・サンドウィッチ",
+   "フォーリング & ラヴィング (X’mas lounge)",
+   "ボーリー・ウィークエンダー",
+   "いつも二人で"
+  ],
+  "1459207636": [
+   "15 angry men / 15 angry men のテーマ",
+   "This my girl blues / 女はそれを我慢できない",
+   "Mr.Sweden / ミスター・スウェーデン",
+   "Lucky loves you / ラッキー危機一髪!!",
+   "Georgie boy / ジョージィー・ボーイ・ジョージ",
+   "Kanojyo ga yoko wo muku riyuu / 彼女が横をむく理由",
+   "Hey you!! / ヘイ・ユー!!",
+   "I like a cloudy day in Stockholm / アイ・ライク・ア・クラウディ・ディ・イン・ストックホルム",
+   "Hello!! / ハロー!!",
+   "Queen sound babbles again / クイーン・サウンド・バブルズ・アゲイン",
+   "Falling and loving (You dig me!) / フォーリング・アンド・ラヴィング",
+   "You are a big girl now / ユー・アー・ビック・ガール・ナウ",
+   "Good bye Y・E・S・T・E・R・D・A・Y / グッバイ・イエスタディ",
+   "Antoine Doinel sings ”mid summer circle song” / アントワーヌ・ドワネル真夏の冒険",
+   "England's dreaming / イングランズ・ドリーミング",
+   "Life in the northern city / ライフ・イン・ザ・ノーザン・シティ",
+   "Avant la bagarre / けんかの前"
+  ],
+  "1459209522": [
+   "Mr.Sweden / ミスター・スウェーデン",
+   "Englan's Dreaming / イングランズ・ドリーミング",
+   "Kenickie Folks / ケニッキー・フォークス",
+   "Mr.Sweden (instrumental) / ミスター・スウェーデン"
+  ],
+  "1459207530": [
+   "Queen Sound Babbles Again / クイーン・サウンド・バブルズ・アゲイン",
+   "Johnny Johnny / 死ぬほど恋して"
+  ],
+  "1459207468": [
+   "45 IS MAGIC NUMBER",
+   "THE HEART OF SATURDAY NIGHT LIVE!",
+   "ときどき",
+   "AUGUST OF P.",
+   "el"
+  ],
+  "948646304": [
+   "カローラⅡに恋をした",
+   "カローラⅡに恋をした(インストゥルメンタル)"
+  ],
+  "1459210472": [
+   "シヴィラはある日突然に",
+   "新しいサボ",
+   "ピーナッツ",
+   "グリーン・ロード",
+   "ティー",
+   "アフター・ザ・ツイン・ピークス",
+   "ラムロッサ",
+   "何もかもが彼にくっついていた",
+   "メイド・イン・スウェーデン",
+   "ライク・ア・ホワイト",
+   "あんなに愛しあったのに",
+   "レイン",
+   "気ちがいブルー",
+   "カローラ2に恋をした (CM Version)"
+  ],
+  "948643494": [
+   "SUDDENLY. SIBYLLA シヴィラはある日突然に",
+   "LA BOUM 〜MY BOOM IS ME〜(live version) ラブーム〜だってMY BOOM IS ME〜(シングル発売一周年記念ライヴ・ヴァージョン)",
+   "SUDDENLY. SIBYLLA(instrumental version) シヴィラはある日突然に (インストゥルメンタル)"
+  ],
+  "948644292": [
+   "GREEN ROAD グリーン・ロード",
+   "RAMLOSA ラムロッサ",
+   "GREEN ROAD(INSTRUMENTAL)"
+  ],
+  "948645152": [
+   "恋人が待っている",
+   "ヘイ・ヘイ・ベイビー・ポップ",
+   "恋人が待っている(オリジナル・カラオケ)",
+   "ヘイ・ヘイ・ベイビー・ポップ(オリジナル・カラオケ)"
+  ],
+  "948644416": [
+   "夏物語 HERE IS OUR STREET!!",
+   "77人分のコーヒー代 SEVENTY",
+   "夏物語 HERE IS OUR STREET!!-オリジナル・カラオケ-",
+   "77人分のコーヒー代 SEVENTY-SEVEN-オリジナル・カラオケ-",
+   "マスカット MUSCUT-オリジナル・カラオケ-"
+  ],
+  "1459212074": [
+   "LA BOUM ~MY BOOM IS ME / ラ・ブーム~だってMY BOOM IS ME",
+   "MUSCAT / マスカット",
+   "BABY BABY,ME ME ME / ベイビー・ベイビー、ミー・ミー・ミー",
+   "FOREVER YOUNG / ポニーテールの頃",
+   "TOKYO TO LONDON / トウキョウ・トゥ・ロンドン",
+   "LIPSTEREO / ボブの匂い",
+   "WEEKENDERS / ウィークエンダーズ",
+   "HEART / ハートじかけのオンガク",
+   "POP! CUTE! SWEET! / ポップ・ソングをつくろう",
+   "YOU AND ME SONG (FOR KINKS) / ブルー",
+   "EGGSTONE / たまごの中の欲望 ~IRAIZA AND THE MUSCAT SMILE",
+   "SIESTA / 君のハートのナチュラル",
+   "GREEN RAMBLER / ランブラーでランデブー",
+   "HERE IS OUR STREET!! / 夏物語",
+   "WATER / 水"
+  ],
+  "948641889": [
+   "ラ・ブーム 〜だって MY BOOM IS ME〜",
+   "THEME FROM THE FIRST QUESTION AWARD〜SCHOOL'S OUT〜 ファースト・クエスチョン・アワードのテーマ(ハイスクール登校編)",
+   "LA BOUM -MY BOOM IS ME〜 ラ・ブーム 〜だって MY BOOM IS ME〜(オリジナル・カラオケ)",
+   "THEME FROM THE FIRST QUESTION AWARD〜SCHOOL'S OUT〜 ファースト・クエスチョン・アワードのテーマ(ハイスクール登校編)(オリジナル・カラオケ)"
+  ]
+ },
+ "album_names": {
+  "6822527274": "",
+  "6822114859": "",
+  "1855720301": "みんなでサンタにキスをした!",
+  "1820704872": "",
+  "1825017181": "",
+  "1735257604": "BEING PURE AT HEART〜ありのままでいいんじゃない",
+  "1717390128": "",
+  "1655612499": "きみのいない部屋",
+  "1632858140": "",
+  "1616378232": "",
+  "1595543737": "冬の野原を疾走する子供たち",
+  "1595919429": "クレールの膝",
+  "1581371197": "",
+  "1567488842": "",
+  "1502987110": "",
+  "1463423900": "",
+  "1462987033": "ノンノン・ソング",
+  "1461442469": "水飛沫とファンファーレ",
+  "1429786381": "秋のオリーブ",
+  "1408967135": "ピーキャン音頭",
+  "1109935969": "",
+  "6789315234": "",
+  "898669735": "",
+  "598540173": "",
+  "520733945": "",
+  "334651949": "",
+  "513702175": "",
+  "513694883": "ロリポップ",
+  "1503106246": "",
+  "251318461": "",
+  "1459209436": "",
+  "1460094990": "",
+  "1460095370": "",
+  "1460096152": "",
+  "290716029": "",
+  "1460095328": "",
+  "1460096015": "",
+  "1460096376": "",
+  "1460094813": "",
+  "1460095969": "My Love,My Milk / 僕の恋、僕のミルク",
+  "1460099139": "",
+  "1460095435": "",
+  "1460095660": "",
+  "1459346680": "",
+  "1459207636": "15 ANGRY MEN / 15人の怒れる男たち",
+  "1459209522": "ミスター・スウェーデン",
+  "1459207530": "",
+  "1459207468": "",
+  "948646304": "カローラⅡに恋をした",
+  "1459210472": "",
+  "948643494": "SUDDENLY. SIBYLLA シヴィラはある日突然に",
+  "948644292": "GREEN ROAD グリーン・ロード",
+  "948645152": "恋人が待っている/ヘイ・ヘイ・ベイビー・ポップ",
+  "948644416": "夏物語(シングル・ヴァージョン)HERE IS OUR STREET!!",
+  "1459212074": "",
+  "948641889": "ラ・ブーム 〜だって MY BOOM IS ME〜"
+ },
+ "deezer_tried": "2026-12-17",
+ "deezer_id": 1992941,
+ "jp_titles": {}
+}

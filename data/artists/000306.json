@@ -1,0 +1,1287 @@
+{
+ "id": 306,
+ "name": "AKASAKI",
+ "kana": null,
+ "roma": "AKASAKI",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q133444062",
+ "mbid": "7d915528-c29f-4cec-9575-37212e4936ad",
+ "added": "2026-12-17",
+ "releases": [
+  {
+   "title": "Choco Maka Fushigi",
+   "kind": "Single",
+   "date": "2026-10-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/choco-maka-fushigi-single/6822553430"
+    }
+   ]
+  },
+  {
+   "title": "Ton Chin Kan",
+   "kind": "Single",
+   "date": "2026-07-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ton-chin-kan-single/6789410839"
+    }
+   ]
+  },
+  {
+   "title": "last YOUNG",
+   "kind": "Album",
+   "date": "2026-07-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3RdiFpu4iqPdWoaLIp9seL"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/6769435232"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00199957843270/"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/541198526"
+    }
+   ]
+  },
+  {
+   "title": "離さないでいて",
+   "kind": "Single",
+   "date": "2026-06-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/57uP8IjOsKGwHVqAls2bWo"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/532269020"
+    }
+   ]
+  },
+  {
+   "title": "美人局",
+   "kind": "Single",
+   "date": "2026-05-20",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=TsbEL7nCLCo"
+    },
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1Cjxr1EAF2OPZGmESsMNXt"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/524614827"
+    }
+   ]
+  },
+  {
+   "title": "シャケナベイベー",
+   "kind": "Single",
+   "date": "2026-04-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/30c7gFtuKisqereIsvHXzF"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1888092298"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00199957650663/"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/511592285"
+    }
+   ]
+  },
+  {
+   "title": "Shake Na Baby",
+   "kind": "EP",
+   "date": "2026-04-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shake-na-baby-ep/1888092298"
+    }
+   ]
+  },
+  {
+   "title": "アクション",
+   "kind": "Single",
+   "date": "2026-02-04",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/40d2UkPaT4bv8edR0RFiSx"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1872063742"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/493852436"
+    }
+   ]
+  },
+  {
+   "title": "ACTION",
+   "kind": "EP",
+   "date": "2026-02-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/action-ep/1872063742"
+    }
+   ]
+  },
+  {
+   "title": "トンチンカン",
+   "kind": "Single",
+   "date": "2026",
+   "links": []
+  },
+  {
+   "title": "連れてって",
+   "kind": "Single",
+   "date": "2025-11-26",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2VxQTWaRsEjABKfrc4PkgD"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1851922964"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/475123635"
+    }
+   ]
+  },
+  {
+   "title": "Tsuretette - Take Me With You",
+   "kind": "Single",
+   "date": "2025-11-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tsuretette-take-me-with-you-single/1851922964"
+    }
+   ]
+  },
+  {
+   "title": "歌ってごめん",
+   "kind": "Single",
+   "date": "2025-11-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2vFgQB5FWwOfuw9gaf93X6"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1847617240"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602488208543/"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/470026016"
+    }
+   ]
+  },
+  {
+   "title": "Sorry for singing (Utatte Gomen)",
+   "kind": "Single",
+   "date": "2025-11-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sorry-for-singing-utatte-gomen-single/1847617240"
+    }
+   ]
+  },
+  {
+   "title": "懐メロを抱えて",
+   "kind": "EP",
+   "date": "2025-10-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/414BfxrHOlYzyQw8D9KcLi"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/831650041"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/464577408"
+    }
+   ]
+  },
+  {
+   "title": "Natsumelo - The Old Songs I Hold",
+   "kind": "EP",
+   "date": "2025-10-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/natsumelo-the-old-songs-i-hold-ep/1840785929"
+    }
+   ]
+  },
+  {
+   "title": "噓偽りのラプソディ",
+   "kind": "Single",
+   "date": "2025-10-08",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3LejPPrxI9QkUWnDgcwAw1"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1843303124"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/830499641"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/464135674"
+    }
+   ]
+  },
+  {
+   "title": "TOGE",
+   "kind": "EP",
+   "date": "2025-09-09",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7lFfHjC3q539cmhX71Dlhz"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/toge-ep/1834106822"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/814461101"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/457732855"
+    }
+   ]
+  },
+  {
+   "title": "Kiss Kiss Kiss",
+   "kind": "EP",
+   "date": "2025-08-08",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/09kDSsRW2LELBw2Pjk8tWf"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kiss-kiss-kiss-single/1827379798"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602478559457/"
+    }
+   ]
+  },
+  {
+   "title": "AKASAKI – 18才",
+   "kind": "Album",
+   "date": "2025-07-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/akasaki-18%E6%89%8D/1827966330"
+    }
+   ]
+  },
+  {
+   "title": "18才",
+   "kind": "Album",
+   "date": "2025-07-27",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=LfPmMuzHaEA"
+    },
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6pncDp93IgKRf1DHFAbm6G"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1827966330"
+    }
+   ]
+  },
+  {
+   "title": "四季回生",
+   "kind": "EP",
+   "date": "2025-07-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4voeIX26mHuytm5jUAAhQl"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/787254141"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/447744550"
+    }
+   ]
+  },
+  {
+   "title": "Shiki Kaisei",
+   "kind": "EP",
+   "date": "2025-07-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shiki-kaisei-ep/1825043272"
+    }
+   ]
+  },
+  {
+   "title": "とろい",
+   "kind": "EP",
+   "date": "2025-07-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6N31XhdzrU7yLWmr6WoKki"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/780250751"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/445000853"
+    }
+   ]
+  },
+  {
+   "title": "toloi",
+   "kind": "EP",
+   "date": "2025-07-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/toloi-ep/1821799799"
+    }
+   ]
+  },
+  {
+   "title": "全身前礼",
+   "kind": "EP",
+   "date": "2025-06-11",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2M7ynUGk2tRD9VcoFNQ9ay"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/767082861"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/439982918"
+    }
+   ]
+  },
+  {
+   "title": "Zenshin Zenrei",
+   "kind": "EP",
+   "date": "2025-06-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/zenshin-zenrei-ep/1815625611"
+    }
+   ]
+  },
+  {
+   "title": "プレデター",
+   "kind": "EP",
+   "date": "2025-05-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/cn/album/1810113376"
+    }
+   ]
+  },
+  {
+   "title": "Predator",
+   "kind": "EP",
+   "date": "2025-05-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/predator-ep/1810113376"
+    }
+   ]
+  },
+  {
+   "title": "徘徊",
+   "kind": "Single",
+   "date": "2025-04-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/14i344lLBeDbxteHg1k1eH"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1804481040"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/739790891"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/428947208"
+    }
+   ]
+  },
+  {
+   "title": "HAIKAI",
+   "kind": "EP",
+   "date": "2025-04-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/haikai-ep/1804481040"
+    }
+   ]
+  },
+  {
+   "title": "爆速論理ness",
+   "kind": "EP",
+   "date": "2025-03-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7bFYDEEKvOPkOft06Tvf8L"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1799674303"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602475717409/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/726020171"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/423420232"
+    }
+   ]
+  },
+  {
+   "title": "Ultra-fast Logic-ness",
+   "kind": "Single",
+   "date": "2025-03-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ultra-fast-logic-ness-single/1799674303"
+    }
+   ]
+  },
+  {
+   "title": "薔薇と散る",
+   "kind": "EP",
+   "date": "2025-02-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4oX3vpDuBMy3RB5q8ezIUW"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1794250572"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602475860372/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/712447531"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/417415393"
+    }
+   ]
+  },
+  {
+   "title": "Fall With The Rose",
+   "kind": "EP",
+   "date": "2025-02-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fall-with-the-rose-ep/1794250572"
+    }
+   ]
+  },
+  {
+   "title": "薔薇と散る",
+   "kind": "Single",
+   "date": "2025-02-18",
+   "links": []
+  },
+  {
+   "title": "Bunny Girl Remix",
+   "kind": "EP",
+   "date": "2025-01-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bunny-girl-remix-ep/1792235206"
+    }
+   ]
+  },
+  {
+   "title": "Bunny Girl (heiakim Remix)",
+   "kind": "Single",
+   "date": "2025-01-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bunny-girl-heiakim-remix-single/1788137077"
+    }
+   ]
+  },
+  {
+   "title": "Bunny Girl (maeshima soshi, Dateiga Remix)",
+   "kind": "Single",
+   "date": "2025-01-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bunny-girl-maeshima-soshi-dateiga-remix-single/1787220812"
+    }
+   ]
+  },
+  {
+   "title": "Bunny Girl (lilbesh ramko Remix)",
+   "kind": "Single",
+   "date": "2025-01-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bunny-girl-lilbesh-ramko-remix-single/1785999614"
+    }
+   ]
+  },
+  {
+   "title": "あどけ泣く",
+   "kind": "Single",
+   "date": "2025-01-04",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4Or5Jnbcoksg4qHy90M4lx"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1785308921"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/689644031"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/408282560"
+    }
+   ]
+  },
+  {
+   "title": "Adokenaku",
+   "kind": "EP",
+   "date": "2025-01-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/adokenaku-ep/1785308921"
+    }
+   ]
+  },
+  {
+   "title": "Bunny Girl (wotaku Remix)",
+   "kind": "Single",
+   "date": "2024-12-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6B9ZRI1gqNoONEgcpDsjsG"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1792235206"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602475660415/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/685430041"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/406489704"
+    }
+   ]
+  },
+  {
+   "title": "Bunny Girl (TeddyLoid Remix)",
+   "kind": "Single",
+   "date": "2024-12-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/08itoxLV2gYCSp9aJp8BvC"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1792235206"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602475660385/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/682307141"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/404998467"
+    }
+   ]
+  },
+  {
+   "title": "AKASAKI - 2024",
+   "kind": "Album",
+   "date": "2024-12-11",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/72Y5bHjwM0AJQG2zfkhaLX"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1783621244"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/680056401"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/403975665"
+    }
+   ]
+  },
+  {
+   "title": "ルーツ",
+   "kind": "Single",
+   "date": "2024-12-04",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2oHZkXP1kzX5USWN7rT6dc"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1779636443"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/675912811"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/402123091"
+    }
+   ]
+  },
+  {
+   "title": "Roots",
+   "kind": "EP",
+   "date": "2024-12-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/roots-ep/1779636443"
+    }
+   ]
+  },
+  {
+   "title": "Bunny Girl (English)",
+   "kind": "EP",
+   "date": "2024-11-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bunny-girl-english-ep/1777173805"
+    }
+   ]
+  },
+  {
+   "title": "Bunny Girl (Natural)",
+   "kind": "Single",
+   "date": "2024-11-13",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0dAUkKPIVmGMkZJUaTKrMK"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1776071456"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_nhC1SVN0rvnBjYwwqY97Np1BszsNkbsw8"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602475430445/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/666161421"
+    }
+   ]
+  },
+  {
+   "title": "今夜は君と",
+   "kind": "EP",
+   "date": "2024-11-04",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1dJxHRe7ns4gLo3FrllMzy"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1773687066"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602475313120/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/662575081"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/396079444"
+    }
+   ]
+  },
+  {
+   "title": "Tonight With You",
+   "kind": "EP",
+   "date": "2024-11-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tonight-with-you-ep/1773687066"
+    }
+   ]
+  },
+  {
+   "title": "Bunny Girl",
+   "kind": "Single",
+   "date": "2024-10-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1mxib3LFgnhuMciehemliH"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1769165181"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/647798361"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/389383606"
+    }
+   ]
+  },
+  {
+   "title": "夏実",
+   "kind": "Single",
+   "date": "2024-09-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2mFCIzPIZzbWUIz0KHfEn4"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1766458508"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/641583541"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/386571824"
+    }
+   ]
+  },
+  {
+   "title": "Kajitsu",
+   "kind": "EP",
+   "date": "2024-09-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kajitsu-ep/1766458508"
+    }
+   ]
+  },
+  {
+   "title": "波まかせ",
+   "kind": "Single",
+   "date": "2024-07-03",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/04z6WdnQm8XJa3SQMWRDjo"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1751617144"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/606915642"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/371559113"
+    }
+   ]
+  },
+  {
+   "title": "Drifting",
+   "kind": "EP",
+   "date": "2024-07-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/drifting-ep/1751617144"
+    }
+   ]
+  },
+  {
+   "title": "弾きこもり",
+   "kind": "Single",
+   "date": "2024-04-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4qVclJ7bWURb4dn6pD693e"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1741266130"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_m57SiiGSXa-b3sjPa3wXAQXxmcCjpfpks"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0D1XG7ZB3"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/album/mb000000000391f753"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/c41c7333a425ff747736"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2004428276/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602465612561/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/574309131"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/357795503"
+    }
+   ]
+  },
+  {
+   "title": "Hikikomori",
+   "kind": "EP",
+   "date": "2024-04-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hikikomori-ep/1741266130"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174012228a69c97ece8f50f2bf1",
+ "links": [
+  {
+   "type": "x",
+   "url": "https://x.com/akasaki_0727"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/akasaki_0727/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@akasaki_0727"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UC3PZvqEE-zprmx70h3Q-zog"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/2VcWFvgGxVdma52qB5DSDw"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1741266380"
+  },
+  {
+   "type": "ytmusic",
+   "url": "https://music.youtube.com/channel/UCGZE1NclYVog2yv-rOYFeoQ"
+  },
+  {
+   "type": "amazon",
+   "url": "https://music.amazon.co.jp/artists/B0D1XNCNX9"
+  },
+  {
+   "type": "line",
+   "url": "https://music.line.me/artist/mi000000002258005d"
+  },
+  {
+   "type": "awa",
+   "url": "https://s.awa.fm/artist/22c77a1742373fbe6097"
+  },
+  {
+   "type": "recochoku",
+   "url": "https://recochoku.jp/artist/2003203402/"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/1924803/"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/262331301"
+  },
+  {
+   "type": "tidal",
+   "url": "https://tidal.com/artist/47138293"
+  },
+  {
+   "type": "soundcloud",
+   "url": "https://soundcloud.com/akasaki-music"
+  }
+ ],
+ "updated": "2026-12-17",
+ "tracks": {
+  "6822553430": [
+   "チョコ摩訶不思議"
+  ],
+  "6789410839": [
+   "トンチンカン"
+  ],
+  "6769435232": [
+   "美人局",
+   "シャケナベイベー",
+   "離さないでいて",
+   "気分",
+   "連れてって",
+   "初志貫徹",
+   "置いてかない",
+   "Texas Rendezvous",
+   "四季回生 (Rock ver.)",
+   "歌ってごめん",
+   "fade",
+   "アクション",
+   "蝶ロジック",
+   "懐メロを抱えて",
+   "前々晩",
+   "弾きこもり",
+   "Bunny Girl",
+   "徘徊",
+   "夏実",
+   "爆速論理ness",
+   "ルーツ",
+   "今夜は君と",
+   "とろい",
+   "プレデター",
+   "全身前礼",
+   "Kiss Kiss Kiss",
+   "TOGE",
+   "薔薇と散る",
+   "波まかせ",
+   "あどけ泣く"
+  ],
+  "1888092298": [
+   "シャケナベイベー",
+   "シャケナベイベー (Sped Up)",
+   "シャケナベイベー (スローダウン)",
+   "シャケナベイベー (Instrumental)"
+  ],
+  "1872063742": [
+   "アクション",
+   "アクション (Sped Up)",
+   "アクション (Slowed Down)",
+   "アクション (Instrumental)"
+  ],
+  "1851922964": [
+   "連れてって",
+   "連れてって (Sped Up)",
+   "連れてって (Slowed Down)",
+   "連れてって (Instrumental)"
+  ],
+  "1847617240": [
+   "歌ってごめん",
+   "歌ってごめん (Sped Up)",
+   "歌ってごめん (Slowed Down)",
+   "歌ってごめん (Instrumental)"
+  ],
+  "1840785929": [
+   "懐メロを抱えて",
+   "懐メロを抱えて (Sped Up)",
+   "懐メロを抱えて (Slowed Down)",
+   "懐メロを抱えて (Instrumental)"
+  ],
+  "1843303124": [
+   "噓偽りのラプソディ"
+  ],
+  "1834106822": [
+   "TOGE",
+   "TOGE (Sped Up)",
+   "TOGE (Slowed Down)",
+   "TOGE (Instrumental)"
+  ],
+  "1827379798": [
+   "Kiss Kiss Kiss",
+   "Kiss Kiss Kiss (Sped Up)",
+   "Kiss Kiss Kiss (Slowed Down)",
+   "Kiss Kiss Kiss (Instrumental)"
+  ],
+  "1827966330": [],
+  "1825043272": [
+   "四季回生",
+   "四季回生 (Sped Up)",
+   "四季回生 (Slowed Down)",
+   "四季回生 (Instrumental)"
+  ],
+  "1821799799": [
+   "とろい",
+   "とろい (Sped Up)",
+   "とろい (Slowed Down)",
+   "とろい (Instrumental)"
+  ],
+  "1815625611": [
+   "全身前礼",
+   "全身前礼 (Sped Up)",
+   "全身前礼 (Slowed Down)",
+   "全身前礼 (Instrumental)"
+  ],
+  "1810113376": [
+   "プレデター",
+   "プレデター (Sped Up)",
+   "プレデター (Slowed Down)",
+   "プレデター (Instrumental)"
+  ],
+  "1804481040": [
+   "徘徊",
+   "徘徊 (Sped Up)",
+   "徘徊 (Slowed Down)",
+   "徘徊 (Instrumental)"
+  ],
+  "1799674303": [
+   "爆速論理ness",
+   "爆速論理ness (Sped Up)",
+   "爆速論理ness (Slowed Down)",
+   "爆速論理ness (Instrumental)"
+  ],
+  "1794250572": [
+   "薔薇と散る",
+   "薔薇と散る (Sped Up)",
+   "薔薇と散る (Slowed Down)",
+   "薔薇と散る (Instrumental)"
+  ],
+  "1792235206": [],
+  "1788137077": [
+   "Bunny Girl (heiakim Remix)"
+  ],
+  "1787220812": [
+   "Bunny Girl (maeshima soshi, だてぃが Remix)"
+  ],
+  "1785999614": [
+   "Bunny Girl (lilbesh ramko Remix)"
+  ],
+  "1785308921": [
+   "あどけ泣く",
+   "あどけ泣く (Sped Up)",
+   "あどけ泣く (Slowed Down)",
+   "あどけ泣く (Instrumental)"
+  ],
+  "1783621244": [],
+  "1779636443": [
+   "ルーツ",
+   "ルーツ (Sped Up)",
+   "ルーツ (Slowed Down)",
+   "ルーツ (Instrumental)"
+  ],
+  "1777173805": [
+   "Bunny Girl (English)",
+   "Bunny Girl (English / Sped Up)",
+   "Bunny Girl (English / Slowed Down)",
+   "Bunny Girl (English / Instrumental)"
+  ],
+  "1776071456": [
+   "Bunny Girl (Natural)",
+   "Bunny Girl (Natural / Sped Up)",
+   "Bunny Girl (Natural / Slowed Down)",
+   "Bunny Girl (Natural / Instrumental)"
+  ],
+  "1773687066": [
+   "今夜は君と",
+   "今夜は君と (Sped Up)",
+   "今夜は君と (Slowed Down)",
+   "今夜は君と (Instrumental)"
+  ],
+  "1769165181": [
+   "Bunny Girl",
+   "Bunny Girl (Sped Up)",
+   "Bunny Girl (Slowed Down)",
+   "Bunny Girl (Instrumental)"
+  ],
+  "1766458508": [
+   "夏実",
+   "夏実 (Sped Up)",
+   "夏実 (Slowed Down)",
+   "夏実 (Instrumental)"
+  ],
+  "1751617144": [
+   "波まかせ",
+   "波まかせ (Sped Up)",
+   "波まかせ (Slowed Down)",
+   "波まかせ (Instrumental)"
+  ],
+  "1741266130": [
+   "弾きこもり",
+   "弾きこもり (Sped Up)",
+   "弾きこもり (Slowed Down)",
+   "弾きこもり (Instrumental)"
+  ]
+ },
+ "album_names": {
+  "6822553430": "チョコ摩訶不思議",
+  "6789410839": "トンチンカン",
+  "6769435232": "",
+  "1888092298": "シャケナベイベー",
+  "1872063742": "アクション",
+  "1851922964": "連れてって",
+  "1847617240": "歌ってごめん",
+  "1840785929": "懐メロを抱えて",
+  "1843303124": "噓偽りのラプソディ",
+  "1834106822": "",
+  "1827379798": "",
+  "1827966330": "",
+  "1825043272": "四季回生",
+  "1821799799": "とろい",
+  "1815625611": "全身前礼",
+  "1810113376": "プレデター",
+  "1804481040": "徘徊",
+  "1799674303": "爆速論理ness",
+  "1794250572": "薔薇と散る",
+  "1792235206": "",
+  "1788137077": "",
+  "1787220812": "Bunny Girl (maeshima soshi, だてぃが Remix)",
+  "1785999614": "",
+  "1785308921": "あどけ泣く",
+  "1783621244": "",
+  "1779636443": "ルーツ",
+  "1777173805": "",
+  "1776071456": "",
+  "1773687066": "今夜は君と",
+  "1769165181": "",
+  "1766458508": "夏実",
+  "1751617144": "波まかせ",
+  "1741266130": "弾きこもり"
+ }
+}

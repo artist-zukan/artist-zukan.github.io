@@ -1,0 +1,90 @@
+{
+ "id": 286,
+ "added": "2026-12-17",
+ "genres": [
+  "ssw"
+ ],
+ "submitted_links": [
+  {
+   "type": "x",
+   "url": "https://x.com/mai24241"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/24_mai.mai/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@24maaai"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1508117532"
+  }
+ ],
+ "fixed": {
+  "name": "柳まい",
+  "kana": "やなぎ まい",
+  "pref": "鹿児島県"
+ },
+ "name": "柳まい",
+ "kana": "やなぎ まい",
+ "pref": "鹿児島県",
+ "releases": [
+  {
+   "title": "Kimi-Iro",
+   "kind": "Single",
+   "date": "2025-11-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kimi-iro-single/1852420842"
+    }
+   ]
+  },
+  {
+   "title": "My Way",
+   "kind": "Single",
+   "date": "2024-05-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/my-way-single/1754531999"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "x",
+   "url": "https://x.com/mai24241"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/24_mai.mai/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@24maaai"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1508117532"
+  }
+ ],
+ "updated": "2026-12-17",
+ "tracks": {
+  "1852420842": [
+   "キミいろ",
+   "With Love"
+  ],
+  "1754531999": [
+   "My way"
+  ]
+ },
+ "album_names": {
+  "1852420842": "キミいろ",
+  "1754531999": ""
+ },
+ "deezer_tried": "2026-12-17"
+}

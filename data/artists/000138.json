@@ -12,6 +12,17 @@
  "added": "2026-12-16",
  "releases": [
   {
+   "title": "Daisuki Panda",
+   "kind": "Single",
+   "date": "2023-01-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/daisuki-panda-single/1660207099"
+    }
+   ]
+  },
+  {
    "title": "HELLO WOMAN",
    "kind": "Album",
    "date": "2022-01-06",
@@ -31,6 +42,127 @@
    ]
   },
   {
+   "title": "Ashita Kitto (TV Ver.)",
+   "kind": "Single",
+   "date": "2021-10-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ashita-kitto-tv-ver-single/1585756701"
+    }
+   ]
+  },
+  {
+   "title": "Original Soundtracks Of Tv Drama -Takeuchi Ryoma No Satsukyu-",
+   "kind": "Album",
+   "date": "2021-03-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/original-soundtracks-of-tv-drama-takeuchi-ryoma-no/1557164350"
+    }
+   ]
+  },
+  {
+   "title": "Ofuro De Utaeba",
+   "kind": "Single",
+   "date": "2020-03-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ofuro-de-utaeba-single/1499292020"
+    }
+   ]
+  },
+  {
+   "title": "Kyokuyo no Uta",
+   "kind": "Single",
+   "date": "2018-10-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kyokuyo-no-uta-single/1437784263"
+    }
+   ]
+  },
+  {
+   "title": "Itoshii Takaramono",
+   "kind": "Single",
+   "date": "2018-06-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/itoshii-takaramono-single/1387347081"
+    }
+   ]
+  },
+  {
+   "title": "Boku Ha Ame Dayo",
+   "kind": "Single",
+   "date": "2015-08-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/boku-ha-ame-dayo-single/1024434565"
+    }
+   ]
+  },
+  {
+   "title": "Minna No Taiyoukei",
+   "kind": "Single",
+   "date": "2015-04-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/minna-no-taiyoukei-single/981026318"
+    }
+   ]
+  },
+  {
+   "title": "Shiawase No Kane Naraso",
+   "kind": "Single",
+   "date": "2014-05-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shiawase-no-kane-naraso-single/870391335"
+    }
+   ]
+  },
+  {
+   "title": "Kitte No Nai Okurimono",
+   "kind": "Single",
+   "date": "2013-10-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kitte-no-nai-okurimono-single/723296671"
+    }
+   ]
+  },
+  {
+   "title": "Stew O Tabeyo",
+   "kind": "Single",
+   "date": "2013-10-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/stew-o-tabeyo-single/712229717"
+    }
+   ]
+  },
+  {
+   "title": "Oh!Shigoto Special -9 Songs + Bonus Song Ver.-",
+   "kind": "Album",
+   "date": "2012-10-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/oh-shigoto-special-9-songs-bonus-song-ver/568008728"
+    }
+   ]
+  },
+  {
    "title": "Oh!SHIGOTO Special",
    "kind": "Album",
    "date": "2012-10-24",
@@ -41,6 +173,28 @@
    "kind": "Album",
    "date": "2010-09-08",
    "links": []
+  },
+  {
+   "title": "Nijiiro No Hana Sakihokoru Toki",
+   "kind": "Album",
+   "date": "2010-09-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nijiiro-no-hana-sakihokoru-toki/388110269"
+    }
+   ]
+  },
+  {
+   "title": "Good Day, Good Luck!",
+   "kind": "Single",
+   "date": "2010-04-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/good-day-good-luck-single/388111017"
+    }
+   ]
   },
   {
    "title": "つじギフト 〜10th Anniversary BEST〜",
@@ -66,10 +220,26 @@
    ]
   },
   {
+   "title": "Tsuji Gift -10th Anniversary Best- (Special Edition)",
+   "kind": "Album",
+   "date": "2009-09-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tsuji-gift-10th-anniversary-best-special-edition/329696209"
+    }
+   ]
+  },
+  {
    "title": "COVER GIRL 2",
    "kind": "Album",
    "date": "2008-09-24",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cover-girl-2/1720675226"
+    }
+   ]
   },
   {
    "title": "ありえないくらい奇跡",
@@ -78,10 +248,37 @@
    "links": []
   },
   {
+   "title": "Arienai Kurai Kiseki",
+   "kind": "EP",
+   "date": "2008-02-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/arienai-kurai-kiseki-ep/273381646"
+    }
+   ]
+  },
+  {
    "title": "Sweet, Sweet Happy Birthday",
    "kind": "Album",
    "date": "2007-12-19",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sweet-sweet-happy-birthday/269729225"
+    }
+   ]
+  },
+  {
+   "title": "Sayonara Aishiteru",
+   "kind": "EP",
+   "date": "2006-12-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sayonara-aishiteru-ep/205886580"
+    }
+   ]
   },
   {
    "title": "はじまりの時",
@@ -90,22 +287,241 @@
    "links": []
   },
   {
+   "title": "Hajimari No Toki",
+   "kind": "EP",
+   "date": "2006-09-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hajimari-no-toki-ep/189567262"
+    }
+   ]
+  },
+  {
+   "title": "Yubiki Ri/Hoshi Furu Yoru No Christmas",
+   "kind": "EP",
+   "date": "2006-07-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yubiki-ri-hoshi-furu-yoru-no-christmas-ep/165155877"
+    }
+   ]
+  },
+  {
    "title": "つじベスト",
    "kind": "Album",
    "date": "2006-07-05",
    "links": []
   },
   {
+   "title": "Tsuji Best",
+   "kind": "Album",
+   "date": "2006-07-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tsuji-best/161328487"
+    }
+   ]
+  },
+  {
+   "title": "Shiny Day/Ai No Manatsu",
+   "kind": "Single",
+   "date": "2006-07-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shiny-day-ai-no-manatsu-single/160598903"
+    }
+   ]
+  },
+  {
+   "title": "Sakura No Ki No Shita De",
+   "kind": "EP",
+   "date": "2006-07-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sakura-no-ki-no-shita-de-ep/160604405"
+    }
+   ]
+  },
+  {
+   "title": "Renren Fuka",
+   "kind": "Album",
+   "date": "2006-07-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/renren-fuka/160599168"
+    }
+   ]
+  },
+  {
+   "title": "Kokoro Wa Kimi No Moto E",
+   "kind": "Single",
+   "date": "2006-07-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kokoro-wa-kimi-no-moto-e-single/160602851"
+    }
+   ]
+  },
+  {
+   "title": "Koibito Doshi",
+   "kind": "Single",
+   "date": "2006-07-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/koibito-doshi-single/160603199"
+    }
+   ]
+  },
+  {
+   "title": "Kimi Ni Arigato",
+   "kind": "Single",
+   "date": "2006-07-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kimi-ni-arigato-single/160603080"
+    }
+   ]
+  },
+  {
+   "title": "Kimi E No Kimochi",
+   "kind": "EP",
+   "date": "2006-07-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kimi-e-no-kimochi-ep/160600120"
+    }
+   ]
+  },
+  {
+   "title": "Kaze Ni Naru",
+   "kind": "Single",
+   "date": "2006-07-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kaze-ni-naru-single/160603473"
+    }
+   ]
+  },
+  {
+   "title": "Harukaze",
+   "kind": "Single",
+   "date": "2006-07-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/harukaze-single/160597806"
+    }
+   ]
+  },
+  {
+   "title": "Haru Wa Toki Yume No Hate Ni",
+   "kind": "Album",
+   "date": "2006-07-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/haru-wa-toki-yume-no-hate-ni/160604729"
+    }
+   ]
+  },
+  {
+   "title": "Haru Mikan",
+   "kind": "Album",
+   "date": "2006-07-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/haru-mikan/160606581"
+    }
+   ]
+  },
+  {
+   "title": "Clover",
+   "kind": "Single",
+   "date": "2006-07-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/clover-single/160602655"
+    }
+   ]
+  },
+  {
+   "title": "Arikitari Na Romance",
+   "kind": "Single",
+   "date": "2006-07-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/arikitari-na-romance-single/160605716"
+    }
+   ]
+  },
+  {
+   "title": "Amaoto",
+   "kind": "Single",
+   "date": "2006-07-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/amaoto-single/160603562"
+    }
+   ]
+  },
+  {
+   "title": "Ai No Kakera Koi No Kakera",
+   "kind": "Single",
+   "date": "2006-07-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ai-no-kakera-koi-no-kakera-single/160603349"
+    }
+   ]
+  },
+  {
    "title": "CALENDAR CALENDAR",
    "kind": "Album",
    "date": "2005-11-23",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/calendar-calendar/160605320"
+    }
+   ]
   },
   {
    "title": "COVER GIRL",
    "kind": "Album",
    "date": "2004-05-19",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cover-girl/160603717"
+    }
+   ]
+  },
+  {
+   "title": "Parade",
+   "kind": "Single",
+   "date": "2003-12-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/parade-single/1611091495"
+    }
+   ]
   },
   {
    "title": "恋恋風歌",
@@ -130,6 +546,28 @@
    "kind": "Album",
    "date": "2002-12-11",
    "links": []
+  },
+  {
+   "title": "Koisuru Megane",
+   "kind": "Album",
+   "date": "2002-12-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/koisuru-megane/160621395"
+    }
+   ]
+  },
+  {
+   "title": "Balanco",
+   "kind": "Album",
+   "date": "2002-04-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/balanco/160609438"
+    }
+   ]
   },
   {
    "title": "BALANÇO",
@@ -165,7 +603,12 @@
    "title": "うららか",
    "kind": "Album",
    "date": "1998-10-10",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%86%E3%82%89%E3%82%89%E3%81%8B-ep/1577181030"
+    }
+   ]
   }
  ],
  "links": [
@@ -182,6 +625,10 @@
    "url": "https://www.instagram.com/tsujiayano.ukulele/"
   },
   {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/74432374"
+  },
+  {
    "type": "deezer",
    "url": "https://www.deezer.com/artist/4918640"
   },
@@ -191,7 +638,429 @@
   }
  ],
  "updated": "2026-12-16",
- "icon_tried": "2026-12-16",
  "deezer_id": 4918640,
- "icon": "https://cdn-images.dzcdn.net/images/artist/ef0a949946ddbee084dd6f0cb38a781f/250x250-000000-80-0-0.jpg"
+ "icon": "https://cdn-images.dzcdn.net/images/artist/ef0a949946ddbee084dd6f0cb38a781f/250x250-000000-80-0-0.jpg",
+ "apple_tried": "2026-12-17",
+ "apple_ids": [
+  74432374
+ ],
+ "deezer_tried": "2026-12-17",
+ "jp_titles": {
+  "1994-10-10": "うららか"
+ },
+ "tracks": {
+  "1660207099": [
+   "だいすき パンダ"
+  ],
+  "1598830579": [
+   "アンティーク",
+   "明日きっと",
+   "泣き虫レディバード",
+   "シンデレラ",
+   "お別れの時間",
+   "Killer Queen",
+   "朝が来るまで",
+   "ただの人",
+   "にじ",
+   "おやすみなさい"
+  ],
+  "1585756701": [
+   "明日きっと"
+  ],
+  "1557164350": [
+   "「竹内涼真の撮休」メインテーマ",
+   "薫るスパイスカレーのテーマ",
+   "2人で料理",
+   "薫のテーマ",
+   "2人でヨガ",
+   "鍵のテーマ",
+   "新菜のテーマ",
+   "シェアハウスのテーマ",
+   "休みの終わり",
+   "老婆のテーマ",
+   "同級生のテーマ",
+   "次回の撮休は?"
+  ],
+  "1499292020": [
+   "お風呂で歌えば"
+  ],
+  "1437784263": [
+   "キョクヨーのうた",
+   "キョクヨーのうた (CM ver.)"
+  ],
+  "1387347081": [
+   "愛しいたからもの"
+  ],
+  "1024434565": [
+   "ぼくは雨だよ"
+  ],
+  "981026318": [
+   "みんなの太陽系"
+  ],
+  "870391335": [
+   "幸せの鐘鳴らそう"
+  ],
+  "723296671": [
+   "切手のないおくりもの"
+  ],
+  "712229717": [
+   "シチューを食べよう"
+  ],
+  "568008728": [
+   "野菜生活のテーマ",
+   "しあわせなエブリデイ",
+   "Oh, my friend",
+   "こもれびのうた",
+   "ダーリン",
+   "Good Day, Good Luck!",
+   "頼りない天使",
+   "春風 SHUN PU",
+   "つながるソング~「たつの」から「石巻」へ~",
+   "あの道を越えて"
+  ],
+  "388110269": [
+   "Gift Song",
+   "Dear Romeo & Juliet",
+   "花を咲かせる人",
+   "あさきゆめみし",
+   "京都アイラブユー",
+   "陽のあたる教室",
+   "花よ花よ",
+   "心の旅人",
+   "愛情ラブソング",
+   "消えない灯り",
+   "My Sweet Baby",
+   "不束な娘だけれど"
+  ],
+  "388111017": [
+   "Good Day, Good Luck!"
+  ],
+  "329696209": [
+   "愛する人へ",
+   "ありえないくらい奇跡",
+   "シャ・ラ・ラ",
+   "春風",
+   "愛の真夏",
+   "今日はたまたま (キセル Remix)",
+   "明日によろしく",
+   "Shiny Day",
+   "君に会いに行きましょう (with 斉藤和義)",
+   "星に願いを (When You Wish Upon A Star) <Full Version>",
+   "へんな家!",
+   "星の輝き",
+   "メモリーズ",
+   "15歳 (Live from“ LIVE SPEEDSTAR EXPRESS~15歳の初体験~” 2007.11.08)",
+   "風になる (Acoustic Version)",
+   "Sweet Happy Birthday",
+   "クローバー (未発表アレンジヴァージョン)",
+   "君と暮らせたら",
+   "加川良の手紙",
+   "黒い瞳と青い海",
+   "ミルク",
+   "三日月の夜",
+   "いつも君のそばに",
+   "さよなら愛してる",
+   "寒い冬だから",
+   "Calling",
+   "忘れないで",
+   "CMソングメドレー2~花王「フローラルハミング」CMソング~「第三の男」~「ピッカピカの小学一年生」~トステム住研グループ アイフルホームCMソング「あの道を越えて」"
+  ],
+  "1720675226": [
+   "come again",
+   "SWEET MEMORIES",
+   "丘を越えて",
+   "戦場のメリークリスマス",
+   "DOWN TOWN",
+   "渚のシンドバッド",
+   "頼りない天使",
+   "君は天然色",
+   "ルージュの伝言",
+   "Happiness",
+   "悲しみは果てしなく",
+   "美しく燃える森",
+   "TENNESSEE WALTZ",
+   "恋におちて ～Fall in love～"
+  ],
+  "273381646": [
+   "ありえないくらい奇跡",
+   "ありえないくらい奇跡 (ダンス☆マン Remix)",
+   "ありえないくらい奇跡 (Instrumental)",
+   "風になる ~みんなでウクレレ編~"
+  ],
+  "269729225": [
+   "マーメイド",
+   "Sweet Happy Birthday",
+   "揺れる夜、愛に抱かれて",
+   "Fly High",
+   "雨上がりの私",
+   "さよなら愛してる",
+   "愛を知りたくて",
+   "黒い瞳と青い海",
+   "ダーリン",
+   "七つの海越えて",
+   "真夜中の散歩道",
+   "心に花を咲かせましょう"
+  ],
+  "205886580": [
+   "さよなら愛してる",
+   "ダーリン",
+   "たんぽぽ ~みんなでウクレレ編~",
+   "たんぽぽ ~みんなで練習編~"
+  ],
+  "189567262": [
+   "Fly High",
+   "はじまりの時",
+   "チキンハートをけとばして",
+   "Bathroom",
+   "忘れないで",
+   "アイムハッピー"
+  ],
+  "165155877": [
+   "ゆびきり",
+   "星降る夜のクリスマス",
+   "ゆびきり (Instrumental)",
+   "星降る夜のクリスマス (Instrumental)"
+  ],
+  "161328487": [
+   "そばにいるから",
+   "クローバー",
+   "心は君のもとへ",
+   "君にありがとう",
+   "恋人どうし",
+   "愛のかけら☆恋のかけら",
+   "風になる",
+   "雨音",
+   "桜の木の下で",
+   "ありきたりなロマンス",
+   "パレード",
+   "春風",
+   "Shiny Day",
+   "愛の真夏",
+   "ゆびきり",
+   "星降る夜のクリスマス",
+   "ぎゅっと抱きしめて",
+   "おいたままラヴレター",
+   "ブルー",
+   "恋のささやき",
+   "シャ・ラ・ラ",
+   "君に会いに行きましょう (With 斉藤 和義)",
+   "月が泣いてる",
+   "黄金の月",
+   "猫になりたい",
+   "たんぽぽ",
+   "君の花が咲いていた",
+   "チェリー",
+   "恋はやさしく",
+   "いつまでも二人で",
+   "君のうた",
+   "Cmソングメドレー"
+  ],
+  "160598903": [
+   "Shiny Day",
+   "愛の真夏",
+   "いつも君のそばに"
+  ],
+  "160604405": [
+   "桜の木の下で",
+   "君がいればいい",
+   "桜の木の下で (Lumbini Remix)",
+   "桜の木の下で (Instrumental)"
+  ],
+  "160599168": [
+   "桜の木の下で",
+   "ありきたりなロマンス",
+   "明日によろしく",
+   "月が泣いてる",
+   "雨音",
+   "帰り道",
+   "ぎゅっと抱きしめて",
+   "春の陽ざし",
+   "風になる",
+   "星に願いを",
+   "さよならを教えて"
+  ],
+  "160602851": [
+   "心は君のもとへ",
+   "今日はたまたま",
+   "心は君のもとへ (誕生編)"
+  ],
+  "160603199": [
+   "恋人どうし",
+   "いつかまた"
+  ],
+  "160603080": [
+   "君にありがとう",
+   "飛行機雲"
+  ],
+  "160600120": [
+   "君への気持ち",
+   "たんぽぽ",
+   "おいたままラヴレター",
+   "時間ドロボウ",
+   "さようなら",
+   "想い出"
+  ],
+  "160603473": [
+   "風になる",
+   "風になる (Acoustic Version)"
+  ],
+  "160597806": [
+   "春風",
+   "恋はやさしく",
+   "たましい (春らんらん編)"
+  ],
+  "160604729": [
+   "涙 風にたくして",
+   "クローバー",
+   "たんぽぽ",
+   "恋のいいわけ",
+   "春は遠き夢の果てに",
+   "おいたままラヴレター(続編)",
+   "くもり空",
+   "あの人は丘の上",
+   "願い",
+   "太陽に隠れてる"
+  ],
+  "160606581": [
+   "君にありがとう",
+   "この世の果てまで",
+   "君が好きです",
+   "恋のささやき",
+   "心は君のもとへ",
+   "虹",
+   "君が待ってる",
+   "きっと明日も",
+   "君のうた",
+   "風にのって",
+   "小さなこころ"
+  ],
+  "160602655": [
+   "クローバー",
+   "三日月の夜"
+  ],
+  "160605716": [
+   "ありきたりなロマンス",
+   "ありきたりなロマンス(Instrumental)"
+  ],
+  "160603562": [
+   "雨音",
+   "君と暮らせたら"
+  ],
+  "160603349": [
+   "愛のかけら☆恋のかけら",
+   "君の花が咲いていた",
+   "LET IT BE ME"
+  ],
+  "160605320": [
+   "春風",
+   "ブルー",
+   "お天気娘",
+   "愛の真夏",
+   "Shiny Day",
+   "月",
+   "愛していること",
+   "ゆびきり",
+   "星降る夜のクリスマス",
+   "新しい日々",
+   "チョコレート",
+   "春色のワンピース"
+  ],
+  "160603717": [
+   "黄金の月",
+   "パレード",
+   "シャ・ラ・ラ",
+   "Never Can Say Goodbye",
+   "年下の男の子",
+   "ラブレター",
+   "星に願いを (When You Wish Upon A Star) [Full Version]",
+   "チェリー",
+   "結婚しようよ",
+   "プカプカ",
+   "なんとなくなんとなく",
+   "Swallowtail Butterfly ~あいのうた~",
+   "別れても好きな人",
+   "お世話になりました"
+  ],
+  "1611091495": [
+   "パレード",
+   "月が泣いてる",
+   "パレード (Instrumental)"
+  ],
+  "160621395": [
+   "風になる(Acoustic Version)",
+   "恋人どうし",
+   "クローバー",
+   "心は君のもとへ",
+   "君のうた",
+   "涙 風にたくして",
+   "たよりない僕らの果てしない明日"
+  ],
+  "160609438": [
+   "あの子のしあわせ",
+   "サンデーモーニング",
+   "愛のかけら☆恋のかけら",
+   "僕の好きだった人",
+   "悲しみは果てしなく",
+   "恋人どうし",
+   "君に会いに行きましょう",
+   "僕のすべて",
+   "星の輝き",
+   "君の花が咲いていた",
+   "いつまでも二人で"
+  ],
+  "1577181030": [
+   "クローバー",
+   "悲しみの風",
+   "酔いしれて",
+   "たましい",
+   "時間ドロボウ",
+   "春は遠き夢の果てに"
+  ]
+ },
+ "album_names": {
+  "1660207099": "だいすき パンダ",
+  "1598830579": "",
+  "1585756701": "明日きっと",
+  "1557164350": "ドラマ「竹内涼真の撮休」オリジナル・サウンドトラック",
+  "1499292020": "お風呂で歌えば",
+  "1437784263": "キョクヨーのうた",
+  "1387347081": "愛しいたからもの",
+  "1024434565": "ぼくは雨だよ",
+  "981026318": "みんなの太陽系",
+  "870391335": "幸せの鐘鳴らそう",
+  "723296671": "切手のないおくりもの",
+  "712229717": "シチューを食べよう",
+  "568008728": "",
+  "388110269": "虹色の花咲きほこるとき",
+  "388111017": "",
+  "329696209": "つじギフト",
+  "1720675226": "",
+  "273381646": "ありえないくらい奇跡",
+  "269729225": "",
+  "205886580": "さよなら愛してる",
+  "189567262": "はじまりの時",
+  "165155877": "ゆびきり/星降る夜のクリスマス",
+  "161328487": "つじベスト",
+  "160598903": "Shiny Day / 愛の真夏",
+  "160604405": "桜の木の下で",
+  "160599168": "恋恋風歌",
+  "160602851": "心は君のもとへ",
+  "160603199": "恋人どうし",
+  "160603080": "君にありがとう",
+  "160600120": "君への気持ち",
+  "160603473": "風になる",
+  "160597806": "春風",
+  "160604729": "春は遠き夢の果てに",
+  "160606581": "春蜜柑",
+  "160602655": "クローバー",
+  "160605716": "ありきたりなロマンス",
+  "160603562": "雨音",
+  "160603349": "愛のかけら☆恋のかけら",
+  "160605320": "",
+  "160603717": "",
+  "1611091495": "パレード",
+  "160621395": "恋する眼鏡",
+  "160609438": "",
+  "1577181030": "うららか"
+ }
 }

@@ -12,10 +12,32 @@
  "added": "2026-12-16",
  "releases": [
   {
+   "title": "Like Kids in the Sun",
+   "kind": "EP",
+   "date": "2026-09-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/like-kids-in-the-sun-ep/6802520539"
+    }
+   ]
+  },
+  {
    "title": "エッセンシャル・ベスト 1200 石嶺聡子",
    "kind": "Album",
    "date": "2018-03-21",
    "links": []
+  },
+  {
+   "title": "洋灯(ランプ)〜nostalgia for tomorrow〜",
+   "kind": "Album",
+   "date": "2014-09-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B4%8B%E7%81%AF-%E3%83%A9%E3%83%B3%E3%83%97-nostalgia-for-tomorrow/920736463"
+    }
+   ]
   },
   {
    "title": "スーパー・ベスト",
@@ -24,10 +46,54 @@
    "links": []
   },
   {
+   "title": "Ten-Year-Old",
+   "kind": "Single",
+   "date": "2013-06-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ten-year-old-single/667868693"
+    }
+   ]
+  },
+  {
+   "title": "Okurimono",
+   "kind": "Single",
+   "date": "2013-06-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/okurimono-single/667868230"
+    }
+   ]
+  },
+  {
+   "title": "Konosekaio",
+   "kind": "Single",
+   "date": "2013-06-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/konosekaio-single/667867001"
+    }
+   ]
+  },
+  {
    "title": "ゴールデン ベスト 石嶺聡子",
    "kind": "Album",
    "date": "2011-11-23",
    "links": []
+  },
+  {
+   "title": "Golden Best Satoko Ishimine",
+   "kind": "Album",
+   "date": "2011-05-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/golden-best-satoko-ishimine/720507502"
+    }
+   ]
   },
   {
    "title": "CD & DVD THE BEST 石嶺聡子",
@@ -42,6 +108,28 @@
    "links": []
   },
   {
+   "title": "Ballad Song Stories",
+   "kind": "Album",
+   "date": "2002-05-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ballad-song-stories/720450384"
+    }
+   ]
+  },
+  {
+   "title": "クロゼット",
+   "kind": "Album",
+   "date": "2001-01-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AF%E3%83%AD%E3%82%BC%E3%83%83%E3%83%88/720303097"
+    }
+   ]
+  },
+  {
    "title": "思い切り泣いてもいいよ",
    "kind": "Single",
    "date": "1998-02-06",
@@ -51,19 +139,40 @@
    "title": "Imagination",
    "kind": "Album",
    "date": "1997-11-19",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/imagination/716154442"
+    }
+   ]
   },
   {
    "title": "Best Collection satoko ishimine",
    "kind": "Album",
    "date": "1997-08-08",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/best-collection-satoko-ishimine/720450434"
+    }
+   ]
   },
   {
    "title": "はじめてを探さなくちゃ / 摩天楼のヒーロー",
    "kind": "Single",
    "date": "1997-05-08",
    "links": []
+  },
+  {
+   "title": "GENERATION",
+   "kind": "Album",
+   "date": "1996-12-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/generation/716128071"
+    }
+   ]
   },
   {
    "title": "Liberty Girl",
@@ -75,7 +184,12 @@
    "title": "passion SATOKO miracle voice",
    "kind": "Album",
    "date": "1996-07-10",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/passion-satoko-miracle-voice/720371921"
+    }
+   ]
   },
   {
    "title": "くもりのち晴れ",
@@ -96,10 +210,43 @@
    "links": []
   },
   {
+   "title": "Situation",
+   "kind": "EP",
+   "date": "1995-11-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/situation-ep/720396257"
+    }
+   ]
+  },
+  {
+   "title": "「ひめゆりの塔」オリジナル・サウンドトラック",
+   "kind": "Album",
+   "date": "1995-06-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%B2%E3%82%81%E3%82%86%E3%82%8A%E3%81%AE%E5%A1%94-%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%8A%E3%83%AB-%E3%82%B5%E3%82%A6%E3%83%B3%E3%83%89%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF/720302231"
+    }
+   ]
+  },
+  {
    "title": "花",
    "kind": "Single",
    "date": "1995-05-10",
    "links": []
+  },
+  {
+   "title": "INNOCENT SATOKO Vocal No.1",
+   "kind": "Album",
+   "date": "1995-05-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/innocent-satoko-vocal-no-1/720304971"
+    }
+   ]
   },
   {
    "title": "私がいる",
@@ -123,6 +270,10 @@
    "url": "https://open.spotify.com/artist/6Ph2mPbOFd0FF9rSyMVeUc"
   },
   {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/74561785"
+  },
+  {
    "type": "deezer",
    "url": "https://www.deezer.com/artist/5059842"
   },
@@ -134,5 +285,205 @@
  "updated": "2026-12-16",
  "deezer_tried": "2026-12-16",
  "deezer_id": 5059842,
- "jp_titles": {}
+ "jp_titles": {},
+ "apple_tried": "2026-12-17",
+ "apple_ids": [
+  74561785
+ ],
+ "tracks": {
+  "6802520539": [
+   "日常",
+   "風の丘",
+   "Bubbles",
+   "夕暮れ、ぬくもりの色",
+   "Dramatic"
+  ],
+  "920736463": [
+   "おおシャンゼリゼ",
+   "There Is Nothing More To Say",
+   "雨にぬれても",
+   "Hard Times Come Again No More",
+   "カントリー・ロード",
+   "Don't Worry, Be Happy",
+   "The End of the World",
+   "トゥモロー",
+   "HANA"
+  ],
+  "667868693": [
+   "Ten-Year-Old"
+  ],
+  "667868230": [
+   "おくりもの"
+  ],
+  "667867001": [
+   "この世界を"
+  ],
+  "720507502": [
+   "花 (シングル・バージョン)",
+   "土曜日とペンと腕時計",
+   "風を感じたい",
+   "私がいる (ニューバージョン)",
+   "涙はいらない",
+   "くもりのち晴れ",
+   "Liberty Girl",
+   "Shine",
+   "はじめてを探さなくちゃ (ニューバージョン)",
+   "摩天楼のヒーロー",
+   "You don't know",
+   "思い切り泣いてもいいよ (ニューバージョン)",
+   "バイバイ",
+   "マフユノハナビ",
+   "会いたくて会えなくて夢をみて (シングル・バージョン)",
+   "ひだまり"
+  ],
+  "720450384": [
+   "花",
+   "Asian Dream",
+   "My Home Island",
+   "思い切り泣いてもいいよ",
+   "神様に感謝して",
+   "今しかない“ありがとう”",
+   "バイバイ",
+   "水槽",
+   "窓の月",
+   "こころの音",
+   "天気雨",
+   "マフユノハナビ",
+   "あなたのそばに",
+   "100年の想い"
+  ],
+  "720303097": [
+   "青いしずく",
+   "ローズマリー&タイム",
+   "マフユノハナビ",
+   "水槽",
+   "窓の月",
+   "voice",
+   "カケラ",
+   "ガラクタ",
+   "会いたくて会えなくて夢をみて",
+   "story"
+  ],
+  "716154442": [
+   "私らしく",
+   "あやまち",
+   "神様に感謝して",
+   "今しかない“ありがとう”",
+   "My Home Island",
+   "CONFESSION CONFUSION",
+   "リトル・ロマンス",
+   "まぼろしなんかじゃない",
+   "You don’t know",
+   "IMAGINATION"
+  ],
+  "720450434": [
+   "私がいる (ニューバージョン)",
+   "青空",
+   "風を感じたい",
+   "土曜日とペンと腕時計",
+   "涙はいらない",
+   "めぐり逢い(new Version)",
+   "花",
+   "くもりのち晴れ",
+   "Shine",
+   "摩天楼のヒーロー",
+   "はじめてを探さなくちゃ (ニューバージョン)",
+   "The Longest Time"
+  ],
+  "716128071": [
+   "Liberty Girl",
+   "Shine",
+   "幸福ドミノ",
+   "Those were the days",
+   "Goodbye",
+   "Summernight Magic",
+   "恋じゃ情けない",
+   "友達?",
+   "そっと・・じっと・・きっと・・ずっと",
+   "秋の行方"
+  ],
+  "720371921": [
+   "Fly to You",
+   "くもりのち晴れ",
+   "Fight",
+   "あの日を踊りたい",
+   "夏の太陽",
+   "My Love",
+   "涙はいらない",
+   "20th Door",
+   "欲しいよ",
+   "めぐり逢い(new Version)",
+   "Asian Dream"
+  ],
+  "720396257": [
+   "恋人",
+   "長距離電話の朝",
+   "青空",
+   "笑顔届きますか",
+   "贅沢なカレンダー",
+   "青空のX’mas time"
+  ],
+  "720302231": [
+   "戦局",
+   "ひめゆりの塔・メインタイトル",
+   "ひめゆりの少女達",
+   "戦争の影",
+   "ドキュメント 1945.3.23",
+   "月下の出発",
+   "南風原の落日",
+   "ドキュメント 1945.4.1",
+   "白百合の花",
+   "壕の中の別れ",
+   "ドキュメント 1945.5.4",
+   "被弾",
+   "それでも少女達は",
+   "イリュージョン",
+   "砲弾の雨",
+   "“先生、どうか行ってください”",
+   "雨の中の逃走",
+   "“生きたい”",
+   "“花 ~つかのま”",
+   "極限の中で",
+   "ドキュメント 1945.5.27",
+   "敵はそこまで",
+   "ひめゆり隊解散",
+   "絆",
+   "“アッパー(お母さん)”",
+   "夢が舞う",
+   "“死ぬんではない”",
+   "或る、ひめゆりの少女の死",
+   "花"
+  ],
+  "720304971": [
+   "風を感じたい",
+   "私がいる",
+   "Love & Dream",
+   "さよならは明日のはじまり",
+   "土曜日はペンと腕時計",
+   "夢の続きはLove Song",
+   "もう一人の私",
+   "涙なんか流さない",
+   "ありがとう",
+   "決心",
+   "Say You Love Me",
+   "花"
+  ]
+ },
+ "album_names": {
+  "6802520539": "",
+  "920736463": "洋灯(ランプ)〜nostalgia for tomorrow〜",
+  "667868693": "",
+  "667868230": "おくりもの",
+  "667867001": "この世界を",
+  "720507502": "ゴールデン☆ベスト 石嶺聡子",
+  "720450384": "",
+  "720303097": "クロゼット",
+  "716154442": "",
+  "720450434": "",
+  "716128071": "",
+  "720371921": "",
+  "720396257": "",
+  "720302231": "「ひめゆりの塔」オリジナル・サウンドトラック",
+  "720304971": ""
+ }
 }

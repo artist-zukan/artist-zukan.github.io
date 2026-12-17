@@ -19,6 +19,10 @@
     {
      "type": "spotify",
      "url": "https://open.spotify.com/album/0kZbMgCCuY56mTFfFEBTOm"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-forever-single/1851534145"
     }
    ]
   },
@@ -34,6 +38,21 @@
     {
      "type": "mora",
      "url": "https://mora.jp/package/43000074/TCJPR0001195676/"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/circulation/1754316771"
+    }
+   ]
+  },
+  {
+   "title": "A Song Counting 745 Sheep",
+   "kind": "Album",
+   "date": "2019-10-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/a-song-counting-745-sheep/1717209074"
     }
    ]
   },
@@ -41,7 +60,23 @@
    "title": "To the beginning",
    "kind": "Album",
    "date": "2018-06-20",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/to-the-beginning/1394393123"
+    }
+   ]
+  },
+  {
+   "title": "ペトリコール",
+   "kind": "Single",
+   "date": "2017-12-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%9A%E3%83%88%E3%83%AA%E3%82%B3%E3%83%BC%E3%83%AB-single/1316624970"
+    }
+   ]
   },
   {
    "title": "Milestone",
@@ -51,6 +86,10 @@
     {
      "type": "spotify",
      "url": "https://open.spotify.com/album/38RXdThn3tTu4K9i0HMc1q"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/milestone/1539410403"
     }
    ]
   },
@@ -94,7 +133,12 @@
    "title": "おやすみなさい。",
    "kind": "Single",
    "date": "2008-03-07",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%8A%E3%82%84%E3%81%99%E3%81%BF%E3%81%AA%E3%81%95%E3%81%84-ep/274621935"
+    }
+   ]
   },
   {
    "title": "優しい青",
@@ -126,9 +170,97 @@
    "url": "https://open.spotify.com/artist/1maywwT3S8N07lYj3rKhY9"
   },
   {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/274621941"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%B4%8E%E5%A5%88%E7%A9%82%E5%AD%90"
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-16",
+ "apple_tried": "2026-12-17",
+ "apple_ids": [
+  274621941
+ ],
+ "tracks": {
+  "1851534145": [
+   "Love Forever"
+  ],
+  "1754316771": [
+   "てくてく",
+   "ま、いっか",
+   "Home",
+   "灯り",
+   "さらり",
+   "It's a piece of cake!",
+   "have a good cry",
+   "あなたのことなど歌わない",
+   "この恋が終わる日",
+   "無題",
+   "chat"
+  ],
+  "1717209074": [
+   "羊を745匹数える歌:1〜96匹",
+   "羊を745匹数える歌:97〜192匹",
+   "羊を745匹数える歌:193〜288匹",
+   "羊を745匹数える歌:289〜384匹",
+   "羊を745匹数える歌:385〜480匹",
+   "羊を745匹数える歌:481〜576匹",
+   "羊を745匹数える歌:577〜672匹",
+   "羊を745匹数える歌:673〜745匹"
+  ],
+  "1394393123": [
+   "同じ星",
+   "ふたり乗り",
+   "さよならとはじまり",
+   "オレンジ色",
+   "音のない海",
+   "スタートライン",
+   "空想グライダー",
+   "光と影のパレット",
+   "やわらかな痛み",
+   "同じ星 [Original Demo]",
+   "音のない海 [Original Demo]",
+   "ふたり乗り [Original Demo]",
+   "スタートライン [Original Demo]",
+   "さよならとはじまり [Original Demo]",
+   "オレンジ色 [Original Demo]"
+  ],
+  "1316624970": [
+   "ペトリコール"
+  ],
+  "1539410403": [
+   "ただいま おかえり",
+   "私あなたに恋をした",
+   "風",
+   "「また明日」",
+   "あのとき",
+   "優しい青",
+   "信じるんだ",
+   "しあわせの傘",
+   "いつかの通り道",
+   "がんばらない日 Part2",
+   "はじめの一歩",
+   "笑って",
+   "またね"
+  ],
+  "274621935": [
+   "おやすみなさい。",
+   "ステラ",
+   "若葉の頃",
+   "息を吸うように",
+   "おやすみなさい。(アコースティック)",
+   "ステラ(アコースティック)"
+  ]
+ },
+ "album_names": {
+  "1851534145": "",
+  "1754316771": "",
+  "1717209074": "羊を745匹数える歌",
+  "1394393123": "",
+  "1316624970": "ペトリコール",
+  "1539410403": "",
+  "274621935": "おやすみなさい。"
+ }
 }

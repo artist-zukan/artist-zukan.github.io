@@ -2,11 +2,11 @@
  "id": 4,
  "name": "KOTOKO",
  "kana": "ことこ",
- "roma": "KOTOKO",
+ "roma": "Kotoko",
  "genres": [
   "ssw"
  ],
- "pref": null,
+ "pref": "北海道",
  "qid": "Q235192",
  "mbid": "b71abaa0-dd97-4e85-943d-3ffa2d3278a5",
  "added": "2026-12-16",
@@ -902,7 +902,7 @@
    ]
   },
   {
-   "title": "蒼-iconoclast／PIGEON-the green-ey'd monster",
+   "title": "蒼-iconoclast／PIGEON",
    "kind": "Single",
    "date": "2009-06-24",
    "links": [
@@ -1350,7 +1350,7 @@
    ]
   },
   {
-   "title": "羽-hane-",
+   "title": "羽",
    "kind": "Album",
    "date": "2004-04-21",
    "links": [
@@ -1483,15 +1483,15 @@
    "links": []
   }
  ],
- "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174739d8d4fd4cdd48a541a0b2d",
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174739d8d4fd4cdd48a541a0b2d",
  "links": [
   {
    "type": "official",
-   "url": "https://whv-amusic.com/kotoko/"
+   "url": "http://www.kotoko.asia"
   },
   {
    "type": "official",
-   "url": "https://www.kotoko.asia/"
+   "url": "https://whv-amusic.com/kotoko/"
   },
   {
    "type": "ameblo",
@@ -1528,12 +1528,386 @@
   {
    "type": "tidal",
    "url": "https://tidal.com/artist/6500746"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/KOTOKO"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "deezer_tried": "2026-12-16",
  "deezer_id": 282724391,
  "jp_titles": {
   "2018-06-27": "tears cyclone -廻-"
+ },
+ "tracks": {
+  "6787980493": [
+   "faith～信じる力～",
+   "NEGAIGOTO",
+   "Éclat",
+   "SWEET×SWEET",
+   "Fatally〜2026 Live Edition〜",
+   "さくらんぼキッス〜ぱんくろっくだも〜ん〜",
+   "bumpy-Jumpy!〜2026 Live Edition〜"
+  ],
+  "6782023525": [
+   "SAY-BYE!!",
+   "SAY-BYE!! (TV Size)",
+   "SAY-BYE!! (Instrumental)"
+  ],
+  "1893870996": [
+   "恋姫†集合☆いっせーのっせ!"
+  ],
+  "1742479848": [
+   "PHANTOM PAIN (feat. KOTOKO & ZYTOKINE)"
+  ],
+  "1725972404": [
+   "月虹蝶"
+  ],
+  "1707978622": [],
+  "1801485029": [
+   "パズル",
+   "パズル (Instrumental)"
+  ],
+  "1704110217": [],
+  "1801476667": [
+   "Shooting Star (Redecorate Version)",
+   "Re-sublimity (Redecorate Version)",
+   "went away (Redecorate Version)",
+   "radiance (Redecorate Version)",
+   "Pure Heart ～世界で一番アナタが好き～ (Redecorate Version)",
+   "→unfinished→ (Redecorate Version)",
+   "七転八起☆至上主義! (Redecorate Version)",
+   "Light my Fire (Redecorate Version)",
+   "being (Redecorate Version)",
+   "421-a will- (Redecorate Version)",
+   "恋愛CHU! (りでこれいとばーじょん)",
+   "Princess Bride! (りでこれいとばーじょん)",
+   "Mighty Heart～ある日のケンカ、いつもの恋心～ (りでこれいとばーじょん)",
+   "Change my Style～あなた好みの私に～ (りでこれいとばーじょん)",
+   "Short Circuit (りでこれいとばーじょん)",
+   "ねぇ、…しようよ! (りでこれいとばーじょん)",
+   "きゅるるんKissでジャンボ♪♪ (りでこれいとばーじょん)",
+   "めぃぷるシロップ (りでこれいとばーじょん)",
+   "常識!バトラー行進曲 (りでこれいとばーじょん)",
+   "↑青春ロケット↑ (りでこれいとばーじょん)",
+   "INTERNET YAMERO (feat. KOTOKO)"
+  ],
+  "1677926281": [
+   "INTERNET YAMERO"
+  ],
+  "1628709325": [],
+  "1801468117": [
+   "さくらんぼキッス～爆発だも～ん～ [2022mix]",
+   "Alice in Joker?!",
+   "バイきんぐの逆襲",
+   "スマホの恋人～だって推しが強すぎるからずっと神って言ってる～",
+   "INTERNET OVERDOSE (feat. KOTOKO)",
+   "桜舞乱心*いろは詩",
+   "おじさんとマシュマロ",
+   "巫女みこナース・愛のテーマ -こっとんちゃれんじばーじょん-",
+   "ハピラキ☆ベジタボーイ",
+   "タコですよ?",
+   "ライブハウスの天気予報",
+   "すぅぃ～とさいくろん-☆いぇいっ☆-"
+  ],
+  "1601359314": [],
+  "1564851088": [
+   "INTERNET OVERDOSE"
+  ],
+  "1538746885": [
+   "SWEET×SWEET",
+   "NEGAIGOTO",
+   "SWEET×SWEET (Instrumental)",
+   "NEGAIGOTO (Instrumental)"
+  ],
+  "1504638293": [
+   "想いの栞"
+  ],
+  "1801703663": [
+   "醒‐metallic tears‐",
+   "水無月の恋～mimetic memory～",
+   "Thank you Birthday!!",
+   "scale～変ホ短調のラブレター～",
+   "不機嫌な人魚",
+   "明日への涙",
+   "Bug",
+   "・HACHI・=Flunky puppy \"Eight",
+   "トビウオ",
+   "azure blue～天色の架空線～",
+   "ナミダノエノグ",
+   "オパール"
+  ],
+  "1801640509": [
+   "nonfiction～悪魔が棲む惑星～",
+   "雲雀",
+   "夏恋",
+   "Onyx",
+   "effacer",
+   "Sign of Suspicion",
+   "a-gain",
+   "回転木馬",
+   "ミュゲの花束を、君へ",
+   "dusty days",
+   "SA*KU*RA 白書",
+   "廻"
+  ],
+  "986666026": [
+   "覚えてていいよ (2015 ver.)",
+   "覚えてていいよ (2015 ver.) (instrumental)"
+  ],
+  "972507430": [
+   "Art as"
+  ],
+  "932739445": [
+   "ZoNE-iT",
+   "call",
+   "ZoNE-iT (instrumental)",
+   "call (instrumental)"
+  ],
+  "899500564": [
+   "TOUGH INTENTION",
+   "ARCH",
+   "TOUGH INTENTION (instrumental)",
+   "ARCH (instrumental)"
+  ],
+  "759709036": [
+   "My-Les",
+   "空中パズル",
+   "frozen fir tree",
+   "Light My Fire",
+   "黙れよ、ピーター",
+   "SHOOT! -KOTOKO ver.-",
+   "フシ-ギノ-アナ",
+   "Rock☆DE フルーツバスケット♪",
+   "サクラノアメモエギノヨ",
+   "P◇liG△n",
+   "→unfinished→ -Album ver.-"
+  ],
+  "678128202": [
+   "回帰新星",
+   "夏風ノスタルジア"
+  ],
+  "1801572653": [
+   "リスタート",
+   "Largo",
+   "リスタート (Instrumental)",
+   "Largo (Instrumental)"
+  ],
+  "933357004": [],
+  "933369936": [],
+  "1250347525": [
+   "TR∀NSFoRM",
+   "☆-未来-列車-☆",
+   "メーテルリンク",
+   "ラブレター",
+   "青いジープで",
+   "mirror garden",
+   "Command+S",
+   "Χ-kai-",
+   "サ・ヨ・ナ・・・ラ",
+   "beat",
+   "聞こえる",
+   "開け!ソラノオト",
+   "地球"
+  ],
+  "972506661": [
+   "One-Chance!!"
+  ],
+  "1654868943": [],
+  "1801573624": [
+   "碧羅の天へ誘えど",
+   "デジタルスネイル"
+  ],
+  "1804658609": [
+   "Re-sublimity",
+   "地に還る ～on the Earth～",
+   "Face of Fact-RESOLUTION ver.-",
+   "being",
+   "Chercher～シャルシェ～",
+   "きれいな旋律",
+   "ハヤテのごとく!",
+   "七転八起☆至上主義!",
+   "BLAZE",
+   "Special Life!",
+   "daily-daily Dream"
+  ],
+  "1801627777": [
+   "SCREW",
+   "BUCCANEER",
+   "SCREW-instrumental-",
+   "BUCCANEER-instrumental-"
+  ],
+  "1804659550": [
+   "Ε～Epsilon～",
+   "リアル鬼ごっこ",
+   "-∞-DRIVE",
+   "scene",
+   "雨とギター",
+   "限界打破",
+   "モネラの絆",
+   "ハヤテのごとく!",
+   "RI←SU→KU",
+   "HELLION",
+   "Geoglyphs",
+   "BLAZE",
+   "LITTLE BABY NOTHING"
+  ],
+  "1804672877": [
+   "daily-daily Dream",
+   "Message",
+   "daily-daily Dream-instrumental-",
+   "Message-instrumental-"
+  ],
+  "1801628952": [
+   "snIpe",
+   "snIpe-instrumental-"
+  ],
+  "1801632627": [
+   "蒼",
+   "PIGEON-the green-ey'd monster-",
+   "PIGEON-the green-ey'd monster--instrumental-"
+  ],
+  "1804682255": [
+   "Special Life!",
+   "capriccio ～心はいつも曇りのち晴れ～",
+   "Special Life!-instrumental-"
+  ],
+  "1804665700": [
+   "BLAZE",
+   "Sociometry",
+   "BLAZE-instrumental-",
+   "Sociometry-instrumental-"
+  ],
+  "1804666837": [
+   "リアル鬼ごっこ",
+   "siren",
+   "siren-instrumental-"
+  ],
+  "1804666825": [
+   "七転八起☆至上主義!",
+   "scene",
+   "scene-instrumental-"
+  ],
+  "1804658403": [
+   "ハヤテのごとく!",
+   "泣きたかったんだ"
+  ],
+  "1804653171": [
+   "きれいな旋律",
+   "rush",
+   "きれいな旋律<instrumental>",
+   "rush<instrumental>"
+  ],
+  "1654875961": [],
+  "1804661961": [
+   "Chercher～シャルシェ～",
+   "月夜の舞踏会",
+   "Chercher～シャルシェ～<instrumental>",
+   "月夜の舞踏会<instrumental>"
+  ],
+  "1804664948": [
+   "being",
+   "雪華の神話",
+   "being<instrumental>",
+   "雪華の神話<instrumental>"
+  ],
+  "1804674228": [
+   "421-a will-",
+   "秋爽",
+   "421-a will-(カラオケ)",
+   "秋爽(カラオケ)"
+  ],
+  "1804679214": [
+   "RETRIEVE",
+   "覚えてていいよ",
+   "ため息クローバー",
+   "Meconopsis",
+   "ささくれ",
+   "琥珀",
+   "Re-sublimity",
+   "硝子の靡風",
+   "421-a will-",
+   "Free Angels",
+   "β-粘土の惑星",
+   "赤い玉、青い玉"
+  ],
+  "278891777": [],
+  "1804666942": [
+   "覚えてていいよ",
+   "DuDi DuWa * lalala",
+   "覚えてていいよ(カラオケ)",
+   "DuDi DuWa * lalala(カラオケ)"
+  ],
+  "1801629088": [
+   "Introduction",
+   "Asura",
+   "冬の雫",
+   "疾風雲",
+   "Gratitude ～大きな栗の木の下で～",
+   "幻影",
+   "痛いよ",
+   "ひとりごと",
+   "声が届くなら",
+   "Lament",
+   "足あと",
+   "羽",
+   "カナリヤ"
+  ],
+  "1538885325": []
+ },
+ "album_names": {
+  "6787980493": "",
+  "6782023525": "",
+  "1893870996": "恋姫†集合☆いっせーのっせ!",
+  "1742479848": "",
+  "1725972404": "月虹蝶",
+  "1707978622": "",
+  "1801485029": "パズル",
+  "1704110217": "",
+  "1801476667": "リデコレイト・マイセルフ",
+  "1677926281": "",
+  "1628709325": "",
+  "1801468117": "すぅぃ～とさいくろん-☆いぇいっ☆-",
+  "1601359314": "",
+  "1564851088": "",
+  "1538746885": "ネコぱら vol.4 OP / ED",
+  "1504638293": "想いの栞",
+  "1801703663": "tears cyclone -醒-",
+  "1801640509": "tears cyclone -廻-",
+  "986666026": "覚えてていいよ (2015 ver.)",
+  "972507430": "",
+  "932739445": "",
+  "899500564": "",
+  "759709036": "空中パズル",
+  "678128202": "回帰新星 -recurrent nova-/夏風ノスタルジア",
+  "1801572653": "リスタート",
+  "933357004": "",
+  "933369936": "",
+  "1250347525": "ヒラく宇宙ポケット",
+  "972506661": "",
+  "1654868943": "",
+  "1801573624": "碧羅の天へ誘えど",
+  "1804658609": "",
+  "1801627777": "",
+  "1804659550": "イプシロンの方舟",
+  "1804672877": "",
+  "1801628952": "",
+  "1801632627": "蒼",
+  "1804682255": "",
+  "1804665700": "",
+  "1804666837": "リアル鬼ごっこ",
+  "1804666825": "七転八起☆至上主義!",
+  "1804658403": "ハヤテのごとく!",
+  "1804653171": "きれいな旋律",
+  "1654875961": "",
+  "1804661961": "Chercher～シャルシェ～",
+  "1804664948": "",
+  "1804674228": "",
+  "1804679214": "硝子の靡風",
+  "278891777": "",
+  "1804666942": "覚えてていいよ/DuDi DuWa*lalala",
+  "1801629088": "羽",
+  "1538885325": ""
  }
 }

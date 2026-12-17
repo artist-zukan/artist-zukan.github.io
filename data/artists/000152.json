@@ -12,10 +12,48 @@
  "added": "2026-12-16",
  "releases": [
   {
+   "title": "FF/REWIND",
+   "kind": "Album",
+   "date": "2004-11-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ff-rewind/1613875218"
+    }
+   ]
+  },
+  {
    "title": "a first fine day",
    "kind": "Album",
    "date": "2002-03-20",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/a-first-fine-day/74551186"
+    }
+   ]
+  },
+  {
+   "title": "Sweet×2 Summer Rain",
+   "kind": "Single",
+   "date": "2001-06-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sweet-2-summer-rain-single/1613872322"
+    }
+   ]
+  },
+  {
+   "title": "First fine day",
+   "kind": "Single",
+   "date": "2000-11-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/first-fine-day-single/1613871424"
+    }
+   ]
   }
  ],
  "links": [
@@ -28,10 +66,55 @@
    "url": "http://www.giza.co.jp/okamoto/"
   },
   {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/74550841"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E5%B2%A1%E6%9C%AC%E4%BB%81%E5%BF%97"
   }
  ],
  "updated": "2026-12-16",
- "deezer_tried": "2026-12-16"
+ "deezer_tried": "2026-12-16",
+ "apple_tried": "2026-12-17",
+ "apple_ids": [
+  74550841
+ ],
+ "tracks": {
+  "1613875218": [
+   "LOST CHILD",
+   "telepathy",
+   "Autumn Sky",
+   "Click Me Pt.2",
+   "静寂の間に",
+   "It's only love",
+   "sphere"
+  ],
+  "74551186": [
+   "Interlude-click me",
+   "First Fine Day",
+   "手遅れな再会",
+   "Res-no",
+   "Sweet X2 Summer Rain",
+   "STRAY BEAST",
+   "翼",
+   "First Fine Day (GO! GO! Remix)"
+  ],
+  "1613872322": [
+   "Sweet×2 Summer Rain",
+   "Happy Trash",
+   "First fine day Go! Go! remix"
+  ],
+  "1613871424": [
+   "First fine day",
+   "joyride",
+   "Res-no"
+  ]
+ },
+ "album_names": {
+  "1613875218": "",
+  "74551186": "",
+  "1613872322": "",
+  "1613871424": ""
+ }
 }

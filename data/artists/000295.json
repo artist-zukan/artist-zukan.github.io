@@ -1,0 +1,66 @@
+{
+ "id": 295,
+ "name": "白玉雅己",
+ "kana": "しらたま まさみ",
+ "roma": "Masami Shiratama",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q904890",
+ "mbid": "c83caa4b-aa3c-47db-9a61-3be56942d980",
+ "added": "2026-12-17",
+ "releases": [
+  {
+   "title": "!LOUD!",
+   "kind": "EP",
+   "date": "2008-01-23",
+   "links": []
+  },
+  {
+   "title": "Natural Born",
+   "kind": "Album",
+   "date": "2007-06-20",
+   "links": []
+  },
+  {
+   "title": "ホンノウ",
+   "kind": "Single",
+   "date": "2007-05-23",
+   "links": []
+  },
+  {
+   "title": "Metal Cool",
+   "kind": "Single",
+   "date": "2006-11-01",
+   "links": []
+  },
+  {
+   "title": "Great Pleasure",
+   "kind": "Album",
+   "date": "2005-12-21",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://artist.amuse.co.jp/artist/tama/"
+  },
+  {
+   "type": "official",
+   "url": "http://www.sonymusic.co.jp/Music/Info/Tama/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/shiratamamasami"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E7%8E%89%E9%9B%85%E5%B7%B1"
+  }
+ ],
+ "updated": "2026-12-17",
+ "apple_tried": "2026-12-17",
+ "deezer_tried": "2026-12-17"
+}

@@ -1,0 +1,79 @@
+{
+ "id": 317,
+ "name": "Beverly",
+ "kana": null,
+ "roma": "Beverly",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q38276481",
+ "mbid": "a657db37-74d9-446d-a88b-52407d79f3c2",
+ "added": "2026-12-17",
+ "releases": [
+  {
+   "title": "Beverly Caimen",
+   "kind": "Album",
+   "date": "2015-03-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/beverly-caimen/1792841537"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174d8ebcb3ce9f1a4b18bc39d4f",
+ "links": [
+  {
+   "type": "x",
+   "url": "https://x.com/beverly_avex"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/beverly_official_/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/Beverly.avex"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UC9LjkOBI3iRqHtjGOvvEscQ"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/5AJRsYTgSVuUTT2SbhLLxu"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/977612152"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/7688612"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/Beverly"
+  }
+ ],
+ "updated": "2026-12-17",
+ "tracks": {
+  "1792841537": [
+   "I Will Be Here to Stay",
+   "Maari Ba?",
+   "Meant to Be",
+   "Saan Ako Nagkamali",
+   "Sayang Lang",
+   "Siya Ba Ang Pag - Ibig Mo?",
+   "This Love's for Real",
+   "Times Two",
+   "Nananaginip Ba Nang Gising",
+   "May Awa Ang Diyos"
+  ]
+ },
+ "album_names": {
+  "1792841537": ""
+ }
+}

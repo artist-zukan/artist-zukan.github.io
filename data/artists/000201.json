@@ -12,22 +12,263 @@
  "added": "2026-12-16",
  "releases": [
   {
+   "title": "Golden Best Shigeru Izumiya Warner Works",
+   "kind": "Album",
+   "date": "2025-07-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/golden-best-shigeru-izumiya-warner-works/1825049064"
+    }
+   ]
+  },
+  {
+   "title": "シン・セルフカヴァーズ 怪物",
+   "kind": "Album",
+   "date": "2025-02-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B7%E3%83%B3-%E3%82%BB%E3%83%AB%E3%83%95%E3%82%AB%E3%83%B4%E3%82%A1%E3%83%BC%E3%82%BA-%E6%80%AA%E7%89%A9/1785810327"
+    }
+   ]
+  },
+  {
+   "title": "風の時代 (with ワハハ本舗)",
+   "kind": "Single",
+   "date": "2021-11-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%A2%A8%E3%81%AE%E6%99%82%E4%BB%A3-with-%E3%83%AF%E3%83%8F%E3%83%8F%E6%9C%AC%E8%88%97-single/1591188622"
+    }
+   ]
+  },
+  {
+   "title": "Maioriru Take No Yoni",
+   "kind": "Album",
+   "date": "2017-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/maioriru-take-no-yoni/1547204687"
+    }
+   ]
+  },
+  {
+   "title": "漢(オトコ)ありて (TVサイズ)",
+   "kind": "Single",
+   "date": "2015-01-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%BC%A2-%E3%82%AA%E3%83%88%E3%82%B3-%E3%81%82%E3%82%8A%E3%81%A6-tv%E3%82%B5%E3%82%A4%E3%82%BA-single/956026041"
+    }
+   ]
+  },
+  {
+   "title": "漢(オトコ)ありて",
+   "kind": "Single",
+   "date": "2015-01-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%BC%A2-%E3%82%AA%E3%83%88%E3%82%B3-%E3%81%82%E3%82%8A%E3%81%A6-single/956023334"
+    }
+   ]
+  },
+  {
+   "title": "突然炎のように!",
+   "kind": "Album",
+   "date": "2014-01-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%AA%81%E7%84%B6%E7%82%8E%E3%81%AE%E3%82%88%E3%81%86%E3%81%AB/793042629"
+    }
+   ]
+  },
+  {
    "title": "昭和の歌よ、ありがとう",
    "kind": "Album",
    "date": "2013-08-07",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%98%AD%E5%92%8C%E3%81%AE%E6%AD%8C%E3%82%88-%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86/858333075"
+    }
+   ]
+  },
+  {
+   "title": "Zenshin Zenrei -Life To Soul-",
+   "kind": "Album",
+   "date": "2010-03-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/zenshin-zenrei-life-to-soul/359651192"
+    }
+   ]
+  },
+  {
+   "title": "Wild Blood",
+   "kind": "Album",
+   "date": "2010-03-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/wild-blood/359651814"
+    }
+   ]
+  },
+  {
+   "title": "Tsuioku No Eight Beat",
+   "kind": "Album",
+   "date": "2010-03-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tsuioku-no-eight-beat/359599791"
+    }
+   ]
+  },
+  {
+   "title": "Shigeru Izumiya Best Ban",
+   "kind": "Album",
+   "date": "2010-03-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shigeru-izumiya-best-ban/359705690"
+    }
+   ]
+  },
+  {
+   "title": "Sakebu Hito Sasayaku",
+   "kind": "Album",
+   "date": "2010-03-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sakebu-hito-sasayaku/359649027"
+    }
+   ]
+  },
+  {
+   "title": "Message Songs",
+   "kind": "Album",
+   "date": "2010-03-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/message-songs/359649884"
+    }
+   ]
+  },
+  {
+   "title": "Jiga Jisan",
+   "kind": "Album",
+   "date": "2010-03-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/jiga-jisan/359604633"
+    }
+   ]
+  },
+  {
+   "title": "Hoeru Ballad",
+   "kind": "Album",
+   "date": "2010-03-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hoeru-ballad/359650849"
+    }
+   ]
+  },
+  {
+   "title": "Case By Case 1987-1991",
+   "kind": "Album",
+   "date": "2010-03-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/case-by-case-1987-1991/359653817"
+    }
+   ]
+  },
+  {
+   "title": "90's Ballad",
+   "kind": "Album",
+   "date": "2010-03-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/90s-ballad/359650676"
+    }
+   ]
+  },
+  {
+   "title": "愛と憎しみのバラッド",
+   "kind": "Album",
+   "date": "2009-12-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%84%9B%E3%81%A8%E6%86%8E%E3%81%97%E3%81%BF%E3%81%AE%E3%83%90%E3%83%A9%E3%83%83%E3%83%89/340322365"
+    }
+   ]
+  },
+  {
+   "title": "生まれ落ちた者へ / BIG BOY!!",
+   "kind": "Single",
+   "date": "2009-06-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%94%9F%E3%81%BE%E3%82%8C%E8%90%BD%E3%81%A1%E3%81%9F%E8%80%85%E3%81%B8-big-boy-single/317987017"
+    }
+   ]
   },
   {
    "title": "すべて時代のせいにして",
    "kind": "Album",
    "date": "2008-10-01",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%99%E3%81%B9%E3%81%A6%E6%99%82%E4%BB%A3%E3%81%AE%E3%81%9B%E3%81%84%E3%81%AB%E3%81%97%E3%81%A6/291330648"
+    }
+   ]
   },
   {
    "title": "ゴールデン☆ベスト 〜Early Days Selection〜",
    "kind": "Album",
    "date": "2002-11-20",
    "links": []
+  },
+  {
+   "title": "GOLDEN☆BEST〜Early Days Selection〜",
+   "kind": "Album",
+   "date": "2002-11-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/golden-best-early-days-selection/774651614"
+    }
+   ]
+  },
+  {
+   "title": "IRA",
+   "kind": "Album",
+   "date": "2000-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ira/1443608653"
+    }
+   ]
   },
   {
    "title": "泉谷しげる ベスト盤",
@@ -42,6 +283,17 @@
    "links": []
   },
   {
+   "title": "私には夢がある",
+   "kind": "Album",
+   "date": "1998-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%A7%81%E3%81%AB%E3%81%AF%E5%A4%A2%E3%81%8C%E3%81%82%E3%82%8B/1443611211"
+    }
+   ]
+  },
+  {
    "title": "全身全霊",
    "kind": "Album",
    "date": "1996-07-24",
@@ -51,7 +303,12 @@
    "title": "IZUMIYA・SELF COVERS",
    "kind": "Album",
    "date": "1988-12-07",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/izumiya-self-covers/359649696"
+    }
+   ]
   },
   {
    "title": "HOWLING LIVE",
@@ -75,10 +332,175 @@
    "links": []
   },
   {
+   "title": "Eejanaika (2025 Remaster)",
+   "kind": "Single",
+   "date": "1981-02-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/eejanaika-2025-remaster-single/1825047981"
+    }
+   ]
+  },
+  {
+   "title": "Shigeru Izumiya All Nitght Live (2025 Remaster)",
+   "kind": "Album",
+   "date": "1980-10-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shigeru-izumiya-all-nitght-live-2025-remaster/1825048660"
+    }
+   ]
+  },
+  {
+   "title": "Lay. Lay. Lay (2025 Remaster)",
+   "kind": "Single",
+   "date": "1980-03-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lay-lay-lay-2025-remaster-single/1825047406"
+    }
+   ]
+  },
+  {
+   "title": "Ore No Onna (2025 Remaster)",
+   "kind": "Single",
+   "date": "1979-10-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ore-no-onna-2025-remaster-single/1825047631"
+    }
+   ]
+  },
+  {
+   "title": "Tokai No Runner (2025 Remaster)",
+   "kind": "Album",
+   "date": "1979-09-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tokai-no-runner-2025-remaster/1825048263"
+    }
+   ]
+  },
+  {
+   "title": "Detroit Poker (2025 Remaster)",
+   "kind": "Single",
+   "date": "1979-02-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/detroit-poker-2025-remaster-single/1825047796"
+    }
+   ]
+  },
+  {
+   "title": "Shigeu Izumiya Live SubTotal",
+   "kind": "Album",
+   "date": "1978-12-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shigeu-izumiya-live-subtotal/1712186251"
+    }
+   ]
+  },
+  {
+   "title": "Hadaka No Machi (2025 Remaster)",
+   "kind": "Single",
+   "date": "1978-10-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hadaka-no-machi-2025-remaster-single/1825047870"
+    }
+   ]
+  },
+  {
+   "title": "80 Ballad (2025 Remaster)",
+   "kind": "Album",
+   "date": "1978-10-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/80-ballad-2025-remaster/1825048171"
+    }
+   ]
+  },
+  {
+   "title": "「光石の巨人」～COSMIC SPIRIT GIANT～ (2025 Remaster)",
+   "kind": "Album",
+   "date": "1977-06-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%85%89%E7%9F%B3%E3%81%AE%E5%B7%A8%E4%BA%BA-cosmic-spirit-giant-2025-remaster/1814549472"
+    }
+   ]
+  },
+  {
    "title": "クリスマス",
    "kind": "Album",
    "date": "1976-11-10",
    "links": []
+  },
+  {
+   "title": "HOT TYPHOON FROM EAST SHIGERU IN TROUBADOUR (2025 Remaster)",
+   "kind": "Album",
+   "date": "1976-10-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hot-typhoon-from-east-shigeru-in-troubadour-2025-remaster/1814554140"
+    }
+   ]
+  },
+  {
+   "title": "家族 (2025 Remaster)",
+   "kind": "Album",
+   "date": "1976-04-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%AE%B6%E6%97%8F-2025-remaster/1814540751"
+    }
+   ]
+  },
+  {
+   "title": "寒い国から来た手紙 (2025 Remaster)",
+   "kind": "Single",
+   "date": "1975-08-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%AF%92%E3%81%84%E5%9B%BD%E3%81%8B%E3%82%89%E6%9D%A5%E3%81%9F%E6%89%8B%E7%B4%99-2025-remaster-single/1814535584"
+    }
+   ]
+  },
+  {
+   "title": "ライブ!!泉谷～王様たちの夜～ (2025 Remaster)",
+   "kind": "Album",
+   "date": "1975-08-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%A9%E3%82%A4%E3%83%96-%E6%B3%89%E8%B0%B7-%E7%8E%8B%E6%A7%98%E3%81%9F%E3%81%A1%E3%81%AE%E5%A4%9C-2025-remaster/1814541796"
+    }
+   ]
+  },
+  {
+   "title": "黄金狂時代 (2025 Remaster)",
+   "kind": "Album",
+   "date": "1974-10-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%BB%84%E9%87%91%E7%8B%82%E6%99%82%E4%BB%A3-2025-remaster/1807903398"
+    }
+   ]
   },
   {
    "title": "黄金狂時代",
@@ -87,10 +509,59 @@
    "links": []
   },
   {
+   "title": "光と影 (2025 Remaster)",
+   "kind": "Album",
+   "date": "1973-09-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%85%89%E3%81%A8%E5%BD%B1-2025-remaster/1823836640"
+    }
+   ]
+  },
+  {
+   "title": "地球はお祭りさわぎ (2025 Remaster)",
+   "kind": "Album",
+   "date": "1972-11-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%9C%B0%E7%90%83%E3%81%AF%E3%81%8A%E7%A5%AD%E3%82%8A%E3%81%95%E3%82%8F%E3%81%8E-2025-remaster/1807900722"
+    }
+   ]
+  },
+  {
+   "title": "春夏秋冬 (2025 Remaster)",
+   "kind": "Album",
+   "date": "1972-04-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC-2025-remaster/1807899819"
+    }
+   ]
+  },
+  {
    "title": "春夏秋冬",
    "kind": "Album",
    "date": "1972-04-25",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%98%A5%E5%A4%8F%E7%A7%8B%E5%86%AC/774643133"
+    }
+   ]
+  },
+  {
+   "title": "泉谷しげる登場 (2025 Remaster)",
+   "kind": "Album",
+   "date": "1971-11-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B3%89%E8%B0%B7%E3%81%97%E3%81%92%E3%82%8B%E7%99%BB%E5%A0%B4-2025-remaster/1807898081"
+    }
+   ]
   }
  ],
  "links": [
@@ -127,6 +598,10 @@
    "url": "https://www.youtube.com/channel/UCo0hOxb3MKL8VYNZfh8rIfQ"
   },
   {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/289240833"
+  },
+  {
    "type": "deezer",
    "url": "https://www.deezer.com/artist/7166718"
   },
@@ -139,5 +614,623 @@
  "deezer_tried": "2026-12-16",
  "deezer_id": 7166718,
  "jp_titles": {},
- "icon": "https://cdn-images.dzcdn.net/images/artist/3629db8906d6e8cca5c7988b34ececbd/250x250-000000-80-0-0.jpg"
+ "icon": "https://cdn-images.dzcdn.net/images/artist/3629db8906d6e8cca5c7988b34ececbd/250x250-000000-80-0-0.jpg",
+ "apple_tried": "2026-12-17",
+ "apple_ids": [
+  289240833
+ ],
+ "tracks": {
+  "1825049064": [
+   "裸の街 (Single Version) [2025 Remaster]",
+   "レイコ (2025 Remaster)",
+   "翼なき野郎ども (2025 Remaster)",
+   "海をにぎりしめる少年 (2025 Remaster)",
+   "デトロイト・ポーカー (2025 Remaster)",
+   "裸の街 (2025 Remaster)",
+   "遠い生活 (くらし) [2025 Remaster]",
+   "エイジ (2025 Remaster)",
+   "波止場たちへ (2025 Remaster)",
+   "流れゆく君へ (2025 Remaster)",
+   "女たちへ (2025 Remaster)",
+   "俺の女 (Single Version) [2025 Remaster]",
+   "王の闇 (2025 Remaster)",
+   "レイ・レイ・レイ (2025 Remaster)",
+   "褐色のセールスマン (2025 Remaster)",
+   "ええじゃないか (2025 Remaster)",
+   "I. BO! 今夜は徹夜だぜ (2025 Remaster)",
+   "旅から帰る男たち (2025 Remaster)",
+   "俺の女 (2025 Remaster)",
+   "風もないのに (2025 Remaster)",
+   "揺らぐ街 (2025 Remaster)",
+   "ハーレム・バレンタインデイ (2025 Remaster)",
+   "君の心を眠らせないで (2025 Remaster)",
+   "翼なき野郎ども (Live at 池袋文芸坐, 1980) [2025 Remaster]",
+   "デトロイト・ポーカー (Live at 池袋文芸坐, 1980) [2025 Remaster]",
+   "俺の女 (Live at 池袋文芸坐, 1980) [2025 Remaster]",
+   "つなひき (Live at 池袋文芸坐, 1980) [2025 Remaster]",
+   "遥かなる人 (Live at 池袋文芸坐, 1980) [2025 Remaster]",
+   "摩天楼 (Live at 池袋文芸坐, 1980) [2025 Remaster]",
+   "火の鳥 (Live at 池袋文芸坐, 1980) [2025 Remaster]",
+   "眠れない夜 (Live at 池袋文芸坐, 1980) [2025 Remaster]",
+   "陽が沈むころに (Live at 池袋文芸坐, 1980) [2025 Remaster]",
+   "褐色のセールスマン (Live at 池袋文芸坐, 1980) [2025 Remaster]",
+   "裸の街 (Live at 池袋文芸坐, 1980) [2025 Remaster]"
+  ],
+  "1785810327": [
+   "怪物",
+   "世代",
+   "Y染色体のうた",
+   "つなひき",
+   "春のからっ風",
+   "イメージの詩",
+   "国旗はためく下に",
+   "翼なき野郎ども",
+   "たった一人の熱き想い"
+  ],
+  "1591188622": [
+   "風の時代 (with ワハハ本舗)",
+   "風の時代 (カラオケ) [with ワハハ本舗]"
+  ],
+  "1547204687": [
+   "レガシー",
+   "許されざる者",
+   "刹那のまばたき",
+   "ワイルドキッス",
+   "やさしさにふれ",
+   "青の時代",
+   "サトラレ",
+   "舞い降りる鷹のように",
+   "ライジング",
+   "春夏秋冬(2017ver)"
+  ],
+  "956026041": [
+   "漢(オトコ)ありて (TVサイズ)"
+  ],
+  "956023334": [
+   "漢(オトコ)ありて"
+  ],
+  "793042629": [
+   "突然炎のように!",
+   "スカイ",
+   "ファッショイ!",
+   "赤と黒のフェイス",
+   "きらめき",
+   "KEEP OUT",
+   "風街へ愛をこめて",
+   "彷徨/サスライ",
+   "来るべき人よ",
+   "春夏秋冬 2014"
+  ],
+  "858333075": [
+   "黒の舟唄",
+   "涙のかわくまで",
+   "ヨイトマケの唄",
+   "花すべての人の心に花を",
+   "さんげの値打ちもない",
+   "生きてるって言ってみろ",
+   "悲しくてやりきれない",
+   "胸が痛い",
+   "夜につまずき",
+   "見上げてごらん夜の星を"
+  ],
+  "359651192": [
+   "来たるべき世界/Next World",
+   "春夏秋冬",
+   "白雪姫の毒リンゴ",
+   "遥かなる人",
+   "美人は頭脳から生まれる~ちきしょう~懐かしい人(Live)",
+   "Come to my bedside",
+   "春のからっ風",
+   "はいからはくち",
+   "眠れない夜",
+   "私たちの望むものは",
+   "針の眼",
+   "土曜の夜君と帰る~エピローグ"
+  ],
+  "359651814": [
+   "クレイジーラブ",
+   "責任者を探せ",
+   "夜と昼の顔",
+   "陽のあたる場所",
+   "他人に厳しく自分に甘く",
+   "楽園の人々",
+   "月のない夜",
+   "WILD BLOOD",
+   "クラス ブルジョア",
+   "HAT"
+  ],
+  "359599791": [
+   "I Like a SONG",
+   "永遠の約束",
+   "CITY",
+   "レイン",
+   "トゥルーラブ",
+   "ヘッドライト",
+   "鯛とロープ",
+   "ゲットー",
+   "It's gonna be ALRIGHT"
+  ],
+  "359705690": [
+   "春夏秋冬",
+   "長い友との始まりに",
+   "翼なき野郎ども",
+   "永遠の約束",
+   "ハレルヤ",
+   "激しい季節",
+   "流れゆく君へ",
+   "行きずりのブルース",
+   "黒いカバン('91 NEW VERSION)",
+   "なぜ こんな時代に・・・",
+   "世代",
+   "ハードレイン",
+   "眠れない夜",
+   "白雪姫の毒リンゴ",
+   "春のからっ風",
+   "土曜の夜君とかえる"
+  ],
+  "359649027": [
+   "叫ぶひと ささやく",
+   "深い殺人",
+   "青い火",
+   "失われた週末",
+   "裸のコワイヤツ",
+   "ムノウ",
+   "嵐のあとで",
+   "夜の才気にふれて",
+   "愛を黙して"
+  ],
+  "359649884": [
+   "手のひらの風景",
+   "激しい季節",
+   "存在する愛のもくろみ",
+   "教祖ころんだ !!",
+   "トーキング・ブルー",
+   "愛しの臨死体験",
+   "黒い波",
+   "落葉樹",
+   "東京の翼",
+   "2001s.",
+   "都市の夕映え"
+  ],
+  "359604633": [
+   "なぜ こんな時代に・・・",
+   "春夏秋冬",
+   "黒いカバン('91 NEW VERSION)",
+   "他人に厳しく自分に甘く",
+   "野性のバラッド",
+   "眠れない夜(Live Version)",
+   "長い友との始まりに",
+   "責任者を探せ",
+   "ディノ・アライブ~恐竜時代",
+   "ハレルヤ",
+   "火の鳥",
+   "翼なき野郎ども",
+   "HAT"
+  ],
+  "359650849": [
+   "長い友との始まりに",
+   "のけものじみて",
+   "TATTOO",
+   "あいまいな夜",
+   "果てしなき欲望",
+   "美人は頭脳から生まれる",
+   "野性のバラッド",
+   "LOSER",
+   "終点",
+   "あらゆる場面で"
+  ],
+  "359653817": [
+   "野性のバラッド('91 Remix)",
+   "長い友との始まりに",
+   "眠れない夜(Live)",
+   "つなひき(Live)",
+   "春夏秋冬",
+   "デトロイトポーカー",
+   "流れゆく君へ",
+   "ハレルヤ('91 Remix)",
+   "流血のならわし",
+   "永遠の壁('91 Remix)",
+   "愛を黙して",
+   "極楽楽土 (IZUMIYA SHIGERU VERSION)",
+   "1900’S(Live)",
+   "ブルースを唄わないで ('91 NEW VERSION)",
+   "翼なき野郎ども('91 NEW VERSION)",
+   "黒いカバン('91 NEW VERSION)"
+  ],
+  "359650676": [
+   "愛なき世界",
+   "ハレルヤ",
+   "敗者復活",
+   "リアル 1/2",
+   "野バラ",
+   "ハードレイン",
+   "最後の女",
+   "ラグタイム~水の泡~",
+   "青のスナイパー",
+   "新世紀",
+   "永遠の壁"
+  ],
+  "340322365": [
+   "カウントダウン",
+   "愛と憎しみのバラッド",
+   "Y染色体のうた",
+   "BIG BOY!!",
+   "真夏のユメ",
+   "肖像画",
+   "フェードアウトは嫌いだ",
+   "生まれ落ちた者へ"
+  ],
+  "317987017": [
+   "生まれ落ちた者へ",
+   "BIG BOY!!"
+  ],
+  "291330648": [
+   "業火",
+   "すべて時代のせいにして (ALver.)",
+   "黒い箱男",
+   "ナンバー2",
+   "やさしさの素描",
+   "生と死の間に",
+   "逃亡者",
+   "時よ止まれ 君は美しい!",
+   "回想",
+   "春夏秋冬 -ボーナストラック"
+  ],
+  "774651614": [
+   "白雪姫の毒リンゴ",
+   "ひねくれ子守唄",
+   "告白のブルース",
+   "義務",
+   "春夏秋冬",
+   "黒いカバン",
+   "ねどこのせれなあで",
+   "街はぱれえど",
+   "街からはなれられない",
+   "国旗はためく下に",
+   "君の便りは南風",
+   "春のからっ風",
+   "眠れない夜",
+   "Dのロック",
+   "寒い国から来た手紙",
+   "野良犬",
+   "彼と彼女",
+   "街角",
+   "家族",
+   "旅立て女房",
+   "電光石火に銀の靴",
+   "土曜の夜君と帰る"
+  ],
+  "1443608653": [
+   "ヘアースタイルは国家である",
+   "真夜中の交差点",
+   "イレイザー",
+   "となりのカリスマ",
+   "1Ldの空の下",
+   "やろうとしている間違い",
+   "天国への日常",
+   "ヒノメグリ",
+   "ネオン",
+   "制覇",
+   "Gain"
+  ],
+  "1443611211": [
+   "失われた時を求めて",
+   "明日も今日の夢の続きを",
+   "偶然の旅行者",
+   "アフリカの光",
+   "回帰線",
+   "恋する惑星",
+   "ジャッカル",
+   "10%のブルー",
+   "今を生きる",
+   "冬のイノセント",
+   "我が心のシャイン"
+  ],
+  "359649696": [
+   "春夏秋冬",
+   "地下室のヒーロー",
+   "Dのロック",
+   "行きずりのブルース",
+   "翼なき野郎ども",
+   "土曜の夜君とかえる",
+   "褐色のセールスマン",
+   "デトロイト・ポーカー",
+   "火の鳥",
+   "旅から帰る男たち",
+   "世代",
+   "流れゆく君へ"
+  ],
+  "359649531": [
+   "長い友との始まりに(Live)",
+   "のけものじみて(Live)",
+   "メディア(Live)",
+   "TATTOO(Live)",
+   "LOSER(Live)",
+   "野良犬(Live)",
+   "黒いカバン PARTII(Live)",
+   "春のからっ風(Live)",
+   "褐色のセールスマン(Live)",
+   "国旗はためく下に(Live)",
+   "つなひき(Live)",
+   "野性のバラッド(Live)"
+  ],
+  "1825047981": [
+   "ええじゃないか (2025 Remaster)",
+   "I. BO! 今夜は徹夜だぜ (2025 Remaster)"
+  ],
+  "1825048660": [
+   "翼なき野郎ども (Live at 池袋文芸坐, 1980) [2025 Remaster]",
+   "デトロイト・ポーカー (Live at 池袋文芸坐, 1980) [2025 Remaster]",
+   "俺の女 (Live at 池袋文芸坐, 1980) [2025 Remaster]",
+   "つなひき (Live at 池袋文芸坐, 1980) [2025 Remaster]",
+   "遥かなる人 (Live at 池袋文芸坐, 1980) [2025 Remaster]",
+   "摩天楼 (Live at 池袋文芸坐, 1980) [2025 Remaster]",
+   "火の鳥 (Live at 池袋文芸坐, 1980) [2025 Remaster]",
+   "眠れない夜 (Live at 池袋文芸坐, 1980) [2025 Remaster]",
+   "陽が沈むころに (Live at 池袋文芸坐, 1980) [2025 Remaster]",
+   "褐色のセールスマン (Live at 池袋文芸坐, 1980) [2025 Remaster]",
+   "裸の街 (Live at 池袋文芸坐, 1980) [2025 Remaster]"
+  ],
+  "1825047406": [
+   "レイ・レイ・レイ (2025 Remaster)",
+   "褐色のセールスマン (2025 Remaster)"
+  ],
+  "1825047631": [
+   "俺の女 (Single Version) [2025 Remaster]",
+   "王の闇 (2025 Remaster)"
+  ],
+  "1825048263": [
+   "旅から帰る男たち (2025 Remaster)",
+   "褐色のセールスマン (2025 Remaster)",
+   "俺の女 (2025 Remaster)",
+   "風もないのに (2025 Remaster)",
+   "揺らぐ街 (2025 Remaster)",
+   "ハーレム・バレンタインデイ (2025 Remaster)",
+   "王の闇 (2025 Remaster)",
+   "君の心を眠らせないで (2025 Remaster)"
+  ],
+  "1825047796": [
+   "デトロイト・ポーカー (2025 Remaster)",
+   "女たちへ (2025 Remaster)"
+  ],
+  "1712186251": [
+   "つなひき (Live at 中野サンプラザホール, 東京, 1973)",
+   "告白のブルース (Live at 中野サンプラザホール, 東京, 1973)",
+   "白雪姫の毒リンゴ (Live at 中野サンプラザホール, 東京, 1973)",
+   "ちきしょう (Live at 中野サンプラザホール, 東京, 1973)",
+   "ひとりあるき (Live at 中野サンプラザホール, 東京, 1973)",
+   "ブルースを唄わないで (Live at 中野サンプラザホール, 東京, 1973)",
+   "春夏秋冬 (Live at 中野サンプラザホール, 東京, 1973)",
+   "老人革命の唄 (Live at 中野サンプラザホール, 東京, 1973)",
+   "春のからっ風 (Live at 中野サンプラザホール, 東京, 1973)",
+   "おー脳!! (Live at 中野サンプラザホール, 東京, 1973)",
+   "君の便りは南風 (Live at 中野サンプラザホール, 東京, 1973)",
+   "黒いカバン (Live at 中野サンプラザホール, 東京, 1973)",
+   "陽が沈むころに (Live at 中野サンプラザホール, 東京, 1973)",
+   "戦争小唄 (Live at 中野サンプラザホール, 東京, 1973)",
+   "個人的理由 (Live at 中野サンプラザホール, 東京, 1973)",
+   "鏡の前のつぶやき (Live at 中野サンプラザホール, 東京, 1973)",
+   "無限大食 (Live at 中野サンプラザホール, 東京, 1973)",
+   "行きずりのブルース (Live at 中野サンプラザホール, 東京, 1973)",
+   "国旗はためく下に (Live at 中野サンプラザホール, 東京, 1973)",
+   "里帰り (Live at 中野サンプラザホール, 東京, 1973)"
+  ],
+  "1825047870": [
+   "裸の街 (Single Version) [2025 Remaster]",
+   "レイコ (2025 Remaster)"
+  ],
+  "1825048171": [
+   "翼なき野郎ども (2025 Remaster)",
+   "海をにぎりしめる少年 (2025 Remaster)",
+   "デトロイト・ポーカー (2025 Remaster)",
+   "裸の街 (2025 Remaster)",
+   "レイコ (2025 Remaster)",
+   "遠い生活 (くらし) [2025 Remaster]",
+   "エイジ (2025 Remaster)",
+   "波止場たちへ (2025 Remaster)",
+   "流れゆく君へ (2025 Remaster)"
+  ],
+  "1814549472": [
+   "黄昏のオレンジロード (2025 Remaster)",
+   "テスト・ドライバー (2025 Remaster)",
+   "南海の狼火 (2025 Remaster)",
+   "決定!ホンキー・ふりかけ・トンク (2025 Remaster)",
+   "電光石火に銀の靴 (2025 Remaster)",
+   "恋のカセットテープ (2025 Remaster)",
+   "火曜の朝、君とツイスト (2025 Remaster)",
+   "旅立て女房 (2025 Remaster)",
+   "遙かなるセーヌの畔に (2025 Remaster)",
+   "巨人はゆりかごで眠るTO 80'S (2025 Remaster)",
+   "土曜の夜君と帰る(プレゼントナイト) [2025 Remaster]"
+  ],
+  "1814554140": [
+   "野良犬 (2025 Remaster / Live)",
+   "ねどこのせれなあで (2025 Remaster / Live)",
+   "鏡の前のつぶやき (2025 Remaster / Live)",
+   "春夏秋冬 (2025 Remaster / Live)",
+   "超人 (2025 Remaster / Live)",
+   "フリキレ フリ (2025 Remaster / Live)",
+   "ブルースを唄わないで (2025 Remaster / Live)",
+   "Dのロック (2025 Remaster / Live)",
+   "暁のL特急 (2025 Remaster / Live)",
+   "イーストからの熱い風 (2025 Remaster / Live)",
+   "コノママロック (2025 Remaster / Live)"
+  ],
+  "1814540751": [
+   "野良犬 (2025 Remaster)",
+   "紅の翼 (2025 Remaster)",
+   "街角 (2025 Remaster)",
+   "少年A (2025 Remaster)",
+   "超人 (2025 Remaster)",
+   "愛夢 (2025 Remaster)",
+   "彼と彼女 (2025 Remaster)",
+   "行きずりの男 (2025 Remaster)",
+   "夜間航路 (2025 Remaster)",
+   "哀願情歌 (2025 Remaster)",
+   "12月22日 (2025 Remaster / Live)",
+   "家族 (2025 Remaster)"
+  ],
+  "1814535584": [
+   "寒い国から来た手紙 (2025 Remaster)",
+   "1/2ブルース (2025 Remaster)"
+  ],
+  "1814541796": [
+   "寒い国から来た手紙 (2025 Remaster / Live)",
+   "遥かなる人 (2025 Remaster / Live)",
+   "懐かしい人 (2025 Remaster / Live)",
+   "里帰り (2025 Remaster / Live)",
+   "春夏秋冬 (2025 Remaster / Live)",
+   "陽が沈むころに (2025 Remaster / Live)",
+   "ヒマ人クラブ (2025 Remaster / Live)",
+   "春のからっ風 (2025 Remaster / Live)",
+   "鏡の前のつぶやき (2025 Remaster / Live)",
+   "終りをつげる (2025 Remaster / Live)",
+   "個人的理由 (2025 Remaster / Live)",
+   "乱・乱・乱 (2025 Remaster / Live)",
+   "街はぱれえど (2025 Remaster / Live)",
+   "ひとりあるき (2025 Remaster / Live)",
+   "夜のかげろう (2025 Remaster / Live)",
+   "コップいっぱいの話 (2025 Remaster / Live)",
+   "眠れない夜 (2025 Remaster / Live)",
+   "Dのロック (2025 Remaster / Live)",
+   "国旗はためく下に (2025 Remaster / Live)",
+   "ブルースを唄わないで (2025 Remaster / Live)"
+  ],
+  "1807903398": [
+   "眠れない夜 (2025 Remaster)",
+   "A・HA・HA・HA (2025 Remaster)",
+   "暗闇街丑松通 (2025 Remaster)",
+   "火の鳥 (2025 Remaster)",
+   "溶岩道路RAG (2025 Remaster)",
+   "摩天楼 (2025 Remaster)",
+   "遙かなる人 (2025 Remaster)",
+   "Dのロック (2025 Remaster)",
+   "人情夜曲 (2025 Remaster)",
+   "懐かしい人 (2025 Remaster)",
+   "明日のヒマ人 (2025 Remaster)",
+   "北の詩人 (2025 Remaster)"
+  ],
+  "1823836640": [
+   "序曲 (2025 Remaster)",
+   "個人的理由 (2025 Remaster)",
+   "老人革命の唄 (2025 Remaster)",
+   "おー脳!! (2025 Remaster)",
+   "のすたるじあ (2025 Remaster)",
+   "ブルースを唄わないで (2025 Remaster)",
+   "春のからっ風 (2025 Remaster)",
+   "ひとりあるき (2025 Remaster)",
+   "里帰り (2025 Remaster)",
+   "君の便りは南風 (2025 Remaster)",
+   "無限大食 (2025 Remaster)",
+   "ともだちどうし (2025 Remaster)",
+   "国旗はためく下に (2025 Remaster)",
+   "終曲 (2025 Remaster)"
+  ],
+  "1807900722": [
+   "つなひき (2025 Remaster)",
+   "息ぬき (2025 Remaster)",
+   "初恋純情篇 (2025 Remaster)",
+   "街からはなれられない (2025 Remaster)",
+   "よせてはかえす (2025 Remaster)",
+   "巨人はゆりかごで眠る (2025 Remaster)",
+   "陽が沈むころに (2025 Remaster)",
+   "久しぶりです (2025 Remaster)",
+   "ヒマ人クラブ (2025 Remaster)",
+   "ほら吹きひとつ (2025 Remaster)",
+   "大通りを横切って (2025 Remaster)",
+   "終りをつげる (2025 Remaster)"
+  ],
+  "1807899819": [
+   "地球がとっても青いから (2025 Remaster)",
+   "ねどこのせれなあで (2025 Remaster)",
+   "狂走曲21番 (2025 Remaster)",
+   "黒いカバン (2025 Remaster)",
+   "鏡の前のつぶやき (2025 Remaster)",
+   "帰り道 (2025 Remaster)",
+   "春夏秋冬 (2025 Remaster)",
+   "街はぱれえど (2025 Remaster)",
+   "化粧室 (2025 Remaster)",
+   "君の席 (2025 Remaster)",
+   "出船 (2025 Remaster)",
+   "行きずりのブルース (2025 Remaster)",
+   "きせつはずれ (2025 Remaster)"
+  ],
+  "774643133": [
+   "地球がとっても青いから",
+   "ねどこのせれなあで",
+   "狂走曲21番",
+   "黒いカバン",
+   "鏡の前のつぶやき",
+   "帰り道",
+   "春夏秋冬",
+   "街はぱれえど",
+   "化粧室",
+   "君の席",
+   "出船",
+   "行きずりのブルース",
+   "きせつはずれ"
+  ],
+  "1807898081": [
+   "白雪姫の毒リンゴ (2025 Remaster / Live)",
+   "砂時計 (2025 Remaster / Live)",
+   "ちきしょう (2025 Remaster / Live)",
+   "プロフィール (2025 Remaster / Live)",
+   "告白のブルース (2025 Remaster / Live)",
+   "東西南北 (2025 Remaster / Live)",
+   "義務 (2025 Remaster / Live)",
+   "ひねくれ子守唄 (2025 Remaster / Live)",
+   "うられうられて (2025 Remaster / Live)",
+   "給料日前だから (2025 Remaster / Live)",
+   "人生の曲り角 (2025 Remaster / Live)",
+   "人生をこえて (2025 Remaster / Live)"
+  ]
+ },
+ "album_names": {
+  "1825049064": "ゴールデン☆ベスト 泉谷しげる WARNER WORKS",
+  "1785810327": "シン・セルフカヴァーズ 怪物",
+  "1591188622": "風の時代 (with ワハハ本舗)",
+  "1547204687": "舞い降りる鷹のように",
+  "956026041": "漢(オトコ)ありて (TVサイズ)",
+  "956023334": "漢(オトコ)ありて",
+  "793042629": "突然炎のように!",
+  "858333075": "昭和の歌よ、ありがとう",
+  "359651192": "全身全霊 ~Life to Soul~",
+  "359651814": "",
+  "359599791": "追憶のエイトビート",
+  "359705690": "泉谷しげる ベスト盤",
+  "359649027": "叫ぶひと 囁く",
+  "359649884": "メッセージ・ソングス",
+  "359604633": "自画自賛",
+  "359650849": "吠えるバラッド",
+  "359653817": "ケース バイ ケース 1987~1991",
+  "359650676": "90'S バラッド",
+  "340322365": "愛と憎しみのバラッド",
+  "317987017": "生まれ落ちた者へ / BIG BOY!!",
+  "291330648": "すべて時代のせいにして",
+  "774651614": "",
+  "1443608653": "",
+  "1443611211": "私には夢がある",
+  "359649696": "",
+  "359649531": "",
+  "1825047981": "ええじゃないか (2025 Remaster)",
+  "1825048660": "泉谷しげるオールナイト・ライヴ (2025 Remaster)",
+  "1825047406": "レイ・レイ・レイ (2025 Remaster)",
+  "1825047631": "俺の女 (2025 Remaster)",
+  "1825048263": "都会のランナー (2025 Remaster)",
+  "1825047796": "デトロイト・ポーカー (2025 Remaster)",
+  "1712186251": "泉谷しげるライブ サブ・トータル",
+  "1825047870": "裸の街 (2025 Remaster)",
+  "1825048171": "80のバラッド (2025 Remaster)",
+  "1814549472": "「光石の巨人」～COSMIC SPIRIT GIANT～ (2025 Remaster)",
+  "1814554140": "",
+  "1814540751": "家族 (2025 Remaster)",
+  "1814535584": "寒い国から来た手紙 (2025 Remaster)",
+  "1814541796": "ライブ!!泉谷～王様たちの夜～ (2025 Remaster)",
+  "1807903398": "黄金狂時代 (2025 Remaster)",
+  "1823836640": "光と影 (2025 Remaster)",
+  "1807900722": "地球はお祭りさわぎ (2025 Remaster)",
+  "1807899819": "春夏秋冬 (2025 Remaster)",
+  "774643133": "春夏秋冬",
+  "1807898081": "泉谷しげる登場 (2025 Remaster)"
+ }
 }

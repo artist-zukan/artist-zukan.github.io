@@ -224,7 +224,7 @@
    "links": []
   }
  ],
- "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67726900008f747a9c560ccddc2a6b4ac58098",
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67726900008f747a9c560ccddc2a6b4ac58098",
  "links": [
   {
    "type": "official",
@@ -271,8 +271,87 @@
    "url": "https://ja.wikipedia.org/wiki/Akeboshi"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "deezer_tried": "2026-12-16",
  "deezer_id": 4918539,
- "jp_titles": {}
+ "jp_titles": {},
+ "tracks": {
+  "1653383140": [
+   "Ciel",
+   "La lettre",
+   "Tone in the dark",
+   "No more",
+   "Peace candles",
+   "Burnt to nothing",
+   "Beautiful Nagasaki",
+   "People like me are called ''Hibakusha’’",
+   "TAFU from Tekagami (bonus track)"
+  ],
+  "1649633522": [
+   "琉球王国",
+   "嘉瓶",
+   "手から手へ",
+   "ルーツ",
+   "帰郷",
+   "雨の匂い",
+   "窯冷まし",
+   "村の記憶",
+   "自立 1986",
+   "これから"
+  ],
+  "1467894314": [
+   "Buckwheat field",
+   "a little boy",
+   "Beagle Bon Voyage",
+   "VET in the dream box",
+   "I used to.."
+  ],
+  "1446532622": [
+   "15.7447113 Years (Section 1)",
+   "15.7447113 Years (Section 2)",
+   "15.7447113 Years (Section 3)"
+  ],
+  "1440732118": [
+   "優しい嘘",
+   "点と線",
+   "病院の窓",
+   "鈴木家のワルツ ( ~Piano ver.~ )",
+   "あ、すいません",
+   "心のかぜ",
+   "悲愴",
+   "あいつ生きてたんだな",
+   "謝りたい",
+   "生きてゆく",
+   "鈴木家のワルツ",
+   "ラ・クンパルシータ"
+  ],
+  "1055300521": [
+   "Usual life (Special Ver)",
+   "ニワトリ",
+   "アツシと船",
+   "旅立ち"
+  ],
+  "905881498": [
+   "Usual life",
+   "Beat the snow",
+   "Tiny Rainbow",
+   "Drifting sounds",
+   "Fragments of memory",
+   "Meltwater",
+   "曇り夜空",
+   "Break the spell",
+   "夢中で夢の中",
+   "Standing on the line",
+   "Messed up mind"
+  ]
+ },
+ "album_names": {
+  "1653383140": "長崎の郵便配達 Original Soundtrack",
+  "1649633522": "あめつちの日々 Original Soundtrack",
+  "1467894314": "",
+  "1446532622": "",
+  "1440732118": "鈴木家の嘘 Original Soundtrack",
+  "1055300521": "恋人たち",
+  "905881498": ""
+ }
 }

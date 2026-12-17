@@ -213,5 +213,115 @@
  "deezer_id": 9902156,
  "icon": "https://cdn-images.dzcdn.net/images/artist/0658855b2014aa2bbec6c35e70e0c7f6/250x250-000000-80-0-0.jpg",
  "deezer_tried": "2026-12-16",
- "jp_titles": {}
+ "jp_titles": {},
+ "tracks": {
+  "1536353938": [
+   "Believe in intuition …",
+   "T & U",
+   "Paint it, fill it with love",
+   "ある世界",
+   "偉 魂",
+   "Break a bone funk",
+   "Be grateful",
+   "I've found my voice"
+  ],
+  "1536354282": [
+   "Tu FUNK",
+   "いとのとち",
+   "Funky 舌鼓",
+   "EENEN",
+   "天命さん",
+   "恋にも愛にも染まるような赤",
+   "Heart Disc",
+   "Funk がしたいんだ どしても",
+   "人類の此処",
+   "魂サイダー",
+   "心眼 接吻",
+   "いま あなたと 生きてる",
+   "赤い鼓動のHeart",
+   "まだ 見ぬ 最愛"
+  ],
+  "1536354208": [
+   "I gotta take you shamanippon",
+   "縁",
+   "Clap Your Mind",
+   "Welcome to shamanippon - INISHIE groove",
+   "イラミイナカハ",
+   "ヒ ト ツ",
+   "イノチトボクラ",
+   "美しき日",
+   "Ginger",
+   "shamaspice",
+   "shamadokafunk - 謝 円 音 頭",
+   "瞬き - 涙 奏",
+   "ロイノチノイ",
+   "彼方"
+  ],
+  "1857540332": [
+   "I LOVE YOU",
+   "Another Orion",
+   "LOVE LOVE LOVE",
+   "ANSWER",
+   "街",
+   "人生を語らず",
+   "古い日記",
+   "PRIDE",
+   "はじまりはいつも雨",
+   "雨 恋",
+   "優しさを胸に抱いて"
+  ],
+  "1536354000": [
+   "瞬き",
+   "Clap Your Mind",
+   "Tearful melody",
+   "Welcome to shamanippon",
+   "縁",
+   "電",
+   "Welcome to shamanippon - TENMA edit Version"
+  ],
+  "1536354190": [
+   "shamanippon 〜くにのうた",
+   "に ひ",
+   "The next dimension",
+   "ひとからなにかへと",
+   "未来への忘れ物",
+   "I'm you You're me",
+   "きみがいま",
+   "一鼓動 〜1beat",
+   "…ラカチノトヒ",
+   "TUKUFUNK",
+   "縁を結いて",
+   "Mind light blues",
+   "埃",
+   "SUNK you"
+  ],
+  "1536353761": [
+   "縁を結いて",
+   "時空",
+   "赤いSinger"
+  ],
+  "1536354009": [
+   "Niji の詩",
+   "カケタ オイカケタ",
+   "寧日",
+   "Technologia - 意思",
+   "月 - ツク"
+  ],
+  "1536353819": [
+   "Sunday Morning",
+   "音楽を終わらせよう",
+   "RAIN"
+  ]
+ },
+ "album_names": {
+  "1536353938": "",
+  "1536354282": "",
+  "1536354208": "shamanippon - ロイノチノイ",
+  "1857540332": "カバ (Complete Edition)",
+  "1536354000": "瞬き (Complete Edition)",
+  "1536354190": "shamanippon - ラカチノトヒ",
+  "1536353761": "縁を結いて",
+  "1536354009": "Niji の詩 (Complete Edition)",
+  "1536353819": ""
+ }
 }

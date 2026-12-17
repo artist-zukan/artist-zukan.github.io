@@ -64,10 +64,37 @@
    ]
   },
   {
+   "title": "akatsuki no sarariiman",
+   "kind": "EP",
+   "date": "2022-01-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/akatsuki-no-sarariiman-ep/1801470715"
+    }
+   ]
+  },
+  {
    "title": "SPACE BIRD",
    "kind": "Album",
    "date": "2022",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/space-bird/1621515376"
+    }
+   ]
+  },
+  {
+   "title": "Dragon Eye",
+   "kind": "EP",
+   "date": "2021-09-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dragon-eye-ep/1696304571"
+    }
+   ]
   },
   {
    "title": "熱烈！アニソン魂 THE ARTIST SELECTION 福山芳樹 SELFCOVER LIVE COLLECTION",
@@ -76,16 +103,37 @@
    "links": []
   },
   {
+   "title": "孤独な原子",
+   "kind": "EP",
+   "date": "2018-10-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%AD%A4%E7%8B%AC%E3%81%AA%E5%8E%9F%E5%AD%90-ep/1696266620"
+    }
+   ]
+  },
+  {
    "title": "LONDON MAGIC",
    "kind": "Album",
    "date": "2017-08-10",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/london-magic/1696266167"
+    }
+   ]
   },
   {
    "title": "マグノリア",
    "kind": "EP",
    "date": "2015-03-18",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%9E%E3%82%B0%E3%83%8E%E3%83%AA%E3%82%A2-ep/973368003"
+    }
+   ]
   },
   {
    "title": "鵺の森",
@@ -95,6 +143,17 @@
     {
      "type": "apple",
      "url": "https://itunes.apple.com/jp/album/id869263069"
+    }
+   ]
+  },
+  {
+   "title": "Fever Genesis Of Aquarion III  Theme Song",
+   "kind": "Single",
+   "date": "2012-12-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fever-genesis-of-aquarion-iii-theme-song-single/581141711"
     }
    ]
   },
@@ -123,6 +182,17 @@
    "links": []
   },
   {
+   "title": "Kemono ni nare!",
+   "kind": "EP",
+   "date": "2010-05-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kemono-ni-nare-ep/1801629361"
+    }
+   ]
+  },
+  {
    "title": "REBIRTHDAY",
    "kind": "Album",
    "date": "2009-07-29",
@@ -135,10 +205,26 @@
    "links": []
   },
   {
+   "title": "Wakugai!!",
+   "kind": "EP",
+   "date": "2008-05-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/wakugai-ep/1801648262"
+    }
+   ]
+  },
+  {
    "title": "YELLOW HOUSE",
    "kind": "Album",
    "date": "2007-08-22",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yellow-house/1804659210"
+    }
+   ]
   },
   {
    "title": "真赤な誓い",
@@ -164,6 +250,17 @@
    ]
   },
   {
+   "title": "Makka na Chikai",
+   "kind": "EP",
+   "date": "2006-11-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/makka-na-chikai-ep/1804663815"
+    }
+   ]
+  },
+  {
    "title": "OUTRIDE",
    "kind": "Single",
    "date": "2006-06-09",
@@ -173,13 +270,23 @@
    "title": "ALLEGORY",
    "kind": "Album",
    "date": "2006-04-12",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/allegory/1801641037"
+    }
+   ]
   },
   {
    "title": "Fukuyama Fire!!!: A Tribute to Nekki Basara",
    "kind": "Album",
    "date": "2005-05-25",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fukuyama-fire-a-tribute-to-nekki-basara/1801632036"
+    }
+   ]
   },
   {
    "title": "新ゲッターロボ VOCAL COLLECTION vol.3 吠えろ!!",
@@ -191,13 +298,29 @@
    "title": "Jungle Lady",
    "kind": "Album",
    "date": "2004-07-09",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/jungle-lady/1801627939"
+    }
+   ]
   },
   {
    "title": "叫ぶ男の肖像",
    "kind": "Album",
    "date": "2003-08-22",
    "links": []
+  },
+  {
+   "title": "Sakebu Otoko no Shozo",
+   "kind": "Album",
+   "date": "2003-08-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sakebu-otoko-no-shozo/1801631970"
+    }
+   ]
   },
   {
    "title": "The Gate of the Hell",
@@ -209,7 +332,12 @@
    "title": "キングゲイナー・オーバー!",
    "kind": "Single",
    "date": "2002-09-21",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AD%E3%83%B3%E3%82%B0%E3%82%B2%E3%82%A4%E3%83%8A%E3%83%BC-%E3%82%AA%E3%83%BC%E3%83%90%E3%83%BC-ep/1537759568"
+    }
+   ]
   }
  ],
  "links": [
@@ -222,12 +350,193 @@
    "url": "https://x.com/yoshikifukuyama"
   },
   {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/259027361"
+  },
+  {
    "type": "deezer",
    "url": "https://www.deezer.com/artist/4784309"
   }
  ],
  "updated": "2026-12-16",
- "icon_tried": "2026-12-16",
  "deezer_id": 4784309,
- "icon": "https://cdn-images.dzcdn.net/images/artist/845db1553480e07da2a072d0d0822405/250x250-000000-80-0-0.jpg"
+ "icon": "https://cdn-images.dzcdn.net/images/artist/845db1553480e07da2a072d0d0822405/250x250-000000-80-0-0.jpg",
+ "apple_tried": "2026-12-17",
+ "apple_ids": [
+  259027361
+ ],
+ "deezer_tried": "2026-12-17",
+ "jp_titles": {
+  "2014-05-21": "鵺の森"
+ },
+ "tracks": {
+  "1786536464": [
+   "創聖のアクエリオン Myth of Emotions Ver."
+  ],
+  "1599435666": [],
+  "1801470715": [
+   "暁のサラリーマン",
+   "Refrain",
+   "暁のサラリーマン (Instrumental)",
+   "Refrain (Instrumental)"
+  ],
+  "1621515376": [
+   "ヘウレーカ",
+   "夕暮れのティータイム",
+   "オホーツクにて",
+   "インマヌエル",
+   "BLUE",
+   "水晶の夜",
+   "SPACE BIRD",
+   "Dragon Eye",
+   "Over The Moon",
+   "誰かが君を待っている"
+  ],
+  "1696304571": [
+   "Dragon Eye",
+   "Over The Moon",
+   "Dragon Eye (instrumental)",
+   "Over The Moon (instrumental)"
+  ],
+  "1696266620": [
+   "孤独な原子",
+   "炎と共に",
+   "孤独な原子 (Off Vocal)",
+   "炎と共に (Off Vocal)"
+  ],
+  "1696266167": [
+   "ようこそニッポントウキョウ地区へ",
+   "ぶらんぶらん",
+   "肘掛け椅子のひまわり",
+   "Tumbleweeder",
+   "ビルカバンバへ",
+   "猫に聞け",
+   "オラショ",
+   "三本脚の蜘蛛",
+   "KING",
+   "LONDON MAGIC"
+  ],
+  "973368003": [
+   "マグノリア",
+   "ジャングルジム",
+   "風と風",
+   "黒い瞳のネロリー",
+   "モヘンジョダロにて",
+   "長い祈り"
+  ],
+  "869263069": [],
+  "581141711": [
+   "創聖のアクエリオン 熱輝合体Ver.",
+   "Go Tight! 熱輝合体Ver."
+  ],
+  "1801629361": [
+   "獣になれ!",
+   "December",
+   "December-instrumental-"
+  ],
+  "1801648262": [
+   "ワクガイ!!",
+   "複眼"
+  ],
+  "1804659210": [
+   "始まりの日",
+   "RISING SUN",
+   "My Yellow House",
+   "君の友達",
+   "スモーキーマウンテン",
+   "Beautiful Angel",
+   "クランベリー・パイ",
+   "Help Me",
+   "Blue Onion (Instrumental)",
+   "鳥がいない",
+   "一週間",
+   "真赤な誓い (al version)"
+  ],
+  "1654876018": [],
+  "1804663815": [
+   "真赤な誓い",
+   "鳥がいない",
+   "真赤な誓いーInstrumentalー",
+   "鳥がいないーInstrumentalー"
+  ],
+  "1801641037": [
+   "寓話",
+   "迷宮時代",
+   "別れ道",
+   "DON'T WORRY",
+   "赤い花びら",
+   "素晴らしい世界",
+   "Mrアップルヘッド",
+   "まだらの空",
+   "DR.SHADOW",
+   "BINBO BLIZZARD",
+   "星空のレクイエム"
+  ],
+  "1801632036": [
+   "HOLLY LONELY LIGHT",
+   "NEW FRONTIER",
+   "突撃ラブハート",
+   "DYNAMITE EXPLOSION",
+   "REMEMBER 16",
+   "夢の道",
+   "SUBMARINE STREET",
+   "PLANET DANCE",
+   "LIGHT THE LIGHT",
+   "名もなき果ての街で",
+   "Heart&Soul",
+   "STARLIGHT DREAM",
+   "ANGEL VOICE",
+   "LIKE A FIRE"
+  ],
+  "1801627939": [
+   "Red Data Friends",
+   "ゼロになれ",
+   "ジェラシー",
+   "Jungle Lady",
+   "白い森",
+   "神の国",
+   "Something Grate",
+   "FLOWER",
+   "昨日",
+   "不通",
+   "NA NA NA",
+   "ビキニの空の消えない火"
+  ],
+  "1801631970": [
+   "この空の下に君がいるから",
+   "NIGHTINGALE",
+   "花ざかりの街",
+   "JULIA",
+   "八月六日",
+   "夏色の夜",
+   "真白にかわれ",
+   "MAD MACHINE",
+   "冬",
+   "季節の跡",
+   "誰かが君を待っている"
+  ],
+  "1537759568": []
+ },
+ "album_names": {
+  "1786536464": "創聖のアクエリオン Myth of Emotions Ver. (TVアニメ『想星のアクエリオン Myth of Emotions』OP主題歌)",
+  "1599435666": "",
+  "1801470715": "暁のサラリーマン",
+  "1621515376": "",
+  "1696304571": "",
+  "1696266620": "孤独な原子",
+  "1696266167": "",
+  "973368003": "マグノリア",
+  "869263069": "",
+  "581141711": "フィーバー創聖のアクエリオンIII 主題歌",
+  "1801629361": "獣になれ!",
+  "1801648262": "ワクガイ!!",
+  "1804659210": "",
+  "1654876018": "",
+  "1804663815": "真赤な誓い",
+  "1801641037": "",
+  "1801632036": "",
+  "1801627939": "",
+  "1801631970": "叫ぶ男の肖像",
+  "1537759568": ""
+ }
 }

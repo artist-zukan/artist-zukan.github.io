@@ -33,7 +33,7 @@
    ]
   },
   {
-   "title": "TVアニメ『ファンタシースターオンライン2 エピソード・オラクル』主題歌 Vol.2 UniVerse/それいゆ -Dear Destiny-",
+   "title": "TVアニメ『ファンタシースターオンライン2 エピソード・オラクル』主題歌 Vol.2 UniVerse/それいゆ",
    "kind": "EP",
    "date": "2020-03-04",
    "links": []
@@ -507,7 +507,7 @@
    "links": []
   }
  ],
- "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024cd2e7188b83eecdf991e743",
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024cd2e7188b83eecdf991e743",
  "links": [
   {
    "type": "official",
@@ -562,10 +562,83 @@
    "url": "https://ja.wikipedia.org/wiki/%E6%A1%83%E4%BA%95%E3%81%AF%E3%82%8B%E3%81%93"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "deezer_tried": "2026-12-16",
  "deezer_id": 1365601,
  "jp_titles": {
   "2013-02-04": "舞台版「恋のヒメヒメ☆ぺったんこ」"
+ },
+ "tracks": {
+  "1742480186": [
+   "(TT)プレシャスワード [feat. 桃井 はるこ & IOSYS]"
+  ],
+  "1533394808": [],
+  "1533404263": [],
+  "1062241984": [],
+  "621240130": [
+   "非公認戦隊アキバレンジャー (feat. 山形ユキオ)",
+   "Machineイタッシャー! (feat. 山形ユキオ)",
+   "非公認戦隊アキバレンジャー コーラス入りカラオケ (feat. 山形ユキオ)",
+   "Machineイタッシャー! コーラス入りカラオケ (feat. 山形ユキオ)"
+  ],
+  "299764047": [
+   "Cue!"
+  ],
+  "296497496": [
+   "カメラ=万年筆!!!",
+   "S・P・Y",
+   "Girls be ambitious!!",
+   "スポーツしましょ☆",
+   "いちごいちえ",
+   "さみしくないもん",
+   "Never Give Up!",
+   "あなたがだいきらい",
+   "Life is free~momo-i version~",
+   "WONDER MOMO-i~World version~"
+  ],
+  "296497543": [
+   "Give a reason",
+   "Gamble Rumble",
+   "Butter-Fly",
+   "ハッピー☆マテリアル",
+   "SOLDIER DREAM「聖闘士神話」(ENGLISH VERSION)",
+   "DASH!! -レーサーミニ四駆のテーマ-",
+   "愛・おぼえていますか",
+   "INVOKE",
+   "STEP",
+   "ロマンスの神様"
+  ],
+  "274531108": [
+   "Sunday early morning",
+   "Romantic summer -momo-i version-",
+   "21世紀",
+   "RADIO DAYS RADIO NIGHTS",
+   "Enter!",
+   "今、あなたが好き",
+   "Party!",
+   "ハイ・エナジー",
+   "ルミカ",
+   "ナイト・で・ないと",
+   "Thunder Shot!",
+   "Good Morning!"
+  ],
+  "267523076": [
+   "ハイ・エナジー",
+   "Say You, Say Me"
+  ],
+  "1718696745": []
+ },
+ "album_names": {
+  "1742480186": "(TT)プレシャスワード [feat. 桃井 はるこ & IOSYS]",
+  "1533394808": "",
+  "1533404263": "",
+  "1062241984": "",
+  "621240130": "非公認戦隊アキバレンジャー オープニング・テーマ「非公認戦隊アキバレンジャー」 (feat. 山形ユキオ)",
+  "299764047": "",
+  "296497496": "",
+  "296497543": "",
+  "274531108": "",
+  "267523076": "ハイ・エナジー",
+  "1718696745": ""
  }
 }

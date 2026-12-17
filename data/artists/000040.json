@@ -6,7 +6,7 @@
  "genres": [
   "ssw"
  ],
- "pref": null,
+ "pref": "神奈川県",
  "qid": "Q2761128",
  "mbid": "2e178faf-fbe6-44b3-8339-1b13e8ecc754",
  "added": "2026-12-16",
@@ -1685,7 +1685,7 @@
  "links": [
   {
    "type": "official",
-   "url": "https://anri-music.com/"
+   "url": "http://anri-music.com/"
   },
   {
    "type": "x",
@@ -1726,10 +1726,885 @@
   {
    "type": "tidal",
    "url": "https://tidal.com/artist/18531100"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E6%9D%8F%E9%87%8C"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "deezer_tried": "2026-12-16",
  "deezer_id": 4552301,
- "jp_titles": {}
+ "jp_titles": {},
+ "tracks": {
+  "1664681344": [
+   "CAT'S EYE 2023"
+  ],
+  "1472325565": [
+   "Remember Summer Days (Night Tempo Showa Groove Mix)",
+   "Lady Sunshine (Night Tempo Showa Groove Mix)",
+   "LOVE IS A TWO WAY STREET -近未来の感動",
+   "Groove A・Go・Go (Night Tempo Showa Groove Mix)"
+  ],
+  "1454604629": [],
+  "1454604403": [
+   "Duke's Anthem〜星空のどこかで〜"
+  ],
+  "1454604699": [],
+  "1444298631": [],
+  "1420965723": [
+   "Catch the Wave",
+   "Don’t Stop Dreaming (feat. Diggy-MO')",
+   "Everlasting Love",
+   "Back to the 80’s",
+   "Close to You -あなただけを-",
+   "You’ll Be in My Heart",
+   "Sweet Friends",
+   "If We Try",
+   "Precious One 〜かけがえのないストーリー",
+   "Don’t Stop Dreaming (feat. Diggy-MO') [Key of Life Remix]",
+   "Everlasting Love (Acoustic Version)"
+  ],
+  "1298340709": [
+   "Precious One 〜かけがえのないストーリー"
+  ],
+  "1707982619": [
+   "Catch the Wind",
+   "缶ビールとデニムシャツ",
+   "One",
+   "Lovers On Venus",
+   "Secret Lovers",
+   "Between the Sheets",
+   "Move Me",
+   "悲しみがとまらない",
+   "Cat's Eye",
+   "Summer Candles",
+   "オリビアを聴きながら",
+   "嘘ならやさしく"
+  ],
+  "1184251385": [
+   "Summerpolis (ライブ)",
+   "風に吹かれて (ライブ)",
+   "【メドレー】Not Serious But Free (ライブ)",
+   "【メドレー】MERCY!MERCY! (ライブ)",
+   "【メドレー】SUNSHINE ON ME (ライブ)",
+   "【メドレー】夏の月 (ライブ)",
+   "Summer Candles (ライブ)",
+   "Kiss (ライブ)",
+   "SET YOURSELF FREE (ライブ)",
+   "Surf Break HALEIWA (ライブ)",
+   "Woman's Soul (ライブ)",
+   "LOVER'S ON VENUS (ライブ)",
+   "オリビアを聴きながら (ライブ)"
+  ],
+  "1053861015": [
+   "Be with U -Single Ver.-  duet with SHIKATA"
+  ],
+  "1027754580": [
+   "Grooving Life",
+   "Brand New Day!",
+   "Eyes On Me",
+   "Fall in Love",
+   "In Tears",
+   "You Drive Me Crazy",
+   "Before Full Moon",
+   "サキホコレ",
+   "Ready to Love",
+   "Flashback Time",
+   "Sense of Happiness",
+   "Be with U duet wuth SHIKATA"
+  ],
+  "940384638": [
+   "Ready to Love"
+  ],
+  "888168934": [
+   "BOOGIE WOOGIE MAINLAND",
+   "Groove A・Go・Go",
+   "SURF & TEARS",
+   "嘘ならやさしく",
+   "思いきりアメリカン",
+   "CAT’S EYE",
+   "ALL OF YOU",
+   "ドルフィン・リング",
+   "ラスト ラブ",
+   "砂浜",
+   "夏の月",
+   "オリビアを聴きながら"
+  ],
+  "666280376": [
+   "気ままにREFLECTION",
+   "悲しみがとまらない",
+   "BRING ME TO THE DANCENAIGH >> GONE WITH THE SADNESS -Surf City Version-",
+   "Good Bye Boogie Dance -Surf City Version-",
+   "WINDY SUMMER -Surf City Version-",
+   "最後のサーフホリデー",
+   "Surf City -Surf City Version-",
+   "Affection -Surf City Version-",
+   "YOU ARE NOT ALONE -Surf City Version-",
+   "I CAN'T EVER CHANGE YOUR LOVE FOR ME -Surf City Version-",
+   "スノーフレイクの街角",
+   "SUMMER CANDLES -Surf City Version-"
+  ],
+  "441412027": [],
+  "441412010": [],
+  "441411820": [],
+  "441411943": [],
+  "1443257329": [
+   "悲しみがとまらない",
+   "思いきりアメリカン",
+   "オリビアを聴きながら (2009 version)",
+   "Summer Candles",
+   "ドルフィン・リング",
+   "気ままにREFLECTION",
+   "CAT'S EYE",
+   "Fly By Day",
+   "コットン気分",
+   "Dance With Nostalgia",
+   "Affection",
+   "砂浜"
+  ],
+  "1443157952": [
+   "Goodbye Day",
+   "ワインレッドの心",
+   "初恋",
+   "最後の雨",
+   "涙そうそう",
+   "もう恋なんてしない",
+   "ラブ・ストーリーは突然に",
+   "桜",
+   "瞳をとじて",
+   "恋",
+   "さよなら"
+  ],
+  "1444296447": [
+   "もう悲しくない〜No More Loneliness",
+   "もう悲しくない〜ハピふる!",
+   "もう悲しくない〜happy fullmix",
+   "もう悲しくない〜No More Loneliness (Instrumental)"
+  ],
+  "1443290022": [
+   "夜空ノムコウ",
+   "優しい雨",
+   "探偵物語",
+   "悲しみがとまらない",
+   "Love is all~愛を聴かせて",
+   "あなたのキスを数えましょう~You were mine",
+   "やさしいキスをして",
+   "雨",
+   "会いたい",
+   "雨音はショパンの調べ",
+   "聖母たちのララバイ"
+  ],
+  "1444296686": [
+   "Field of Lights",
+   "Woman's Soul",
+   "風に吹かれて",
+   "永遠にキスはしないで",
+   "Tender Solitude",
+   "Somewhere Sometime",
+   "Not Serious But Free",
+   "あなたがそこにいるだけで",
+   "Pride and Dream",
+   "ONLY HEAVEN CAN WAIT(FOR LOVE)",
+   "Everything Must Change",
+   "ONLY HEAVEN CAN WAIT(FOR LOVE)-reprise-"
+  ],
+  "1444295322": [
+   "砂浜",
+   "嘘ならやさしく",
+   "ラスト ラブ",
+   "悲しみがとまらない",
+   "ドルフィン・リング",
+   "All of You",
+   "Summre Candles",
+   "Love Letters",
+   "Future for you",
+   "Over the Wave〜波をこえて〜",
+   "One-愛はふたりの言葉だから-",
+   "オリビアを聴きながら",
+   "Cat's Eye",
+   "Boogie Woogi Mainland",
+   "夏の月",
+   "遠い夏のイマージュ"
+  ],
+  "1444295684": [
+   "Malibu",
+   "The Best of Me",
+   "No Sympathy",
+   "Every Breath You Take",
+   "If",
+   "Hard to Say I'm Sorry",
+   "Somewhere in Time"
+  ],
+  "1444298548": [],
+  "1444299034": [],
+  "1444294081": [],
+  "142508061": [
+   "オリビアを聴きながら",
+   "ドルフィン・リング",
+   "嘘ならやさしく",
+   "HAPPY ENDでふられたい",
+   "LANI ~Heavenly Garden~",
+   "悲しみがとまらない",
+   "最後のサーフホリデー",
+   "愛してるなんてとても言えない",
+   "SUMMER CANDLES",
+   "ALL OF YOU (アルバム収録Ver)",
+   "逢えないせつなさと",
+   "Groove A・Go・Go",
+   "YOU ARE NOT ALONE",
+   "Sweet Emotion",
+   "砂浜",
+   "夏の月",
+   "CAT'S EYE",
+   "Future For You",
+   "ONE -愛はふたりの言葉だから-",
+   "コットン気分",
+   "地中海ドリーム",
+   "ラスト ラブ",
+   "スノーフレイクの街角",
+   "INNOCENT TIME",
+   "SHARE 瞳の中のヒーロー",
+   "さよなら シングル・デイズ",
+   "P.S. 言葉にならない",
+   "思いきりアメリカン",
+   "LOVE LETTERS",
+   "Dreaming",
+   "Voice of my heart",
+   "CIRCUIT of RAINBOW",
+   "I CAN'T EVER CHANGE YOUR LOVE FOR ME"
+  ],
+  "1444304147": [],
+  "1444292533": [
+   "夏の月",
+   "Eternity",
+   "Lost Vacation",
+   "First Season",
+   "Long Way To Your Heart",
+   "自由な魚",
+   "光に流されて",
+   "Soramimi",
+   "Sky Diver",
+   "What is love?",
+   "Sin"
+  ],
+  "142419020": [
+   "Future For You"
+  ],
+  "840732634": [
+   "踊らせて",
+   "Future for You",
+   "Midnight Profiling",
+   "Forever Twin Soul",
+   "生まれ変わるために",
+   "EX-LOVER",
+   "Our Little One",
+   "晴れた日のワイパー",
+   "Mr. SANTA CLAUS 〜Present〜",
+   "Close To You",
+   "KISS",
+   "CAT'S EYE -2000- Album Version"
+  ],
+  "142418191": [
+   "CAT'S EYE -2000-"
+  ],
+  "142421174": [
+   "もうひとつのBirthday"
+  ],
+  "824070692": [
+   "疑惑",
+   "レディの決意はダイヤモンドより硬い",
+   "あの夏に戻りたい",
+   "もうひとつのBirthday",
+   "1996年の玉手箱",
+   "Angel's Gonna Cry",
+   "Legend Of Love",
+   "楽園をみつけた朝",
+   "Wedding Shower",
+   "Antonio's Song / The Rainbow (Duet with Michael Franks)",
+   "Morning Dreamer",
+   "Celebration On The Beach",
+   "もうひとつのBirthday <Reprise>"
+  ],
+  "142420585": [
+   "あの夏に戻りたい"
+  ],
+  "1108390225": [
+   "砂浜",
+   "ONE ~愛はふたりの言葉だから~",
+   "霧雨に消えてゆく",
+   "WHO KNOWS MY LONELINESS?",
+   "SHOO-BE DOO-BE MY BOY",
+   "GOOD-NIGHT FOR YOU",
+   "EDGE OF HEAVEN",
+   "LANI ~Heavenly Garden~",
+   "晩夏の恋人たちへ",
+   "SUMMER CANDLES",
+   "MOON IN THE RAIN",
+   "CHRISTMAS CALENDAR",
+   "さよなら シングル・デイズ",
+   "最後のSHOOTING STAR",
+   "スノーフレイクの街角",
+   "OASIS",
+   "LOVE LETTERS",
+   "DREAMING",
+   "P.S.言葉にならない",
+   "夕なぎ",
+   "LOVERS ON VENUS",
+   "ST. IMAGINATION",
+   "D.J. I LOVE YOU",
+   "CURTAIN CALL",
+   "YOU ARE NOT ALONE",
+   "ハートのRING A BELL"
+  ],
+  "142419653": [
+   "Legend Of Love"
+  ],
+  "823531421": [
+   "ALL OF YOU",
+   "I CAN'T EVER CHANGE YOUR LOVE FOR ME",
+   "SURF CITY",
+   "INNOCENT TIME",
+   "MERCURY LAMP",
+   "OVERSEA CALL",
+   "CATCH THE WIND",
+   "悲しみがとまらない",
+   "週末だけのPARADISE",
+   "愛してるなんてとても言えない",
+   "SURF & TEARS",
+   "HAPPY ENDでふられたい",
+   "STARDUST GO HOME",
+   "センチメンタルを捨てた人",
+   "MIND CRUISIN'",
+   "VOICE OF MY HEART",
+   "ボ-イフレンド",
+   "シャネルでグッドバイ",
+   "DANCE WITH NOSTALGIA",
+   "MORNING HIGHWAY",
+   "BOOGIE WOOGIE MAINLAND",
+   "最後のサ-フホリデ-",
+   "GIRLS IN SUMMER",
+   "GROOVE A・GO・GO",
+   "BACK TO THE BASIC",
+   "SWEET EMOTION",
+   "ドルフィン・リング",
+   "嘘ならやさしく",
+   "MOVE ME",
+   "オリビアを聴きながら"
+  ],
+  "144114673": [
+   "ALL OF YOU"
+  ],
+  "142419747": [
+   "SHARE  瞳の中のヒーロー"
+  ],
+  "823518484": [
+   "恋のゆくえ",
+   "誰かがあなたを待っている",
+   "SET YOURSELF FREE",
+   "缶ビ-ルとデニムシャツ",
+   "ONE -愛はふたりの言葉だから-",
+   "あなたを抱いた夜",
+   "夕陽に赤い頬",
+   "記憶の神秘",
+   "LOVE IS A TWO WAY STREET -近未来の感動-",
+   "HAPPY BIRTHDAY TO ME",
+   "ドルフィン・リング"
+  ],
+  "142421024": [
+   "ドルフィン・リング"
+  ],
+  "834255307": [
+   "PAPAYA PAPAIYA",
+   "KOHOLA TAIL",
+   "愛は誰のものでもなく",
+   "最後のShooting Star",
+   "Surf Break HALEIWA",
+   "RETURN WITH LOVE",
+   "夕なぎ",
+   "MOVE ME (Duet with Johnny Gill)",
+   "週末だけのPARADISE",
+   "GIRLS IN SUMMER",
+   "LANI 〜Heavenly Garden〜",
+   "Dreaming"
+  ],
+  "142419436": [
+   "LANI ~Heavenly Garden~"
+  ],
+  "835658459": [
+   "CHRISTMAS CALENDAR",
+   "ボーイフレンド",
+   "さよなら シングル・デイズ",
+   "最後のサーフホリデー",
+   "SUMMER CANDLES",
+   "愛してるなんてとても言えない",
+   "スノーフレイクの街角",
+   "Groove A・Go・Go",
+   "P.S. 言葉にならない",
+   "MIND CRUISIN'",
+   "Sweet Emotion",
+   "STARDUST GO HOME",
+   "Back to the BASIC (Remix #1)",
+   "嘘ならやさしく",
+   "ラスト ラブ"
+  ],
+  "142422022": [
+   "ラスト ラブ"
+  ],
+  "142425833": [
+   "嘘ならやさしく"
+  ],
+  "142417970": [
+   "Back to the BASIC"
+  ],
+  "838128312": [
+   "Back to the BASIC",
+   "プライベ-トSold out",
+   "イヤリング〜tears of two〜",
+   "Rap Up Africa",
+   "Voice of my heart",
+   "Oasis",
+   "Sweet Emotion [Remix Version]",
+   "9月のHometownから",
+   "愛はCommunication",
+   "St. Imagination",
+   "嘘ならやさしく"
+  ],
+  "142420276": [
+   "Sweet Emotion"
+  ],
+  "844421874": [
+   "SOUTHERN CURRENT (INSTRUMENTAL TUNE)",
+   "V.S. SPACE POWER",
+   "MIND CRUISIN'",
+   "STARDUST GO HOME",
+   "WHAT'S UP SISTERS",
+   "SHADE OF BLUE",
+   "JOSHUA (INSTRUMENTAL TUNE)",
+   "晩夏の恋人たちへ",
+   "ハ-トブレイク高気圧",
+   "LOVE LETTERS",
+   "BIG FIGHT BIG KISS",
+   "HOLY RAIN"
+  ],
+  "840719147": [
+   "モーニングスコール",
+   "オリエンタル・ローズ",
+   "悲しみがとまらない I CAN'T STOP THE LONELINESS",
+   "16 (sixteen) BEAT",
+   "INNOCENT TIME",
+   "気ままにREFLECTION",
+   "オリビアを聴きながら",
+   "思いきりアメリカン",
+   "コットン気分",
+   "砂浜",
+   "夜明けの SOLDIER",
+   "Surf City",
+   "I CAN'T EVER CHANGE YOUR LOVE FOR ME",
+   "CAT'S EYE (NEW TAKE)",
+   "Dancing with the sunshine"
+  ],
+  "824126665": [
+   "THE BREAK OF DAWN (INSTRUMENTAL TUNE)",
+   "CIRCUIT of RAINBOW",
+   "Asian Girl",
+   "Shoo-be Doo-be My Boy",
+   "失恋ゲ-ムが終るまで",
+   "WHO KNOWS MY LONELINESS?",
+   "Havana Beans (DANCIN' TUNE)",
+   "Groove A・Go・Go",
+   "P.S. 言葉にならない",
+   "MISS YOU, MISS ME",
+   "センチメンタルを捨てた人",
+   "LOVERS ON VENUS"
+  ],
+  "142420911": [
+   "スノーフレイクの街角"
+  ],
+  "142419808": [
+   "SUMMER CANDLES"
+  ],
+  "824109209": [
+   "BOOGIE WOOGIE MAINLAND",
+   "PLEASE! MAKE ME CRY",
+   "愛してるなんてとても言えない",
+   "D.J. I LOVE YOU",
+   "私だけのJOKER",
+   "GOODBYE FUTURE",
+   "MERCY! MERCY!",
+   "EDGE OF HEAVEN",
+   "最後のサーフホリデー",
+   "SUMMER CANDLES"
+  ],
+  "142420044": [
+   "SURF & TEARS"
+  ],
+  "838131696": [
+   "DANCE WITH NOSTALGIA",
+   "CAFE 25 VINGT CINQ",
+   "ボーイフレンド",
+   "浮気な彼のために",
+   "シャネルでグッドバイ",
+   "MOON IN THE RAIN",
+   "さよなら シングル・デイズ",
+   "霧雨に消えてゆく",
+   "HAPPY ENDでふられたい",
+   "ホノルル・バ-スデイ・イヴ",
+   "CATCH THE WIND",
+   "SURF & TEARS",
+   "LABYRINTH"
+  ],
+  "142419295": [
+   "HAPPY END でふられたい"
+  ],
+  "834253561": [
+   "OLIVIA O KIKINAGARA",
+   "LAST PICTURE SHOW",
+   "YOU ARE NOT ALONE",
+   "HEAVEN BEACH",
+   "ALL OF YOU",
+   "OVERSEA CALL",
+   "I CAN'T EVER CHANGE YOUR LOVE FOR ME",
+   "LONG ISLAND BEACH",
+   "SUNAHAMA",
+   "AFFECTION",
+   "GOOD-NIGHT FOR YOU"
+  ],
+  "835670107": [
+   "OLIVIA O KIKINAGARA",
+   "涙を海に返したい",
+   "コットン気分",
+   "砂浜",
+   "思いきりアメリカン",
+   "CAT'S EYE",
+   "悲しみがとまらない I CAN'T STOP THE LONELINESS",
+   "気ままにREFLECTION",
+   "16 (sixteen) BEAT",
+   "INNOCENT TIME",
+   "モーニングスコール",
+   "TROUBLE IN PARADISE (English Long Version)",
+   "HAPPY ENDでふられたい",
+   "CATCH THE WIND",
+   "SURF & TEARS",
+   "LAST PICTURE SHOW"
+  ],
+  "142421415": [
+   "モーニング スコール"
+  ],
+  "142420704": [
+   "オリエンタル・ローズ"
+  ],
+  "838846004": [
+   "THE PAGES OF YOUR HISTORY",
+   "TIME OUT",
+   "IMITATION LOVER",
+   "THE TORCH",
+   "A SLOW BOAT TO HEART",
+   "TROUBLE IN PARADISE",
+   "PRECIOUS TIME",
+   "FALLEN ANGEL",
+   "CHRISTMAS CALENDAR",
+   "CURTAIN CALL",
+   "TROUBLE IN PARADISE (English Long Version)"
+  ],
+  "838117866": [
+   "RED MOON CALLING",
+   "SENTIMENTAL EXPRESS",
+   "HONEYMOON SHUTTLE 蜜月船",
+   "MYSTERY ZONE",
+   "ALL OF YOU",
+   "モーニングスコール",
+   "SOUTHERN COMFORT",
+   "PRIDE AND TEARS",
+   "WHISPER IN PARADISE",
+   "EASY BREAK",
+   "INNOCENT TIME",
+   "EVENING RAIN",
+   "オリエンタル・ローズ"
+  ],
+  "142417318": [
+   "16(sixteen) BEAT"
+  ],
+  "838841064": [
+   "CITY FICTION",
+   "夜明けの SOLDIER",
+   "INTO THE BODY",
+   "LONG ISLAND BEACH",
+   "WAVE",
+   "TAKE IT",
+   "LOVER'S NIGHT",
+   "16 (sixteen) BEAT",
+   "OVERSEA CALL",
+   "瞳は永遠の香り",
+   "気ままにREFLECTION"
+  ],
+  "141997761": [
+   "気ままにREFLECTION"
+  ],
+  "283307146": [
+   "BRING ME TO THE DANCENIGHT",
+   "GONE WITH THE SADNESS",
+   "KIMAMANI REFLECTION (NEW VERSION)",
+   "I CAN'T EVER CHANGE YOUR LOVE FOR ME",
+   "SILLY CITY GIRL",
+   "MORNING HIGHWAY",
+   "SURPRISE OF SUMMER",
+   "FLASHIN' NIGHT",
+   "MERCURY LAMP 水銀燈",
+   "HE'S MY MUSIC",
+   "MAUI",
+   "S・H・A・R・E~愛をふたりで~ (Bonus Track)"
+  ],
+  "283306771": [
+   "CAT'S EYE (NEW TAKE)",
+   "WINDY SUMMER",
+   "STAY BY ME",
+   "A HOPE FROM SAD STREET",
+   "YOU ARE NOT ALONE",
+   "悲しみがとまらない I CAN'T STOP THE LONELINESS",
+   "SHYNESS BOY",
+   "LOST LOVE IN THE RAIN",
+   "DRIVING MY LOVE",
+   "GOOD-NIGHT FOR YOU",
+   "Remember Summer Days (Bonus Track)"
+  ],
+  "141988984": [
+   "CAT'S EYE"
+  ],
+  "141992761": [
+   "Lady Sunshine"
+  ],
+  "283306315": [
+   "Good Bye Boogie Dance",
+   "Dancin' Blue",
+   "September Walkin'",
+   "Lady Sunshine",
+   "Yes I'm In Love",
+   "Surf City",
+   "Just Be Yourself",
+   "Beach Boy In My Heart",
+   "Summer Focus",
+   "Affection"
+  ],
+  "1699358106": [
+   "Remember Summer Days",
+   "BOOGIE WOOGIE MAINLAND",
+   "Last Summer Whisper",
+   "SUMMER CANDLES"
+  ],
+  "142430530": [
+   "悲しみがとまらない"
+  ],
+  "834248212": [
+   "二番目のaffair",
+   "Last Summer Whisper",
+   "Lonely Driving",
+   "Resolution",
+   "Fly By Day",
+   "Flash Back Memories",
+   "Honesty Man",
+   "Memorial Story",
+   "夏に背を向けて",
+   "Heaven Beach",
+   "風の中でloving you"
+  ],
+  "141989819": [
+   "Fly By Day"
+  ],
+  "141998467": [
+   "思いきりアメリカン"
+  ],
+  "142420688": [
+   "エスプレッソで眠れない"
+  ],
+  "844393212": [
+   "思いきりアメリカン",
+   "マウイ ムーン",
+   "インスピレーション",
+   "海辺から",
+   "エスプレッソで眠れない",
+   "砂浜",
+   "オリビアを聴きながら",
+   "地中海ドリーム",
+   "さよならは夜明けの夢に",
+   "コットン気分",
+   "哀しみの孔雀",
+   "リビエラからの手紙"
+  ],
+  "141996965": [
+   "異国の出来事"
+  ],
+  "141995885": [
+   "コットン気分"
+  ],
+  "838837641": [
+   "異国の出来事",
+   "エスプレッソで眠れない",
+   "FACE FACE FACE",
+   "白いヨット",
+   "セシルカット",
+   "リビエラからの手紙",
+   "ヘッドライト",
+   "シルエット オブ ロマンス",
+   "Am I Afraid?",
+   "いつの日か Happy End",
+   "さよならは夜明けの夢に",
+   "哀しみの孔雀",
+   "可愛いポーリン"
+  ],
+  "142433156": [
+   "インスピレーション"
+  ],
+  "142431337": [
+   "涙を海に返したい"
+  ],
+  "834247096": [
+   "コルドバの踊り子",
+   "九月の砂",
+   "ブルー・ムーン",
+   "スリップ アウェイ",
+   "マホガニータウン",
+   "地中海ドリーム",
+   "モーニング・フライト",
+   "悲しみは窓の向こう",
+   "ときめき",
+   "めぐり来る季節のように",
+   "海辺から",
+   "風のジェラシー",
+   "My Special Love Scene"
+  ],
+  "142430049": [
+   "地中海ドリーム"
+  ],
+  "838835266": [
+   "オリビアを聴きながら",
+   "ラプソディー",
+   "そぞろ寒(ふゆ)",
+   "西日うすれて",
+   "So Long",
+   "Flying 午前10時発",
+   "中国人形(チャイニーズドール)",
+   "キーワードを探せ",
+   "Blue City",
+   "フェイド・アウト",
+   "遠い日のイマージュ"
+  ],
+  "142420728": [
+   "オリビアを聴きながら"
+  ],
+  "824093798": [
+   "オリビアを聴きながら",
+   "ドルフィン・リング",
+   "SUMMER CANDLES",
+   "嘘ならやさしく",
+   "ALL OF YOU",
+   "砂浜",
+   "LANI 〜Heavenly Garden〜",
+   "Groove A・Go・Go",
+   "愛してるなんてとても言えない",
+   "悲しみがとまらない",
+   "ONE -愛はふたりの言葉だから-",
+   "Future for You",
+   "スノーフレイクの街角",
+   "SHARE 瞳の中のヒーロー",
+   "HAPPY ENDでふられたい",
+   "思いきりアメリカン",
+   "CAT'S EYE"
+  ]
+ },
+ "album_names": {
+  "1664681344": "",
+  "1472325565": "杏里 - Night Tempo presents ザ・昭和グルーヴ",
+  "1454604629": "",
+  "1454604403": "Duke's Anthem〜星空のどこかで〜",
+  "1454604699": "",
+  "1444298631": "",
+  "1420965723": "",
+  "1298340709": "Precious One 〜かけがえのないストーリー",
+  "1707982619": "",
+  "1184251385": "",
+  "1053861015": "",
+  "1027754580": "",
+  "940384638": "",
+  "888168934": "",
+  "666280376": "",
+  "441412027": "",
+  "441412010": "",
+  "441411820": "",
+  "441411943": "",
+  "1443257329": "ANRI AGAIN~ベスト・オブ・マイセルフ",
+  "1443157952": "",
+  "1444296447": "もう悲しくない〜anri 30th anniversary edition〜",
+  "1443290022": "",
+  "1444296686": "",
+  "1444295322": "",
+  "1444295684": "",
+  "1444298548": "",
+  "1444299034": "",
+  "1444294081": "",
+  "142508061": "",
+  "1444304147": "",
+  "1444292533": "",
+  "142419020": "",
+  "840732634": "",
+  "142418191": "",
+  "142421174": "もうひとつのBirthday",
+  "824070692": "",
+  "142420585": "あの夏に戻りたい",
+  "1108390225": "",
+  "142419653": "",
+  "823531421": "",
+  "144114673": "",
+  "142419747": "SHARE  瞳の中のヒーロー Single",
+  "823518484": "",
+  "142421024": "ドルフィン・リング",
+  "834255307": "",
+  "142419436": "",
+  "835658459": "",
+  "142422022": "ラスト ラブ",
+  "142425833": "嘘ならやさしく",
+  "142417970": "",
+  "838128312": "",
+  "142420276": "",
+  "844421874": "",
+  "840719147": "ザ・杏里",
+  "824126665": "",
+  "142420911": "スノーフレイクの街角",
+  "142419808": "",
+  "824109209": "",
+  "142420044": "",
+  "838131696": "",
+  "142419295": "HAPPY END でふられたい",
+  "834253561": "",
+  "835670107": "",
+  "142421415": "モーニング スコール",
+  "142420704": "オリエンタル・ローズ",
+  "838846004": "",
+  "838117866": "",
+  "142417318": "",
+  "838841064": "",
+  "141997761": "気ままにREFLECTION",
+  "283307146": "",
+  "283306771": "",
+  "141988984": "",
+  "141992761": "",
+  "283306315": "",
+  "1699358106": "杏里 夏盤",
+  "142430530": "悲しみがとまらない",
+  "834248212": "",
+  "141989819": "",
+  "141998467": "思いきりアメリカン",
+  "142420688": "エスプレッソで眠れない",
+  "844393212": "思いきりアメリカンI Love Poping World, Anri",
+  "141996965": "異国の出来事",
+  "141995885": "コットン気分",
+  "838837641": "哀しみの孔雀",
+  "142433156": "インスピレーション",
+  "142431337": "涙を海に返したい",
+  "834247096": "",
+  "142430049": "地中海ドリーム",
+  "838835266": "杏里",
+  "142420728": "オリビアを聴きながら",
+  "824093798": ""
+ }
 }

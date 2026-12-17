@@ -202,5 +202,41 @@
    "url": "https://ja.wikipedia.org/wiki/Marina"
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-16",
+ "tracks": {
+  "1867106008": [
+   "shooting star",
+   "ツメタイハナビラ",
+   "夕凪",
+   "優しい歌",
+   "夕暮れと雨",
+   "月光",
+   "幸せの色",
+   "僕らそれぞれの世界を",
+   "愛の花",
+   "ほんの少しの勇気"
+  ],
+  "1866862633": [
+   "桜の花",
+   "10years ahead",
+   "君だけが僕の全て",
+   "summer",
+   "calling",
+   "sneaker",
+   "紫陽花"
+  ],
+  "6776489963": [
+   "Liberator",
+   "夏の空を見上げて",
+   "Rebel Yell",
+   "Liberator (Off Vocal)",
+   "夏の空を見上げて (Off Vocal)",
+   "Rebel Yell (Off Vocal)"
+  ]
+ },
+ "album_names": {
+  "1867106008": "",
+  "1866862633": "",
+  "6776489963": "Split Single of Liber_7 (PCゲーム「Liber_7 永劫の終りを待つ君へ」主題歌)"
+ }
 }

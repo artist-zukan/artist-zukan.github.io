@@ -265,5 +265,51 @@
  "updated": "2026-12-16",
  "deezer_id": 63871,
  "deezer_tried": "2026-12-16",
- "jp_titles": {}
+ "jp_titles": {},
+ "apple_tried": "2026-12-17",
+ "tracks": {
+  "6769126401": [],
+  "1639809068": [],
+  "1457397176": [],
+  "532780293": [],
+  "1799282282": [
+   "Magic",
+   "Sun",
+   "Ending Kiss",
+   "Let Me See Your Face",
+   "Saigo No Chikyu",
+   "Gift",
+   "No Error In My Memory",
+   "Spot",
+   "In A Chinese Restaurant"
+  ],
+  "250961079": [
+   "Niagara Hospital",
+   "Tablet for Memory",
+   "I'm Not Dreaming, King",
+   "Switch of the Sun In You",
+   "Shayou (Setting Sun)",
+   "Tennisplayer Makes a Smile",
+   "Magpies and Mornings"
+  ],
+  "1733554676": [
+   "Narita Made",
+   "Zipper",
+   "Rocket Hanabi",
+   "Mugen Kyuukou",
+   "Kiminotamen",
+   "Tokyo",
+   "Toyko Tower",
+   "Robot Hero"
+  ]
+ },
+ "album_names": {
+  "6769126401": "",
+  "1639809068": "",
+  "1457397176": "",
+  "532780293": "",
+  "1799282282": "",
+  "250961079": "",
+  "1733554676": ""
+ }
 }

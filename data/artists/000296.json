@@ -1,0 +1,619 @@
+{
+ "id": 296,
+ "name": "小椋佳",
+ "kana": "おぐら けい",
+ "roma": "Kei Ogura",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "東京都",
+ "qid": "Q6383544",
+ "mbid": "91da4975-d809-407b-b467-ca2b499ecfbd",
+ "added": "2026-12-17",
+ "releases": [
+  {
+   "title": "志熱くして",
+   "kind": "Single",
+   "date": "2022-01-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%BF%97%E7%86%B1%E3%81%8F%E3%81%97%E3%81%A6-single/1605090375"
+    }
+   ]
+  },
+  {
+   "title": "Mouiikai",
+   "kind": "Album",
+   "date": "2021-01-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mouiikai/1546468836"
+    }
+   ]
+  },
+  {
+   "title": "Takenawa",
+   "kind": "Album",
+   "date": "2013-12-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/takenawa/1443259534"
+    }
+   ]
+  },
+  {
+   "title": "Manajiri",
+   "kind": "Single",
+   "date": "2011-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/manajiri-single/1445116591"
+    }
+   ]
+  },
+  {
+   "title": "邂逅",
+   "kind": "Album",
+   "date": "2010-01-20",
+   "links": []
+  },
+  {
+   "title": "Kaiko (Original Edition)",
+   "kind": "Album",
+   "date": "2010-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kaiko-original-edition/1443367368"
+    }
+   ]
+  },
+  {
+   "title": "シンフォニック・コンサート",
+   "kind": "Album",
+   "date": "2009-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B7%E3%83%B3%E3%83%95%E3%82%A9%E3%83%8B%E3%83%83%E3%82%AF-%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%BC%E3%83%88/1467934398"
+    }
+   ]
+  },
+  {
+   "title": "小椋佳 大全集",
+   "kind": "Album",
+   "date": "2007-02-28",
+   "links": []
+  },
+  {
+   "title": "Saikai",
+   "kind": "EP",
+   "date": "2005-11-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/saikai-ep/1445141860"
+    }
+   ]
+  },
+  {
+   "title": "Unagi No Jumon",
+   "kind": "EP",
+   "date": "2005-07-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/unagi-no-jumon-ep/1446393460"
+    }
+   ]
+  },
+  {
+   "title": "ゴールデン☆ベスト 小椋佳",
+   "kind": "Album",
+   "date": "2004-06-02",
+   "links": []
+  },
+  {
+   "title": "Tozakaru Fukei",
+   "kind": "Album",
+   "date": "2004-02-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4iI35FLfikvKMoVBSDluRt"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/fr/album/1445863445"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/52318592"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/199722227"
+    }
+   ]
+  },
+  {
+   "title": "Déjà vu",
+   "kind": "Album",
+   "date": "2003-10-08",
+   "links": []
+  },
+  {
+   "title": "Début",
+   "kind": "Album",
+   "date": "2000-10-25",
+   "links": []
+  },
+  {
+   "title": "TREASURE COLLECTION",
+   "kind": "Album",
+   "date": "1999-06-30",
+   "links": []
+  },
+  {
+   "title": "Subete No Inochi Ga Itooshiku Naru",
+   "kind": "EP",
+   "date": "1999-02-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/subete-no-inochi-ga-itooshiku-naru-ep/1699534005"
+    }
+   ]
+  },
+  {
+   "title": "デリュージョン −夢象に戯れて−",
+   "kind": "Album",
+   "date": "1997-07-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1699537296"
+    }
+   ]
+  },
+  {
+   "title": "Delusion: Muzou Ni Tawamurete",
+   "kind": "Album",
+   "date": "1997-07-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/delusion-muzou-ni-tawamurete/1699537296"
+    }
+   ]
+  },
+  {
+   "title": "オーロラのアダージョ",
+   "kind": "Single",
+   "date": "1997-04-19",
+   "links": []
+  },
+  {
+   "title": "青春 - 砂漠の少年",
+   "kind": "Album",
+   "date": "1996-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%9D%92%E6%98%A5-%E7%A0%82%E6%BC%A0%E3%81%AE%E5%B0%91%E5%B9%B4/1443907267"
+    }
+   ]
+  },
+  {
+   "title": "歓送の歌",
+   "kind": "Single",
+   "date": "1995-08-25",
+   "links": []
+  },
+  {
+   "title": "朝焼けのサガポー",
+   "kind": "Single",
+   "date": "1994-06-25",
+   "links": []
+  },
+  {
+   "title": "泣かせて",
+   "kind": "Album",
+   "date": "1994-05-21",
+   "links": []
+  },
+  {
+   "title": "Nokosareta Akogare -Rakugaki-",
+   "kind": "Album",
+   "date": "1994-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nokosareta-akogare-rakugaki/1443433964"
+    }
+   ]
+  },
+  {
+   "title": "花様",
+   "kind": "Album",
+   "date": "1988-11-25",
+   "links": []
+  },
+  {
+   "title": "歳時記",
+   "kind": "Album",
+   "date": "1982-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%AD%B3%E6%99%82%E8%A8%98/1442444028"
+    }
+   ]
+  },
+  {
+   "title": "マルコ・ポーロの冒険",
+   "kind": "Album",
+   "date": "1979-06-01",
+   "links": []
+  },
+  {
+   "title": "5・4・3・2・1・0",
+   "kind": "Album",
+   "date": "1977-09-10",
+   "links": []
+  },
+  {
+   "title": "遠ざかる風景",
+   "kind": "Album",
+   "date": "1976-11-15",
+   "links": []
+  },
+  {
+   "title": "道草",
+   "kind": "Album",
+   "date": "1976-06-01",
+   "links": []
+  },
+  {
+   "title": "夢追い人",
+   "kind": "Album",
+   "date": "1975-10-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%A2%E8%BF%BD%E3%81%84%E4%BA%BA/1443380437"
+    }
+   ]
+  },
+  {
+   "title": "残された憧憬～落書～",
+   "kind": "Album",
+   "date": "1974-07-21",
+   "links": []
+  },
+  {
+   "title": "少しは私に愛をください",
+   "kind": "Album",
+   "date": "1974-04-21",
+   "links": []
+  },
+  {
+   "title": "Sukoshiwa Watashini Aiwo Kudasai -Ameno Nakano Seishun-",
+   "kind": "Album",
+   "date": "1974-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sukoshiwa-watashini-aiwo-kudasai-ameno-nakano-seishun/1444195045"
+    }
+   ]
+  },
+  {
+   "title": "彷徨",
+   "kind": "Album",
+   "date": "1972-03-01",
+   "links": []
+  },
+  {
+   "title": "Samayoi",
+   "kind": "Album",
+   "date": "1972-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/samayoi/1445848648"
+    }
+   ]
+  },
+  {
+   "title": "銀河英雄伝説外伝第2期 主題歌",
+   "kind": "Single",
+   "date": "",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1166473731"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027f0b4ecf568735d7b2a49aac",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.gfe.co.jp/ogla/"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/6BZyiA66PhhajNU5gOrezQ"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/76112668"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/4522014"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%A4%8B%E4%BD%B3"
+  }
+ ],
+ "updated": "2026-12-17",
+ "apple_tried": "2026-12-17",
+ "apple_ids": [
+  76112668
+ ],
+ "tracks": {
+  "1605090375": [
+   "志熱くして",
+   "志熱くして (インストゥルメンタル)",
+   "志熱くして (オリジナルカラオケ)"
+  ],
+  "1546468836": [
+   "開幕の歌",
+   "ラピスラズリの涙",
+   "生きろ",
+   "僕の憧れそして人生",
+   "俺は本当に生きてるだろうか",
+   "笑ってみよう",
+   "花、闌の時",
+   "朝まだき",
+   "老いの願い",
+   "置手紙",
+   "もういいかい",
+   "山河",
+   "SO-LONG GOOD-BYE"
+  ],
+  "1443259534": [
+   "歌",
+   "あいうえお 75字の詩",
+   "幾度か旅行く",
+   "あなたに逢えて",
+   "長居する矛盾",
+   "狂気",
+   "改めて 恋は妙",
+   "成る",
+   "蕃茉莉(ばんまつり)",
+   "老いらくの相聞歌 万葉集より8首を詠う",
+   "まさか逆様の詩",
+   "あいうえお 81字の詩",
+   "次の街へ",
+   "顧みれば"
+  ],
+  "1445116591": [
+   "眦",
+   "君、しなやかであれ",
+   "眦(オリジナル・カラオケ) [Original Karaoke]"
+  ],
+  "1443367368": [
+   "はなむけに",
+   "ゆびきり",
+   "自虐",
+   "新しい命よ",
+   "絶望から",
+   "我 思う",
+   "雑魚という名の魚はいない",
+   "生きて行くこと、生きて在ること",
+   "開花",
+   "朝寝坊",
+   "祭り創り",
+   "邂逅"
+  ],
+  "1467934398": [
+   "さらば青春",
+   "俺たちの旅",
+   "シクラメンのかほり",
+   "揺れるまなざし",
+   "未熟の晩鐘",
+   "落日、燃え",
+   "扉の向こう",
+   "真っ新な台本",
+   "船旅",
+   "甘いオムレツ",
+   "歌綴り「青龍の泉」",
+   "あなたが美しいのは",
+   "流されはしなかった",
+   "君が旅に出ると言った時には",
+   "山河"
+  ],
+  "1445141860": [
+   "再会",
+   "めまい",
+   "道しるべ~我が母の教え給えし歌~",
+   "再会(カラオケ) [Karaoke]",
+   "道しるべ~我が母の教え給えし歌~(カラオケ) [Karaoke]"
+  ],
+  "1446393460": [
+   "「うなぎのじゅもん」小椋佳歌唱",
+   "「うなぎのじゅもん」小椋佳歌唱+アルザ コーラス (Kei Ogura Kashou+Aruza Chorus)",
+   "「うなぎのじゅもん」アルザ 歌唱",
+   "「うなぎのじゅもん」小椋佳(カラオケ) [Karaoke]",
+   "「うなぎのじゅもん」アルザ(カラオケ) [Karaoke]"
+  ],
+  "1445863445": [
+   "イントロダクション",
+   "しおさいの詩",
+   "六月の雨",
+   "俺たちの旅",
+   "時",
+   "少しは私に愛を下さい",
+   "飛べない蝙蝠",
+   "思い込み",
+   "スタンドスティル",
+   "揺れるまなざし",
+   "白い一日",
+   "ほんの二つで死んでゆく",
+   "遠きにありて",
+   "めまい",
+   "屋根のない車",
+   "身辺抄",
+   "シクラメンのかほり",
+   "木戸をあけてー家出をする少年がその母親に捧げる歌ー",
+   "さらば青春"
+  ],
+  "1699534005": [
+   "全ての命が愛しくなる",
+   "あなたへの帰り道〜大地へ〜",
+   "全ての命が愛しくなる (メロディ入)",
+   "全ての命が愛しくなる (オリジナル・カラオケ)",
+   "あなたへの帰り道〜大地へ〜 (メロディ入)",
+   "あなたへの帰り道〜大地へ〜 (オリジナル・カラオケ)"
+  ],
+  "1699537296": [
+   "挑みの足跡",
+   "憩いのデリュージョン",
+   "あくび",
+   "まごころの橋",
+   "言葉の落とし穴",
+   "説明",
+   "ワルツが止まらない",
+   "逝くとき、祝うとき",
+   "永い付き合い",
+   "一休宗純",
+   "宇宙の掛け橋"
+  ],
+  "1443907267": [
+   "しおさいの詩",
+   "六月の雨",
+   "木戸をあけて",
+   "砂漠の少年",
+   "雨だれの唄",
+   "街角へ来ると",
+   "あいつが死んだ",
+   "さらば青春"
+  ],
+  "1443433964": [
+   "落書 I",
+   "落書き Ⅱ",
+   "花化粧",
+   "落書 Ⅲ",
+   "白い一日~",
+   "野ざらしの駐車場",
+   "飛べない蝙蝠",
+   "落書 Ⅴ",
+   "夕ぐれの河に",
+   "ひときれの青空",
+   "落書 Ⅵ",
+   "糸杉のある風景",
+   "落書 Ⅶ~",
+   "落書 Ⅷ"
+  ],
+  "1442444028": [
+   "シクラメンのかほり",
+   "あなたのために",
+   "夢飾り",
+   "ひたすらに",
+   "モク拾いは海へ",
+   "インター・ミッション",
+   "白い一日",
+   "野ざらしの駐車場",
+   "紫のドレス",
+   "揺れるまなざし~めまい",
+   "旅仕度",
+   "サヨナラ"
+  ],
+  "1443380437": [
+   "いまさら",
+   "思い込み",
+   "坂道",
+   "淋しさ",
+   "そこにいる君ではなくて",
+   "不思議な顔",
+   "送り風",
+   "天井",
+   "グレープジュース飲んだ",
+   "夢追い人とだまされ屋"
+  ],
+  "1444195045": [
+   "しおさいの詩",
+   "お前が行く朝",
+   "木戸を開けて ー家出をする少年がその母親に捧げる歌ー",
+   "砂漠の少年",
+   "雨が降り時が流れて",
+   "春の雨はやさしいはずなのに",
+   "小さなハツカネズミは私です",
+   "白い浜辺に",
+   "六月の雨",
+   "少しは私に愛を下さい",
+   "屋根のない車",
+   "雨だれの唄",
+   "あいつが死んだ",
+   "街角へ来ると",
+   "この空の青さは",
+   "さらば青春"
+  ],
+  "1445848648": [
+   "しおさいの詩",
+   "春の雨はやさしいはずなのに",
+   "雨が降り時が流れて",
+   "木戸をあけて -家出をする少年がその母親に捧げる歌-",
+   "小さな街のプラタナス",
+   "六月の雨",
+   "この汽車は",
+   "白い浜辺に",
+   "あの人がいってしまう",
+   "少しは私に愛を下さい",
+   "あいつが死んだ",
+   "屋根のない車",
+   "この空の青さは",
+   "さらば青春"
+  ],
+  "1166473731": [
+   "Story of Time",
+   "僕たちの軌跡",
+   "約束された未来",
+   "Story ofTime(off Vocal Version)",
+   "僕たちの軌跡(Off Vocal Version)",
+   "約束された未来(Off Vocal Version)"
+  ]
+ },
+ "album_names": {
+  "1605090375": "志熱くして",
+  "1546468836": "もういいかい",
+  "1443259534": "闌(TAKENAWA)",
+  "1445116591": "眦(まなじり)",
+  "1443367368": "邂逅 (オリジナル・エディション)",
+  "1467934398": "シンフォニック・コンサート",
+  "1445141860": "再会",
+  "1446393460": "うなぎのじゅもん",
+  "1445863445": "遠ざかる風景",
+  "1699534005": "全ての命が愛しくなる",
+  "1699537296": "デリュージョン -夢象に戯れて-",
+  "1443907267": "青春-砂漠の少年-",
+  "1443433964": "残された憧憬 ~落書~",
+  "1442444028": "歳時記",
+  "1443380437": "夢追い人",
+  "1444195045": "少しは私に愛を下さい~雨の中の青春~",
+  "1445848648": "彷徨",
+  "1166473731": "銀河英雄伝説外伝第2期主題歌"
+ },
+ "deezer_tried": "2026-12-17",
+ "deezer_id": 4522014,
+ "jp_titles": {}
+}

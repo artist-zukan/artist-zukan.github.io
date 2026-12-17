@@ -12,6 +12,28 @@
  "added": "2026-12-16",
  "releases": [
   {
+   "title": "Looper Hertz",
+   "kind": "Single",
+   "date": "2026-11-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/looper-hertz-single/6830420877"
+    }
+   ]
+  },
+  {
+   "title": "Cider Memories (Japanese Ver)",
+   "kind": "Single",
+   "date": "2026-08-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cider-memories-japanese-ver-single/6796735952"
+    }
+   ]
+  },
+  {
    "title": "2026哔哩哔哩拜年纪",
    "kind": "Album",
    "date": "2026-02-16",
@@ -25,6 +47,32 @@
     {
      "type": "spotify",
      "url": "https://open.spotify.com/album/7agmoRxmHt9gTt1syCVfEH"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sucker-punch/1848767950"
+    }
+   ]
+  },
+  {
+   "title": "Life Is Too Chotto!",
+   "kind": "Single",
+   "date": "2025-08-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/life-is-too-chotto-single/1831243252"
+    }
+   ]
+  },
+  {
+   "title": "恋愛ドランカー",
+   "kind": "Single",
+   "date": "2025-02-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%81%8B%E6%84%9B%E3%83%89%E3%83%A9%E3%83%B3%E3%82%AB%E3%83%BC-single/6847774569"
     }
    ]
   },
@@ -52,6 +100,39 @@
    ]
   },
   {
+   "title": "Shinkai No Marble",
+   "kind": "Single",
+   "date": "2023-12-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shinkai-no-marble-single/1718876183"
+    }
+   ]
+  },
+  {
+   "title": "だるまさんがころんだ",
+   "kind": "Single",
+   "date": "2022-05-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%A0%E3%82%8B%E3%81%BE%E3%81%95%E3%82%93%E3%81%8C%E3%81%93%E3%82%8D%E3%82%93%E3%81%A0-single/1620140193"
+    }
+   ]
+  },
+  {
+   "title": "Pose (Live At Duo, Tokyo, 2019)",
+   "kind": "Single",
+   "date": "2021-03-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/pose-live-at-duo-tokyo-2019-single/1557175590"
+    }
+   ]
+  },
+  {
    "title": "夢中夜",
    "kind": "Single",
    "date": "2021-01-10",
@@ -59,6 +140,21 @@
     {
      "type": "spotify",
      "url": "https://open.spotify.com/album/53EPrQ30q8Mp96Fo3s4Srw"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%A2%E4%B8%AD%E5%A4%9C-single/1546420873"
+    }
+   ]
+  },
+  {
+   "title": "Mirror",
+   "kind": "Single",
+   "date": "2019-12-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mirror-single/1490578889"
     }
    ]
   },
@@ -66,13 +162,45 @@
    "title": "わたしの王国",
    "kind": "Album",
    "date": "2018-12-24",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%8F%E3%81%9F%E3%81%97%E3%81%AE%E7%8E%8B%E5%9B%BD/1437968220"
+    }
+   ]
   },
   {
    "title": "OH! MY MISTAKES!",
    "kind": "Album",
    "date": "2016-12-21",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/oh-my-mistakes/1183160537"
+    }
+   ]
+  },
+  {
+   "title": "サマーフラッグ!/花火があがったら",
+   "kind": "EP",
+   "date": "2015-05-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B5%E3%83%9E%E3%83%BC%E3%83%95%E3%83%A9%E3%83%83%E3%82%B0-%E8%8A%B1%E7%81%AB%E3%81%8C%E3%81%82%E3%81%8C%E3%81%A3%E3%81%9F%E3%82%89-ep/991659659"
+    }
+   ]
+  },
+  {
+   "title": "卒業のうた",
+   "kind": "Single",
+   "date": "2015-01-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%8D%92%E6%A5%AD%E3%81%AE%E3%81%86%E3%81%9F-single/949309881"
+    }
+   ]
   },
   {
    "title": "I can feel",
@@ -84,13 +212,23 @@
    "title": "愛がほしいよ",
    "kind": "Single",
    "date": "2011-03-09",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%84%9B%E3%81%8C%E3%81%BB%E3%81%97%E3%81%84%E3%82%88-ep/1539322689"
+    }
+   ]
   },
   {
    "title": "Catch!",
    "kind": "Album",
    "date": "2010-05-19",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/catch/1536114033"
+    }
+   ]
   },
   {
    "title": "ほしいもの",
@@ -144,9 +282,142 @@
    "url": "https://open.spotify.com/artist/4nEJOLgBBjsWUWBMgs3IZG"
   },
   {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/561902974"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E8%BE%BB%E8%A9%A9%E9%9F%B3"
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-16",
+ "apple_tried": "2026-12-17",
+ "apple_ids": [
+  561902974
+ ],
+ "tracks": {
+  "6830420877": [
+   "Looper Hertz"
+  ],
+  "6796735952": [
+   "Cider Memories (Japanese ver)"
+  ],
+  "1848767950": [
+   "SUCKER PUNCH!",
+   "だるまさんがころんだ",
+   "だった。系の君",
+   "オノマトペLOVER",
+   "きらいになって",
+   "すきぴ♡推しどーる",
+   "恋愛ドランカー",
+   "深海のマーブル",
+   "LIFE is too Chotto!",
+   "マイハグ",
+   "彗星のポトフ",
+   "そして、いつか泣かなくなる"
+  ],
+  "1831243252": [
+   "LIFE is too Chotto!"
+  ],
+  "6847774569": [
+   "恋愛ドランカー"
+  ],
+  "1750260260": [],
+  "1718876183": [
+   "深海のマーブル"
+  ],
+  "1620140193": [
+   "だるまさんがころんだ"
+  ],
+  "1557175590": [
+   "POSE (Live at duo, Tokyo, 2019)"
+  ],
+  "1546420873": [
+   "夢中夜"
+  ],
+  "1490578889": [
+   "Mirror"
+  ],
+  "1437968220": [
+   "王冠",
+   "Thunder",
+   "Space Drive",
+   "Interlude ~Where's my crown?~",
+   "砂漠",
+   "VR",
+   "YEAH LAND",
+   "深海",
+   "秘密飛行",
+   "王国",
+   "Magic Hour",
+   "Candy kicks -2007 ver.-"
+  ],
+  "1183160537": [
+   "Intro -mistakes-",
+   "POSE",
+   "ゆこう",
+   "Lost in wonderland",
+   "おばけは怖くない",
+   "I am beautiful",
+   "花火があがったら",
+   "タイムマシンにのって",
+   "Swim ~oh!oh!oh!~",
+   "ほろよい",
+   "Interlude -find-",
+   "卒業のうた",
+   "This is the show",
+   "Oh! My Mistakes!",
+   "I can feel"
+  ],
+  "991659659": [
+   "サマーフラッグ!",
+   "花火があがったら",
+   "サマーフラッグ! (Instrumental)",
+   "花火があがったら (Instrumental)"
+  ],
+  "949309881": [
+   "卒業のうた",
+   "卒業のうた (Instrumental)"
+  ],
+  "1539322689": [
+   "愛がほしいよ",
+   "名前もしらない君に",
+   "レインソング"
+  ],
+  "1536114033": [
+   "Runaway",
+   "Candy kicks",
+   "ハローグッバイ",
+   "Take me home(Album Ver.)",
+   "ポップコーンナイト",
+   "Breathe With You",
+   "衝動ジェット",
+   "Sky chord〜大人になる君へ〜",
+   "カラフル",
+   "M/elody",
+   "デジタルモード",
+   "レインソング",
+   "ほしいもの",
+   "地球儀にキス"
+  ]
+ },
+ "album_names": {
+  "6830420877": "",
+  "6796735952": "",
+  "1848767950": "",
+  "1831243252": "",
+  "6847774569": "恋愛ドランカー",
+  "1750260260": "",
+  "1718876183": "深海のマーブル",
+  "1620140193": "だるまさんがころんだ",
+  "1557175590": "",
+  "1546420873": "夢中夜",
+  "1490578889": "",
+  "1437968220": "わたしの王国",
+  "1183160537": "",
+  "991659659": "サマーフラッグ!/花火があがったら",
+  "949309881": "卒業のうた",
+  "1539322689": "愛がほしいよ",
+  "1536114033": ""
+ }
 }

@@ -12,46 +12,257 @@
  "added": "2026-12-16",
  "releases": [
   {
+   "title": "20th Anniversary",
+   "kind": "Album",
+   "date": "2025-09-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/20th-anniversary/1836072644"
+    }
+   ]
+  },
+  {
+   "title": "黒歴史",
+   "kind": "Single",
+   "date": "2024-04-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%BB%92%E6%AD%B4%E5%8F%B2-single/1740072826"
+    }
+   ]
+  },
+  {
+   "title": "アナザーヒーロー",
+   "kind": "Single",
+   "date": "2022-09-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A2%E3%83%8A%E3%82%B6%E3%83%BC%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC-single/1643498369"
+    }
+   ]
+  },
+  {
+   "title": "sweet love 2022",
+   "kind": "Single",
+   "date": "2022-01-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sweet-love-2022-single/1600692889"
+    }
+   ]
+  },
+  {
+   "title": "南国土佐を後にして (Rock ver.)",
+   "kind": "Single",
+   "date": "2021-11-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%8D%97%E5%9B%BD%E5%9C%9F%E4%BD%90%E3%82%92%E5%BE%8C%E3%81%AB%E3%81%97%E3%81%A6-rock-ver-single/1591428414"
+    }
+   ]
+  },
+  {
+   "title": "G's Spark!!!",
+   "kind": "Album",
+   "date": "2020-09-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/gs-spark/1527949755"
+    }
+   ]
+  },
+  {
+   "title": "Monochrome",
+   "kind": "Single",
+   "date": "2019-09-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/monochrome-single/1528917396"
+    }
+   ]
+  },
+  {
+   "title": "Koyoi Mujyou",
+   "kind": "Single",
+   "date": "2017-12-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/koyoi-mujyou-single/1315470216"
+    }
+   ]
+  },
+  {
+   "title": "虹",
+   "kind": "Single",
+   "date": "2016-09-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%99%B9-single/1147499662"
+    }
+   ]
+  },
+  {
+   "title": "10th Anniversary The Best",
+   "kind": "Album",
+   "date": "2015-07-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/10th-anniversary-the-best/1006529293"
+    }
+   ]
+  },
+  {
+   "title": "SNOW ANGEL",
+   "kind": "Single",
+   "date": "2014-12-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/snow-angel-single/942380941"
+    }
+   ]
+  },
+  {
+   "title": "dejavu",
+   "kind": "EP",
+   "date": "2014-07-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dejavu-ep/887292337"
+    }
+   ]
+  },
+  {
+   "title": "Asunaro - The Selections 2",
+   "kind": "Album",
+   "date": "2013-09-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/asunaro-the-selections-2/687237733"
+    }
+   ]
+  },
+  {
+   "title": "クロノス",
+   "kind": "Single",
+   "date": "2013-03-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AF%E3%83%AD%E3%83%8E%E3%82%B9-single/1703972928"
+    }
+   ]
+  },
+  {
+   "title": "大和魂",
+   "kind": "EP",
+   "date": "2012-03-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%A7%E5%92%8C%E9%AD%82-ep/1703973036"
+    }
+   ]
+  },
+  {
+   "title": "RENEWAL OPEN-THE SELECTIONS-",
+   "kind": "Album",
+   "date": "2011-09-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/renewal-open-the-selections/1703973544"
+    }
+   ]
+  },
+  {
    "title": "ありがとう",
    "kind": "Single",
    "date": "2011-05-11",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86-single/1703977004"
+    }
+   ]
   },
   {
    "title": "落花流水",
    "kind": "Single",
    "date": "2010-07-07",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%90%BD%E8%8A%B1%E6%B5%81%E6%B0%B4-single/1703977391"
+    }
+   ]
   },
   {
    "title": "Angel Virgin",
    "kind": "Album",
    "date": "2009-04-22",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/angel-virgin/1703977987"
+    }
+   ]
   },
   {
    "title": "HAPPY LIFE",
    "kind": "Single",
    "date": "2007-09-05",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/happy-life-single/1704089092"
+    }
+   ]
   },
   {
    "title": "ROMANTIC FANTAGIC",
    "kind": "Album",
    "date": "2006-10-25",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/romantic-fantagic/1704088793"
+    }
+   ]
   },
   {
    "title": "SAVE ME",
    "kind": "Single",
    "date": "2006-04-05",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/save-me-single/1703977716"
+    }
+   ]
   },
   {
    "title": "Cruel",
    "kind": "Single",
    "date": "2005-09-07",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cruel-single/1704772191"
+    }
+   ]
   }
  ],
  "links": [
@@ -64,10 +275,224 @@
    "url": "https://x.com/hiroronyamato"
   },
   {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/460010260"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%92%8C%E5%A7%AB%E5%91%82%E6%9C%AA"
   }
  ],
  "updated": "2026-12-16",
- "deezer_tried": "2026-12-16"
+ "deezer_tried": "2026-12-16",
+ "apple_tried": "2026-12-17",
+ "apple_ids": [
+  460010260
+ ],
+ "tracks": {
+  "1836072644": [
+   "PASSING POINT",
+   "SAVE ME",
+   "YAMATO",
+   "モノクロ",
+   "落花流水",
+   "Gのうた",
+   "クロノス",
+   "虹",
+   "dejavu",
+   "SNOW ANGEL",
+   "今宵、無情",
+   "黒歴史",
+   "Twelve Night",
+   "アナザーヒーロー",
+   "明日きっとあなたに会いたい"
+  ],
+  "1740072826": [
+   "黒歴史",
+   "STEP BY STEP",
+   "明日きっとあなたに会いたい"
+  ],
+  "1643498369": [
+   "アナザーヒーロー",
+   "大丈夫",
+   "南国土佐を後にして"
+  ],
+  "1600692889": [
+   "sweet love 2022"
+  ],
+  "1591428414": [
+   "南国土佐を後にして (Rock ver.)"
+  ],
+  "1527949755": [
+   "Warm Voice",
+   "Gのうた",
+   "SPARK",
+   "月光ALIVE",
+   "Twelve Night",
+   "あの夏 向日葵 あなた",
+   "雨のような恋だった",
+   "卒業",
+   "星屑が織り成すラブレター",
+   "DOOR~恋する季節~",
+   "My way~暗闇の中の希望~"
+  ],
+  "1528917396": [
+   "モノクロ",
+   "桜吹雪",
+   "Yes!"
+  ],
+  "1315470216": [
+   "今宵、無情",
+   "brand new days!",
+   "ひとつだけ"
+  ],
+  "1147499662": [
+   "虹",
+   "君をリリース",
+   "Hikari"
+  ],
+  "1006529293": [
+   "dejavu(English ver)",
+   "HONEY",
+   "TOKYO Little Tripper",
+   "永遠に...",
+   "I miss you",
+   "「ありがとう」",
+   "Cruel",
+   "SNOW ANGEL",
+   "無限の彼方に",
+   "サヨナラ",
+   "手をつなごう",
+   "落花流水",
+   "SAVE ME",
+   "クロノス",
+   "sweet love"
+  ],
+  "942380941": [
+   "SNOW ANGEL",
+   "YAMATO",
+   "Night Leaves"
+  ],
+  "887292337": [
+   "dejavu",
+   "花芯",
+   "フレンズ",
+   "キセキ2014"
+  ],
+  "687237733": [
+   "TOKYO Little Tripper",
+   "片思いパラダイス",
+   "虹色のdriving",
+   "告白コンピューター",
+   "I miss you",
+   "Re:play",
+   "銀色のライオン",
+   "NARITA",
+   "HAPPY MERRY X'mas TIME",
+   "にちようび",
+   "瞬きの間も",
+   "Cruel",
+   "Free",
+   "SUGAR",
+   "ファンタジック ファンタスティック ハンター"
+  ],
+  "1703972928": [
+   "クロノス",
+   "サヨナラ",
+   "ヨイトマケの唄"
+  ],
+  "1703973036": [
+   "無限の彼方に",
+   "FUTURE",
+   "WINTER",
+   "いちごみるく☆きっす",
+   "恋の唄を聴かせて"
+  ],
+  "1703973544": [
+   "永遠に...",
+   "「ありがとう」",
+   "Hello",
+   "STARLIGHT",
+   "手をつなごう",
+   "WARNING",
+   "HAPPY LIFE",
+   "SAVE ME",
+   "Just love call you",
+   "落花流水"
+  ],
+  "1703977004": [
+   "「ありがとう」",
+   "Free",
+   "sweet love"
+  ],
+  "1703977391": [
+   "落花流水",
+   "銀色のライオン",
+   "ゴメンね..."
+  ],
+  "1703977987": [
+   "フライディ・チャイナタウン",
+   "STARLIGHT",
+   "TOKYO Little Tripper",
+   "Hello",
+   "HONEY",
+   "I miss you",
+   "Just love call you",
+   "Re:play",
+   "永遠に...",
+   "虹色のdriving",
+   "宇宙をかける天使"
+  ],
+  "1704089092": [
+   "HAPPY LIFE",
+   "HAPPY MERRY X'mas TIME"
+  ],
+  "1704088793": [
+   "NARITA",
+   "SAVE ME",
+   "ロッケンガールズ",
+   "手をつなごう",
+   "告白コンピュータ",
+   "瞬きの間も",
+   "にちようび",
+   "Cruel",
+   "ファンタジック ファンタスティック ハンター",
+   "キセキ"
+  ],
+  "1703977716": [
+   "SAVE ME",
+   "ラストサイエンス",
+   "SUGAR"
+  ],
+  "1704772191": [
+   "Cruel",
+   "WARNING",
+   "片思いパラダイス"
+  ]
+ },
+ "album_names": {
+  "1836072644": "",
+  "1740072826": "黒歴史",
+  "1643498369": "アナザーヒーロー",
+  "1600692889": "",
+  "1591428414": "南国土佐を後にして",
+  "1527949755": "",
+  "1528917396": "モノクロ",
+  "1315470216": "今宵、無情",
+  "1147499662": "虹",
+  "1006529293": "",
+  "942380941": "",
+  "887292337": "",
+  "687237733": "あすなろ",
+  "1703972928": "クロノス",
+  "1703973036": "大和魂",
+  "1703973544": "",
+  "1703977004": "「ありがとう」",
+  "1703977391": "落花流水",
+  "1703977987": "",
+  "1704089092": "",
+  "1704088793": "",
+  "1703977716": "",
+  "1704772191": ""
+ }
 }

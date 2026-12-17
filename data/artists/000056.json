@@ -1,12 +1,12 @@
 {
  "id": 56,
  "name": "高橋洋子",
- "kana": "たかはしようこ",
- "roma": "Takahashi Yoko",
+ "kana": "たかはし ようこ",
+ "roma": "Yoko Takahashi",
  "genres": [
   "ssw"
  ],
- "pref": null,
+ "pref": "東京都",
  "qid": "Q679797",
  "mbid": "7004bc31-23ee-4216-8d74-0d230e88079f",
  "added": "2026-12-16",
@@ -875,15 +875,15 @@
    "links": []
   }
  ],
- "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023078beb774ae28b8b7e2cbab",
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174ef0b9c3ddef88e133a83070c",
  "links": [
   {
    "type": "official",
-   "url": "http://king-cr.jp/artist/takahashi/"
+   "url": "http://www.geneon-ent.co.jp/rondorobe/music/takahashi/"
   },
   {
    "type": "official",
-   "url": "http://www.funkyjam.com/artist/takahashi/"
+   "url": "http://king-cr.jp/artist/takahashi/"
   },
   {
    "type": "x",
@@ -894,8 +894,16 @@
    "url": "https://www.instagram.com/yoko_takahashi_official/"
   },
   {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@yokotakahashiofficial"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/yokotakahashi.singer"
+  },
+  {
    "type": "spotify",
-   "url": "https://open.spotify.com/artist/2nAG63DejulV68hCheMnTA"
+   "url": "https://open.spotify.com/artist/2RSmBT9gH02j53dMSw982t"
   },
   {
    "type": "apple",
@@ -908,7 +916,281 @@
   {
    "type": "tidal",
    "url": "https://tidal.com/artist/22437279"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E6%A9%8B%E6%B4%8B%E5%AD%90_%28%E6%AD%8C%E6%89%8B%29"
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-17",
+ "tracks": {
+  "1683258227": [
+   "罪と罰 祈らざる者よ",
+   "Teardrops of hope",
+   "Final Call",
+   "what if?",
+   "罪と罰 祈らざる者よ Off Vocal Ver.",
+   "Teardrops of hope Off Vocal Ver.",
+   "Final Call Off Vocal Ver.",
+   "what if? Off Vocal Ver."
+  ],
+  "1657072618": [
+   "Teardrops of hope",
+   "Teardrops of hope off vocal ver."
+  ],
+  "1598308015": [
+   "Final Call",
+   "Final Call Off Vocal"
+  ],
+  "1581718287": [
+   "鷺巣詩郎 what if? 高橋洋子ver. 通常版"
+  ],
+  "1547390988": [
+   "にゃん酷なにゃんこのテーゼ"
+  ],
+  "1533023426": [
+   "心よ原始に戻れ 2020"
+  ],
+  "1492233215": [
+   "アンコ椿は恋の花"
+  ],
+  "1471963016": [
+   "残酷な天使のテーゼ MATSURI SPIRIT",
+   "残酷な天使のテーゼ MATSURI SPIRIT (off vocal ver.)"
+  ],
+  "1462860799": [
+   "赤き月",
+   "暫し空に祈りて",
+   "慟哭へのモノローグ",
+   "残酷な天使のテーゼ 2009VERSION",
+   "赤き月 (off vocal ver.)"
+  ],
+  "1549545977": [
+   "残酷な天使のテーゼ",
+   "魂のルフラン",
+   "残酷な天使のテーゼ (off vocal version)",
+   "魂のルフラン (off vocal version)"
+  ],
+  "1385158300": [
+   "残酷な天使のテーゼ (新世紀エヴァンゲリオン) [LIVE]"
+  ],
+  "1213228596": [
+   "TENSIONS - welcome to the stage",
+   "Who will know - furusato",
+   "Who will know - 2017",
+   "Who will know - snedronningen"
+  ],
+  "983860729": [
+   "残酷な天使のテーゼ",
+   "カリキュラマシーンのテーマ~3はキライ!",
+   "ひこうき雲",
+   "真赤なスカーフ",
+   "あなた",
+   "ははうえさま",
+   "ふしぎなメルモ",
+   "愛のバラード",
+   "夜明けのマイウェイ",
+   "魂のルフラン"
+  ],
+  "955748187": [
+   "真実の黙示録",
+   "新しい星",
+   "真実の黙示録 (Off Vocal Ver.)",
+   "新しい星 (Off Vocal Ver.)"
+  ],
+  "615188201": [
+   "暫し空に祈りて",
+   "宇宙の唄‐サークル・マインド‐",
+   "暫し空に祈りて (Off Vocal Version)",
+   "宇宙の唄‐サークル・マインド‐ (Off Vocal Version)"
+  ],
+  "376806917": [
+   "魂のルフラン (2010Version)",
+   "残酷な天使のテーゼ (2009VERSION)",
+   "コブラ",
+   "君をのせて",
+   "愛はブーメラン",
+   "炎のたからもの",
+   "Goodbye Day",
+   "光の天使",
+   "キャンティのうた",
+   "人間の証明のテーマ"
+  ],
+  "366262735": [
+   "慟哭へのモノローグ",
+   "AveMaria_2010",
+   "慟哭へのモノローグ (Off Vocal Version)",
+   "AveMaria_2010 (Off Vocal Version)"
+  ],
+  "313807413": [
+   "残酷な天使のテーゼ (2009VERSION)",
+   "FLY ME TO THE MOON (2009 VERSION)",
+   "One Little Wish",
+   "残酷な天使のテーゼ (2009 VERSION) [off vocal]",
+   "FLY ME TO THE MOON (2009 VERSION) [off vocal]",
+   "One Little Wish (off vocal)"
+  ],
+  "1655631096": [],
+  "1801637328": [
+   "蒼き炎",
+   "Change",
+   "蒼き炎 (Instrumental)",
+   "Change (Instrumental)"
+  ],
+  "258926435": [
+   "魂のルフラン",
+   "THANATOS-IF I CAN'T BE YOURS-",
+   "心よ原始に戻れ",
+   "THANATOS-IF I CAN'T BE YOURS- (Nine Years After Mix)",
+   "魂のルフラン (OFF VOCAL VERSION)"
+  ],
+  "1804659137": [
+   "Yoko's theme",
+   "夜明け生まれ来る少女",
+   "You are the one !(al version)",
+   "metamorphose",
+   "WING",
+   "恋のライセンス",
+   "TRAIN",
+   "My hope, Your hope",
+   "夜風の静寂",
+   "それは時にあなたを励まし、時に支えとなるもの",
+   "a little wish"
+  ],
+  "1804673545": [
+   "夜明け生まれ来る少女",
+   "You are the one!",
+   "夜明け生まれ来る少女(instrumental)",
+   "You are the one!(instrumental)"
+  ],
+  "1443110647": [
+   "WE’RE THE ONE",
+   "残酷な天使のテーゼ(REMIX FOR PEACE)",
+   "魂のルフラン(REMIX FOR PEACE)",
+   "FLY ME TO THE MOON~Night In Indigo BlueVersion~",
+   "我が心のマリア~MARIA~",
+   "Living with joy",
+   "ウェンディーの瞳",
+   "あの頃に待ち合わせよう",
+   "$1,000,000の恋",
+   "浅い夢",
+   "9月の卒業",
+   "ブルーの翼",
+   "Something in the Air",
+   "もう一度逢いたくて",
+   "P.S.I miss you"
+  ],
+  "1512870754": [
+   "L'ange de métamorphose",
+   "Je crois...",
+   "地球は歌ってる",
+   "Smile!Happy good day",
+   "コスモスに君と",
+   "心の翼",
+   "La Vie",
+   "碧い水の誘い",
+   "L'étoile du soir"
+  ],
+  "1445868776": [
+   "PROLOGUE OF HARMONIUM",
+   "WE’RE THE ONE",
+   "LET ME HEAR YOUR VOICE",
+   "HARMONY",
+   "GLORY",
+   "WATASHI WO MITSUKETE",
+   "FROM A DISTANCE",
+   "SEARCH AND FIND",
+   "TSUKI-USAGI",
+   "WINGS OF LOVE",
+   "A BIRTH",
+   "CRESCENT MOON",
+   "SLEEPING FOREST",
+   "ON THE EARTH"
+  ],
+  "260857160": [
+   "Prologue de Refrain",
+   "残酷な天使のテーゼ (Ambivalence Mix)",
+   "希望の空へ",
+   "予感 (Sounds of Reverie Mix)",
+   "幸せは罪の匂い (Alter Ego Mix)",
+   "FLY ME TO THE MOON (Touched by the Muse Mix)",
+   "Forbidden Gene",
+   "LOVE ANTIQUE",
+   "心よ原始に戻れ (Sublimation Mix)",
+   "無限抱擁 (Return to Dew Mix)",
+   "眩惑の海から",
+   "魂のルフラン (Tabris Mix)",
+   "Epilogue de These",
+   "FLY ME TO THE MOON (On the Street)"
+  ],
+  "258928891": [
+   "魂のルフラン",
+   "心よ原始に戻れ",
+   "魂のルフラン (OFF VOCAL VERSION)",
+   "心よ原始に戻れ (OFF VOCAL VERSION)"
+  ],
+  "258927911": [
+   "残酷な天使のテーゼ",
+   "FLY ME TO THE MOON"
+  ],
+  "258926789": [
+   "残酷な天使のテーゼ",
+   "月の迷宮",
+   "残酷な天使のテーゼ (OFF VOCAL Version)",
+   "月の迷宮 (OFF VOCAL Version)"
+  ],
+  "258927290": [
+   "FLY ME TO THE MOON",
+   "FLY ME TO THE MOON (4 BEAT VERSION)",
+   "FLY ME TO THE MOON (OFF VOCAL Version)",
+   "FLY ME TO THE MOON (4 BEAT OFF VOCAL VERSION)"
+  ],
+  "1720676108": [
+   "太陽に抱かれて",
+   "$1,000,000の恋 (アルバム・バージョン)",
+   "ムーンラート・エピキュリアン",
+   "あの頃に待ち合わせよう",
+   "神様のいたずら",
+   "Non Non Lover",
+   "地球の丘でダンスをしましょう",
+   "私をみつけて",
+   "未来がなつかしい",
+   "涙がこぼれる",
+   "浅い夢"
+  ]
+ },
+ "album_names": {
+  "1683258227": "",
+  "1657072618": "",
+  "1598308015": "",
+  "1581718287": "鷺巣詩郎 what if? 高橋洋子ver. 通常版",
+  "1547390988": "にゃん酷なにゃんこのテーゼ",
+  "1533023426": "心よ原始に戻れ 2020",
+  "1492233215": "アンコ椿は恋の花",
+  "1471963016": "残酷な天使のテーゼ MATSURI SPIRIT",
+  "1462860799": "",
+  "1549545977": "残酷な天使のテーゼ/魂のルフラン",
+  "1385158300": "熱烈!アニソン魂 THE LEGEND 不朽の名作TVアニメシリーズ「新世紀エヴァンゲリオン」(LIVE)",
+  "1213228596": "",
+  "983860729": "",
+  "955748187": "真実の黙示録",
+  "615188201": "暫し空に祈りて",
+  "376806917": "",
+  "366262735": "慟哭へのモノローグ",
+  "313807413": "残酷な天使のテーゼ 2009VERSION",
+  "1655631096": "",
+  "1801637328": "蒼き炎",
+  "258926435": "魂のルフラン/THANATOS",
+  "1804659137": "それは時にあなたを励まし、時に支えとなるもの",
+  "1804673545": "夜明け生まれ来る少女",
+  "1443110647": "ゴールデン☆ベスト 高橋洋子",
+  "1512870754": "",
+  "1445868776": "",
+  "260857160": "",
+  "258928891": "魂のルフラン/心よ原始に戻れ",
+  "258927911": "残酷な天使のテーゼ/FLY ME TO THE MOON",
+  "258926789": "残酷な天使のテーゼ",
+  "258927290": "",
+  "1720676108": "私をみつけて"
+ }
 }

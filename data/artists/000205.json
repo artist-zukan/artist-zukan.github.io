@@ -12,16 +12,65 @@
  "added": "2026-12-16",
  "releases": [
   {
+   "title": "特別なMerry Christmas (feat. あかり)",
+   "kind": "Album",
+   "date": "2026-11-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%89%B9%E5%88%A5%E3%81%AAmerry-christmas-feat-%E3%81%82%E3%81%8B%E3%82%8A/6833743872"
+    }
+   ]
+  },
+  {
+   "title": "夢想未来",
+   "kind": "Single",
+   "date": "2026-07-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%A2%E6%83%B3%E6%9C%AA%E6%9D%A5-single/6784661540"
+    }
+   ]
+  },
+  {
    "title": "ふたりの夏物語",
    "kind": "Single",
    "date": "2026-06-15",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%B5%E3%81%9F%E3%82%8A%E3%81%AE%E5%A4%8F%E7%89%A9%E8%AA%9E-single/6772972354"
+    }
+   ]
   },
   {
    "title": "M.A. FORTY / FORWARD [T]",
    "kind": "Album",
    "date": "2026",
    "links": []
+  },
+  {
+   "title": "僕等のクリスマス〜聖なる夜の贈り物〜",
+   "kind": "Single",
+   "date": "2024-11-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%83%95%E7%AD%89%E3%81%AE%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9-%E8%81%96%E3%81%AA%E3%82%8B%E5%A4%9C%E3%81%AE%E8%B4%88%E3%82%8A%E7%89%A9-single/1778749715"
+    }
+   ]
+  },
+  {
+   "title": "愛のDANCE WAVES (feat. Rick Life)",
+   "kind": "Single",
+   "date": "2022-08-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%84%9B%E3%81%AEdance-waves-feat-rick-life-single/1642451142"
+    }
+   ]
   },
   {
    "title": "時代が泣いている",
@@ -39,16 +88,60 @@
    ]
   },
   {
+   "title": "離さない/Again",
+   "kind": "Single",
+   "date": "2014-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%9B%A2%E3%81%95%E3%81%AA%E3%81%84-again-single/1660173337"
+    }
+   ]
+  },
+  {
+   "title": "Necessary (+2) [2015 Remaster]",
+   "kind": "Album",
+   "date": "1989-05-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/necessary-2-2015-remaster/1674086660"
+    }
+   ]
+  },
+  {
    "title": "NECESSARY",
    "kind": "Album",
    "date": "1989-05-21",
    "links": []
   },
   {
+   "title": "Fuzzy (2015 Remaster)",
+   "kind": "Album",
+   "date": "1988-09-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fuzzy-2015-remaster/1674090112"
+    }
+   ]
+  },
+  {
    "title": "FUZZY",
    "kind": "Album",
    "date": "1988-09-21",
    "links": []
+  },
+  {
+   "title": "Masahito Arai (+1) [2015 Remaster]",
+   "kind": "Album",
+   "date": "1987-10-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/masahito-arai-1-2015-remaster/1674089903"
+    }
+   ]
   },
   {
    "title": "MASAHITO ARAI",
@@ -78,6 +171,10 @@
    "url": "https://x.com/masahitoarai"
   },
   {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/259018672"
+  },
+  {
    "type": "deezer",
    "url": "https://www.deezer.com/artist/93005582"
   }
@@ -86,5 +183,88 @@
  "deezer_tried": "2026-12-16",
  "deezer_id": 93005582,
  "jp_titles": {},
- "icon": "https://cdn-images.dzcdn.net/images/artist/c4a2e3d97071b843b00abaeeefcfdc2d/250x250-000000-80-0-0.jpg"
+ "icon": "https://cdn-images.dzcdn.net/images/artist/c4a2e3d97071b843b00abaeeefcfdc2d/250x250-000000-80-0-0.jpg",
+ "apple_tried": "2026-12-17",
+ "apple_ids": [
+  259018672
+ ],
+ "tracks": {
+  "6833743872": [
+   "特別なMerry Christmas (feat. あかり)"
+  ],
+  "6784661540": [
+   "夢想未来"
+  ],
+  "6772972354": [
+   "ふたりの夏物語"
+  ],
+  "1778749715": [
+   "僕等のクリスマス〜聖なる夜の贈り物〜"
+  ],
+  "1642451142": [
+   "愛のDANCE WAVES (feat. Rick Life)"
+  ],
+  "1688405280": [
+   "時代が泣いている"
+  ],
+  "1660173337": [
+   "離さない",
+   "Again"
+  ],
+  "1674086660": [
+   "ナイト ミラージュ (2015 Remaster)",
+   "ダウトゲーム (2015 Remaster)",
+   "MISS YOU (2015 Remaster)",
+   "B級喜劇 (2015 Remaster)",
+   "片思いのバースデイ (2015 Remaster)",
+   "君 (2015 Remaster)",
+   "12時すぎのシンデレラ (2015 Remaster)",
+   "Lonely Girl (2015 Remaster)",
+   "河のように (2015 Remaster)",
+   "伝言 (2015 Remaster)",
+   "悲しすぎるほどに (2015 Remaster)",
+   "Those Were The Days (2015 Remaster)"
+  ],
+  "1674090112": [
+   "HIS (2015 Remaster)",
+   "素敵にテイスティ (2015 Remaster)",
+   "とまどい (2015 Remaster)",
+   "街にガラスの雨 (レイン) [2015 Remaster]",
+   "バックギャモンなんていかが? (2015 Remaster)",
+   "ラザニアの悪女 (2015 Remaster)",
+   "9番ホールで微笑みを (2015 Remaster)",
+   "MISS PRETENDER (2015 Remaster)",
+   "彼女はNO BRAND (2015 Remaster)",
+   "BOUQUET (2015 Remaster)"
+  ],
+  "1674089903": [
+   "君は今... (2015 Remaster)",
+   "夢にリザーブ (2015 Remaster)",
+   "ムーンレディ (2015 Remaster)",
+   "モーニング・サブウェイ (2015 Remaster)",
+   "やさしさの中へ (2015 Remaster)",
+   "ローリング・ハート (2015 Remaster)",
+   "冬のフォトグラフ (2015 Remaster)",
+   "ダンス、ダンス、ダンス (2015 Remaster)",
+   "ラブレア (2015 Remaster)",
+   "ラブ (2015 Remaster)",
+   "LOVE (English Version) [2015 Remaster]"
+  ],
+  "1688399912": [
+   "アニメじゃない ～夢を忘れた古い地球人よ～"
+  ]
+ },
+ "album_names": {
+  "6833743872": "特別なMerry Christmas (feat. あかり)",
+  "6784661540": "夢想未来",
+  "6772972354": "ふたりの夏物語",
+  "1778749715": "僕等のクリスマス〜聖なる夜の贈り物〜",
+  "1642451142": "愛のDANCE WAVES",
+  "1688405280": "時代が泣いている",
+  "1660173337": "離さない/Again",
+  "1674086660": "",
+  "1674090112": "",
+  "1674089903": "",
+  "1688399912": "アニメじゃない～夢を忘れた古い地球人よ"
+ }
 }

@@ -1,0 +1,584 @@
+{
+ "id": 289,
+ "added": "2026-12-17",
+ "genres": [
+  "ssw"
+ ],
+ "qid": "Q137834100",
+ "submitted_links": [
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1281173196"
+  }
+ ],
+ "fixed": {
+  "name": "Foi"
+ },
+ "mbid": "33e03d01-93b7-41a7-8439-1d597ea491a8",
+ "name": "Foi",
+ "roma": "Foi",
+ "kana": null,
+ "pref": null,
+ "releases": [
+  {
+   "title": "Tokyo hi-lite",
+   "kind": "Single",
+   "date": "2026-12-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tokyo-hi-lite-single/6833369870"
+    }
+   ]
+  },
+  {
+   "title": "花遊記 (Chinese ver.)",
+   "kind": "Single",
+   "date": "2026-09-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%8A%B1%E9%81%8A%E8%A8%98-chinese-ver-single/6802660643"
+    }
+   ]
+  },
+  {
+   "title": "Kiminokuni",
+   "kind": "Single",
+   "date": "2026-05-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kiminokuni-single/1895595990"
+    }
+   ]
+  },
+  {
+   "title": "Rondo",
+   "kind": "Album",
+   "date": "2026-02-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6SS1xn4JNWWU5Oq9eSHE3Q"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/sg/album/1868891712"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_lgy7eyvIrzb9zvhIJCg2ZjJ_sFhL9dpR0"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.com/albums/B0GGP3FK2Q"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/897083682"
+    }
+   ]
+  },
+  {
+   "title": "スローモーション",
+   "kind": "Single",
+   "date": "2025-12-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7kAynoXGAw5mR5LNuvCKxD"
+    }
+   ]
+  },
+  {
+   "title": "Calling",
+   "kind": "Single",
+   "date": "2025-12-03",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/14cpZqduLlAIOhIVaRTn3m"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1851981697"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/853606782"
+    }
+   ]
+  },
+  {
+   "title": "Massara",
+   "kind": "Single",
+   "date": "2025-09-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/massara-single/1837085161"
+    }
+   ]
+  },
+  {
+   "title": "Fuzzy Boy",
+   "kind": "Single",
+   "date": "2025-06-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fuzzy-boy-single/1816852894"
+    }
+   ]
+  },
+  {
+   "title": "NO ONE",
+   "kind": "Single",
+   "date": "2025-02-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3cSUyAcviTlsOEoGEbS4dR"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1790419018"
+    }
+   ]
+  },
+  {
+   "title": "花遊記",
+   "kind": "Single",
+   "date": "2024-08-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0xUakY1nWs121ntMz9TfI2"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1759034036"
+    }
+   ]
+  },
+  {
+   "title": "Maybe I don't need you",
+   "kind": "Single",
+   "date": "2024-04-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0FV974iBP20KqULv0VHsYs"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1737128262"
+    }
+   ]
+  },
+  {
+   "title": "MAD",
+   "kind": "Single",
+   "date": "2023-11-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mad-single/1712624205"
+    }
+   ]
+  },
+  {
+   "title": "Night Glow (feat. salto)",
+   "kind": "Single",
+   "date": "2023-07-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/night-glow-feat-salto-single/1692304038"
+    }
+   ]
+  },
+  {
+   "title": "Night Glow",
+   "kind": "Single",
+   "date": "2023-07-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6BCy2idQBee3vn87C51xjA"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1692304038"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/452750525"
+    }
+   ]
+  },
+  {
+   "title": "Blue Flu",
+   "kind": "Single",
+   "date": "2023-03-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/blue-flu-single/1675208621"
+    }
+   ]
+  },
+  {
+   "title": "后会无期 ～さよなら ～",
+   "kind": "Single",
+   "date": "2023-02-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%90%8E%E4%BC%9A%E6%97%A0%E6%9C%9F-%E3%81%95%E3%82%88%E3%81%AA%E3%82%89-single/1670564689"
+    }
+   ]
+  },
+  {
+   "title": "さよなら",
+   "kind": "Single",
+   "date": "2022-11-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%95%E3%82%88%E3%81%AA%E3%82%89-single/1653910005"
+    }
+   ]
+  },
+  {
+   "title": "Countman (Chinese ver.)",
+   "kind": "Single",
+   "date": "2022-06-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/countman-chinese-ver-single/1626413412"
+    }
+   ]
+  },
+  {
+   "title": "HER",
+   "kind": "Album",
+   "date": "2022-05-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/64WGXusBvhOljpqw8ZvBku"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1619489876"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000011/4580789467394/"
+    }
+   ]
+  },
+  {
+   "title": "BOYFRIEND (Chinese version)",
+   "kind": "Single",
+   "date": "2022-03-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/boyfriend-chinese-version-single/1611179387"
+    }
+   ]
+  },
+  {
+   "title": "BOYFRIEND",
+   "kind": "Single",
+   "date": "2022-03-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/boyfriend-single/1609844835"
+    }
+   ]
+  },
+  {
+   "title": "FLASH POINT Ⅱ",
+   "kind": "Single",
+   "date": "2021-10-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/flash-point-single/1590137838"
+    }
+   ]
+  },
+  {
+   "title": "Basara",
+   "kind": "Single",
+   "date": "2021-09-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/basara-single/1580693411"
+    }
+   ]
+  },
+  {
+   "title": "SEEKER",
+   "kind": "Single",
+   "date": "2021-05-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/71r8ampCxCoKOZnFnwkCPF"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1566125371"
+    }
+   ]
+  },
+  {
+   "title": "Don‘t play the love song (prod. TiMT)",
+   "kind": "Single",
+   "date": "2021-02-10",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=BIyw0xOpLZ4"
+    },
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5Grp5atlx8yyj0XYTX5WBx"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1549534320"
+    }
+   ]
+  },
+  {
+   "title": "Don't Play the Love Song",
+   "kind": "Single",
+   "date": "2021-02-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dont-play-the-love-song-single/1549534320"
+    }
+   ]
+  },
+  {
+   "title": "Swim in your eyes (Prod.Shin Sakiura)",
+   "kind": "Single",
+   "date": "2020-08-12",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7h0LRPi3efIZA9kqZtsWjX"
+    }
+   ]
+  },
+  {
+   "title": "Swim in Your Eyes",
+   "kind": "Single",
+   "date": "2020-08-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/swim-in-your-eyes-single/1524730867"
+    }
+   ]
+  },
+  {
+   "title": "Bad Friend",
+   "kind": "Single",
+   "date": "2020-02-14",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4Hxg7TQLmxVX5BfQoYgrB0"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bad-friend-single/1498243520"
+    }
+   ]
+  },
+  {
+   "title": "FLASH POINT",
+   "kind": "EP",
+   "date": "2019-02-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2yw7Soh8GSDiQzMZDkmu8P"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/flash-point-single/1550727681"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174084707a85383359d2d5b9a36",
+ "links": [
+  {
+   "type": "fanclub",
+   "url": "https://foi.bitfan.id/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/Foi127"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/Foi_staff"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/foi_0.0/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCrgHUIr5Ly9IudkdN1P6mfQ"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/395MrZuV4ZaUrn1QUPu8FB"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1281173196"
+  }
+ ],
+ "updated": "2026-12-17",
+ "tracks": {
+  "6833369870": [
+   "Tokyo hi-lite"
+  ],
+  "6802660643": [
+   "花遊記 (Chinese ver.)"
+  ],
+  "1895595990": [
+   "君の国"
+  ],
+  "1868891712": [
+   "ファジーボーイ",
+   "横顔",
+   "NO ONE (feat. A.G.O)",
+   "Maybe I don’t need you",
+   "Last song (feat. Young Kee)",
+   "まっさら",
+   "MAD (feat. Gimgigam)",
+   "Ghostwriter",
+   "Calling",
+   "Night Glow (feat. salto)",
+   "花遊記"
+  ],
+  "1851981697": [
+   "Calling"
+  ],
+  "1837085161": [
+   "まっさら"
+  ],
+  "1816852894": [
+   "ファジーボーイ"
+  ],
+  "1790419018": [
+   "NO ONE"
+  ],
+  "1759034036": [
+   "花遊記"
+  ],
+  "1737128262": [
+   "Maybe I don't need you"
+  ],
+  "1712624205": [
+   "MAD"
+  ],
+  "1692304038": [
+   "Night Glow (feat. salto)"
+  ],
+  "1675208621": [
+   "Blue Flu"
+  ],
+  "1670564689": [
+   "后会无期 ～さよなら ～"
+  ],
+  "1653910005": [
+   "さよなら"
+  ],
+  "1626413412": [
+   "Countman (Chinese ver.)"
+  ],
+  "1619489876": [
+   "HER… (Intro)",
+   "Countman",
+   "FLASH POINT Ⅱ",
+   "Nobody Else (feat. VivaOla)",
+   "DON'T PLAY THE LOVE SONG",
+   "婆娑羅",
+   "不可抗力",
+   "BOYFRIEND",
+   "愛"
+  ],
+  "1611179387": [
+   "BOYFRIEND (Chinese version)"
+  ],
+  "1609844835": [
+   "BOYFRIEND"
+  ],
+  "1590137838": [
+   "FLASH POINT Ⅱ"
+  ],
+  "1580693411": [
+   "婆娑羅"
+  ],
+  "1566125371": [
+   "SEEKER"
+  ],
+  "1549534320": [
+   "Don't play the love song"
+  ],
+  "1524730867": [
+   "Swim in your eyes"
+  ],
+  "1498243520": [
+   "Bad Friend"
+  ],
+  "1550727681": [
+   "FLASH POINT"
+  ]
+ },
+ "album_names": {
+  "6833369870": "",
+  "6802660643": "花遊記 (Chinese ver.)",
+  "1895595990": "君の国",
+  "1868891712": "",
+  "1851981697": "",
+  "1837085161": "まっさら",
+  "1816852894": "ファジーボーイ",
+  "1790419018": "",
+  "1759034036": "花遊記",
+  "1737128262": "",
+  "1712624205": "",
+  "1692304038": "",
+  "1675208621": "",
+  "1670564689": "后会无期 ～さよなら ～",
+  "1653910005": "さよなら",
+  "1626413412": "",
+  "1619489876": "",
+  "1611179387": "",
+  "1609844835": "",
+  "1590137838": "",
+  "1580693411": "婆娑羅",
+  "1566125371": "",
+  "1549534320": "",
+  "1524730867": "",
+  "1498243520": "",
+  "1550727681": ""
+ }
+}

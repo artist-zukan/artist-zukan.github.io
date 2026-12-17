@@ -264,5 +264,85 @@
  "updated": "2026-12-16",
  "deezer_tried": "2026-12-16",
  "deezer_id": 4625765,
- "jp_titles": {}
+ "jp_titles": {},
+ "tracks": {
+  "1794158401": [
+   "Hey phone"
+  ],
+  "1697310943": [
+   "BANKA",
+   "Miracle",
+   "Told U So",
+   "Hilight (feat. 5Lack)",
+   "Water lily",
+   "85",
+   "P.Y.L",
+   "Dream Play Sick",
+   "Wander Lust",
+   "Strobo",
+   "Ace",
+   "BRAIN DRAIN (Linn Mori Remix)"
+  ],
+  "1697302758": [
+   "BANKA"
+  ],
+  "1697300100": [
+   "Miracle"
+  ],
+  "1697316292": [
+   "Miracle",
+   "Told U So",
+   "Hilight (feat. 5Lack)",
+   "Water lily",
+   "85",
+   "P.Y.L",
+   "Dream Play Sick",
+   "Wander Lust",
+   "Strobo",
+   "Ace",
+   "BRAIN DRAIN (Linn Mori Remix)"
+  ],
+  "1697305578": [
+   "Told U So"
+  ],
+  "1697304163": [
+   "Hilight (feat. 5lack) [Extended Version]"
+  ],
+  "1697310604": [
+   "Water lily"
+  ],
+  "1697302449": [
+   "BRAIN DRAIN",
+   "AIWAGUMA",
+   "PLANETARIAN",
+   "MAHOROBA",
+   "BEEHIVE",
+   "DANCE",
+   "Γ",
+   "FINGER PRINT",
+   "LYNCH",
+   "UN&DO",
+   "GASSHOW",
+   "INEMURI",
+   "ESPECIALLY",
+   "BIRDIE",
+   "HIRUNO HOSHI"
+  ],
+  "1697305141": [
+   "BRAIN DRAIN",
+   "MAHOROBA"
+  ]
+ },
+ "album_names": {
+  "1794158401": "",
+  "1697310943": "",
+  "1697302758": "",
+  "1697300100": "",
+  "1697316292": "",
+  "1697305578": "",
+  "1697304163": "",
+  "1697310604": "",
+  "1697302449": "",
+  "1697305141": ""
+ }
 }

@@ -12,10 +12,70 @@
  "added": "2026-12-16",
  "releases": [
   {
+   "title": "春曇り feat.Ran",
+   "kind": "Single",
+   "date": "2024-04-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%98%A5%E6%9B%87%E3%82%8A-feat-ran-single/1740671870"
+    }
+   ]
+  },
+  {
+   "title": "何者 ～十年十色～",
+   "kind": "Album",
+   "date": "2023-07-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%BD%95%E8%80%85-%E5%8D%81%E5%B9%B4%E5%8D%81%E8%89%B2/1689999997"
+    }
+   ]
+  },
+  {
+   "title": "Free (feat. Yamazaki Aoi)",
+   "kind": "Single",
+   "date": "2022-09-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/free-feat-yamazaki-aoi-single/1643686611"
+    }
+   ]
+  },
+  {
+   "title": "I can't tell you (feat. 和久井沙良)",
+   "kind": "Single",
+   "date": "2022-08-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-cant-tell-you-feat-%E5%92%8C%E4%B9%85%E4%BA%95%E6%B2%99%E8%89%AF-single/1639501153"
+    }
+   ]
+  },
+  {
    "title": "I’m Here",
    "kind": "EP",
    "date": "2022-04-06",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/im-here-ep/1616613658"
+    }
+   ]
+  },
+  {
+   "title": "Do you love me?",
+   "kind": "Single",
+   "date": "2022-03-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/do-you-love-me-single/1612241289"
+    }
+   ]
   },
   {
    "title": "しおりごと —BEST—",
@@ -24,22 +84,54 @@
    "links": []
   },
   {
+   "title": "しおりごと",
+   "kind": "Album",
+   "date": "2018-01-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%97%E3%81%8A%E3%82%8A%E3%81%94%E3%81%A8-best/1693762740"
+    }
+   ]
+  },
+  {
    "title": "さよなら私の恋心",
    "kind": "Single",
    "date": "2017-09-06",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%95%E3%82%88%E3%81%AA%E3%82%89%E7%A7%81%E3%81%AE%E6%81%8B%E5%BF%83-single/1278794224"
+    }
+   ]
   },
   {
    "title": "ファインダーの向こう",
    "kind": "Album",
    "date": "2016-11-30",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%95%E3%82%A1%E3%82%A4%E3%83%B3%E3%83%80%E3%83%BC%E3%81%AE%E5%90%91%E3%81%93%E3%81%86/1179652582"
+    }
+   ]
   },
   {
    "title": "あたしはあたしのままで / 恋の中",
    "kind": "Single",
    "date": "2016-06-29",
    "links": []
+  },
+  {
+   "title": "あたしはあたしのままで",
+   "kind": "Single",
+   "date": "2016-06-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%81%9F%E3%81%97%E3%81%AF%E3%81%82%E3%81%9F%E3%81%97%E3%81%AE%E3%81%BE%E3%81%BE%E3%81%A7-single/1127148308"
+    }
+   ]
   },
   {
    "title": "恋の中",
@@ -60,7 +152,12 @@
    "title": "隣の行方",
    "kind": "Single",
    "date": "2016-02-10",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%9A%A3%E3%81%AE%E8%A1%8C%E6%96%B9-single/1080544956"
+    }
+   ]
   },
   {
    "title": "ハローグッバイ",
@@ -77,7 +174,12 @@
    "title": "ありがとう",
    "kind": "Single",
    "date": "2015-03-18",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86-single/972577217"
+    }
+   ]
   },
   {
    "title": "絶対",
@@ -98,31 +200,56 @@
    "title": "しおり",
    "kind": "Album",
    "date": "2014-03-26",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%97%E3%81%8A%E3%82%8A/834713875"
+    }
+   ]
   },
   {
    "title": "今 ここにいる",
    "kind": "Single",
    "date": "2014-02-12",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%BB%8A-%E3%81%93%E3%81%93%E3%81%AB%E3%81%84%E3%82%8B-single/807902914"
+    }
+   ]
   },
   {
    "title": "ひとりごと",
    "kind": "Single",
    "date": "2013-11-13",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%B2%E3%81%A8%E3%82%8A%E3%81%94%E3%81%A8-single/730752633"
+    }
+   ]
   },
   {
    "title": "Don’t Cry",
    "kind": "Single",
    "date": "2013-07-10",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dont-cry-single/666771075"
+    }
+   ]
   },
   {
    "title": "ゆれるユレル",
    "kind": "Single",
    "date": "2013-04-17",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%86%E3%82%8C%E3%82%8B%E3%83%A6%E3%83%AC%E3%83%AB-single/1693739482"
+    }
+   ]
   }
  ],
  "links": [
@@ -147,10 +274,169 @@
    "url": "https://www.youtube.com/channel/UC8-TpuwaJF7s_9MeOlVhUVA"
   },
   {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/630985706"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%B1%B1%E8%A9%A9%E7%B9%94"
   }
  ],
  "updated": "2026-12-16",
- "deezer_tried": "2026-12-16"
+ "deezer_tried": "2026-12-16",
+ "apple_tried": "2026-12-17",
+ "apple_ids": [
+  630985706
+ ],
+ "tracks": {
+  "1740671870": [
+   "春曇り feat.Ran",
+   "ゆらり",
+   "Free ～16 Strings ver～"
+  ],
+  "1689999997": [
+   "何者",
+   "Spotlight",
+   "夜の魔法",
+   "あなたに",
+   "Hate you",
+   "Keep me by your side",
+   "約束",
+   "Free (feat. 山崎あおい)",
+   "I can't tell you (feat. 和久井沙良)"
+  ],
+  "1643686611": [
+   "Free (feat. ヤマザキアオイ)"
+  ],
+  "1639501153": [
+   "I can't tell you (feat. 和久井沙良)"
+  ],
+  "1616613658": [
+   "Smile for you",
+   "New",
+   "ミルクティー",
+   "帰り道",
+   "ワンルーム",
+   "Do you love me?"
+  ],
+  "1612241289": [
+   "Do you love me?"
+  ],
+  "1693762740": [
+   "ゆれるユレル",
+   "Don't Cry",
+   "ひとりごと",
+   "今 ここにいる",
+   "絶対",
+   "ありがとう",
+   "隣の行方",
+   "もう、行かなくちゃ。",
+   "あたしはあたしのままで",
+   "恋の中",
+   "糸",
+   "Snow Smile",
+   "さよなら私の恋心",
+   "だからさ～acoustic version～"
+  ],
+  "1278794224": [
+   "さよなら私の恋心",
+   "らくがきちょう"
+  ],
+  "1179652582": [
+   "あたしはあたしのままで",
+   "Snow Smile",
+   "恋の中",
+   "糸",
+   "四丁目の交差点",
+   "Sweet Road",
+   "もう、行かなくちゃ。",
+   "名前のない手紙",
+   "部屋でのはなし。",
+   "LIFE",
+   "隣の行方"
+  ],
+  "1127148308": [
+   "あたしはあたしのままで"
+  ],
+  "1105846229": [
+   "恋の中"
+  ],
+  "1080544956": [
+   "隣の行方",
+   "もう、行かなくちゃ。"
+  ],
+  "1001426248": [
+   "Winding Road",
+   "sunny day",
+   "絶対",
+   "Dear friend",
+   "好きなのに",
+   "気まぐれ",
+   "きらきら",
+   "分かってるよ Band ver.",
+   "しおりのR&R",
+   "ありがとう",
+   "フィルム",
+   "Hello"
+  ],
+  "972577217": [
+   "ありがとう",
+   "シャボン玉みたいに"
+  ],
+  "940539137": [
+   "絶対",
+   "分かってるよ"
+  ],
+  "834713875": [
+   "Looking to the sky",
+   "ゆれるユレル",
+   "今 ここにいる",
+   "「大丈夫」だって",
+   "たんぽぽ",
+   "Everybody say yeah",
+   "午後3時",
+   "ひとりごと",
+   "17歳の夏",
+   "だからさ",
+   "Don’t Cry"
+  ],
+  "807902914": [
+   "今  ここにいる",
+   "ピアノ"
+  ],
+  "730752633": [
+   "ひとりごと",
+   "イージュー★ライダー"
+  ],
+  "666771075": [
+   "Don't Cry",
+   "ありったけの愛"
+  ],
+  "1693739482": [
+   "ゆれるユレル",
+   "現在地"
+  ]
+ },
+ "album_names": {
+  "1740671870": "春曇り feat.Ran",
+  "1689999997": "何者 ～十年十色～",
+  "1643686611": "Free (feat. ヤマザキアオイ)",
+  "1639501153": "I can't tell you (feat. 和久井沙良)",
+  "1616613658": "",
+  "1612241289": "",
+  "1693762740": "しおりごと",
+  "1278794224": "さよなら私の恋心",
+  "1179652582": "ファインダーの向こう",
+  "1127148308": "あたしはあたしのままで",
+  "1105846229": "恋の中",
+  "1080544956": "隣の行方",
+  "1001426248": "ハローグッバイ",
+  "972577217": "ありがとう",
+  "940539137": "絶対",
+  "834713875": "しおり",
+  "807902914": "今  ここにいる",
+  "730752633": "ひとりごと",
+  "666771075": "",
+  "1693739482": "ゆれるユレル"
+ }
 }

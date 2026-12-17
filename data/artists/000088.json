@@ -12,6 +12,17 @@
  "added": "2026-12-16",
  "releases": [
   {
+   "title": "yellow BEAR",
+   "kind": "Album",
+   "date": "2026-03-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yellow-bear/1861668591"
+    }
+   ]
+  },
+  {
    "title": "yone's BODY & SOUL",
    "kind": "Album",
    "date": "2025-03-24",
@@ -89,10 +100,48 @@
    ]
   },
   {
+   "title": "blue HIPPOPOTAMUS",
+   "kind": "Album",
+   "date": "2024-05-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/blue-hippopotamus/1731322106"
+    }
+   ]
+  },
+  {
+   "title": "black LION",
+   "kind": "Album",
+   "date": "2023-03-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/black-lion/1665882981"
+    }
+   ]
+  },
+  {
+   "title": "purple PENGUIN",
+   "kind": "Album",
+   "date": "2022-01-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/purple-penguin/1597714595"
+    }
+   ]
+  },
+  {
    "title": "green GIRAFFE",
    "kind": "Album",
    "date": "2021-01-20",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/green-giraffe/1542155014"
+    }
+   ]
   },
   {
    "title": "pink ELEPHANT",
@@ -113,7 +162,12 @@
    "title": "analog",
    "kind": "Album",
    "date": "2019-01-23",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/analog/1449089224"
+    }
+   ]
   },
   {
    "title": "smoky rich",
@@ -131,58 +185,224 @@
    ]
   },
   {
+   "title": "ALL I WANT IS YOU -very merry christmas-",
+   "kind": "Single",
+   "date": "2016-11-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/all-i-want-is-you-very-merry-christmas-single/1168525206"
+    }
+   ]
+  },
+  {
    "title": "switch",
    "kind": "Album",
    "date": "2016-02-03",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/switch/1071012547"
+    }
+   ]
   },
   {
    "title": "うたびと",
    "kind": "Album",
    "date": "2015-08-26",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%86%E3%81%9F%E3%81%B3%E3%81%A8/1023265255"
+    }
+   ]
+  },
+  {
+   "title": "贈り物",
+   "kind": "Single",
+   "date": "2015-01-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%B4%88%E3%82%8A%E7%89%A9-single/957625853"
+    }
+   ]
+  },
+  {
+   "title": "「好き」",
+   "kind": "Single",
+   "date": "2015-01-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A5%BD%E3%81%8D-single/957632047"
+    }
+   ]
   },
   {
    "title": "streamline",
    "kind": "Album",
    "date": "2015-01-21",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/streamline/972998467"
+    }
+   ]
   },
   {
    "title": "rough lux",
    "kind": "Album",
    "date": "2014-02-12",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rough-lux/805475816"
+    }
+   ]
   },
   {
    "title": "sTYle72",
    "kind": "Album",
    "date": "2013-02-13",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/style72/596671613"
+    }
+   ]
   },
   {
    "title": "through you",
    "kind": "Album",
    "date": "2012-06-27",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/through-you/535382147"
+    }
+   ]
   },
   {
    "title": "sensitive sources",
    "kind": "Album",
    "date": "2009-10-21",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sensitive-sources/1443272422"
+    }
+   ]
+  },
+  {
+   "title": "Superwoman/Superman",
+   "kind": "Single",
+   "date": "2009-03-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/superwoman-superman-single/1445317593"
+    }
+   ]
+  },
+  {
+   "title": "One Love -No Question-",
+   "kind": "Single",
+   "date": "2008-10-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/one-love-no-question-single/1445292417"
+    }
+   ]
+  },
+  {
+   "title": "the ultimate collection",
+   "kind": "Album",
+   "date": "2008-10-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-ultimate-collection/291890097"
+    }
+   ]
+  },
+  {
+   "title": "Respect/Disrespect",
+   "kind": "Single",
+   "date": "2008-08-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/respect-disrespect-single/1445051147"
+    }
+   ]
+  },
+  {
+   "title": "Hands",
+   "kind": "Single",
+   "date": "2008-07-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hands-single/1444617395"
+    }
+   ]
   },
   {
    "title": "samurai quality",
    "kind": "Album",
    "date": "2007-09-19",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/samurai-quality/263498206"
+    }
+   ]
+  },
+  {
+   "title": "likable",
+   "kind": "Album",
+   "date": "2007-08-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/likable/262077298"
+    }
+   ]
   },
   {
    "title": "fall back",
    "kind": "Album",
    "date": "2006-08-23",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fall-back/182586716"
+    }
+   ]
+  },
+  {
+   "title": "kaze -live Rendition from 2005",
+   "kind": "Single",
+   "date": "2006-08-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kaze-live-rendition-from-2005-single/178540357"
+    }
+   ]
+  },
+  {
+   "title": "Whatsoever",
+   "kind": "Single",
+   "date": "2006-08-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/whatsoever-single/178540341"
+    }
+   ]
   },
   {
    "title": "sang my thang",
@@ -197,52 +417,268 @@
    "links": []
   },
   {
+   "title": "Best Selection",
+   "kind": "Album",
+   "date": "2003-01-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/best-selection/1804634978"
+    }
+   ]
+  },
+  {
+   "title": "Single Collection side B 1992-21",
+   "kind": "Album",
+   "date": "2002-04-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/single-collection-side-b-1992-21/1804637424"
+    }
+   ]
+  },
+  {
+   "title": "Single Collection II 1996-21",
+   "kind": "Album",
+   "date": "2002-03-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/single-collection-ii-1996-21/1804641182"
+    }
+   ]
+  },
+  {
    "title": "roots of style",
    "kind": "Album",
    "date": "2002-03-13",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/roots-of-style/41297202"
+    }
+   ]
+  },
+  {
+   "title": "yone's BODY & SOUL II",
+   "kind": "Album",
+   "date": "2001-09-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yones-body-soul-ii/1804630359"
+    }
+   ]
   },
   {
    "title": "passióne",
    "kind": "Album",
    "date": "2001-07-25",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/passi%C3%B3ne/1804627426"
+    }
+   ]
+  },
+  {
+   "title": "ballads",
+   "kind": "Album",
+   "date": "2001-06-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ballads/1804630237"
+    }
+   ]
   },
   {
    "title": "O",
    "kind": "Album",
    "date": "2001-02-15",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/o/1804640013"
+    }
+   ]
+  },
+  {
+   "title": "like,love,need.....",
+   "kind": "Single",
+   "date": "2001-01-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/like-love-need-single/1804632928"
+    }
+   ]
   },
   {
    "title": "sweet kisses",
    "kind": "Album",
    "date": "2000-09-13",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sweet-kisses/1804629250"
+    }
+   ]
+  },
+  {
+   "title": "Kiseki ～heart～",
+   "kind": "EP",
+   "date": "2000-08-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kiseki-heart-ep/1804622887"
+    }
+   ]
   },
   {
    "title": "power",
    "kind": "Album",
    "date": "2000-02-23",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/power/1804624692"
+    }
+   ]
+  },
+  {
+   "title": "do somethings real",
+   "kind": "Single",
+   "date": "2000-02-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/do-somethings-real-single/1804617587"
+    }
+   ]
+  },
+  {
+   "title": "good time",
+   "kind": "EP",
+   "date": "1999-08-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/good-time-ep/1804650074"
+    }
+   ]
   },
   {
    "title": "flava",
    "kind": "Album",
    "date": "1999-02-10",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/flava/1804657817"
+    }
+   ]
+  },
+  {
+   "title": "Keep this love",
+   "kind": "Single",
+   "date": "1999-01-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/keep-this-love-single/1804657344"
+    }
+   ]
+  },
+  {
+   "title": "Sorenari",
+   "kind": "Single",
+   "date": "1998-12-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sorenari-single/1804643897"
+    }
+   ]
+  },
+  {
+   "title": "Tsukitotaiyo",
+   "kind": "Single",
+   "date": "1998-11-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tsukitotaiyo-single/1804643802"
+    }
+   ]
+  },
+  {
+   "title": "nothin' to lose",
+   "kind": "Single",
+   "date": "1998-05-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nothin-to-lose-single/1804664191"
+    }
+   ]
   },
   {
    "title": "i",
    "kind": "Album",
    "date": "1998-01-21",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i/1805902701"
+    }
+   ]
+  },
+  {
+   "title": "Love in the sky",
+   "kind": "Single",
+   "date": "1997-10-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-in-the-sky-single/1804645916"
+    }
+   ]
+  },
+  {
+   "title": "Yes,I do.",
+   "kind": "Single",
+   "date": "1997-07-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yes-i-do-single/1804635958"
+    }
+   ]
   },
   {
    "title": "mad phat natural things sideB",
    "kind": "Album",
    "date": "1997-03-26",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mad-phat-natural-things-sideb/1804637006"
+    }
+   ]
+  },
+  {
+   "title": "mad phat natural things",
+   "kind": "Album",
+   "date": "1996-10-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mad-phat-natural-things/1804628901"
+    }
+   ]
   },
   {
    "title": "mad phat natural thi",
@@ -251,10 +687,54 @@
    "links": []
   },
   {
+   "title": "We kept missing each other",
+   "kind": "Single",
+   "date": "1996-09-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/we-kept-missing-each-other-single/1804628061"
+    }
+   ]
+  },
+  {
+   "title": "Gotcha!",
+   "kind": "Single",
+   "date": "1996-07-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/gotcha-single/1804634955"
+    }
+   ]
+  },
+  {
    "title": "愛してる 愛してない",
    "kind": "Single",
    "date": "1996-04-24",
    "links": []
+  },
+  {
+   "title": "AishiteruAishitenai",
+   "kind": "Single",
+   "date": "1996-04-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/aishiteruaishitenai-single/1804626469"
+    }
+   ]
+  },
+  {
+   "title": "amore",
+   "kind": "Album",
+   "date": "1995-11-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/amore/1804637018"
+    }
+   ]
   },
   {
    "title": "無邪気な君が愛しい",
@@ -263,22 +743,81 @@
    "links": []
   },
   {
+   "title": "Mujakinakimigaitoshii",
+   "kind": "Single",
+   "date": "1995-10-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mujakinakimigaitoshii-single/1804639005"
+    }
+   ]
+  },
+  {
+   "title": "SPARK",
+   "kind": "Single",
+   "date": "1995-06-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/spark-single/1804622033"
+    }
+   ]
+  },
+  {
    "title": "cool jamz",
    "kind": "Album",
    "date": "1995-03-22",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cool-jamz/1804635568"
+    }
+   ]
+  },
+  {
+   "title": "Fragile",
+   "kind": "Single",
+   "date": "1994-12-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fragile-single/1804637267"
+    }
+   ]
   },
   {
    "title": "adesso",
    "kind": "Album",
    "date": "1994-07-27",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/adesso/1804605804"
+    }
+   ]
   },
   {
    "title": "Emergency",
    "kind": "Single",
    "date": "1994-06-25",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/emergency-single/1804636482"
+    }
+   ]
+  },
+  {
+   "title": "Gojonakuchibiru",
+   "kind": "Single",
+   "date": "1994-02-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/gojonakuchibiru-single/1804629333"
+    }
+   ]
   },
   {
    "title": "きっとできないじっとしない",
@@ -304,6 +843,17 @@
     {
      "type": "tidal",
      "url": "https://tidal.com/album/426361198"
+    }
+   ]
+  },
+  {
+   "title": "Kittodekinaijittoshinai",
+   "kind": "Single",
+   "date": "1993-09-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kittodekinaijittoshinai-single/1804622008"
     }
    ]
   },
@@ -337,6 +887,28 @@
    "links": []
   },
   {
+   "title": "Furerarerutokomaru",
+   "kind": "Single",
+   "date": "1993-02-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/furerarerutokomaru-single/1804620573"
+    }
+   ]
+  },
+  {
+   "title": "Delicacyniamegafuru",
+   "kind": "Single",
+   "date": "1992-11-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/delicacyniamegafuru-single/1804618191"
+    }
+   ]
+  },
+  {
    "title": "Nasty Groove",
    "kind": "Single",
    "date": "1992-07-22",
@@ -346,7 +918,23 @@
    "title": "bella donna",
    "kind": "Album",
    "date": "1992-05-25",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bella-donna/1804598326"
+    }
+   ]
+  },
+  {
+   "title": "Mikanno android",
+   "kind": "Single",
+   "date": "1992-04-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mikanno-android-single/1804600580"
+    }
+   ]
   }
  ],
  "links": [
@@ -363,6 +951,10 @@
    "url": "https://www.instagram.com/toshi_yonekura/"
   },
   {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/76726828"
+  },
+  {
    "type": "deezer",
    "url": "https://www.deezer.com/artist/67984"
   },
@@ -375,5 +967,772 @@
  "deezer_id": 67984,
  "icon": "https://cdn-images.dzcdn.net/images/artist/e92af5a88e2065c7b90933eb2df52bfe/250x250-000000-80-0-0.jpg",
  "deezer_tried": "2026-12-16",
- "jp_titles": {}
+ "jp_titles": {},
+ "apple_tried": "2026-12-17",
+ "apple_ids": [
+  76726828
+ ],
+ "tracks": {
+  "1861668591": [
+   "あなたの笑顔になる",
+   "人生迷路",
+   "下心",
+   "80's",
+   "声",
+   "100%",
+   "satisfaction",
+   "LOST IN PARADISE",
+   "that’s how love goes",
+   "嘘のない日々"
+  ],
+  "1804641978": [
+   "Love in the sky",
+   "Emergency",
+   "KNOCKOUT",
+   "Yes,I do.",
+   "forever and ever",
+   "デリカシーに雨が降る",
+   "BE HAPPY",
+   "愛してる 愛してない (Fragile Mix)",
+   "BABYRON",
+   "きっとできない じっとしない",
+   "LOVE LOVE LOVE",
+   "ほんのりブルー",
+   "ANNIVERSARY (angel version)",
+   "We kept missing each other.....",
+   "I will",
+   "Baby Baby Baby",
+   "Hold you tight",
+   "tears of joy",
+   "24hours",
+   "たったひとりの君だけに"
+  ],
+  "1804640063": [
+   "未完のアンドロイド",
+   "Nasty Groove",
+   "デリカシーに雨が降る",
+   "触れられると困る",
+   "きっとできない じっとしない",
+   "強情なくちびる",
+   "Emergency",
+   "Fragile",
+   "SPARK",
+   "無邪気な君が愛しい",
+   "愛してる 愛してない",
+   "Gotcha!"
+  ],
+  "1786532230": [],
+  "1731322106": [
+   "LOVE and DREAM",
+   "NEW NORMAL",
+   "morals",
+   "quiet scandal",
+   "book smart / street smart",
+   "僕はそっと瞬きをしたくなる",
+   "fearless",
+   "coffee and chocolate",
+   "LOVE BOMBING",
+   "あなたを詠う"
+  ],
+  "1665882981": [
+   "PIE IN THE SKY",
+   "MAKE ME WHOLE -ダサい悪魔",
+   "DIFFERENT DIRECTION",
+   "恋心地図",
+   "WHAT LOVE IS MADE OF",
+   "かもしれない",
+   "バカなキミ",
+   "どうすれば",
+   "DRIVING FORCE",
+   "ぼくのこと"
+  ],
+  "1597714595": [
+   "正直者が勝者",
+   "NEVER ENOUGH",
+   "紙",
+   "THIS IS ME",
+   "特別印",
+   "誇り",
+   "THUMBS UP",
+   "言葉と音符",
+   "SAVE THE DANCE",
+   "15歳のボクへ",
+   "CASABLANCA"
+  ],
+  "1542155014": [
+   "なんて素敵なことだろう",
+   "better than today",
+   "ON YOUR SIDE",
+   "BLAH BLAH BLAH",
+   "EGO",
+   "ひと、ひとり",
+   "BODYGUARD",
+   "ぼくたちのいろ",
+   "それが人というものだから",
+   "MONT BLANC",
+   "CICADA"
+  ],
+  "1492254002": [
+   "merry‐go‐round",
+   "see EYE to EYE",
+   "LOVE GEAR",
+   "愛日",
+   "光芒",
+   "what did you do last night?",
+   "GOOD MORNING",
+   "ALL OR NOTHING",
+   "elephant LOVE",
+   "HERO"
+  ],
+  "1449089224": [
+   "NOTHING LEFT",
+   "幻",
+   "SOCIAL NETWORK SERVICE",
+   "そっと、ずっと",
+   "ココロ",
+   "キーホルダー",
+   "君は僕の大切",
+   "ボクノキミ、キミノボク",
+   "GOODBYE, MY LOVE",
+   "ぬくもり、やさしさ",
+   "SHINE and BRIGHT",
+   "大切な日々"
+  ],
+  "1190007737": [
+   "SMILE AGAIN",
+   "僕と君の関係",
+   "ユルイ LIFE",
+   "feelin'",
+   "愛おしい日々",
+   "いつか、きっと",
+   "3秒前のKISS",
+   "ALL I WANT IS YOU",
+   "BRIGHT LIGHT",
+   "消しゴム",
+   "大人の階段"
+  ],
+  "1168525206": [
+   "ALL I WANT IS YOU -very merry christmas-"
+  ],
+  "1071012547": [
+   "CHANCE",
+   "HIPSTER",
+   "DANCE UP",
+   "FRIENDS",
+   "LOVE HEALS",
+   "三日月",
+   "unconditional",
+   "words",
+   "365 LIFE",
+   "交差点"
+  ],
+  "1023265255": [
+   "恋人よ",
+   "カサブランカ・ダンディ",
+   "PIECE OF MY WISH",
+   "瑠璃色の地球",
+   "好きで、好きで、好きで。",
+   "見上げてごらん夜の星を",
+   "喝采",
+   "接吻",
+   "浪漫飛行",
+   "誰より好きなのに"
+  ],
+  "957625853": [
+   "贈り物"
+  ],
+  "957632047": [
+   "「好き」"
+  ],
+  "972998467": [
+   "let's get started",
+   "KISS and HUG",
+   "I KNOW, YOU KNOW HOW TO DO IT",
+   "贈り物",
+   "a moment -20140314",
+   "距離",
+   "that's the way life goes",
+   "「好き」",
+   "COLOR",
+   "アイシテル、ボクノモノ"
+  ],
+  "805475816": [
+   "strawberry mint",
+   "spice up",
+   "realize",
+   "冷たく優しくしないで",
+   "brownie",
+   "black tea and white tea",
+   "unforgettable",
+   "vintage",
+   "lemon and banana pie",
+   "lemon and lime",
+   "sunrise and sunset"
+  ],
+  "596671613": [
+   "higher and higher",
+   "いいんだよ",
+   "still in love",
+   "layers",
+   "for you",
+   "taxi: two",
+   "あの日、あの場所で",
+   "grapevine",
+   "believe",
+   "look for me",
+   "higher and higher -gomi's lair club mix-"
+  ],
+  "535382147": [
+   "gotta get your groove on -hey, baby-",
+   "out of control",
+   "why? -y-",
+   "i wonder if...",
+   "i love you",
+   "message",
+   "human nature",
+   "my dear friend",
+   "love is the key",
+   "magic"
+  ],
+  "1443272422": [
+   "that’s enough",
+   "superwoman/superman",
+   "characteristics",
+   "love story",
+   "あたし",
+   "one love -no question-",
+   "hands",
+   "bacio",
+   "respect/disrespect",
+   "one last"
+  ],
+  "1445317593": [
+   "superwoman/superman"
+  ],
+  "1445292417": [
+   "one love -no question-"
+  ],
+  "291890097": [
+   "大丈夫っ!",
+   "likable",
+   "whatsoever",
+   "情熱灼熱",
+   "雲",
+   "MANHATTAN, NY*****",
+   "HOPE ~day~",
+   "COMING SOON",
+   "君がすべて",
+   "Indigo Waltz",
+   "Missing",
+   "I LOVE YOU",
+   "infinity (orchestra Version)",
+   "横顔",
+   "Yes, I Do. (Live Ver.)",
+   "きっとできない じっとしない (Live Ver.)",
+   "SPARK (Live Ver.)",
+   "たったひとりの君だけに (Live Ver.)",
+   "We Kept Missing Each Other..... (Live Ver.)",
+   "BABYRON (Live Ver.)",
+   "Love In the Sky (Live Ver.)",
+   "BE HAPPY (Live Ver.)",
+   "nothin' to Lose (Live Ver.)",
+   "ANNIVERSARY (Live Ver.)",
+   "Keep This Love (Live Ver.)",
+   "like, Love, Need..... (Live Ver.)",
+   "from \"O\" (Live Ver.)",
+   "未完のアンドロイド (previously Unreleased) [Live Ver.]"
+  ],
+  "1445051147": [
+   "respect/disrespect"
+  ],
+  "1444617395": [
+   "hands"
+  ],
+  "263498206": [
+   "slowly but surely",
+   "five star",
+   "you make my day",
+   "retro",
+   "likable",
+   "more than sorry",
+   "道",
+   "so damn crazy",
+   "blow them away",
+   "extraordinary",
+   "least favorite thing"
+  ],
+  "262077298": [
+   "likable",
+   "faith",
+   "Natural Thang",
+   "道",
+   "likable (instrumental)"
+  ],
+  "182586716": [
+   "Better Know",
+   "Tonight Is The Night",
+   "I'm So Ready",
+   "Us",
+   "With All",
+   "I Don't Know Why",
+   "Better Know -Session-",
+   "Complicated Internal Dialogue",
+   "Reason Why",
+   "Wishes Come True",
+   "Whatsoever",
+   "Slight Problems"
+  ],
+  "178540357": [
+   "kaze -live Rendition from 2005"
+  ],
+  "178540341": [
+   "Whatsoever"
+  ],
+  "1804634978": [
+   "Yes,I do.",
+   "Emergency",
+   "Love in the sky (Single Version)",
+   "きっとできない じっとしない",
+   "like, love, need.....",
+   "ANNIVERSARY",
+   "月と太陽",
+   "未完のアンドロイド",
+   "無邪気な君が愛しい",
+   "愛してる 愛してない",
+   "奇蹟",
+   "恋風",
+   "たったひとりの君だけに",
+   "I'm in trouble",
+   "Yes,I do. (Live Version)"
+  ],
+  "1804637424": [
+   "モノクロームトラブル (Vicious Re",
+   "だめだって愛が泣いている",
+   "Deep Motion",
+   "はだかのKNIFE",
+   "Shining",
+   "ぜったいそうに決まってる",
+   "summer boy",
+   "What cha' gonna do 'bout (feat. Ryu)",
+   "Keep this love(Cloud 9 Mix)",
+   "foolish ♀",
+   "夢中",
+   "追いつめられて (Bonus Track)"
+  ],
+  "1804641182": [
+   "We kept missing each other.....",
+   "Yes,I do.",
+   "Love in the sky (Single Version)",
+   "nothin' to lose",
+   "月と太陽",
+   "それなり.....",
+   "Keep this love",
+   "good time",
+   "do something real (feat. Rufus Blaq)",
+   "奇蹟",
+   "like, love, need....."
+  ],
+  "41297202": [
+   "Caramel Magic",
+   "横顔",
+   "Strawberry Cheese Cake",
+   "Lover's Error",
+   "Cappuccino",
+   "Nobody's Perfect",
+   "薬指",
+   "No Need For Reason",
+   "Embrace",
+   "Where Love Rules"
+  ],
+  "1804630359": [
+   "good time",
+   "Love in the sky (Single Version)",
+   "HOTEL CLASSIQUE",
+   "Break Out!",
+   "Yes,I do.",
+   "たとえば堕ちてゆくなら",
+   "月と太陽",
+   "from \"O\"",
+   "未完のアンドロイド",
+   "Emergency",
+   "恋のはじまり.....",
+   "奇蹟",
+   "あの夏の日・・・",
+   "Jamaica,Under the sky",
+   "恋風",
+   "could've",
+   "Body & Soul",
+   "like, love, need.....",
+   "no pressure for love",
+   "flexible (Beatnuts Re-Mix)",
+   "ANNIVERSARY (angel version)",
+   "Searchin' (live version)"
+  ],
+  "1804627426": [
+   "Spunky!",
+   "きっとできない じっとしない",
+   "HOTEL CLASSIQUE",
+   "あのことばを言わせたい",
+   "慣れない肌",
+   "嘘とジョーク",
+   "Sing out!",
+   "Mismatch",
+   "青空が判ってくれる",
+   "slow",
+   "瞬きをしないままで"
+  ],
+  "1804630237": [
+   "like, love, need.....",
+   "奇蹟",
+   "I'll harvest my love in your soul",
+   "Searchin'",
+   "ANNIVERSARY",
+   "LOVE LOVE LOVE",
+   "いつでも君に逢うだけで",
+   "Brand New Love",
+   "瞬きをしないままで",
+   "pain",
+   "I miss you"
+  ],
+  "1804640013": [
+   "奇蹟",
+   "La ～僕等～",
+   "Game of love",
+   "still sharin'.....",
+   "like, love, need..... ～in the rain～",
+   "Yellow Rose",
+   "The Other Side",
+   "No! No! No!",
+   "癖",
+   "片想い",
+   "from \"O\""
+  ],
+  "1804632928": [
+   "like, love, need.....",
+   "from \"O\"",
+   "like, love, need.....(Sing Back Track)"
+  ],
+  "1804629250": [
+   "Yes, I do.",
+   "恋のはじまり.....",
+   "ANNIVERSARY (angel version)",
+   "no pressure for love",
+   "恋風",
+   "たったひとりの君だけに",
+   "Love in the sky"
+  ],
+  "1804622887": [
+   "奇蹟",
+   "夢中"
+  ],
+  "1804624692": [
+   "do something real",
+   "foolish ♂ featuring Rufus Blaq",
+   "butterfly",
+   "you got me in your hands",
+   "i'll harvest my love in your soul",
+   "love letter",
+   "no pressure for love",
+   "chains",
+   "foggy night",
+   "my life",
+   "could've",
+   "good time",
+   "stayin' power"
+  ],
+  "1804617587": [
+   "do something real (feat. Rufus Blaq)",
+   "i'll harvest my love in your soul",
+   "do something real(Sing Back Track)"
+  ],
+  "1804650074": [
+   "good time",
+   "good time featuring Rufus Blaq",
+   "foolish ♂ featuring Rufus Blaq",
+   "foolish ♀",
+   "foolish ♂ w/o Rap"
+  ],
+  "1804657817": [
+   "Keep this love (Ark Angel Mix)",
+   "I'm not feelin' you.....",
+   "nothin' to lose",
+   "sweet things",
+   "恋風",
+   "それなり.....",
+   "men+women",
+   "月と太陽",
+   "Keep this love",
+   "Somebody",
+   "TAXI",
+   "Searchin'"
+  ],
+  "1804657344": [
+   "Keep this love",
+   "Keep this love(Cloud 9 Mix)",
+   "Keep this love(Karaoke)"
+  ],
+  "1804643897": [
+   "それなり.....",
+   "ANNIVERSARY(angel version)",
+   "それなり.....(karaoke)"
+  ],
+  "1804643802": [
+   "月と太陽",
+   "恋風",
+   "月と太陽(Karaoke)"
+  ],
+  "1804664191": [
+   "nothin' to lose",
+   "What cha' gonna do 'bout (feat. Ryu)",
+   "nothin' to lose(カラオケ)"
+  ],
+  "1805902701": [
+   "I will",
+   "Break it down",
+   "baby c'mon",
+   "Drive me crazy",
+   "East 14th Street",
+   "Love in the sky",
+   "Mr.Lover",
+   "ANNIVERSARY",
+   "How are you doing?",
+   "Sex with You!",
+   "Oh! Boy.....",
+   "Yes,I do.",
+   "BE HAPPY",
+   "Love in the sky (Single Version)",
+   "Hold you tight"
+  ],
+  "1804645916": [
+   "Love in the sky (Single Version)",
+   "BE HAPPY",
+   "Love in the sky(instrumental)"
+  ],
+  "1804635958": [
+   "Yes,I do.",
+   "summer boy",
+   "Yes,I do.(Instrumental)"
+  ],
+  "1804637006": [
+   "Woo Yeah! (Mood Ⅱ Swing Mix)",
+   "Serious (Up Side Mix)",
+   "Love and Hate (Yone's Manhattan Dream Mix)",
+   "LOVE LOVE LOVE (Built-Up Mix)",
+   "We kept missing each other..... (Slow Jam Mix)",
+   "flexible (Beatnuts Re-Mix)",
+   "GET DOWN"
+  ],
+  "1804628901": [
+   "Serious",
+   "flexible (Beatnuts Re-Mix)",
+   "vibration",
+   "Love and Hate",
+   "Gotcha!",
+   "We kept missing each other.....",
+   "mad phat natural things",
+   "愛してる 愛してない (Fragile Mix)",
+   "EGOISTIC SUMMER",
+   "expose",
+   "Woo Yeah!",
+   "angel",
+   "LOVE LOVE LOVE",
+   "24hours"
+  ],
+  "1804628061": [
+   "We kept missing each other.....",
+   "We kept missing each other.....(R.O.S.Sleepless Summer Mix)",
+   "We kept missing each other.....(Instrumental)"
+  ],
+  "1804634955": [
+   "Gotcha!",
+   "ぜったいそうに決まってる",
+   "Gotcha!(カラオケ)"
+  ],
+  "1804626469": [
+   "愛してる 愛してない",
+   "Shining",
+   "愛してる 愛してない(カラオケ)"
+  ],
+  "1804637018": [
+   "Cupidity",
+   "BABYRON",
+   "Temptaion",
+   "KNOCKOUT",
+   "いつでも君に逢うだけで",
+   "無邪気な君が愛しい",
+   "Jamaica,Under the sky",
+   "MY BEST WISH",
+   "SPARK",
+   "CRISIS",
+   "すべての微笑みで",
+   "Baby Baby Baby"
+  ],
+  "1804639005": [
+   "無邪気な君が愛しい",
+   "はだかのKNIFE",
+   "無邪気な君が愛しい(カラオケ)"
+  ],
+  "1804622033": [
+   "SPARK",
+   "Deep Motion",
+   "SPARK カラオケ"
+  ],
+  "1804635568": [
+   "Sounds of New York",
+   "Emergency",
+   "きっとできないじっとしない (Jazzbaby Flavor Mix)",
+   "たとえば堕ちてゆくなら (Night of Manhattan Mix)",
+   "Fragile (Michael's Blow Mix)",
+   "Sing out! (Booty Bass Mix)",
+   "tears of joy (Toshi's Crying Mix)",
+   "slow",
+   "forever and ever",
+   "Not Shady・・・",
+   "You're My Everything"
+  ],
+  "1804637267": [
+   "Fragile",
+   "だめだって愛が泣いている",
+   "Fragile(カラオケ)"
+  ],
+  "1804605804": [
+   "なんてことだ!!",
+   "濡れたダイヤ",
+   "RISING CONFUSION",
+   "Emergency",
+   "give you my love",
+   "盗まれた頭文字",
+   "MY JUSTICE",
+   "あの夏の日・・・",
+   "たとえば堕ちてゆくなら",
+   "強情なくちびる (Mix for “adesso”)",
+   "Brand New Love"
+  ],
+  "1804636482": [
+   "Emergency",
+   "あの夏の日",
+   "Emergency(カラオケ)"
+  ],
+  "1804629333": [
+   "強情なくちびる",
+   "たったひとりの君だけに",
+   "強情なくちびる(カラオケ)"
+  ],
+  "1804622008": [
+   "きっとできない じっとしない",
+   "青空が判ってくれる"
+  ],
+  "1804626273": [
+   "彼女はいつも2度ベルを鳴らす",
+   "回転扉の夜だった",
+   "1/2(SEMI) NUDE",
+   "Winsome Woman",
+   "Break Out!",
+   "Body & Soul II ～至上の悦楽",
+   "デリカシーに雨が降る",
+   "ほんのりブルー",
+   "pain",
+   "触れられると困る",
+   "tears of joy"
+  ],
+  "1804620573": [
+   "触れられると困る",
+   "ほんのりブルー"
+  ],
+  "1804618191": [
+   "デリカシーに雨が降る",
+   "Pain"
+  ],
+  "1804598326": [
+   "未完のアンドロイド",
+   "シャワールームで泣かないで",
+   "エデンという名の果実",
+   "モノクロームトラブル",
+   "distanza",
+   "Body & Soul",
+   "月曜日の快楽主義者",
+   "forever and ever",
+   "Hanging' Tough!",
+   "素敵な詐欺師",
+   "I miss you"
+  ],
+  "1804600580": [
+   "未完のアンドロイド",
+   "forever and ever"
+  ]
+ },
+ "album_names": {
+  "1861668591": "",
+  "1804641978": "",
+  "1804640063": "",
+  "1786532230": "",
+  "1731322106": "",
+  "1665882981": "",
+  "1597714595": "",
+  "1542155014": "",
+  "1492254002": "",
+  "1449089224": "",
+  "1190007737": "",
+  "1168525206": "",
+  "1071012547": "",
+  "1023265255": "うたびと",
+  "957625853": "贈り物",
+  "957632047": "「好き」",
+  "972998467": "",
+  "805475816": "",
+  "596671613": "",
+  "535382147": "",
+  "1443272422": "",
+  "1445317593": "",
+  "1445292417": "",
+  "291890097": "",
+  "1445051147": "",
+  "1444617395": "",
+  "263498206": "",
+  "262077298": "",
+  "182586716": "",
+  "178540357": "",
+  "178540341": "",
+  "1804634978": "",
+  "1804637424": "",
+  "1804641182": "",
+  "41297202": "",
+  "1804630359": "",
+  "1804627426": "",
+  "1804630237": "",
+  "1804640013": "",
+  "1804632928": "",
+  "1804629250": "",
+  "1804622887": "奇蹟 ～heart～",
+  "1804624692": "",
+  "1804617587": "",
+  "1804650074": "",
+  "1804657817": "",
+  "1804657344": "",
+  "1804643897": "それなり.....",
+  "1804643802": "月と太陽",
+  "1804664191": "",
+  "1805902701": "",
+  "1804645916": "",
+  "1804635958": "",
+  "1804637006": "",
+  "1804628901": "",
+  "1804628061": "",
+  "1804634955": "",
+  "1804626469": "愛してる 愛してない",
+  "1804637018": "",
+  "1804639005": "無邪気な君が愛しい",
+  "1804622033": "",
+  "1804635568": "",
+  "1804637267": "",
+  "1804605804": "",
+  "1804636482": "",
+  "1804629333": "強情なくちびる",
+  "1804622008": "きっとできない じっとしない",
+  "1804626273": "",
+  "1804620573": "触れられると困る",
+  "1804618191": "デリカシーに雨が降る",
+  "1804598326": "",
+  "1804600580": "未完のアンドロイド"
+ }
 }

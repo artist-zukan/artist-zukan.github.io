@@ -12,10 +12,37 @@
  "added": "2026-12-16",
  "releases": [
   {
+   "title": "Doki Doki",
+   "kind": "Album",
+   "date": "2023-04-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/doki-doki/1676400324"
+    }
+   ]
+  },
+  {
    "title": "TRUE WOMAN",
    "kind": "Album",
    "date": "2018-03-21",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/true-woman/1358229139"
+    }
+   ]
+  },
+  {
+   "title": "Tsubasa",
+   "kind": "Single",
+   "date": "2018-02-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tsubasa-single/1444628642"
+    }
+   ]
   },
   {
    "title": "NOKKO sings REBECCA tunes 2015",
@@ -27,25 +54,67 @@
    "title": "もうすぐクリスマス",
    "kind": "Album",
    "date": "2013-11-27",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%82%E3%81%86%E3%81%99%E3%81%90%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9/743651172"
+    }
+   ]
   },
   {
    "title": "THE NOKKO STORY",
    "kind": "Album",
    "date": "2013-11-08",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-nokko-story/880945000"
+    }
+   ]
   },
   {
    "title": "The Christmas Songs",
    "kind": "Album",
    "date": "2012-11-23",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-christmas-songs/578816744"
+    }
+   ]
+  },
+  {
+   "title": "don't cry baby",
+   "kind": "Single",
+   "date": "2011-02-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dont-cry-baby-single/419531336"
+    }
+   ]
   },
   {
    "title": "KISS",
    "kind": "Album",
    "date": "2010-01-13",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kiss/1443726682"
+    }
+   ]
+  },
+  {
+   "title": "Friends",
+   "kind": "Single",
+   "date": "2010-01-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/friends-single/1444899425"
+    }
+   ]
   },
   {
    "title": "NOKKO’S SELECTION, NOKKO’S BEST",
@@ -108,7 +177,12 @@
    "title": "the best of Nokko",
    "kind": "Album",
    "date": "1997-12-01",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-best-of-nokko/1537348101"
+    }
+   ]
   },
   {
    "title": "水の中の小さな太陽",
@@ -132,13 +206,23 @@
    "title": "天使のラブソング",
    "kind": "Single",
    "date": "1996-08-21",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%A9%E4%BD%BF%E3%81%AE%E3%83%A9%E3%83%96%E3%82%BD%E3%83%B3%E3%82%B0-single/1536884887"
+    }
+   ]
   },
   {
    "title": "colored",
    "kind": "Album",
    "date": "1994-12-08",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/colored/1760488463"
+    }
+   ]
   },
   {
    "title": "ライブがはねたら",
@@ -150,25 +234,45 @@
    "title": "人魚",
    "kind": "Single",
    "date": "1994-03-09",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%BA%BA%E9%AD%9A-single/1546544446"
+    }
+   ]
   },
   {
    "title": "Call Me Nightlife",
    "kind": "Album",
    "date": "1993-05-20",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/call-me-nightlife/1537341124"
+    }
+   ]
   },
   {
    "title": "I Will Catch U.",
    "kind": "Album",
    "date": "1993-04-01",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-will-catch-u/1537341666"
+    }
+   ]
   },
   {
    "title": "ハレルヤ",
    "kind": "Album",
    "date": "1992-03-25",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%8F%E3%83%AC%E3%83%AB%E3%83%A4/1536881654"
+    }
+   ]
   }
  ],
  "links": [
@@ -193,6 +297,10 @@
    "url": "https://www.youtube.com/channel/UCe0VBvhceXh9GVeq24QFKSw"
   },
   {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/76052806"
+  },
+  {
    "type": "deezer",
    "url": "https://www.deezer.com/artist/4918035"
   },
@@ -207,5 +315,182 @@
  "jp_titles": {
   "2013-11-27": "もうすぐクリスマス"
  },
- "icon": "https://cdn-images.dzcdn.net/images/artist/92626e10adbe41325b971c615310cf1a/250x250-000000-80-0-0.jpg"
+ "icon": "https://cdn-images.dzcdn.net/images/artist/92626e10adbe41325b971c615310cf1a/250x250-000000-80-0-0.jpg",
+ "apple_tried": "2026-12-17",
+ "apple_ids": [
+  76052806
+ ],
+ "tracks": {
+  "1676400324": [
+   "Ne Demandez Pas reprise",
+   "オーガニック庭師",
+   "クリスタルの龍",
+   "おべんとうの歌",
+   "Bon Dance",
+   "土器土器",
+   "マカロニ",
+   "Ne Demandez Pas",
+   "風に祈る",
+   "Crystal Image",
+   "おでんのサンバ"
+  ],
+  "1358229139": [
+   "ふふふ",
+   "翼",
+   "TRUE WOMAN",
+   "All my life",
+   "この道",
+   "翳りゆく部屋 (feat. フィリップ・セス・トリオ)",
+   "シアワセのくつおと",
+   "恋に堕ちたら",
+   "卒業写真",
+   "恋に堕ちたら (acoustic version)"
+  ],
+  "1444628642": [
+   "翼"
+  ],
+  "743651172": [
+   "Songs from Christmas Town(Hark! The herald angels sing~Deck the halls)",
+   "Last Christmas(カバー)",
+   "白い恋人達(カバー)",
+   "クリスマス・イブ(カバー)",
+   "きよしこのよる",
+   "もうすぐクリスマス(Soon It Will Be Christmas)",
+   "ウィンター・シューズ",
+   "The Christmas Song",
+   "ホワイト・クリスマス",
+   "ママがサンタにキスをした",
+   "FROSTY THE SNOWMAN",
+   "牧人羊を",
+   "O Holy Night(さやかに星はきらめき)",
+   "HAPPY CHRISTMAS(War Is Over)(カバー)"
+  ],
+  "880945000": [
+   "I am sorry",
+   "虹を見たかい",
+   "渋谷オレンヂ",
+   "Maybe Tomorrow",
+   "Cow Girl",
+   "Tonight is the Night",
+   "赤い実",
+   "ゆうぐれなき(don't cry baby)",
+   "Walk a Mile in my Shoes",
+   "星の見えない夜"
+  ],
+  "578816744": [
+   "The Christmas Song",
+   "Silent Night",
+   "Winter Wonder Land",
+   "White Christmas",
+   "もうすぐクリスマス(Soon It Will Be Christmas)",
+   "I Saw Mommy Kissing Santa Claus",
+   "Frosty the Snowman",
+   "O Holy Night",
+   "Ave Maria"
+  ],
+  "419531336": [
+   "ゆうぐれなき(don't cry baby)"
+  ],
+  "1443726682": [
+   "フレンズ",
+   "LA・LA・LA LOVE SONG feat. KG",
+   "RASPBERRY DREAM",
+   "LONELY BUTTERFLY",
+   "SOMEDAY",
+   "MOON",
+   "そして僕は途方に暮れる",
+   "中央線",
+   "夜空ノムコウ",
+   "人魚 (2010 version)",
+   "いとしのエリー"
+  ],
+  "1444899425": [
+   "フレンズ"
+  ],
+  "1537348101": [
+   "CRAZY CLOUDS",
+   "奇跡のウェディングマーチ",
+   "I Will Catch U",
+   "7 Ways to Love",
+   "ライブがはねたら(あいしてる Version)",
+   "恋はあせらず"
+  ],
+  "1536884887": [
+   "天使のラブソング",
+   "天使のラブソング (オリジナル・カラオケ)"
+  ],
+  "1760488463": [
+   "アンテナ",
+   "METALLIC MOTHER",
+   "ライブがはねたら (もうはなさない Version)",
+   "エビス・ワルツ",
+   "Silver",
+   "DREAM MACHINE",
+   "CRYING ON MONDAY",
+   "Vivace (Remix Version)",
+   "Love Song",
+   "イ・ノ・チ",
+   "人魚"
+  ],
+  "1546544446": [
+   "人魚",
+   "CRYING ON MONDAY",
+   "人魚(INSTRUMENTAL)"
+  ],
+  "1537341124": [
+   "Call Me Nightlife",
+   "I Will Catch U",
+   "Seven Ways To Love",
+   "Oh Yeah",
+   "No Return",
+   "Liquid Fire",
+   "Don't Hold Back",
+   "Cosmic Sunshine Baby",
+   "Crazy Clouds",
+   "Vanity",
+   "Holy Night"
+  ],
+  "1537341666": [
+   "I Will Catch U",
+   "Cosmic Sunshine Baby (French Dub Mix)",
+   "Don't Hold Back",
+   "7 Ways to Love",
+   "Oh Yeah",
+   "奇跡のウェディングマーチ (Blow Up Mix)",
+   "Liquid Fire",
+   "Call Me Nightlife (English)",
+   "今どきの男の子 (O",
+   "No Return (Paradise Remix)"
+  ],
+  "1536881654": [
+   "NO RETURN",
+   "FLY UP ANGEL",
+   "レモン",
+   "CRAZY CLOUDS",
+   "COSMIC SUNSHINE BABY",
+   "今どきの男の子",
+   "APACHE MOON",
+   "奇跡のウェディングマーチ",
+   "日なたのヒヨコ (Dandelion Heart)",
+   "HOLY NIGHT"
+  ]
+ },
+ "album_names": {
+  "1676400324": "土器土器",
+  "1358229139": "",
+  "1444628642": "翼",
+  "743651172": "もうすぐクリスマス",
+  "880945000": "",
+  "578816744": "",
+  "419531336": "ゆうぐれなき(don't cry baby)",
+  "1443726682": "",
+  "1444899425": "フレンズ",
+  "1537348101": "",
+  "1536884887": "天使のラブソング",
+  "1760488463": "",
+  "1546544446": "人魚",
+  "1537341124": "",
+  "1537341666": "",
+  "1536881654": "ハレルヤ"
+ }
 }

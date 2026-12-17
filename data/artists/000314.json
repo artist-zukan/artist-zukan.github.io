@@ -1,0 +1,42 @@
+{
+ "id": 314,
+ "name": "松尾清憲",
+ "kana": "まつお きよのり",
+ "roma": "Matsuo Kiyonori",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q3548341",
+ "mbid": "5f9ed260-e8e7-45b4-9ac4-6eefc9177878",
+ "added": "2026-12-17",
+ "releases": [
+  {
+   "title": "イバラード時間 サウンドトラック 特典CD",
+   "kind": "Album",
+   "date": "2007-07-04",
+   "links": []
+  },
+  {
+   "title": "Iblard Jikan",
+   "kind": "Album",
+   "date": "2007-06-04",
+   "links": []
+  },
+  {
+   "title": "Spin",
+   "kind": "Album",
+   "date": "2004-01-21",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174d22be9e9b72219a897d0d730",
+ "links": [
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/4BgnR1lZwUCAeDXom6OBDY"
+  }
+ ],
+ "updated": "2026-12-17",
+ "apple_tried": "2026-12-17"
+}

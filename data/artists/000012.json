@@ -1,12 +1,12 @@
 {
  "id": 12,
  "name": "YUKI",
- "kana": null,
- "roma": "YUKI",
+ "kana": "くらもち ゆき",
+ "roma": "Yuki",
  "genres": [
   "ssw"
  ],
- "pref": null,
+ "pref": "北海道",
  "qid": "Q1342988",
  "mbid": "c45f4716-448b-42ef-8e56-1d711672077b",
  "added": "2026-12-16",
@@ -35,233 +35,24 @@
    ]
   },
   {
-   "title": "i know it's all my fault",
+   "title": "流星slits",
    "kind": "Single",
-   "date": "2025-11-30",
+   "date": "2025-06-25",
    "links": [
     {
      "type": "apple",
-     "url": "https://music.apple.com/jp/album/i-know-its-all-my-fault-single/1859150234"
+     "url": "https://music.apple.com/jp/album/%E6%B5%81%E6%98%9Fslits-2024-live-track-single/1820266522"
     }
    ]
   },
   {
-   "title": "2 high",
+   "title": "友達",
    "kind": "Single",
-   "date": "2025-10-17",
+   "date": "2025-06-25",
    "links": [
     {
      "type": "apple",
-     "url": "https://music.apple.com/jp/album/2-high-single/1859136330"
-    }
-   ]
-  },
-  {
-   "title": "letting go",
-   "kind": "Single",
-   "date": "2025-10-08",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/letting-go-single/1859146517"
-    }
-   ]
-  },
-  {
-   "title": "everyone i luv",
-   "kind": "Single",
-   "date": "2025-09-11",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/everyone-i-luv-single/1859145391"
-    }
-   ]
-  },
-  {
-   "title": "anymore (feat. deathwish38)",
-   "kind": "Single",
-   "date": "2025-08-17",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/anymore-feat-deathwish38-single/1859150007"
-    }
-   ]
-  },
-  {
-   "title": "my life demo",
-   "kind": "Single",
-   "date": "2025-07-23",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/my-life-demo-single/1859150074"
-    }
-   ]
-  },
-  {
-   "title": "game over, u won!",
-   "kind": "Single",
-   "date": "2025-07-10",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/game-over-u-won-single/1859136116"
-    }
-   ]
-  },
-  {
-   "title": "fantasize",
-   "kind": "Single",
-   "date": "2025-06-23",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/fantasize-single/1859145167"
-    }
-   ]
-  },
-  {
-   "title": "broken heart, bandaged body",
-   "kind": "Single",
-   "date": "2025-05-30",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/broken-heart-bandaged-body-single/1859149862"
-    }
-   ]
-  },
-  {
-   "title": "snow angel",
-   "kind": "Single",
-   "date": "2025-05-12",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/snow-angel-single/1859136638"
-    }
-   ]
-  },
-  {
-   "title": "right my wrongs (feat. moxii)",
-   "kind": "Single",
-   "date": "2025-04-18",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/right-my-wrongs-feat-moxii-single/1859136389"
-    }
-   ]
-  },
-  {
-   "title": "the party never ends",
-   "kind": "Single",
-   "date": "2025-03-18",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/the-party-never-ends-single/1860903612"
-    }
-   ]
-  },
-  {
-   "title": "u decide (feat. bloodsekai)",
-   "kind": "Single",
-   "date": "2025-03-15",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/u-decide-feat-bloodsekai-single/1859149593"
-    }
-   ]
-  },
-  {
-   "title": "wonder",
-   "kind": "Single",
-   "date": "2025-03-09",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/wonder-single/1860885328"
-    }
-   ]
-  },
-  {
-   "title": "hope ur doing well",
-   "kind": "Single",
-   "date": "2025-03-08",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/hope-ur-doing-well-single/1859161405"
-    }
-   ]
-  },
-  {
-   "title": "erase u (feat. bloodsekai)",
-   "kind": "Single",
-   "date": "2025-02-24",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/erase-u-feat-bloodsekai-single/1859155636"
-    }
-   ]
-  },
-  {
-   "title": "i watched that elevator close (feat. bloodsekai)",
-   "kind": "Single",
-   "date": "2025-02-20",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/i-watched-that-elevator-close-feat-bloodsekai-single/1859155323"
-    }
-   ]
-  },
-  {
-   "title": "ur outta my league",
-   "kind": "Single",
-   "date": "2025-02-16",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/ur-outta-my-league-single/1859161460"
-    }
-   ]
-  },
-  {
-   "title": "under the club lights (feat. kana)",
-   "kind": "Single",
-   "date": "2025-02-15",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/under-the-club-lights-feat-kana-single/1859155234"
-    }
-   ]
-  },
-  {
-   "title": "mess",
-   "kind": "Single",
-   "date": "2025-02-12",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/mess-single/1859157269"
-    }
-   ]
-  },
-  {
-   "title": "rain (feat. bloodsekai)",
-   "kind": "Single",
-   "date": "2024-12-31",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/rain-feat-bloodsekai-single/1859161500"
+     "url": "https://music.apple.com/jp/album/%E5%8F%8B%E9%81%94-2024-live-track-single/1820262048"
     }
    ]
   },
@@ -270,83 +61,6 @@
    "kind": "Album",
    "date": "2024-12-30",
    "links": []
-  },
-  {
-   "title": "nothing without you",
-   "kind": "Single",
-   "date": "2024-12-26",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/nothing-without-you-single/1859169978"
-    }
-   ]
-  },
-  {
-   "title": "trick",
-   "kind": "Single",
-   "date": "2024-11-21",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/trick-single/1859161427"
-    }
-   ]
-  },
-  {
-   "title": "poison",
-   "kind": "Single",
-   "date": "2024-11-02",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/poison-single/1859146322"
-    }
-   ]
-  },
-  {
-   "title": "i need change",
-   "kind": "Single",
-   "date": "2024-10-07",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/i-need-change-single/1859146048"
-    }
-   ]
-  },
-  {
-   "title": "passing time in the school bathroom (feat. bloodsekai)",
-   "kind": "Single",
-   "date": "2024-09-17",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/passing-time-in-the-school-bathroom-feat-bloodsekai-single/1859144564"
-    }
-   ]
-  },
-  {
-   "title": "can you see my lies (feat. bloodsekai)",
-   "kind": "Single",
-   "date": "2024-09-15",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/can-you-see-my-lies-feat-bloodsekai-single/1859135724"
-    }
-   ]
-  },
-  {
-   "title": "sore arms",
-   "kind": "Single",
-   "date": "2024-07-30",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/sore-arms-single/1860924118"
-    }
-   ]
   },
   {
    "title": "SLITS",
@@ -376,6 +90,28 @@
    ]
   },
   {
+   "title": "こぼれてしまうよ / Hello, it's me",
+   "kind": "Single",
+   "date": "2024-05-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%93%E3%81%BC%E3%82%8C%E3%81%A6%E3%81%97%E3%81%BE%E3%81%86%E3%82%88-hello-its-me-single/1740811778"
+    }
+   ]
+  },
+  {
+   "title": "Hello, it's me",
+   "kind": "Single",
+   "date": "2024-04-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hello-its-me-single/1739417016"
+    }
+   ]
+  },
+  {
    "title": "パレードが続くなら",
    "kind": "Album",
    "date": "2023-02-01",
@@ -398,7 +134,12 @@
    "title": "Bump & Grind",
    "kind": "EP",
    "date": "2022-11-02",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bump-grind-single/1650726684"
+    }
+   ]
   },
   {
    "title": "YUKI 20th Anniversary Coupling + Remix Collection 2002–2022『Ode to JOY』",
@@ -424,6 +165,10 @@
    "kind": "Album",
    "date": "2022-09-21",
    "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yuki-20th-anniversary-the-singles-collection-2002/1644633528"
+    },
     {
      "type": "recochoku",
      "url": "https://recochoku.jp/album/A2003072246/"
@@ -490,8 +235,34 @@
      "url": "https://open.spotify.com/album/1NCDebxxHejkBOfPURW8dg"
     },
     {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/terminal/1559690822"
+    },
+    {
      "type": "mora",
      "url": "https://mora.jp/package/43000087/ESCL05530B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "Baby, it's you / My lovely ghost",
+   "kind": "Single",
+   "date": "2021-03-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/baby-its-you-my-lovely-ghost-single/1555709839"
+    }
+   ]
+  },
+  {
+   "title": "YUKI concert tour \"trance/forme\" 2019 東京国際フォーラム ホールA",
+   "kind": "Album",
+   "date": "2020-03-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yuki-concert-tour-trance-forme-2019-%E6%9D%B1%E4%BA%AC%E5%9B%BD%E9%9A%9B%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A9%E3%83%A0-%E3%83%9B%E3%83%BC%E3%83%ABa/1536319035"
     }
    ]
   },
@@ -499,19 +270,56 @@
    "title": "forme",
    "kind": "Album",
    "date": "2019-02-06",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/forme/1538152816"
+    }
+   ]
   },
   {
    "title": "トロイメライ",
    "kind": "Single",
    "date": "2018-09-19",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%88%E3%83%AD%E3%82%A4%E3%83%A1%E3%83%A9%E3%82%A4-single/1536275685"
+    }
+   ]
+  },
+  {
+   "title": "チャイム",
+   "kind": "Single",
+   "date": "2018-06-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%81%E3%83%A3%E3%82%A4%E3%83%A0-single/1536317785"
+    }
+   ]
   },
   {
    "title": "すてきな15才",
    "kind": "Album",
    "date": "2018-01-31",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%99%E3%81%A6%E3%81%8D%E3%81%AA15%E6%89%8D/1536274985"
+    }
+   ]
+  },
+  {
+   "title": "YUKI concert tour “Blink Blink” 2017.07.09 大阪城ホール",
+   "kind": "Album",
+   "date": "2018-01-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yuki-concert-tour-blink-blink-2017-07-09-%E5%A4%A7%E9%98%AA%E5%9F%8E%E3%83%9B%E3%83%BC%E3%83%AB/1536317634"
+    }
+   ]
   },
   {
    "title": "フラッグを立てろ",
@@ -577,49 +385,100 @@
    "title": "ポストに声を投げ入れて",
    "kind": "Single",
    "date": "2016-07-13",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%9D%E3%82%B9%E3%83%88%E3%81%AB%E5%A3%B0%E3%82%92%E6%8A%95%E3%81%92%E5%85%A5%E3%82%8C%E3%81%A6-single/1536273767"
+    }
+   ]
   },
   {
    "title": "tonight",
    "kind": "Single",
    "date": "2015-11-04",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tonight-single/1536273141"
+    }
+   ]
   },
   {
    "title": "好きってなんだろう…涙 / となりのメトロ",
    "kind": "Single",
    "date": "2015-07-29",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A5%BD%E3%81%8D%E3%81%A3%E3%81%A6%E3%81%AA%E3%82%93%E3%81%A0%E3%82%8D%E3%81%86-%E6%B6%99-%E3%81%A8%E3%81%AA%E3%82%8A%E3%81%AE%E3%83%A1%E3%83%88%E3%83%AD-single/1536272699"
+    }
+   ]
+  },
+  {
+   "title": "卒業",
+   "kind": "Single",
+   "date": "2015-06-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%8D%92%E6%A5%AD-single/1538888233"
+    }
+   ]
   },
   {
    "title": "FLY",
    "kind": "Album",
    "date": "2014-09-17",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fly/1538141158"
+    }
+   ]
   },
   {
    "title": "誰でもロンリー",
    "kind": "Single",
    "date": "2014-08-20",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%AA%B0%E3%81%A7%E3%82%82%E3%83%AD%E3%83%B3%E3%83%AA%E3%83%BC-single/1536311416"
+    }
+   ]
   },
   {
    "title": "STARMANN",
    "kind": "Single",
    "date": "2013-08-21",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/starmann-single/1536269863"
+    }
+   ]
   },
   {
    "title": "BETWEEN THE TEN",
    "kind": "Album",
    "date": "2012-11-07",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/between-the-ten/1538452457"
+    }
+   ]
   },
   {
    "title": "わたしの願い事",
    "kind": "Single",
    "date": "2012-08-29",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%8F%E3%81%9F%E3%81%97%E3%81%AE%E9%A1%98%E3%81%84%E4%BA%8B-single/1536267999"
+    }
+   ]
   },
   {
    "title": "プレイボール/坂道のメロディ",
@@ -636,25 +495,56 @@
    "title": "POWERS OF TEN",
    "kind": "Album",
    "date": "2012-02-01",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/powers-of-ten/1536266686"
+    }
+   ]
   },
   {
    "title": "megaphonic",
    "kind": "Album",
    "date": "2011-08-24",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/megaphonic/1536265048"
+    }
+   ]
   },
   {
    "title": "Hello !",
    "kind": "Single",
    "date": "2011-07-27",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hello-single/1536306757"
+    }
+   ]
   },
   {
    "title": "ひみつ",
    "kind": "Single",
    "date": "2011-03-23",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%B2%E3%81%BF%E3%81%A4-single/1536263925"
+    }
+   ]
+  },
+  {
+   "title": "YUKI“The Present” 2010.6.14,15 Bunkamura Orchard Hall-LIVE-",
+   "kind": "Album",
+   "date": "2010-12-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yuki-the-present-2010-6-14-15-bunkamura-orchard-hall-live/1536263373"
+    }
+   ]
   },
   {
    "title": "YUKI \"The Present\" 2010.6.14,15 Bunkamura Orchard Hall",
@@ -666,31 +556,56 @@
    "title": "2人のストーリー",
    "kind": "Single",
    "date": "2010-09-15",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/2%E4%BA%BA%E3%81%AE%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AA%E3%83%BC-single/1536261759"
+    }
+   ]
   },
   {
    "title": "うれしくって抱きあうよ",
    "kind": "Album",
    "date": "2010-03-10",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%86%E3%82%8C%E3%81%97%E3%81%8F%E3%81%A3%E3%81%A6%E6%8A%B1%E3%81%8D%E3%81%82%E3%81%86%E3%82%88/1536260675"
+    }
+   ]
   },
   {
    "title": "うれしくって抱きあうよ",
    "kind": "Single",
    "date": "2010-02-17",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%86%E3%82%8C%E3%81%97%E3%81%8F%E3%81%A3%E3%81%A6%E6%8A%B1%E3%81%8D%E3%81%82%E3%81%86%E3%82%88-single/1536259819"
+    }
+   ]
   },
   {
    "title": "COSMIC BOX",
    "kind": "Single",
    "date": "2009-11-18",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cosmic-box-single/1536259158"
+    }
+   ]
   },
   {
    "title": "ランデヴー",
    "kind": "Single",
    "date": "2009-03-04",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%A9%E3%83%B3%E3%83%87%E3%83%B4%E3%83%BC-single/1536257001"
+    }
+   ]
   },
   {
    "title": "メッセージ",
@@ -702,13 +617,23 @@
    "title": "汽車に乗って",
    "kind": "Single",
    "date": "2008-04-16",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B1%BD%E8%BB%8A%E3%81%AB%E4%B9%97%E3%81%A3%E3%81%A6-ep/1536308984"
+    }
+   ]
   },
   {
    "title": "ワンダーライン",
    "kind": "Single",
    "date": "2007-12-12",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%AF%E3%83%B3%E3%83%80%E3%83%BC%E3%83%A9%E3%82%A4%E3%83%B3-single/1536309067"
+    }
+   ]
   },
   {
    "title": "five-star",
@@ -717,10 +642,26 @@
    "links": []
   },
   {
+   "title": "Single Collection \"five-star\"",
+   "kind": "Album",
+   "date": "2007-10-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/single-collection-five-star/1536255456"
+    }
+   ]
+  },
+  {
    "title": "星屑サンセット",
    "kind": "Single",
    "date": "2007-08-08",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%98%9F%E5%B1%91%E3%82%B5%E3%83%B3%E3%82%BB%E3%83%83%E3%83%88-single/1536308903"
+    }
+   ]
   },
   {
    "title": "WAVE",
@@ -745,7 +686,23 @@
    "title": "ふがいないや",
    "kind": "Single",
    "date": "2006-08-09",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%B5%E3%81%8C%E3%81%84%E3%81%AA%E3%81%84%E3%82%84-single/1536230738"
+    }
+   ]
+  },
+  {
+   "title": "メランコリニスタ",
+   "kind": "EP",
+   "date": "2006-01-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%A1%E3%83%A9%E3%83%B3%E3%82%B3%E3%83%AA%E3%83%8B%E3%82%B9%E3%82%BF-ep/1536308763"
+    }
+   ]
   },
   {
    "title": "Melanchorinista",
@@ -757,19 +714,34 @@
    "title": "歓びの種",
    "kind": "Single",
    "date": "2005-09-07",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%AD%93%E3%81%B3%E3%81%AE%E7%A8%AE-ep/1536308853"
+    }
+   ]
   },
   {
    "title": "ドラマチック",
    "kind": "Single",
    "date": "2005-06-29",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%89%E3%83%A9%E3%83%9E%E3%83%81%E3%83%83%E3%82%AF-ep/1536308897"
+    }
+   ]
   },
   {
    "title": "長い夢",
    "kind": "Single",
    "date": "2005-04-27",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%95%B7%E3%81%84%E5%A4%A2-single/1536308672"
+    }
+   ]
   },
   {
    "title": "joy",
@@ -801,46 +773,92 @@
    "links": []
   },
   {
+   "title": "JOY",
+   "kind": "EP",
+   "date": "2005-01-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/joy-ep/1536225395"
+    }
+   ]
+  },
+  {
    "title": "ハローグッバイ",
    "kind": "Single",
    "date": "2004-11-10",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%8F%E3%83%AD%E3%83%BC%E3%82%B0%E3%83%83%E3%83%90%E3%82%A4-single/1536225252"
+    }
+   ]
   },
   {
    "title": "Home Sweet Home",
    "kind": "Single",
    "date": "2004-08-18",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/home-sweet-home-single/1536228045"
+    }
+   ]
   },
   {
    "title": "commune",
    "kind": "Album",
    "date": "2003-03-26",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/commune/1536306733"
+    }
+   ]
   },
   {
    "title": "ハミングバード",
    "kind": "Single",
    "date": "2003-03-19",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%8F%E3%83%9F%E3%83%B3%E3%82%B0%E3%83%90%E3%83%BC%E3%83%89-single/1536223755"
+    }
+   ]
   },
   {
    "title": "センチメンタルジャーニー",
    "kind": "Single",
    "date": "2003-02-19",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%BB%E3%83%B3%E3%83%81%E3%83%A1%E3%83%B3%E3%82%BF%E3%83%AB%E3%82%B8%E3%83%A3%E3%83%BC%E3%83%8B%E3%83%BC-ep/1536308749"
+    }
+   ]
   },
   {
    "title": "スタンドアップ！シスター",
    "kind": "Single",
    "date": "2002-11-20",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%E3%82%A2%E3%83%83%E3%83%97-%E3%82%B7%E3%82%B9%E3%82%BF%E3%83%BC-single/1536222796"
+    }
+   ]
   },
   {
    "title": "66db",
    "kind": "Single",
    "date": "2002-06-05",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/66db-single/1536222046"
+    }
+   ]
   },
   {
    "title": "PRISMIC",
@@ -865,13 +883,23 @@
    "title": "プリズム",
    "kind": "Single",
    "date": "2002-03-06",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%97%E3%83%AA%E3%82%BA%E3%83%A0-single/1536308806"
+    }
+   ]
   },
   {
    "title": "the end of shite",
    "kind": "Single",
    "date": "2002-02-06",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-end-of-shite-single/1536221488"
+    }
+   ]
   },
   {
    "title": "EVE burst error ORIGINAL SOUNDTRACK",
@@ -884,11 +912,15 @@
  "links": [
   {
    "type": "official",
-   "url": "https://www.sonymusic.co.jp/artist/YUKI/"
+   "url": "https://www.yukiweb.net/"
   },
   {
    "type": "official",
-   "url": "https://www.yukiweb.net/"
+   "url": "https://cosmicbox.net/"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/yukiweb.net_official/"
   },
   {
    "type": "youtube",
@@ -900,7 +932,7 @@
   },
   {
    "type": "apple",
-   "url": "https://music.apple.com/jp/artist/1787784023"
+   "url": "https://music.apple.com/jp/artist/572340068"
   },
   {
    "type": "deezer",
@@ -909,7 +941,673 @@
   {
    "type": "tidal",
    "url": "https://tidal.com/artist/3787752"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/YUKI_%28%E6%AD%8C%E6%89%8B%29"
   }
  ],
- "updated": "2026-12-16"
+ "updated": "2026-12-17",
+ "tracks": {
+  "1856973199": [
+   "Share",
+   "Share (Peterparker69 Remix)",
+   "Share (Instrumental)"
+  ],
+  "1820266522": [
+   "流星slits"
+  ],
+  "1820262048": [
+   "友達"
+  ],
+  "1747949656": [
+   "Now Here",
+   "雨宿り",
+   "流星slits",
+   "Hello, it's me",
+   "ユニヴァース",
+   "追いかけたいの",
+   "金色の船",
+   "One, One, One",
+   "友達",
+   "パ・ラ・サイト",
+   "こぼれてしまうよ",
+   "風になれ"
+  ],
+  "1740811778": [
+   "こぼれてしまうよ",
+   "Hello, it's me"
+  ],
+  "1739417016": [
+   "Hello, it's me"
+  ],
+  "1664391091": [
+   "パレードが続くなら",
+   "タイムカプセル",
+   "My Vision",
+   "ハンサムなピルエット",
+   "Wild Life",
+   "Oh ! ベンガル・ガール",
+   "私の瞳は黒い色",
+   "どんどん君を好きになる",
+   "Dreamin'",
+   "It's 盟友",
+   "Naked",
+   "鳴り響く限り"
+  ],
+  "1650726684": [
+   "タイムカプセル",
+   "My Vision",
+   "Oh ! ベンガル・ガール"
+  ],
+  "1648714791": [
+   "bed",
+   "Count Backwards",
+   "ビュービュー",
+   "恋人よ",
+   "ありがとう",
+   "17才",
+   "三日月",
+   "AIR WAVE",
+   "舞い上がれ",
+   "首輪",
+   "裸の太陽",
+   "夏のヒーロー",
+   "just life!all right!",
+   "ミス・イエスタデイ",
+   "誘惑してくれ",
+   "あの娘になりたい",
+   "朝が来る ～Tune in to a new world ver.～",
+   "Wild Ladies",
+   "Dear.ママ",
+   "君を束縛したいのです",
+   "Night & Day",
+   "僕のモンスター",
+   "You can stay right here",
+   "yes",
+   "かたまり",
+   "パレードが続くなら",
+   "ハンサムなピルエット",
+   "66db -qp99mix-",
+   "JOY -MUTINY'S CLUB VOC.-",
+   "JOY -Eric Kupper Club Mix-",
+   "JOY -takagi masakatsu \"rama\" remix-",
+   "長い夢",
+   "メランコリニスタ",
+   "ワンダーライン",
+   "わたしの願い事",
+   "誰でもロンリー",
+   "誰でもロンリー -やけのはら remix-",
+   "ハローグッバイ",
+   "tonight -uku kasai Remix-",
+   "鳴り響く限り"
+  ],
+  "1644633528": [
+   "the end of shite",
+   "プリズム",
+   "66db",
+   "スタンドアップ!シスター",
+   "センチメンタルジャーニー",
+   "ハミングバード",
+   "Home Sweet Home",
+   "ハローグッバイ",
+   "JOY",
+   "長い夢",
+   "ドラマチック",
+   "歓びの種",
+   "メランコリニスタ",
+   "ふがいないや",
+   "ビスケット",
+   "星屑サンセット",
+   "ワンダーライン",
+   "汽車に乗って",
+   "メッセージ",
+   "ランデヴー",
+   "COSMIC BOX",
+   "うれしくって抱きあうよ",
+   "2人のストーリー",
+   "ひみつ",
+   "Hello !",
+   "プレイボール",
+   "坂道のメロディ",
+   "わたしの願い事",
+   "STARMANN",
+   "誰でもロンリー",
+   "好きってなんだろう…涙",
+   "となりのメトロ",
+   "tonight",
+   "ポストに声を投げ入れて",
+   "さよならバイスタンダー",
+   "フラッグを立てろ",
+   "チャイム",
+   "トロイメライ",
+   "Baby, it's you",
+   "My lovely ghost",
+   "鳴り響く限り"
+  ],
+  "1620103331": [
+   "鳴り響く限り",
+   "パレードが続くなら",
+   "ハンサムなピルエット"
+  ],
+  "1617586794": [
+   "鳴り響く限り"
+  ],
+  "1559690822": [
+   "My lovely ghost",
+   "Baby, it's you",
+   "good girl",
+   "NEW ! ! !",
+   "ご・く・ら・く terminal",
+   "ラスボス",
+   "ベイビーベイビー",
+   "雪が消してく",
+   "泣かない女はいない",
+   "Sunday Service",
+   "チューインガム",
+   "灯",
+   "はらはらと"
+  ],
+  "1555709839": [
+   "Baby, it's you",
+   "My lovely ghost"
+  ],
+  "1536319035": [
+   "美しいわ",
+   "チャイム",
+   "ランデヴー",
+   "ただいま",
+   "転校生になれたら",
+   "惑星に乗れ",
+   "口実にして",
+   "Sunday Girl -LIVE-",
+   "しのびこみたい",
+   "トロイメライ",
+   "歓びの種",
+   "プリズム",
+   "ひみつ",
+   "百日紅",
+   "24hours -LIVE-",
+   "trance/for/me -LIVE-",
+   "魔法はまだ",
+   "風来坊",
+   "鳴いてる怪獣",
+   "ワンダーライン",
+   "やたらとシンクロニシティ",
+   "JOY -LIVE-",
+   "はみだせ ラインダンスから",
+   "フラッグを立てろ"
+  ],
+  "1538152816": [
+   "チャイム",
+   "トロイメライ",
+   "やたらとシンクロニシティ",
+   "魔法はまだ",
+   "しのびこみたい",
+   "ただいま",
+   "口実にして",
+   "風来坊",
+   "転校生になれたら",
+   "Sunday Girl",
+   "百日紅",
+   "24hours",
+   "美しいわ"
+  ],
+  "1536275685": [
+   "トロイメライ",
+   "かたまり"
+  ],
+  "1536317785": [
+   "チャイム"
+  ],
+  "1536274985": [
+   "プレイボール",
+   "坂道のメロディ",
+   "わたしの願い事",
+   "STARMANN",
+   "誰でもロンリー",
+   "好きってなんだろう…涙",
+   "となりのメトロ",
+   "tonight",
+   "ポストに声を投げ入れて",
+   "さよならバイスタンダー",
+   "フラッグを立てろ",
+   "ダーリン待って",
+   "I love you",
+   "穴",
+   "手紙(デモ)"
+  ],
+  "1536317634": [
+   "Bili! Bili! -LIVE-",
+   "暴れたがっている",
+   "プレゼント",
+   "ドラマチック",
+   "ハローグッバイ",
+   "名も無い小さい花",
+   "the end of shite -LIVE-",
+   "私は誰だ",
+   "こんにちはニューワールド",
+   "tonight -LIVE-",
+   "レディ・エレクトリック",
+   "ひかりのおと〜プリズム",
+   "ひみつ",
+   "バスガール",
+   "メランコリニスタ",
+   "ランデヴー",
+   "ワンダーライン",
+   "Do the Blink -LIVE-",
+   "JOY -LIVE-",
+   "Hello!〜Y with Guitar -LIVE-",
+   "相思相愛",
+   "1分間のスポットライト〜恋愛模様",
+   "2人のストーリー",
+   "聞き間違い",
+   "さよならバイスタンダー",
+   "鳴いてる怪獣",
+   "WAGON -LIVE-",
+   "トワイライト"
+  ],
+  "1295630161": [],
+  "1208918566": [],
+  "1195488161": [],
+  "1181767395": [],
+  "1536273767": [
+   "ポストに声を投げ入れて",
+   "僕のモンスター"
+  ],
+  "1536273141": [
+   "tonight",
+   "Night & Day",
+   "fly (ver. dope out)"
+  ],
+  "1536272699": [
+   "好きってなんだろう…涙",
+   "となりのメトロ"
+  ],
+  "1538888233": [
+   "卒業"
+  ],
+  "1538141158": [
+   "誰でもロンリー",
+   "Jodi Wideman",
+   "はみだせ ラインダンスから",
+   "波乗り500マイル (feat. KAKATO)",
+   "君はスーパーラジカル",
+   "It's like heaven",
+   "真夜中の恋人",
+   "ポートレイト",
+   "スリーエンジェルス",
+   "眼鏡を外して",
+   "口笛",
+   "わたしの願い事",
+   "STARMANN",
+   "坂道のメロディ",
+   "カ・リ・ス・マ in the dark",
+   "fly"
+  ],
+  "1536311416": [
+   "誰でもロンリー",
+   "誰でもロンリー -やけのはら remix-"
+  ],
+  "1536269863": [
+   "STARMANN",
+   "君を束縛したいのです"
+  ],
+  "1538452457": [
+   "bed",
+   "Count Backwards",
+   "ビュービュー",
+   "恋人よ",
+   "ありがとう",
+   "17才",
+   "三日月",
+   "AIR WAVE",
+   "舞い上がれ",
+   "首輪",
+   "裸の太陽",
+   "夏のヒーロー",
+   "just life!all right!",
+   "ミス・イエスタデイ",
+   "メッセージ",
+   "誘惑してくれ",
+   "あの娘になりたい",
+   "Wild Ladies",
+   "Dear.ママ"
+  ],
+  "1536267999": [
+   "わたしの願い事"
+  ],
+  "1536267137": [
+   "プレイボール",
+   "坂道のメロディ"
+  ],
+  "1536266686": [
+   "MY HAND",
+   "the end of shite",
+   "プリズム",
+   "66db",
+   "スタンドアップ!シスター",
+   "センチメンタルジャーニー",
+   "ハミングバード",
+   "Home Sweet Home",
+   "ハローグッバイ",
+   "JOY",
+   "長い夢",
+   "ドラマチック",
+   "歓びの種",
+   "Rainbow st.(super session)",
+   "メランコリニスタ",
+   "ふがいないや",
+   "星屑サンセット",
+   "ワンダーライン",
+   "汽車に乗って",
+   "ランデヴー",
+   "COSMIC BOX",
+   "うれしくって抱きあうよ",
+   "2人のストーリー",
+   "ひみつ",
+   "Hello !",
+   "世界はただ、輝いて",
+   "大人になって"
+  ],
+  "1536265048": [
+   "Hello !",
+   "勇敢なヴァニラアイスクリーム",
+   "揺れるスカート",
+   "鳴いてる怪獣",
+   "クライマー・クライマー",
+   "マイ・プライヴェート・アイダホ",
+   "Wild Ladies",
+   "ひみつ",
+   "2人のストーリー",
+   "あの娘になりたい",
+   "笑いとばせ",
+   "相思相愛",
+   "集まろう for tomorrow"
+  ],
+  "1536306757": [
+   "Hello !",
+   "Dear.ママ"
+  ],
+  "1536263925": [
+   "ひみつ",
+   "Wild Ladies"
+  ],
+  "1536263373": [
+   "introduction-LIVE-",
+   "夜が来る",
+   "Home Sweet Home-LIVE-",
+   "WAGON-LIVE-",
+   "ミス・イエスタデイ",
+   "汽車に乗って",
+   "歓びの種",
+   "うれしくって抱きあうよ",
+   "ハミングバード",
+   "プリズム",
+   "チャイニーズガール",
+   "66db-LIVE-",
+   "ティンカーベル",
+   "ランデヴー",
+   "ドラマチック",
+   "COSMIC BOX-LIVE-",
+   "朝が来る",
+   "恋愛模様"
+  ],
+  "1536261759": [
+   "2人のストーリー",
+   "あの娘になりたい",
+   "朝が来る 〜Tune in to a new world ver.〜"
+  ],
+  "1536260675": [
+   "朝が来る",
+   "プレゼント",
+   "COSMIC BOX",
+   "ランデヴー",
+   "just life!all right!",
+   "チャイニーズガール",
+   "恋愛模様",
+   "さようなら、おかえり",
+   "うれしくって抱きあうよ",
+   "ミス・イエスタデイ",
+   "汽車に乗って",
+   "同じ手",
+   "夜が来る"
+  ],
+  "1536259819": [
+   "うれしくって抱きあうよ",
+   "誘惑してくれ"
+  ],
+  "1536259158": [
+   "COSMIC BOX",
+   "メッセージ"
+  ],
+  "1536257001": [
+   "ランデヴー",
+   "ミス・イエスタデイ"
+  ],
+  "1536308984": [
+   "汽車に乗って",
+   "just life!all right!",
+   "just life!all right! -Instrumental-"
+  ],
+  "1536309067": [
+   "ワンダーライン",
+   "ワンダーライン (night swimming mix)",
+   "ビスケット (2007.10.06 Live@大阪城ホール)"
+  ],
+  "1536255456": [
+   "the end of shite",
+   "プリズム",
+   "66db",
+   "スタンドアップ!シスター",
+   "センチメンタルジャーニー",
+   "ハミングバード",
+   "Home Sweet Home",
+   "ハローグッバイ",
+   "JOY",
+   "長い夢",
+   "ドラマチック",
+   "歓びの種",
+   "メランコリニスタ",
+   "ふがいないや",
+   "星屑サンセット",
+   "ビスケット"
+  ],
+  "1536308903": [
+   "星屑サンセット",
+   "星屑サンセット -YUKIいないversion-"
+  ],
+  "1536230783": [
+   "長い夢",
+   "メランコリニスタ",
+   "ドラマチック",
+   "裸の太陽",
+   "ふがいないや",
+   "バースディ",
+   "ヘイ!ユー!",
+   "あおぞら",
+   "You've got a friend",
+   "ユメミテイタイ",
+   "夏のヒーロー",
+   "歓びの種"
+  ],
+  "1536230738": [
+   "ふがいないや",
+   "裸の太陽",
+   "夏のヒーロー"
+  ],
+  "1536308763": [
+   "メランコリニスタ"
+  ],
+  "1536308853": [
+   "歓びの種",
+   "首輪",
+   "AIR WAVE (Live)"
+  ],
+  "1536308897": [
+   "ドラマチック",
+   "JOY (Live)",
+   "ハローグッバイ (Live)"
+  ],
+  "1536308672": [
+   "長い夢"
+  ],
+  "1536226217": [
+   "舞い上がれ",
+   "JOY",
+   "ハローグッバイ",
+   "Walking on the skyline",
+   "スウィートセブンティーン",
+   "サイダー",
+   "AIR WAVE",
+   "WAGON",
+   "ブレーキはノー",
+   "キスをしようよ",
+   "ティンカーベル",
+   "愛しあえば",
+   "Home Sweet Home"
+  ],
+  "1536225395": [
+   "JOY",
+   "JOY -MUTINY'S CLUB VOC.-",
+   "JOY -Eric Kupper Club Mix-",
+   "JOY -takagi masakatsu \"rama\" remix-"
+  ],
+  "1536225252": [
+   "ハローグッバイ",
+   "舞い上がれ"
+  ],
+  "1536228045": [
+   "Home Sweet Home",
+   "AIR WAVE",
+   "Home Sweet Home (Instrumental)"
+  ],
+  "1536306733": [
+   "SWELLS ON THE EARTH",
+   "泣きそうだ",
+   "Good Times",
+   "ストロベリー",
+   "ロックンロールスター",
+   "スタンドアップ!シスター",
+   "ハミングバード",
+   "センチメンタルジャーニー",
+   "ファンキー・フルーツ",
+   "恋人よ (version)",
+   "コミュニケーション",
+   "砂漠に咲いた花"
+  ],
+  "1536223755": [
+   "ハミングバード",
+   "三日月"
+  ],
+  "1536308749": [
+   "センチメンタルジャーニー",
+   "ありがとう",
+   "17才",
+   "センチメンタルジャーニー Instrumental"
+  ],
+  "1536222796": [
+   "スタンドアップ!シスター",
+   "恋人よ"
+  ],
+  "1536222046": [
+   "66db",
+   "ビュービュー",
+   "66db qp99mix"
+  ],
+  "1538887574": [
+   "眠り姫",
+   "the end of shite",
+   "66db",
+   "サヨナラダンス",
+   "惑星に乗れ",
+   "Rainbow st.",
+   "I U Mee Him",
+   "忘れる唄",
+   "愛に生きて",
+   "プリズム",
+   "ふるえて眠れ",
+   "呪い"
+  ],
+  "1536308806": [
+   "プリズム",
+   "プリズム (Backing Track)"
+  ],
+  "1536221488": [
+   "the end of shite",
+   "bed",
+   "Count Backwards"
+  ]
+ },
+ "deezer_tried": "2026-12-17",
+ "deezer_id": 4066,
+ "jp_titles": {},
+ "album_names": {
+  "1856973199": "",
+  "1820266522": "流星slits",
+  "1820262048": "友達",
+  "1747949656": "",
+  "1740811778": "こぼれてしまうよ / Hello, it's me",
+  "1739417016": "",
+  "1664391091": "パレードが続くなら",
+  "1650726684": "",
+  "1648714791": "",
+  "1644633528": "",
+  "1620103331": "",
+  "1617586794": "鳴り響く限り",
+  "1559690822": "",
+  "1555709839": "",
+  "1536319035": "YUKI concert tour \"trance/forme\" 2019 東京国際フォーラム ホールA",
+  "1538152816": "",
+  "1536275685": "トロイメライ",
+  "1536317785": "チャイム",
+  "1536274985": "すてきな15才",
+  "1536317634": "YUKI concert tour “Blink Blink” 2017.07.09 大阪城ホール",
+  "1295630161": "",
+  "1208918566": "",
+  "1195488161": "",
+  "1181767395": "",
+  "1536273767": "ポストに声を投げ入れて",
+  "1536273141": "",
+  "1536272699": "好きってなんだろう…涙 / となりのメトロ",
+  "1538888233": "卒業",
+  "1538141158": "",
+  "1536311416": "誰でもロンリー",
+  "1536269863": "",
+  "1538452457": "",
+  "1536267999": "わたしの願い事",
+  "1536267137": "プレイボール/坂道のメロディ",
+  "1536266686": "",
+  "1536265048": "",
+  "1536306757": "",
+  "1536263925": "ひみつ",
+  "1536263373": "",
+  "1536261759": "2人のストーリー",
+  "1536260675": "うれしくって抱きあうよ",
+  "1536259819": "うれしくって抱きあうよ",
+  "1536259158": "",
+  "1536257001": "ランデヴー",
+  "1536308984": "汽車に乗って",
+  "1536309067": "ワンダーライン",
+  "1536255456": "",
+  "1536308903": "星屑サンセット",
+  "1536230783": "",
+  "1536230738": "ふがいないや",
+  "1536308763": "メランコリニスタ",
+  "1536308853": "歓びの種",
+  "1536308897": "ドラマチック",
+  "1536308672": "長い夢",
+  "1536226217": "",
+  "1536225395": "",
+  "1536225252": "ハローグッバイ",
+  "1536228045": "",
+  "1536306733": "",
+  "1536223755": "ハミングバード",
+  "1536308749": "センチメンタルジャーニー",
+  "1536222796": "スタンドアップ!シスター",
+  "1536222046": "",
+  "1538887574": "",
+  "1536308806": "プリズム",
+  "1536221488": ""
+ }
 }

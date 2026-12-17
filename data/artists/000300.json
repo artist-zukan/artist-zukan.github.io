@@ -1,0 +1,683 @@
+{
+ "id": 300,
+ "name": "yozuca*",
+ "kana": null,
+ "roma": "Yozuca",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "熊本県",
+ "qid": "Q307923",
+ "mbid": "9a330016-7367-4b60-b4ad-09762cdc7173",
+ "added": "2026-12-17",
+ "releases": [
+  {
+   "title": "凸凹MUSIC DAYS",
+   "kind": "Single",
+   "date": "2026-09-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%87%B8%E5%87%B9music-days-single/6805327369"
+    }
+   ]
+  },
+  {
+   "title": "逆境☆不惑☆フラクション / レッツゴー・マイ・ハウス!!!",
+   "kind": "Single",
+   "date": "2023-02-15",
+   "links": []
+  },
+  {
+   "title": "逆境☆不惑☆フラクション",
+   "kind": "Single",
+   "date": "2023-01-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6cBUpRvwJfyJSw4z0Kqjgz"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1659366427"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1016709978/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000014/NOPA-4086/"
+    }
+   ]
+  },
+  {
+   "title": "8M自由形",
+   "kind": "Album",
+   "date": "2020-09-23",
+   "links": []
+  },
+  {
+   "title": "D.C. ～ダ・カーポ～ Super Live II Theme Song 桜並木ストーリー",
+   "kind": "Single",
+   "date": "2020-02",
+   "links": []
+  },
+  {
+   "title": "Circle-Lets Friends!",
+   "kind": "Single",
+   "date": "2019-01-30",
+   "links": []
+  },
+  {
+   "title": "15年目の女",
+   "kind": "Album",
+   "date": "2017-03-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/15%E5%B9%B4%E7%9B%AE%E3%81%AE%E5%A5%B3/1213734074"
+    }
+   ]
+  },
+  {
+   "title": "ミュージックパンチ",
+   "kind": "Album",
+   "date": "2015-09-09",
+   "links": []
+  },
+  {
+   "title": "ダ・カーポIII ~キミにささげる あいのマホウ~ (Parallel Season MIX)",
+   "kind": "Single",
+   "date": "2014-08-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%80-%E3%82%AB%E3%83%BC%E3%83%9Diii-%E3%82%AD%E3%83%9F%E3%81%AB%E3%81%95%E3%81%95%E3%81%92%E3%82%8B-%E3%81%82%E3%81%84%E3%81%AE%E3%83%9E%E3%83%9B%E3%82%A6-parallel-season-mix-single/1008718465"
+    }
+   ]
+  },
+  {
+   "title": "会いたいよ / メグル / REFLECTION",
+   "kind": "Single",
+   "date": "2013-02-13",
+   "links": []
+  },
+  {
+   "title": "プラチナ17",
+   "kind": "Single",
+   "date": "2012-08-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%97%E3%83%A9%E3%83%81%E3%83%8A17-single/549755274"
+    }
+   ]
+  },
+  {
+   "title": "asterisk music*",
+   "kind": "Album",
+   "date": "2012-07-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/asterisk-music/545630324"
+    }
+   ]
+  },
+  {
+   "title": "NEW GAME",
+   "kind": "Single",
+   "date": "2012-06-13",
+   "links": []
+  },
+  {
+   "title": "ダ・カーポIII 〜キミにささげる あいのマホウ〜",
+   "kind": "Single",
+   "date": "2012-04-27",
+   "links": []
+  },
+  {
+   "title": "ボクは君のそばにいる",
+   "kind": "Single",
+   "date": "2011-02-23",
+   "links": []
+  },
+  {
+   "title": "stitch museum",
+   "kind": "Album",
+   "date": "2010-05-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/stitch-museum/371970366"
+    }
+   ]
+  },
+  {
+   "title": "D.C.II Fall in Love~ダ・カーポII~フォーリンラブ ボーカルミニアルバム",
+   "kind": "EP",
+   "date": "2010-02-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/d-c-ii-fall-in-love-%E3%83%80-%E3%82%AB%E3%83%BC%E3%83%9Dii-%E3%83%95%E3%82%A9%E3%83%BC%E3%83%AA%E3%83%B3%E3%83%A9%E3%83%96-%E3%83%9C%E3%83%BC%E3%82%AB%E3%83%AB%E3%83%9F%E3%83%8B%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0-ep/353919714"
+    }
+   ]
+  },
+  {
+   "title": "愛永久 ～Fortune favors the brave～／めぐり愛逢い",
+   "kind": "Single",
+   "date": "2010-01-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%84%9B%E6%B0%B8%E4%B9%85-fortune-favors-the-brave-%E3%82%81%E3%81%90%E3%82%8A%E6%84%9B%E9%80%A2%E3%81%84-single/352287599"
+    }
+   ]
+  },
+  {
+   "title": "Sakura Kimi ni Emu- Single",
+   "kind": "Album",
+   "date": "2009-12-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sakura-kimi-ni-emu-single/343235771"
+    }
+   ]
+  },
+  {
+   "title": "S.S.D!",
+   "kind": "Single",
+   "date": "2009-08-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/s-s-d-single/330972968"
+    }
+   ]
+  },
+  {
+   "title": "D.C.II To You ～ダ・カーポII～トゥーユー ボーカルミニアルバム",
+   "kind": "EP",
+   "date": "2009-08-26",
+   "links": []
+  },
+  {
+   "title": "[piece]",
+   "kind": "Album",
+   "date": "2009-05-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/piece/318782638"
+    }
+   ]
+  },
+  {
+   "title": "[enjoy]",
+   "kind": "Album",
+   "date": "2009-05-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/enjoy/318782637"
+    }
+   ]
+  },
+  {
+   "title": "10th Anniversary Best [piece]",
+   "kind": "Album",
+   "date": "2009-05-27",
+   "links": []
+  },
+  {
+   "title": "10th Anniversary Best [enjoy]",
+   "kind": "Album",
+   "date": "2009-05-27",
+   "links": []
+  },
+  {
+   "title": "Morning-sugar rays",
+   "kind": "Single",
+   "date": "2008-08-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/morning-sugar-rays-single/308076010"
+    }
+   ]
+  },
+  {
+   "title": "dolce3",
+   "kind": "Album",
+   "date": "2008-07-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dolce3/308225240"
+    }
+   ]
+  },
+  {
+   "title": "サクラ アマネク セカイ",
+   "kind": "Single",
+   "date": "2008-04-23",
+   "links": []
+  },
+  {
+   "title": "Sakura Amaneku Sekai",
+   "kind": "Single",
+   "date": "2008-04-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sakura-amaneku-sekai-single/307348030"
+    }
+   ]
+  },
+  {
+   "title": "Ageha",
+   "kind": "Album",
+   "date": "2008-01-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ageha/308224470"
+    }
+   ]
+  },
+  {
+   "title": "サクラキミニエム",
+   "kind": "Single",
+   "date": "2007-10-24",
+   "links": []
+  },
+  {
+   "title": "D.C.II～ダ・カーポII～ スプリングセレブレイション グランドオープニングテーマ 「Happy my life ～Thank you for everything!!～」",
+   "kind": "Single",
+   "date": "2007-05-09",
+   "links": []
+  },
+  {
+   "title": "nico.",
+   "kind": "Album",
+   "date": "2006-08-02",
+   "links": []
+  },
+  {
+   "title": "ダ・カーポII~あさきゆめみし君と~",
+   "kind": "Single",
+   "date": "2006-06-07",
+   "links": []
+  },
+  {
+   "title": "君とあしたへ",
+   "kind": "Single",
+   "date": "2006-04-26",
+   "links": []
+  },
+  {
+   "title": "キラメク",
+   "kind": "Single",
+   "date": "2006-04-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AD%E3%83%A9%E3%83%A1%E3%82%AF-single/266716456"
+    }
+   ]
+  },
+  {
+   "title": "たったひとつだけ",
+   "kind": "Single",
+   "date": "2006-02-08",
+   "links": []
+  },
+  {
+   "title": "TVアニメーション『D.C.S.S.～ダ・カーポ セカンドシーズン～』 ヴォーカルアルバム dolce 2",
+   "kind": "Album",
+   "date": "2005-12-21",
+   "links": []
+  },
+  {
+   "title": "桜色の季節 (Re",
+   "kind": "EP",
+   "date": "2005-09-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%A1%9C%E8%89%B2%E3%81%AE%E5%AD%A3%E7%AF%80-re-product-and-pv-ep/266777424"
+    }
+   ]
+  },
+  {
+   "title": "サクライロノキセツ Re-Product&Remix＆PV",
+   "kind": "EP",
+   "date": "2005-09-29",
+   "links": []
+  },
+  {
+   "title": "サクライロノキセツ",
+   "kind": "Single",
+   "date": "2005-07-21",
+   "links": []
+  },
+  {
+   "title": "Sakuraironokisetsu",
+   "kind": "Single",
+   "date": "2005-07-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sakuraironokisetsu-single/266777423"
+    }
+   ]
+  },
+  {
+   "title": "WHITE HEAT",
+   "kind": "Single",
+   "date": "2005-02-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/white-heat-ep/1368406020"
+    }
+   ]
+  },
+  {
+   "title": "Ever After",
+   "kind": "Single",
+   "date": "2005-02-02",
+   "links": []
+  },
+  {
+   "title": "Φなる・あぷろーち",
+   "kind": "Single",
+   "date": "2004-10-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%CF%86%E3%81%AA%E3%82%8B-%E3%81%82%E3%81%B7%E3%82%8D%E3%83%BC%E3%81%A1-single/266715001"
+    }
+   ]
+  },
+  {
+   "title": "PS2用ゲームソフト「φなる・あぷろーち」OP & ED主題歌",
+   "kind": "Single",
+   "date": "2004-10-06",
+   "links": []
+  },
+  {
+   "title": "soleil*garden",
+   "kind": "Album",
+   "date": "2004-09-01",
+   "links": []
+  },
+  {
+   "title": "Going My Way",
+   "kind": "Single",
+   "date": "2004-07-22",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000152/LACM-4136/"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/going-my-way-single/266714989"
+    }
+   ]
+  },
+  {
+   "title": "Fight～ランブリングエンジェルのテーマ～",
+   "kind": "Single",
+   "date": "2004-05-07",
+   "links": []
+  },
+  {
+   "title": "サクラサクミライコイユメ",
+   "kind": "Single",
+   "date": "2003-07-24",
+   "links": []
+  },
+  {
+   "title": "ダ・カーポ~第2ボタンの誓い~",
+   "kind": "Single",
+   "date": "2002-08-22",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02802ee9d6d600f33ff5c25a34",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.yozuca.net/"
+  },
+  {
+   "type": "blog",
+   "url": "http://yozublog.exblog.jp/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/yozuca_astrsk"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/4VjL4soNJonIpplG1GOCvh"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/266648352"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/Yozuca%2A"
+  }
+ ],
+ "updated": "2026-12-17",
+ "apple_tried": "2026-12-17",
+ "apple_ids": [
+  266648352
+ ],
+ "tracks": {
+  "6805327369": [
+   "凸凹MUSIC DAYS"
+  ],
+  "1659366427": [
+   "逆境☆不惑☆フラクション"
+  ],
+  "1213734074": [
+   "イントロダクション",
+   "九州 GIRL",
+   "ビリビリ",
+   "現実幻覚スピードスター Album version",
+   "2002",
+   "勇者のマント",
+   "友達",
+   "どうでもいいよ",
+   "天音",
+   "続く☆ミライ",
+   "15",
+   "未来パレード",
+   "僕の宝物",
+   "ユメミル船 Album version"
+  ],
+  "1008718465": [
+   "ダ・カーポIII ~キミにささげる あいのマホウ~ (Parallel Season MIX)"
+  ],
+  "549755274": [
+   "プラチナ17",
+   "分かんないや"
+  ],
+  "545630324": [
+   "20110510",
+   "チュチュチュ♡",
+   "ハルウララ~♪",
+   "My wish = Only one",
+   "桜並木の下で",
+   "キミ空カラフル",
+   "モラトリアム",
+   "TURNING POINT",
+   "Proof of life",
+   "バイバイ",
+   "ハッピー☆バースデー",
+   "5センチメンタル",
+   "ボクは君のそばにいる",
+   "asterisk music*~今僕が伝えたいコト~"
+  ],
+  "371970366": [
+   "No ruLe",
+   "Do you love me?",
+   "in the Deep",
+   "I will go",
+   "Graduation from yesterday",
+   "S.S.D!",
+   "Enjoy Life",
+   "Morning-sugar rays",
+   "レンブラントの光",
+   "雨上がりに咲いた虹",
+   "陽はまた昇る~stitch museum Ver~",
+   "Rainbow 07",
+   "スタートライン"
+  ],
+  "353919714": [
+   "Graduation from yesterday",
+   "恋のローラーコースター",
+   "一緒にDO MY BEST!!",
+   "Love Motion",
+   "桜風",
+   "ダ・カーポII~あさきゆめみし君と~Xmas Ver."
+  ],
+  "352287599": [
+   "愛永久 ~Fortune favors the brave~",
+   "めぐり愛逢い"
+  ],
+  "343235771": [
+   "サクラキミニエム",
+   "Rainbow 07"
+  ],
+  "330972968": [
+   "S.S.D!",
+   "No ruLe"
+  ],
+  "318782638": [
+   "夏の終りに…",
+   "サクラサクミライコイユメ  アコースティック ver.",
+   "愛の羽",
+   "Akai Ito",
+   "Dear Your Mind",
+   "ヒトリゴト",
+   "タンポポの綿帽子",
+   "あいのたね",
+   "記憶の海",
+   "Cloudy",
+   "愛しい人よ ~I want to sing for you~",
+   "消えないで…",
+   "One",
+   "ダ・カーポII~あさきゆめみし君と~ piano ver."
+  ],
+  "318782637": [
+   "ダ・カーポ ~第2ボタンの誓い~",
+   "Fragment ~The heat haze of summer~",
+   "サクラサクミライコイユメ",
+   "Special Day ~太陽の神様~",
+   "サクライロノキセツ",
+   "チェーリング",
+   "たったひとつだけ",
+   "キラメク",
+   "ダ・カーポII ~あさきゆめみし君と~",
+   "Happy my life ~Thank you for everything!!~",
+   "Believe Yourself",
+   "サクラキミニエム",
+   "True Love Song",
+   "サクラ アマネク セカイ",
+   "love☆mind",
+   "Reality Awake"
+  ],
+  "308076010": [
+   "Morning - Sugar Rays",
+   "one"
+  ],
+  "308225240": [
+   "恋々と・・・スローモーション",
+   "愛しい人よ ~I Want to Sing for You~",
+   "柔らかな忘却",
+   "love☆mind",
+   "桜舞い散る心の中へ",
+   "静かなる決意",
+   "消えないで…",
+   "雨上がり君のもとへ",
+   "サクラキミニエム -TVサイズ-",
+   "優しさは雨のように -TVサイズ-",
+   "サクラ アマネク セカイ -TVサイズ-",
+   "僕たちの行方 -TVサイズ-"
+  ],
+  "307348030": [
+   "サクラ アマネク セカイ",
+   "in the Deep"
+  ],
+  "308224470": [
+   "Ageha",
+   "Daybreak for Me",
+   "I.D.",
+   "キラメク",
+   "believe yourself",
+   "shining☆star",
+   "春の日",
+   "Blue flame",
+   "sayonara jewel",
+   "記憶の海",
+   "Happy My Life ~Thank You for Everything!!~",
+   "ダ・カーポII~あさきゆめみし君と~"
+  ],
+  "266716456": [
+   "キラメク",
+   "春の日"
+  ],
+  "266777424": [
+   "サクライロノキセツ (crunch World Mix)",
+   "サクラサクミライコイユメ (Virtual Beautiful STAYKOOL Club Mix)",
+   "サクライロノキセツ (night Rainbow Takes)"
+  ],
+  "266777423": [
+   "サクライロノキセツ",
+   "チェーリング"
+  ],
+  "1368406020": [],
+  "266715001": [
+   "Φなる・あぷろーち",
+   "光風"
+  ],
+  "266714989": [
+   "going My Way",
+   "月のヒカリ"
+  ]
+ },
+ "album_names": {
+  "6805327369": "凸凹MUSIC DAYS",
+  "1659366427": "逆境☆不惑☆フラクション",
+  "1213734074": "15年目の女",
+  "1008718465": "ダ・カーポIII ~キミにささげる あいのマホウ~ (Parallel Season MIX)",
+  "549755274": "プラチナ17",
+  "545630324": "",
+  "371970366": "",
+  "353919714": "D.C.II Fall in Love~ダ・カーポII~フォーリンラブ ボーカルミニアルバム",
+  "352287599": "愛永久~Fortune favors the brave~/めぐり愛逢い",
+  "343235771": "サクラキミニエム",
+  "330972968": "",
+  "318782638": "",
+  "318782637": "",
+  "308076010": "",
+  "308225240": "",
+  "307348030": "サクラ アマネク セカイ",
+  "308224470": "",
+  "266716456": "キラメク",
+  "266777424": "桜色の季節 (Re",
+  "266777423": "サクライロノキセツ",
+  "1368406020": "",
+  "266715001": "Φなる・あぷろーち",
+  "266714989": ""
+ }
+}

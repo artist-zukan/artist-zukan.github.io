@@ -120,5 +120,27 @@
   }
  ],
  "updated": "2026-12-16",
- "deezer_tried": "2026-12-16"
+ "deezer_tried": "2026-12-16",
+ "apple_tried": "2026-12-17",
+ "tracks": {
+  "1167345782": [
+   "Word of Dawn",
+   "おきらく☆きゅうさい",
+   "Word of Dawn (TV size Ver.)",
+   "Word of Dawn (Instrumental)",
+   "おきらく☆きゅうさい (Instrumental)"
+  ],
+  "1047176678": [
+   "Bravely You",
+   "灼け落ちない翼",
+   "Bravely You (TV Size)",
+   "灼け落ちない翼 (TV Size)",
+   "Bravely You (Instrumental)",
+   "灼け落ちない翼 (Instrumental)"
+  ]
+ },
+ "album_names": {
+  "1167345782": "Word of Dawn/おきらく☆きゅうさい (アニメ「Rewrite」新エンディングテーマソング)",
+  "1047176678": "Bravely You / 灼け落ちない翼"
+ }
 }
