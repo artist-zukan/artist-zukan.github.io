@@ -55,6 +55,7 @@ def fake(url, params=None, headers=None):
 
 
 c.get = fake
+c.CONFIG["approved_csv"] = ""      # 本物の申請は読みに行かない
 with tempfile.TemporaryDirectory() as t:
     c.DATA = Path(t); c.ARTISTS = c.DATA / "artists"; c.REPO = ""
     c.ARTISTS.mkdir(); (c.DATA / "blocklist.txt").write_text("")
@@ -99,6 +100,11 @@ with tempfile.TemporaryDirectory() as t:
     (c.DATA / "priority.txt").write_text("後の人\n", "utf-8")
     (c.DATA / "queue.json").write_text(c.json.dumps({"updated": c.TODAY, "items": [{"qid": "Q8", "mbid": None, "genre": "ssw", "n": 1, "name": "先の人"}, {"qid": "Q9", "mbid": None, "genre": "ssw", "n": 2, "name": "後の人"}]}), "utf-8")
     assert [x["qid"] for x in c.load_queue()] == ["Q9", "Q8"]
+c.picked_albums = lambda ids: [{"collectionName": "青い歌 - Single", "releaseDate": "2024-09-25", "collectionViewUrl": "https://music.apple.com/jp/album/x/55"}]
+u = c.unit_works([{"title": "ひとりの歌", "date": "2025-01-01", "links": []}], [{"name": "見本バンド", "albums": [55]}], [])
+assert [(r["title"], r.get("by")) for r in u] == [("ひとりの歌", None), ("青い歌", "見本バンド")], u
+c.picked_albums = lambda ids: []
+assert [r["title"] for r in c.unit_works([], [{"name": "見本バンド", "albums": [55]}], u)] == ["青い歌"], "取れない日は前の分を残す"
 assert [common.row_of(x) for x in ("みほん", "ヴィ", "Goto", "Éric", "椎名")] == ["ま", "あ", "か", "あ", "他"]
 assert common.classify("javascript:alert(1)", "official") is None
 assert c.is_genre("見本は、日本のシンガーソングライター、俳優。", "シンガーソングライター") and c.is_genre("見本は、日本の歌手、シンガーソングライター。", "シンガーソングライター")

@@ -41,6 +41,17 @@ def about(a, people):
             "arts": [{"t": x["about"], "m": x["media"], "y": str(x.get("year") or ""), "u": x["url"]} for x in p.get("articles", []) if safe_url(x["url"])]}
 
 
+def units(a):
+    """本人が別の名義でしている活動（バンドなど）。"""
+    out = []
+    for u in a.get("units", []):
+        ls = []
+        for x in u.get("links", []):
+            add_link(ls, x, "official")
+        out.append({"n": u["name"], "d": u.get("about", ""), "l": slim(ls)})
+    return out
+
+
 def words(w):
     """検索で当てる言葉: キーワード、記事の紹介文、本人の回答、編集部のひとこと。"""
     return " ".join([*w["tags"], *(x["t"] for x in w["arts"]), *(t for _, t in w["voice"]), w["note"]]).strip()
@@ -50,10 +61,10 @@ def detail(a):
     first = lambda fn: next((fn(l["url"]) for l in a["links"] if fn(l["url"])), None)
     ig = first(lambda u: (re.fullmatch(r"https://www\.instagram\.com/([\w.]+)/?", u) or [None, None])[1])
     return {"id": a["id"], "name": a["name"], "kana": a.get("kana") or a.get("roma") or "", "pref": a.get("pref") or "",
-            "aka": a.get("aka", []), "genres": [g["label"] for g in S["genres"] if g["key"] in a["genres"]], "updated": a["updated"],
+            "aka": a.get("aka", []), "units": units(a), "genres": [g["label"] for g in S["genres"] if g["key"] in a["genres"]], "updated": a["updated"],
             "icon": safe_url(a.get("icon")) or "", "links": slim(a["links"]),
             "embed": {"spotify": first(spotify_id), "youtube": first(youtube_channel), "instagram": ig},
-            "releases": [{"t": r["title"], "k": r["kind"], "y": r["date"][:4], "l": slim(r["links"]), **({"s": ts} if (ts := songs(a, r)) else {})} for r in a["releases"]]}
+            "releases": [{"t": r["title"], "k": r["kind"], "y": r["date"][:4], "l": slim(r["links"]), **({"b": r["by"]} if r.get("by") else {}), **({"s": ts} if (ts := songs(a, r)) else {})} for r in a["releases"]]}
 
 
 def chronicle(arts, today):
@@ -100,7 +111,7 @@ def main():
     index = [{"i": a["id"], "n": a["name"], "k": a.get("kana") or "", "r": a.get("roma") or "", "a": " ".join(a.get("aka", [])),
               "w": row_of(a.get("kana"), a["name"], a.get("roma")), "p": a.get("pref") or "", "g": a["genres"],
               "v": safe_url(a.get("icon")) or "", "y": max([r["date"] for r in a["releases"]], default=""), "d": a["added"],
-              **({"s": x} if (x := words(life[a["id"]])) else {}), **({"t": t} if (t := life[a["id"]]["tags"]) else {})}
+              **({"s": x} if (x := " ".join([words(life[a["id"]]), *(u["name"] for u in a.get("units", []))]).strip()) else {}), **({"t": t} if (t := life[a["id"]]["tags"]) else {})}
              for a in arts]
     today = dt.datetime.now(dt.timezone(dt.timedelta(hours=9))).date()
     since = (today - dt.timedelta(days=120)).isoformat()

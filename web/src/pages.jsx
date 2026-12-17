@@ -282,6 +282,9 @@ export function Artist({ data: a }) {
         {a.note && <div className="card voice"><p>{a.note}</p><p className="note">編集部のひとこと</p></div>}
         {a.arts?.map((x) => <Out key={x.u} href={x.u} className="card row"><Icon name="book" /><span className="grow"><b>{x.t}</b><small>{[x.m, x.y && `${x.y}年`].filter(Boolean).join(' ・ ')}</small></span><Icon name="next" /></Out>)}
       </div></section>}
+      {a.units?.length > 0 && <section><h2>ほかの活動</h2><div className="stack">{a.units.map((u) => (
+        <div key={u.n} className="card voice"><p><b>{u.n}</b></p>{u.d && <p>{u.d}</p>}
+          <div className="wraps">{u.l.map((l) => <Out key={l.u} href={l.u} className="chip">{l.l}</Out>)}</div></div>))}</div></section>}
       {(e.spotify || e.youtube || e.instagram) && <section><h2>まずは聴いてみる</h2>
         <div className="embeds">
           {e.spotify && <iframe title="Spotifyプレーヤー" loading="lazy" height="352" src={`https://open.spotify.com/embed/artist/${e.spotify}`} allow="encrypted-media; fullscreen" />}
@@ -291,10 +294,10 @@ export function Artist({ data: a }) {
         </div></section>}
       <section><div className="head"><h2>作品一覧</h2>{a.releases.length > 0 && <span className="count">{a.releases.length}作品</span>}</div>
         {a.releases.length ? <ul className="list">{rel.map((r, i) => (
-          <li key={i} className="card"><div className="work"><div className="grow"><p><span className="mono">{r.y || '年不明'}</span><small>{KIND[r.k] ?? r.k}</small></p><h3>{r.t}</h3></div>
-            <button type="button" className={'btn small' + (r.l.length ? ' main' : '')} aria-label={`${r.t}をサブスクで聴く`} onClick={() => setSheet({ title: r.t, query: `${a.name} ${r.t}`, links: r.l })}>{r.l.length ? 'サブスク' : '探す'}</button></div>
+          <li key={i} className="card"><div className="work"><div className="grow"><p><span className="mono">{r.y || '年不明'}</span><small>{KIND[r.k] ?? r.k}</small>{r.b && <small>{r.b} 名義</small>}</p><h3>{r.t}</h3></div>
+            <button type="button" className={'btn small' + (r.l.length ? ' main' : '')} aria-label={`${r.t}をサブスクで聴く`} onClick={() => setSheet({ title: r.t, query: `${r.b ?? a.name} ${r.t}`, links: r.l })}>{r.l.length ? 'サブスク' : '探す'}</button></div>
             {r.s && <details className="songs"><summary>収録曲 {r.s.length}曲<Icon name="next" size={16} /></summary><ol>{r.s.map((t, n) => (
-              <li key={n}><button type="button" aria-label={`${t}を聴く`} onClick={() => setSheet({ title: t, query: `${a.name} ${t}`, links: [], album: r })}><span className="mono">{n + 1}</span><span className="grow">{t}</span></button></li>))}</ol></details>}</li>))}</ul>
+              <li key={n}><button type="button" aria-label={`${t}を聴く`} onClick={() => setSheet({ title: t, query: `${r.b ?? a.name} ${t}`, links: [], album: r })}><span className="mono">{n + 1}</span><span className="grow">{t}</span></button></li>))}</ol></details>}</li>))}</ul>
           : <p className="note">リリース情報はまだ集まっていません。</p>}
         {rel.length < a.releases.length && <button type="button" className="btn wide" onClick={() => setEvery(true)}>残り{a.releases.length - rel.length}作品を見る</button>}
       </section>

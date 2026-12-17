@@ -229,6 +229,14 @@ def add_works(rel, works):
     return sorted(rel, key=lambda r: (r["date"], r["title"]), reverse=True)
 
 
+def unit_works(rel, units, old):
+    """バンドなど、本人の別の名義で出した作品を、名義の名前（by）を付けて足す。取れなければ前の分を残す。"""
+    for u in units:
+        got = merge_releases([], {}, attempt(picked_albums, u["albums"], default=[])) or [r for r in old if r.get("by") == u["name"]]
+        rel = rel + [{**r, "by": u["name"]} for r in got]
+    return sorted(rel, key=lambda r: (r["date"], r["title"]), reverse=True)
+
+
 def find_apple(names, works):
     """名前と代表曲の両方が一致する、Apple Musicのアーティスト番号。同名の別人を拾わないための照合。"""
     ids = []
@@ -503,6 +511,7 @@ def enrich(a):
         apple += attempt(picked_albums, a["apple_albums"], default=[])
     rel = merge_releases(groups, rlinks, apple)
     rel = add_works(jp_titles({**a, "releases": []}, rel), a.get("extra_works", []))
+    rel = unit_works([r for r in rel if not r.get("by")], a.get("units", []), old.get("releases", []))
     a["releases"] = rel if len(rel) >= len(old.get("releases", [])) * 0.7 else old["releases"]
     sid = next((spotify_id(l["url"]) for l in links if l["type"] == "spotify" and spotify_id(l["url"])), None)
     if sid:
@@ -679,7 +688,7 @@ def manual_entries(artists, next_id):
         page_id = e.get("id") or next((x["id"] for x in artists if e.get("qid") and x.get("qid") == e["qid"]), None)
         try:
             n += apply_submission(artists, s, next_id + n, page_id, e.get("qid"),
-                                  {k: e[k] for k in ("aka", "works", "apple_ids", "apple_albums", "extra_works", "genres") if e.get(k)})
+                                  {k: e[k] for k in ("aka", "works", "apple_ids", "apple_albums", "extra_works", "genres", "units") if e.get(k)})
         except Exception as x:
             print(f"  ! 手動の追加: {type(x).__name__}: {x}")
             continue
