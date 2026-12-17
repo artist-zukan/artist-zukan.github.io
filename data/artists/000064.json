@@ -1575,5 +1575,67 @@
   "1809895549": "モニカ",
   "597221450": ""
  },
- "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174dfec954874803f8fa74c7b3f"
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174dfec954874803f8fa74c7b3f",
+ "bands": [
+  {
+   "name": "COMPLEX",
+   "mbid": "6353f0a3-0a1a-48fa-907f-5a4a893efbda",
+   "member": true,
+   "ended": true
+  },
+  {
+   "name": "DaiKichi〜大吉〜",
+   "mbid": "591c5dc4-b723-4e32-a24b-d9db734d10ec",
+   "member": true,
+   "ended": false
+  },
+  {
+   "name": "DISCO K2 TWINS",
+   "mbid": "db925172-e159-4186-8011-685fdb41d240",
+   "member": true,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {},
+  "songs": {
+   "samurairock": {
+    "作曲": [
+     "吉川晃司"
+    ],
+    "作詞": [
+     "jam",
+     "吉川晃司"
+    ]
+   },
+   "route31": {
+    "作曲": [
+     "吉川晃司"
+    ],
+    "作詞": [
+     "松井五郎"
+    ]
+   },
+   "raindanceがきこえる": {
+    "編曲": [
+     "後藤次利"
+    ],
+    "作曲": [
+     "佐藤健"
+    ],
+    "作詞": [
+     "安藤秀樹"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "吉川晃司": "c4c42ed5-eabb-440e-a2e0-2c0e193c7109",
+  "jam": "bb599eb9-23d4-40d5-b911-7ea726ff2fa1",
+  "松井五郎": "b816d2f2-e72b-40eb-8a13-91cad4c3eb23",
+  "後藤次利": "42bdb2b0-dd66-423a-8f87-73bad9bbd29e",
+  "佐藤健": "999a0631-32be-48b5-bd19-d305179d6831",
+  "安藤秀樹": "07f091d8-a322-4797-848b-e694b7ed993f"
+ },
+ "credits_tried": "2026-12-17"
 }

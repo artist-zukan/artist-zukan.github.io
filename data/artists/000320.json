@@ -612,5 +612,31 @@
   "2018-11-10": "ここから",
   "2018-03-28": "花びらの波 (Strings Ver.)",
   "2015-08-19": "星 / いっぱいいっぱい / Welcome to the music (2020 Remastered)"
- }
+ },
+ "bands": [
+  {
+   "name": "Goose house",
+   "mbid": "46c8042e-881e-431c-adea-57c975bd0018",
+   "member": true,
+   "ended": true
+  }
+ ],
+ "credits": {
+  "works": {},
+  "songs": {
+   "sunnydaysunday": {
+    "作曲": [
+     "鈴木秋則"
+    ],
+    "作詞": [
+     "赤羽奈津代"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "鈴木秋則": "2810641f-0112-4690-b603-3b945d72038b",
+  "赤羽奈津代": "07590519-0cea-4d73-838e-8e2668033000"
+ },
+ "credits_tried": "2026-12-17"
 }

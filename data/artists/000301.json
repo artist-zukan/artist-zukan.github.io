@@ -409,5 +409,52 @@
   "1537232831": "",
   "1537233352": "ICE AGE 〜氷河期の子供たち〜"
  },
- "deezer_tried": "2026-12-17"
+ "deezer_tried": "2026-12-17",
+ "bands": [
+  {
+   "name": "PRINCESS PRINCESS",
+   "mbid": "0d812ef2-8697-4331-ac60-6dfe7c8fa7aa",
+   "member": true,
+   "ended": true
+  },
+  {
+   "name": "PRINCESS PRINCESS",
+   "mbid": "0d812ef2-8697-4331-ac60-6dfe7c8fa7aa",
+   "member": true,
+   "ended": true
+  },
+  {
+   "name": "PRINCESS PRINCESS",
+   "mbid": "0d812ef2-8697-4331-ac60-6dfe7c8fa7aa",
+   "member": true,
+   "ended": true
+  }
+ ],
+ "credits": {
+  "works": {},
+  "songs": {
+   "dream": {
+    "作曲": [
+     "岸谷香"
+    ],
+    "作詞": [
+     "岸谷香"
+    ]
+   },
+   "今すぐkissme": {
+    "作曲": [
+     "平川達也"
+    ],
+    "作詞": [
+     "朝野深雪"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "岸谷香": "cef36c61-337f-4233-8485-6938203cec93",
+  "平川達也": "87104462-8bac-4bb3-8d2d-06ffd2b9fdbd",
+  "朝野深雪": "3d0914ea-7380-4936-9971-68a4a05aeeac"
+ },
+ "credits_tried": "2026-12-17"
 }

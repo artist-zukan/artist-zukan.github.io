@@ -424,5 +424,152 @@
   "406253331": "",
   "376996731": "",
   "370170231": "BORN TO SING(先行セレクトver.)"
- }
+ },
+ "bands": [],
+ "credits": {
+  "works": {},
+  "songs": {
+   "yourenotalonehitomisóraduetver": {
+    "編曲": [
+     "菅野よう子"
+    ],
+    "ミックス": [
+     "溝口肇",
+     "薮原正史"
+    ],
+    "作曲": [
+     "菅野よう子"
+    ],
+    "作詞": [
+     "SHANTI"
+    ]
+   },
+   "sóra": {
+    "編曲": [
+     "菅野よう子"
+    ],
+    "ミックス": [
+     "溝口肇",
+     "薮原正史"
+    ],
+    "作曲": [
+     "菅野よう子"
+    ],
+    "作詞": [
+     "Gabriela Robin"
+    ]
+   },
+   "fromthismomenton": {
+    "作曲": [
+     "Cole Porter"
+    ],
+    "作詞": [
+     "Cole Porter"
+    ]
+   },
+   "theycanttakethatawayfromme": {
+    "作曲": [
+     "George Gershwin"
+    ],
+    "作詞": [
+     "Ira Gershwin"
+    ]
+   },
+   "howinsensitive": {
+    "作曲": [
+     "Antônio Carlos Jobim"
+    ],
+    "作詞": [
+     "Vinicius de Moraes"
+    ]
+   },
+   "夢で逢えたら": {
+    "編曲": [
+     "木原良輔",
+     "西山史翁",
+     "SHANTI"
+    ],
+    "作曲": [
+     "大滝詠一"
+    ],
+    "作詞": [
+     "大滝詠一"
+    ]
+   },
+   "kisskisskiss": {
+    "作曲": [
+     "前田尚紀"
+    ],
+    "作詞": [
+     "SHANTI"
+    ]
+   },
+   "killingmesoftlywithhissong": {
+    "作曲": [
+     "Charles Fox"
+    ],
+    "作詞": [
+     "Norman Gimbel"
+    ]
+   },
+   "estradabrancathishappymadness": {
+    "作曲": [
+     "Antônio Carlos Jobim"
+    ],
+    "作詞・作曲": [
+     "Antônio Carlos Jobim",
+     "Vinicius de Moraes"
+    ]
+   },
+   "livinginsidetheshell": {
+    "プロデュース": [
+     "菅野よう子",
+     "太田敏明"
+    ],
+    "録音": [
+     "粕谷尚平",
+     "James Nichols",
+     "薮原正史"
+    ],
+    "作曲": [
+     "菅野よう子"
+    ],
+    "作詞": [
+     "SHANTI"
+    ]
+   },
+   "見上げてごらん夜の星を": {
+    "作曲": [
+     "いずみたく"
+    ],
+    "作詞": [
+     "永六輔"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "菅野よう子": "5ffb73c0-b739-4231-ba22-f8d361be1d45",
+  "溝口肇": "11cb52da-a595-4cc2-8d61-568ce038f230",
+  "薮原正史": "104209f0-74af-4302-bbf8-acb850c1625d",
+  "SHANTI": "542e5d96-b53f-4dbe-a8d2-5a2e8aef6c78",
+  "Gabriela Robin": "7b36bd95-064e-4501-8027-5bcdb9f4c0d3",
+  "Cole Porter": "4a94a6cb-e70a-418b-bb53-a37897b950ce",
+  "George Gershwin": "65744963-191a-44ef-a3c7-b693a808a158",
+  "Ira Gershwin": "509086c2-9cc8-4e77-89e9-322e34240ffc",
+  "Antônio Carlos Jobim": "7a8dbe84-f4c0-4457-bfa3-edced1f8cde0",
+  "Vinicius de Moraes": "1c01cf84-07c7-408a-b5a8-7dae0b1312fc",
+  "木原良輔": "8fc81204-6ce0-4e94-8f36-d2c54ce78041",
+  "西山史翁": "02c1b2dc-7829-4979-b64c-64769b20d94a",
+  "大滝詠一": "e4aa4f0c-3d21-4ad2-ad2a-7d34da50373e",
+  "前田尚紀": "0718f830-594d-4ed8-ad2a-cbcb11e5db3d",
+  "Charles Fox": "d74e306c-14fe-4816-a821-b2ec554f9edb",
+  "Norman Gimbel": "4b68c65a-8cb5-4c03-bb58-c1b1cf5eced1",
+  "太田敏明": "7b6e0cc1-4337-4091-aa38-6882e8efe370",
+  "粕谷尚平": "5084bc53-2be7-4fd6-89cc-15992b9b41ba",
+  "James Nichols": "1c9e152e-b055-4780-beba-1949adecc102",
+  "いずみたく": "e7dc815b-db19-431f-8cf2-1814470c6b36",
+  "永六輔": "fe5c040c-4a03-468a-986a-2d29e71cc8f5"
+ },
+ "credits_tried": "2026-12-17"
 }

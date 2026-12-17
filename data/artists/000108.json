@@ -339,5 +339,19 @@
   "1528148345": "Red Burn/TRAJECTORY-キセキ-",
   "1463167937": "re:life / ユートピア",
   "1441868922": ""
- }
+ },
+ "bands": [
+  {
+   "name": "fra-foa",
+   "mbid": "557193c5-0c79-4c2e-b3fb-631aff5eb898",
+   "member": true,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {},
+  "songs": {}
+ },
+ "credit_ids": {},
+ "credits_tried": "2026-12-17"
 }

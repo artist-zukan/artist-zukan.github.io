@@ -516,5 +516,31 @@
   "356994039": "",
   "357004092": "",
   "356995178": ""
- }
+ },
+ "bands": [
+  {
+   "name": "チェッカーズ",
+   "mbid": "081fd4e0-a888-40ce-8269-ff366d6a2420",
+   "member": true,
+   "ended": false
+  },
+  {
+   "name": "F-BLOOD",
+   "mbid": "3c51ef5c-26bd-4719-bbd1-5885864793b6",
+   "member": true,
+   "ended": false
+  },
+  {
+   "name": "アブラーズ",
+   "mbid": "a9b93084-44f0-4fd0-a9f6-503cecfdaccc",
+   "member": true,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {},
+  "songs": {}
+ },
+ "credit_ids": {},
+ "credits_tried": "2026-12-17"
 }

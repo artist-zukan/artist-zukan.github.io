@@ -716,5 +716,134 @@
  "jp_titles": {
   "1996-03-22": "奇蹟のゲーム"
  },
- "icon": "https://cdn-images.dzcdn.net/images/artist/7fe326d0d1f36b685868195da9f76bb2/250x250-000000-80-0-0.jpg"
+ "icon": "https://cdn-images.dzcdn.net/images/artist/7fe326d0d1f36b685868195da9f76bb2/250x250-000000-80-0-0.jpg",
+ "bands": [
+  {
+   "name": "Project D.M.M.",
+   "mbid": "f0c3cf6a-d16a-49a8-a42e-38cee05035be",
+   "member": true,
+   "ended": true
+  },
+  {
+   "name": "Project D.M.M.",
+   "mbid": "f0c3cf6a-d16a-49a8-a42e-38cee05035be",
+   "member": true,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {},
+  "songs": {
+   "誰よりも愛しているいま君がすばらしい": {
+    "作曲": [
+     "石川洋"
+    ],
+    "作詞": [
+     "KATSUMI"
+    ]
+   },
+   "twoheartswillbetogether": {
+    "編曲": [
+     "KATSUMI",
+     "大竹徹夫"
+    ],
+    "作曲": [
+     "KATSUMI"
+    ],
+    "作詞": [
+     "KATSUMI"
+    ]
+   },
+   "togethertvversion": {
+    "編曲": [
+     "京田誠一"
+    ],
+    "作曲": [
+     "鈴木キサブロー"
+    ],
+    "作詞": [
+     "KATSUMI"
+    ]
+   },
+   "情熱originalkaraoke": {
+    "作曲": [
+     "井上慎二郎"
+    ],
+    "作詞": [
+     "KATSUMI"
+    ]
+   },
+   "togetherinstrumental": {
+    "編曲": [
+     "京田誠一"
+    ],
+    "作曲": [
+     "鈴木キサブロー"
+    ],
+    "作詞": [
+     "KATSUMI"
+    ]
+   },
+   "seeyouagain": {
+    "編曲": [
+     "京田誠一"
+    ],
+    "作曲": [
+     "KATSUMI"
+    ],
+    "作詞": [
+     "KATSUMI"
+    ]
+   },
+   "愛情傻戀lalala音樂版": {
+    "作曲": [
+     "石川洋"
+    ],
+    "作詞": [
+     "林振強"
+    ]
+   },
+   "itsmyjal": {
+    "作曲": [
+     "鈴木キサブロー"
+    ],
+    "作詞": [
+     "KATSUMI"
+    ],
+    "編曲": [
+     "T-OUT"
+    ]
+   },
+   "情熱": {
+    "作曲": [
+     "井上慎二郎"
+    ],
+    "作詞": [
+     "KATSUMI"
+    ]
+   },
+   "together": {
+    "編曲": [
+     "京田誠一"
+    ],
+    "作曲": [
+     "鈴木キサブロー"
+    ],
+    "作詞": [
+     "KATSUMI"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "石川洋": "928d3e73-09ad-4837-ba55-b2a476a15a5e",
+  "KATSUMI": "87ffc2a9-8a9d-46e4-b83f-c30a43b81e05",
+  "大竹徹夫": "c26115d8-ab8b-4dcf-b8b3-d25596e22204",
+  "京田誠一": "948b4de2-4cfc-40a8-aeb7-632ee1e15cfd",
+  "鈴木キサブロー": "fff5a3ec-2c3e-46d6-9453-28ea68169b22",
+  "井上慎二郎": "64e63992-04c2-49ef-a356-762012acb45d",
+  "林振強": "eff41f4e-5ffc-4fd0-9b56-7830d3122fbb",
+  "T-OUT": "11458b00-553e-46e7-b612-f61aaa720123"
+ },
+ "credits_tried": "2026-12-17"
 }

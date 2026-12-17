@@ -353,5 +353,77 @@
   "1440732118": "鈴木家の嘘 Original Soundtrack",
   "1055300521": "恋人たち",
   "905881498": ""
- }
+ },
+ "bands": [],
+ "credits": {
+  "works": {},
+  "songs": {
+   "nowish": {
+    "作曲": [
+     "Akeboshi"
+    ],
+    "作詞": [
+     "Akeboshi"
+    ]
+   },
+   "whitereply": {
+    "作曲": [
+     "Akeboshi",
+     "津久場郷史"
+    ],
+    "作詞": [
+     "Akeboshi"
+    ]
+   },
+   "yellowmoon": {
+    "作曲": [
+     "Akeboshi",
+     "津久場郷史"
+    ],
+    "作詞": [
+     "AKEBOSHI’S",
+     "井上陽水"
+    ]
+   },
+   "windlive": {
+    "作曲": [
+     "Akeboshi"
+    ],
+    "作詞": [
+     "Akeboshi"
+    ]
+   },
+   "秋風のうた": {
+    "作曲": [
+     "Akeboshi"
+    ],
+    "作詞": [
+     "Akeboshi"
+    ]
+   },
+   "廃墟のソファ": {
+    "作曲": [
+     "Akeboshi"
+    ],
+    "作詞": [
+     "Akeboshi"
+    ]
+   },
+   "wind": {
+    "作曲": [
+     "Akeboshi"
+    ],
+    "作詞": [
+     "Akeboshi"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "Akeboshi": "13487087-6297-467e-a96a-56ae35c5002e",
+  "津久場郷史": "4b2d9dd8-dd84-4726-be2f-83740de41cf3",
+  "AKEBOSHI’S": "a2b27958-31eb-4e1f-8d31-5b8b0fc51d1d",
+  "井上陽水": "278ee887-eea4-432c-81c7-f0fa8790d5fb"
+ },
+ "credits_tried": "2026-12-17"
 }

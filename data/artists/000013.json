@@ -379,5 +379,148 @@
   "932315409": "",
   "1148853569": "",
   "499886084": ""
- }
+ },
+ "bands": [
+  {
+   "name": "KAT-TUN",
+   "mbid": "d52fa20a-b8ab-464b-aa6c-fb2c6ada8cb8",
+   "member": true,
+   "ended": true
+  }
+ ],
+ "credits": {
+  "works": {},
+  "songs": {
+   "eternalinstrumental": {
+    "作曲": [
+     "赤西仁"
+    ],
+    "作詞": [
+     "赤西仁"
+    ]
+   },
+   "helplessnight": {
+    "作曲": [
+     "Najja McDowell",
+     "John “$K” McGee",
+     "Troy Taylor"
+    ],
+    "作詞": [
+     "赤西仁",
+     "H.U.B.",
+     "Crystal Kay"
+    ]
+   },
+   "heywhatsupinstrumental": {
+    "作曲": [
+     "赤西仁",
+     "ZEN NISHIZAWA"
+    ],
+    "作詞": [
+     "赤西仁",
+     "ZEN NISHIZAWA"
+    ]
+   },
+   "heywhatsuprearranged": {
+    "作曲": [
+     "赤西仁",
+     "ZEN NISHIZAWA"
+    ],
+    "作詞": [
+     "赤西仁",
+     "ZEN NISHIZAWA"
+    ]
+   },
+   "heywhatsup": {
+    "作曲": [
+     "赤西仁",
+     "ZEN NISHIZAWA"
+    ],
+    "作詞": [
+     "赤西仁",
+     "ZEN NISHIZAWA"
+    ]
+   },
+   "eternal": {
+    "作曲": [
+     "赤西仁"
+    ],
+    "作詞": [
+     "赤西仁"
+    ]
+   },
+   "seasons": {
+    "作曲": [
+     "赤西仁",
+     "ZEN NISHIZAWA",
+     "Dominic Pierson"
+    ],
+    "作詞": [
+     "赤西仁",
+     "ZEN NISHIZAWA",
+     "Dominic Pierson"
+    ]
+   },
+   "seasonsmusicvideo": {
+    "作曲": [
+     "赤西仁",
+     "ZEN NISHIZAWA",
+     "Dominic Pierson"
+    ],
+    "作詞": [
+     "赤西仁",
+     "ZEN NISHIZAWA",
+     "Dominic Pierson"
+    ]
+   },
+   "ムラサキ": {
+    "作曲": [
+     "赤西仁"
+    ],
+    "作詞": [
+     "赤西仁"
+    ]
+   },
+   "アイナルホウエinstrumental": {
+    "作曲": [
+     "赤西仁",
+     "レンセイ",
+     "ZEN NISHIZAWA",
+     "Dominic Pierson"
+    ],
+    "作詞": [
+     "赤西仁",
+     "レンセイ",
+     "ZEN NISHIZAWA",
+     "Dominic Pierson"
+    ]
+   },
+   "アイナルホウエ": {
+    "作曲": [
+     "赤西仁",
+     "レンセイ",
+     "ZEN NISHIZAWA",
+     "Dominic Pierson"
+    ],
+    "作詞": [
+     "赤西仁",
+     "レンセイ",
+     "ZEN NISHIZAWA",
+     "Dominic Pierson"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "赤西仁": "f2dd483e-2ef0-474d-a03c-e61784df98f9",
+  "Najja McDowell": "ab21848c-6471-4288-bfcc-ab21a4e3c5a2",
+  "John “$K” McGee": "be80232a-ff4c-458c-9810-4d2fee86e208",
+  "Troy Taylor": "64e678bc-7d06-453c-b006-dba28e9e555a",
+  "H.U.B.": "3d187993-9971-4af7-819e-7afa43c2ef74",
+  "Crystal Kay": "86443348-fd26-48cf-bd13-7ea7fa27505c",
+  "ZEN NISHIZAWA": "ee3ebe56-391d-4f87-894f-6a152020882b",
+  "Dominic Pierson": "0ef74dc5-c2c9-4b87-8c32-5cc0af527dc7",
+  "レンセイ": "19fa4932-04f0-41bf-b892-b12a308e913e"
+ },
+ "credits_tried": "2026-12-17"
 }

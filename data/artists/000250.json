@@ -894,5 +894,220 @@
   "720536998": "",
   "720375751": "",
   "715575426": ""
- }
+ },
+ "bands": [
+  {
+   "name": "Nathalie Wise",
+   "mbid": "087c5645-56f0-412e-8aa3-ed40c7627da9",
+   "member": true,
+   "ended": false
+  },
+  {
+   "name": "pupa",
+   "mbid": "e4eab1d9-2af5-43bf-9b3e-2db132c964b7",
+   "member": true,
+   "ended": false
+  },
+  {
+   "name": "SOFT",
+   "mbid": "8f60adeb-a022-4944-a1b4-8b681a15e70d",
+   "member": true,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {},
+  "songs": {
+   "inmylife": {
+    "作詞・作曲": [
+     "John Lennon",
+     "Paul McCartney"
+    ]
+   },
+   "grooveisintheheart": {
+    "作曲": [
+     "Herbie Hancock"
+    ],
+    "作詞・作曲": [
+     "Dmitry Brill",
+     "鄭東和",
+     "Lady Miss Kier",
+     "Q‐Tip"
+    ]
+   },
+   "icantgoforthatnocando": {
+    "作曲": [
+     "Daryl Hall"
+    ],
+    "作詞": [
+     "Sara Allen",
+     "Daryl Hall",
+     "John Oates"
+    ]
+   },
+   "fareastman": {
+    "作詞・作曲": [
+     "George Harrison",
+     "Ronnie Wood"
+    ]
+   },
+   "cue": {
+    "作曲": [
+     "細野晴臣",
+     "高橋幸宏"
+    ],
+    "作詞": [
+     "Peter Barakan",
+     "細野晴臣",
+     "高橋幸宏"
+    ]
+   },
+   "icantgetnosatisfaction": {
+    "作詞・作曲": [
+     "Mick Jagger",
+     "Keith Richards"
+    ]
+   },
+   "internationalfeel": {
+    "作詞・作曲": [
+     "Todd Rundgren"
+    ]
+   },
+   "atlastiamfree": {
+    "作曲": [
+     "Bernard Edwards",
+     "Nile Rodgers"
+    ]
+   },
+   "goodvibrations": {
+    "編曲": [
+     "門倉聡"
+    ],
+    "作曲": [
+     "Brian Wilson"
+    ],
+    "作詞": [
+     "Mike Love",
+     "Brian Wilson"
+    ]
+   },
+   "revolution": {
+    "作詞・作曲": [
+     "John Lennon",
+     "Paul McCartney"
+    ]
+   },
+   "southernjukeboxmusic": {
+    "作曲": [
+     "Simon Jeffes"
+    ]
+   },
+   "sunshinesuperman": {
+    "作曲": [
+     "Donovan"
+    ],
+    "作詞": [
+     "Donovan"
+    ]
+   },
+   "ワンダーフォーゲル": {
+    "作曲": [
+     "岸田繁"
+    ],
+    "作詞": [
+     "岸田繁"
+    ]
+   },
+   "ベステンダンク": {
+    "作曲": [
+     "高野寛"
+    ],
+    "作詞": [
+     "高野寛"
+    ]
+   },
+   "夢の中で会えるでしょうsingleversion": {
+    "作曲": [
+     "高野寛"
+    ],
+    "作詞": [
+     "高野寛"
+    ]
+   },
+   "ベステンダンクsingleversion": {
+    "作曲": [
+     "高野寛"
+    ],
+    "作詞": [
+     "高野寛"
+    ]
+   },
+   "夢の中で会えるでしょう": {
+    "作曲": [
+     "高野寛"
+    ],
+    "作詞": [
+     "高野寛"
+    ]
+   },
+   "ベステンダンクdynamicside": {
+    "作曲": [
+     "高野寛"
+    ],
+    "作詞": [
+     "高野寛"
+    ]
+   },
+   "夢の中で会えるでしょうsmoothside": {
+    "作曲": [
+     "高野寛"
+    ],
+    "作詞": [
+     "高野寛"
+    ]
+   },
+   "夢の中で会えるでしょうアルバムmix": {
+    "編曲": [
+     "坂本龍一"
+    ],
+    "作曲": [
+     "高野寛"
+    ],
+    "作詞": [
+     "高野寛"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "John Lennon": "4d5447d7-c61c-4120-ba1b-d7f471d385b9",
+  "Paul McCartney": "ba550d0e-adac-4864-b88b-407cab5e76af",
+  "Herbie Hancock": "27613b78-1b9d-4ec3-9db5-fa0743465fdd",
+  "Dmitry Brill": "0f07b8a1-4703-40fa-bfb8-4a5c8bbdcb13",
+  "鄭東和": "f20313b3-6101-4345-9b4f-27860d2eeb59",
+  "Lady Miss Kier": "e0fd9f95-f768-415f-8ec6-e43c1d91ee22",
+  "Q‐Tip": "b3c94036-6166-41d2-91a2-dc3a0b5fa188",
+  "Daryl Hall": "31a4c5ca-1899-4a44-a4b1-31e1921ddf17",
+  "Sara Allen": "d2f15831-5652-4298-93c8-72ecce95d443",
+  "John Oates": "a064f504-2700-4815-8c29-6b9c5b38caab",
+  "George Harrison": "42a8f507-8412-4611-854f-926571049fa0",
+  "Ronnie Wood": "92ed8183-8f22-42b2-af4e-d44137610fa0",
+  "細野晴臣": "078be324-de92-4c72-9371-65bdcf324154",
+  "高橋幸宏": "e1410ddc-9745-4b5d-814d-77eb0cdfa6ad",
+  "Peter Barakan": "1464b8b6-f66e-4d09-b316-45279dc42b17",
+  "Mick Jagger": "b5ffc3aa-b868-4b88-905f-d73d51dbe51c",
+  "Keith Richards": "f0ed72a3-ae8f-4cf7-b51d-2696a2330230",
+  "Todd Rundgren": "1a9a8ca0-ea8e-4e9e-96aa-288155bb2c5d",
+  "Bernard Edwards": "ba7ff664-5c64-4a62-a3e2-63445c1a25db",
+  "Nile Rodgers": "c6d571dd-c0ae-4ac8-9500-780b1b9b25e5",
+  "門倉聡": "ef9148c0-89ab-4797-b899-07773ac20fc3",
+  "Brian Wilson": "634fe78e-fc6b-4b2a-ba83-c8c66e13a8aa",
+  "Mike Love": "f032428d-9454-4044-a83c-9a34cbfa6244",
+  "Simon Jeffes": "77a3608c-ffcb-46b1-b1d6-d7da254cdb70",
+  "Donovan": "72d7d717-0837-4f2a-9641-d0f9fdd3acf7",
+  "岸田繁": "6adf8ab0-4685-42e0-b673-3f10f330ed01",
+  "高野寛": "5aae7d63-db86-4d2c-a249-907f1d039c00",
+  "坂本龍一": "a7f7df4a-77d8-4f12-8acd-5c60c93f4de8"
+ },
+ "credits_tried": "2026-12-17"
 }

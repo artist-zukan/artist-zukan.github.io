@@ -356,5 +356,24 @@
   "name": "結花乃",
   "kana": "ゆかの",
   "pref": "静岡県"
- }
+ },
+ "bands": [],
+ "credits": {
+  "works": {},
+  "songs": {
+   "一緒に未来へ": {
+    "作曲": [
+     "nao"
+    ],
+    "作詞": [
+     "川嶋あい"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "nao": "de7d1078-f950-40ef-b6fa-e9c6bdbe13ab",
+  "川嶋あい": "6d7ef4a5-26c9-45e7-ad19-24ec48c50ed4"
+ },
+ "credits_tried": "2026-12-17"
 }
