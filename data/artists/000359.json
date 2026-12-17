@@ -1,0 +1,891 @@
+{
+ "id": 359,
+ "added": "2026-12-17",
+ "genres": [
+  "band"
+ ],
+ "submitted_links": [
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/288357710"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/5YQX51PLEtKQAKnMFt5jnG"
+  }
+ ],
+ "fixed": {
+  "name": "オフコース",
+  "kana": "おふこーす"
+ },
+ "name": "オフコース",
+ "kana": "おふこーす",
+ "releases": [
+  {
+   "title": "Off Course ~COMPLETE SINGLE COLLECTION DISC5",
+   "kind": "Album",
+   "date": "2025-04-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/off-course-complete-single-collection-disc5/1805532980"
+    }
+   ]
+  },
+  {
+   "title": "Off Course ~COMPLETE SINGLE COLLECTION DISC4",
+   "kind": "Album",
+   "date": "2025-04-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/off-course-complete-single-collection-disc4/1805532630"
+    }
+   ]
+  },
+  {
+   "title": "Complete Single Collection (EMI Edition)",
+   "kind": "Album",
+   "date": "2025-04-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/complete-single-collection-emi-edition/1806044457"
+    }
+   ]
+  },
+  {
+   "title": "Off Course 1982.6.30 - Concert In Budokan - 40th Anniversary (Live)",
+   "kind": "Album",
+   "date": "2022-06-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/off-course-1982-6-30-concert-in-budokan-40th-anniversary/1633575594"
+    }
+   ]
+  },
+  {
+   "title": "Off Course Best \"Ever\" EMI Years",
+   "kind": "Album",
+   "date": "2015-12-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/off-course-best-ever-emi-years/1440787484"
+    }
+   ]
+  },
+  {
+   "title": "Akiuta",
+   "kind": "Album",
+   "date": "2013-09-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/akiuta/1444190953"
+    }
+   ]
+  },
+  {
+   "title": "Natsuuta",
+   "kind": "Album",
+   "date": "2013-07-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/natsuuta/716006725"
+    }
+   ]
+  },
+  {
+   "title": "Fuyuuta",
+   "kind": "Album",
+   "date": "2013-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fuyuuta/1654841272"
+    }
+   ]
+  },
+  {
+   "title": "I (Ai) Best of Off Course",
+   "kind": "Album",
+   "date": "2006-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-ai-best-of-off-course/724138668"
+    }
+   ]
+  },
+  {
+   "title": "Kono Michi Wo Yukeba / Off Course Round 2",
+   "kind": "Album",
+   "date": "2005-03-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kono-michi-wo-yukeba-off-course-round-2/720521413"
+    }
+   ]
+  },
+  {
+   "title": "Haruuta Off Course",
+   "kind": "Album",
+   "date": "1989-06-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/haruuta-off-course/1444156875"
+    }
+   ]
+  },
+  {
+   "title": "君住む街へ 1984→1988",
+   "kind": "Album",
+   "date": "1989-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%90%9B%E4%BD%8F%E3%82%80%E8%A1%97%E3%81%B8-1984-1988/1536028442"
+    }
+   ]
+  },
+  {
+   "title": "Still a long way to go",
+   "kind": "Album",
+   "date": "1988-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/still-a-long-way-to-go/1535478163"
+    }
+   ]
+  },
+  {
+   "title": "as close as possible",
+   "kind": "Album",
+   "date": "1987-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/as-close-as-possible/1536028850"
+    }
+   ]
+  },
+  {
+   "title": "Back Streets Of Tokyo",
+   "kind": "Album",
+   "date": "1985-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/back-streets-of-tokyo/1536352277"
+    }
+   ]
+  },
+  {
+   "title": "The Best Year Of My Life",
+   "kind": "Album",
+   "date": "1984-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-best-year-of-my-life/1536028751"
+    }
+   ]
+  },
+  {
+   "title": "Next Sound Track",
+   "kind": "Album",
+   "date": "1982-09-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/next-sound-track/724272934"
+    }
+   ]
+  },
+  {
+   "title": "I Love You",
+   "kind": "Album",
+   "date": "1982-07-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-love-you/720530324"
+    }
+   ]
+  },
+  {
+   "title": "Over",
+   "kind": "Album",
+   "date": "1981-12-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/over/720526700"
+    }
+   ]
+  },
+  {
+   "title": "SELECTION 1978-81",
+   "kind": "Album",
+   "date": "1981-09-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/selection-1978-81/1572215601"
+    }
+   ]
+  },
+  {
+   "title": "We Are",
+   "kind": "Album",
+   "date": "1980-11-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/we-are/720530101"
+    }
+   ]
+  },
+  {
+   "title": "Live",
+   "kind": "Album",
+   "date": "1980-05-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/live/1572217340"
+    }
+   ]
+  },
+  {
+   "title": "Ai Wo Tomenaide",
+   "kind": "Single",
+   "date": "1979-01-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ai-wo-tomenaide-single/1445313433"
+    }
+   ]
+  },
+  {
+   "title": "Three and Two",
+   "kind": "Album",
+   "date": "1978-10-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/three-and-two/720520357"
+    }
+   ]
+  },
+  {
+   "title": "Fairway",
+   "kind": "Album",
+   "date": "1978-10-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fairway/720526125"
+    }
+   ]
+  },
+  {
+   "title": "Selection 1973-78",
+   "kind": "Album",
+   "date": "1978-05-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/selection-1973-78/1572215804"
+    }
+   ]
+  },
+  {
+   "title": "Junktion",
+   "kind": "Album",
+   "date": "1977-09-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/junktion/720525057"
+    }
+   ]
+  },
+  {
+   "title": "Song Is Love",
+   "kind": "Album",
+   "date": "1976-11-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/song-is-love/720519101"
+    }
+   ]
+  },
+  {
+   "title": "Wine No Nioi",
+   "kind": "Album",
+   "date": "1975-12-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/wine-no-nioi/720533227"
+    }
+   ]
+  },
+  {
+   "title": "Aki Yuku Machi De / Off Couse Live In Concert",
+   "kind": "Album",
+   "date": "1974-12-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/aki-yuku-machi-de-off-couse-live-in-concert/720533032"
+    }
+   ]
+  },
+  {
+   "title": "Off Course I / Boku No Okurimono",
+   "kind": "Album",
+   "date": "1973-06-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/off-course-i-boku-no-okurimono/720529063"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174d66ca5e7b5fb888768a196e0",
+ "links": [
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/5YQX51PLEtKQAKnMFt5jnG"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/288357710"
+  }
+ ],
+ "updated": "2026-12-17",
+ "tracks": {
+  "1805532980": [
+   "ENDLESS NIGHTS",
+   "EYES IN THE BACK OF MY HEART",
+   "IT'S ALL RIGHT(ANYTHING FOR YOU)",
+   "It's Quite All Right(Instrumental)",
+   "もっと近くに",
+   "Tiny Pretty Girl",
+   "君住む街へ",
+   "she's so wonderful",
+   "陽射しの中で",
+   "夏の別れ",
+   "逢いたい"
+  ],
+  "1805532630": [
+   "君が、嘘を、ついた",
+   "愛よりも",
+   "夏の日",
+   "君の倖せを祈れない",
+   "緑の日々",
+   "CITY NIGHTS",
+   "call",
+   "2度目の夏",
+   "たそがれ",
+   "Last Night",
+   "夏から夏まで",
+   "ぜんまいじかけの嘘"
+  ],
+  "1806044457": [
+   "群衆の中で",
+   "陽はまた昇る",
+   "夜明けを告げに",
+   "美しい世界",
+   "おさらば",
+   "悲しきあこがれ",
+   "僕の贈りもの (シングル・バージョン)",
+   "めぐり逢う今",
+   "もう歌は作れない",
+   "はたちの頃",
+   "忘れ雪",
+   "水いらずの午後",
+   "眠れぬ夜",
+   "昨日への手紙",
+   "ひとりで生きてゆければ",
+   "あいつの残したものは",
+   "めぐる季節",
+   "ランナウェイ",
+   "こころは気紛れ (シングル・バージョン)",
+   "あなたがいれば (シングル・バージョン)",
+   "秋の気配",
+   "恋人よ そのままで",
+   "ロンド",
+   "思い出を盗んで",
+   "やさしさにさようなら",
+   "通りすぎた夜",
+   "あなたのすべて",
+   "海を見つめて",
+   "愛を止めないで",
+   "美しい思い出に",
+   "風に吹かれて (シングル・バージョン)",
+   "恋を抱きしめよう",
+   "さよなら",
+   "汐風のなかで",
+   "生まれ来る子供たちのために",
+   "この海に誓って",
+   "Yes-No (シングル・バージョン)",
+   "愛の終わる時 (シングル・バージョン)",
+   "時に愛は",
+   "僕等の時代",
+   "I LOVE YOU",
+   "夜はふたりで",
+   "愛の中へ",
+   "Christmas Day",
+   "言葉にできない",
+   "君におくる歌",
+   "YES-YES-YES (シングル・バージョン)",
+   "メインストリートをつっ走れ"
+  ],
+  "1633575594": [
+   "NEXTのテーマ -僕等がいた",
+   "心 はなれて (Instrumental / Live)",
+   "愛の中へ (Live)",
+   "メインストリートをつっ走れ (Live)",
+   "君を待つ渚 (Live)",
+   "思いのままに (Live)",
+   "哀しいくらい (Live)",
+   "夜はふたりで (Live)",
+   "さよなら (Live)",
+   "僕のいいたいこと (Live)",
+   "心 はなれて (Live)",
+   "言葉にできない (Live)",
+   "一億の夜を越えて (Live)",
+   "のがすなチャンスを (Live)",
+   "Yes-No (Live)",
+   "愛を止めないで (Live)",
+   "I LOVE YOU (Live)",
+   "Yes-No (Encore / Live)",
+   "YES-YES-YES (Live)",
+   "NEXTのテーマ (Instrumental / Live)"
+  ],
+  "1440787484": [
+   "水曜日の午後",
+   "でももう花はいらない",
+   "眠れぬ夜",
+   "雨の降る日に",
+   "愛の唄",
+   "秋の気配",
+   "夏の終り",
+   "愛を止めないで",
+   "思いのままに",
+   "生まれ来る子供たちのために",
+   "さよなら",
+   "Yes-No",
+   "時に愛は",
+   "一億の夜を越えて",
+   "きかせて",
+   "I LOVE YOU",
+   "愛の中へ",
+   "哀しいくらい",
+   "言葉にできない",
+   "YES-YES-YES"
+  ],
+  "1444190953": [
+   "昨日への手紙",
+   "僕の贈りもの",
+   "恋人よ そのままで",
+   "別れの情景(2)~もう歌は作れない",
+   "ひとりで生きてゆければ",
+   "秋の気配",
+   "ランナウェイ",
+   "思いのままに",
+   "美しい思い出に",
+   "さよなら",
+   "冬が来るまえに",
+   "言葉にできない"
+  ],
+  "716006725": [
+   "I Love You",
+   "哀しいくらい",
+   "哀しき街",
+   "雨よ激しく",
+   "夏の終り",
+   "海を見つめて",
+   "時に愛は",
+   "汐風のなかで",
+   "生まれ来る子供たちのために",
+   "潮の香り",
+   "風に吹かれて (ビル・シュネー・リミックス)",
+   "いくつもの星の下で"
+  ],
+  "1654841272": [
+   "Yes-No",
+   "あなたがいれば",
+   "すきま風",
+   "せつなくて",
+   "メインストリートをつっ走れ",
+   "めぐる季節",
+   "思い出を盗んで",
+   "心はなれて",
+   "青空と人生と",
+   "老人のつぶやき",
+   "NEXTのテーマ -僕等がいた-",
+   "CHRISTMAS DAY"
+  ],
+  "724138668": [
+   "愛を止めないで",
+   "Yes-No",
+   "言葉にできない",
+   "秋の気配",
+   "さよなら",
+   "めぐる季節",
+   "水曜日の午後",
+   "僕の贈りもの (Album Version)",
+   "別れの情景(2) ~ もう歌は作れない",
+   "愛の唄",
+   "眠れぬ夜",
+   "夏の終り",
+   "風に吹かれて",
+   "思いのままに",
+   "私の願い",
+   "心 はなれて",
+   "僕等の時代",
+   "YES-YES-YES (アルバム・ミックス)",
+   "時に愛は",
+   "愛の中へ",
+   "哀しいくらい",
+   "せつなくて",
+   "一億の夜を越えて",
+   "いくつもの星の下で",
+   "Christmas Day",
+   "I LOVE YOU",
+   "生まれ来る子供たちのために"
+  ],
+  "720521413": [
+   "プロローグ",
+   "すきま風",
+   "はたちの頃",
+   "日曜日のたいくつ",
+   "別れの情景(Ⅰ)",
+   "別れの情景(2)~もう歌は作れない",
+   "新しい門出",
+   "あの角をまがれば",
+   "若すぎて",
+   "のがすなチャンスを",
+   "首輪のない犬",
+   "わが友よ"
+  ],
+  "1444156875": [
+   "倖せなんて",
+   "水曜日の午後",
+   "眠れぬ夜",
+   "夢",
+   "こころは気紛れ (Acoustic Version)",
+   "あなたのすべて",
+   "愛を止めないで",
+   "やさしさにさようなら",
+   "でももう花はいらない",
+   "愛の唄",
+   "君におくる歌",
+   "愛の中へ"
+  ],
+  "1536028442": [
+   "昨日 見た夢",
+   "夏の日",
+   "IT'S ALL RIGHT(ANYTHING FOR YOU)",
+   "君の倖せを祈れない",
+   "白い渚で",
+   "逢いたい",
+   "気をつけて",
+   "ENDLESS NIGHTS",
+   "もっと近くに",
+   "she's so wonderful",
+   "I'm a man",
+   "君が、嘘を、ついた",
+   "夏の別れ",
+   "Tiny Pretty Girl",
+   "緑の日々",
+   "君住む街へ"
+  ],
+  "1535478163": [
+   "君住む街へ",
+   "she's so wonderful",
+   "I can't stand this",
+   "陽射しの中で",
+   "夏の別れ",
+   "still a long way to go -また会う日まで -",
+   "多分 その哀しみは",
+   "逢いたい",
+   "悲しい愛を終らせて",
+   "僕らしい夏",
+   "昨日 見た夢"
+  ],
+  "1536028850": [
+   "もっと近くに",
+   "IT'S ALL RIGHT(ANYTHING FOR YOU)",
+   "ガラスの破片",
+   "白い渚で",
+   "Tiny Pretty Girl",
+   "Love Everlasting",
+   "I'm a man",
+   "心の扉",
+   "SHE'S GONE",
+   "嘘と噂"
+  ],
+  "1536352277": [
+   "FOOL (WHAT DOES A FOOL DO NOW)",
+   "SECOND CHANCE",
+   "LOVE'S DETERMINATION",
+   "HER PRETENDER",
+   "EYES IN THE BACK OF MY HEART",
+   "MELODY",
+   "LOVE'S ON FIRE",
+   "ENDLESS NIGHTS"
+  ],
+  "1536028751": [
+   "恋びとたちのように",
+   "夏の日",
+   "僕等の世界に",
+   "君が、嘘を、ついた",
+   "緑の日々",
+   "愛を切り裂いて",
+   "愛よりも",
+   "気をつけて",
+   "ふたりで生きている"
+  ],
+  "724272934": [
+   "メドレー",
+   "流れゆく時の中で (インストゥルメンタル)",
+   "眠れぬ夜",
+   "さよなら",
+   "一億の夜を越えて",
+   "さよなら (インストゥルメンタル)",
+   "NEXTのテーマ -僕等がいた-",
+   "流れゆく時の中で",
+   "I LOVE YOU (19820630 ライブ at 日本武道館)",
+   "YES-YES-YES (NEXT Version)",
+   "NEXTのテーマ (インストゥルメンタル)"
+  ],
+  "720530324": [
+   "Yes-yes-yes",
+   "素敵なあなた",
+   "愛のゆくえ",
+   "哀しき街",
+   "揺れる心",
+   "きっと同じ",
+   "かかえきれないほどの愛",
+   "決して彼等のようではなく",
+   "I Love You"
+  ],
+  "720526700": [
+   "心はなれて (Instrumental)",
+   "愛の中へ",
+   "君におくる歌",
+   "ひととして",
+   "メインストリートをつっ走れ",
+   "僕のいいたいこと",
+   "哀しいくらい",
+   "言葉にできない",
+   "心はなれて"
+  ],
+  "1572215601": [
+   "風に吹かれて",
+   "夏の終り (ビル・シュネー・リミックス)",
+   "愛を止めないで (ビル・シュネー・リミックス)",
+   "せつなくて (Edit Version)",
+   "生まれ来る子供たちのために",
+   "さよなら",
+   "Yes-No",
+   "愛の終わる時 (ビル・シュネー・リミックス)",
+   "一億の夜を越えて (Edit Version)",
+   "いくつもの星の下で",
+   "I LOVE YOU"
+  ],
+  "720530101": [
+   "時に愛は",
+   "僕等の時代",
+   "おまえもひとり",
+   "あなたより大切なこと",
+   "いくつもの星の下で",
+   "一億の夜を越えて",
+   "せつなくて",
+   "Yes-No",
+   "私の願い",
+   "きかせて"
+  ],
+  "1572217340": [
+   "愛を止めないで (19800205 ライブ at 新宿厚生年金会館)",
+   "Run Away (19800205 ライブ at 新宿厚生年金会館)",
+   "恋を抱きしめよう (19800205 ライブ at 新宿厚生年金会館)",
+   "雨の降る日に (19800205 ライブ at 新宿厚生年金会館)",
+   "思いのままに (19800205 ライブ at 新宿厚生年金会館)",
+   "風に吹かれて (19791122 ライブ at 札幌厚生年金会館)",
+   "汐風のなかで (19800205 ライブ at 新宿厚生年金会館)",
+   "失恋のすすめ (19800205 ライブ at 新宿厚生年金会館)",
+   "老人のつぶやき (19790620 ライブ at 広島郵便貯金会館)",
+   "さわやかな朝を迎えるために (19790804 ライブ at 田園コロシアム)",
+   "Chili's Song (19770425 ライブ at 九段会館「小さな部屋」コンサート)",
+   "歴史は夜つくられる (Live)",
+   "君を待つ渚 (19800204 ライブ at 新宿厚生年金会館)",
+   "SAVE THE LOVE (19800205 ライブ at 新宿厚生年金会館)",
+   "生まれ来る子供たちのために (19800205 ライブ at 新宿厚生年金会館)",
+   "さよなら (19800204 ライブ at 新宿厚生年金会館)",
+   "のがすなチャンスを (19800205 ライブ at 新宿厚生年金会館)",
+   "愛を止めないで (Live)",
+   "僕の贈りもの (19770425 ライブ at 九段会館「小さな部屋」コンサート)"
+  ],
+  "1445313433": [
+   "愛を止めないで",
+   "美しい思い出に"
+  ],
+  "720520357": [
+   "思いのままに",
+   "恋を抱きしめよう",
+   "その時はじめて",
+   "歴史は夜つくられる",
+   "愛を止めないで",
+   "Save the Love",
+   "汐風のなかで",
+   "愛あるところへ",
+   "生まれ来る子供たちのために~「いつもいつも」"
+  ],
+  "720526125": [
+   "あなたのすべて",
+   "美しい思い出に",
+   "いつもふたり",
+   "夢",
+   "この空にはばたく前に",
+   "夏の終り",
+   "季節は流れて",
+   "失恋のすすめ",
+   "去っていった友へ -T氏に捧げる-",
+   "心さみしい人よ"
+  ],
+  "1572215804": [
+   "やさしさにさようなら",
+   "通りすぎた夜",
+   "僕の贈りもの",
+   "でももう花はいらない",
+   "水曜日の午後",
+   "のがすなチャンスを (Live At 仙台市民会館 / 1978)",
+   "別れの情景 (1)",
+   "眠れぬ夜",
+   "ワインの匂い",
+   "愛の唄",
+   "こころは気紛れ (Alternate Take)",
+   "青春 (Alternate Take)",
+   "潮の香り",
+   "秋の気配"
+  ],
+  "720525057": [
+   "Invitation",
+   "思い出を盗んで",
+   "愛のきざし",
+   "潮の香り",
+   "秋の気配",
+   "変わってゆく女",
+   "あなたがいれば",
+   "恋人よ そのままで",
+   "Hero"
+  ],
+  "720519101": [
+   "ランナウェイ",
+   "ピロートーク",
+   "こころは気紛れ",
+   "ひとりで生きてゆければ",
+   "ひとりよがり",
+   "青春",
+   "めぐる季節",
+   "おもい違い",
+   "青空と人生と",
+   "恋はさりげなく",
+   "冬が来るまえに",
+   "歌を捧げて"
+  ],
+  "720533227": [
+   "雨の降る日に",
+   "昨日への手紙",
+   "眠れぬ夜",
+   "倖せなんて",
+   "ワインの匂い",
+   "あれから君は",
+   "憂き世に",
+   "少年のように",
+   "雨よ激しく",
+   "愛の唄",
+   "幻想",
+   "老人のつぶやき"
+  ],
+  "720533032": [
+   "What's Goin' On (ライヴ)",
+   "Medley: Your Song - Where Is the Love - You Make Me Feel Brand New - You Are Everything、他 (ライヴ)",
+   "竹田の子守唄 (ライヴ)",
+   "白い一日 (ライヴ)",
+   "メドレー: 悩み多き者よ~傘がない (ライヴ)",
+   "青春 (ライヴ)",
+   "秋ゆく街で (ライヴ)",
+   "水曜日の午後 (ライヴ)",
+   "僕の贈りもの (ライヴ)",
+   "のがすなチャンスを (ライヴ)",
+   "白い帽子 (ライヴ)",
+   "別れの情景(1) [ライヴ]",
+   "キリストは来ないだろう (ライヴ)",
+   "でももう花はいらない (ライヴ)",
+   "アンコール: 僕の贈りもの (ライヴ)"
+  ],
+  "720529063": [
+   "僕の贈りもの",
+   "よみがえるひととき",
+   "彼のほほえみ",
+   "水曜日の午後",
+   "地球は狭くなりました",
+   "でももう花はいらない",
+   "歩こう",
+   "ほんの少しの間だけ",
+   "貼り忘れた写真",
+   "静かな昼下がり",
+   "さわやかな朝をむかえるために"
+  ]
+ },
+ "album_names": {
+  "1805532980": "",
+  "1805532630": "",
+  "1806044457": "コンプリート・シングル・コレクション (EMI EDITION)",
+  "1633575594": "Off Course 1982・6・30 武道館コンサート40th Anniversary (Live)",
+  "1440787484": "",
+  "1444190953": "秋うた",
+  "716006725": "夏うた",
+  "1654841272": "冬うた",
+  "724138668": "",
+  "720521413": "この道をゆけば/オフコースラウンド2",
+  "1444156875": "春うたオフコース",
+  "1536028442": "君住む街へ 1984→1988",
+  "1535478163": "",
+  "1536028850": "",
+  "1536352277": "",
+  "1536028751": "",
+  "724272934": "",
+  "720530324": "",
+  "720526700": "",
+  "1572215601": "",
+  "720530101": "",
+  "1572217340": "",
+  "1445313433": "愛を止めないで",
+  "720520357": "",
+  "720526125": "",
+  "1572215804": "",
+  "720525057": "",
+  "720519101": "",
+  "720533227": "ワインの匂い",
+  "720533032": "秋ゆく街で オフコース・ライヴ・イン・コンサート",
+  "720529063": "オフコース Ⅰ/僕の贈りもの"
+ },
+ "deezer_tried": "2026-12-17"
+}

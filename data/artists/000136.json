@@ -2,11 +2,11 @@
  "id": 136,
  "name": "遠藤正明",
  "kana": "えんどう まさあき",
- "roma": "Endoh Masaaki",
+ "roma": "Masaaki Endoh",
  "genres": [
   "ssw"
  ],
- "pref": null,
+ "pref": "宮城県",
  "qid": "Q1374355",
  "mbid": "0509b5ee-ad22-43a6-8909-4473a7f3efc0",
  "added": "2026-12-16",
@@ -659,11 +659,11 @@
    "links": []
   }
  ],
- "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174418948bae2f956b0a3547eb5",
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174418948bae2f956b0a3547eb5",
  "links": [
   {
    "type": "official",
-   "url": "https://endoh-masaaki.com/"
+   "url": "http://www.endoh-masaaki.com/"
   },
   {
    "type": "youtube",
@@ -671,7 +671,7 @@
   },
   {
    "type": "spotify",
-   "url": "https://open.spotify.com/artist/0UEr743MkPevfCuNrrFYJ6"
+   "url": "https://open.spotify.com/artist/3Xw4ILZev5M56A2MUb20Td"
   },
   {
    "type": "apple",
@@ -688,9 +688,13 @@
   {
    "type": "tidal",
    "url": "https://tidal.com/artist/22631408"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E9%81%A0%E8%97%A4%E6%AD%A3%E6%98%8E"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "deezer_tried": "2026-12-16",
  "deezer_id": 49662332,
  "jp_titles": {},

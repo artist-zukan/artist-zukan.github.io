@@ -1,12 +1,12 @@
 {
  "id": 131,
- "name": "Reol",
+ "name": "れをる",
  "kana": "れをる",
  "roma": "Reol",
  "genres": [
   "ssw"
  ],
- "pref": null,
+ "pref": "長野県",
  "qid": "Q60736119",
  "mbid": "aea6ccea-deb0-44bb-886e-d91aa4c358bf",
  "added": "2026-12-16",
@@ -1582,15 +1582,15 @@
    ]
   }
  ],
- "icon": "https://cdn-images.dzcdn.net/images/artist/cf0da60524ed2689137fb5bd0de2ad13/250x250-000000-80-0-0.jpg",
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab6761610000517456d3f8ae623a6c8f785c44bc",
  "links": [
   {
    "type": "official",
-   "url": "https://www.jvcmusic.co.jp/-/Artist/A025153.html"
+   "url": "https://www.reol.jp/"
   },
   {
    "type": "official",
-   "url": "https://www.reol.jp/"
+   "url": "https://www.jvcmusic.co.jp/-/Artist/A025153.html"
   },
   {
    "type": "x",
@@ -1618,7 +1618,7 @@
   },
   {
    "type": "spotify",
-   "url": "https://open.spotify.com/artist/1qIb1y5bDyipJ9bmnfkuBS"
+   "url": "https://open.spotify.com/artist/7rpKUJ0AnklJ8q9nIPVSpZ"
   },
   {
    "type": "apple",
@@ -1643,9 +1643,13 @@
   {
    "type": "soundcloud",
    "url": "https://soundcloud.com/reolch"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%8C%E3%82%92%E3%82%8B"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "deezer_id": 49469512,
  "deezer_tried": "2026-12-16",
  "jp_titles": {},

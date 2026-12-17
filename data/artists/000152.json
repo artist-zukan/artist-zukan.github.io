@@ -66,6 +66,10 @@
    "url": "http://www.giza.co.jp/okamoto/"
   },
   {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/4yIIXi8Xi4O3SiKwff1KuT"
+  },
+  {
    "type": "apple",
    "url": "https://music.apple.com/jp/artist/74550841"
   },
@@ -74,7 +78,7 @@
    "url": "https://ja.wikipedia.org/wiki/%E5%B2%A1%E6%9C%AC%E4%BB%81%E5%BF%97"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "deezer_tried": "2026-12-16",
  "apple_tried": "2026-12-17",
  "apple_ids": [
@@ -116,5 +120,15 @@
   "74551186": "",
   "1613872322": "",
   "1613871424": ""
- }
+ },
+ "submitted_links": [
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/4yIIXi8Xi4O3SiKwff1KuT"
+  }
+ ],
+ "fixed": {
+  "name": "岡本仁志"
+ },
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab6761610000517427504fb93057c34c6bd162f0"
 }

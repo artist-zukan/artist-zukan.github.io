@@ -34,12 +34,12 @@
    "date": "2017-08-30",
    "links": [
     {
-     "type": "mora",
-     "url": "https://mora.jp/package/43000001/4560427439099/"
-    },
-    {
      "type": "apple",
      "url": "https://music.apple.com/jp/album/golden-best%E4%BA%94%E8%BC%AA%E7%9C%9F%E5%BC%93-%E3%82%B9%E3%83%9A%E3%82%B7%E3%83%A3%E3%83%AB%E3%82%BB%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3/1536747535"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4560427439099/"
     }
    ]
   },
@@ -78,25 +78,6 @@
    "links": []
   },
   {
-   "title": "マリオネット",
-   "kind": "Album",
-   "date": "2014",
-   "links": [
-    {
-     "type": "spotify",
-     "url": "https://open.spotify.com/album/4chSiErxcVyzuNyUzXXyJq"
-    },
-    {
-     "type": "mora",
-     "url": "https://mora.jp/package/43000001/4560427403816/"
-    },
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/%E3%83%9E%E3%83%AA%E3%82%AA%E3%83%8D%E3%83%83%E3%83%88/1537339271"
-    }
-   ]
-  },
-  {
    "title": "五輪真弓40周年記念ベストアルバム「Lovers&Friends」",
    "kind": "Album",
    "date": "2013-10-23",
@@ -112,29 +93,6 @@
    "kind": "Album",
    "date": "2013-10-23",
    "links": []
-  },
-  {
-   "title": "時の流れに",
-   "kind": "Album",
-   "date": "2013-07-24",
-   "links": [
-    {
-     "type": "spotify",
-     "url": "https://open.spotify.com/album/6JrO5qafyEZLHNEDXEcFEc"
-    },
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/gb/album/1535476208"
-    },
-    {
-     "type": "deezer",
-     "url": "https://www.deezer.com/album/151869842"
-    },
-    {
-     "type": "tidal",
-     "url": "https://tidal.com/album/144911183"
-    }
-   ]
   },
   {
    "title": "BORN AGAIN",
@@ -426,6 +384,25 @@
    ]
   },
   {
+   "title": "マリオネット",
+   "kind": "Album",
+   "date": "1991-01-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4chSiErxcVyzuNyUzXXyJq"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%9E%E3%83%AA%E3%82%AA%E3%83%8D%E3%83%83%E3%83%88/1537339271"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4560427403816/"
+    }
+   ]
+  },
+  {
    "title": "えとらんぜ",
    "kind": "Album",
    "date": "1991-01-01",
@@ -509,17 +486,6 @@
    "links": []
   },
   {
-   "title": "ノスタルジー",
-   "kind": "Album",
-   "date": "1988-09-30",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/%E3%83%8E%E3%82%B9%E3%82%BF%E3%83%AB%E3%82%B8%E3%83%BC/1535476946"
-    }
-   ]
-  },
-  {
    "title": "ハロー、マイ・フレンド",
    "kind": "Single",
    "date": "1988-09-21",
@@ -527,6 +493,17 @@
     {
      "type": "apple",
      "url": "https://music.apple.com/jp/album/%E3%83%8F%E3%83%AD%E3%83%BC-%E3%83%9E%E3%82%A4-%E3%83%95%E3%83%AC%E3%83%B3%E3%83%89-single/1588673225"
+    }
+   ]
+  },
+  {
+   "title": "ノスタルジー",
+   "kind": "Album",
+   "date": "1988-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%8E%E3%82%B9%E3%82%BF%E3%83%AB%E3%82%B8%E3%83%BC/1535476946"
     }
    ]
   },
@@ -575,6 +552,17 @@
    ]
   },
   {
+   "title": "時の流れに〜鳥になれ〜",
+   "kind": "Single",
+   "date": "1986-04-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%99%82%E3%81%AE%E6%B5%81%E3%82%8C%E3%81%AB-%E9%B3%A5%E3%81%AB%E3%81%AA%E3%82%8C-single/1588673950"
+    }
+   ]
+  },
+  {
    "title": "空",
    "kind": "Single",
    "date": "1986-03-05",
@@ -586,13 +574,25 @@
    ]
   },
   {
-   "title": "風の詩",
+   "title": "時の流れに",
    "kind": "Album",
-   "date": "1985-12-05",
+   "date": "1986-01-01",
    "links": [
     {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6JrO5qafyEZLHNEDXEcFEc"
+    },
+    {
      "type": "apple",
-     "url": "https://music.apple.com/jp/album/%E9%A2%A8%E3%81%AE%E8%A9%A9/1535476030"
+     "url": "https://music.apple.com/gb/album/1535476208"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/151869842"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/144911183"
     }
    ]
   },
@@ -612,6 +612,17 @@
    "kind": "Album",
    "date": "1985-11-10",
    "links": []
+  },
+  {
+   "title": "風の詩",
+   "kind": "Album",
+   "date": "1985-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%A2%A8%E3%81%AE%E8%A9%A9/1535476030"
+    }
+   ]
   },
   {
    "title": "熱いさよなら",
@@ -680,12 +691,6 @@
    ]
   },
   {
-   "title": "恋人よ",
-   "kind": "Album",
-   "date": "1982-10-21",
-   "links": []
-  },
-  {
    "title": "抱きしめて（愛は夢のように）",
    "kind": "Single",
    "date": "1982-09-22",
@@ -747,7 +752,7 @@
    "links": [
     {
      "type": "apple",
-     "url": "https://music.apple.com/jp/album/%E6%81%8B%E4%BA%BA%E3%82%88/1536093755"
+     "url": "https://music.apple.com/jp/album/%E6%81%8B%E4%BA%BA%E3%82%88-single/1588672970"
     }
    ]
   },
@@ -759,6 +764,17 @@
     {
      "type": "apple",
      "url": "https://music.apple.com/jp/album/%E7%B4%84%E6%9D%9F-single/1588673403"
+    }
+   ]
+  },
+  {
+   "title": "恋人よ",
+   "kind": "Album",
+   "date": "1980-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%81%8B%E4%BA%BA%E3%82%88/1536093755"
     }
    ]
   },
@@ -815,7 +831,7 @@
   {
    "title": "残り火",
    "kind": "Album",
-   "date": "1978-12-05",
+   "date": "1978-09-21",
    "links": [
     {
      "type": "apple",
@@ -1101,17 +1117,6 @@
      "url": "https://music.apple.com/jp/album/%E5%B0%91%E5%A5%B3/1536093236"
     }
    ]
-  },
-  {
-   "title": "時の流れに〜鳥になれ〜",
-   "kind": "Single",
-   "date": "",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/%E6%99%82%E3%81%AE%E6%B5%81%E3%82%8C%E3%81%AB-%E9%B3%A5%E3%81%AB%E3%81%AA%E3%82%8C-single/1588673950"
-    }
-   ]
   }
  ],
  "links": [
@@ -1144,7 +1149,7 @@
    "url": "https://ja.wikipedia.org/wiki/%E4%BA%94%E8%BC%AA%E7%9C%9F%E5%BC%93"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "deezer_tried": "2026-12-16",
  "deezer_id": 4476525,
  "jp_titles": {},
@@ -1964,6 +1969,10 @@
   "1588673950": [
    "時の流れに～鳥になれ～",
    "空"
+  ],
+  "1588672970": [
+   "恋人よ",
+   "ジョーカー"
   ]
  },
  "album_names": {
@@ -2053,6 +2062,7 @@
   "1588674192": "昨日までの想い出",
   "1588674380": "雨",
   "1536093236": "少女",
-  "1588673950": "時の流れに～鳥になれ～"
+  "1588673950": "時の流れに～鳥になれ～",
+  "1588672970": "恋人よ"
  }
 }

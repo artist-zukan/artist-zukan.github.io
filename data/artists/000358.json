@@ -1,0 +1,268 @@
+{
+ "id": 358,
+ "added": "2026-12-17",
+ "genres": [
+  "ssw"
+ ],
+ "submitted_links": [
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/325515232"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/2Qb4ayxLk67pJ0loIISEQP"
+  }
+ ],
+ "fixed": {
+  "name": "高田渡",
+  "kana": "たかだ わたる"
+ },
+ "name": "高田渡",
+ "kana": "たかだ わたる",
+ "releases": [
+  {
+   "title": "ねこのねごと",
+   "kind": "Album",
+   "date": "2003-01-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%AD%E3%81%93%E3%81%AE%E3%81%AD%E3%81%94%E3%81%A8/6835713847"
+    }
+   ]
+  },
+  {
+   "title": "FISHIN'ON SUNDAY",
+   "kind": "Album",
+   "date": "2003-01-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fishinon-sunday/6835713219"
+    }
+   ]
+  },
+  {
+   "title": "1974 HOBO'S CONCERTS Ⅰ - Mienai Ball wo Nageru (Live)",
+   "kind": "Album",
+   "date": "1976-06-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1974-hobos-concerts-mienai-ball-wo-nageru-live/1649726734"
+    }
+   ]
+  },
+  {
+   "title": "Ishi",
+   "kind": "Album",
+   "date": "1973-06-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ishi/1642725376"
+    }
+   ]
+  },
+  {
+   "title": "Keizu",
+   "kind": "Album",
+   "date": "1972-04-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/keizu/1642730981"
+    }
+   ]
+  },
+  {
+   "title": "自衛隊に入ろう (Live)",
+   "kind": "Single",
+   "date": "1969-12-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%87%AA%E8%A1%9B%E9%9A%8A%E3%81%AB%E5%85%A5%E3%82%8D%E3%81%86-live-single/1674737450"
+    }
+   ]
+  },
+  {
+   "title": "汽車が田舎を通るそのとき",
+   "kind": "Album",
+   "date": "1969-10-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B1%BD%E8%BB%8A%E3%81%8C%E7%94%B0%E8%88%8E%E3%82%92%E9%80%9A%E3%82%8B%E3%81%9D%E3%81%AE%E3%81%A8%E3%81%8D/1674737207"
+    }
+   ]
+  },
+  {
+   "title": "転身",
+   "kind": "Single",
+   "date": "1969-06-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%BB%A2%E8%BA%AB-single/1674737073"
+    }
+   ]
+  },
+  {
+   "title": "大・ダイジェスト版三億円強奪事件の唄",
+   "kind": "Single",
+   "date": "1969-04-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%A7-%E3%83%80%E3%82%A4%E3%82%B8%E3%82%A7%E3%82%B9%E3%83%88%E7%89%88%E4%B8%89%E5%84%84%E5%86%86%E5%BC%B7%E5%A5%AA%E4%BA%8B%E4%BB%B6%E3%81%AE%E5%94%84-single/1674737777"
+    }
+   ]
+  },
+  {
+   "title": "高田渡/五つの赤い風船",
+   "kind": "Album",
+   "date": "1969-02-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%AB%98%E7%94%B0%E6%B8%A1-%E4%BA%94%E3%81%A4%E3%81%AE%E8%B5%A4%E3%81%84%E9%A2%A8%E8%88%B9/1674737393"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02cc228bab1ed958527ab4ab23",
+ "links": [
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/2Qb4ayxLk67pJ0loIISEQP"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/325515232"
+  }
+ ],
+ "updated": "2026-12-17",
+ "tracks": {
+  "6835713847": [
+   "おじいさんの古時計",
+   "冬の夜の子供の為の子守唄",
+   "石",
+   "ねこのねごと",
+   "酒が飲みたい夜は",
+   "ライムロック",
+   "いつか",
+   "バイバイ",
+   "なまけもの",
+   "私の青空"
+  ],
+  "6835713219": [
+   "魚つりブルース",
+   "頭を抱える宇宙人",
+   "ヘイ・ヘイ・ブルース",
+   "自由な奴",
+   "秋の夜の会話",
+   "初めての我が児に",
+   "質屋",
+   "雨の日",
+   "漣",
+   "フィッシング・オン・サンデー"
+  ],
+  "1649726734": [
+   "質屋のブルース～夜汽車にのって (Live)",
+   "魚つりブルース (Live)",
+   "ぼーる (Live)",
+   "夜行列車のブルース (Live)",
+   "飛行機事故で死にたくない (Live)",
+   "トカゲ (Live)",
+   "一円玉 (Live)",
+   "あんたの故郷へ (Live)",
+   "ガソリンとマッチ (Live)"
+  ],
+  "1642725376": [
+   "ひまわり",
+   "夜の灯",
+   "私は私よ",
+   "ものもらい",
+   "私の青空",
+   "石",
+   "いつになったら",
+   "丘を越えて",
+   "当世平和節",
+   "正午",
+   "火吹竹"
+  ],
+  "1642730981": [
+   "夜風のブルース",
+   "69",
+   "出稼ぎの唄",
+   "長屋の路地に",
+   "酒",
+   "手紙を書こう",
+   "系図",
+   "ミミズのうた",
+   "告別式",
+   "鎮静剤",
+   "鉱夫の祈り",
+   "あしたはきっと"
+  ],
+  "1674737450": [
+   "自衛隊に入ろう (Live)",
+   "東京フォークゲリラの諸君達を語る (Live)"
+  ],
+  "1674737207": [
+   "ボロ・ボロ",
+   "春まっさい中",
+   "日曜日",
+   "酒屋",
+   "汽車が田舎を通るそのとき",
+   "来年の話をしよう",
+   "朝日楼",
+   "新わからない節",
+   "ゼニがなけりゃ",
+   "出稼ぎの唄",
+   "鉱夫の祈り",
+   "この世に住む家とてなく"
+  ],
+  "1674737073": [
+   "転身",
+   "電車問題"
+  ],
+  "1674737777": [
+   "大・ダイジェスト版三億円強奪事件の唄",
+   "大・ダイジェスト版三億円強奪事件の唄 (実況) [Live]"
+  ],
+  "1674737393": [
+   "事だよ (Live)",
+   "現代的だわね (Live)",
+   "自衛隊に入ろう (Live)",
+   "ブラブラ節 (Live)",
+   "しらみの旅 (Live)",
+   "あきらめ節 (Live)",
+   "冷やそうよ (Live)",
+   "テーマ(オープニング)",
+   "恋は風に乗って",
+   "二人は",
+   "遠い世界に",
+   "血まみれの鳩",
+   "もしもボクの背中に羽根が生えたら",
+   "一つの言葉",
+   "遠い空の彼方に",
+   "テーマ(エンディング)"
+  ]
+ },
+ "album_names": {
+  "6835713847": "ねこのねごと",
+  "6835713219": "",
+  "1649726734": "1974 HOBO'S CONCERTS I ～見えないボールを投げる～ (Live)",
+  "1642725376": "石",
+  "1642730981": "系図",
+  "1674737450": "自衛隊に入ろう (Live)",
+  "1674737207": "汽車が田舎を通るそのとき",
+  "1674737073": "転身",
+  "1674737777": "大・ダイジェスト版三億円強奪事件の唄",
+  "1674737393": "高田渡/五つの赤い風船"
+ },
+ "deezer_tried": "2026-12-17"
+}
