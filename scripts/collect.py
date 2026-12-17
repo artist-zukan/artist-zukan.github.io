@@ -458,6 +458,8 @@ def enrich(a):
     ent = wikidata_entity(a["qid"]) if a.get("qid") else None
     if ent:
         a["mbid"] = a.get("mbid") or next(iter(claims(ent, "P434")), None)
+        if claims(ent, "P570"):
+            a["passed"] = True        # 亡くなった方には、チケット探しの案内を出さない
         lab = ent.get("labels", {})
         a["name"] = (lab.get("ja") or lab.get("en") or {}).get("value") or a.get("name")
         a["roma"] = lab.get("en", {}).get("value") or a.get("roma")

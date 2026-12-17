@@ -52,6 +52,16 @@ def units(a, pages):
     return out
 
 
+def live(a, lives, picked, today):
+    """ライブ: これからの予定（過ぎた分は自動で消える）、いまの活動の形、公式の予定ページ。data/live.json は手と週1回の検索で足す。"""
+    x = lives.get(str(a["id"]), {})
+    ev = sorted((e for e in x.get("events", []) if e["date"] >= today.isoformat()), key=lambda e: e["date"])
+    out = {"ev": [{"d": e["date"], "t": e["title"], "v": " ".join(filter(None, [e.get("pref"), e.get("venue")])), "u": safe_url(e.get("url")) or ""} for e in ev],
+           "style": x.get("style", ""), "page": safe_url(x.get("page")) or "", "c": x.get("checked", "")}
+    recent = any(r["date"] >= f"{today.year - 3}" for r in a["releases"]) or norm(a["name"]) in picked
+    return out if out["ev"] or out["style"] or out["page"] else {"find": 1} if recent and not a.get("passed") else None
+
+
 def words(w):
     """検索で当てる言葉: キーワード、記事の紹介文、本人の回答、編集部のひとこと。"""
     return " ".join([*w["tags"], *(x["t"] for x in w["arts"]), *(t for _, t in w["voice"]), w["note"]]).strip()
@@ -108,21 +118,26 @@ def main():
         a["releases"] = unite(fold(rename(a["releases"], names.get(str(a["id"])))))
     people = json.loads((DATA / "people.json").read_text("utf-8")) if (DATA / "people.json").exists() else {}
     life = {a["id"]: about(a, people) for a in arts}
+    today = dt.datetime.now(dt.timezone(dt.timedelta(hours=9))).date()
+    m = DATA / "manual.json"
+    picked = {norm(e.get("name")) for e in json.loads(m.read_text("utf-8"))} if m.exists() else set()
+    lives = json.loads((DATA / "live.json").read_text("utf-8")) if (DATA / "live.json").exists() else {}
+    for a in arts:
+        if x := live(a, lives, picked, today):
+            life[a["id"]]["live"] = x
+    gigs = sorted(({"i": a["id"], "n": a["name"], "v": safe_url(a.get("icon")) or "", **e} for a in arts for e in life[a["id"]].get("live", {}).get("ev", [])), key=lambda e: e["d"])
     index = [{"i": a["id"], "n": a["name"], "k": a.get("kana") or "", "r": a.get("roma") or "", "a": " ".join(a.get("aka", [])),
               "w": row_of(a.get("kana"), a["name"], a.get("roma")), "p": a.get("pref") or "", "g": a["genres"],
               "v": safe_url(a.get("icon")) or "", "y": max([r["date"] for r in a["releases"]], default=""), "d": a["added"],
               **({"s": x} if (x := " ".join([words(life[a["id"]]), *(u["name"] for u in a.get("units", []))]).strip()) else {}), **({"t": t} if (t := life[a["id"]]["tags"]) else {})}
              for a in arts]
     pages = {norm(a["name"]): a["id"] for a in arts}
-    today = dt.datetime.now(dt.timezone(dt.timedelta(hours=9))).date()
     since = (today - dt.timedelta(days=120)).isoformat()
     news = [{"i": a["id"], "n": a["name"], "v": safe_url(a.get("icon")) or "", "t": r["title"], "k": r["kind"], "d": r["date"], "l": slim(r["links"])}
             for a in arts for r in a["releases"] if len(r["date"]) == 10 and since <= r["date"] <= today.isoformat()]
     # トップの「クローズアップ」。大きく取り上げられる機会が少なく、今も活動している人を日替わりで6人
     q = DATA / "queue.json"
     fame = {c["qid"]: c.get("n", 99) for c in json.loads(q.read_text("utf-8"))["items"] if c.get("qid")} if q.exists() else {}
-    m = DATA / "manual.json"
-    picked = {norm(e.get("name")) for e in json.loads(m.read_text("utf-8"))} if m.exists() else set()
     active = (today - dt.timedelta(days=540)).isoformat()
     faces = []
     for a in arts:
@@ -149,7 +164,7 @@ def main():
     out.write_text(json.dumps({"site": {"name": S["site_name"], "tagline": S["tagline"], "origin": ORIGIN, "base": BASE, "repo": REPO, "form": safe_url(S.get("form_url")) or "", "entries": S.get("form_entries", {}), "mail": S.get("contact_email", ""),
         "genres": [{"key": g["key"], "label": g["label"]} for g in S["genres"]],
         "updated": json.loads(st.read_text("utf-8"))["date"] if st.exists() else ""},
-        "index": index, "faces": faces, "news": news[:200], "years": chronicle(arts, today), "artists": [{**detail(a, pages), **life[a["id"]]} for a in arts]}, ensure_ascii=False), "utf-8")
+        "index": index, "faces": faces, "gigs": gigs[:60], "news": news[:200], "years": chronicle(arts, today), "artists": [{**detail(a, pages), **life[a["id"]]} for a in arts]}, ensure_ascii=False), "utf-8")
     print(f"{len(arts)}組 → {ORIGIN}{BASE}")
 
 

@@ -54,6 +54,33 @@ function Listen({ title, query, links, album, onClose }) {
   )
 }
 
+const TICKETS = [['イープラス', 'https://eplus.jp/sf/search?keyword='], ['チケットぴあ', 'https://t.pia.jp/pia/search_all.do?kw='], ['ローチケ', 'https://l-tike.com/search/?keyword=']]
+const when = (d) => `${+d.slice(0, 4)}年${+d.slice(5, 7)}月${+d.slice(8)}日（${'日月火水木金土'[new Date(d + 'T00:00:00Z').getUTCDay()]}）`
+const Gig = ({ g, who }) => (
+  <li className="card gig"><div className="grow"><p className="mono">{when(g.d)}</p>{who && <p><Link to={`artist/${g.i}/`} onOpen={morph}><b>{g.n}</b></Link></p>}<h3>{g.t}</h3><small>{g.v || '会場は公式の案内で確かめてください'}</small></div>
+    {g.u && <Out href={g.u} className="btn small main" aria-label={`${g.t}のチケット・詳細`}>{who ? '詳細' : 'チケット・詳細'}</Out>}</li>
+)
+
+/** ライブの予定、いまの活動の形、チケット探し。予定が登録されていない人は、探す入口だけ出す。 */
+function Live({ a }) {
+  const [sheet, setSheet] = useState(false), l = a.live
+  const x = a.links.find((v) => v.t === 'x')
+  return (
+    <section><h2>ライブ</h2><div className="stack">
+      {l.style && <div className="card voice"><p><b>いまの活動</b><br />{l.style}</p></div>}
+      {l.ev?.length > 0 && <ul className="list">{l.ev.map((g) => <Gig key={g.d + g.t} g={g} />)}</ul>}
+      {l.page && <Out href={l.page} className="btn wide"><Icon name="clock" />公式のライブ予定を見る</Out>}
+      <button type="button" className="btn wide" onClick={() => setSheet(true)}><Icon name="ticket" />チケットをさがす</button>
+      {l.c && <p className="note">{l.c.replaceAll('-', '/')} に確認。日時や会場は変わることがあるので、出かける前に公式の案内を確かめてください。</p>}
+    </div>
+    {sheet && <Sheet title="チケットをさがす" onClose={() => setSheet(false)}>
+      <p className="note">「{a.name}」の検索結果を開きます。同じ名前の別の人が出ることもあります。小さなライブや路上ライブは、本人のSNSがいちばん早くて確かです。</p>
+      <ul className="stack">{x && <li><Out href={x.u} className="btn main wide">本人のXで最新の告知を見る</Out></li>}{TICKETS.map(([n, u]) => <li key={n}><Out href={u + encodeURIComponent(a.name)} className="btn wide">{n}</Out></li>)}
+        <li><Out href={`https://www.google.com/search?q=${encodeURIComponent(`${a.name} ライブ チケット`)}`} className="btn wide">Googleでさがす</Out></li></ul></Sheet>}
+    </section>
+  )
+}
+
 const day = (d) => `${+d.slice(5, 7)}月${+d.slice(8)}日`
 function NewsList({ items, withDate }) {
   const [sheet, setSheet] = useState(null)
@@ -148,6 +175,7 @@ export function Home({ data, hydrating }) {
     setShow(40); setF(n)
   }
   const more = () => { history.replaceState({ ...history.state, show: show + 40 }, ''); setShow(show + 40) }
+  const [gigs, setGigs] = useState(false)
   const latin = /^[A-Z]$/.test(f.row)
   const filtering = !!(f.q || f.row || f.pref || f.genre)
   const list = useMemo(() => {
@@ -192,6 +220,9 @@ export function Home({ data, hydrating }) {
           <ul className="list">{data.faces.map((a) => (
             <li key={a.i}><Link to={`artist/${a.i}/`} className="card row" onOpen={morph}><Avatar id={a.i} name={a.n} icon={a.v} size="m" />
               <span className="grow"><b>{a.n}</b><small>{a.t}</small></span><Icon name="next" /></Link></li>))}</ul></section>}
+        {data.gigs?.length > 0 && <section><div className="head"><h2>これからのライブ</h2><span className="count">{data.gigs.length}件</span></div>
+          <ul className="list">{data.gigs.slice(0, gigs ? 60 : 4).map((g) => <Gig key={g.i + g.d + g.t} g={g} who />)}</ul>
+          {!gigs && data.gigs.length > 4 && <button type="button" className="btn wide" onClick={() => setGigs(true)}>ほかのライブも見る</button>}</section>}
         {site.form && <section className="card join"><div className="grow"><h2>歌を作っている方へ</h2><p>有名かどうかは関係ありません。名前とリンクを送るだけで、無料で載せられます。</p></div><Apply>掲載を申し込む</Apply></section>}
         {data.decs?.length > 0 && <section><div className="head"><h2>年代でさがす</h2><span className="count">あの年の歌から</span></div>
           <div className="wraps">{data.decs.map((d) => <Link key={d} to={`years/${d}/`} className="chip">{d}年代</Link>)}</div></section>}
@@ -342,6 +373,7 @@ export function Artist({ data: a }) {
         <ul className="linkgrid">{links.map((l) => (
           <li key={l.u}><Out href={l.u} className="card linkbtn"><Icon name={ICON[l.t] ?? 'globe'} /><span><b>{l.l}</b>{(twice(l.t) || l.s[0] === '@') && <small>{l.s}</small>}</span></Out></li>))}</ul>
       </section>
+      {a.live && <Live a={a} />}
       {(a.voice?.length > 0 || a.note || a.arts?.length > 0 || a.tags?.length > 0) && <section><h2>この人を知る</h2><div className="stack">
         {a.tags?.length > 0 && <div className="wraps">{a.tags.map((t) => <Link key={t} to={`?q=${encodeURIComponent(t)}`} className="chip">{t}</Link>)}</div>}
         {a.voice?.length > 0 && <dl className="card voice">{a.voice.map(([q, t]) => <div key={q}><dt>{q}</dt><dd>{t}</dd></div>)}<p className="note">本人の回答</p></dl>}
