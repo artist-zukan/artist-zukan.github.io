@@ -367,5 +367,80 @@
    "https://www.tiktok.com/@nombrari",
    "https://ja.wikipedia.org/wiki/%E3%83%8E%E3%83%B3%E3%83%96%E3%83%A9%E3%83%AA"
   ]
+ },
+ {
+  "name": "イルカ",
+  "kana": "いるか",
+  "links": [
+   "http://www.iruka-office.co.jp/",
+   "https://music.apple.com/jp/artist/193508534",
+   "https://open.spotify.com/artist/5N1X0nepldoU4h73rk4J7j",
+   "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%AB%E3%82%AB_(%E6%AD%8C%E6%89%8B)"
+  ]
+ },
+ {
+  "name": "南こうせつ",
+  "kana": "みなみ こうせつ",
+  "works": [
+   "夏の少女",
+   "夢一夜"
+  ],
+  "links": [
+   "https://ja.wikipedia.org/wiki/%E5%8D%97%E3%81%93%E3%81%86%E3%81%9B%E3%81%A4"
+  ]
+ },
+ {
+  "name": "高橋真梨子",
+  "kana": "たかはし まりこ",
+  "works": [
+   "高橋40年",
+   "桃色吐息"
+  ],
+  "links": []
+ },
+ {
+  "name": "高田渡",
+  "kana": "たかだ わたる",
+  "links": [
+   "https://music.apple.com/jp/artist/325515232",
+   "https://open.spotify.com/artist/2Qb4ayxLk67pJ0loIISEQP"
+  ]
+ },
+ {
+  "name": "オフコース",
+  "kana": "おふこーす",
+  "genres": [
+   "band"
+  ],
+  "links": [
+   "https://music.apple.com/jp/artist/288357710",
+   "https://open.spotify.com/artist/5YQX51PLEtKQAKnMFt5jnG"
+  ]
+ },
+ {
+  "name": "かぐや姫",
+  "kana": "かぐやひめ",
+  "genres": [
+   "band"
+  ],
+  "links": [
+   "https://music.apple.com/jp/artist/552292837",
+   "https://open.spotify.com/artist/47qUQ1YSIuAvBgmBqSX5gR",
+   "https://ja.wikipedia.org/wiki/%E3%81%8B%E3%81%90%E3%82%84%E5%A7%AB_(%E3%83%95%E3%82%A9%E3%83%BC%E3%82%AF%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97)"
+  ]
+ },
+ {
+  "id": 191,
+  "name": "吉田美和",
+  "links": [
+   "https://open.spotify.com/artist/0bvhCwbywDQRFCxJpp2e2G"
+  ]
+ },
+ {
+  "id": 152,
+  "name": "岡本仁志",
+  "links": [
+   "https://open.spotify.com/artist/4yIIXi8Xi4O3SiKwff1KuT"
+  ]
  }
 ]

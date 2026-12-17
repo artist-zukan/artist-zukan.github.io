@@ -77,6 +77,10 @@ def chronicle(arts, today):
                 continue
             seen.add(y)
             of(y)["w" if len(seen) > 1 else "d"].append([a["id"], re.sub(r"\s*[(（][^()（）]*Remaster(?:ed)?[)）]", "", plain_title(r["title"])), sum(x["date"][:4] == r["date"][:4] for x in rs)])
+    e = DATA / "events.json"
+    for x in json.loads(e.read_text("utf-8")) if e.exists() else []:
+        if x["year"] in years:
+            years[x["year"]].update({"e": x["news"], "b": x["boom"]})
     people = {a["id"]: [a["name"], safe_url(a.get("icon")) or ""] for a in arts}
     out = {}
     for y in sorted(years):

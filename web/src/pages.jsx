@@ -90,6 +90,8 @@ function Year({ d, who, one, play }) {
   const first = one || every ? d.d : d.d.slice(0, 4), works = every ? d.w : d.w.slice(0, 24)
   return (
     <section className="year"><h2><span className="big-y">{d.y}</span>年</h2>
+      {d.e && <dl className="events"><dt>できごと</dt><dd>{d.e.map((t) => <span key={t}>{t}</span>)}</dd>{d.b && <><dt>ブーム</dt><dd>{d.b}</dd></>}</dl>}
+      {d.h.length > 0 && d.e && <h3>この年の歌</h3>}
       {d.h.length > 0 && <ul className="list">{d.h.map((h) => (
         <li key={h.i + h.t} className="card news"><Link to={`artist/${h.i}/`} onOpen={morph}><Avatar id={h.i} name={who[h.i][0]} icon={who[h.i][1]} />
           <span className="grow"><b>{h.t}</b><small>{who[h.i][0]}</small>{h.m && <small>{h.m}</small>}</span></Link>
@@ -109,7 +111,7 @@ export function Years({ data, hydrating }) {
     if (box) box.scrollLeft = on.offsetLeft - (box.clientWidth - on.offsetWidth) / 2
   }, [])
   const pick = (v) => { history.replaceState(history.state, '', location.pathname + (v ? `?y=${v}` : '')); setY(v) }
-  const note = <p className="note">歌は、よく知られたものから編集部が選んでいます。売上の順位ではありません。年は発売された年で、図鑑に載っている人の、集まっているデータの範囲です。</p>
+  const note = <p className="note">歌は、よく知られたものから編集部が選んでいます。売上の順位ではありません。年は発売された年で、図鑑に載っている人の、集まっているデータの範囲です。できごととブームも、編集部がまとめたものです。</p>
   if (!data.years) return (
     <main className="page"><ul className="decades">{data.map((d) => (
       <li key={d.dec}><Link to={`years/${d.dec}/`} className="card decade"><span className="grow"><b><span className="big-y">{d.dec}</span>年代</b>

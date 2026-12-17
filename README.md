@@ -10,7 +10,7 @@
 - **先に載せたい人**: `data/priority.txt` に名前を1行ずつ書くと、候補の中にいれば優先されます
 - **手で加える人**: `data/manual.json` に名前と公式リンクを書くと、次の収集で載ります
 - **画像が無い人を調べる**: `python scripts/todo_images.py` で次に調べる人が出ます。見つけたリンクは `data/manual.json` に `"id": ページ番号` つきで書き、`--done 番号` で調査済みにします
-- **音楽年表の歌**: `data/hits.json` に年・名前・曲名を1行ずつ書く（`note` は任意）。まだ載っていない人の歌は、その人が載った日から出ます
+- **音楽年表の歌**: `data/hits.json` に年・名前・曲名を1行ずつ書く（`note` は任意）。まだ載っていない人の歌は、その人が載った日から出ます。その年のできごととブームは `data/events.json`
 - **掲載をやめる**: `data/blocklist.txt` に `site:番号`（ページURL末尾の番号）を1行足す
 - **ジャンルを増やす**: `config.json` の `genres` に1項目足す（`intro_word` は、日本語版Wikipediaの紹介文の冒頭にあるべき肩書き）
 - **独自ドメイン**: Settings → Pages で設定し、`config.json` の `custom_domain` にも書く。以前のURLは自動で転送されます
