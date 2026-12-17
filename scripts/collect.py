@@ -484,7 +484,10 @@ def fill_icons(artists, deadline, limit=80):
     for a in todo:
         if time.monotonic() > deadline:
             break
+        errs = len(errors)
         hit = attempt(deezer_artist, a)
+        if not hit and len(errors) > errs:      # 相手が混んでいるだけのときは、調べた印を付けず、次の回でやり直す
+            continue
         a.pop("icon_tried", None)
         a["deezer_tried"] = TODAY
         if hit:
@@ -889,7 +892,7 @@ def main():
     skip_path.write_text(json.dumps(sorted(skipped)), "utf-8")
     later_path.write_text(json.dumps(list(dict.fromkeys(later))), "utf-8")
     print(f"完了: 追加 {added} / 更新 {refreshed} / 合計 {len(artists)} / 通信エラー {len(errors)}")
-    if added == refreshed == 0 and errors:
+    if o.new and added == refreshed == 0 and errors:
         sys.exit("1件も取得できませんでした: " + ", ".join(sorted(set(errors))))      # 日付を進めないので、次の枠でやり直す
     st = DATA / "status.json"
     daily = TODAY if o.new else (json.loads(st.read_text("utf-8")).get("daily", "") if st.exists() else "")     # 新しい人の追加まで済んだ日
