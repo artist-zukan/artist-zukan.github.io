@@ -78,6 +78,56 @@ export function News({ data }) {
   )
 }
 
+// 音楽年表。入口は年代の一覧、年代ごとに1ページ。年を選ぶと、その年の歌と人だけになる
+const yearOf = (d) => { const y = +new URLSearchParams(location.search).get('y'); return d.years?.some((x) => x.y === y) ? y : 0 }
+const Faces = ({ items, who }) => (
+  <ul className="grid2">{items.map(([i, t]) => (
+    <li key={i}><Link to={`artist/${i}/`} className="card mini" onOpen={morph}><Avatar id={i} name={who[i][0]} icon={who[i][1]} size="s" />
+      <span className="grow"><b>{who[i][0]}</b><small>{t}</small></span></Link></li>))}</ul>
+)
+function Year({ d, who, one, play }) {
+  const [every, setEvery] = useState(false)
+  const first = one || every ? d.d : d.d.slice(0, 4), works = every ? d.w : d.w.slice(0, 24)
+  return (
+    <section className="year"><h2><span className="big-y">{d.y}</span>年</h2>
+      {d.h.length > 0 && <ul className="list">{d.h.map((h) => (
+        <li key={h.i + h.t} className="card news"><Link to={`artist/${h.i}/`} onOpen={morph}><Avatar id={h.i} name={who[h.i][0]} icon={who[h.i][1]} />
+          <span className="grow"><b>{h.t}</b><small>{who[h.i][0]}</small>{h.m && <small>{h.m}</small>}</span></Link>
+          <button type="button" className="btn small main" aria-label={`${h.t}をサブスクで聴く`} onClick={() => play({ title: h.t, query: `${who[h.i][0]} ${h.t}`, links: h.l })}>聴く</button></li>))}</ul>}
+      {d.d.length > 0 && <><h3>この年に最初の作品を出した人</h3><Faces items={first} who={who} />
+        {!one && d.d.length > 4 && !every && <button type="button" className="btn wide" onClick={() => setEvery(true)}>ほか{d.d.length - 4}人を見る</button>}</>}
+      {one && d.w.length > 0 && <><h3>この年に作品を出した人</h3><Faces items={works} who={who} />
+        {works.length < d.w.length && <button type="button" className="btn wide" onClick={() => setEvery(true)}>残り{d.w.length - works.length}人を見る</button>}</>}
+    </section>
+  )
+}
+export function Years({ data, hydrating }) {
+  const [y, setY] = useState(() => (hydrating ? 0 : yearOf(data))), [sheet, setSheet] = useState(null)
+  useEffect(() => {
+    if (hydrating) setY(yearOf(data))
+    const on = document.querySelector('.chips [aria-current]'), box = on?.parentElement      // 選んでいる年代を、横に並んだ中で見える位置に
+    if (box) box.scrollLeft = on.offsetLeft - (box.clientWidth - on.offsetWidth) / 2
+  }, [])
+  const pick = (v) => { history.replaceState(history.state, '', location.pathname + (v ? `?y=${v}` : '')); setY(v) }
+  const note = <p className="note">歌は、よく知られたものから編集部が選んでいます。売上の順位ではありません。年は発売された年で、図鑑に載っている人の、集まっているデータの範囲です。</p>
+  if (!data.years) return (
+    <main className="page"><ul className="decades">{data.map((d) => (
+      <li key={d.dec}><Link to={`years/${d.dec}/`} className="card decade"><span className="grow"><b><span className="big-y">{d.dec}</span>年代</b>
+        {d.songs.map((s) => <small key={s}>{s}</small>)}</span><Icon name="next" /></Link></li>))}</ul>{note}</main>
+  )
+  return (
+    <main className="page">
+      <div className="filters"><div className="chips" role="group" aria-label="年代">{data.decs.map((d) => (
+        <Link key={d} to={`years/${d}/`} className="chip" aria-current={d === data.dec ? 'page' : undefined}>{d}年代</Link>))}</div>
+        <div className="chips" role="group" aria-label="年">{[0, ...data.years.map((x) => x.y)].map((v) => (
+          <button key={v} type="button" className="chip" aria-pressed={y === v} onClick={() => pick(v)}>{v ? `${v}年` : 'ぜんぶ'}</button>))}</div></div>
+      {data.years.filter((d) => !y || d.y === y).map((d) => <Year key={`${d.y}-${!!y}`} d={d} who={data.who} one={!!y} play={setSheet} />)}
+      {note}
+      {sheet && <Listen {...sheet} onClose={() => setSheet(null)} />}
+    </main>
+  )
+}
+
 export function Home({ data, hydrating }) {
   const { site } = useContext(Nav)
   const [loaded, failed] = useIndex()
@@ -133,6 +183,8 @@ export function Home({ data, hydrating }) {
             <li key={a.i}><Link to={`artist/${a.i}/`} className="card row" onOpen={morph}><Avatar id={a.i} name={a.n} icon={a.v} size="m" />
               <span className="grow"><b>{a.n}</b><small>{a.t}</small></span><Icon name="next" /></Link></li>))}</ul></section>}
         {site.form && <section className="card join"><div className="grow"><h2>歌を作っている方へ</h2><p>有名かどうかは関係ありません。名前とリンクを送るだけで、無料で載せられます。</p></div><Out className="btn main" href={site.form}>掲載を申し込む</Out></section>}
+        {data.decs?.length > 0 && <section><div className="head"><h2>年代でさがす</h2><span className="count">あの年の歌から</span></div>
+          <div className="wraps">{data.decs.map((d) => <Link key={d} to={`years/${d}/`} className="chip">{d}年代</Link>)}</div></section>}
         <section><h2>新しく追加された人</h2>
           <ul className="rail">{data.recent.map((a) => (
             <li key={a.i}><Link to={`artist/${a.i}/`} className="card tile" onOpen={morph}><Avatar id={a.i} name={a.n} icon={a.v} size="l" />

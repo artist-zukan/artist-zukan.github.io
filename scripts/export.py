@@ -56,6 +56,34 @@ def detail(a):
             "releases": [{"t": r["title"], "k": r["kind"], "y": r["date"][:4], "l": slim(r["links"]), **({"s": ts} if (ts := songs(a, r)) else {})} for r in a["releases"]]}
 
 
+def chronicle(arts, today):
+    """音楽年表: 年ごとの「よく知られた歌」（data/hits.json）、最初の作品を出した人、その年に作品を出した人。10年ごとに分ける。"""
+    p = DATA / "hits.json"
+    hits = json.loads(p.read_text("utf-8")) if p.exists() else []
+    who, years = {norm(a["name"]): a for a in arts}, {}
+    of = lambda y: years.setdefault(y, {"y": y, "h": [], "d": [], "w": []})
+    for h in hits:
+        a = who.get(norm(h["name"]))
+        if not a:       # まだ載っていない人の歌は、載った日から出る
+            continue
+        same = [r for r in a["releases"] if norm(r["title"]) == norm(h["title"])]
+        ls = {l["type"]: l for r in sorted(same, key=lambda r: abs(int(r["date"][:4] or 0) - h["year"]), reverse=True) for l in r["links"]}
+        of(h["year"])["h"].append({"i": a["id"], "t": h["title"], "l": slim(list(ls.values())), **({"m": h["note"]} if h.get("note") else {})})
+    for a in arts:
+        rs, seen = sorted((r for r in a["releases"] if r["date"] and r["date"] <= today.isoformat()), key=lambda r: r["date"]), set()
+        for r in rs:
+            y = int(r["date"][:4])
+            if y in seen:
+                continue
+            seen.add(y)
+            of(y)["w" if len(seen) > 1 else "d"].append([a["id"], re.sub(r"\s*[(（][^()（）]*Remaster(?:ed)?[)）]", "", plain_title(r["title"])), sum(x["date"][:4] == r["date"][:4] for x in rs)])
+    people = {a["id"]: [a["name"], safe_url(a.get("icon")) or ""] for a in arts}
+    out = {}
+    for y in sorted(years):
+        out.setdefault(y // 10 * 10, []).append(years[y])
+    return [{"dec": d, "years": ys, "who": {i: people[i] for i in sorted({x["i"] for y in ys for x in y["h"]} | {x[0] for y in ys for x in y["d"] + y["w"]})}} for d, ys in out.items()]
+
+
 def main():
     blocked = {l.split("#")[0].strip() for l in (DATA / "blocklist.txt").read_text("utf-8").splitlines()} - {""}
     arts = [a for a in load_artists() if not {f"site:{a['id']}", a.get("qid"), a.get("mbid")} & blocked]
@@ -105,7 +133,7 @@ def main():
     out.write_text(json.dumps({"site": {"name": S["site_name"], "tagline": S["tagline"], "origin": ORIGIN, "base": BASE, "repo": REPO, "form": safe_url(S.get("form_url")) or "", "entries": S.get("form_entries", {}), "mail": S.get("contact_email", ""),
         "genres": [{"key": g["key"], "label": g["label"]} for g in S["genres"]],
         "updated": json.loads(st.read_text("utf-8"))["date"] if st.exists() else ""},
-        "index": index, "faces": faces, "news": news[:200], "artists": [{**detail(a), **life[a["id"]]} for a in arts]}, ensure_ascii=False), "utf-8")
+        "index": index, "faces": faces, "news": news[:200], "years": chronicle(arts, today), "artists": [{**detail(a), **life[a["id"]]} for a in arts]}, ensure_ascii=False), "utf-8")
     print(f"{len(arts)}組 → {ORIGIN}{BASE}")
 
 

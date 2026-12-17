@@ -17,6 +17,8 @@ export function parse(pathname) {
   const p = pathname.startsWith(BASE) ? pathname.slice(BASE.length) : pathname.replace(/^\//, '')
   const m = p.match(/^artist\/(\d+)\/?$/)
   if (m) return { page: 'artist', id: m[1] }
+  const y = p.match(/^years(?:\/(\d{4}))?\/?$/)
+  if (y) return y[1] ? { page: 'years', dec: +y[1] } : { page: 'years' }
   if (/^new\/?$/.test(p)) return { page: 'new' }
   if (/^favorites\/?$/.test(p)) return { page: 'favorites' }
   if (/^about\/?$/.test(p)) return { page: 'about' }
@@ -24,9 +26,11 @@ export function parse(pathname) {
 }
 export const load = (route) =>
   route.page === 'artist' ? getJSON(`artist/${route.id}/data.json`)
+    : route.page === 'years' ? getJSON(route.dec ? `years/${route.dec}/data.json` : 'years.json')
     : route.page === 'home' ? getJSON('home.json') : route.page === 'new' ? getJSON('news.json') : Promise.resolve(null)
 export const titleOf = (route, data, site) =>
   ({ artist: () => `${data.name}のSNS・サブスク・作品リンク | ${site.name}`,
+     years: () => `${route.dec ? `${route.dec}年代の歌とアーティスト` : '音楽年表'} | ${site.name}`,
      new: () => `シンガーソングライターの新作・新曲 | ${site.name}`, favorites: () => `お気に入り | ${site.name}`, about: () => `このサイトについて | ${site.name}`,
      404: () => `ページが見つかりません | ${site.name}` }[route.page]
     || (() => `${site.name} | シンガーソングライターのSNS・サブスクリンク集`))()
