@@ -12,7 +12,7 @@
 - **画像が無い人を調べる**: `python scripts/todo_images.py` で次に調べる人が出ます。見つけたリンクは `data/manual.json` に `"id": ページ番号` つきで書き、`--done 番号` で調査済みにします
 - **バンドなど別の名義の作品**: `data/manual.json` のその人に `units`（名義の名前・Apple Musicの作品番号 `albums`・公式リンク）を書くと、「◯◯ 名義」と付いて作品一覧に並びます
 - **ライブ情報**: `data/live.json` に、番号ごとに `page`（公式の予定ページ）、`events`（日付・題名・都道府県・会場・チケットのURL）、`style`（例: いまは路上ライブが中心です。本人の発信で確かめられたときだけ）、`checked`（確認日）を書く。過ぎた予定は自動で消えます
-- **音楽年表の歌**: `data/hits.json` に年・名前・曲名を1行ずつ書く（`note` は任意）。まだ載っていない人の歌は、その人が載った日から出ます。その年のできごととブームは `data/events.json`
+- **音楽年表の歌**: `data/hits.json` に年・名前・曲名を1行ずつ書く（`note` は任意）。まだ載っていない人の歌は、その人が載った日から出ます。その年のできごととブームは `data/events.json`、ドラマや映画、CMから広まった歌は `data/tieups.json`
 - **掲載をやめる**: `data/blocklist.txt` に `site:番号`（ページURL末尾の番号）を1行足す
 - **ジャンルを増やす**: `config.json` の `genres` に1項目足す（`intro_word` は、日本語版Wikipediaの紹介文の冒頭にあるべき肩書き）
 - **独自ドメイン**: Settings → Pages で設定し、`config.json` の `custom_domain` にも書く。以前のURLは自動で転送されます

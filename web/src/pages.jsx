@@ -121,7 +121,15 @@ function Year({ d, who, one, play }) {
   return (
     <section className="year"><h2><span className="big-y">{d.y}</span>年</h2>
       {d.e && <dl className="events"><dt>できごと</dt><dd>{d.e.map((t) => <span key={t}>{t}</span>)}</dd>{d.b && <><dt>ブーム</dt><dd>{d.b}</dd></>}</dl>}
-      {d.h.length > 0 && d.e && <h3>この年の歌</h3>}
+      {d.m && <><h3>ドラマ・映画・CMと歌</h3><ul className="list">{d.m.map((m) => (
+        <li key={m.w + m.t} className="card tie"><p className="tie-w"><small>{m.k}</small><b>{/^(CM|スポーツ|合唱)$/.test(m.k) ? m.w : `「${m.w}」`}</b></p>
+          {m.p && <p className="tie-p">{m.p}</p>}
+          {m.t && <div className="tie-s">{m.i ? <Link to={`artist/${m.i}/`} onOpen={morph}><Avatar id={m.i} name={who[m.i][0]} icon={who[m.i][1]} size="s" />
+            <span className="grow"><b>{m.t}</b><small>{who[m.i][0]}</small></span></Link>
+            : <><span className="av av-s plain"><Icon name="note" size={18} /></span><span className="grow"><b>{m.t}</b><small>{m.n}</small></span></>}
+            <button type="button" className="btn small main" aria-label={`${m.t}をサブスクで聴く`} onClick={() => play({ title: m.t, query: `${m.n} ${m.t}`, links: m.l })}>聴く</button></div>}
+          <p className="note">{m.o}</p></li>))}</ul></>}
+      {d.h.length > 0 && (d.e || d.m) && <h3>この年の歌</h3>}
       {d.h.length > 0 && <ul className="list">{d.h.map((h) => (
         <li key={h.i + h.t} className="card news"><Link to={`artist/${h.i}/`} onOpen={morph}><Avatar id={h.i} name={who[h.i][0]} icon={who[h.i][1]} />
           <span className="grow"><b>{h.t}</b><small>{who[h.i][0]}</small>{h.m && <small>{h.m}</small>}</span></Link>
@@ -135,13 +143,12 @@ function Year({ d, who, one, play }) {
 }
 export function Years({ data, hydrating }) {
   const [y, setY] = useState(() => (hydrating ? 0 : yearOf(data))), [sheet, setSheet] = useState(null)
+  useEffect(() => { if (hydrating) setY(yearOf(data)) }, [])
   useEffect(() => {
-    if (hydrating) setY(yearOf(data))
-    const on = document.querySelector('.chips [aria-current]'), box = on?.parentElement      // 選んでいる年代を、横に並んだ中で見える位置に
-    if (box) box.scrollLeft = on.offsetLeft - (box.clientWidth - on.offsetWidth) / 2
-  }, [])
+    for (const on of document.querySelectorAll('.chips [aria-current], .chips [aria-pressed=true]')) on.parentElement.scrollLeft = on.offsetLeft - (on.parentElement.clientWidth - on.offsetWidth) / 2      // 選んでいるものを見える位置に
+  }, [y])
   const pick = (v) => { history.replaceState(history.state, '', location.pathname + (v ? `?y=${v}` : '')); setY(v) }
-  const note = <p className="note">歌は、よく知られたものから編集部が選んでいます。売上の順位ではありません。年は発売された年で、図鑑に載っている人の、集まっているデータの範囲です。できごととブームも、編集部がまとめたものです。</p>
+  const note = <p className="note">歌は、よく知られたものから編集部が選んでいます。売上の順位ではありません。年は発売された年で、図鑑に載っている人の、集まっているデータの範囲です。できごとやブーム、ドラマなどの紹介も、編集部がまとめたものです。</p>
   if (!data.years) return (
     <main className="page"><ul className="decades">{data.map((d) => (
       <li key={d.dec}><Link to={`years/${d.dec}/`} className="card decade"><span className="grow"><b><span className="big-y">{d.dec}</span>年代</b>

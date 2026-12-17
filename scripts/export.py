@@ -83,13 +83,21 @@ def chronicle(arts, today):
     hits = json.loads(p.read_text("utf-8")) if p.exists() else []
     who, years = {norm(a["name"]): a for a in arts}, {}
     of = lambda y: years.setdefault(y, {"y": y, "h": [], "d": [], "w": []})
+
+    def listen(a, h):       # 同じ題名の作品が、その年に近いものほど優先
+        same = [r for r in a["releases"] if norm(r["title"]) == norm(h["title"])]
+        return slim(list({l["type"]: l for r in sorted(same, key=lambda r: abs(int(r["date"][:4] or 0) - h["year"]), reverse=True) for l in r["links"]}.values()))
+
     for h in hits:
         a = who.get(norm(h["name"]))
         if not a:       # まだ載っていない人の歌は、載った日から出る
             continue
-        same = [r for r in a["releases"] if norm(r["title"]) == norm(h["title"])]
-        ls = {l["type"]: l for r in sorted(same, key=lambda r: abs(int(r["date"][:4] or 0) - h["year"]), reverse=True) for l in r["links"]}
-        of(h["year"])["h"].append({"i": a["id"], "t": h["title"], "l": slim(list(ls.values())), **({"m": h["note"]} if h.get("note") else {})})
+        of(h["year"])["h"].append({"i": a["id"], "t": h["title"], "l": listen(a, h), **({"m": h["note"]} if h.get("note") else {})})
+    p = DATA / "tieups.json"        # ドラマや映画、CMから広まった歌
+    for h in json.loads(p.read_text("utf-8")) if p.exists() else []:
+        a = who.get(norm(h.get("name")))      # まだ載っていない人の歌や、歌の無い映画も、名前だけで出す
+        of(h["year"]).setdefault("m", []).append({"i": a["id"] if a else 0, "n": h.get("name", ""), "t": h.get("title", ""), "l": listen(a, h) if a else [],
+                                                  "k": h["kind"], "w": h["work"], "p": h.get("plot", ""), "o": h["how"]})
     for a in arts:
         rs, seen = sorted((r for r in a["releases"] if r["date"] and r["date"] <= today.isoformat()), key=lambda r: r["date"]), set()
         for r in rs:
@@ -106,7 +114,7 @@ def chronicle(arts, today):
     out = {}
     for y in sorted(years):
         out.setdefault(y // 10 * 10, []).append(years[y])
-    return [{"dec": d, "years": ys, "who": {i: people[i] for i in sorted({x["i"] for y in ys for x in y["h"]} | {x[0] for y in ys for x in y["d"] + y["w"]})}} for d, ys in out.items()]
+    return [{"dec": d, "years": ys, "who": {i: people[i] for i in sorted({x["i"] for y in ys for x in y["h"] + y.get("m", []) if x["i"]} | {x[0] for y in ys for x in y["d"] + y["w"]})}} for d, ys in out.items()]
 
 
 def main():
