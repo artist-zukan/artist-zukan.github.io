@@ -386,8 +386,10 @@
    "夢一夜"
   ],
   "links": [
-   "https://ja.wikipedia.org/wiki/%E5%8D%97%E3%81%93%E3%81%86%E3%81%9B%E3%81%A4"
-  ]
+   "https://ja.wikipedia.org/wiki/%E5%8D%97%E3%81%93%E3%81%86%E3%81%9B%E3%81%A4",
+   "https://open.spotify.com/artist/05YT4pdGRdXfb1bpYNvrIu"
+  ],
+  "id": 356
  },
  {
   "name": "高橋真梨子",
@@ -396,7 +398,11 @@
    "高橋40年",
    "桃色吐息"
   ],
-  "links": []
+  "links": [
+   "https://music.apple.com/jp/artist/150763744",
+   "https://open.spotify.com/artist/061wx7ayIPhKImKfURbWxU"
+  ],
+  "id": 357
  },
  {
   "name": "高田渡",
