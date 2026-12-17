@@ -464,33 +464,28 @@ export function Favorites({ hydrating }) {
   )
 }
 
-const MAIL = `アーティスト図鑑への依頼です。「：」のあとに書いてください。★は必ずお願いします。
+// 長いと本文を捨ててしまうメールアプリがあるので、欄は短く少なくしておく
+const MAIL = `名前：
+よみがな：
+連絡先：
+あなたは（本人・スタッフ・保護者）：
 
-★依頼の内容（新しく載せる／直す／やめる）：
-★アーティスト名：
-★よみがな（ひらがな）：
-出身の都道府県（公開してよい方だけ）：
-
-リンク（1行に1つ。通販は「グッズ」、ライブは「ライブ」を頭に付ける）：
+問い合わせ内容：
 
 
-歌い始めたきっかけ：
-最初に聴いてほしい1曲と、その理由：
-ステージを降りると、どんな人？：
-クレジット（作品名／役割／名前。スペシャルサンクスも）：
+リンク：
 
-掲載ページのURL（直す方・やめる方）：
-★申し込む方（本人／事務所・スタッフ／保護者）：
-★本人の了承があり、公開に同意します（はい／いいえ）：
+
+公開への同意（はい・いいえ）：
 `
 /** メールでの依頼。書く欄が入った状態でメールアプリを開く。開かない端末のために、書式のコピーも用意する。 */
 function MailForm({ to }) {
   const [done, setDone] = useState(false)
   return <>
     <p>フォームが使いにくい場合は、メールでもお送りください。ボタンを押すと、書く欄が入った状態でメールが開きます。</p>
-    <p className="lead"><a className="btn" href={`mailto:${to}?subject=${encodeURIComponent('【アーティスト図鑑】掲載・修正・削除の依頼')}&body=${encodeURIComponent(MAIL.replace(/\n/g, '\r\n'))}`}><Icon name="chat" />メールで依頼する</a>
+    <p className="lead"><a className="btn" href={`mailto:${to}?subject=${encodeURIComponent('アーティスト図鑑への依頼')}&body=${encodeURIComponent(MAIL.replace(/\n/g, '\r\n'))}`}><Icon name="chat" />メールで依頼する</a>
       <button type="button" className="btn" onClick={() => navigator.clipboard?.writeText(MAIL).then(() => setDone(true), () => {})}>{done ? 'コピーしました' : '書く欄をコピー'}</button></p>
-    <p className="note">宛先：{to}<br />メールアドレスと「申し込む方」は公開しません。</p></>
+    <p className="note">宛先：{to}<br />本文が空のまま開いたときは、「書く欄をコピー」を押して、本文に貼り付けてください。問い合わせ内容には、載せたい・直したい・やめたいのどれかと、クレジットなど載せたいことを自由に書いてください。連絡先は公開しません。</p></>
 }
 
 export function About() {
