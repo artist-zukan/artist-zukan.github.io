@@ -1,12 +1,12 @@
 {
  "id": 198,
- "name": "越美晴",
- "kana": "こし みはる",
- "roma": "Koshi Miharu",
+ "name": "コシミハル",
+ "kana": "コシ ミハル",
+ "roma": "Miharu Koshi",
  "genres": [
   "ssw"
  ],
- "pref": null,
+ "pref": "広島県",
  "qid": "Q6845261",
  "mbid": "09c88499-fd98-4f0e-a4c2-7e763140b611",
  "added": "2026-12-16",
@@ -257,7 +257,7 @@
    "links": []
   }
  ],
- "icon": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051746cbc1708470cb773a829cc13",
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051746cbc1708470cb773a829cc13",
  "links": [
   {
    "type": "official",
@@ -278,9 +278,13 @@
   {
    "type": "deezer",
    "url": "https://www.deezer.com/artist/8948792"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%82%B7%E3%83%9F%E3%83%8F%E3%83%AB"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "deezer_tried": "2026-12-16",
  "deezer_id": 8948792,
  "jp_titles": {},

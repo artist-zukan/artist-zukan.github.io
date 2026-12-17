@@ -2,11 +2,11 @@
  "id": 202,
  "name": "井上陽水",
  "kana": "いのうえ ようすい",
- "roma": "Inoue Yosui",
+ "roma": "Yōsui Inoue",
  "genres": [
   "ssw"
  ],
- "pref": null,
+ "pref": "福岡県",
  "qid": "Q1134052",
  "mbid": "278ee887-eea4-432c-81c7-f0fa8790d5fb",
  "added": "2026-12-16",
@@ -794,7 +794,7 @@
    ]
   }
  ],
- "icon": "https://image-cdn-ak.spotifycdn.com/image/ab6761610000517458dacd6b0de035f82ad2fe34",
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab6761610000517458dacd6b0de035f82ad2fe34",
  "links": [
   {
    "type": "official",
@@ -803,6 +803,14 @@
   {
    "type": "official",
    "url": "http://www.y-inoue.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/yosuiinfo"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/486439188159487"
   },
   {
    "type": "spotify",
@@ -819,9 +827,13 @@
   {
    "type": "tidal",
    "url": "https://tidal.com/artist/7324471"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E4%BA%95%E4%B8%8A%E9%99%BD%E6%B0%B4"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "tracks": {
   "1431643057": [
    "はーばーらいと (Remastered 2018)",

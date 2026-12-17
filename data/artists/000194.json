@@ -2,11 +2,11 @@
  "id": 194,
  "name": "ハナレグミ",
  "kana": "はなれぐみ",
- "roma": "Hanare Gumi",
+ "roma": "Hanaregumi",
  "genres": [
   "ssw"
  ],
- "pref": null,
+ "pref": "東京都",
  "qid": "Q11326576",
  "mbid": "af211ac3-06f6-48ce-b9c8-e8a53b025c51",
  "added": "2026-12-16",
@@ -354,11 +354,23 @@
    ]
   }
  ],
- "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174ea6cf2bc6660e7ed27fd1fd9",
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174ea6cf2bc6660e7ed27fd1fd9",
  "links": [
   {
    "type": "official",
    "url": "http://www.laughin.co.jp/hanare/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/hanaregumi"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/Laughin_JP"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/hanaregumi.official/"
   },
   {
    "type": "spotify",
@@ -371,9 +383,13 @@
   {
    "type": "deezer",
    "url": "https://www.deezer.com/artist/5212643"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%8A%E3%83%AC%E3%82%B0%E3%83%9F"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "deezer_tried": "2026-12-16",
  "deezer_id": 5212643,
  "jp_titles": {},

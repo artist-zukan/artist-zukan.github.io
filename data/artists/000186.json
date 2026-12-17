@@ -6,7 +6,7 @@
  "genres": [
   "ssw"
  ],
- "pref": null,
+ "pref": "宮城県",
  "qid": "Q28690011",
  "mbid": "f364431f-4732-4732-8375-5cbe44c3f088",
  "added": "2026-12-16",
@@ -750,11 +750,11 @@
    ]
   }
  ],
- "icon": "https://cdn-images.dzcdn.net/images/artist/243fb4e546b26f8fd3818408ff4ab0c2/250x250-000000-80-0-0.jpg",
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174d5a3674c373a60da7f9d450b",
  "links": [
   {
    "type": "official",
-   "url": "http://soraruru.jp/"
+   "url": "https://soraruru.jp/"
   },
   {
    "type": "official",
@@ -762,19 +762,23 @@
   },
   {
    "type": "x",
-   "url": "https://x.com/soraru_info"
+   "url": "https://x.com/soraruru"
   },
   {
    "type": "x",
-   "url": "https://x.com/soraruru"
+   "url": "https://x.com/soraru_info"
   },
   {
    "type": "instagram",
    "url": "https://www.instagram.com/soraru_official/"
   },
   {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@soraruru"
+  },
+  {
    "type": "youtube",
-   "url": "https://www.youtube.com/user/soraruYT"
+   "url": "https://www.youtube.com/channel/UCrALFGPubY9rNwVOOJUYu4g"
   },
   {
    "type": "niconico",
@@ -782,7 +786,7 @@
   },
   {
    "type": "spotify",
-   "url": "https://open.spotify.com/artist/0kS4hE0jkScu3WRKt5wLiY"
+   "url": "https://open.spotify.com/artist/2hRrM4EVq5bjYRHQvX7goz"
   },
   {
    "type": "apple",
@@ -791,9 +795,13 @@
   {
    "type": "deezer",
    "url": "https://www.deezer.com/artist/53295022"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%81%9D%E3%82%89%E3%82%8B"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "deezer_id": 53295022,
  "deezer_tried": "2026-12-16",
  "jp_titles": {},

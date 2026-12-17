@@ -441,12 +441,12 @@
    "date": "2018-11-21",
    "links": [
     {
-     "type": "mora",
-     "url": "https://mora.jp/package/43000017/4542519013097/"
-    },
-    {
      "type": "apple",
      "url": "https://music.apple.com/jp/album/scene-remix-ver/1440448320"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000017/4542519013097/"
     }
    ]
   },
@@ -456,12 +456,12 @@
    "date": "2018-11-21",
    "links": [
     {
-     "type": "mora",
-     "url": "https://mora.jp/package/43000017/4542519013080/"
-    },
-    {
      "type": "apple",
      "url": "https://music.apple.com/jp/album/scene-remix-ver/1440448334"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000017/4542519013080/"
     }
    ]
   },
@@ -660,6 +660,17 @@
    ]
   },
   {
+   "title": "ONE",
+   "kind": "EP",
+   "date": "2008-06-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/one-ep/282168190"
+    }
+   ]
+  },
+  {
    "title": "MY Mr.LONELY HEART",
    "kind": "Single",
    "date": "2008-06-18",
@@ -745,7 +756,7 @@
   {
    "title": "kicks",
    "kind": "Album",
-   "date": "1998-03-25",
+   "date": "1998-01-01",
    "links": [
     {
      "type": "apple",
@@ -758,17 +769,6 @@
    "kind": "Single",
    "date": "1997-04-28",
    "links": []
-  },
-  {
-   "title": "ONE",
-   "kind": "Album",
-   "date": "1997-03-12",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/one-ep/282168190"
-    }
-   ]
   },
   {
    "title": "ID",
@@ -788,13 +788,13 @@
    "links": []
   },
   {
-   "title": "NEVER END",
+   "title": "ONE",
    "kind": "Album",
-   "date": "1995-02-27",
+   "date": "1997-01-01",
    "links": [
     {
      "type": "apple",
-     "url": "https://music.apple.com/jp/album/never-end/77089970"
+     "url": "https://music.apple.com/jp/album/one/77099607"
     }
    ]
   },
@@ -806,6 +806,17 @@
     {
      "type": "apple",
      "url": "https://music.apple.com/jp/album/%E6%99%B4%E5%A4%A9%E3%82%92%E8%AA%89%E3%82%81%E3%82%8B%E3%81%AA%E3%82%89%E5%A4%95%E6%9A%AE%E3%82%8C%E3%82%92%E5%BE%85%E3%81%A6-single/1783455769"
+    }
+   ]
+  },
+  {
+   "title": "NEVER END",
+   "kind": "Album",
+   "date": "1995-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/never-end/77089970"
     }
    ]
   },
@@ -838,7 +849,7 @@
    ]
   }
  ],
- "icon": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051749521d7be7201fdb44629cdd2",
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051749521d7be7201fdb44629cdd2",
  "links": [
   {
    "type": "official",
@@ -881,7 +892,7 @@
    "url": "https://ja.wikipedia.org/wiki/ASKA"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "deezer_tried": "2026-12-16",
  "apple_tried": "2026-12-17",
  "apple_ids": [
@@ -1343,6 +1354,18 @@
    "今でも",
    "最後の場面",
    "Midnight 2 Call"
+  ],
+  "77099607": [
+   "風の引力",
+   "One",
+   "草原にソファを置いて",
+   "バーガーショップで逢いましょう",
+   "僕はすっかり",
+   "共謀者",
+   "帰宅",
+   "ブラックマーケット",
+   "きみが家に帰ったときに",
+   "ID"
   ]
  },
  "album_names": {
@@ -1415,6 +1438,7 @@
   "77089970": "",
   "1783455769": "晴天を誉めるなら夕暮れを待て",
   "77296245": "",
-  "76466405": ""
+  "76466405": "",
+  "77099607": ""
  }
 }

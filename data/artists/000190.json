@@ -1,16 +1,38 @@
 {
  "id": 190,
  "name": "高橋克典",
- "kana": null,
- "roma": "Takahashi Katsunori",
+ "kana": "たかはし かつのり",
+ "roma": "Katsunori Takahashi",
  "genres": [
   "ssw"
  ],
- "pref": null,
+ "pref": "神奈川県",
  "qid": "Q11671036",
  "mbid": "28228e67-c4b9-42f2-b93f-939cb205b549",
  "added": "2026-12-16",
  "releases": [
+  {
+   "title": "With",
+   "kind": "EP",
+   "date": "2026-10-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/with-ep/6822126944"
+    }
+   ]
+  },
+  {
+   "title": "SINGS ~Cover Theme Songs~",
+   "kind": "Album",
+   "date": "2016-12-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sings-cover-theme-songs/1179915203"
+    }
+   ]
+  },
   {
    "title": "「特命係長 只野仁」〜音の美学〜",
    "kind": "Album",
@@ -128,15 +150,56 @@
    "url": "https://x.com/WEB_ARROW"
   },
   {
+   "type": "instagram",
+   "url": "https://www.instagram.com/katsunoritakahashiofficial/"
+  },
+  {
    "type": "facebook",
    "url": "https://www.facebook.com/katsunori.webarrow"
   },
   {
    "type": "youtube",
    "url": "https://www.youtube.com/channel/UCLIas3ZT-FI2x5P53oN1mQg"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/0mnfwAQuRQZaWyLgAVEs5k"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/397683767"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E6%A9%8B%E5%85%8B%E5%85%B8"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "deezer_tried": "2026-12-16",
- "apple_tried": "2026-12-17"
+ "apple_tried": "2026-12-17",
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02497b23e3d0649ad347fb89dd",
+ "tracks": {
+  "6822126944": [
+   "白い雲のように",
+   "世界中の誰よりきっと",
+   "ふたりの愛ランド",
+   "星のかけらを探しに行こうAgain",
+   "ロンリー・チャップリン",
+   "WON‘T BE LONG"
+  ],
+  "1179915203": [
+   "OH MY LITTLE GIRL",
+   "シングルベッド",
+   "愛してる",
+   "STARS",
+   "SHE",
+   "三日月",
+   "川の流れのように",
+   "名もなき詩"
+  ]
+ },
+ "album_names": {
+  "6822126944": "",
+  "1179915203": ""
+ }
 }
