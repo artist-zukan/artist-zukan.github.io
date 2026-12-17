@@ -120,7 +120,7 @@ def load_queue():
     age = (dt.date.fromisoformat(TODAY) - dt.date.fromisoformat(q["updated"])).days if q["updated"] else 999
     if age >= 7 or not q["items"] or "n" not in q["items"][0]:
         items, whole = [], True
-        for g in CONFIG["genres"]:
+        for g in (g for g in CONFIG["genres"] if g.get("auto", True)):      # "auto": false は手で加えるだけ
             wd, ng = attempt(wikidata_candidates, g, default=([], []))
             seen = {c["mbid"] for c in wd + ng}
             found = attempt(musicbrainz_candidates, g, default=None)
@@ -679,7 +679,7 @@ def manual_entries(artists, next_id):
         page_id = e.get("id") or next((x["id"] for x in artists if e.get("qid") and x.get("qid") == e["qid"]), None)
         try:
             n += apply_submission(artists, s, next_id + n, page_id, e.get("qid"),
-                                  {k: e[k] for k in ("aka", "works", "apple_ids", "apple_albums", "extra_works") if e.get(k)})
+                                  {k: e[k] for k in ("aka", "works", "apple_ids", "apple_albums", "extra_works", "genres") if e.get(k)})
         except Exception as x:
             print(f"  ! 手動の追加: {type(x).__name__}: {x}")
             continue
@@ -736,9 +736,8 @@ def main():
         fails = 0
         dup = a and ((a.get("qid") in qids) or (a.get("mbid") in mbids) or {a.get("qid"), a.get("mbid")} & blocked)
         useful = a and ([l for l in shown(a["links"]) if l["type"] != "wikipedia"] or a["releases"])
-        last = max([r["date"] for r in a["releases"] if r["date"]], default="") if a else ""
-        asleep = last < f"{int(TODAY[:4]) - 3}{TODAY[4:]}" and norm(c.get("name")) not in wished()      # 3年以内の作品が確かめられない人は見送る
-        if dup or not useful or asleep:
+        unknown = not (a and a["releases"]) and norm(c.get("name")) not in wished()      # 作品が1つも確かめられない人は見送る
+        if dup or not useful or unknown:
             skipped.add(key)
             continue
         save(a)

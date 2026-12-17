@@ -60,10 +60,7 @@ with tempfile.TemporaryDirectory() as t:
     c.ARTISTS.mkdir(); (c.DATA / "blocklist.txt").write_text("")
     c.load_artists = lambda: [c.json.loads(p.read_text("utf-8")) for p in c.ARTISTS.glob("*.json")]
     sys.argv = ["collect.py", "--new", "5"]
-    c.TODAY = "2030-01-01"; c.main()      # 3年以上新作が無い人は見送る
-    assert not c.load_artists()
-    (c.DATA / "skipped.json").unlink(); (c.DATA / "queue.json").unlink()
-    c.TODAY = "2025-06-01"; c.main(); c.main()      # 2回目で重複しないこと
+    c.main(); c.main()      # 2回目で重複しないこと
     (a,) = c.load_artists()
     types = [l["type"] for l in a["links"]]
     assert types == ["official", "litlink", "x", "youtube", "spotify", "apple"], types
