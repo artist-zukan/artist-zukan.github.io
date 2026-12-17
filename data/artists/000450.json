@@ -291,5 +291,12 @@
  "deezer_tried": "2026-12-18",
  "deezer_id": 4343148,
  "jp_titles": {},
- "icon": "https://cdn-images.dzcdn.net/images/artist/f088ded8d319fdb3665f4b8b76dc9ee1/250x250-000000-80-0-0.jpg"
+ "icon": "https://cdn-images.dzcdn.net/images/artist/f088ded8d319fdb3665f4b8b76dc9ee1/250x250-000000-80-0-0.jpg",
+ "bands": [],
+ "credits": {
+  "works": {},
+  "songs": {}
+ },
+ "credit_ids": {},
+ "credits_tried": "2026-12-18"
 }

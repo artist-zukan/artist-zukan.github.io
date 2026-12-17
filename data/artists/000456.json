@@ -1,0 +1,2309 @@
+{
+ "id": 456,
+ "added": "2026-12-18",
+ "genres": [
+  "ssw"
+ ],
+ "works": [
+  "IN n' OUT",
+  "鏡よ鏡",
+  "蜃気楼",
+  "yayuyo"
+ ],
+ "submitted_links": [
+  {
+   "type": "official",
+   "url": "https://kana-mizusaki.net/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/kana_mizusaki"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/kana_mizusaki/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/@kana_mizusaki"
+  }
+ ],
+ "fixed": {
+  "name": "水咲加奈",
+  "kana": "みずさき かな",
+  "pref": "福井県"
+ },
+ "name": "水咲加奈",
+ "kana": "みずさき かな",
+ "pref": "福井県",
+ "apple_ids": [
+  1516204621
+ ],
+ "releases": [
+  {
+   "title": "Mamenoki",
+   "kind": "Single",
+   "date": "2026-10-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mamenoki-single/6788274495"
+    }
+   ]
+  },
+  {
+   "title": "Coffee Columbia",
+   "kind": "Single",
+   "date": "2026-10-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/coffee-columbia-single/6788275745"
+    }
+   ]
+  },
+  {
+   "title": "Nanairo Cafe",
+   "kind": "Single",
+   "date": "2026-10-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nanairo-cafe-single/6788274654"
+    }
+   ]
+  },
+  {
+   "title": "IN n’ OUT",
+   "kind": "EP",
+   "date": "2026-10-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/in-n-out-ep/6806131531"
+    }
+   ]
+  },
+  {
+   "title": "Yaneura",
+   "kind": "Single",
+   "date": "2026-09-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yaneura-single/6788275245"
+    }
+   ]
+  },
+  {
+   "title": "Donie",
+   "kind": "Single",
+   "date": "2026-09-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/donie-single/6788274982"
+    }
+   ]
+  },
+  {
+   "title": "Graffiti",
+   "kind": "Single",
+   "date": "2026-09-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/graffiti-single/6788275842"
+    }
+   ]
+  },
+  {
+   "title": "Sunshine",
+   "kind": "Single",
+   "date": "2026-09-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sunshine-single/6788275180"
+    }
+   ]
+  },
+  {
+   "title": "Chez Moi",
+   "kind": "Single",
+   "date": "2026-09-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/chez-moi-single/6788275090"
+    }
+   ]
+  },
+  {
+   "title": "Le Premier",
+   "kind": "Single",
+   "date": "2026-08-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/le-premier-single/6788274726"
+    }
+   ]
+  },
+  {
+   "title": "The Munch",
+   "kind": "Single",
+   "date": "2026-08-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-munch-single/6788276350"
+    }
+   ]
+  },
+  {
+   "title": "ナイフ",
+   "kind": "Single",
+   "date": "2026-08-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%8A%E3%82%A4%E3%83%95-single/6796593706"
+    }
+   ]
+  },
+  {
+   "title": "Marinna",
+   "kind": "Single",
+   "date": "2026-08-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/marinna-single/6788276148"
+    }
+   ]
+  },
+  {
+   "title": "Misono",
+   "kind": "Single",
+   "date": "2026-08-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/misono-single/6788275975"
+    }
+   ]
+  },
+  {
+   "title": "Hisui",
+   "kind": "Single",
+   "date": "2026-07-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hisui-single/6788275571"
+    }
+   ]
+  },
+  {
+   "title": "Tyrol",
+   "kind": "Single",
+   "date": "2026-07-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tyrol-single/6788228267"
+    }
+   ]
+  },
+  {
+   "title": "Karintoh",
+   "kind": "Single",
+   "date": "2026-07-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/karintoh-single/6788229015"
+    }
+   ]
+  },
+  {
+   "title": "Figaro",
+   "kind": "Single",
+   "date": "2026-07-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/figaro-single/1885759687"
+    }
+   ]
+  },
+  {
+   "title": "Rokuyosya",
+   "kind": "Single",
+   "date": "2026-07-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rokuyosya-single/1885759799"
+    }
+   ]
+  },
+  {
+   "title": "Daisy",
+   "kind": "Single",
+   "date": "2026-06-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/daisy-single/1885759629"
+    }
+   ]
+  },
+  {
+   "title": "Tamaki",
+   "kind": "Single",
+   "date": "2026-06-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tamaki-single/1885759628"
+    }
+   ]
+  },
+  {
+   "title": "Argyle",
+   "kind": "Single",
+   "date": "2026-06-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/argyle-single/1885759795"
+    }
+   ]
+  },
+  {
+   "title": "Yukari",
+   "kind": "Single",
+   "date": "2026-06-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yukari-single/1885759898"
+    }
+   ]
+  },
+  {
+   "title": "Tayu-Tau",
+   "kind": "Single",
+   "date": "2026-05-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tayu-tau-single/1885760038"
+    }
+   ]
+  },
+  {
+   "title": "Akari",
+   "kind": "Single",
+   "date": "2026-05-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/akari-single/1885759908"
+    }
+   ]
+  },
+  {
+   "title": "Yoshida",
+   "kind": "Single",
+   "date": "2026-05-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yoshida-single/1885760082"
+    }
+   ]
+  },
+  {
+   "title": "Nichiyoubi",
+   "kind": "Single",
+   "date": "2026-05-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nichiyoubi-single/1885759836"
+    }
+   ]
+  },
+  {
+   "title": "Samovar",
+   "kind": "Single",
+   "date": "2026-04-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/samovar-single/1885759924"
+    }
+   ]
+  },
+  {
+   "title": "Café Time",
+   "kind": "Single",
+   "date": "2026-04-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/caf%C3%A9-time-single/1885760115"
+    }
+   ]
+  },
+  {
+   "title": "Sora",
+   "kind": "Single",
+   "date": "2026-04-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sora-single/1885760322"
+    }
+   ]
+  },
+  {
+   "title": "El Sur",
+   "kind": "Single",
+   "date": "2026-04-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/el-sur-single/1885760232"
+    }
+   ]
+  },
+  {
+   "title": "Drive in Miyuki",
+   "kind": "Single",
+   "date": "2026-04-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/drive-in-miyuki-single/1885760265"
+    }
+   ]
+  },
+  {
+   "title": "Pray",
+   "kind": "Single",
+   "date": "2026-02-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/pray-single/1875144459"
+    }
+   ]
+  },
+  {
+   "title": "Aru Ennichi No Hanashi",
+   "kind": "Single",
+   "date": "2025-08-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/aru-ennichi-no-hanashi-single/1834296249"
+    }
+   ]
+  },
+  {
+   "title": "Jashumon",
+   "kind": "Single",
+   "date": "2025-07-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/jashumon-single/1798655773"
+    }
+   ]
+  },
+  {
+   "title": "Nanatsumori",
+   "kind": "Single",
+   "date": "2025-07-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nanatsumori-single/1798655491"
+    }
+   ]
+  },
+  {
+   "title": "Okunotobira",
+   "kind": "Single",
+   "date": "2025-06-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/okunotobira-single/1798656602"
+    }
+   ]
+  },
+  {
+   "title": "Cafe Friends",
+   "kind": "Single",
+   "date": "2025-06-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cafe-friends-single/1798656692"
+    }
+   ]
+  },
+  {
+   "title": "Hibi No Awa",
+   "kind": "Single",
+   "date": "2025-06-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hibi-no-awa-single/1798656493"
+    }
+   ]
+  },
+  {
+   "title": "Lecume Des Jours",
+   "kind": "Single",
+   "date": "2025-06-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lecume-des-jours-single/1798656847"
+    }
+   ]
+  },
+  {
+   "title": "Knit",
+   "kind": "Single",
+   "date": "2025-05-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/knit-single/1798655125"
+    }
+   ]
+  },
+  {
+   "title": "Le Port",
+   "kind": "Single",
+   "date": "2025-05-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/le-port-single/1798655710"
+    }
+   ]
+  },
+  {
+   "title": "Omokage",
+   "kind": "Single",
+   "date": "2025-05-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/omokage-single/1798655553"
+    }
+   ]
+  },
+  {
+   "title": "Gion",
+   "kind": "Single",
+   "date": "2025-05-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/gion-single/1798657164"
+    }
+   ]
+  },
+  {
+   "title": "Capjuby",
+   "kind": "Single",
+   "date": "2025-04-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/capjuby-single/1798655439"
+    }
+   ]
+  },
+  {
+   "title": "Mignon",
+   "kind": "Single",
+   "date": "2025-04-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mignon-single/1798656424"
+    }
+   ]
+  },
+  {
+   "title": "Shalom",
+   "kind": "Single",
+   "date": "2025-04-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shalom-single/1798656999"
+    }
+   ]
+  },
+  {
+   "title": "Immersive",
+   "kind": "Album",
+   "date": "2025-04-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/immersive/1807001881"
+    }
+   ]
+  },
+  {
+   "title": "Tenmonzukan",
+   "kind": "Single",
+   "date": "2025-04-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tenmonzukan-single/1798656224"
+    }
+   ]
+  },
+  {
+   "title": "Suisei",
+   "kind": "Single",
+   "date": "2025-04-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/suisei-single/1798655211"
+    }
+   ]
+  },
+  {
+   "title": "Roze",
+   "kind": "Single",
+   "date": "2025-03-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/roze-single/1798655732"
+    }
+   ]
+  },
+  {
+   "title": "Tatsukichi",
+   "kind": "Single",
+   "date": "2025-03-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tatsukichi-single/1780442011"
+    }
+   ]
+  },
+  {
+   "title": "Chai Break",
+   "kind": "Single",
+   "date": "2025-03-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/chai-break-single/1780441788"
+    }
+   ]
+  },
+  {
+   "title": "Crevice",
+   "kind": "Single",
+   "date": "2025-03-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/crevice-single/1780441547"
+    }
+   ]
+  },
+  {
+   "title": "Sogabo",
+   "kind": "Single",
+   "date": "2025-02-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sogabo-single/1780441541"
+    }
+   ]
+  },
+  {
+   "title": "Bauhaus",
+   "kind": "Single",
+   "date": "2025-02-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bauhaus-single/1780441794"
+    }
+   ]
+  },
+  {
+   "title": "Wien",
+   "kind": "Single",
+   "date": "2025-02-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/wien-single/1780441878"
+    }
+   ]
+  },
+  {
+   "title": "Mountain",
+   "kind": "Single",
+   "date": "2025-02-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mountain-single/1780441927"
+    }
+   ]
+  },
+  {
+   "title": "Mellia",
+   "kind": "Single",
+   "date": "2025-01-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mellia-single/1780441596"
+    }
+   ]
+  },
+  {
+   "title": "Mardi Gras",
+   "kind": "Single",
+   "date": "2025-01-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mardi-gras-single/1780441982"
+    }
+   ]
+  },
+  {
+   "title": "Tokyo Kogai",
+   "kind": "Single",
+   "date": "2025-01-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tokyo-kogai-single/1780292244"
+    }
+   ]
+  },
+  {
+   "title": "Gon",
+   "kind": "Single",
+   "date": "2025-01-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/gon-single/1780292246"
+    }
+   ]
+  },
+  {
+   "title": "Aoi",
+   "kind": "Single",
+   "date": "2025-01-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/aoi-single/1785794208"
+    }
+   ]
+  },
+  {
+   "title": "Kayo",
+   "kind": "Single",
+   "date": "2025-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kayo-single/1780292283"
+    }
+   ]
+  },
+  {
+   "title": "Bunna",
+   "kind": "Single",
+   "date": "2024-12-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bunna-single/1780292292"
+    }
+   ]
+  },
+  {
+   "title": "Bota Coffee",
+   "kind": "Single",
+   "date": "2024-12-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bota-coffee-single/1780292209"
+    }
+   ]
+  },
+  {
+   "title": "Amor",
+   "kind": "Single",
+   "date": "2024-12-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/amor-single/1780292241"
+    }
+   ]
+  },
+  {
+   "title": "Charade",
+   "kind": "Single",
+   "date": "2024-12-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/charade-single/1760269702"
+    }
+   ]
+  },
+  {
+   "title": "Kohaze",
+   "kind": "Single",
+   "date": "2024-11-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kohaze-single/1760269898"
+    }
+   ]
+  },
+  {
+   "title": "Vi",
+   "kind": "Single",
+   "date": "2024-11-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/vi-single/1760270082"
+    }
+   ]
+  },
+  {
+   "title": "Roman",
+   "kind": "Single",
+   "date": "2024-11-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/roman-single/1760270746"
+    }
+   ]
+  },
+  {
+   "title": "Manderii",
+   "kind": "Single",
+   "date": "2024-11-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/manderii-single/1760269979"
+    }
+   ]
+  },
+  {
+   "title": "Shiratori",
+   "kind": "Single",
+   "date": "2024-10-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shiratori-single/1760271259"
+    }
+   ]
+  },
+  {
+   "title": "Max Road",
+   "kind": "Single",
+   "date": "2024-10-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/max-road-single/1760271105"
+    }
+   ]
+  },
+  {
+   "title": "Kakurenbo",
+   "kind": "Single",
+   "date": "2024-10-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kakurenbo-single/1760271087"
+    }
+   ]
+  },
+  {
+   "title": "Tabaki",
+   "kind": "Single",
+   "date": "2024-10-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tabaki-single/1760270596"
+    }
+   ]
+  },
+  {
+   "title": "Blondie",
+   "kind": "Single",
+   "date": "2024-10-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/blondie-single/1760270528"
+    }
+   ]
+  },
+  {
+   "title": "Tohmeibara",
+   "kind": "Single",
+   "date": "2024-09-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tohmeibara-single/1760271340"
+    }
+   ]
+  },
+  {
+   "title": "Ragtime",
+   "kind": "Single",
+   "date": "2024-09-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ragtime-single/1760270537"
+    }
+   ]
+  },
+  {
+   "title": "Satella",
+   "kind": "Single",
+   "date": "2024-09-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/satella-single/1760269654"
+    }
+   ]
+  },
+  {
+   "title": "Mikado",
+   "kind": "Single",
+   "date": "2024-09-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mikado-single/1760270383"
+    }
+   ]
+  },
+  {
+   "title": "Ranchoh",
+   "kind": "Single",
+   "date": "2024-08-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ranchoh-single/1760270391"
+    }
+   ]
+  },
+  {
+   "title": "Brother",
+   "kind": "Single",
+   "date": "2024-08-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/brother-single/1760271347"
+    }
+   ]
+  },
+  {
+   "title": "高久",
+   "kind": "Single",
+   "date": "2024-08-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%AB%98%E4%B9%85-single/1740054608"
+    }
+   ]
+  },
+  {
+   "title": "ゴドー",
+   "kind": "Single",
+   "date": "2024-08-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B4%E3%83%89%E3%83%BC-single/1740054681"
+    }
+   ]
+  },
+  {
+   "title": "珈琲の詩",
+   "kind": "Single",
+   "date": "2024-07-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%8F%88%E7%90%B2%E3%81%AE%E8%A9%A9-single/1740054131"
+    }
+   ]
+  },
+  {
+   "title": "赤石",
+   "kind": "Single",
+   "date": "2024-07-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%B5%A4%E7%9F%B3-single/1740054461"
+    }
+   ]
+  },
+  {
+   "title": "アキ",
+   "kind": "Single",
+   "date": "2024-07-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A2%E3%82%AD-single/1740054682"
+    }
+   ]
+  },
+  {
+   "title": "泳げ",
+   "kind": "Single",
+   "date": "2024-07-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B3%B3%E3%81%92-single/1755339870"
+    }
+   ]
+  },
+  {
+   "title": "ココット",
+   "kind": "Single",
+   "date": "2024-07-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B3%E3%82%B3%E3%83%83%E3%83%88-single/1740054435"
+    }
+   ]
+  },
+  {
+   "title": "クール",
+   "kind": "Single",
+   "date": "2024-07-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AF%E3%83%BC%E3%83%AB-single/1740054398"
+    }
+   ]
+  },
+  {
+   "title": "レイノ",
+   "kind": "Single",
+   "date": "2024-06-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%AC%E3%82%A4%E3%83%8E-single/1740054528"
+    }
+   ]
+  },
+  {
+   "title": "グリーン",
+   "kind": "Single",
+   "date": "2024-06-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3-single/1740054602"
+    }
+   ]
+  },
+  {
+   "title": "かるで",
+   "kind": "Single",
+   "date": "2024-06-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%8B%E3%82%8B%E3%81%A7-single/1740054580"
+    }
+   ]
+  },
+  {
+   "title": "パンデュール",
+   "kind": "Single",
+   "date": "2024-06-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%91%E3%83%B3%E3%83%87%E3%83%A5%E3%83%BC%E3%83%AB-single/1740054667"
+    }
+   ]
+  },
+  {
+   "title": "ルノン",
+   "kind": "Single",
+   "date": "2024-05-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%AB%E3%83%8E%E3%83%B3-single/1740054405"
+    }
+   ]
+  },
+  {
+   "title": "じん",
+   "kind": "Single",
+   "date": "2024-05-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%98%E3%82%93-single/1740054599"
+    }
+   ]
+  },
+  {
+   "title": "ぷり",
+   "kind": "Single",
+   "date": "2024-05-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%B7%E3%82%8A-single/1740054529"
+    }
+   ]
+  },
+  {
+   "title": "ブーケ",
+   "kind": "Single",
+   "date": "2024-05-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%96%E3%83%BC%E3%82%B1-single/1740054585"
+    }
+   ]
+  },
+  {
+   "title": "ボンネット",
+   "kind": "Single",
+   "date": "2024-05-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%9C%E3%83%B3%E3%83%8D%E3%83%83%E3%83%88-single/1739734014"
+    }
+   ]
+  },
+  {
+   "title": "鏡よ鏡",
+   "kind": "Single",
+   "date": "2024-04-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%8F%A1%E3%82%88%E9%8F%A1-single/1740225757"
+    }
+   ]
+  },
+  {
+   "title": "slow boat",
+   "kind": "Single",
+   "date": "2024-04-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/slow-boat-single/1739734057"
+    }
+   ]
+  },
+  {
+   "title": "モンド",
+   "kind": "Single",
+   "date": "2024-04-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%A2%E3%83%B3%E3%83%89-single/1725413741"
+    }
+   ]
+  },
+  {
+   "title": "ハートポート",
+   "kind": "Single",
+   "date": "2024-04-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%8F%E3%83%BC%E3%83%88%E3%83%9D%E3%83%BC%E3%83%88-single/1725414112"
+    }
+   ]
+  },
+  {
+   "title": "ニホ",
+   "kind": "Single",
+   "date": "2024-04-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%8B%E3%83%9B-single/1725413627"
+    }
+   ]
+  },
+  {
+   "title": "モーガン",
+   "kind": "Single",
+   "date": "2024-03-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%A2%E3%83%BC%E3%82%AC%E3%83%B3-single/1725413504"
+    }
+   ]
+  },
+  {
+   "title": "BON",
+   "kind": "Single",
+   "date": "2024-03-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bon-single/1725414048"
+    }
+   ]
+  },
+  {
+   "title": "モト",
+   "kind": "Single",
+   "date": "2024-03-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%A2%E3%83%88-single/1725413025"
+    }
+   ]
+  },
+  {
+   "title": "伯剌西爾",
+   "kind": "Single",
+   "date": "2024-03-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%BC%AF%E5%89%8C%E8%A5%BF%E7%88%BE-single/1725413349"
+    }
+   ]
+  },
+  {
+   "title": "毛矢",
+   "kind": "Single",
+   "date": "2024-02-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%AF%9B%E7%9F%A2-single/1725412755"
+    }
+   ]
+  },
+  {
+   "title": "啓榕社",
+   "kind": "Single",
+   "date": "2024-02-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%95%93%E6%A6%95%E7%A4%BE-single/1725413666"
+    }
+   ]
+  },
+  {
+   "title": "とも",
+   "kind": "Single",
+   "date": "2024-02-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%A8%E3%82%82-single/1725413145"
+    }
+   ]
+  },
+  {
+   "title": "カトレヤ",
+   "kind": "Single",
+   "date": "2024-02-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AB%E3%83%88%E3%83%AC%E3%83%A4-single/1725413011"
+    }
+   ]
+  },
+  {
+   "title": "パパー",
+   "kind": "Single",
+   "date": "2024-01-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%91%E3%83%91%E3%83%BC-single/1725412968"
+    }
+   ]
+  },
+  {
+   "title": "ロレックス",
+   "kind": "Single",
+   "date": "2024-01-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%AD%E3%83%AC%E3%83%83%E3%82%AF%E3%82%B9-single/1725414229"
+    }
+   ]
+  },
+  {
+   "title": "ベルエキップ",
+   "kind": "Single",
+   "date": "2024-01-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%99%E3%83%AB%E3%82%A8%E3%82%AD%E3%83%83%E3%83%97-single/1710494044"
+    }
+   ]
+  },
+  {
+   "title": "モンレオン",
+   "kind": "Single",
+   "date": "2024-01-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%A2%E3%83%B3%E3%83%AC%E3%82%AA%E3%83%B3-single/1710494505"
+    }
+   ]
+  },
+  {
+   "title": "山百合",
+   "kind": "Single",
+   "date": "2024-01-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%B1%B1%E7%99%BE%E5%90%88-single/1710494273"
+    }
+   ]
+  },
+  {
+   "title": "タイムス",
+   "kind": "Single",
+   "date": "2023-12-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%BF%E3%82%A4%E3%83%A0%E3%82%B9-single/1710493798"
+    }
+   ]
+  },
+  {
+   "title": "舞踏会",
+   "kind": "Single",
+   "date": "2023-12-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%88%9E%E8%B8%8F%E4%BC%9A-single/1721306529"
+    }
+   ]
+  },
+  {
+   "title": "クロ",
+   "kind": "Single",
+   "date": "2023-12-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AF%E3%83%AD-single/1710494407"
+    }
+   ]
+  },
+  {
+   "title": "レピドール",
+   "kind": "Single",
+   "date": "2023-12-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%AC%E3%83%94%E3%83%89%E3%83%BC%E3%83%AB-single/1710494288"
+    }
+   ]
+  },
+  {
+   "title": "東亜",
+   "kind": "Single",
+   "date": "2023-12-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%9D%B1%E4%BA%9C-single/1710682771"
+    }
+   ]
+  },
+  {
+   "title": "カフェアルル",
+   "kind": "Single",
+   "date": "2023-11-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AB%E3%83%95%E3%82%A7%E3%82%A2%E3%83%AB%E3%83%AB-single/1710494073"
+    }
+   ]
+  },
+  {
+   "title": "便箋",
+   "kind": "Single",
+   "date": "2023-11-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%BE%BF%E7%AE%8B-single/1710494416"
+    }
+   ]
+  },
+  {
+   "title": "せいゆう",
+   "kind": "Single",
+   "date": "2023-11-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%9B%E3%81%84%E3%82%86%E3%81%86-single/1710494301"
+    }
+   ]
+  },
+  {
+   "title": "まふみ",
+   "kind": "Single",
+   "date": "2023-11-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%BE%E3%81%B5%E3%81%BF-single/1710493801"
+    }
+   ]
+  },
+  {
+   "title": "ニューストン",
+   "kind": "Single",
+   "date": "2023-11-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E3%83%88%E3%83%B3-single/1710494254"
+    }
+   ]
+  },
+  {
+   "title": "ショパン",
+   "kind": "Single",
+   "date": "2023-10-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B7%E3%83%A7%E3%83%91%E3%83%B3-single/1710494216"
+    }
+   ]
+  },
+  {
+   "title": "うず",
+   "kind": "Single",
+   "date": "2023-10-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%86%E3%81%9A-single/1704600549"
+    }
+   ]
+  },
+  {
+   "title": "凡",
+   "kind": "Single",
+   "date": "2023-10-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%87%A1-single/1704600626"
+    }
+   ]
+  },
+  {
+   "title": "ロン",
+   "kind": "Single",
+   "date": "2023-10-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%AD%E3%83%B3-single/1704600012"
+    }
+   ]
+  },
+  {
+   "title": "終点",
+   "kind": "Single",
+   "date": "2023-09-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%B5%82%E7%82%B9-single/1706455529"
+    }
+   ]
+  },
+  {
+   "title": "セブン",
+   "kind": "Single",
+   "date": "2023-09-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%BB%E3%83%96%E3%83%B3-single/1704600442"
+    }
+   ]
+  },
+  {
+   "title": "SENJU",
+   "kind": "Single",
+   "date": "2023-09-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/senju-single/1704600395"
+    }
+   ]
+  },
+  {
+   "title": "こはく",
+   "kind": "Single",
+   "date": "2023-09-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%93%E3%81%AF%E3%81%8F-single/1704600302"
+    }
+   ]
+  },
+  {
+   "title": "フォリオ",
+   "kind": "Single",
+   "date": "2023-09-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%95%E3%82%A9%E3%83%AA%E3%82%AA-single/1704600556"
+    }
+   ]
+  },
+  {
+   "title": "モントリオール",
+   "kind": "Single",
+   "date": "2023-08-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%A2%E3%83%B3%E3%83%88%E3%83%AA%E3%82%AA%E3%83%BC%E3%83%AB-single/1701741493"
+    }
+   ]
+  },
+  {
+   "title": "古城",
+   "kind": "Single",
+   "date": "2023-08-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%8F%A4%E5%9F%8E-single/1701570582"
+    }
+   ]
+  },
+  {
+   "title": "泉",
+   "kind": "Single",
+   "date": "2023-08-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B3%89-single/1701571474"
+    }
+   ]
+  },
+  {
+   "title": "ドラセナ",
+   "kind": "EP",
+   "date": "2022-10-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%89%E3%83%A9%E3%82%BB%E3%83%8A-ep/1683255264"
+    }
+   ]
+  },
+  {
+   "title": "yayuyo",
+   "kind": "Single",
+   "date": "2022-10-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yayuyo-single/1676886585"
+    }
+   ]
+  },
+  {
+   "title": "(B)President",
+   "kind": "Single",
+   "date": "2022-09-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/b-president-single/1676886639"
+    }
+   ]
+  },
+  {
+   "title": "蜃気楼",
+   "kind": "Single",
+   "date": "2022-05-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%9C%83%E6%B0%97%E6%A5%BC-single/1676886988"
+    }
+   ]
+  },
+  {
+   "title": "Enjoy Music New Wave Generations Vol.2 Chapter #1",
+   "kind": "Single",
+   "date": "2021-10-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/enjoy-music-new-wave-generations-vol-2-chapter-1-single/1587664051"
+    }
+   ]
+  },
+  {
+   "title": "みた",
+   "kind": "Single",
+   "date": "2020-06-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%BF%E3%81%9F-single/1516210420"
+    }
+   ]
+  },
+  {
+   "title": "記憶",
+   "kind": "Album",
+   "date": "2016-08-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%A8%98%E6%86%B6/1516267851"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "https://kana-mizusaki.net/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/kana_mizusaki"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/kana_mizusaki/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/@kana_mizusaki"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1516204621"
+  }
+ ],
+ "updated": "2026-12-18",
+ "tracks": {
+  "6788274495": [
+   "豆の樹"
+  ],
+  "6788275745": [
+   "珈琲屋コロンビア"
+  ],
+  "6788274654": [
+   "なないろカフェ"
+  ],
+  "6806131531": [
+   "IN n' OUT",
+   "Factor Effector",
+   "ナイフ",
+   "pray",
+   "スコール"
+  ],
+  "6788275245": [
+   "八根有羅"
+  ],
+  "6788274982": [
+   "ドニエ"
+  ],
+  "6788275842": [
+   "Graffiti"
+  ],
+  "6788275180": [
+   "サンシャイン"
+  ],
+  "6788275090": [
+   "シェモワ"
+  ],
+  "6788274726": [
+   "Le Premier"
+  ],
+  "6788276350": [
+   "ザ・ミュンヒ"
+  ],
+  "6796593706": [
+   "ナイフ"
+  ],
+  "6788276148": [
+   "マリンナ"
+  ],
+  "6788275975": [
+   "ミソノ"
+  ],
+  "6788275571": [
+   "ヒスイ"
+  ],
+  "6788228267": [
+   "チロル"
+  ],
+  "6788229015": [
+   "華林唐"
+  ],
+  "1885759687": [
+   "フィガロ"
+  ],
+  "1885759799": [
+   "六曜社"
+  ],
+  "1885759629": [
+   "デイジー"
+  ],
+  "1885759628": [
+   "たまき"
+  ],
+  "1885759795": [
+   "アーガイル"
+  ],
+  "1885759898": [
+   "優香里"
+  ],
+  "1885760038": [
+   "tayu-tau"
+  ],
+  "1885759908": [
+   "亜香里"
+  ],
+  "1885760082": [
+   "ヨシダ"
+  ],
+  "1885759836": [
+   "日曜日"
+  ],
+  "1885759924": [
+   "サモワール"
+  ],
+  "1885760115": [
+   "カフェタイム"
+  ],
+  "1885760322": [
+   "SORA"
+  ],
+  "1885760232": [
+   "EL SUR"
+  ],
+  "1885760265": [
+   "ドライブインみゆき"
+  ],
+  "1875144459": [
+   "pray"
+  ],
+  "1834296249": [
+   "ある縁日の話"
+  ],
+  "1798655773": [
+   "邪宗門"
+  ],
+  "1798655491": [
+   "七ツ森"
+  ],
+  "1798656602": [
+   "奥の扉"
+  ],
+  "1798656692": [
+   "カフェフレンズ"
+  ],
+  "1798656493": [
+   "日々の泡"
+  ],
+  "1798656847": [
+   "レキュム・デ・ジュール"
+  ],
+  "1798655125": [
+   "ニット"
+  ],
+  "1798655710": [
+   "る・ぽーる"
+  ],
+  "1798655553": [
+   "おもかげ"
+  ],
+  "1798657164": [
+   "gion"
+  ],
+  "1798655439": [
+   "カップジュビー"
+  ],
+  "1798656424": [
+   "ミニヨン"
+  ],
+  "1798656999": [
+   "シャローム"
+  ],
+  "1807001881": [
+   "シャッター",
+   "舞踏会",
+   "鏡よ鏡",
+   "BGM",
+   "あおい",
+   "泳げ",
+   "音楽家",
+   "透明な落葉",
+   "終点",
+   "クリスタル"
+  ],
+  "1798656224": [
+   "天文図館"
+  ],
+  "1798655211": [
+   "酔星"
+  ],
+  "1798655732": [
+   "ロゼ"
+  ],
+  "1780442011": [
+   "立吉"
+  ],
+  "1780441788": [
+   "チャイブレイク"
+  ],
+  "1780441547": [
+   "crevice"
+  ],
+  "1780441541": [
+   "草画房"
+  ],
+  "1780441794": [
+   "バウハウス"
+  ],
+  "1780441878": [
+   "ウィーン"
+  ],
+  "1780441927": [
+   "純喫茶マウンテン"
+  ],
+  "1780441596": [
+   "メリア"
+  ],
+  "1780441982": [
+   "マルディグラ"
+  ],
+  "1780292244": [
+   "東京郊外"
+  ],
+  "1780292246": [
+   "ごん"
+  ],
+  "1785794208": [
+   "あおい"
+  ],
+  "1780292283": [
+   "カヨ"
+  ],
+  "1780292292": [
+   "ブンナ"
+  ],
+  "1780292209": [
+   "ボタコーヒー"
+  ],
+  "1780292241": [
+   "アモール"
+  ],
+  "1760269702": [
+   "シャレード"
+  ],
+  "1760269898": [
+   "こはぜ"
+  ],
+  "1760270082": [
+   "ヴィ"
+  ],
+  "1760270746": [
+   "ロマン"
+  ],
+  "1760269979": [
+   "マンデリイ"
+  ],
+  "1760271259": [
+   "シラトリ"
+  ],
+  "1760271105": [
+   "マックスロード"
+  ],
+  "1760271087": [
+   "かくれんぼ"
+  ],
+  "1760270596": [
+   "たばき"
+  ],
+  "1760270528": [
+   "ブロンディー"
+  ],
+  "1760271340": [
+   "透明薔薇"
+  ],
+  "1760270537": [
+   "ラグタイム"
+  ],
+  "1760269654": [
+   "サテラ"
+  ],
+  "1760270383": [
+   "ミカド"
+  ],
+  "1760270391": [
+   "蘭蝶"
+  ],
+  "1760271347": [
+   "ブラザー"
+  ],
+  "1740054608": [
+   "高久"
+  ],
+  "1740054681": [
+   "ゴドー"
+  ],
+  "1740054131": [
+   "珈琲の詩"
+  ],
+  "1740054461": [
+   "赤石"
+  ],
+  "1740054682": [
+   "アキ"
+  ],
+  "1755339870": [
+   "泳げ"
+  ],
+  "1740054435": [
+   "ココット"
+  ],
+  "1740054398": [
+   "クール"
+  ],
+  "1740054528": [
+   "レイノ"
+  ],
+  "1740054602": [
+   "グリーン"
+  ],
+  "1740054580": [
+   "かるで"
+  ],
+  "1740054667": [
+   "パンデュール"
+  ],
+  "1740054405": [
+   "ルノン"
+  ],
+  "1740054599": [
+   "じん"
+  ],
+  "1740054529": [
+   "ぷり"
+  ],
+  "1740054585": [
+   "ブーケ"
+  ],
+  "1739734014": [
+   "ボンネット"
+  ],
+  "1740225757": [
+   "鏡よ鏡"
+  ],
+  "1739734057": [
+   "slow boat"
+  ],
+  "1725413741": [
+   "モンド"
+  ],
+  "1725414112": [
+   "ハートポート"
+  ],
+  "1725413627": [
+   "ニホ"
+  ],
+  "1725413504": [
+   "モーガン"
+  ],
+  "1725414048": [
+   "BON"
+  ],
+  "1725413025": [
+   "モト"
+  ],
+  "1725413349": [
+   "伯剌西爾"
+  ],
+  "1725412755": [
+   "毛矢"
+  ],
+  "1725413666": [
+   "啓榕社"
+  ],
+  "1725413145": [
+   "とも"
+  ],
+  "1725413011": [
+   "カトレヤ"
+  ],
+  "1725412968": [
+   "パパー"
+  ],
+  "1725414229": [
+   "ロレックス"
+  ],
+  "1710494044": [
+   "ベルエキップ"
+  ],
+  "1710494505": [
+   "モンレオン"
+  ],
+  "1710494273": [
+   "山百合"
+  ],
+  "1710493798": [
+   "タイムス"
+  ],
+  "1721306529": [
+   "舞踏会"
+  ],
+  "1710494407": [
+   "クロ"
+  ],
+  "1710494288": [
+   "レピドール"
+  ],
+  "1710682771": [
+   "東亜"
+  ],
+  "1710494073": [
+   "カフェアルル"
+  ],
+  "1710494416": [
+   "便箋"
+  ],
+  "1710494301": [
+   "せいゆう"
+  ],
+  "1710493801": [
+   "まふみ"
+  ],
+  "1710494254": [
+   "ニューストン"
+  ],
+  "1710494216": [
+   "ショパン"
+  ],
+  "1704600549": [
+   "うず"
+  ],
+  "1704600626": [
+   "凡"
+  ],
+  "1704600012": [
+   "ロン"
+  ],
+  "1706455529": [
+   "終点"
+  ],
+  "1704600442": [
+   "セブン"
+  ],
+  "1704600395": [
+   "SENJU"
+  ],
+  "1704600302": [
+   "こはく"
+  ],
+  "1704600556": [
+   "フォリオ"
+  ],
+  "1701741493": [
+   "モントリオール"
+  ],
+  "1701570582": [
+   "古城"
+  ],
+  "1701571474": [
+   "泉"
+  ],
+  "1683255264": [
+   "蜃気楼",
+   "(B)President",
+   "水色になる",
+   "生残者(ドラセナ Ver.)",
+   "疑え",
+   "yayuyo"
+  ],
+  "1676886585": [
+   "yayuyo"
+  ],
+  "1676886639": [
+   "(B)President"
+  ],
+  "1676886988": [
+   "蜃気楼"
+  ],
+  "1587664051": [
+   "生残者",
+   "Ferment",
+   "向日葵"
+  ],
+  "1516210420": [
+   "みた"
+  ],
+  "1516267851": [
+   "深く沈む",
+   "拍手喝采",
+   "愛して",
+   "ダメな娘",
+   "幼い僕",
+   "傷",
+   "野球少年",
+   "夏",
+   "きらきら",
+   "yayuyo",
+   "離婚のワルツ",
+   "捨て猫",
+   "遠い街"
+  ]
+ },
+ "album_names": {
+  "6788274495": "豆の樹",
+  "6788275745": "珈琲屋コロンビア",
+  "6788274654": "なないろカフェ",
+  "6806131531": "",
+  "6788275245": "八根有羅",
+  "6788274982": "ドニエ",
+  "6788275842": "",
+  "6788275180": "サンシャイン",
+  "6788275090": "シェモワ",
+  "6788274726": "",
+  "6788276350": "ザ・ミュンヒ",
+  "6796593706": "ナイフ",
+  "6788276148": "マリンナ",
+  "6788275975": "ミソノ",
+  "6788275571": "ヒスイ",
+  "6788228267": "チロル",
+  "6788229015": "華林唐",
+  "1885759687": "フィガロ",
+  "1885759799": "六曜社",
+  "1885759629": "デイジー",
+  "1885759628": "たまき",
+  "1885759795": "アーガイル",
+  "1885759898": "優香里",
+  "1885760038": "",
+  "1885759908": "亜香里",
+  "1885760082": "ヨシダ",
+  "1885759836": "日曜日",
+  "1885759924": "サモワール",
+  "1885760115": "カフェタイム",
+  "1885760322": "",
+  "1885760232": "",
+  "1885760265": "ドライブインみゆき",
+  "1875144459": "",
+  "1834296249": "ある縁日の話",
+  "1798655773": "邪宗門",
+  "1798655491": "七ツ森",
+  "1798656602": "奥の扉",
+  "1798656692": "カフェフレンズ",
+  "1798656493": "日々の泡",
+  "1798656847": "レキュム・デ・ジュール",
+  "1798655125": "ニット",
+  "1798655710": "る・ぽーる",
+  "1798655553": "おもかげ",
+  "1798657164": "",
+  "1798655439": "カップジュビー",
+  "1798656424": "ミニヨン",
+  "1798656999": "シャローム",
+  "1807001881": "",
+  "1798656224": "天文図館",
+  "1798655211": "酔星",
+  "1798655732": "ロゼ",
+  "1780442011": "立吉",
+  "1780441788": "チャイブレイク",
+  "1780441547": "",
+  "1780441541": "草画房",
+  "1780441794": "バウハウス",
+  "1780441878": "ウィーン",
+  "1780441927": "純喫茶マウンテン",
+  "1780441596": "メリア",
+  "1780441982": "マルディグラ",
+  "1780292244": "東京郊外",
+  "1780292246": "ごん",
+  "1785794208": "あおい",
+  "1780292283": "カヨ",
+  "1780292292": "ブンナ",
+  "1780292209": "ボタコーヒー",
+  "1780292241": "アモール",
+  "1760269702": "シャレード",
+  "1760269898": "こはぜ",
+  "1760270082": "ヴィ",
+  "1760270746": "ロマン",
+  "1760269979": "マンデリイ",
+  "1760271259": "シラトリ",
+  "1760271105": "マックスロード",
+  "1760271087": "かくれんぼ",
+  "1760270596": "たばき",
+  "1760270528": "ブロンディー",
+  "1760271340": "透明薔薇",
+  "1760270537": "ラグタイム",
+  "1760269654": "サテラ",
+  "1760270383": "ミカド",
+  "1760270391": "蘭蝶",
+  "1760271347": "ブラザー",
+  "1740054608": "高久",
+  "1740054681": "ゴドー",
+  "1740054131": "珈琲の詩",
+  "1740054461": "赤石",
+  "1740054682": "アキ",
+  "1755339870": "泳げ",
+  "1740054435": "ココット",
+  "1740054398": "クール",
+  "1740054528": "レイノ",
+  "1740054602": "グリーン",
+  "1740054580": "かるで",
+  "1740054667": "パンデュール",
+  "1740054405": "ルノン",
+  "1740054599": "じん",
+  "1740054529": "ぷり",
+  "1740054585": "ブーケ",
+  "1739734014": "ボンネット",
+  "1740225757": "鏡よ鏡",
+  "1739734057": "",
+  "1725413741": "モンド",
+  "1725414112": "ハートポート",
+  "1725413627": "ニホ",
+  "1725413504": "モーガン",
+  "1725414048": "",
+  "1725413025": "モト",
+  "1725413349": "伯剌西爾",
+  "1725412755": "毛矢",
+  "1725413666": "啓榕社",
+  "1725413145": "とも",
+  "1725413011": "カトレヤ",
+  "1725412968": "パパー",
+  "1725414229": "ロレックス",
+  "1710494044": "ベルエキップ",
+  "1710494505": "モンレオン",
+  "1710494273": "山百合",
+  "1710493798": "タイムス",
+  "1721306529": "舞踏会",
+  "1710494407": "クロ",
+  "1710494288": "レピドール",
+  "1710682771": "東亜",
+  "1710494073": "カフェアルル",
+  "1710494416": "便箋",
+  "1710494301": "せいゆう",
+  "1710493801": "まふみ",
+  "1710494254": "ニューストン",
+  "1710494216": "ショパン",
+  "1704600549": "うず",
+  "1704600626": "凡",
+  "1704600012": "ロン",
+  "1706455529": "終点",
+  "1704600442": "セブン",
+  "1704600395": "",
+  "1704600302": "こはく",
+  "1704600556": "フォリオ",
+  "1701741493": "モントリオール",
+  "1701570582": "古城",
+  "1701571474": "泉",
+  "1683255264": "ドラセナ",
+  "1676886585": "",
+  "1676886639": "",
+  "1676886988": "蜃気楼",
+  "1587664051": "",
+  "1516210420": "みた",
+  "1516267851": "記憶"
+ },
+ "deezer_tried": "2026-12-18"
+}

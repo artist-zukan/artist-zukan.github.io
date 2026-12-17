@@ -1,0 +1,75 @@
+{
+ "id": 458,
+ "added": "2026-12-18",
+ "genres": [
+  "singer"
+ ],
+ "works": [
+  "パノラマ街道まっしぐら",
+  "僕とジョルジュ"
+ ],
+ "submitted_links": [
+  {
+   "type": "official",
+   "url": "http://himenotama.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/Himeeeno"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/himenotama_official/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCATQwMpkfUA2OQaawdf58gw"
+  },
+  {
+   "type": "note",
+   "url": "https://note.com/himenotama"
+  },
+  {
+   "type": "shop",
+   "url": "https://himenotama.theshop.jp/"
+  }
+ ],
+ "fixed": {
+  "name": "姫乃たま",
+  "kana": "ひめの たま",
+  "pref": "東京都"
+ },
+ "name": "姫乃たま",
+ "kana": "ひめの たま",
+ "pref": "東京都",
+ "apple_ids": [],
+ "releases": [],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://himenotama.com/"
+  },
+  {
+   "type": "note",
+   "url": "https://note.com/himenotama"
+  },
+  {
+   "type": "shop",
+   "url": "https://himenotama.theshop.jp/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/Himeeeno"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/himenotama_official/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCATQwMpkfUA2OQaawdf58gw"
+  }
+ ],
+ "updated": "2026-12-18",
+ "deezer_tried": "2026-12-18"
+}

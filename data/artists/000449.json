@@ -341,5 +341,19 @@
   "1140423832": "○△□(まるさんかくしかく)",
   "1015855869": "雨、上がれば",
   "917174008": "どーも中村です"
- }
+ },
+ "bands": [
+  {
+   "name": "Goose house",
+   "mbid": "46c8042e-881e-431c-adea-57c975bd0018",
+   "member": true,
+   "ended": true
+  }
+ ],
+ "credits": {
+  "works": {},
+  "songs": {}
+ },
+ "credit_ids": {},
+ "credits_tried": "2026-12-18"
 }

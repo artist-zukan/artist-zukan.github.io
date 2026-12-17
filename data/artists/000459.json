@@ -1,0 +1,858 @@
+{
+ "id": 459,
+ "added": "2026-12-18",
+ "genres": [
+  "singer"
+ ],
+ "qid": "Q28687900",
+ "works": [
+  "Shiny Ray",
+  "鏡面の波",
+  "ふたりの羽根",
+  "Feeling Heart"
+ ],
+ "submitted_links": [
+  {
+   "type": "official",
+   "url": "http://www.yu-ri-ka.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/_YURiKA29_"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/yurika29_official/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/@YURiKAOfficialYouTube"
+  }
+ ],
+ "fixed": {
+  "name": "YURiKA",
+  "kana": "ゆりか",
+  "pref": "埼玉県"
+ },
+ "mbid": "029fed7c-f498-4db0-a9fb-64b21ba60632",
+ "name": "YURiKA",
+ "roma": "YURiKA",
+ "kana": "ゆりか",
+ "pref": "埼玉県",
+ "releases": [
+  {
+   "title": "HYPER RIOT",
+   "kind": "Single",
+   "date": "2026-06-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2SWWBTvUCXHKTsUIxLPNVI"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hyper-riot-single/6776949481"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0001809598/"
+    }
+   ]
+  },
+  {
+   "title": "Feeling Heart",
+   "kind": "Single",
+   "date": "2025-07-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/feeling-heart-ep/1817379350"
+    }
+   ]
+  },
+  {
+   "title": "ROUTE√",
+   "kind": "Single",
+   "date": "2025-04-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0tG2zneR0zaab0xEB0KSvj"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/route-ep/1807729301"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0001358427/"
+    }
+   ]
+  },
+  {
+   "title": "Wishing",
+   "kind": "Single",
+   "date": "2024-09-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/wishing-single/1767338122"
+    }
+   ]
+  },
+  {
+   "title": "Colorful Magia",
+   "kind": "Single",
+   "date": "2024-09-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/colorful-magia-single/1767335367"
+    }
+   ]
+  },
+  {
+   "title": "Symmetric",
+   "kind": "Single",
+   "date": "2024-02-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/symmetric-single/1732064321"
+    }
+   ]
+  },
+  {
+   "title": "WHITE ALBUM2 COVER COLLECTION～YURiKA～",
+   "kind": "Album",
+   "date": "2024-01-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4C64gI4WmZ55wxrzCpwykA"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1721316565"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000011/4580789607561/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/523542602"
+    }
+   ]
+  },
+  {
+   "title": "Perfect W*Rld",
+   "kind": "Single",
+   "date": "2023-10-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/perfect-w-rld-single/1711683368"
+    }
+   ]
+  },
+  {
+   "title": "KiRA☆KiRA",
+   "kind": "Album",
+   "date": "2022-11-11",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0cb6zkEnH0U6iU62bRa9A0"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1653355284"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000033/PA00108331-0-1/"
+    }
+   ]
+  },
+  {
+   "title": "Roma☆Kira (Soundtrack from the Netflix Series \"Romantic Killer\")",
+   "kind": "Single",
+   "date": "2022-10-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/roma-kira-soundtrack-from-the-netflix-series-romantic/1658415070"
+    }
+   ]
+  },
+  {
+   "title": "Roma☆Kira (From the Netflix Series \"Romantic Killer\")",
+   "kind": "Single",
+   "date": "2022-10-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/roma-kira-from-the-netflix-series-romantic-killer-single/1658408815"
+    }
+   ]
+  },
+  {
+   "title": "パーソナリティ",
+   "kind": "Single",
+   "date": "2022-10-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%91%E3%83%BC%E3%82%BD%E3%83%8A%E3%83%AA%E3%83%86%E3%82%A3-single/1649735370"
+    }
+   ]
+  },
+  {
+   "title": "Crave",
+   "kind": "Single",
+   "date": "2022-10-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/crave-single/1648871515"
+    }
+   ]
+  },
+  {
+   "title": "Key to my next gate",
+   "kind": "Single",
+   "date": "2022-10-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/key-to-my-next-gate-single/1647519506"
+    }
+   ]
+  },
+  {
+   "title": "リトルウィッチアカデミアVR ほうき星に願いを主題歌「Dream Flight」",
+   "kind": "Single",
+   "date": "2020-10-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%AA%E3%83%88%E3%83%AB%E3%82%A6%E3%82%A3%E3%83%83%E3%83%81%E3%82%A2%E3%82%AB%E3%83%87%E3%83%9F%E3%82%A2vr-%E3%81%BB%E3%81%86%E3%81%8D%E6%98%9F%E3%81%AB%E9%A1%98%E3%81%84%E3%82%92%E4%B8%BB%E9%A1%8C%E6%AD%8C-dream-flight-single/1532332206"
+    }
+   ]
+  },
+  {
+   "title": "Dream Flight",
+   "kind": "Single",
+   "date": "2020-10-09",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6Nu8Lm7FZCJ1QBUeVwKIlc"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1532332206"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B08JD32R3F"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb0000000001dc61e1"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2001852096/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000033/A90340/"
+    }
+   ]
+  },
+  {
+   "title": "月に浮かぶ物語",
+   "kind": "Single",
+   "date": "2019-12-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%9C%88%E3%81%AB%E6%B5%AE%E3%81%8B%E3%81%B6%E7%89%A9%E8%AA%9E-single/1490510609"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000033/A79548/"
+    }
+   ]
+  },
+  {
+   "title": "TVアニメ「BEASTARS」エンディングテーマ「Le zoo」アーティスト盤",
+   "kind": "EP",
+   "date": "2019-11-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tv%E3%82%A2%E3%83%8B%E3%83%A1-beastars-%E3%82%A8%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%86%E3%83%BC%E3%83%9E-le-zoo-%E3%82%A2%E3%83%BC%E3%83%86%E3%82%A3%E3%82%B9%E3%83%88%E7%9B%A4-ep/1486723804"
+    }
+   ]
+  },
+  {
+   "title": "TVアニメ「BEASTARS」エンディングテーマ「Le zoo」アニメ盤",
+   "kind": "EP",
+   "date": "2019-11-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tv%E3%82%A2%E3%83%8B%E3%83%A1-beastars-%E3%82%A8%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%86%E3%83%BC%E3%83%9E-le-zoo-%E3%82%A2%E3%83%8B%E3%83%A1%E7%9B%A4-ep/1486723569"
+    }
+   ]
+  },
+  {
+   "title": "Le zoo",
+   "kind": "Single",
+   "date": "2019-11-20",
+   "links": []
+  },
+  {
+   "title": "マーブル(TVサイズ) (TVアニメ「BEASTARS」エンディングテーマ)",
+   "kind": "Single",
+   "date": "2019-10-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%9E%E3%83%BC%E3%83%96%E3%83%AB-tv%E3%82%B5%E3%82%A4%E3%82%BA-tv%E3%82%A2%E3%83%8B%E3%83%A1-beastars-%E3%82%A8%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%86%E3%83%BC%E3%83%9E-single/1484768812"
+    }
+   ]
+  },
+  {
+   "title": "眠れる本能(TVサイズ) (TVアニメ「BEASTARS」エンディングテーマ)",
+   "kind": "Single",
+   "date": "2019-10-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%9C%A0%E3%82%8C%E3%82%8B%E6%9C%AC%E8%83%BD-tv%E3%82%B5%E3%82%A4%E3%82%BA-tv%E3%82%A2%E3%83%8B%E3%83%A1-beastars-%E3%82%A8%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%86%E3%83%BC%E3%83%9E-single/1483939264"
+    }
+   ]
+  },
+  {
+   "title": "Le zoo(TVサイズ) (TVアニメ「BEASTARS」エンディングテーマ)",
+   "kind": "Single",
+   "date": "2019-10-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/le-zoo-tv%E3%82%B5%E3%82%A4%E3%82%BA-tv%E3%82%A2%E3%83%8B%E3%83%A1-beastars-%E3%82%A8%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%86%E3%83%BC%E3%83%9E-single/1483038930"
+    }
+   ]
+  },
+  {
+   "title": "ただいま。～YURiKA Anison COVER～",
+   "kind": "Album",
+   "date": "2019-05-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%9F%E3%81%A0%E3%81%84%E3%81%BE-yurika-anison-cover/1461045214"
+    }
+   ]
+  },
+  {
+   "title": "CRAZY GONNA CRAZY",
+   "kind": "Single",
+   "date": "2018-12-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/crazy-gonna-crazy-single/1445840359"
+    }
+   ]
+  },
+  {
+   "title": "じょいふる(TVアニメ「アニマエール!」)",
+   "kind": "Single",
+   "date": "2018-11-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%98%E3%82%87%E3%81%84%E3%81%B5%E3%82%8B-tv%E3%82%A2%E3%83%8B%E3%83%A1-%E3%82%A2%E3%83%8B%E3%83%9E%E3%82%A8%E3%83%BC%E3%83%AB-single/1440964992"
+    }
+   ]
+  },
+  {
+   "title": "じょいふる",
+   "kind": "Single",
+   "date": "2018-11-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1440964992"
+    }
+   ]
+  },
+  {
+   "title": "時のFoliage (片恋いコントラスト -way of parting- EDテーマ)",
+   "kind": "Single",
+   "date": "2018-09-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%99%82%E3%81%AEfoliage-%E7%89%87%E6%81%8B%E3%81%84%E3%82%B3%E3%83%B3%E3%83%88%E3%83%A9%E3%82%B9%E3%83%88-way-of-parting-ed%E3%83%86%E3%83%BC%E3%83%9E-single/1436801199"
+    }
+   ]
+  },
+  {
+   "title": "ふたりの羽根",
+   "kind": "Single",
+   "date": "2018-08-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/us/album/id1420946965"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000033/A66649/"
+    }
+   ]
+  },
+  {
+   "title": "TVアニメ「はねバド!」OPテーマ「ふたりの羽根」 (アーティスト盤)",
+   "kind": "EP",
+   "date": "2018-08-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tv%E3%82%A2%E3%83%8B%E3%83%A1-%E3%81%AF%E3%81%AD%E3%83%90%E3%83%89-op%E3%83%86%E3%83%BC%E3%83%9E-%E3%81%B5%E3%81%9F%E3%82%8A%E3%81%AE%E7%BE%BD%E6%A0%B9-%E3%82%A2%E3%83%BC%E3%83%86%E3%82%A3%E3%82%B9%E3%83%88%E7%9B%A4-ep/1420937316"
+    }
+   ]
+  },
+  {
+   "title": "TVアニメ「はねバド!」OPテーマ「ふたりの羽根」 (アニメ盤)",
+   "kind": "EP",
+   "date": "2018-08-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tv%E3%82%A2%E3%83%8B%E3%83%A1-%E3%81%AF%E3%81%AD%E3%83%90%E3%83%89-op%E3%83%86%E3%83%BC%E3%83%9E-%E3%81%B5%E3%81%9F%E3%82%8A%E3%81%AE%E7%BE%BD%E6%A0%B9-%E3%82%A2%E3%83%8B%E3%83%A1%E7%9B%A4-ep/1420937746"
+    }
+   ]
+  },
+  {
+   "title": "TVアニメ「はねバド!」OPテーマ ふたりの羽根(TV size)",
+   "kind": "Single",
+   "date": "2018-07-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tv%E3%82%A2%E3%83%8B%E3%83%A1-%E3%81%AF%E3%81%AD%E3%83%90%E3%83%89-op%E3%83%86%E3%83%BC%E3%83%9E-%E3%81%B5%E3%81%9F%E3%82%8A%E3%81%AE%E7%BE%BD%E6%A0%B9-tv-size-single/1404796523"
+    }
+   ]
+  },
+  {
+   "title": "鏡面の波",
+   "kind": "Single",
+   "date": "2017-12-06",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000033/A58436/"
+    }
+   ]
+  },
+  {
+   "title": "TVアニメ「宝石の国」OPテーマ「鏡面の波」(アーティスト盤)",
+   "kind": "Album",
+   "date": "2017-12-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tv%E3%82%A2%E3%83%8B%E3%83%A1-%E5%AE%9D%E7%9F%B3%E3%81%AE%E5%9B%BD-op%E3%83%86%E3%83%BC%E3%83%9E-%E9%8F%A1%E9%9D%A2%E3%81%AE%E6%B3%A2-%E3%82%A2%E3%83%BC%E3%83%86%E3%82%A3%E3%82%B9%E3%83%88%E7%9B%A4/1317171535"
+    }
+   ]
+  },
+  {
+   "title": "TVアニメ「宝石の国」OPテーマ「鏡面の波」(アニメ盤)",
+   "kind": "EP",
+   "date": "2017-12-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tv%E3%82%A2%E3%83%8B%E3%83%A1-%E5%AE%9D%E7%9F%B3%E3%81%AE%E5%9B%BD-op%E3%83%86%E3%83%BC%E3%83%9E-%E9%8F%A1%E9%9D%A2%E3%81%AE%E6%B3%A2-%E3%82%A2%E3%83%8B%E3%83%A1%E7%9B%A4-ep/1317171580"
+    }
+   ]
+  },
+  {
+   "title": "魔道戦士グランシャリオン(PlayStaion®4ゲーム「リトルウィッチアカデミア 時の魔法と七不思議」)",
+   "kind": "Single",
+   "date": "2017-11-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%AD%94%E9%81%93%E6%88%A6%E5%A3%AB%E3%82%B0%E3%83%A9%E3%83%B3%E3%82%B7%E3%83%A3%E3%83%AA%E3%82%AA%E3%83%B3-playstaion-4%E3%82%B2%E3%83%BC%E3%83%A0-%E3%83%AA%E3%83%88%E3%83%AB%E3%82%A6%E3%82%A3%E3%83%83%E3%83%81%E3%82%A2%E3%82%AB%E3%83%87%E3%83%9F%E3%82%A2-%E6%99%82%E3%81%AE%E9%AD%94%E6%B3%95%E3%81%A8%E4%B8%83%E4%B8%8D%E6%80%9D%E8%AD%B0/1317171348"
+    }
+   ]
+  },
+  {
+   "title": "TVアニメ「宝石の国」OPテーマ「鏡面の波」",
+   "kind": "Single",
+   "date": "2017-10-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tv%E3%82%A2%E3%83%8B%E3%83%A1-%E5%AE%9D%E7%9F%B3%E3%81%AE%E5%9B%BD-op%E3%83%86%E3%83%BC%E3%83%9E-%E9%8F%A1%E9%9D%A2%E3%81%AE%E6%B3%A2-single/1328128863"
+    }
+   ]
+  },
+  {
+   "title": "TVアニメ「リトルウィッチアカデミア」第2クールオープニングテーマ「MIND CONDUCTOR」",
+   "kind": "EP",
+   "date": "2017-05-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tv%E3%82%A2%E3%83%8B%E3%83%A1-%E3%83%AA%E3%83%88%E3%83%AB%E3%82%A6%E3%82%A3%E3%83%83%E3%83%81%E3%82%A2%E3%82%AB%E3%83%87%E3%83%9F%E3%82%A2-%E7%AC%AC2%E3%82%AF%E3%83%BC%E3%83%AB%E3%82%AA%E3%83%BC%E3%83%97%E3%83%8B%E3%83%B3%E3%82%B0%E3%83%86%E3%83%BC%E3%83%9E-mind-conductor-ep/1238037305"
+    }
+   ]
+  },
+  {
+   "title": "MIND CONDUCTOR",
+   "kind": "Single",
+   "date": "2017-05-24",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000033/A54096/"
+    }
+   ]
+  },
+  {
+   "title": "TVアニメ「リトルウィッチアカデミア」オープニングテーマ「Shiny Ray」",
+   "kind": "EP",
+   "date": "2017-02-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tv%E3%82%A2%E3%83%8B%E3%83%A1-%E3%83%AA%E3%83%88%E3%83%AB%E3%82%A6%E3%82%A3%E3%83%83%E3%83%81%E3%82%A2%E3%82%AB%E3%83%87%E3%83%9F%E3%82%A2-%E3%82%AA%E3%83%BC%E3%83%97%E3%83%8B%E3%83%B3%E3%82%B0%E3%83%86%E3%83%BC%E3%83%9E-shiny-ray-ep/1199322818"
+    }
+   ]
+  },
+  {
+   "title": "Shiny Ray",
+   "kind": "Single",
+   "date": "2017-02-22",
+   "links": [
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2000863666/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000033/A52224/"
+    }
+   ]
+  },
+  {
+   "title": "Strange World",
+   "kind": "Single",
+   "date": "2015-03-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/strange-world-single/970404300"
+    }
+   ]
+  },
+  {
+   "title": "Take Action",
+   "kind": "EP",
+   "date": "2013-08-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/take-action-ep/681626436"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174329fb64f55cc9c8d6a3532f1",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.yu-ri-ka.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/_YURiKA29_"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/yurika29_official/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/@YURiKAOfficialYouTube"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/69nJcqdEQREOnXx4VFAdkS"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1406921177"
+  },
+  {
+   "type": "line",
+   "url": "https://music.line.me/webapp/artist/mi000000000cbdf537"
+  },
+  {
+   "type": "recochoku",
+   "url": "https://recochoku.jp/artist/2000731593/"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/1111985/"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/4026500"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/YURiKA_%28%E6%AD%8C%E6%89%8B%29"
+  }
+ ],
+ "updated": "2026-12-18",
+ "tracks": {
+  "6776949481": [
+   "HYPER RIOT",
+   "HYPER RIOT (Instrumental)"
+  ],
+  "1817379350": [
+   "Feeling Heart",
+   "それぞれの未来へ",
+   "Feeling Heart(Instrumental)",
+   "それぞれの未来へ(Instrumental)"
+  ],
+  "1807729301": [
+   "ROUTE√",
+   "Symmetric",
+   "ROUTE√ (Instrumental)",
+   "Symmetric (Instrumental)"
+  ],
+  "1767338122": [
+   "Wishing",
+   "Wishing (Instrumental)"
+  ],
+  "1767335367": [
+   "Colorful Magia",
+   "Colorful Magia (Instrumental)"
+  ],
+  "1732064321": [
+   "Symmetric",
+   "Symmetric (Instrumental)"
+  ],
+  "1721316565": [
+   "届かない恋",
+   "WHITE ALBUM",
+   "POWDER SNOW",
+   "あなたを想いたい",
+   "closing"
+  ],
+  "1711683368": [
+   "PERFECT W*RLD",
+   "PERFECT W*RLD (Instrumental)"
+  ],
+  "1653355284": [
+   "MAGICAL FESTA",
+   "ROMA☆KiRA",
+   "Shiny Ray",
+   "ふたりの羽根",
+   "Key to my next gate",
+   "鏡面の波",
+   "CRAZY GONNA CRAZY (cover)",
+   "じょいふる (cover)",
+   "ミラクルステップ",
+   "Crave",
+   "眠れる本能",
+   "マーブル",
+   "月に浮かぶ物語",
+   "Le zoo",
+   "パーソナリティ",
+   "MIND CONDUCTOR"
+  ],
+  "1658415070": [],
+  "1658408815": [],
+  "1649735370": [
+   "パーソナリティ"
+  ],
+  "1648871515": [
+   "Crave"
+  ],
+  "1647519506": [
+   "Key to my next gate"
+  ],
+  "1532332206": [
+   "Dream Flight",
+   "Dream Flight (Instrumental)"
+  ],
+  "1490510609": [
+   "月に浮かぶ物語",
+   "月に浮かぶ物語 (Instrumental)"
+  ],
+  "1486723804": [
+   "Le zoo",
+   "baby baby flow",
+   "メイキット!",
+   "Le zoo(Instrumental)",
+   "baby baby flow(Instrumental)",
+   "メイキット!(Instrumental)"
+  ],
+  "1486723569": [
+   "Le zoo",
+   "眠れる本能",
+   "マーブル",
+   "Le zoo(Instrumental)",
+   "眠れる本能(Instrumental)",
+   "マーブル(Instrumental)"
+  ],
+  "1484768812": [
+   "マーブル(TVサイズ) (TVアニメ「BEASTARS」エンディングテーマ)"
+  ],
+  "1483939264": [
+   "眠れる本能(TVサイズ) (TVアニメ「BEASTARS」エンディングテーマ)"
+  ],
+  "1483038930": [
+   "Le zoo(TVサイズ) (TVアニメ「BEASTARS」エンディングテーマ)"
+  ],
+  "1461045214": [
+   "甲賀忍法帖",
+   "ETERNAL BLAZE",
+   "舞風",
+   "時を刻む唄",
+   "創聖のアクエリオン",
+   "甲賀忍法帖 (Instrumental)",
+   "ETERNAL BLAZE (Instrumental)",
+   "舞風 (Instrumental)",
+   "時を刻む唄 (Instrumental)",
+   "創聖のアクエリオン (Instrumental)"
+  ],
+  "1445840359": [
+   "CRAZY GONNA CRAZY"
+  ],
+  "1440964992": [
+   "じょいふる(TVアニメ「アニマエール!」)"
+  ],
+  "1436801199": [
+   "時のFoliage (片恋いコントラスト -way of parting- EDテーマ)"
+  ],
+  "1420946965": [],
+  "1420937316": [
+   "ふたりの羽根",
+   "#ザキャッチ",
+   "ふたりの羽根(Instrumental)",
+   "#ザキャッチ(Instrumental)"
+  ],
+  "1420937746": [
+   "ふたりの羽根",
+   "きっと、世界のまんなか",
+   "ふたりの羽根(Instrumental)",
+   "きっと、世界のまんなか(Instrumental)"
+  ],
+  "1404796523": [
+   "TVアニメ「はねバド!」OPテーマ ふたりの羽根(TV size)"
+  ],
+  "1317171535": [
+   "鏡面の波 (TVアニメ「宝石の国」オープニングテーマ)",
+   "Dive into the colors",
+   "薄明パラレル",
+   "Song That Never Ends 〜夢の続き〜",
+   "Snowy Daydream",
+   "鏡面の波 (Instrumental)",
+   "Dive into the colors (Instrumental)",
+   "薄明パラレル (Instrumental)",
+   "Song That Never Ends 〜夢の続き〜 (Instrumental)",
+   "Snowy Daydream (Instrumental)"
+  ],
+  "1317171580": [
+   "鏡面の波",
+   "Dive into the colors",
+   "鏡面の波 (Instrumental)",
+   "Dive into the colors (Instrumental)"
+  ],
+  "1317171348": [
+   "魔道戦士グランシャリオン(PlayStaion®4ゲーム「リトルウィッチアカデミア 時の魔法と七不思議」)"
+  ],
+  "1328128863": [
+   "TVアニメ「宝石の国」OPテーマ「鏡面の波」"
+  ],
+  "1238037305": [
+   "MIND CONDUCTOR",
+   "Fairy Way",
+   "Beautiful Future",
+   "MIND CONDUCTOR (Instrumental)",
+   "Fairy Way (Instrumental)",
+   "Beautiful Future (Instrumental)"
+  ],
+  "1199322818": [
+   "Shiny Ray",
+   "Akatsuki Departure",
+   "My Destination",
+   "Shiny Ray (Instrumental)",
+   "Akatsuki Departure (Instrsumental)",
+   "My Destination (Instrumental)"
+  ],
+  "970404300": [
+   "Strange World"
+  ],
+  "681626436": [
+   "Take Action",
+   "Girls Up",
+   "Take Action Instrumental",
+   "Girls Up Instrumental",
+   "Tale Action Accapella",
+   "Girls Up Accapella"
+  ]
+ },
+ "album_names": {
+  "6776949481": "",
+  "1817379350": "",
+  "1807729301": "",
+  "1767338122": "",
+  "1767335367": "",
+  "1732064321": "",
+  "1721316565": "",
+  "1711683368": "",
+  "1653355284": "",
+  "1658415070": "",
+  "1658408815": "",
+  "1649735370": "パーソナリティ",
+  "1648871515": "",
+  "1647519506": "",
+  "1532332206": "リトルウィッチアカデミアVR ほうき星に願いを主題歌「Dream Flight」",
+  "1490510609": "月に浮かぶ物語",
+  "1486723804": "TVアニメ「BEASTARS」エンディングテーマ「Le zoo」アーティスト盤",
+  "1486723569": "TVアニメ「BEASTARS」エンディングテーマ「Le zoo」アニメ盤",
+  "1484768812": "マーブル(TVサイズ) (TVアニメ「BEASTARS」エンディングテーマ)",
+  "1483939264": "眠れる本能(TVサイズ) (TVアニメ「BEASTARS」エンディングテーマ)",
+  "1483038930": "Le zoo(TVサイズ) (TVアニメ「BEASTARS」エンディングテーマ)",
+  "1461045214": "ただいま。〜YURiKA Anison COVER〜",
+  "1445840359": "",
+  "1440964992": "じょいふる(TVアニメ「アニマエール!」)",
+  "1436801199": "時のFoliage (片恋いコントラスト -way of parting- EDテーマ)",
+  "1420946965": "",
+  "1420937316": "TVアニメ「はねバド!」OPテーマ「ふたりの羽根」 (アーティスト盤)",
+  "1420937746": "TVアニメ「はねバド!」OPテーマ「ふたりの羽根」 (アニメ盤)",
+  "1404796523": "TVアニメ「はねバド!」OPテーマ ふたりの羽根(TV size)",
+  "1317171535": "TVアニメ「宝石の国」OPテーマ「鏡面の波」(アーティスト盤)",
+  "1317171580": "TVアニメ「宝石の国」OPテーマ「鏡面の波」(アニメ盤)",
+  "1317171348": "魔道戦士グランシャリオン(PlayStaion®4ゲーム「リトルウィッチアカデミア 時の魔法と七不思議」)",
+  "1328128863": "TVアニメ「宝石の国」OPテーマ「鏡面の波」",
+  "1238037305": "TVアニメ「リトルウィッチアカデミア」第2クールオープニングテーマ「MIND CONDUCTOR」",
+  "1199322818": "TVアニメ「リトルウィッチアカデミア」オープニングテーマ「Shiny Ray」",
+  "970404300": "",
+  "681626436": ""
+ }
+}

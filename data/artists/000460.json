@@ -1,0 +1,881 @@
+{
+ "id": 460,
+ "added": "2026-12-18",
+ "genres": [
+  "ssw"
+ ],
+ "works": [
+  "RISE",
+  "Ambitious"
+ ],
+ "submitted_links": [
+  {
+   "type": "official",
+   "url": "http://www.yukikokaji.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/yukko1112"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/kajiyukiko1112/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/c/yukikokaji"
+  },
+  {
+   "type": "shop",
+   "url": "https://yukikokaji.official.ec/"
+  }
+ ],
+ "fixed": {
+  "name": "梶有紀子",
+  "kana": "かじ ゆきこ",
+  "pref": "大阪府"
+ },
+ "name": "梶有紀子",
+ "kana": "かじ ゆきこ",
+ "pref": "大阪府",
+ "apple_ids": [
+  1080172687
+ ],
+ "releases": [
+  {
+   "title": "Cherish Me",
+   "kind": "Single",
+   "date": "2026-12-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cherish-me-single/6836194383"
+    }
+   ]
+  },
+  {
+   "title": "Colorful Girl",
+   "kind": "Single",
+   "date": "2026-08-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/colorful-girl-single/6793842004"
+    }
+   ]
+  },
+  {
+   "title": "Seaside Sunset",
+   "kind": "Single",
+   "date": "2026-03-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/seaside-sunset-single/1876739418"
+    }
+   ]
+  },
+  {
+   "title": "Daydream",
+   "kind": "Single",
+   "date": "2026-01-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/daydream-single/1868028795"
+    }
+   ]
+  },
+  {
+   "title": "Melanc Holy Christmas",
+   "kind": "Single",
+   "date": "2025-12-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/melanc-holy-christmas-single/1856795684"
+    }
+   ]
+  },
+  {
+   "title": "Warm Up",
+   "kind": "Album",
+   "date": "2025-11-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/warm-up/1848087217"
+    }
+   ]
+  },
+  {
+   "title": "Over the Moon (feat. TAISUKE YAMAGUCHI)",
+   "kind": "Single",
+   "date": "2025-09-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/over-the-moon-feat-taisuke-yamaguchi-single/1839938565"
+    }
+   ]
+  },
+  {
+   "title": "Hana Kikyo",
+   "kind": "Single",
+   "date": "2025-09-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hana-kikyo-single/1830812695"
+    }
+   ]
+  },
+  {
+   "title": "Sennari Is Here",
+   "kind": "Single",
+   "date": "2025-07-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sennari-is-here-single/1827629342"
+    }
+   ]
+  },
+  {
+   "title": "Pink Glow",
+   "kind": "Single",
+   "date": "2025-07-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/pink-glow-single/1823393289"
+    }
+   ]
+  },
+  {
+   "title": "Like a Heroine",
+   "kind": "Single",
+   "date": "2025-06-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/like-a-heroine-single/1814797853"
+    }
+   ]
+  },
+  {
+   "title": "Raisin Bread",
+   "kind": "Single",
+   "date": "2025-05-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/raisin-bread-single/1809527792"
+    }
+   ]
+  },
+  {
+   "title": "Blue",
+   "kind": "Single",
+   "date": "2025-04-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/blue-single/1805315897"
+    }
+   ]
+  },
+  {
+   "title": "I'm Into You",
+   "kind": "Single",
+   "date": "2025-03-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/im-into-you-single/1793963077"
+    }
+   ]
+  },
+  {
+   "title": "Live from the Chicken George 2025",
+   "kind": "EP",
+   "date": "2025-03-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/live-from-the-chicken-george-2025-ep/1799518875"
+    }
+   ]
+  },
+  {
+   "title": "Naturally Hours",
+   "kind": "Single",
+   "date": "2025-01-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/naturally-hours-single/1788249117"
+    }
+   ]
+  },
+  {
+   "title": "Fluffy",
+   "kind": "Single",
+   "date": "2024-11-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fluffy-single/1773934961"
+    }
+   ]
+  },
+  {
+   "title": "Moderate",
+   "kind": "Single",
+   "date": "2024-10-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/moderate-single/1768602315"
+    }
+   ]
+  },
+  {
+   "title": "Promises",
+   "kind": "Single",
+   "date": "2024-09-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/promises-single/1762278234"
+    }
+   ]
+  },
+  {
+   "title": "Condensation",
+   "kind": "Single",
+   "date": "2024-06-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/condensation-single/1747105642"
+    }
+   ]
+  },
+  {
+   "title": "Happy Ending",
+   "kind": "Single",
+   "date": "2024-03-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/happy-ending-single/1734093290"
+    }
+   ]
+  },
+  {
+   "title": "Funrun",
+   "kind": "Single",
+   "date": "2024-02-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/funrun-single/1728473769"
+    }
+   ]
+  },
+  {
+   "title": "Throw Back 2023",
+   "kind": "Album",
+   "date": "2024-01-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/throw-back-2023/1725123730"
+    }
+   ]
+  },
+  {
+   "title": "Buddy",
+   "kind": "Single",
+   "date": "2023-12-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/buddy-single/1718682920"
+    }
+   ]
+  },
+  {
+   "title": "Whisky Soda",
+   "kind": "Single",
+   "date": "2023-11-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/whisky-soda-single/1714229115"
+    }
+   ]
+  },
+  {
+   "title": "Midnight Rainbow",
+   "kind": "Single",
+   "date": "2023-08-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/midnight-rainbow-single/1699917558"
+    }
+   ]
+  },
+  {
+   "title": "Uchiake-Hanabi",
+   "kind": "Single",
+   "date": "2023-07-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/uchiake-hanabi-single/1695539495"
+    }
+   ]
+  },
+  {
+   "title": "Multiverse Life (feat. Taichi Tsutae)",
+   "kind": "Single",
+   "date": "2023-06-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/multiverse-life-feat-taichi-tsutae-single/1694048346"
+    }
+   ]
+  },
+  {
+   "title": "Asobiba",
+   "kind": "Single",
+   "date": "2023-06-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/asobiba-single/1690366025"
+    }
+   ]
+  },
+  {
+   "title": "Feel Good Morning",
+   "kind": "Single",
+   "date": "2023-02-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/feel-good-morning-single/1670295035"
+    }
+   ]
+  },
+  {
+   "title": "Lxxx",
+   "kind": "Album",
+   "date": "2022-11-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lxxx/1650122414"
+    }
+   ]
+  },
+  {
+   "title": "Orange Road",
+   "kind": "EP",
+   "date": "2022-10-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/orange-road-ep/1650053668"
+    }
+   ]
+  },
+  {
+   "title": "Night Owl",
+   "kind": "Single",
+   "date": "2022-09-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/night-owl-single/1641050087"
+    }
+   ]
+  },
+  {
+   "title": "Neo Neet",
+   "kind": "Single",
+   "date": "2022-08-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/neo-neet-single/1635016755"
+    }
+   ]
+  },
+  {
+   "title": "愛のカタチ",
+   "kind": "Single",
+   "date": "2022-05-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%84%9B%E3%81%AE%E3%82%AB%E3%82%BF%E3%83%81-single/1620677070"
+    }
+   ]
+  },
+  {
+   "title": "新しい日々",
+   "kind": "Single",
+   "date": "2022-01-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%96%B0%E3%81%97%E3%81%84%E6%97%A5%E3%80%85-single/1606858287"
+    }
+   ]
+  },
+  {
+   "title": "想像グライダー (Acoustic Ver.)",
+   "kind": "Single",
+   "date": "2018-11-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%83%B3%E5%83%8F%E3%82%B0%E3%83%A9%E3%82%A4%E3%83%80%E3%83%BC-acoustic-ver-single/1441935358"
+    }
+   ]
+  },
+  {
+   "title": "Moments",
+   "kind": "Album",
+   "date": "2018-11-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/moments/1441905924"
+    }
+   ]
+  },
+  {
+   "title": "ambitious",
+   "kind": "Album",
+   "date": "2018-07-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ambitious/1414075490"
+    }
+   ]
+  },
+  {
+   "title": "Flow",
+   "kind": "Single",
+   "date": "2017-10-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/flow-single/1792110999"
+    }
+   ]
+  },
+  {
+   "title": "Mind",
+   "kind": "Single",
+   "date": "2017-08-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mind-single/1792111538"
+    }
+   ]
+  },
+  {
+   "title": "Rise",
+   "kind": "Single",
+   "date": "2017-06-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rise-single/1792186482"
+    }
+   ]
+  },
+  {
+   "title": "Up",
+   "kind": "Single",
+   "date": "2017-04-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/up-single/1792117365"
+    }
+   ]
+  },
+  {
+   "title": "Imagination Glider",
+   "kind": "EP",
+   "date": "2016-09-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/imagination-glider-ep/1792552191"
+    }
+   ]
+  },
+  {
+   "title": "Summer Returns",
+   "kind": "Single",
+   "date": "2016-02-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/summer-returns-single/1792548733"
+    }
+   ]
+  },
+  {
+   "title": "Marble Monologue",
+   "kind": "Single",
+   "date": "2015-07-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/marble-monologue-single/1792547308"
+    }
+   ]
+  },
+  {
+   "title": "More",
+   "kind": "EP",
+   "date": "2014-05-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/more-ep/1793321453"
+    }
+   ]
+  },
+  {
+   "title": "Circle",
+   "kind": "EP",
+   "date": "2013-09-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/circle-ep/1793309308"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.yukikokaji.com/"
+  },
+  {
+   "type": "shop",
+   "url": "https://yukikokaji.official.ec/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/yukko1112"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/kajiyukiko1112/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/c/yukikokaji"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1080172687"
+  }
+ ],
+ "updated": "2026-12-18",
+ "tracks": {
+  "6836194383": [
+   "Cherish Me",
+   "Peace of Mind"
+  ],
+  "6793842004": [
+   "Colorful Girl"
+  ],
+  "1876739418": [
+   "Seaside Sunset",
+   "Daydream"
+  ],
+  "1868028795": [
+   "Daydream"
+  ],
+  "1856795684": [
+   "Melanc Holy Christmas"
+  ],
+  "1848087217": [
+   "Warm Up",
+   "Pink Glow",
+   "Fluffy",
+   "ハッピーエンド",
+   "Moderate",
+   "naturally hours",
+   "レーズンパン",
+   "Blue",
+   "FUNRUN",
+   "約束"
+  ],
+  "1839938565": [
+   "Over The Moon (feat. 山口 泰介)"
+  ],
+  "1830812695": [
+   "花桔梗"
+  ],
+  "1827629342": [
+   "せんなりは此処に居る成り"
+  ],
+  "1823393289": [
+   "Pink Glow",
+   "レーズンパン",
+   "Like a Heroine"
+  ],
+  "1814797853": [
+   "Like a Heroine",
+   "レーズンパン"
+  ],
+  "1809527792": [
+   "レーズンパン"
+  ],
+  "1805315897": [
+   "Blue",
+   "naturally hours",
+   "I'm into You"
+  ],
+  "1793963077": [
+   "I'm into You",
+   "naturally hours"
+  ],
+  "1799518875": [
+   "I'm into You (LIVE from the CHICKEN GEORGE 2025)",
+   "Moderate (LIVE from the CHICKEN GEORGE 2025)",
+   "余白 (LIVE from the CHICKEN GEORGE 2025)",
+   "アイシテル (LIVE from the CHICKEN GEORGE 2025)"
+  ],
+  "1788249117": [
+   "naturally hours"
+  ],
+  "1773934961": [
+   "Fluffy"
+  ],
+  "1768602315": [
+   "Moderate"
+  ],
+  "1762278234": [
+   "約束"
+  ],
+  "1747105642": [
+   "結露"
+  ],
+  "1734093290": [
+   "ハッピーエンド"
+  ],
+  "1728473769": [
+   "FUNRUN"
+  ],
+  "1725123730": [
+   "Bright Future",
+   "Feel Good Morning",
+   "UnReal",
+   "余白",
+   "ASOBIBA",
+   "ウチアケハナビ",
+   "真夜中の虹",
+   "Whisky Soda",
+   "Buddy"
+  ],
+  "1718682920": [
+   "Buddy",
+   "Whisky Soda"
+  ],
+  "1714229115": [
+   "Whisky Soda"
+  ],
+  "1699917558": [
+   "真夜中の虹",
+   "ウチアケハナビ",
+   "ASOBIBA"
+  ],
+  "1695539495": [
+   "ウチアケハナビ",
+   "ASOBIBA"
+  ],
+  "1694048346": [
+   "Multiverse Life (feat. 蔦江タイチ)"
+  ],
+  "1690366025": [
+   "ASOBIBA"
+  ],
+  "1670295035": [
+   "Feel Good Morning",
+   "UnReal",
+   "余白"
+  ],
+  "1650122414": [
+   "Lxxx",
+   "Neo Neet",
+   "新しい日々",
+   "オレンジロード",
+   "\"答え合わせ\"",
+   "Lazy Mode",
+   "アイシテル",
+   "愛のカタチ",
+   "Night Owl",
+   "あいことば"
+  ],
+  "1650053668": [
+   "オレンジロード",
+   "Neo Neet",
+   "Night Owl",
+   "新しい日々"
+  ],
+  "1641050087": [
+   "Night Owl"
+  ],
+  "1635016755": [
+   "Neo Neet"
+  ],
+  "1620677070": [
+   "愛のカタチ"
+  ],
+  "1606858287": [
+   "新しい日々"
+  ],
+  "1441935358": [
+   "想像グライダー (Acoustic Ver.)"
+  ],
+  "1441905924": [
+   "Moments",
+   "君といる坂道",
+   "ハナヒラクトキ",
+   "笑顔のさよなら",
+   "君のサイン",
+   "バチが当たったんだ",
+   "渚のメロディ",
+   "ほおずき",
+   "もしも今夜流れ星が見えたら"
+  ],
+  "1414075490": [
+   "見つめ合える場所をきっと探してた",
+   "忘れかけてた空",
+   "サヨナラマタイツカ",
+   "終わらない夏",
+   "友達ごっこ",
+   "春の雪",
+   "スイマー",
+   "恋をしようよ",
+   "おなじ笑顔",
+   "夜光観覧車",
+   "夢見る一歩"
+  ],
+  "1792110999": [
+   "サヨナラマタイツカ",
+   "友達ごっこ"
+  ],
+  "1792111538": [
+   "恋をしようよ",
+   "終わらない夏"
+  ],
+  "1792186482": [
+   "夢見る一歩",
+   "笑顔のさよなら"
+  ],
+  "1792117365": [
+   "忘れかけてた空",
+   "春の雪"
+  ],
+  "1792552191": [
+   "想像グライダー",
+   "あの娘になれない",
+   "バニラ",
+   "二人の距離"
+  ],
+  "1792548733": [
+   "ナツガカエル",
+   "禁断症状",
+   "いつかの唄"
+  ],
+  "1792547308": [
+   "ビー玉モノローグ",
+   "初恋の唄",
+   "アナザースカイ"
+  ],
+  "1793321453": [
+   "春の雪 (2014 Ver.)",
+   "もしも今夜流れ星が見えたら (2014 Ver.)",
+   "ただ、それだけ",
+   "笑顔のさよなら (2014 Ver.)",
+   "サヨナラマタイツカ (2014 Ver.)"
+  ],
+  "1793309308": [
+   "二人だけの夏",
+   "今すぐ逢いたい",
+   "ずっとずっと",
+   "今日が終わっても",
+   "遠恋"
+  ]
+ },
+ "album_names": {
+  "6836194383": "",
+  "6793842004": "",
+  "1876739418": "",
+  "1868028795": "",
+  "1856795684": "",
+  "1848087217": "",
+  "1839938565": "Over The Moon (feat. 山口 泰介)",
+  "1830812695": "花桔梗",
+  "1827629342": "せんなりは此処に居る成り",
+  "1823393289": "",
+  "1814797853": "",
+  "1809527792": "レーズンパン",
+  "1805315897": "",
+  "1793963077": "",
+  "1799518875": "",
+  "1788249117": "",
+  "1773934961": "",
+  "1768602315": "",
+  "1762278234": "約束",
+  "1747105642": "結露",
+  "1734093290": "ハッピーエンド",
+  "1728473769": "",
+  "1725123730": "",
+  "1718682920": "",
+  "1714229115": "",
+  "1699917558": "真夜中の虹",
+  "1695539495": "ウチアケハナビ",
+  "1694048346": "Multiverse Life (feat. 蔦江タイチ)",
+  "1690366025": "",
+  "1670295035": "",
+  "1650122414": "",
+  "1650053668": "オレンジロード",
+  "1641050087": "",
+  "1635016755": "",
+  "1620677070": "愛のカタチ",
+  "1606858287": "新しい日々",
+  "1441935358": "想像グライダー (Acoustic Ver.)",
+  "1441905924": "",
+  "1414075490": "",
+  "1792110999": "",
+  "1792111538": "",
+  "1792186482": "",
+  "1792117365": "",
+  "1792552191": "想像グライダー",
+  "1792548733": "ナツガカエル",
+  "1792547308": "ビー玉モノローグ",
+  "1793321453": "",
+  "1793309308": ""
+ },
+ "deezer_tried": "2026-12-18"
+}

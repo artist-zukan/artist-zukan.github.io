@@ -1,0 +1,440 @@
+{
+ "id": 464,
+ "added": "2026-12-18",
+ "genres": [
+  "ssw"
+ ],
+ "works": [
+  "BRIGHTFULL",
+  "DARKFULL",
+  "タカラモノ",
+  "夜明けを待つ〜この刹那に〜"
+ ],
+ "submitted_links": [
+  {
+   "type": "x",
+   "url": "https://x.com/xxRyoAramakixx"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/ryoaramaki_official/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCrqpgCnxafbjAnl1tubSHGQ"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@ryoaramaki"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/shake-do/"
+  },
+  {
+   "type": "shop",
+   "url": "https://ryoaramaki.thebase.in/"
+  }
+ ],
+ "fixed": {
+  "name": "荒牧リョウ",
+  "kana": "あらまき りょう",
+  "pref": "東京都"
+ },
+ "name": "荒牧リョウ",
+ "kana": "あらまき りょう",
+ "pref": "東京都",
+ "apple_ids": [
+  432285664
+ ],
+ "releases": [
+  {
+   "title": "がんばれバドミントン!",
+   "kind": "Single",
+   "date": "2021-07-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%8C%E3%82%93%E3%81%B0%E3%82%8C%E3%83%90%E3%83%89%E3%83%9F%E3%83%B3%E3%83%88%E3%83%B3-single/1574121494"
+    }
+   ]
+  },
+  {
+   "title": "ACOFULL",
+   "kind": "Album",
+   "date": "2020-09-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/acofull/1598148617"
+    }
+   ]
+  },
+  {
+   "title": "SOULFULL",
+   "kind": "Album",
+   "date": "2019-12-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/soulfull/1572578866"
+    }
+   ]
+  },
+  {
+   "title": "海",
+   "kind": "Single",
+   "date": "2019-11-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B5%B7-single/1486041892"
+    }
+   ]
+  },
+  {
+   "title": "Awakening",
+   "kind": "Single",
+   "date": "2019-11-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/awakening-single/1484923441"
+    }
+   ]
+  },
+  {
+   "title": "It's Show Time!",
+   "kind": "Single",
+   "date": "2019-10-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/its-show-time-single/1484423361"
+    }
+   ]
+  },
+  {
+   "title": "心に太陽",
+   "kind": "Single",
+   "date": "2019-10-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%BF%83%E3%81%AB%E5%A4%AA%E9%99%BD-single/1484148446"
+    }
+   ]
+  },
+  {
+   "title": "夜明けを待つ 〜この刹那に〜",
+   "kind": "Single",
+   "date": "2019-10-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%9C%E6%98%8E%E3%81%91%E3%82%92%E5%BE%85%E3%81%A4-%E3%81%93%E3%81%AE%E5%88%B9%E9%82%A3%E3%81%AB-single/1482596276"
+    }
+   ]
+  },
+  {
+   "title": "タカラモノ",
+   "kind": "Single",
+   "date": "2019-10-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%BF%E3%82%AB%E3%83%A9%E3%83%A2%E3%83%8E-single/1483274786"
+    }
+   ]
+  },
+  {
+   "title": "Dark side 2",
+   "kind": "Single",
+   "date": "2018-09-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dark-side-2-single/1518978861"
+    }
+   ]
+  },
+  {
+   "title": "HEARTFULL",
+   "kind": "Album",
+   "date": "2018-05-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/heartfull/1518978791"
+    }
+   ]
+  },
+  {
+   "title": "the Seasons",
+   "kind": "EP",
+   "date": "2016-09-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-seasons-ep/1518979606"
+    }
+   ]
+  },
+  {
+   "title": "Dark side 3",
+   "kind": "Single",
+   "date": "2016-05-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dark-side-3-single/1518979626"
+    }
+   ]
+  },
+  {
+   "title": "Dark side 1",
+   "kind": "Single",
+   "date": "2014-11-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dark-side-1-single/1518978832"
+    }
+   ]
+  },
+  {
+   "title": "Bright side 3",
+   "kind": "Single",
+   "date": "2014-11-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bright-side-3-single/1518979134"
+    }
+   ]
+  },
+  {
+   "title": "VOICEFULL \"Peace side\"",
+   "kind": "Album",
+   "date": "2014-09-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/voicefull-peace-side/1518979431"
+    }
+   ]
+  },
+  {
+   "title": "VOICEFULL \"Love side\"",
+   "kind": "Album",
+   "date": "2014-09-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/voicefull-love-side/1518979130"
+    }
+   ]
+  },
+  {
+   "title": "Bright side 1",
+   "kind": "Single",
+   "date": "2013-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bright-side-1-single/1317174172"
+    }
+   ]
+  },
+  {
+   "title": "Bright side 2",
+   "kind": "Single",
+   "date": "2012-07-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bright-side-2-single/1491010961"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/shake-do/"
+  },
+  {
+   "type": "shop",
+   "url": "https://ryoaramaki.thebase.in/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/xxRyoAramakixx"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/ryoaramaki_official/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@ryoaramaki"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCrqpgCnxafbjAnl1tubSHGQ"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/432285664"
+  }
+ ],
+ "updated": "2026-12-18",
+ "tracks": {
+  "1574121494": [
+   "A.A.O",
+   "ツバサ",
+   "夢の舞台へ"
+  ],
+  "1598148617": [
+   "Roulette",
+   "1, 2, 3, 4",
+   "In Bloom",
+   "雨",
+   "ぬけがら",
+   "Beautiful",
+   "It's Show Time!",
+   "Daisy",
+   "My Wish",
+   "消去",
+   "MISTAKES",
+   "夜明けを待つ～この刹那に～"
+  ],
+  "1572578866": [
+   "Awakening",
+   "Automatical",
+   "タカラモノ",
+   "真夏のSunshine",
+   "ミチシルベ",
+   "No Regrets",
+   "輝いて",
+   "PARADISE",
+   "心に太陽",
+   "CHAOS",
+   "You've Got A Love",
+   "It’s Show Time!",
+   "OUT",
+   "海",
+   "All For You",
+   "No Adventure, No Life"
+  ],
+  "1486041892": [
+   "海"
+  ],
+  "1484923441": [
+   "Awakening"
+  ],
+  "1484423361": [
+   "It's Show Time!"
+  ],
+  "1484148446": [
+   "心に太陽"
+  ],
+  "1482596276": [
+   "夜明けを待つ 〜この刹那に〜"
+  ],
+  "1483274786": [
+   "タカラモノ"
+  ],
+  "1518978861": [
+   "Right or Left",
+   "WHY",
+   "MISTAKES"
+  ],
+  "1518978791": [
+   "Cait Sith",
+   "Roulette",
+   "I just say",
+   "キミの愛し方",
+   "サイレン",
+   "Deep inside of me",
+   "君と僕のカンケイ",
+   "Poor Dolls",
+   "鼓動"
+  ],
+  "1518979606": [
+   "どうしても",
+   "コントラスト",
+   "傷跡",
+   "Merry Christmas"
+  ],
+  "1518979626": [
+   "No Colors",
+   "Dear PRINCESS",
+   "消去"
+  ],
+  "1518978832": [
+   "見えない明日",
+   "蜜と剣",
+   "ハルノヒ"
+  ],
+  "1518979134": [
+   "Blue Bird",
+   "本音",
+   "真夜中のメリーゴーラウンド"
+  ],
+  "1518979431": [
+   "カギ",
+   "Spiral",
+   "Get A Move!",
+   "存在意義",
+   "約束",
+   "心に太陽",
+   "心枯らし<コガラシ>",
+   "Poor Dolls",
+   "青の炎"
+  ],
+  "1518979130": [
+   "the Small Migrant Bird",
+   "2人の絆",
+   "お日様キラキラ",
+   "You've Got A Love",
+   "合コン不祥事 2014",
+   "そばにいてね",
+   "Because",
+   "Deep inside of me",
+   "おやすみ"
+  ],
+  "1317174172": [
+   "眠る光",
+   "サイレン",
+   "たったひとつ"
+  ],
+  "1491010961": [
+   "This is LOVE",
+   "風",
+   "GLAMOROUS"
+  ]
+ },
+ "album_names": {
+  "1574121494": "がんばれバドミントン!",
+  "1598148617": "",
+  "1572578866": "",
+  "1486041892": "海",
+  "1484923441": "",
+  "1484423361": "",
+  "1484148446": "心に太陽",
+  "1482596276": "夜明けを待つ 〜この刹那に〜",
+  "1483274786": "タカラモノ",
+  "1518978861": "",
+  "1518978791": "",
+  "1518979606": "",
+  "1518979626": "",
+  "1518978832": "",
+  "1518979134": "",
+  "1518979431": "",
+  "1518979130": "",
+  "1317174172": "",
+  "1491010961": ""
+ },
+ "deezer_tried": "2026-12-18"
+}

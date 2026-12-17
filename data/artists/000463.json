@@ -1,0 +1,38 @@
+{
+ "id": 463,
+ "added": "2026-12-18",
+ "genres": [
+  "ssw"
+ ],
+ "submitted_links": [
+  {
+   "type": "official",
+   "url": "http://solarina03.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/solarina03"
+  }
+ ],
+ "fixed": {
+  "name": "ソラリナ",
+  "kana": "そらりな",
+  "pref": "東京都"
+ },
+ "name": "ソラリナ",
+ "kana": "そらりな",
+ "pref": "東京都",
+ "releases": [],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://solarina03.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/solarina03"
+  }
+ ],
+ "updated": "2026-12-18",
+ "deezer_tried": "2026-12-18"
+}
