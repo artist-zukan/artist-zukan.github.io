@@ -1,0 +1,769 @@
+{
+ "id": 411,
+ "added": "2026-12-18",
+ "genres": [
+  "band"
+ ],
+ "qid": "Q1092848",
+ "works": [
+  "そばかす",
+  "Over Drive",
+  "クラシック",
+  "くじら12号",
+  "POP LIFE"
+ ],
+ "units": [
+  {
+   "name": "YUKI",
+   "page": "YUKI",
+   "about": "ボーカル。解散のあと、2002年からソロで活動している。"
+  }
+ ],
+ "ended": true,
+ "submitted_links": [
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/7unNuvk3OEqGmegHTaxRA9"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/JUDY_AND_MARY"
+  }
+ ],
+ "fixed": {
+  "name": "JUDY AND MARY",
+  "kana": "じゅでぃ あんど まりー"
+ },
+ "mbid": "63b6dd9a-916d-4076-b898-43763aac6bce",
+ "name": "JUDY AND MARY",
+ "roma": "Judy and Mary",
+ "kana": "じゅでぃ あんど まりー",
+ "pref": null,
+ "releases": [
+  {
+   "title": "15th Anniversary COMPLETE SINGLE BOX",
+   "kind": "Album",
+   "date": "2009-08-05",
+   "links": []
+  },
+  {
+   "title": "COMPLETE BEST ALBUM 「FRESH」",
+   "kind": "Album",
+   "date": "2006-02-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id573931230"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4988010033125/"
+    }
+   ]
+  },
+  {
+   "title": "WARP TOUR FINAL",
+   "kind": "Album",
+   "date": "2003-11-19",
+   "links": []
+  },
+  {
+   "title": "1992 JUDY AND MARY - BE AMBITIOUS + It's A Gaudy It's A Gross -",
+   "kind": "EP",
+   "date": "2001-09-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1992-judy-and-mary-be-ambitious-its-a-gaudy-its-a-gross-ep/1536308559"
+    }
+   ]
+  },
+  {
+   "title": "The Great Escape: COMPLETE BEST",
+   "kind": "Album",
+   "date": "2001-05-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id573927198"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4988010031534/"
+    }
+   ]
+  },
+  {
+   "title": "PEACE (strings version)",
+   "kind": "Single",
+   "date": "2001-03-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/peace-strings-version-single/1536219039"
+    }
+   ]
+  },
+  {
+   "title": "WARP",
+   "kind": "Album",
+   "date": "2001-02-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/warp/1536219496"
+    }
+   ]
+  },
+  {
+   "title": "ラッキープール",
+   "kind": "Single",
+   "date": "2001-01-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%A9%E3%83%83%E3%82%AD%E3%83%BC%E3%83%97%E3%83%BC%E3%83%AB-single/1536309123"
+    }
+   ]
+  },
+  {
+   "title": "mottö",
+   "kind": "Single",
+   "date": "2000-11-22",
+   "links": []
+  },
+  {
+   "title": "motto",
+   "kind": "Single",
+   "date": "2000-11-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/motto-single/1536309027"
+    }
+   ]
+  },
+  {
+   "title": "ひとつだけ",
+   "kind": "Single",
+   "date": "2000-07-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%B2%E3%81%A8%E3%81%A4%E3%81%A0%E3%81%91-single/1536309152"
+    }
+   ]
+  },
+  {
+   "title": "FRESH",
+   "kind": "Album",
+   "date": "2000-03-23",
+   "links": []
+  },
+  {
+   "title": "Brand New Wave Upper Ground",
+   "kind": "Single",
+   "date": "2000-02-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/brand-new-wave-upper-ground-single/1536309147"
+    }
+   ]
+  },
+  {
+   "title": "44982 vs 1650 (LIVE)",
+   "kind": "Album",
+   "date": "1999-03-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/44982-vs-1650-live/1539275197"
+    }
+   ]
+  },
+  {
+   "title": "44982 VS 1650",
+   "kind": "Album",
+   "date": "1999-03-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id575493331"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4988010048327/"
+    }
+   ]
+  },
+  {
+   "title": "手紙をかくよ",
+   "kind": "Single",
+   "date": "1998-11-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%89%8B%E7%B4%99%E3%82%92%E3%81%8B%E3%81%8F%E3%82%88-single/1536309170"
+    }
+   ]
+  },
+  {
+   "title": "イロトリドリノ セカイ",
+   "kind": "Single",
+   "date": "1998-09-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A4%E3%83%AD%E3%83%88%E3%83%AA%E3%83%89%E3%83%AA-%E3%83%8E-%E3%82%BB%E3%82%AB%E3%82%A4-single/1536280195"
+    }
+   ]
+  },
+  {
+   "title": "POP LIFE",
+   "kind": "Album",
+   "date": "1998-06-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/pop-life/1536211751"
+    }
+   ]
+  },
+  {
+   "title": "ミュージックファイター",
+   "kind": "Single",
+   "date": "1998-04-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%83%83%E3%82%AF-%E3%83%95%E3%82%A1%E3%82%A4%E3%82%BF%E3%83%BC-single/1536309187"
+    }
+   ]
+  },
+  {
+   "title": "散歩道",
+   "kind": "Single",
+   "date": "1998-02-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%95%A3%E6%AD%A9%E9%81%93-single/1536280018"
+    }
+   ]
+  },
+  {
+   "title": "LOVER SOUL",
+   "kind": "Single",
+   "date": "1997-10-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lover-soul-single/1536279659"
+    }
+   ]
+  },
+  {
+   "title": "ラブリーベイベー",
+   "kind": "Single",
+   "date": "1997-05-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%A9%E3%83%96%E3%83%AA%E3%83%BC%E3%83%99%E3%82%A4%E3%83%99%E3%83%BC-single/1536308887"
+    }
+   ]
+  },
+  {
+   "title": "THE POWER SOURCE",
+   "kind": "Album",
+   "date": "1997-03-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-power-source/1536208503"
+    }
+   ]
+  },
+  {
+   "title": "くじら12号",
+   "kind": "Single",
+   "date": "1997-02-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%8F%E3%81%98%E3%82%8912%E5%8F%B7-single/1536279854"
+    }
+   ]
+  },
+  {
+   "title": "クラシック",
+   "kind": "Single",
+   "date": "1996-10-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AF%E3%83%A9%E3%82%B7%E3%83%83%E3%82%AF-single/1536308864"
+    }
+   ]
+  },
+  {
+   "title": "そばかす",
+   "kind": "Single",
+   "date": "1996-02-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5Vl05dEPdeLwUXc6OIcrrT"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1536279553"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/ESDB03655B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/151788412"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/144322894"
+    }
+   ]
+  },
+  {
+   "title": "MIRACLE DIVING",
+   "kind": "Album",
+   "date": "1995-12-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/miracle-diving/1536206506"
+    }
+   ]
+  },
+  {
+   "title": "ドキドキ",
+   "kind": "Single",
+   "date": "1995-10-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%89%E3%82%AD%E3%83%89%E3%82%AD-single/1536308551"
+    }
+   ]
+  },
+  {
+   "title": "Over Drive",
+   "kind": "Single",
+   "date": "1995-06-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/over-drive-single/1536308828"
+    }
+   ]
+  },
+  {
+   "title": "小さな頃から / 自転車",
+   "kind": "Single",
+   "date": "1995-01-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%B0%8F%E3%81%95%E3%81%AA%E9%A0%83%E3%81%8B%E3%82%89-%E8%87%AA%E8%BB%A2%E8%BB%8A-single/1536279004"
+    }
+   ]
+  },
+  {
+   "title": "ORANGE SUNSHINE",
+   "kind": "Album",
+   "date": "1994-12-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/orange-sunshine/1536203838"
+    }
+   ]
+  },
+  {
+   "title": "Cheese \"PIZZA\" / クリスマス",
+   "kind": "Single",
+   "date": "1994-11-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cheese-pizza-%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9-single/1536278912"
+    }
+   ]
+  },
+  {
+   "title": "Hello! Orange Sunshine / RADIO",
+   "kind": "Single",
+   "date": "1994-08-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hello-orange-sunshine-radio-single/1536278687"
+    }
+   ]
+  },
+  {
+   "title": "DAYDREAM / キケンな2人",
+   "kind": "Single",
+   "date": "1994-04-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/day-dream-%E3%82%AD%E3%82%B1%E3%83%B3%E3%81%AA2%E4%BA%BA-single/1536278590"
+    }
+   ]
+  },
+  {
+   "title": "J・A・M",
+   "kind": "Album",
+   "date": "1994-01-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/j-a-m/1536199910"
+    }
+   ]
+  },
+  {
+   "title": "BLUE TEARS",
+   "kind": "Single",
+   "date": "1993-11-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/blue-tears-single/1536309059"
+    }
+   ]
+  },
+  {
+   "title": "POWER OF LOVE",
+   "kind": "Single",
+   "date": "1993-09-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/power-of-love-single/1536309457"
+    }
+   ]
+  },
+  {
+   "title": "BE AMBITIOUS",
+   "kind": "EP",
+   "date": "1992-04",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02cf8805ce8411879bc7673fb6",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.sonymusic.co.jp/Music/Arch/ES/JudyAndMary/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/takuya54it"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/7unNuvk3OEqGmegHTaxRA9"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/380274242"
+  },
+  {
+   "type": "amazon",
+   "url": "https://music.amazon.co.jp/artists/B00FRFY4DW"
+  },
+  {
+   "type": "recochoku",
+   "url": "https://recochoku.jp/artist/2000000316/"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/11284/all"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/JUDY_AND_MARY"
+  }
+ ],
+ "updated": "2026-12-18",
+ "tracks": {
+  "573931230": [],
+  "1536308559": [
+   "GLAMOUR PUNKS",
+   "JUDY IS A PUNK ROCKER",
+   "POWER OF LOVE",
+   "MAKE UP ONE'S MIND",
+   "GET PISSED DESTROY",
+   "BLUE TEARS"
+  ],
+  "573927198": [],
+  "1536219039": [
+   "PEACE (Strings version)",
+   "PEACE (Strings version) [backing track]"
+  ],
+  "1536219496": [
+   "Rainbow Devils Land",
+   "WARP",
+   "Brand New Wave Upper Ground",
+   "カメレオンルミィ",
+   "PEACE",
+   "LOLLIPOP",
+   "あたしをみつけて",
+   "motto",
+   "ラッキープール",
+   "Sugar cane train",
+   "ガールフレンド",
+   "ひとつだけ (Version Warp)"
+  ],
+  "1536309123": [
+   "ラッキープール",
+   "ラッキープール (Backing Track)"
+  ],
+  "1536309027": [
+   "motto",
+   "ガールフレンド",
+   "motto カラオケ"
+  ],
+  "1536309152": [
+   "ひとつだけ",
+   "Sugar cane train",
+   "ひとつだけ (Backing Track)"
+  ],
+  "1536309147": [
+   "Brand New Wave Upper Ground",
+   "Cheese\"PIZZA\"Large!!",
+   "Brand New Wave Upper Ground (Back Track)"
+  ],
+  "1539275197": [
+   "POWER INTRODUCTION -Live- (東京ドーム 1998.12.26)",
+   "BIRTHDAY SONG -Live- (東京ドーム 1998.12.26)",
+   "ナチュラル ビュウティ’98 -Live- (東京ドーム 1998.12.26)",
+   "そばかす -Live- (東京ドーム 1998.12.26)",
+   "BATHROOM -Live- (東京ドーム 1998.12.26)",
+   "ドキドキ -Live- (東京ドーム 1998.12.26)",
+   "散歩道 -Live- (東京ドーム 1998.12.26)",
+   "手紙をかくよ -Live- (東京ドーム 1998.12.26)",
+   "イロトリドリノセカイ -Live- (東京ドーム 1998.12.26)",
+   "Little Miss Highway -Live- (東京ドーム 1998.12.26)",
+   "ランチ イン サバンナ -Live- (東京ドーム 1998.12.26)",
+   "帰れない2人 -Live- (東京ドーム 1998.12.26)",
+   "Miracle Night Diving -Live- (東京ドーム 1998.12.26)",
+   "KYOTO -Live- (東京ドーム 1998.12.26)",
+   "ドュビ ドュバ ディスコ フューチャリング ウィズ サー・サイコ・セクシー〜ミュージック ファイター -Live- (東京ドーム 1998.12.26)",
+   "ジーザス! ジーザス! -Live- (東京ドーム 1998.12.26)",
+   "くじら12号 -Live- (東京ドーム 1998.12.26)",
+   "ラブリーベイベー -Live- (東京ドーム 1998.12.26)",
+   "LOVER SOUL -Live- (東京ドーム 1998.12.26)",
+   "Over Drive -Live- (東京ドーム 1998.12.26)",
+   "ダイナマイト -Live- (恵比寿ガーテンホール 1998.12.26)",
+   "JUDY IS A TANK GIRL -Live- (恵比寿ガーテンホール 1998.12.26)",
+   "ステレオ全開 -Live- (恵比寿ガーテンホール 1998.12.26)",
+   "ジーザス! ジーザス! -Live- (恵比寿ガーテンホール 1998.12.26)",
+   "Miracle Night Diving -Live- (恵比寿ガーテンホール 1998.12.26)",
+   "BIRTHDAY SONG -Live- (恵比寿ガーテンホール 1998.12.26)",
+   "Over Drive -Live- (恵比寿ガーテンホール 1998.12.26)",
+   "Little Miss Highway -Live- (恵比寿ガーテンホール 1998.12.26)",
+   "帰れない2人 -Live- (恵比寿ガーテンホール 1998.12.26)",
+   "ドュビ ドュバ ディスコ フューチャリング ウィズ サー・サイコ・セクシー〜ミュージック ファイター -Live- (恵比寿ガーテンホール 1998.12.26)",
+   "Oh! Can Not Angel -Live- (恵比寿ガーテンホール 1998.12.26)",
+   "The Great Escape -Live- (恵比寿ガーテンホール 1998.12.26)",
+   "ラブリーベイベー -Live- 2 (恵比寿ガーテンホール 1998.12.26)",
+   "どうしよう -Live- (恵比寿ガーテンホール 1998.12.26)",
+   "POPSTAR -Live- (恵比寿ガーテンホール 1998.12.26)"
+  ],
+  "575493331": [],
+  "1536309170": [
+   "手紙をかくよ",
+   "帰れない2人 (アフリカン カジュアル ヴァージョン)",
+   "手紙をかくよ (BackingTrack)"
+  ],
+  "1536280195": [
+   "イロトリドリ ノ セカイ",
+   "イロトリドリ ノ セカイ (Backing Track)"
+  ],
+  "1536211751": [
+   "ドュビドュバディスコ フィーチャリング ウィズ サー・サイコ・セクシー",
+   "ミュージック ファイター",
+   "イロトリドリ ノ セカイ",
+   "散歩道",
+   "BATHROOM",
+   "ランチ イン サバンナ",
+   "ジーザス!ジーザス!",
+   "ステキなうた",
+   "ナチュラル ビュウティ '98",
+   "手紙をかくよ",
+   "グッバイ",
+   "LOVER SOUL"
+  ],
+  "1536309187": [
+   "ミュージック ファイター",
+   "ミュージック ファイター (ヒヨちゃんMIX)",
+   "ミュージック ファイター (Backing Track)"
+  ],
+  "1536280018": [
+   "散歩道",
+   "ステキなうた",
+   "散歩道 (Backing Track)"
+  ],
+  "1536279659": [
+   "LOVER SOUL",
+   "BATHROOM",
+   "LOVER SOUL (Backing Track)"
+  ],
+  "1536308887": [
+   "ラブリーベイベー",
+   "どうしよう Nagoya Special (Live Version)",
+   "ラブリーベイベー (Backing Track)"
+  ],
+  "1536208503": [
+   "BIRTHDAY  SONG",
+   "ラブリーベイベー",
+   "そばかす",
+   "KISSの温度",
+   "Happy?",
+   "Pinky  loves  him",
+   "くじら12号",
+   "クラシック",
+   "風に吹かれて",
+   "The  Great  Escape"
+  ],
+  "1536279854": [
+   "くじら12号",
+   "KISSの温度",
+   "くじら12号 (Backing Track)"
+  ],
+  "1536308864": [
+   "クラシック",
+   "おめでとう",
+   "クラシック (Backing Track)"
+  ],
+  "1536279553": [
+   "そばかす",
+   "ステレオ全開",
+   "そばかす バッキングトラック"
+  ],
+  "1536206506": [
+   "Miracle Night Diving",
+   "Over Drive",
+   "KYOTO",
+   "Little Miss Highway",
+   "あなたは生きている",
+   "ドキドキ",
+   "ステレオ全開",
+   "Oh! Can Not Angel",
+   "プラチナ",
+   "アネモネの恋",
+   "帰れない2人"
+  ],
+  "1536308551": [
+   "ドキドキ",
+   "夕暮れ",
+   "ドキドキ (Backing Track)"
+  ],
+  "1536308828": [
+   "Over Drive",
+   "エゴイスト・・・?",
+   "Over Drive (Backing Track)"
+  ],
+  "1536279004": [
+   "小さな頃から",
+   "自転車"
+  ],
+  "1536203838": [
+   "POPSTAR",
+   "どうしよう",
+   "Hello! Orange Sunshine",
+   "RADIO",
+   "Cheese \"PIZZA\"",
+   "小さな頃から",
+   "HYPER 90'S CHOCOLATE BOYFRIEND",
+   "キケンな2人 (Let's Go! \"DAIBUTSU\" MIX)",
+   "クリスマス",
+   "自転車",
+   "ダイナマイト"
+  ],
+  "1536278912": [
+   "Cheese \"PIZZA\"",
+   "クリスマス"
+  ],
+  "1536278687": [
+   "Hello! Orange Sunshine",
+   "RADIO"
+  ],
+  "1536278590": [
+   "DAYDREAM",
+   "キケンな2人"
+  ],
+  "1536199910": [
+   "JUDY IS A TANK GIRL",
+   "LOVE ME DO",
+   "SLAP DASH !",
+   "POWER OF LOVE",
+   "BLUE TEARS",
+   "BABY \"Q\"",
+   "彼女の大切なもの",
+   "LOLITA A-GO-GO",
+   "MAKE UP ONE'S MIND",
+   "DAYDREAM",
+   "あいたくて",
+   "GLAMOUR PUNKS"
+  ],
+  "1536309059": [
+   "BLUE TEARS",
+   "LOLITA A-GO-GO",
+   "BLUE TEARS (オリジナル・カラオケ)"
+  ],
+  "1536309457": [
+   "POWER OF LOVE",
+   "MAKE UP ONE'S MIND"
+  ]
+ },
+ "album_names": {
+  "573931230": "",
+  "1536308559": "",
+  "573927198": "",
+  "1536219039": "",
+  "1536219496": "",
+  "1536309123": "ラッキープール",
+  "1536309027": "",
+  "1536309152": "ひとつだけ",
+  "1536309147": "",
+  "1539275197": "",
+  "575493331": "",
+  "1536309170": "手紙をかくよ",
+  "1536280195": "イロトリドリ ノ セカイ",
+  "1536211751": "",
+  "1536309187": "ミュージック ファイター",
+  "1536280018": "散歩道",
+  "1536279659": "",
+  "1536308887": "ラブリーベイベー",
+  "1536208503": "",
+  "1536279854": "くじら12号",
+  "1536308864": "クラシック",
+  "1536279553": "そばかす",
+  "1536206506": "",
+  "1536308551": "ドキドキ",
+  "1536308828": "",
+  "1536279004": "小さな頃から/自転車",
+  "1536203838": "",
+  "1536278912": "Cheese“PIZZA”/クリスマス",
+  "1536278687": "",
+  "1536278590": "DAY DREAM/キケンな2人",
+  "1536199910": "",
+  "1536309059": "",
+  "1536309457": ""
+ },
+ "deezer_tried": "2026-12-18"
+}

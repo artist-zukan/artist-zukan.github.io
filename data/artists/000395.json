@@ -39,6 +39,16 @@
    "title": "LOVE SONGS 4 YOU",
    "kind": "EP",
    "date": "2008-02-14"
+  },
+  {
+   "title": "BEST WiSHES",
+   "kind": "Album",
+   "date": "2006-02-08"
+  },
+  {
+   "title": "THE COMPLETE COLLECTION OF I WiSH",
+   "kind": "Album",
+   "date": "2008-02-14"
   }
  ],
  "units": [
@@ -102,19 +112,30 @@
    ]
   },
   {
+   "title": "THE COMPLETE COLLECTION OF I WiSH",
+   "kind": "Album",
+   "date": "2008-02-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-complete-collection-of-i-wish/1537055927"
+    }
+   ]
+  },
+  {
    "title": "LOVE SONGS 4 YOU",
    "kind": "EP",
    "date": "2008-02-14",
    "links": []
   },
   {
-   "title": "THE COMPLETE COLLECTION OF I WiSH",
+   "title": "BEST WiSHES",
    "kind": "Album",
-   "date": "2008-01-01",
+   "date": "2006-02-08",
    "links": [
     {
      "type": "apple",
-     "url": "https://music.apple.com/jp/album/the-complete-collection-of-i-wish/1537055927"
+     "url": "https://music.apple.com/jp/album/best-wishes/1537232762"
     }
    ]
   },
@@ -167,17 +188,6 @@
     {
      "type": "apple",
      "url": "https://music.apple.com/jp/album/%E4%BC%9D%E3%81%88%E3%81%9F%E3%81%84%E8%A8%80%E8%91%89-%E6%B6%99%E3%81%AE%E3%81%8A%E3%81%A1%E3%82%8B%E5%A0%B4%E6%89%80/1537270994"
-    }
-   ]
-  },
-  {
-   "title": "BEST WiSHES",
-   "kind": "Album",
-   "date": "2003-01-01",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/best-wishes/1537232762"
     }
    ]
   }

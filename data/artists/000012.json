@@ -908,7 +908,7 @@
    "links": []
   }
  ],
- "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174c655f8d3d60b0e4562c9811d",
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174c655f8d3d60b0e4562c9811d",
  "links": [
   {
    "type": "official",
@@ -2860,5 +2860,28 @@
   "松本隆": "06a8c77c-9151-4be8-9968-7cce63dc634a",
   "斎藤ネコ": "e2874a89-1e0d-44d5-a256-07496b0c9f6e"
  },
- "credits_tried": "2026-12-17"
+ "credits_tried": "2026-12-17",
+ "units": [
+  {
+   "name": "JUDY AND MARY",
+   "page": "JUDY AND MARY",
+   "about": "YUKIさんがボーカルをつとめたロックバンド。2001年に解散。"
+  },
+  {
+   "name": "Chara+YUKI",
+   "page": "Chara",
+   "about": "Charaさんとの2人組。2020年にミニアルバム「echo」を出した。"
+  },
+  {
+   "name": "Mean Machine",
+   "about": "Charaさんたちとのバンド。YUKIさんはドラム。",
+   "links": [
+    "https://music.apple.com/jp/artist/1508169591"
+   ]
+  }
+ ],
+ "submitted_links": [],
+ "fixed": {
+  "name": "YUKI"
+ }
 }

@@ -1,0 +1,277 @@
+{
+ "id": 412,
+ "added": "2026-12-18",
+ "genres": [
+  "ssw"
+ ],
+ "works": [
+  "とっておきの瞬間",
+  "風がちがう",
+  "告白",
+  "笑わない恋人"
+ ],
+ "extra_works": [
+  {
+   "title": "とっておきの瞬間",
+   "kind": "Album",
+   "date": "1983-06-21"
+  },
+  {
+   "title": "風がちがう",
+   "kind": "Album",
+   "date": "1984"
+  },
+  {
+   "title": "告白",
+   "kind": "Album",
+   "date": "1985"
+  },
+  {
+   "title": "笑わない恋人",
+   "kind": "Album",
+   "date": "1985"
+  },
+  {
+   "title": "少しだけ愛が足りない",
+   "kind": "Album",
+   "date": "1986-12"
+  },
+  {
+   "title": "あなたが大好き",
+   "kind": "Album",
+   "date": "1990-11-21"
+  },
+  {
+   "title": "彼女",
+   "kind": "Album",
+   "date": "1991"
+  },
+  {
+   "title": "My dear",
+   "kind": "Album",
+   "date": "1991"
+  },
+  {
+   "title": "天国より高いとこ行こうよ",
+   "kind": "Album",
+   "date": "1993"
+  }
+ ],
+ "ended": true,
+ "submitted_links": [
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/282766379"
+  },
+  {
+   "type": "official",
+   "url": "https://troubadour.tokyo/info/discography-title/discography-title"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/TARAKO"
+  }
+ ],
+ "fixed": {
+  "name": "TARAKO",
+  "kana": "たらこ",
+  "pref": "群馬県"
+ },
+ "name": "TARAKO",
+ "kana": "たらこ",
+ "pref": "群馬県",
+ "releases": [
+  {
+   "title": "天国より高いとこ行こうよ",
+   "kind": "Album",
+   "date": "1993",
+   "links": []
+  },
+  {
+   "title": "彼女",
+   "kind": "Album",
+   "date": "1991",
+   "links": []
+  },
+  {
+   "title": "My dear",
+   "kind": "Album",
+   "date": "1991",
+   "links": []
+  },
+  {
+   "title": "あなたが大好き",
+   "kind": "Album",
+   "date": "1990-11-21",
+   "links": []
+  },
+  {
+   "title": "Sukoshidake Ai ga Tarinai",
+   "kind": "Album",
+   "date": "1986-12-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sukoshidake-ai-ga-tarinai/1828854685"
+    }
+   ]
+  },
+  {
+   "title": "少しだけ愛が足りない",
+   "kind": "Album",
+   "date": "1986-12",
+   "links": []
+  },
+  {
+   "title": "笑わない恋人",
+   "kind": "Album",
+   "date": "1985",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%AC%91%E3%82%8F%E3%81%AA%E3%81%84%E6%81%8B%E4%BA%BA/1650884719"
+    }
+   ]
+  },
+  {
+   "title": "告白",
+   "kind": "Album",
+   "date": "1985",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%91%8A%E7%99%BD/1650893402"
+    }
+   ]
+  },
+  {
+   "title": "風がちがう",
+   "kind": "Album",
+   "date": "1984",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%A2%A8%E3%81%8C%E3%81%A1%E3%81%8C%E3%81%86/1650895232"
+    }
+   ]
+  },
+  {
+   "title": "夢みるワンダーランド",
+   "kind": "Single",
+   "date": "1983-10-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%A2%E3%81%BF%E3%82%8B%E3%83%AF%E3%83%B3%E3%83%80%E3%83%BC%E3%83%A9%E3%83%B3%E3%83%89-single/1650886594"
+    }
+   ]
+  },
+  {
+   "title": "とっておきの瞬間",
+   "kind": "Album",
+   "date": "1983-06-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%A8%E3%81%A3%E3%81%A6%E3%81%8A%E3%81%8D%E3%81%AE%E7%9E%AC%E9%96%93/1650898838"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "https://troubadour.tokyo/info/discography-title/discography-title"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/282766379"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/12541218"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/TARAKO"
+  }
+ ],
+ "updated": "2026-12-18",
+ "tracks": {
+  "1828854685": [
+   "Prologue～めざめ～",
+   "やさしさの断片",
+   "悪い夢",
+   "再愛",
+   "廃墟幻想",
+   "ルール",
+   "彼女の場合",
+   "ひとり遊び",
+   "Mama Don't Cry",
+   "夢"
+  ],
+  "1650884719": [
+   "風がちがう",
+   "あいつ",
+   "Only Good-bye",
+   "九月の風にのせて",
+   "Dream On Dream",
+   "蒼色のキャンバス",
+   "たそがれ",
+   "ドッペル・ゲンガー ～私に微笑むわ・た・し～",
+   "防波堤"
+  ],
+  "1650893402": [
+   "鏡の向こう側",
+   "心傷風景",
+   "さ・び・し・い",
+   "終止符",
+   "ブルースはららばい",
+   "季節風",
+   "だけど・きっと",
+   "恋人",
+   "とっておきの時間",
+   "翼のない鳥"
+  ],
+  "1650895232": [
+   "Bye-bye teen",
+   "my tear",
+   "Hold me please",
+   "恋人芝居",
+   "想い出にしないで",
+   "かわいい女で",
+   "ハスキーボイス",
+   "マ・リ・ア",
+   "いつかlost love",
+   "愛しすぎて ごめんネ"
+  ],
+  "1650886594": [
+   "夢みるワンダーランド",
+   "ナゾナゾ夢の国"
+  ],
+  "1650898838": [
+   "あなただけの夏",
+   "だから♡お手あげ",
+   "again・・・・",
+   "時にはハッピィドリーム",
+   "For You",
+   "雨の糸を紡いで",
+   "Lonely Doll",
+   "ら・す・と・デート",
+   "キラキラ星のDoll Dancing",
+   "泣いてみようか"
+  ]
+ },
+ "album_names": {
+  "1828854685": "少しだけ愛が足りない",
+  "1650884719": "笑わない恋人",
+  "1650893402": "告白",
+  "1650895232": "風がちがう",
+  "1650886594": "夢みるワンダーランド",
+  "1650898838": "とっておきの瞬間"
+ },
+ "deezer_tried": "2026-12-18",
+ "deezer_id": 12541218,
+ "jp_titles": {},
+ "icon": ""
+}

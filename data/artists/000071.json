@@ -46,5 +46,37 @@
  ],
  "updated": "2026-12-17",
  "deezer_tried": "2026-12-16",
- "apple_tried": "2026-12-17"
+ "apple_tried": "2026-12-17",
+ "bands": [
+  {
+   "name": "L’Arc〜en〜Ciel",
+   "mbid": "62b61409-d13e-4281-9e3f-06941c2c5f5f",
+   "member": true,
+   "ended": false
+  },
+  {
+   "name": "SONS OF ALL PUSSYS",
+   "mbid": "a6bd68bd-bf3f-4e91-a702-b348e1b8ff70",
+   "member": true,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {},
+  "songs": {
+   "emp": {
+    "作曲": [
+     "ミヤ"
+    ],
+    "作詞": [
+     "逹瑯"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "ミヤ": "e361db5b-1048-4793-8df1-572675205a26",
+  "逹瑯": "c433a18f-629f-47c1-9e8a-bc703a74be2f"
+ },
+ "credits_tried": "2026-12-18"
 }

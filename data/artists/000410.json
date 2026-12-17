@@ -1,0 +1,1877 @@
+{
+ "id": 410,
+ "added": "2026-12-18",
+ "genres": [
+  "ssw"
+ ],
+ "works": [
+  "Junior Sweet",
+  "Sweet",
+  "Adorable"
+ ],
+ "units": [
+  {
+   "name": "Chara+YUKI",
+   "about": "YUKIさんとの2人組。1999年に「愛の火 3つ オレンジ」、2020年にミニアルバム「echo」を出した。"
+  },
+  {
+   "name": "Mean Machine",
+   "about": "YUKIさん、ちわきまゆみさん、伊藤歩さん、YUKARIEさんとのバンド。Charaさんはドラム。",
+   "links": [
+    "https://music.apple.com/jp/artist/1508169591"
+   ]
+  },
+  {
+   "name": "YEN TOWN BAND",
+   "about": "映画「スワロウテイル」から生まれたバンドのボーカル。"
+  }
+ ],
+ "submitted_links": [
+  {
+   "type": "official",
+   "url": "https://charaweb.net/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/Chara_xxx_"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/chara_official_/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/@Chara_official"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/Chara.Official"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/2v3eFzDOUnyWP1drW2dPTp"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/CHARA"
+  }
+ ],
+ "fixed": {
+  "name": "Chara",
+  "kana": "ちゃら",
+  "pref": "埼玉県"
+ },
+ "name": "Chara",
+ "kana": "ちゃら",
+ "pref": "埼玉県",
+ "apple_ids": [
+  186896796
+ ],
+ "releases": [
+  {
+   "title": "Adorable",
+   "kind": "Single",
+   "date": "2026-07-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/adorable-single/6786673174"
+    }
+   ]
+  },
+  {
+   "title": "背中にリボン",
+   "kind": "Single",
+   "date": "2026-02-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%83%8C%E4%B8%AD%E3%81%AB%E3%83%AA%E3%83%9C%E3%83%B3-single/1872968372"
+    }
+   ]
+  },
+  {
+   "title": "echo (deluxe edition)",
+   "kind": "Album",
+   "date": "2026-02-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/echo-deluxe-edition/1872889488"
+    }
+   ]
+  },
+  {
+   "title": "The Love Songs of Chara \"Lush Life\"",
+   "kind": "Album",
+   "date": "2025-11-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-love-songs-of-chara-lush-life/1849591974"
+    }
+   ]
+  },
+  {
+   "title": "Lush Life",
+   "kind": "Single",
+   "date": "2025-09-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lush-life-single/1837603014"
+    }
+   ]
+  },
+  {
+   "title": "angel",
+   "kind": "Single",
+   "date": "2024-11-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/angel-single/1779456098"
+    }
+   ]
+  },
+  {
+   "title": "ohhh!",
+   "kind": "Single",
+   "date": "2023-06-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ohhh-single/1689182690"
+    }
+   ]
+  },
+  {
+   "title": "billboard classics Chara 30th ANNIVERSARY Premium Symphonic Concert 2022: Chara's Time Machine",
+   "kind": "Album",
+   "date": "2023-06-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/billboard-classics-chara-30th-anniversary-premium-symphonic/1689183644"
+    }
+   ]
+  },
+  {
+   "title": "A.O.U",
+   "kind": "EP",
+   "date": "2022-11-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/a-o-u-ep/1647732696"
+    }
+   ]
+  },
+  {
+   "title": "Inner Peace",
+   "kind": "EP",
+   "date": "2020-12-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/inner-peace-ep/1540397165"
+    }
+   ]
+  },
+  {
+   "title": "echo",
+   "kind": "Album",
+   "date": "2020-02-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/echo/1538135962"
+    }
+   ]
+  },
+  {
+   "title": "楽しい蹴伸び",
+   "kind": "Single",
+   "date": "2020-01-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%A5%BD%E3%81%97%E3%81%84%E8%B9%B4%E4%BC%B8%E3%81%B3-single/1538153868"
+    }
+   ]
+  },
+  {
+   "title": "愛する時",
+   "kind": "Single",
+   "date": "2019-12-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%84%9B%E3%81%99%E3%82%8B%E6%99%82-single/1489701481"
+    }
+   ]
+  },
+  {
+   "title": "Sweet Night Fever",
+   "kind": "Single",
+   "date": "2019-02-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sweet-night-fever-single/1451014833"
+    }
+   ]
+  },
+  {
+   "title": "Baby Bump",
+   "kind": "Album",
+   "date": "2018-12-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/baby-bump/1445626134"
+    }
+   ]
+  },
+  {
+   "title": "勝手に流れる涙が好きよ",
+   "kind": "Single",
+   "date": "2017-10-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%8B%9D%E6%89%8B%E3%81%AB%E6%B5%81%E3%82%8C%E3%82%8B%E6%B6%99%E3%81%8C%E5%A5%BD%E3%81%8D%E3%82%88-single/1536497339"
+    }
+   ]
+  },
+  {
+   "title": "Sympathy",
+   "kind": "Album",
+   "date": "2017-05-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sympathy/1538159284"
+    }
+   ]
+  },
+  {
+   "title": "Sweet Sunshine",
+   "kind": "Single",
+   "date": "2016-12-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sweet-sunshine-single/1536495125"
+    }
+   ]
+  },
+  {
+   "title": "Naked & Sweet",
+   "kind": "Album",
+   "date": "2016-11-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/naked-sweet/1536470230"
+    }
+   ]
+  },
+  {
+   "title": "Secret Garden",
+   "kind": "Album",
+   "date": "2015-03-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/secret-garden/1538165149"
+    }
+   ]
+  },
+  {
+   "title": "Rainbow",
+   "kind": "Single",
+   "date": "2015-03-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rainbow-single/1536489356"
+    }
+   ]
+  },
+  {
+   "title": "せつなくてごめんね",
+   "kind": "Single",
+   "date": "2014-09-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%9B%E3%81%A4%E3%81%AA%E3%81%8F%E3%81%A6%E3%81%94%E3%82%81%E3%82%93%E3%81%AD-single/1536489668"
+    }
+   ]
+  },
+  {
+   "title": "ラッキーガール",
+   "kind": "Single",
+   "date": "2014-07-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%A9%E3%83%83%E3%82%AD%E3%83%BC%E3%82%AC%E3%83%BC%E3%83%AB-single/1536488750"
+    }
+   ]
+  },
+  {
+   "title": "恋文",
+   "kind": "Single",
+   "date": "2013-12-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%81%8B%E6%96%87-single/1536449517"
+    }
+   ]
+  },
+  {
+   "title": "JEWEL",
+   "kind": "Album",
+   "date": "2013-11-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/jewel/1538790383"
+    }
+   ]
+  },
+  {
+   "title": "Swallowtail Butterfly〜あいのうた〜 (JEWEL ver.)",
+   "kind": "Single",
+   "date": "2013-11-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/swallowtail-butterfly-%E3%81%82%E3%81%84%E3%81%AE%E3%81%86%E3%81%9F-jewel-ver-single/1536487084"
+    }
+   ]
+  },
+  {
+   "title": "hug",
+   "kind": "Single",
+   "date": "2013-06-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hug-single/1536445456"
+    }
+   ]
+  },
+  {
+   "title": "Happy Birthday to You -アカペラver.-",
+   "kind": "Single",
+   "date": "2012-12-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/happy-birthday-to-you-%E3%82%A2%E3%82%AB%E3%83%9A%E3%83%A9ver-single/1536483259"
+    }
+   ]
+  },
+  {
+   "title": "Cocoon",
+   "kind": "Album",
+   "date": "2012-10-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cocoon/1536439493"
+    }
+   ]
+  },
+  {
+   "title": "蝶々結び",
+   "kind": "Single",
+   "date": "2012-10-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%9D%B6%E3%80%85%E7%B5%90%E3%81%B3-single/1536438901"
+    }
+   ]
+  },
+  {
+   "title": "プラネット",
+   "kind": "Single",
+   "date": "2012-08-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%97%E3%83%A9%E3%83%8D%E3%83%83%E3%83%88-single/1536436889"
+    }
+   ]
+  },
+  {
+   "title": "オルタナ・ガールフレンド",
+   "kind": "Single",
+   "date": "2012-06-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AA%E3%83%AB%E3%82%BF%E3%83%8A-%E3%82%AC%E3%83%BC%E3%83%AB%E3%83%95%E3%83%AC%E3%83%B3%E3%83%89-single/1536434300"
+    }
+   ]
+  },
+  {
+   "title": "うたかた",
+   "kind": "Album",
+   "date": "2011-11-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%86%E3%81%9F%E3%81%8B%E3%81%9F/1592637273"
+    }
+   ]
+  },
+  {
+   "title": "Dark Candy",
+   "kind": "Album",
+   "date": "2011-04-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dark-candy/1443307292"
+    }
+   ]
+  },
+  {
+   "title": "Very Special",
+   "kind": "Album",
+   "date": "2011-01-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/very-special/1443721705"
+    }
+   ]
+  },
+  {
+   "title": "Carol",
+   "kind": "Album",
+   "date": "2009-12-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/carol/1443341198"
+    }
+   ]
+  },
+  {
+   "title": "Kataomoi",
+   "kind": "Single",
+   "date": "2009-11-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kataomoi-single/1444899996"
+    }
+   ]
+  },
+  {
+   "title": "Breaking Hearts",
+   "kind": "Single",
+   "date": "2009-07-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/breaking-hearts-single/1445146088"
+    }
+   ]
+  },
+  {
+   "title": "Kiss",
+   "kind": "EP",
+   "date": "2008-09-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kiss-ep/1443289979"
+    }
+   ]
+  },
+  {
+   "title": "Honey",
+   "kind": "Album",
+   "date": "2008-06-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/honey/1478865183"
+    }
+   ]
+  },
+  {
+   "title": "Trophy",
+   "kind": "Single",
+   "date": "2008-01-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/trophy-single/1445124435"
+    }
+   ]
+  },
+  {
+   "title": "Bokuno Kotowo Shitte",
+   "kind": "Single",
+   "date": "2007-11-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bokuno-kotowo-shitte-single/1445315768"
+    }
+   ]
+  },
+  {
+   "title": "Sugar Hunter 〜THE BEST LOVE SONGS OF CHARA〜",
+   "kind": "Album",
+   "date": "2007-09-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sugar-hunter-the-best-love-songs-of-chara/1536255281"
+    }
+   ]
+  },
+  {
+   "title": "Cherry Cherry",
+   "kind": "EP",
+   "date": "2007-08-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cherry-cherry-ep/1445115780"
+    }
+   ]
+  },
+  {
+   "title": "Union",
+   "kind": "Album",
+   "date": "2007-02-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/union/1478823877"
+    }
+   ]
+  },
+  {
+   "title": "Fantasy",
+   "kind": "EP",
+   "date": "2007-01-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fantasy-ep/1445287592"
+    }
+   ]
+  },
+  {
+   "title": "Crazy for You",
+   "kind": "Single",
+   "date": "2006-11-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/crazy-for-you-single/1445294993"
+    }
+   ]
+  },
+  {
+   "title": "Sekai",
+   "kind": "Single",
+   "date": "2006-09-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sekai-single/1445311011"
+    }
+   ]
+  },
+  {
+   "title": "Love Me",
+   "kind": "Single",
+   "date": "2005-08-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-me-single/1846644394"
+    }
+   ]
+  },
+  {
+   "title": "A Scenery Like Me",
+   "kind": "Album",
+   "date": "2004-02-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/a-scenery-like-me/1536226993"
+    }
+   ]
+  },
+  {
+   "title": "夜明けまえ",
+   "kind": "Album",
+   "date": "2003-03-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%9C%E6%98%8E%E3%81%91%E3%81%BE%E3%81%88/1536223757"
+    }
+   ]
+  },
+  {
+   "title": "みえるわ",
+   "kind": "Single",
+   "date": "2003-02-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%BF%E3%81%88%E3%82%8B%E3%82%8F-single/1536223319"
+    }
+   ]
+  },
+  {
+   "title": "初恋",
+   "kind": "Single",
+   "date": "2002-10-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%88%9D%E6%81%8B-single/1536222342"
+    }
+   ]
+  },
+  {
+   "title": "ボクにうつして",
+   "kind": "Single",
+   "date": "2001-10-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%9C%E3%82%AF%E3%81%AB%E3%81%86%E3%81%A4%E3%81%97%E3%81%A6-single/1536220782"
+    }
+   ]
+  },
+  {
+   "title": "マドリガル",
+   "kind": "Album",
+   "date": "2001-07-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%9E%E3%83%89%E3%83%AA%E3%82%AC%E3%83%AB/1538959096"
+    }
+   ]
+  },
+  {
+   "title": "Skirt",
+   "kind": "Single",
+   "date": "2001-07-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/skirt-single/1536219587"
+    }
+   ]
+  },
+  {
+   "title": "レモンキャンディ",
+   "kind": "Single",
+   "date": "2001-04-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%AC%E3%83%A2%E3%83%B3%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%87%E3%82%A3-single/1536219546"
+    }
+   ]
+  },
+  {
+   "title": "Caramel Milk -The Best of Chara-",
+   "kind": "Album",
+   "date": "2000-11-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/caramel-milk-the-best-of-chara/1539156004"
+    }
+   ]
+  },
+  {
+   "title": "大切をきずくもの",
+   "kind": "Single",
+   "date": "2000-10-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%A7%E5%88%87%E3%82%92%E3%81%8D%E3%81%9A%E3%81%8F%E3%82%82%E3%81%AE-single/1536309704"
+    }
+   ]
+  },
+  {
+   "title": "月と甘い涙",
+   "kind": "Single",
+   "date": "2000-08-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%9C%88%E3%81%A8%E7%94%98%E3%81%84%E6%B6%99-single/1536309683"
+    }
+   ]
+  },
+  {
+   "title": "LIVE 97-99 MOOD",
+   "kind": "Album",
+   "date": "2000-03-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/live-97-99-mood/1536215721"
+    }
+   ]
+  },
+  {
+   "title": "愛の火 3つ オレンジ",
+   "kind": "Single",
+   "date": "1999-11-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%84%9B%E3%81%AE%E7%81%AB-3%E3%81%A4-%E3%82%AA%E3%83%AC%E3%83%B3%E3%82%B8-single/1536308840"
+    }
+   ]
+  },
+  {
+   "title": "Strange fruits",
+   "kind": "Album",
+   "date": "1999-03-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/strange-fruits/1536213292"
+    }
+   ]
+  },
+  {
+   "title": "70%-夕暮れのうた",
+   "kind": "Single",
+   "date": "1999-02-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/70-%E5%A4%95%E6%9A%AE%E3%82%8C%E3%81%AE%E3%81%86%E3%81%9F-single/1536311126"
+    }
+   ]
+  },
+  {
+   "title": "光と私",
+   "kind": "Single",
+   "date": "1998-10-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%85%89%E3%81%A8%E7%A7%81-single/1536280300"
+    }
+   ]
+  },
+  {
+   "title": "Duca",
+   "kind": "Single",
+   "date": "1998-07-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/duca-single/1536280147"
+    }
+   ]
+  },
+  {
+   "title": "ミルク",
+   "kind": "Single",
+   "date": "1997-11-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%9F%E3%83%AB%E3%82%AF-single/1536279887"
+    }
+   ]
+  },
+  {
+   "title": "Junior Sweet",
+   "kind": "Album",
+   "date": "1997-09-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/junior-sweet/1528933971"
+    }
+   ]
+  },
+  {
+   "title": "タイムマシーン",
+   "kind": "Single",
+   "date": "1997-07-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%BF%E3%82%A4%E3%83%A0%E3%83%9E%E3%82%B7%E3%83%BC%E3%83%B3-single/1536279626"
+    }
+   ]
+  },
+  {
+   "title": "やさしい気持ち",
+   "kind": "Single",
+   "date": "1997-04-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%84%E3%81%95%E3%81%97%E3%81%84%E6%B0%97%E6%8C%81%E3%81%A1-single/1536279648"
+    }
+   ]
+  },
+  {
+   "title": "CHARA THE BEST BABY BABY BABY xxx",
+   "kind": "Album",
+   "date": "1995-10-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/chara-the-best-baby-baby-baby-xxx/1536309250"
+    }
+   ]
+  },
+  {
+   "title": "THE SINGLES RE-MIXED",
+   "kind": "Single",
+   "date": "1995-09-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-singles-re-mixed-single/1536205257"
+    }
+   ]
+  },
+  {
+   "title": "Tiny Tiny Tiny",
+   "kind": "Single",
+   "date": "1995-07-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tiny-tiny-tiny-single/1536279271"
+    }
+   ]
+  },
+  {
+   "title": "Happy Toy",
+   "kind": "Album",
+   "date": "1994-10-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/happy-toy/1536203139"
+    }
+   ]
+  },
+  {
+   "title": "あたしなんで抱きしめたいんだろう?",
+   "kind": "Single",
+   "date": "1994-09-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%81%9F%E3%81%97%E3%81%AA%E3%82%93%E3%81%A7%E6%8A%B1%E3%81%8D%E3%81%97%E3%82%81%E3%81%9F%E3%81%84%E3%82%93%E3%81%A0%E3%82%8D%E3%81%86-single/1536278825"
+    }
+   ]
+  },
+  {
+   "title": "罪深く愛してよ",
+   "kind": "Single",
+   "date": "1994-05-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%BD%AA%E6%B7%B1%E3%81%8F%E6%84%9B%E3%81%97%E3%81%A6%E3%82%88-single/1536278517"
+    }
+   ]
+  },
+  {
+   "title": "Gifted Child",
+   "kind": "Single",
+   "date": "1993-11-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/gifted-child-single/1536278414"
+    }
+   ]
+  },
+  {
+   "title": "恋をした",
+   "kind": "Single",
+   "date": "1993-09-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%81%8B%E3%82%92%E3%81%97%E3%81%9F-single/1536309903"
+    }
+   ]
+  },
+  {
+   "title": "Violet Blue",
+   "kind": "Album",
+   "date": "1993-09-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/violet-blue/1536309337"
+    }
+   ]
+  },
+  {
+   "title": "シャーロットの贈り物",
+   "kind": "Single",
+   "date": "1993-05-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B7%E3%83%A3%E3%83%BC%E3%83%AD%E3%83%83%E3%83%88%E3%81%AE%E8%B4%88%E3%82%8A%E7%89%A9-single/1536309545"
+    }
+   ]
+  },
+  {
+   "title": "無人島に私をもっていって・・・",
+   "kind": "Single",
+   "date": "1993-03-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%84%A1%E4%BA%BA%E5%B3%B6%E3%81%AB%E7%A7%81%E3%82%92%E3%82%82%E3%81%A3%E3%81%A6%E3%81%84%E3%81%A3%E3%81%A6-single/1536309931"
+    }
+   ]
+  },
+  {
+   "title": "愛の自爆装置",
+   "kind": "Single",
+   "date": "1992-11-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%84%9B%E3%81%AE%E8%87%AA%E7%88%86%E8%A3%85%E7%BD%AE-single/1536309923"
+    }
+   ]
+  },
+  {
+   "title": "Soul Kiss",
+   "kind": "Album",
+   "date": "1992-09-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/soul-kiss/1536309281"
+    }
+   ]
+  },
+  {
+   "title": "大きな地震がきたって",
+   "kind": "Single",
+   "date": "1992-07-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%A7%E3%81%8D%E3%81%AA%E5%9C%B0%E9%9C%87%E3%81%8C%E3%81%8D%E3%81%9F%E3%81%A3%E3%81%A6-single/1536309998"
+    }
+   ]
+  },
+  {
+   "title": "No Toy (Re-mix)",
+   "kind": "Single",
+   "date": "1992-04-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/no-toy-re-mix-single/1536309945"
+    }
+   ]
+  },
+  {
+   "title": "Sweet",
+   "kind": "Album",
+   "date": "1992-01-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sweet/1536309268"
+    }
+   ]
+  },
+  {
+   "title": "Heaven",
+   "kind": "Single",
+   "date": "1991-09-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/heaven-single/1536309906"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174b1b382939c12ab77d8c3a964",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://charaweb.net/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/Chara_xxx_"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/chara_official_/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/Chara.Official"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/@Chara_official"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/2v3eFzDOUnyWP1drW2dPTp"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/186896796"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/10451"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/CHARA"
+  }
+ ],
+ "updated": "2026-12-18",
+ "tracks": {
+  "6786673174": [
+   "Adorable",
+   "Adorable(Karaoke)"
+  ],
+  "1872968372": [
+   "背中にリボン",
+   "鳥のブローチ (小袋成彬 Remix)",
+   "echo (Qiezi Mabo Remix)"
+  ],
+  "1872889488": [
+   "愛の火 3つ オレンジ(2020version)",
+   "You! You! You!",
+   "ひとりかもねむ",
+   "楽しい蹴伸び",
+   "YOPPITE",
+   "鳥のブローチ",
+   "Night Track",
+   "echo",
+   "鳥のブローチ (小袋成彬 Remix)",
+   "echo (Qiezi Mabo Remix)"
+  ],
+  "1849591974": [
+   "Junior Sweet",
+   "No Toy",
+   "Duca",
+   "月と甘い涙",
+   "キャラメルミルク",
+   "やさしい気持ち",
+   "スーパーセンチメンタル",
+   "初恋",
+   "kiss",
+   "ミスターロンリー",
+   "ミルク",
+   "面影",
+   "Break These Chain",
+   "Violet Blue",
+   "僕は残像",
+   "小さなお家",
+   "大切をきずくもの",
+   "あれはね",
+   "Swallowtail Butterfly ～あいのうた～ (REMASTERED 2015)",
+   "タイムマシーン",
+   "70%-夕暮れのうた",
+   "レモンキャンディ",
+   "しましまのバンビ",
+   "Tiny Tiny Tiny",
+   "みえるわ",
+   "Love me",
+   "A・O・U",
+   "Stars☆☆☆",
+   "才能の杖",
+   "Lush Life"
+  ],
+  "1837603014": [
+   "Lush Life",
+   "僕は残像"
+  ],
+  "1779456098": [
+   "angel"
+  ],
+  "1689182690": [
+   "ohhh!",
+   "ohhh! (Instrumental)"
+  ],
+  "1689183644": [
+   "あれはね [Orchestra] (Live 2022)",
+   "Break These Chain (Live 2022)",
+   "花の夢 (Live 2022)",
+   "しましまのバンビ (Live 2022)",
+   "片想い (Live 2022)",
+   "ミルク (Live 2022)",
+   "KILIG (Live 2022)",
+   "才能の杖 (Live 2022)",
+   "月と甘い涙 (Live 2022)",
+   "やさしい気持ち (Live 2022)",
+   "タイムマシーン (Live 2022)",
+   "Junior Sweet (Live 2022)",
+   "Swallowtail Butterfly 〜あいのうた〜 (Live 2022)",
+   "あたしなんで抱きしめたいんだろう? (Live 2022)",
+   "Happy Toy (Live 2022)",
+   "Heaven (Live 2022)"
+  ],
+  "1647732696": [
+   "A・O・U",
+   "面影",
+   "A・O・U (Instrumental)",
+   "面影 (Instrumental)"
+  ],
+  "1540397165": [
+   "Sing a Rainbow (Cover)",
+   "Imagination (Cover)",
+   "Snow (Cover)",
+   "Moon River (Cover)",
+   "Inner Peace",
+   "とてもあいしてる"
+  ],
+  "1538135962": [
+   "愛の火 3つ オレンジ(2020version)",
+   "You! You! You!",
+   "ひとりかもねむ",
+   "楽しい蹴伸び",
+   "YOPPITE",
+   "鳥のブローチ",
+   "Night Track",
+   "echo"
+  ],
+  "1538153868": [
+   "楽しい蹴伸び"
+  ],
+  "1489701481": [
+   "愛する時"
+  ],
+  "1451014833": [
+   "Sweet Night Fever"
+  ],
+  "1445626134": [
+   "Pink Cadillac",
+   "Chocolate Wrapping Paper",
+   "Baby Bump ~Intro~",
+   "Baby Bump",
+   "愛のヘブン",
+   "Twilight",
+   "Cheek to Cheek",
+   "Cat",
+   "赤いリンゴ",
+   "Everybody Look",
+   "小さな愛の工場"
+  ],
+  "1536497339": [
+   "勝手に流れる涙が好きよ"
+  ],
+  "1538159284": [
+   "Tiny Dancer",
+   "Stars☆☆☆",
+   "Sympathy",
+   "Mellow pink",
+   "Funk",
+   "Love pop",
+   "Herbie",
+   "Symphony (feat. mabanua)",
+   "Intimacy",
+   "Darling Tree",
+   "KILIG",
+   "Sweet Sunshine",
+   "小さなお家"
+  ],
+  "1536495125": [
+   "Sweet Sunshine"
+  ],
+  "1536470230": [
+   "No Toy",
+   "Break These Chain",
+   "Heaven",
+   "Sweet",
+   "No Promise",
+   "愛の自爆装置",
+   "恋をした",
+   "PRIVATE BEACH",
+   "Violet Blue",
+   "あたしなんで抱きしめたいんだろう?",
+   "罪深く愛してよ",
+   "いや",
+   "Happy Toy",
+   "Tiny Tiny Tiny",
+   "Swallowtail Butterfly 〜あいのうた〜",
+   "Sunday Park",
+   "上海ベイベ",
+   "ミルク",
+   "Junior Sweet",
+   "しましまのバンビ",
+   "タイムマシーン",
+   "やさしい気持ち",
+   "光と私",
+   "Duca",
+   "あたしはここよ",
+   "大切をきずくもの",
+   "月と甘い涙",
+   "レモンキャンディ",
+   "キャラメルミルク",
+   "スカート (Single Version)",
+   "初恋",
+   "みえるわ",
+   "世界 (JEWEL ver.)",
+   "ラブラドール",
+   "片想い",
+   "kiss",
+   "ボクのことを知って",
+   "FANTASY",
+   "call me",
+   "あいしたいな",
+   "才能の杖",
+   "蝶々結び",
+   "せつなくてごめんね",
+   "恋文",
+   "hug"
+  ],
+  "1538165149": [
+   "スーパーセンチメンタル",
+   "恋は目を閉じて",
+   "ひかりの匂い",
+   "Secret Garden",
+   "hug",
+   "はちみつ",
+   "恋は危険さ",
+   "ラッキーガール",
+   "不器用",
+   "愛が素敵なものに惹かれていくだけだよ",
+   "せつなくてごめんね",
+   "恋文",
+   "Rainbow"
+  ],
+  "1536489356": [
+   "Rainbow"
+  ],
+  "1536489668": [
+   "せつなくてごめんね"
+  ],
+  "1536488750": [
+   "ラッキーガール"
+  ],
+  "1536449517": [
+   "恋文",
+   "恋文 (Shinichi Osawa Remix)",
+   "恋文 (movie ver.)"
+  ],
+  "1538790383": [
+   "Swallowtail Butterfly〜あいのうた〜 (JEWEL ver.)",
+   "やさしい気持ち (Special Kiss ver.)",
+   "Junior Sweet (JEWEL ver.)",
+   "kiss (JEWEL ver.)",
+   "タイムマシーン (JEWEL ver.)",
+   "ミルク (JEWEL ver.)",
+   "しましまのバンビ (JEWEL ver.)",
+   "永遠を知らないか (JEWEL ver.)",
+   "話して尊いその未来のことを (JEWEL ver.)",
+   "月と甘い涙 (JEWEL ver.)",
+   "Break These Chain (JEWEL ver.)",
+   "世界 (JEWEL ver.)"
+  ],
+  "1536487084": [
+   "Swallowtail Butterfly〜あいのうた〜 (JEWEL ver.)"
+  ],
+  "1536445456": [
+   "hug",
+   "永遠",
+   "永遠 (1st demo ver.)"
+  ],
+  "1536483259": [
+   "Happy Birthday to You -アカペラver.-"
+  ],
+  "1536439493": [
+   "18",
+   "DADAAAN",
+   "オルタナ・ガールフレンド",
+   "Lita",
+   "木枯らしと歌う",
+   "Waiting for You",
+   "プラネット",
+   "蝶々結び",
+   "糸し糸しと言う心",
+   "特に",
+   "Cocoon",
+   "甘えてよ"
+  ],
+  "1536438901": [
+   "蝶々結び",
+   "Tiny Tiny Tiny  (2012年4月21日キューン20 イヤーズ&デイズ at LIQUIDROOM恵比寿)"
+  ],
+  "1536436889": [
+   "プラネット",
+   "しましまのバンビ (2012年4月21日キューン20 イヤーズ&デイズ at LIQUIDROOM恵比寿)"
+  ],
+  "1536434300": [
+   "オルタナ・ガールフレンド",
+   "大切をきずくもの (2012年2月17日 東京文化会館 小ホール)"
+  ],
+  "1592637273": [
+   "Feeling Feeling",
+   "Magic View",
+   "永遠を知らないか",
+   "Oshiete",
+   "真夜中の約束",
+   "わかんない",
+   "あいしたいな"
+  ],
+  "1443307292": [
+   "カウントダウン",
+   "ゆらしたがる",
+   "永遠の詩",
+   "Toy Soldier",
+   "Little bird",
+   "ここにいて",
+   "Rachel",
+   "ナイーブとイノセンス",
+   "Dark Candy",
+   "才能の杖"
+  ],
+  "1443721705": [
+   "片想い",
+   "ラブラドール",
+   "TROPHY (Album Version)",
+   "o-ri-on",
+   "ミスターロンリー",
+   "FANTASY",
+   "call me",
+   "マーマレード",
+   "エレガンス",
+   "ひこうき雲",
+   "breaking hearts",
+   "レモンティー",
+   "This is my car",
+   "I miss you",
+   "世界",
+   "卒業～一つずつ君は抱きしめて～ (Piano Ver.)",
+   "ミルク (Acoustic Ver. @ Billboard Live Tokyo 2010)"
+  ],
+  "1443341198": [
+   "Gift",
+   "breaking hearts",
+   "片想い",
+   "ひこうき雲",
+   "エレガンス",
+   "苦くて甘い",
+   "レモンティー",
+   "ミスターロンリー",
+   "LiLiCo",
+   "I miss you",
+   "眺めたい",
+   "CAROL"
+  ],
+  "1444899996": [
+   "片想い",
+   "元気を出して",
+   "片想い (instrumental)"
+  ],
+  "1445146088": [
+   "breaking hearts",
+   "守ってあげたい",
+   "breaking hearts (Instrumental)"
+  ],
+  "1443289979": [
+   "kiss",
+   "Tomorrow",
+   "Time After Time",
+   "Ya Ya(あの時代を忘れない)",
+   "きえる"
+  ],
+  "1478865183": [
+   "Sumire(Intro)",
+   "TROPHY (Album Version)",
+   "ラブラドール",
+   "Cherry Cherry",
+   "愛を憶える",
+   "マーマレード",
+   "ボクのことを知って",
+   "青いかけら",
+   "そして、僕が届かない",
+   "甘い辛い",
+   "泣き出しそう。",
+   "MAHA",
+   "call me"
+  ],
+  "1445124435": [
+   "TROPHY",
+   "星のラブレター",
+   "TROPHY(Instrumental) [Instrumental]"
+  ],
+  "1445315768": [
+   "ボクのことを知って",
+   "X’mas Spirit!",
+   "きよしこのよる"
+  ],
+  "1536255281": [
+   "しましまのバンビ",
+   "やさしい気持ち",
+   "レモンキャンディ",
+   "ミルク",
+   "愛の自爆装置",
+   "恋をした",
+   "大切をきずくもの",
+   "Happy Toy",
+   "大きな地震がきたって",
+   "Duca",
+   "スカート",
+   "Tiny Tiny Tiny",
+   "Junior Sweet",
+   "Break These Chain",
+   "月と甘い涙",
+   "タイムマシーン",
+   "Sweet",
+   "あれはね",
+   "70%-夕暮れのうた",
+   "罪深く愛してよ",
+   "あたしなんで抱きしめたいんだろう?",
+   "Heaven",
+   "初恋",
+   "Violet Blue"
+  ],
+  "1445115780": [
+   "Cherry Cherry",
+   "ぼくのともだち",
+   "そして僕は途方に暮れる",
+   "Cherry Cherry (Instrumental) [Instrumental]"
+  ],
+  "1478823877": [
+   "私を見つめて",
+   "FANTASY",
+   "Crazy for you",
+   "Tear drop",
+   "Boy",
+   "甘い甘い",
+   "o-ri-on",
+   "BACK",
+   "This is my car",
+   "世界",
+   "UNION",
+   "虹をわたる平和がきた"
+  ],
+  "1445287592": [
+   "Fantasy",
+   "Yes-No",
+   "FANTASY(Instrumental)"
+  ],
+  "1445294993": [
+   "Crazy For You",
+   "恋はみずいろ"
+  ],
+  "1445311011": [
+   "世界",
+   "甘い鳥",
+   "あなた"
+  ],
+  "1846644394": [
+   "Love me"
+  ],
+  "1536226993": [
+   "Break These Chain",
+   "あれはね",
+   "罪深く愛してよ",
+   "青",
+   "PRIVATE BEACH",
+   "No Promise",
+   "愛の飛行船",
+   "time after time",
+   "Happy Toy",
+   "うそつくのに慣れないで"
+  ],
+  "1536223757": [
+   "Beautiful Day",
+   "みえるわ",
+   "スウィーティー",
+   "初恋",
+   "神秘の家",
+   "うつくしい街",
+   "ハートの火をつけて",
+   "ハロー",
+   "オーシャン",
+   "心にこない",
+   "Beautiful Scarlet",
+   "I wanna freely love you"
+  ],
+  "1536223319": [
+   "みえるわ",
+   "sunlight"
+  ],
+  "1536222342": [
+   "初恋",
+   "心の水",
+   "ボクのスター"
+  ],
+  "1536220782": [
+   "ボクにうつして",
+   "LULU",
+   "イエローバルーン"
+  ],
+  "1538959096": [
+   "ボクにうつして",
+   "スカート",
+   "悲しみと美",
+   "キャラメルミルク",
+   "ため息の実",
+   "レモンキャンディ",
+   "この遊びを恋とわらって",
+   "心の木",
+   "TADD",
+   "ミシン",
+   "イエローバルーン",
+   "あたしのかわいい手",
+   "スカート (Single Version)"
+  ],
+  "1536219587": [
+   "スカート",
+   "あいしたいの"
+  ],
+  "1536219546": [
+   "レモンキャンディ",
+   "悲しみと美"
+  ],
+  "1539156004": [
+   "やさしい気持ち",
+   "大切をきずくもの",
+   "月と甘い涙",
+   "Junior Sweet",
+   "タイムマシーン",
+   "あたしはここよ",
+   "70%-夕暮れのうた",
+   "ミルク",
+   "しましまのバンビ",
+   "どこに行ったんだろう? あのバカは",
+   "Duca",
+   "光と私"
+  ],
+  "1536309704": [
+   "大切をきずくもの",
+   "月と甘い涙 (remix version)",
+   "大切をきずくもの (instrumental version)"
+  ],
+  "1536309683": [
+   "月と甘い涙",
+   "KANA (acoustic version)",
+   "月と甘い涙 (instrumental version)"
+  ],
+  "1536215721": [
+   "あたしはここよ (LIVE)",
+   "しましまのバンビ (LIVE)",
+   "Happy Toy (LIVE)",
+   "どこに行ったんだろう?あのバカは (LIVE)",
+   "オブラート (LIVE)",
+   "あの家に帰ろう (LIVE)",
+   "つたわって (LIVE)",
+   "青い鳥 (LIVE)",
+   "Swallowtail Butterfly  〜あいのうた〜 (LIVE)",
+   "Duca (LIVE)",
+   "うそつくのに慣れないで (LIVE)",
+   "私はかわいい人といわれたい (LIVE)",
+   "Break These Chain (LIVE)",
+   "ミルク (LIVE)",
+   "上海ベイベ (LIVE)",
+   "タイムマシーン (LIVE)",
+   "花の夢 (LIVE)",
+   "やさしい気持ち (LIVE)",
+   "Tiny Tiny Tiny (LIVE)"
+  ],
+  "1536308840": [
+   "愛の火 3つ オレンジ",
+   "愛の火 3つ オレンジ RE",
+   "愛の火 3つ オレンジ instrumental"
+  ],
+  "1536213292": [
+   "あたしはここよ",
+   "光と私",
+   "あの家に帰ろう",
+   "70%-夕暮れのうた",
+   "オブラート",
+   "Duca",
+   "女の子の部屋",
+   "あいしていると誠実に目に語れ",
+   "話して尊いその未来のことを",
+   "つたわって",
+   "なんでそんなことをさせるの?僕に"
+  ],
+  "1536311126": [
+   "70%-夕暮れのうた",
+   "小さな手のひら(ライブバージョン)"
+  ],
+  "1536280300": [
+   "光と私",
+   "TIMEMACHINE Acoustic Version"
+  ],
+  "1536280147": [
+   "Duca",
+   "Duca (Accoustic Version)"
+  ],
+  "1536279887": [
+   "ミルク",
+   "ミルク(Acoustic Version)"
+  ],
+  "1528933971": [
+   "ミルク",
+   "やさしい気持ち (しあわせ Version)",
+   "しましまのバンビ",
+   "私の名前はおバカさん",
+   "タイムマシーン",
+   "勝手にきた",
+   "どこに行ったんだろう? あのバカは",
+   "私はかわいい人といわれたい",
+   "Junior Sweet",
+   "花の夢",
+   "愛の絆",
+   "せつないもの"
+  ],
+  "1536279626": [
+   "タイムマシーン",
+   "私はかわいい人といわれたい (MURPHY'S JAZZ LOUNGE MIX)"
+  ],
+  "1536279648": [
+   "やさしい気持ち",
+   "Junior Sweet"
+  ],
+  "1536309250": [
+   "愛の自爆装置",
+   "あれはね",
+   "いや",
+   "Sweet",
+   "Violet Blue",
+   "シャーロットの贈り物 IN THE MIX",
+   "罪深く愛してよ",
+   "Happy Toy",
+   "Break These Chain",
+   "恋をした",
+   "あたしなんで抱きしめたいんだろう?",
+   "Heaven",
+   "Family",
+   "Tiny Tiny Tiny"
+  ],
+  "1536205257": [
+   "シャーロットの贈り物 IN THE MIX",
+   "あれはね IN THE MIX",
+   "愛の自爆装置 IN THE MIX"
+  ],
+  "1536279271": [
+   "Tiny Tiny Tiny",
+   "のうみそ Good  ハッピー"
+  ],
+  "1536203139": [
+   "BABY BABY",
+   "あたしなんで抱きしめたいんだろう?",
+   "いや",
+   "パパと見ていた",
+   "罪深く愛してよ",
+   "Happy Toy",
+   "まばたき",
+   "びしょぬれの",
+   "夢見る富士額",
+   "ひきとめられない"
+  ],
+  "1536278825": [
+   "あたしなんで抱きしめたいんだろう?",
+   "右手を私の右手の上に重ねて(Re"
+  ],
+  "1536278517": [
+   "罪深く愛してよ",
+   "まばたき"
+  ],
+  "1536278414": [
+   "Gifted Child",
+   "青い鳥"
+  ],
+  "1536309903": [
+   "恋をした",
+   "Ice Creame"
+  ],
+  "1536309337": [
+   "恋をした",
+   "Violet Blue",
+   "Gifted Child",
+   "PRIVATE BEACH",
+   "無人島に私をもっていって・・・",
+   "19 Lover",
+   "シャーロットの贈り物",
+   "Ice Creame",
+   "あなたと",
+   "青い鳥"
+  ],
+  "1536309545": [
+   "シャーロットの贈り物",
+   "PRIVATE BEACH"
+  ],
+  "1536309931": [
+   "無人島に私をもっていって・・・",
+   "・・・してちょうだい"
+  ],
+  "1536309923": [
+   "愛の自爆装置",
+   "愛のかたち"
+  ],
+  "1536309281": [
+   "SOUL KISS (Prologue)",
+   "あの時計の下で",
+   "大きな地震がきたって",
+   "あれはね",
+   "No Promise",
+   "なぜ笑ってるのかな",
+   "愛の自爆装置",
+   "SOUL KISS ×××+",
+   "Pain",
+   "右手を私の右手の上に重ねて",
+   "time after time"
+  ],
+  "1536309998": [
+   "大きな地震がきたって",
+   "No Promise"
+  ],
+  "1536309945": [
+   "No Toy (Peter Lorimer Re-mix)",
+   "Rainbow Gossip (Collage into Montage)",
+   "No Toy (Extended Mix)"
+  ],
+  "1536309268": [
+   "Rainbow Gossip",
+   "Heaven",
+   "うそつくのに慣れないで",
+   "Family",
+   "Sweet",
+   "X'mas",
+   "No Toy",
+   "あなたを追い越した",
+   "Break These Chain",
+   "女の子"
+  ],
+  "1536309906": [
+   "Heaven",
+   "X'mas"
+  ]
+ },
+ "album_names": {
+  "6786673174": "",
+  "1872968372": "背中にリボン",
+  "1872889488": "",
+  "1849591974": "",
+  "1837603014": "",
+  "1779456098": "",
+  "1689182690": "",
+  "1689183644": "",
+  "1647732696": "",
+  "1540397165": "",
+  "1538135962": "",
+  "1538153868": "楽しい蹴伸び",
+  "1489701481": "愛する時",
+  "1451014833": "",
+  "1445626134": "",
+  "1536497339": "勝手に流れる涙が好きよ",
+  "1538159284": "",
+  "1536495125": "",
+  "1536470230": "",
+  "1538165149": "",
+  "1536489356": "",
+  "1536489668": "せつなくてごめんね",
+  "1536488750": "ラッキーガール",
+  "1536449517": "恋文",
+  "1538790383": "",
+  "1536487084": "Swallowtail Butterfly〜あいのうた〜 (JEWEL ver.)",
+  "1536445456": "",
+  "1536483259": "Happy Birthday to You -アカペラver.-",
+  "1536439493": "",
+  "1536438901": "蝶々結び",
+  "1536436889": "プラネット",
+  "1536434300": "オルタナ・ガールフレンド",
+  "1592637273": "うたかた",
+  "1443307292": "",
+  "1443721705": "",
+  "1443341198": "",
+  "1444899996": "片想い",
+  "1445146088": "",
+  "1443289979": "",
+  "1478865183": "",
+  "1445124435": "",
+  "1445315768": "ボクのことを知って",
+  "1536255281": "",
+  "1445115780": "",
+  "1478823877": "",
+  "1445287592": "",
+  "1445294993": "",
+  "1445311011": "世界",
+  "1846644394": "",
+  "1536226993": "",
+  "1536223757": "夜明けまえ",
+  "1536223319": "みえるわ",
+  "1536222342": "初恋",
+  "1536220782": "ボクにうつして",
+  "1538959096": "マドリガル",
+  "1536219587": "スカート",
+  "1536219546": "レモンキャンディ",
+  "1539156004": "",
+  "1536309704": "大切をきずくもの",
+  "1536309683": "月と甘い涙",
+  "1536215721": "",
+  "1536308840": "愛の火 3つ オレンジ",
+  "1536213292": "",
+  "1536311126": "70%-夕暮れのうた",
+  "1536280300": "光と私",
+  "1536280147": "",
+  "1536279887": "ミルク",
+  "1528933971": "",
+  "1536279626": "タイムマシーン",
+  "1536279648": "やさしい気持ち",
+  "1536309250": "",
+  "1536205257": "",
+  "1536279271": "",
+  "1536203139": "",
+  "1536278825": "あたしなんで抱きしめたいんだろう?",
+  "1536278517": "罪深く愛してよ",
+  "1536278414": "",
+  "1536309903": "恋をした",
+  "1536309337": "",
+  "1536309545": "シャーロットの贈り物",
+  "1536309931": "無人島に私をもっていって・・・",
+  "1536309923": "愛の自爆装置",
+  "1536309281": "",
+  "1536309998": "大きな地震がきたって",
+  "1536309945": "",
+  "1536309268": "",
+  "1536309906": ""
+ },
+ "deezer_tried": "2026-12-18",
+ "deezer_id": 10451,
+ "jp_titles": {}
+}
