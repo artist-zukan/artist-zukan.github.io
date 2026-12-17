@@ -2,11 +2,11 @@
  "id": 212,
  "name": "菅田将暉",
  "kana": "すごう たいしょう",
- "roma": "Suda Masaki",
+ "roma": "Masaki Suda",
  "genres": [
   "ssw"
  ],
- "pref": null,
+ "pref": "大阪府",
  "qid": "Q1134047",
  "mbid": "264955bb-3412-4ab5-9ba5-4423a28b3641",
  "added": "2026-12-16",
@@ -478,19 +478,31 @@
    ]
   }
  ],
- "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174da512e7eb85751f92e9b6f7f",
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174da512e7eb85751f92e9b6f7f",
  "links": [
   {
    "type": "official",
-   "url": "http://sudamasaki-music.com/"
+   "url": "https://topcoat.co.jp/masaki_suda"
   },
   {
    "type": "official",
-   "url": "http://www.sonymusic.co.jp/artist/masakisuda/"
+   "url": "https://sudamasaki-music.com/"
   },
   {
    "type": "x",
    "url": "https://x.com/sudaofficial"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/sudamasakimusic"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/suda.masaki_official/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCn2UPKO76hTLYEUVzVMBAeg"
   },
   {
    "type": "spotify",
@@ -503,9 +515,13 @@
   {
    "type": "deezer",
    "url": "https://www.deezer.com/artist/12581468"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E8%8F%85%E7%94%B0%E5%B0%86%E6%9A%89"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "tracks": {
   "6839617207": [
    "君が笑うまで"

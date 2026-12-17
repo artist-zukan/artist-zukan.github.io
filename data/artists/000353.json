@@ -34,7 +34,20 @@
  "name": "青い金魚",
  "kana": "あおい きんぎょ",
  "pref": "大阪府",
- "releases": [],
+ "releases": [
+  {
+   "title": "scene",
+   "kind": "EP",
+   "date": "2019-06-08",
+   "links": []
+  },
+  {
+   "title": "八月/アネモネ",
+   "kind": "Single",
+   "date": "2019",
+   "links": []
+  }
+ ],
  "links": [
   {
    "type": "x",
@@ -61,5 +74,17 @@
  "deezer_tried": "2026-12-17",
  "apple_ids": [
   1465677683
+ ],
+ "extra_works": [
+  {
+   "title": "scene",
+   "kind": "EP",
+   "date": "2019-06-08"
+  },
+  {
+   "title": "八月/アネモネ",
+   "kind": "Single",
+   "date": "2019"
+  }
  ]
 }

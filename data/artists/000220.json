@@ -1,12 +1,12 @@
 {
  "id": 220,
  "name": "生沢佑一",
- "kana": "みうらともや",
- "roma": "Ikuzawa Yuichi",
+ "kana": "いくざわ ゆういち",
+ "roma": "Yūichi Ikuzawa",
  "genres": [
   "ssw"
  ],
- "pref": null,
+ "pref": "大阪府",
  "qid": "Q11574587",
  "mbid": "59727cbb-da35-45de-ac9d-5d16c32e7921",
  "added": "2026-12-16",
@@ -40,6 +40,10 @@
  "links": [
   {
    "type": "official",
+   "url": "http://avex.jp/ikuzawayuichi/index.php"
+  },
+  {
+   "type": "official",
    "url": "http://aaa.554.co.jp/ikuzawa/"
   },
   {
@@ -49,8 +53,12 @@
   {
    "type": "spotify",
    "url": "https://open.spotify.com/artist/1S287NvAuGhBVidDVKb3sp"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E7%94%9F%E6%B2%A2%E4%BD%91%E4%B8%80"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "apple_tried": "2026-12-17"
 }

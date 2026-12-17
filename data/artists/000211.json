@@ -1647,7 +1647,7 @@
    "links": []
   },
   {
-   "title": "Mr. 70's You Set Me Free",
+   "title": "MR.70'S YOU SET ME FREE",
    "kind": "Album",
    "date": "2003-11-26",
    "links": [
@@ -1736,17 +1736,6 @@
    "links": []
   },
   {
-   "title": "I’m gona take this CHANCE",
-   "kind": "Album",
-   "date": "1999-03-31",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/im-gona-take-this-chance/1442792982"
-    }
-   ]
-  },
-  {
    "title": "Touch My Love Again",
    "kind": "EP",
    "date": "1999-01-01",
@@ -1765,6 +1754,17 @@
     {
      "type": "apple",
      "url": "https://music.apple.com/jp/album/mix-char/1444133955"
+    }
+   ]
+  },
+  {
+   "title": "I’m gona take this CHANCE",
+   "kind": "Album",
+   "date": "1999-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/im-gona-take-this-chance/1442792982"
     }
    ]
   },
@@ -1799,7 +1799,7 @@
   {
    "title": "Character",
    "kind": "Album",
-   "date": "1996-11-21",
+   "date": "1996-01-01",
    "links": [
     {
      "type": "apple",
@@ -1840,6 +1840,12 @@
    "title": "U·S·J",
    "kind": "Album",
    "date": "1981-02",
+   "links": []
+  },
+  {
+   "title": "U・S・J",
+   "kind": "EP",
+   "date": "1981-01-01",
    "links": [
     {
      "type": "apple",
@@ -1923,7 +1929,7 @@
    "url": "https://ja.wikipedia.org/wiki/Char"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "deezer_tried": "2026-12-16",
  "deezer_id": 353351032,
  "jp_titles": {},

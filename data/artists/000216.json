@@ -1,8 +1,8 @@
 {
  "id": 216,
  "name": "小野リサ",
- "kana": null,
- "roma": "Ono Lisa",
+ "kana": "おの リサ",
+ "roma": "Lisa Ono",
  "genres": [
   "ssw"
  ],
@@ -714,15 +714,27 @@
    ]
   }
  ],
- "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174e06532ce3678e003fd0dc86e",
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174e06532ce3678e003fd0dc86e",
  "links": [
   {
    "type": "official",
-   "url": "http://onolisa.com/"
+   "url": "https://onolisa.com"
   },
   {
    "type": "official",
    "url": "https://onolisa.com/en/top-en"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/lisaono__official/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/onolisaofficial"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UC2WvJnw5FnCfE-ROWuC4TJA"
   },
   {
    "type": "spotify",
@@ -739,9 +751,17 @@
   {
    "type": "tidal",
    "url": "https://tidal.com/artist/3515390"
+  },
+  {
+   "type": "soundcloud",
+   "url": "https://soundcloud.com/lisa-ono-official"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E9%87%8E%E3%83%AA%E3%82%B5"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "deezer_tried": "2026-12-16",
  "deezer_id": 522,
  "jp_titles": {},

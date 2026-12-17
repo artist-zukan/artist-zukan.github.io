@@ -202,17 +202,6 @@
    ]
   },
   {
-   "title": "Kuge",
-   "kind": "Album",
-   "date": "2003",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/kuge/21489496"
-    }
-   ]
-  },
-  {
    "title": "Road to Oasis",
    "kind": "Album",
    "date": "2002-02-05",
@@ -228,6 +217,17 @@
    "kind": "Album",
    "date": "2001-04-21",
    "links": []
+  },
+  {
+   "title": "Kuge",
+   "kind": "Album",
+   "date": "2000-10-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kuge/21489496"
+    }
+   ]
   },
   {
    "title": "Friends",
@@ -446,7 +446,7 @@
    ]
   }
  ],
- "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02aa71c46cb99d0ed1aca99960",
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02aa71c46cb99d0ed1aca99960",
  "links": [
   {
    "type": "official",
@@ -473,7 +473,7 @@
    "url": "https://ja.wikipedia.org/wiki/%E5%9F%8E%E4%B9%8B%E5%86%85%E3%83%9F%E3%82%B5"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "deezer_tried": "2026-12-16",
  "deezer_id": 63327,
  "jp_titles": {},

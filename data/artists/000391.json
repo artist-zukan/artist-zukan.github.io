@@ -1,0 +1,520 @@
+{
+ "id": 391,
+ "added": "2026-12-17",
+ "genres": [
+  "ssw"
+ ],
+ "qid": "Q97376279",
+ "works": [
+  "Night Distance",
+  "everyday",
+  "羊"
+ ],
+ "apple_ids": [
+  632997167
+ ],
+ "submitted_links": [
+  {
+   "type": "fanclub",
+   "url": "https://mahina-official.bitfan.id/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/mahina_sound"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/mahina_uta"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/mahina___official/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCgqpoTmQ6MwARMrsm5JFRnA"
+  }
+ ],
+ "fixed": {
+  "name": "mahina",
+  "kana": "まひな",
+  "pref": "北海道"
+ },
+ "mbid": "8c90fb75-5228-43b5-aa39-afd6c4ad2e9d",
+ "name": "mahina",
+ "roma": "mahina",
+ "kana": "まひな",
+ "pref": "北海道",
+ "releases": [
+  {
+   "title": "ONE",
+   "kind": "Album",
+   "date": "2025-08-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7CtxWMF4JO3T1zYExopONU"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1831430621"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/800782201"
+    }
+   ]
+  },
+  {
+   "title": "Stay True",
+   "kind": "Single",
+   "date": "2025-02-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/stay-true-single/1792810594"
+    }
+   ]
+  },
+  {
+   "title": "MarathiBana",
+   "kind": "Album",
+   "date": "2024-04-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/marathibana/1742778863"
+    }
+   ]
+  },
+  {
+   "title": "By my side",
+   "kind": "Single",
+   "date": "2023-11-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3yYwvBbmuISr6UR3tSP67R"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1715783258"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000033/PA00129412-0-1/"
+    }
+   ]
+  },
+  {
+   "title": "LaLaLa",
+   "kind": "Single",
+   "date": "2023-07-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lalala-single/1693317535"
+    }
+   ]
+  },
+  {
+   "title": "グレーテル",
+   "kind": "Single",
+   "date": "2023-05-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B0%E3%83%AC%E3%83%BC%E3%83%86%E3%83%AB-single/1687909992"
+    }
+   ]
+  },
+  {
+   "title": "Pistol",
+   "kind": "Single",
+   "date": "2022-10-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/pistol-single/1645227404"
+    }
+   ]
+  },
+  {
+   "title": "Drive your dreams",
+   "kind": "Single",
+   "date": "2022-03-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/drive-your-dreams-single/1607814154"
+    }
+   ]
+  },
+  {
+   "title": "TORCH",
+   "kind": "Album",
+   "date": "2021-10-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/torch/1586282230"
+    }
+   ]
+  },
+  {
+   "title": "Lamplighter",
+   "kind": "Single",
+   "date": "2021-05-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lamplighter-single/1566527207"
+    }
+   ]
+  },
+  {
+   "title": "HIKARI",
+   "kind": "Single",
+   "date": "2021-03-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/38jmwEofbOWXBt7wXwUt62"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hikari-single/1554810332"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B08XZNQY4W"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1011038162/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000033/A97434/"
+    }
+   ]
+  },
+  {
+   "title": "僕のSOS",
+   "kind": "Single",
+   "date": "2020-12-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%83%95%E3%81%AEsos-single/1541269687"
+    }
+   ]
+  },
+  {
+   "title": "羊",
+   "kind": "Single",
+   "date": "2020-09-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%BE%8A-single/1526799850"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000033/A89080/"
+    }
+   ]
+  },
+  {
+   "title": "everyday",
+   "kind": "Single",
+   "date": "2020-07-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/everyday-single/1517781752"
+    }
+   ]
+  },
+  {
+   "title": "GRIMM",
+   "kind": "Single",
+   "date": "2020-05-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/grimm-single/1512326333"
+    }
+   ]
+  },
+  {
+   "title": "Light Of The World",
+   "kind": "Single",
+   "date": "2020-04-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/light-of-the-world-single/1506716468"
+    }
+   ]
+  },
+  {
+   "title": "Night Distance (GeG remix)",
+   "kind": "Single",
+   "date": "2019-12-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/night-distance-geg-remix-single/1488434291"
+    }
+   ]
+  },
+  {
+   "title": "BLUE",
+   "kind": "Album",
+   "date": "2019-06-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/blue/1465865244"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000033/A73183/"
+    }
+   ]
+  },
+  {
+   "title": "YOU",
+   "kind": "Single",
+   "date": "2019-05-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/you-single/1461050299"
+    }
+   ]
+  },
+  {
+   "title": "Night Distance",
+   "kind": "Single",
+   "date": "2019-04-03",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3anjET9Yn172JP2kYoWk5O"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1456576299"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000033/A71555/"
+    }
+   ]
+  },
+  {
+   "title": "mahina & the sun",
+   "kind": "Album",
+   "date": "2018-10-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mahina-the-sun/1438612422"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051744ca03f12c67bf2f860e8ded9",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://mahina.site/"
+  },
+  {
+   "type": "fanclub",
+   "url": "https://mahina-official.bitfan.id/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/mahina_sound"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/mahina_uta"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/mahina___official/"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/mahina_info/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCgqpoTmQ6MwARMrsm5JFRnA"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/09fkf1eyPFsr82M3WzXdJM"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/632997167"
+  },
+  {
+   "type": "amazon",
+   "url": "https://music.amazon.co.jp/artists/B07BQZBCDR"
+  },
+  {
+   "type": "recochoku",
+   "url": "https://recochoku.jp/artist/2001094106/"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/1074549/"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/75560702"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/Mahina"
+  }
+ ],
+ "updated": "2026-12-17",
+ "tracks": {
+  "1831430621": [
+   "Crossroads〜交錯〜",
+   "Open your mind",
+   "Pistol",
+   "呼吸",
+   "cinderella",
+   "Drive your dreams",
+   "グレーテル",
+   "By my side",
+   "星が降る夜",
+   "LaLaLa"
+  ],
+  "1792810594": [
+   "STAY TRUE"
+  ],
+  "1742778863": [
+   "Chaitra",
+   "Vaishakh",
+   "Jyeshta",
+   "Aashadh",
+   "Shravan",
+   "Bhadrapad",
+   "Ashwin",
+   "Kartik",
+   "Margashirsha",
+   "Paush",
+   "Maagh",
+   "Falgun"
+  ],
+  "1715783258": [
+   "By my side"
+  ],
+  "1693317535": [
+   "LaLaLa"
+  ],
+  "1687909992": [
+   "グレーテル"
+  ],
+  "1645227404": [
+   "Pistol"
+  ],
+  "1607814154": [
+   "Drive your dreams"
+  ],
+  "1586282230": [
+   "everyday",
+   "僕のSOS",
+   "翔べない鳥",
+   "Lamplighter",
+   "HIKARI",
+   "Sis",
+   "GRIMM",
+   "羊",
+   "Light Of The World"
+  ],
+  "1566527207": [
+   "Lamplighter"
+  ],
+  "1554810332": [
+   "HIKARI"
+  ],
+  "1541269687": [
+   "僕のSOS"
+  ],
+  "1526799850": [
+   "羊"
+  ],
+  "1517781752": [
+   "everyday"
+  ],
+  "1512326333": [
+   "GRIMM"
+  ],
+  "1506716468": [
+   "Light Of The World"
+  ],
+  "1488434291": [
+   "Night Distance (GeG remix)"
+  ],
+  "1465865244": [
+   "T.B.C",
+   "YOU",
+   "week",
+   "eyes",
+   "coin laundry",
+   "N",
+   "彗星の尾っぽにつかまって"
+  ],
+  "1461050299": [
+   "YOU"
+  ],
+  "1456576299": [
+   "Night Distance"
+  ],
+  "1438612422": [
+   "chandelier",
+   "usagi-nightgroove",
+   "eyes",
+   "foundation",
+   "just one more time",
+   "moonlight",
+   "You are my all in all"
+  ]
+ },
+ "album_names": {
+  "1831430621": "",
+  "1792810594": "",
+  "1742778863": "",
+  "1715783258": "",
+  "1693317535": "",
+  "1687909992": "グレーテル",
+  "1645227404": "",
+  "1607814154": "",
+  "1586282230": "",
+  "1566527207": "",
+  "1554810332": "",
+  "1541269687": "僕のSOS",
+  "1526799850": "羊",
+  "1517781752": "",
+  "1512326333": "",
+  "1506716468": "",
+  "1488434291": "",
+  "1465865244": "",
+  "1461050299": "",
+  "1456576299": "",
+  "1438612422": ""
+ },
+ "deezer_tried": "2026-12-17",
+ "deezer_id": 75560702,
+ "jp_titles": {}
+}

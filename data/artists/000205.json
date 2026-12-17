@@ -1,12 +1,12 @@
 {
  "id": 205,
  "name": "新井正人",
- "kana": "あらいまさひと",
- "roma": "Arai Masahito",
+ "kana": "あらい まさひと",
+ "roma": "Masahito Arai",
  "genres": [
   "ssw"
  ],
- "pref": null,
+ "pref": "千葉県",
  "qid": "Q11501197",
  "mbid": "31a0bf88-de84-475f-824d-e28c2d85e8b1",
  "added": "2026-12-16",
@@ -177,9 +177,13 @@
   {
    "type": "deezer",
    "url": "https://www.deezer.com/artist/93005582"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E4%BA%95%E6%AD%A3%E4%BA%BA"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "deezer_tried": "2026-12-16",
  "deezer_id": 93005582,
  "jp_titles": {},

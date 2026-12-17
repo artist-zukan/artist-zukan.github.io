@@ -76,6 +76,23 @@
    "title": "夢をアリガトウ",
    "kind": "Single",
    "date": "2009-08-19",
+   "links": []
+  },
+  {
+   "title": "夢をアリガトウ",
+   "kind": "Single",
+   "date": "2009-08-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yume-wo-arigato-single/1181416965"
+    }
+   ]
+  },
+  {
+   "title": "Yume wo Arigato",
+   "kind": "Single",
+   "date": "2009-08-19",
    "links": [
     {
      "type": "apple",
@@ -129,7 +146,7 @@
    "links": []
   },
   {
-   "title": "負けるな女の子!",
+   "title": "負けるな女の子！",
    "kind": "Single",
    "date": "1991-11-01",
    "links": [
@@ -138,6 +155,12 @@
      "url": "https://music.apple.com/jp/album/makeruna-onnanoko-single/1082734803"
     }
    ]
+  },
+  {
+   "title": "負けるな女の子!",
+   "kind": "Single",
+   "date": "1991-11-01",
+   "links": []
   },
   {
    "title": "MOTHER",
@@ -320,7 +343,7 @@
    "url": "https://ja.wikipedia.org/wiki/%E5%8E%9F%E7%94%B1%E5%AD%90"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "deezer_tried": "2026-12-16",
  "deezer_id": 96331642,
  "jp_titles": {
