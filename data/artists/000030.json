@@ -2574,5 +2574,290 @@
   "1460116615": "",
   "1445319581": "",
   "1443490059": ""
- }
+ },
+ "bands": [
+  {
+   "name": "BOØWY",
+   "mbid": "e4042709-8b47-40af-ba30-391d9c81008f",
+   "member": true,
+   "ended": true
+  },
+  {
+   "name": "COMPLEX",
+   "mbid": "6353f0a3-0a1a-48fa-907f-5a4a893efbda",
+   "member": true,
+   "ended": true
+  },
+  {
+   "name": "The THREE",
+   "mbid": "8a4071fd-932f-461e-87a8-e491a7544f04",
+   "member": true,
+   "ended": false
+  },
+  {
+   "name": "HOTEI & The WANDERERS",
+   "mbid": "039e7fe1-0d5a-4b78-b753-290f32bdf23c",
+   "member": true,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {
+   "doberman": {
+    "マスタリング": [
+     "Kevin Metcalfe"
+    ],
+    "ミックス": [
+     "今井邦彦"
+    ],
+    "プロデュース": [
+     "布袋寅泰"
+    ],
+    "録音": [
+     "今井邦彦",
+     "手塚雅夫"
+    ]
+   },
+   "guitarhythmv": {
+    "マスタリング": [
+     "Ian Cooper"
+    ]
+   }
+  },
+  "songs": {
+   "battlewithouthonororhumanity": {
+    "プロデュース": [
+     "布袋寅泰"
+    ],
+    "作曲": [
+     "布袋寅泰"
+    ]
+   },
+   "backintheussr": {
+    "作詞・作曲": [
+     "John Lennon",
+     "Paul McCartney"
+    ]
+   },
+   "202x": {
+    "作曲": [
+     "布袋寅泰"
+    ],
+    "作詞": [
+     "森雪之丞"
+    ]
+   },
+   "bambina": {
+    "作曲": [
+     "布袋寅泰"
+    ],
+    "作詞": [
+     "森雪之丞"
+    ]
+   },
+   "apples": {
+    "ミックス": [
+     "関根青磁"
+    ],
+    "プロデュース": [
+     "布袋寅泰"
+    ],
+    "録音": [
+     "今井邦彦",
+     "関根青磁"
+    ],
+    "作曲": [
+     "會田茂一",
+     "布袋寅泰"
+    ],
+    "作詞": [
+     "會田茂一"
+    ]
+   },
+   "badfeelingfpmeverlustremix": {
+    "作曲": [
+     "布袋寅泰"
+    ],
+    "作詞": [
+     "氷室京介",
+     "高橋まこと"
+    ]
+   },
+   "alldayandallofthenight": {
+    "作曲": [
+     "Ray Davies"
+    ],
+    "作詞": [
+     "Ray Davies"
+    ]
+   },
+   "bambino": {
+    "作曲": [
+     "布袋寅泰"
+    ],
+    "作詞": [
+     "森雪之丞"
+    ]
+   },
+   "badfeeling25yearsanniversaryversion": {
+    "作曲": [
+     "布袋寅泰"
+    ],
+    "作詞": [
+     "氷室京介",
+     "高橋まこと"
+    ]
+   },
+   "backinloveagain": {
+    "作曲": [
+     "布袋寅泰"
+    ],
+    "作詞": [
+     "MISIA"
+    ]
+   },
+   "changeyourself": {
+    "作曲": [
+     "布袋寅泰"
+    ],
+    "作詞": [
+     "布袋寅泰"
+    ]
+   },
+   "beautifulmonsters": {
+    "ミックス": [
+     "関根青磁"
+    ],
+    "プロデュース": [
+     "布袋寅泰",
+     "野崎良太"
+    ],
+    "録音": [
+     "今井邦彦",
+     "関根青磁"
+    ],
+    "作曲": [
+     "布袋寅泰",
+     "野崎良太"
+    ],
+    "作詞": [
+     "森雪之丞"
+    ]
+   },
+   "borntobewild": {
+    "作曲": [
+     "Mars Bonfire"
+    ],
+    "作詞": [
+     "Mars Bonfire"
+    ]
+   },
+   "doyourememberrocknrollradio": {
+    "作詞・作曲": [
+     "Dee Dee Ramone",
+     "Joey Ramone",
+     "Johnny Ramone"
+    ]
+   },
+   "cosmicpirates": {
+    "ミックス": [
+     "今井邦彦"
+    ],
+    "プロデュース": [
+     "布袋寅泰"
+    ],
+    "録音": [
+     "今井邦彦",
+     "関根青磁"
+    ],
+    "作曲": [
+     "布袋寅泰"
+    ],
+    "作詞": [
+     "森雪之丞"
+    ]
+   },
+   "deadsouls": {
+    "エンジニア": [
+     "Santi Arribas",
+     "Clive Godard",
+     "Jerry Kandiah",
+     "Josh Rumble"
+    ],
+    "ミックス": [
+     "Simon Gogerly"
+    ],
+    "プロデュース": [
+     "Andy Gill"
+    ],
+    "作詞・作曲": [
+     "Andy Gill",
+     "布袋寅泰"
+    ]
+   },
+   "comeraincomeshine": {
+    "作曲": [
+     "布袋寅泰"
+    ],
+    "作詞": [
+     "岩里祐穂"
+    ]
+   },
+   "doberman": {
+    "作曲": [
+     "布袋寅泰"
+    ],
+    "作詞": [
+     "布袋寅泰"
+    ]
+   },
+   "decalogue": {
+    "ミックス": [
+     "関根青磁"
+    ],
+    "プロデュース": [
+     "布袋寅泰"
+    ],
+    "録音": [
+     "今井邦彦",
+     "関根青磁"
+    ],
+    "作曲": [
+     "布袋寅泰"
+    ],
+    "作詞": [
+     "森雪之丞"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "Kevin Metcalfe": "e946a507-faac-48e4-b18d-816cc5768dc3",
+  "今井邦彦": "8f884066-6b10-4f9c-b2b2-81438b1d19d8",
+  "布袋寅泰": "5565ae4b-bb20-48a4-a8b0-dfdeb53b555a",
+  "手塚雅夫": "9ff03ccb-11a7-4b3c-a675-322345d12246",
+  "Ian Cooper": "344e694c-ab9c-4bef-858a-4ad7d0d87e2f",
+  "John Lennon": "4d5447d7-c61c-4120-ba1b-d7f471d385b9",
+  "Paul McCartney": "ba550d0e-adac-4864-b88b-407cab5e76af",
+  "森雪之丞": "eab0cd8d-b868-4c97-b946-ac9a8d757744",
+  "関根青磁": "f0ccdda9-4b63-4988-b41c-ca53a05c30ad",
+  "會田茂一": "8489e7ad-99b7-4fac-8b3b-9b9e763c6d01",
+  "氷室京介": "46e52e27-6b7f-4522-9d3b-35b40cf5e782",
+  "高橋まこと": "139f8b23-2809-49b2-8e9b-b758ed4378ac",
+  "Ray Davies": "afac07f5-d4aa-43f4-bad3-6bc2bb474cba",
+  "MISIA": "c15576a7-48dd-4916-a3b7-e31c9824f36c",
+  "野崎良太": "a755849d-2058-48e5-a5db-1f92629e7d19",
+  "Mars Bonfire": "9fa4bdcc-f8b2-489c-bb03-e7f725bbbc62",
+  "Dee Dee Ramone": "f23feff0-ed20-4e9c-ae45-4ff68a83be70",
+  "Joey Ramone": "2f3f8fb1-e5dc-4548-9601-fada0485e561",
+  "Johnny Ramone": "70ef8ba7-ec5b-4ab8-9f8f-a5b31e771989",
+  "Santi Arribas": "cde21ef4-04d3-4fb0-a140-3e93a8dff738",
+  "Clive Godard": "5edaf25f-a04f-47be-8265-a251093b07aa",
+  "Jerry Kandiah": "490fa7eb-258d-41b9-88f0-75d5d631e48e",
+  "Josh Rumble": "7a0a0b76-a937-4305-aa87-c4fa3e31bc42",
+  "Simon Gogerly": "f5168616-ebbc-476b-849b-ca306f358027",
+  "Andy Gill": "eb3f978d-272a-460d-bc3e-a1a82ecb8147",
+  "岩里祐穂": "4b13ad82-e526-4cae-9c36-9db2a70352a1"
+ },
+ "credits_tried": "2026-12-17"
 }

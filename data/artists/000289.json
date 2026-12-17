@@ -580,5 +580,38 @@
   "1524730867": "",
   "1498243520": "",
   "1550727681": ""
- }
+ },
+ "bands": [
+  {
+   "name": "CHIANZ",
+   "mbid": "34794954-d6f0-4087-b0b7-9edb3782b08f",
+   "member": true,
+   "ended": false
+  },
+  {
+   "name": "CHIANZ",
+   "mbid": "34794954-d6f0-4087-b0b7-9edb3782b08f",
+   "member": true,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {},
+  "songs": {
+   "maybeidontneedyou": {
+    "作曲": [
+     "Foi",
+     "Teppei Kakuda"
+    ],
+    "作詞": [
+     "Foi"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "Foi": "33e03d01-93b7-41a7-8439-1d597ea491a8",
+  "Teppei Kakuda": "90d7653a-6547-4605-93ca-21958357ae07"
+ },
+ "credits_tried": "2026-12-17"
 }

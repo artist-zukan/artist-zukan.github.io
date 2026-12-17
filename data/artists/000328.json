@@ -892,5 +892,261 @@
   "1678693852": "",
   "1675835913": "死ぬのがいいわ (Cover)",
   "1668091619": ""
- }
+ },
+ "bands": [],
+ "credits": {
+  "works": {
+   "godish": {
+    "イラスト": [
+     "Magnolia29"
+    ],
+    "編曲": [
+     "Piair's"
+    ],
+    "マスタリング": [
+     "藤浪潤一郎"
+    ],
+    "ミックス": [
+     "藤浪潤一郎"
+    ]
+   },
+   "odo": {
+    "イラスト": [
+     "kaohom503"
+    ],
+    "編曲": [
+     "Piair's"
+    ],
+    "マスタリング": [
+     "タチバナ | Tachibana Music"
+    ],
+    "ミックス": [
+     "タチバナ | Tachibana Music"
+    ]
+   },
+   "kickback": {
+    "イラスト": [
+     "Szainx"
+    ],
+    "編曲": [
+     "Piair's"
+    ],
+    "マスタリング": [
+     "藤浪潤一郎"
+    ],
+    "ミックス": [
+     "藤浪潤一郎"
+    ]
+   },
+   "queenofhearts": {
+    "イラスト": [
+     "RioBH"
+    ],
+    "編曲": [
+     "Piair's"
+    ],
+    "ミックス": [
+     "VESEN"
+    ]
+   },
+   "ch4nge": {
+    "イラスト": [
+     "與田"
+    ],
+    "編曲": [
+     "Piair's"
+    ],
+    "マスタリング": [
+     "TRMX Sound Lab"
+    ],
+    "ミックス": [
+     "TRMX Sound Lab"
+    ]
+   },
+   "villain": {
+    "イラスト": [
+     "kaohom503"
+    ],
+    "編曲": [
+     "Piair's"
+    ],
+    "マスタリング": [
+     "藤浪潤一郎"
+    ],
+    "ミックス": [
+     "藤浪潤一郎"
+    ]
+   }
+  },
+  "songs": {
+   "godish": {
+    "作曲": [
+     "ピノキオピー"
+    ],
+    "作詞": [
+     "ピノキオピー"
+    ]
+   },
+   "odo": {
+    "作曲": [
+     "Giga",
+     "TeddyLoid"
+    ],
+    "作詞": [
+     "DECO*27"
+    ]
+   },
+   "shanti": {
+    "作曲": [
+     "wotaku"
+    ],
+    "作詞": [
+     "wotaku"
+    ]
+   },
+   "モエチャッカファイア": {
+    "作曲": [
+     "弌誠"
+    ],
+    "作詞": [
+     "弌誠"
+    ]
+   },
+   "villain": {
+    "作曲": [
+     "てにをは"
+    ],
+    "作詞": [
+     "てにをは"
+    ]
+   },
+   "nopainnogame": {
+    "作曲": [
+     "kemu"
+    ],
+    "作詞": [
+     "ナノ"
+    ]
+   },
+   "monitoring": {
+    "作曲": [
+     "DECO*27"
+    ],
+    "作詞": [
+     "DECO*27"
+    ]
+   },
+   "queenofhearts": {
+    "作曲": [
+     "奏音69"
+    ],
+    "作詞": [
+     "奏音69"
+    ]
+   },
+   "glamoroussky": {
+    "作曲": [
+     "HYDE"
+    ],
+    "作詞": [
+     "矢沢あい"
+    ]
+   },
+   "kickback": {
+    "作曲": [
+     "米津玄師"
+    ],
+    "作詞": [
+     "米津玄師"
+    ]
+   },
+   "fleetinglullaby": {
+    "作曲": [
+     "FAKE TYPE."
+    ],
+    "作詞": [
+     "トップハムハット狂"
+    ]
+   },
+   "popstars": {
+    "作詞・作曲": [
+     "Edouard Brenneisen",
+     "Harlœ",
+     "Kole Audio Solutions",
+     "Sebastien Najand",
+     "Riot Games Music Team",
+     "Alexander \"Scherzophrenia\" Temple",
+     "Jason Willey"
+    ]
+   },
+   "kokoronashi": {
+    "作曲": [
+     "papiyon"
+    ],
+    "作詞": [
+     "papiyon"
+    ]
+   },
+   "waifujam": {
+    "作詞・作曲": [
+     "かめりあ"
+    ]
+   },
+   "ch4nge": {
+    "作曲": [
+     "Giga"
+    ],
+    "作詞": [
+     "q*Left"
+    ]
+   },
+   "popular": {
+    "作曲": [
+     "Stephen Schwartz"
+    ],
+    "作詞": [
+     "Stephen Schwartz"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "Magnolia29": "465bceab-fe9b-4a68-a6d3-717d250d05b4",
+  "Piair's": "84841d47-26ad-493b-afff-7f55202eb483",
+  "藤浪潤一郎": "758ed564-be5a-4861-b725-f00825079568",
+  "kaohom503": "f9509892-3127-4f8b-93c4-90f0a8304e5c",
+  "タチバナ | Tachibana Music": "d41dfeee-31f7-4dde-9640-03a6c19cd4b1",
+  "Szainx": "647a543f-100b-424e-9c9e-ffa83a0faee2",
+  "RioBH": "c400d7a6-04ed-4624-803e-7662735e04e2",
+  "VESEN": "14086b94-5b7f-40b7-938b-90064e926ef3",
+  "與田": "9944cd8a-6f52-4b58-b465-389bd54e94be",
+  "TRMX Sound Lab": "bae9c975-e5ed-4c7b-b9a9-79c55e412c97",
+  "ピノキオピー": "a59934a9-7be9-4f80-82c0-bd1e88d68b89",
+  "Giga": "fc7a99ac-32f0-4e2a-a2eb-03670470003d",
+  "TeddyLoid": "e53069c1-2b09-4c1b-98f0-e87b36f628a5",
+  "DECO*27": "bd247ab3-c22d-4b5d-a6fd-437771cacbbe",
+  "wotaku": "9363e137-212a-4d0c-8a05-53fba20c72c9",
+  "弌誠": "53236ada-5827-4a8e-bf53-6130c738b7d8",
+  "てにをは": "ccb30df3-8db2-4db1-b1ec-4a4ec7347497",
+  "kemu": "3c4ba899-c856-4df3-8324-5ca7693084e0",
+  "ナノ": "8b089567-8879-4d0e-bf24-6f8352b63a16",
+  "奏音69": "29656379-2bf5-477c-8649-c3f124bb1699",
+  "HYDE": "be702739-f872-413a-89fb-0a5afee100a9",
+  "矢沢あい": "17c2ed44-a47c-4e07-b90d-893258aa0b76",
+  "米津玄師": "09d4a85c-4916-4b4e-bc96-c4cfcf371046",
+  "FAKE TYPE.": "e959608b-e13f-42a9-8fa3-4977d44c77f2",
+  "トップハムハット狂": "18bbc6e5-5921-4344-9004-a43a48e807e1",
+  "Edouard Brenneisen": "7183a1d8-98ae-4ade-849a-812e7b7eca15",
+  "Harlœ": "9d71dee3-745f-4b6a-a13e-0d7710eb2cb8",
+  "Kole Audio Solutions": "0e8b5c70-3d94-4914-a7d3-2c717830c03b",
+  "Sebastien Najand": "8f1af5b5-ca03-4e9d-b79d-614aeb8ec6aa",
+  "Riot Games Music Team": "0976dbd8-e7fe-4161-9a49-58c57f7a7787",
+  "Alexander \"Scherzophrenia\" Temple": "cda6a269-7e4d-4b33-8f2d-7422c78cfe34",
+  "Jason Willey": "37467360-955f-4ebd-b6d9-4bf42f35bf40",
+  "papiyon": "0332a37f-2b80-47c7-ac0e-7ac3fbc850d5",
+  "かめりあ": "151bb385-1af0-40b6-9269-bf2ed982311f",
+  "q*Left": "b99f701e-d370-4206-84b3-bebf0fda5b5e",
+  "Stephen Schwartz": "57df78f7-085d-4322-9589-fd41c1e1e869"
+ },
+ "credits_tried": "2026-12-17"
 }

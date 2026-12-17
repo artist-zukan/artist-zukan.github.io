@@ -1253,5 +1253,340 @@
   "1593594387": "音楽殺人 (2021 remaster)",
   "1479528721": ""
  },
- "passed": true
+ "passed": true,
+ "bands": [
+  {
+   "name": "サディスティックス",
+   "mbid": "e4212f64-f16a-4aa8-b575-757eb9ae0715",
+   "member": true,
+   "ended": true
+  },
+  {
+   "name": "Yellow Magic Orchestra",
+   "mbid": "ac5af671-1df0-4312-8b7b-e61992ecc883",
+   "member": true,
+   "ended": true
+  },
+  {
+   "name": "SKETCH SHOW",
+   "mbid": "48dc5b7e-f4d2-47ab-911a-e39ba892074a",
+   "member": true,
+   "ended": false
+  },
+  {
+   "name": "HASYMO",
+   "mbid": "792168a7-f9da-44a8-bc07-3d486ab4c417",
+   "member": true,
+   "ended": false
+  },
+  {
+   "name": "THE BEATNIKS",
+   "mbid": "f94b634d-678f-4eb5-a31e-1d1fe7d72fe0",
+   "member": true,
+   "ended": false
+  },
+  {
+   "name": "pupa",
+   "mbid": "e4eab1d9-2af5-43bf-9b3e-2db132c964b7",
+   "member": true,
+   "ended": false
+  },
+  {
+   "name": "細野晴臣＆イエロー・マジック・バンド",
+   "mbid": "5ec5826a-b5a8-4f72-8ef4-ecf195eeadb7",
+   "member": true,
+   "ended": false
+  },
+  {
+   "name": "Yen Artists",
+   "mbid": "953c0602-3a75-4ca0-b2d8-999d4e55bfc0",
+   "member": true,
+   "ended": false
+  },
+  {
+   "name": "Pre YMO",
+   "mbid": "af34f3e4-eb05-4b18-90f0-c348ae3fb310",
+   "member": true,
+   "ended": false
+  },
+  {
+   "name": "METAFIVE",
+   "mbid": "f6c979f4-bbad-43d3-95f6-9255a189f688",
+   "member": true,
+   "ended": false
+  },
+  {
+   "name": "HUMAN AUDIO SPONGE",
+   "mbid": "759e57d5-d287-4f1f-abb2-09c5ee36327e",
+   "member": true,
+   "ended": false
+  },
+  {
+   "name": "高橋幸宏バンド",
+   "mbid": "222d1c97-46a9-4e40-b389-ee60721e2aff",
+   "member": true,
+   "ended": false
+  },
+  {
+   "name": "ザ・フィンガーズ",
+   "mbid": "f1bf687f-f8ba-4ca4-a8d2-8f5767a30208",
+   "member": true,
+   "ended": false
+  },
+  {
+   "name": "Jansen / Takahashi",
+   "mbid": "4618ad9b-dfef-4f97-bf8a-aa56ef407b22",
+   "member": true,
+   "ended": false
+  },
+  {
+   "name": "高橋幸宏 UK UNIT",
+   "mbid": "c918129c-4ba4-474d-a493-2a8a77f42d3f",
+   "member": true,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {
+   "lifeanew": {
+    "アートディレクション": [
+     "高橋幸宏"
+    ],
+    "マスタリング": [
+     "小池光夫"
+    ],
+    "ミックス": [
+     "飯尾芳史"
+    ],
+    "録音": [
+     "飯尾芳史"
+    ]
+   },
+   "ニウロマンティックロマン神経症": {
+    "マスタリング": [
+     "砂原良徳"
+    ]
+   },
+   "neuromantic": {
+    "マスタリング": [
+     "砂原良徳"
+    ]
+   }
+  },
+  "songs": {
+   "bluemoonblue": {
+    "作曲": [
+     "上田知華"
+    ],
+    "作詞": [
+     "岩里祐穂"
+    ]
+   },
+   "ballet": {
+    "作曲": [
+     "高橋幸宏"
+    ],
+    "作詞": [
+     "Peter Barakan",
+     "高橋幸宏"
+    ]
+   },
+   "cue": {
+    "作曲": [
+     "細野晴臣",
+     "高橋幸宏"
+    ],
+    "作詞": [
+     "Peter Barakan",
+     "細野晴臣",
+     "高橋幸宏"
+    ]
+   },
+   "cestsibon": {
+    "作曲": [
+     "Henri Betti"
+    ],
+    "作詞": [
+     "André Hornez"
+    ]
+   },
+   "allthatweknow": {
+    "作曲": [
+     "Curly Giraffe"
+    ],
+    "作詞": [
+     "Kyoko Maruyama",
+     "高橋幸宏"
+    ]
+   },
+   "illbehome": {
+    "作曲": [
+     "Randy Newman"
+    ],
+    "作詞": [
+     "Randy Newman"
+    ]
+   },
+   "endofanerror": {
+    "作曲": [
+     "Curly Giraffe"
+    ],
+    "作詞": [
+     "Genie Clash",
+     "高橋幸宏"
+    ]
+   },
+   "holeinmyshoe": {
+    "作詞・作曲": [
+     "Dave Mason"
+    ]
+   },
+   "ineedyou": {
+    "作曲": [
+     "George Harrison"
+    ],
+    "作詞": [
+     "George Harrison"
+    ]
+   },
+   "followyoudown": {
+    "作曲": [
+     "James Iha"
+    ],
+    "作詞": [
+     "James Iha"
+    ]
+   },
+   "helpless": {
+    "作曲": [
+     "Neil Young"
+    ],
+    "作詞": [
+     "Neil Young"
+    ]
+   },
+   "itsalltoomuchlive": {
+    "作曲": [
+     "George Harrison"
+    ],
+    "作詞": [
+     "George Harrison"
+    ]
+   },
+   "isawthelight": {
+    "作曲": [
+     "Todd Rundgren"
+    ],
+    "作詞": [
+     "Todd Rundgren"
+    ]
+   },
+   "ghostbehindmyback": {
+    "作曲": [
+     "権藤知彦"
+    ],
+    "作詞": [
+     "LEO今井"
+    ]
+   },
+   "onlylovecanbreakyourheart": {
+    "作曲": [
+     "Neil Young"
+    ],
+    "作詞": [
+     "Neil Young"
+    ]
+   },
+   "leftbank": {
+    "作曲": [
+     "THE BEATNIKS"
+    ],
+    "作詞": [
+     "鈴木慶一"
+    ]
+   },
+   "moodindigo": {
+    "作曲": [
+     "Barney Bigard",
+     "Duke Ellington"
+    ],
+    "作詞": [
+     "Irving Mills"
+    ]
+   },
+   "limbo": {
+    "作曲": [
+     "高橋幸宏"
+    ],
+    "作詞": [
+     "Peter Barakan",
+     "細野晴臣"
+    ]
+   },
+   "leftbank左岸": {
+    "作曲": [
+     "THE BEATNIKS"
+    ],
+    "作詞": [
+     "鈴木慶一"
+    ]
+   },
+   "keylive": {
+    "作曲": [
+     "細野晴臣",
+     "高橋幸宏"
+    ],
+    "作詞": [
+     "Peter Barakan",
+     "細野晴臣"
+    ]
+   },
+   "lookingforwords": {
+    "作曲": [
+     "高橋幸宏"
+    ],
+    "作詞": [
+     "Kyoko Maruyama",
+     "高橋幸宏"
+    ]
+   },
+   "lastsummer": {
+    "作曲": [
+     "高橋幸宏"
+    ],
+    "作詞": [
+     "高橋幸宏"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "高橋幸宏": "e1410ddc-9745-4b5d-814d-77eb0cdfa6ad",
+  "小池光夫": "1b2a58e2-9a30-45e0-af80-38a05800fe7c",
+  "飯尾芳史": "1ce31bc7-5c0e-45fc-a308-e9dadba646d7",
+  "砂原良徳": "142cab6a-55a8-462a-8c3d-569d48e88709",
+  "上田知華": "f40473b5-c910-4ac2-9abc-62c9fe8142ae",
+  "岩里祐穂": "4b13ad82-e526-4cae-9c36-9db2a70352a1",
+  "Peter Barakan": "1464b8b6-f66e-4d09-b316-45279dc42b17",
+  "細野晴臣": "078be324-de92-4c72-9371-65bdcf324154",
+  "Henri Betti": "19060fcc-c687-46cd-a825-ec028ac59666",
+  "André Hornez": "bb130d5f-6ebe-466d-9115-1a1e56858778",
+  "Curly Giraffe": "27acb789-8616-4b78-a140-3b47d9299c6b",
+  "Kyoko Maruyama": "cc99ad3b-b891-44d9-9653-0a739e9ad46f",
+  "Randy Newman": "da7bb7d8-557d-4635-9ca1-e6e985525bd5",
+  "Genie Clash": "1d308264-f6f4-4d8d-a606-28805d3d7165",
+  "Dave Mason": "d70c2ae1-911a-4bea-8ef4-63564a150ff2",
+  "George Harrison": "42a8f507-8412-4611-854f-926571049fa0",
+  "James Iha": "a89811cc-4514-48b2-b353-dba9debf7055",
+  "Neil Young": "75167b8b-44e4-407b-9d35-effe87b223cf",
+  "Todd Rundgren": "1a9a8ca0-ea8e-4e9e-96aa-288155bb2c5d",
+  "権藤知彦": "dd7e8ab6-d46b-40b9-9405-8fec8845b217",
+  "LEO今井": "ecdade4b-9816-4f39-aeef-b5d88b19c463",
+  "THE BEATNIKS": "f94b634d-678f-4eb5-a31e-1d1fe7d72fe0",
+  "鈴木慶一": "67b19c85-8b85-460b-99f6-c78d3f921e88",
+  "Barney Bigard": "eab4d095-80d3-4b20-a16a-4d96d28ff67f",
+  "Duke Ellington": "3af06bc4-68ad-4cae-bb7a-7eeeb45e411f",
+  "Irving Mills": "2a2bf494-ac80-4ac9-901f-1ef2fece51ce"
+ },
+ "credits_tried": "2026-12-17"
 }

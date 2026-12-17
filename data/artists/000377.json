@@ -489,5 +489,12 @@
  "jp_titles": {
   "2026-09-16": "きょうの選択 (Eテレ 0655/2355)"
  },
- "icon": "https://cdn-images.dzcdn.net/images/artist/802cc25157e6cfcd609ee5476d39926c/250x250-000000-80-0-0.jpg"
+ "icon": "https://cdn-images.dzcdn.net/images/artist/802cc25157e6cfcd609ee5476d39926c/250x250-000000-80-0-0.jpg",
+ "bands": [],
+ "credits": {
+  "works": {},
+  "songs": {}
+ },
+ "credit_ids": {},
+ "credits_tried": "2026-12-17"
 }

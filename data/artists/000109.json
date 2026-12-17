@@ -319,5 +319,36 @@
   "1492253491": "",
   "1469867964": "",
   "1538274132": ""
- }
+ },
+ "bands": [
+  {
+   "name": "Goose house",
+   "mbid": "46c8042e-881e-431c-adea-57c975bd0018",
+   "member": true,
+   "ended": true
+  },
+  {
+   "name": "tetra+",
+   "mbid": "647e775e-68c3-40db-b95c-4458c5e96f02",
+   "member": true,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {},
+  "songs": {
+   "dearfriends": {
+    "作曲": [
+     "江畑兵衛"
+    ],
+    "作詞": [
+     "江畑兵衛"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "江畑兵衛": "aa9a44d7-d3d3-4d1d-be02-b23625ea890d"
+ },
+ "credits_tried": "2026-12-17"
 }

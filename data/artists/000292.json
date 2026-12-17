@@ -1327,5 +1327,45 @@
  },
  "deezer_tried": "2026-12-17",
  "deezer_id": 1992941,
- "jp_titles": {}
+ "jp_titles": {},
+ "bands": [],
+ "credits": {
+  "works": {
+   "iwishitcouldbechristmaseveryday": {
+    "プロデュース": [
+     "堀江博久",
+     "カジヒデキ"
+    ]
+   }
+  },
+  "songs": {
+   "iwishitcouldbechristmaseveryday毎日がクリスマス": {
+    "作曲": [
+     "Roy Wood"
+    ],
+    "作詞": [
+     "Roy Wood"
+    ]
+   },
+   "boysdontcry": {
+    "作曲": [
+     "Michael Dempsey",
+     "Robert Smith",
+     "Lol Tolhurst"
+    ],
+    "作詞": [
+     "Robert Smith"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "堀江博久": "47829998-bc2f-4a6d-993f-9bcb570d1ff3",
+  "カジヒデキ": "6ecb4081-8fdf-4665-8711-a3a4132629cc",
+  "Roy Wood": "9b39603c-0bdf-4697-86d2-fdd3498b4c0e",
+  "Michael Dempsey": "e1fcd5e6-99e8-43f5-badc-4001cd299872",
+  "Robert Smith": "7d1a1624-784b-4f89-8ff9-b9b493cd059d",
+  "Lol Tolhurst": "d7557f83-02a4-47c4-b48e-ac9d49f9c92c"
+ },
+ "credits_tried": "2026-12-17"
 }

@@ -391,5 +391,53 @@
   "463666500": "SEPTEMBER(カバー)",
   "444411220": "100年に一度の愛しています。",
   "1536225770": ""
- }
+ },
+ "bands": [],
+ "credits": {
+  "works": {},
+  "songs": {
+   "miracle": {
+    "作曲": [
+     "春川仁志",
+     "Safari Natsukawa"
+    ],
+    "作詞": [
+     "Safari Natsukawa"
+    ]
+   },
+   "promise": {
+    "作曲": [
+     "北浦正尚"
+    ],
+    "作詞": [
+     "小林夏海"
+    ]
+   },
+   "ダンシングシスター": {
+    "作詞・作曲": [
+     "Ben Findon",
+     "Michael Myers",
+     "Bob Puzey"
+    ]
+   },
+   "promiseinstrumental": {
+    "作曲": [
+     "北浦正尚"
+    ],
+    "作詞": [
+     "小林夏海"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "春川仁志": "272df43a-4f21-43c3-8b9d-d55535ef899d",
+  "Safari Natsukawa": "3827fd18-00af-40ec-a02a-65c577505f44",
+  "北浦正尚": "8a20f76d-5558-429a-965a-eac529872ed0",
+  "小林夏海": "01f8544d-3e92-450b-baa4-44cb36be0576",
+  "Ben Findon": "2d2fd69b-3cca-4100-a31b-5eb62523bab2",
+  "Michael Myers": "8ff05557-cd8e-4c41-839c-6caa92dec9fa",
+  "Bob Puzey": "c1973ac3-e20c-4bbd-97a1-131ad310f72b"
+ },
+ "credits_tried": "2026-12-17"
 }

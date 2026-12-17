@@ -196,5 +196,125 @@
  "deezer_tried": "2026-12-17",
  "deezer_id": 4121786,
  "jp_titles": {},
- "icon": "https://cdn-images.dzcdn.net/images/artist/a52ca13135099df17f4b7ef91d8c41b0/250x250-000000-80-0-0.jpg"
+ "icon": "https://cdn-images.dzcdn.net/images/artist/a52ca13135099df17f4b7ef91d8c41b0/250x250-000000-80-0-0.jpg",
+ "bands": [
+  {
+   "name": "Lapis Lazuli",
+   "mbid": "5f15c09f-4ca3-4af2-aae6-a754cfe735be",
+   "member": true,
+   "ended": true
+  },
+  {
+   "name": "Rayflower",
+   "mbid": "f5379e96-4ab6-4d37-a68f-280779e715c1",
+   "member": true,
+   "ended": false
+  },
+  {
+   "name": "BULL ZEICHEN 88",
+   "mbid": "a3e106e0-d406-492b-929d-049ccd598f0d",
+   "member": true,
+   "ended": false
+  },
+  {
+   "name": "abingdon boys school",
+   "mbid": "2966ea89-64aa-4d15-b3fc-ee00bee990d5",
+   "member": true,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {},
+  "songs": {
+   "digimonhistory19992006allthebestnonstop": {
+    "作曲": [
+     "太田美知彦",
+     "千綿偉功",
+     "大久保薫",
+     "うらん",
+     "渡部チェル",
+     "白川善久",
+     "木根尚登",
+     "POM",
+     "MIZUKI",
+     "白川明",
+     "IKUO",
+     "yukiko"
+    ],
+    "作詞": [
+     "山田ひろし",
+     "大森祥子",
+     "千綿偉功",
+     "うらん",
+     "三浦徳子",
+     "NK",
+     "松木悠",
+     "榊原智子",
+     "和田光司",
+     "比留間徹",
+     "yukiko"
+    ]
+   },
+   "tryagain": {
+    "編曲": [
+     "IKUO"
+    ],
+    "作曲": [
+     "IKUO"
+    ],
+    "作詞": [
+     "IKUO"
+    ]
+   },
+   "mysharona": {
+    "作詞・作曲": [
+     "Berton Averre",
+     "Doug Fieger"
+    ]
+   },
+   "believer": {
+    "作曲": [
+     "太田美知彦"
+    ],
+    "作詞": [
+     "山田ひろし"
+    ]
+   },
+   "deltastripwhitering": {
+    "作曲": [
+     "吉田勝弥"
+    ],
+    "作詞": [
+     "藤林聖子"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "太田美知彦": "44185cd6-a100-46a5-aebb-5656b986c15a",
+  "山田ひろし": "734199d7-c219-4ea8-8e92-51ffa8b45f69",
+  "大森祥子": "a20822ad-1808-4ce5-bbd2-18df20dc2f56",
+  "千綿偉功": "08faa4e3-e365-4815-b9dd-dc8b1b34be7b",
+  "大久保薫": "e107b8ea-5fb5-4df6-97af-41bf953aaeba",
+  "うらん": "fa4957d7-0de1-4ffa-bf9f-840a622683e8",
+  "渡部チェル": "d41a3ec6-5a18-4e53-8760-19be59f71252",
+  "白川善久": "4fc87e2e-2483-4381-8caf-e13c913db4d9",
+  "三浦徳子": "171b5b56-76c9-4aea-9bad-3e4d07c0da7f",
+  "木根尚登": "31f60235-aab4-4a2c-bcd6-c9db6f5dc3e8",
+  "NK": "f788aee1-5856-4969-8632-f530ae267492",
+  "松木悠": "0a4edb43-c6f5-44bf-92fa-8db8ee1dc5ae",
+  "POM": "069dc38e-59d7-4c15-acee-1ff09e3f8300",
+  "榊原智子": "f30c8c28-cc30-4fff-bff5-ffd9f702d3c0",
+  "MIZUKI": "3d09f749-06b4-4aa5-82ea-a6e5d84dfc16",
+  "白川明": "b5b5277e-64bd-4783-8f21-cdb8a87c64e6",
+  "IKUO": "6b243d9f-7f03-4617-be06-641f124f5e82",
+  "和田光司": "ceae2c02-fe1e-4bf1-b613-c1887a08ecb8",
+  "比留間徹": "0e489b60-cf78-44fa-8970-f85345993eeb",
+  "yukiko": "0d02b093-ef3f-4a2b-9768-d41b9ee535fa",
+  "Berton Averre": "a6a180c0-e95a-464a-b2e3-b5f9c5fa67d7",
+  "Doug Fieger": "2c51376b-bb8e-4235-b092-c1e78eee1e55",
+  "吉田勝弥": "8f0ecdf9-72fa-44d2-a2d2-43c4e615350b",
+  "藤林聖子": "89cf1d6b-2999-4a37-af06-70ea0039fadd"
+ },
+ "credits_tried": "2026-12-17"
 }

@@ -1034,5 +1034,816 @@
   "1268565593": "",
   "1551586002": "",
   "1551586195": ""
- }
+ },
+ "bands": [],
+ "credits": {
+  "works": {
+   "34": {
+    "マスタリング": [
+     "권남우"
+    ]
+   },
+   "eyesonyou": {
+    "マスタリング": [
+     "권남우"
+    ]
+   },
+   "404": {
+    "マスタリング": [
+     "권남우"
+    ]
+   },
+   "pure": {
+    "アートディレクション": [
+     "Studio Aimai"
+    ],
+    "デザイン": [
+     "Studio Aimai"
+    ],
+    "マスタリング": [
+     "諏訪内保"
+    ],
+    "写真": [
+     "井崎竜太朗"
+    ],
+    "プロデュース": [
+     "稲葉貢一"
+    ]
+   }
+  },
+  "songs": {
+   "cosmostvsizever": {
+    "作曲": [
+     "KONQUEST",
+     "NEUL",
+     "NOIZEWAVE",
+     "U1",
+     "WHO$"
+    ],
+    "作詞": [
+     "向井太一",
+     "NOIZEWAVE"
+    ]
+   },
+   "bridge": {
+    "作曲": [
+     "CELSIOR COUPE",
+     "向井太一"
+    ],
+    "作詞": [
+     "向井太一"
+    ]
+   },
+   "eyesonyou": {
+    "ミックス": [
+     "2hak"
+    ],
+    "プロデュース": [
+     "2hak",
+     "Lumel"
+    ],
+    "録音": [
+     "2hak"
+    ],
+    "作曲": [
+     "2hak",
+     "Lumel",
+     "向井太一"
+    ],
+    "作詞": [
+     "向井太一"
+    ]
+   },
+   "gimme": {
+    "ミックス": [
+     "Atsushi Asada"
+    ],
+    "プロデュース": [
+     "Grooveman Spot",
+     "向井太一"
+    ],
+    "録音": [
+     "CELSIOR COUPE"
+    ],
+    "作曲": [
+     "Grooveman Spot",
+     "向井太一"
+    ],
+    "作詞": [
+     "向井太一"
+    ]
+   },
+   "biased": {
+    "ミックス": [
+     "2hak"
+    ],
+    "プロデュース": [
+     "2hak",
+     "Lumel"
+    ],
+    "作曲": [
+     "FLAME",
+     "haku2",
+     "HEMIAN",
+     "Lumel",
+     "向井太一",
+     "NEXX"
+    ],
+    "作詞": [
+     "向井太一"
+    ]
+   },
+   "answer": {
+    "編曲": [
+     "湯本淳希"
+    ],
+    "ミックス": [
+     "Atsushi Asada"
+    ],
+    "プロデュース": [
+     "向井太一",
+     "蔦谷好位置"
+    ],
+    "録音": [
+     "石垣美隆",
+     "蔦谷好位置"
+    ],
+    "作曲": [
+     "KREVA",
+     "向井太一",
+     "蔦谷好位置"
+    ],
+    "作詞": [
+     "KREVA",
+     "向井太一"
+    ]
+   },
+   "secret": {
+    "ミックス": [
+     "Atsushi Asada"
+    ],
+    "プロデュース": [
+     "BON3AI",
+     "向井太一"
+    ],
+    "録音": [
+     "CELSIOR COUPE"
+    ],
+    "作曲": [
+     "BON3AI",
+     "向井太一",
+     "omshy"
+    ],
+    "作詞": [
+     "向井太一"
+    ]
+   },
+   "fly": {
+    "作曲": [
+     "向井太一",
+     "omshy",
+     "高橋海"
+    ],
+    "作詞": [
+     "Kotaro Abe",
+     "向井太一"
+    ]
+   },
+   "24": {
+    "編曲": [
+     "Grooveman Spot"
+    ],
+    "作曲": [
+     "Grooveman Spot",
+     "JiNeous",
+     "向井太一"
+    ],
+    "作詞": [
+     "向井太一"
+    ]
+   },
+   "callyou": {
+    "ミックス": [
+     "2hak"
+    ],
+    "プロデュース": [
+     "2hak",
+     "Lumel"
+    ],
+    "作曲": [
+     "2hak",
+     "Lumel",
+     "向井太一"
+    ]
+   },
+   "breakup": {
+    "ミックス": [
+     "Mitsunori Ikeda"
+    ],
+    "プロデュース": [
+     "向井太一",
+     "☆Taku Takahashi"
+    ],
+    "録音": [
+     "CELSIOR COUPE",
+     "石垣美隆"
+    ],
+    "作曲": [
+     "CELSIOR COUPE",
+     "向井太一"
+    ],
+    "作詞": [
+     "向井太一"
+    ]
+   },
+   "fallin": {
+    "作曲": [
+     "George",
+     "向井太一"
+    ],
+    "作詞": [
+     "向井太一"
+    ]
+   },
+   "pure": {
+    "ミックス": [
+     "Atsushi Asada"
+    ],
+    "プロデュース": [
+     "向井太一",
+     "高橋海"
+    ],
+    "録音": [
+     "CELSIOR COUPE"
+    ],
+    "作曲": [
+     "向井太一",
+     "高橋海"
+    ],
+    "作詞": [
+     "向井太一"
+    ]
+   },
+   "haters": {
+    "ミックス": [
+     "Atsushi Asada"
+    ],
+    "プロデュース": [
+     "mabanua",
+     "向井太一"
+    ],
+    "録音": [
+     "CELSIOR COUPE"
+    ],
+    "作曲": [
+     "CELSIOR COUPE",
+     "向井太一"
+    ],
+    "作詞": [
+     "向井太一"
+    ]
+   },
+   "cosmosinstrumental": {
+    "作曲": [
+     "KONQUEST",
+     "NEUL",
+     "NOIZEWAVE",
+     "U1",
+     "WHO$"
+    ],
+    "作詞": [
+     "向井太一",
+     "NOIZEWAVE"
+    ]
+   },
+   "greenlight": {
+    "ミックス": [
+     "2hak"
+    ],
+    "プロデュース": [
+     "2hak",
+     "Lumel"
+    ],
+    "作曲": [
+     "2hak",
+     "Lumel",
+     "向井太一"
+    ],
+    "作詞": [
+     "向井太一"
+    ]
+   },
+   "konomama": {
+    "編曲": [
+     "JiNeous"
+    ],
+    "作曲": [
+     "JiNeous",
+     "向井太一"
+    ],
+    "作詞": [
+     "向井太一"
+    ]
+   },
+   "ego": {
+    "ミックス": [
+     "Atsushi Asada"
+    ],
+    "プロデュース": [
+     "me-mai",
+     "向井太一"
+    ],
+    "録音": [
+     "CELSIOR COUPE"
+    ],
+    "作曲": [
+     "me-mai",
+     "向井太一"
+    ],
+    "作詞": [
+     "向井太一"
+    ]
+   },
+   "better": {
+    "ミックス": [
+     "2hak"
+    ],
+    "プロデュース": [
+     "2hak",
+     "Lumel"
+    ],
+    "作曲": [
+     "2hak",
+     "Lumel",
+     "向井太一"
+    ],
+    "作詞": [
+     "向井太一"
+    ]
+   },
+   "crazy": {
+    "ミックス": [
+     "Atsushi Asada"
+    ],
+    "プロデュース": [
+     "BON3AI",
+     "向井太一"
+    ],
+    "録音": [
+     "CELSIOR COUPE"
+    ],
+    "作曲": [
+     "向井太一",
+     "omshy"
+    ],
+    "作詞": [
+     "向井太一"
+    ]
+   },
+   "cosmos": {
+    "作曲": [
+     "KONQUEST",
+     "NEUL",
+     "NOIZEWAVE",
+     "U1",
+     "WHO$"
+    ],
+    "作詞": [
+     "向井太一",
+     "NOIZEWAVE"
+    ]
+   },
+   "34": {
+    "ミックス": [
+     "2hak"
+    ],
+    "プロデュース": [
+     "2hak",
+     "Lumel"
+    ],
+    "作曲": [
+     "2hak",
+     "Lumel",
+     "向井太一"
+    ],
+    "作詞": [
+     "向井太一"
+    ]
+   },
+   "bluebird": {
+    "ミックス": [
+     "2hak"
+    ],
+    "プロデュース": [
+     "2hak",
+     "Lumel"
+    ],
+    "作曲": [
+     "2hak",
+     "Lumel",
+     "向井太一"
+    ],
+    "作詞": [
+     "向井太一"
+    ]
+   },
+   "run": {
+    "ミックス": [
+     "2hak"
+    ],
+    "プロデュース": [
+     "2hak",
+     "Lumel"
+    ],
+    "作曲": [
+     "2hak",
+     "Lumel",
+     "向井太一"
+    ],
+    "作詞": [
+     "向井太一"
+    ]
+   },
+   "salt": {
+    "編曲": [
+     "yahyel"
+    ],
+    "作曲": [
+     "向井太一",
+     "yahyel"
+    ],
+    "作詞": [
+     "向井太一"
+    ]
+   },
+   "agony": {
+    "ミックス": [
+     "Atsushi Asada"
+    ],
+    "プロデュース": [
+     "CELSIOR COUPE",
+     "向井太一"
+    ],
+    "録音": [
+     "CELSIOR COUPE"
+    ],
+    "作曲": [
+     "CELSIOR COUPE",
+     "向井太一"
+    ],
+    "作詞": [
+     "向井太一",
+     "滑石蒼"
+    ]
+   },
+   "404": {
+    "ミックス": [
+     "2hak"
+    ],
+    "プロデュース": [
+     "2hak",
+     "Lumel"
+    ],
+    "録音": [
+     "Lumel"
+    ],
+    "作曲": [
+     "2hak",
+     "Lumel",
+     "向井太一"
+    ],
+    "作詞": [
+     "向井太一"
+    ]
+   },
+   "sin": {
+    "編曲": [
+     "CELSIOR COUPE"
+    ],
+    "作曲": [
+     "CELSIOR COUPE",
+     "向井太一"
+    ],
+    "作詞": [
+     "向井太一"
+    ]
+   },
+   "ポートマン": {
+    "ミックス": [
+     "Atsushi Asada"
+    ],
+    "プロデュース": [
+     "向井太一",
+     "Shingo.S"
+    ],
+    "録音": [
+     "CELSIOR COUPE"
+    ],
+    "作曲": [
+     "向井太一",
+     "Shingo.S"
+    ],
+    "作詞": [
+     "向井太一"
+    ]
+   },
+   "staygold": {
+    "編曲": [
+     "yahyel"
+    ],
+    "作曲": [
+     "向井太一",
+     "yahyel"
+    ],
+    "作詞": [
+     "向井太一"
+    ]
+   },
+   "slowdown": {
+    "編曲": [
+     "CELSIOR COUPE"
+    ],
+    "作曲": [
+     "CELSIOR COUPE",
+     "向井太一"
+    ],
+    "作詞": [
+     "向井太一"
+    ]
+   },
+   "エンドロール": {
+    "ミックス": [
+     "2hak"
+    ],
+    "プロデュース": [
+     "2hak",
+     "Lumel"
+    ],
+    "録音": [
+     "2hak"
+    ],
+    "作曲": [
+     "2hak",
+     "Lumel",
+     "向井太一"
+    ],
+    "作詞": [
+     "向井太一"
+    ]
+   },
+   "siren": {
+    "プロデュース": [
+     "向井太一",
+     "tofubeats"
+    ],
+    "作曲": [
+     "向井太一",
+     "omshy"
+    ],
+    "作詞": [
+     "向井太一"
+    ]
+   },
+   "朝が来るまで": {
+    "作曲": [
+     "CELSIOR COUPE",
+     "向井太一",
+     "Joyce Wrice"
+    ],
+    "作詞": [
+     "向井太一",
+     "Joyce Wrice"
+    ]
+   },
+   "リセット": {
+    "ミックス": [
+     "Atsushi Asada"
+    ],
+    "プロデュース": [
+     "CELSIOR COUPE",
+     "向井太一"
+    ],
+    "録音": [
+     "CELSIOR COUPE"
+    ],
+    "作曲": [
+     "CELSIOR COUPE",
+     "向井太一"
+    ],
+    "作詞": [
+     "向井太一"
+    ]
+   },
+   "tellmetellmetoshihiroremix": {
+    "作曲": [
+     "eill",
+     "m‐flo",
+     "向井太一",
+     "Sik‐K"
+    ]
+   },
+   "zen": {
+    "作曲": [
+     "CELSIOR COUPE",
+     "向井太一"
+    ],
+    "作詞": [
+     "GREG",
+     "向井太一"
+    ]
+   },
+   "リセットtvsize": {
+    "作曲": [
+     "CELSIOR COUPE",
+     "向井太一"
+    ],
+    "作詞": [
+     "向井太一"
+    ]
+   },
+   "ルージュinstrumental": {
+    "編曲": [
+     "高橋海"
+    ],
+    "作曲": [
+     "高橋海"
+    ],
+    "作詞": [
+     "高橋海"
+    ]
+   },
+   "都会の星": {
+    "ミックス": [
+     "2hak"
+    ],
+    "プロデュース": [
+     "2hak",
+     "Lumel"
+    ],
+    "作曲": [
+     "2hak",
+     "Lumel",
+     "向井太一"
+    ],
+    "作詞": [
+     "向井太一"
+    ]
+   },
+   "tellmetellmekamomesanoremix": {
+    "作曲": [
+     "eill",
+     "m‐flo",
+     "向井太一",
+     "Sik‐K"
+    ]
+   },
+   "tellmetellme": {
+    "編曲": [
+     "eill",
+     "m‐flo",
+     "向井太一",
+     "Sik‐K"
+    ],
+    "作曲": [
+     "eill",
+     "m‐flo",
+     "向井太一",
+     "Sik‐K"
+    ]
+   },
+   "tellmetellmeayumicremix": {
+    "作曲": [
+     "eill",
+     "m‐flo",
+     "向井太一",
+     "Sik‐K"
+    ]
+   },
+   "ルージュ": {
+    "編曲": [
+     "高橋海"
+    ],
+    "作曲": [
+     "高橋海"
+    ],
+    "作詞": [
+     "高橋海"
+    ]
+   },
+   "tellmetellmeacapellaversion": {
+    "作曲": [
+     "eill",
+     "m‐flo",
+     "向井太一",
+     "Sik‐K"
+    ]
+   },
+   "touch": {
+    "作曲": [
+     "CELSIOR COUPE",
+     "向井太一"
+    ],
+    "作詞": [
+     "向井太一"
+    ]
+   },
+   "yellow": {
+    "作曲": [
+     "CELSIOR COUPE",
+     "向井太一"
+    ],
+    "作詞": [
+     "向井太一",
+     "滑石蒼"
+    ]
+   },
+   "speechless": {
+    "編曲": [
+     "starRo"
+    ],
+    "作曲": [
+     "JiNeous",
+     "向井太一",
+     "starRo"
+    ],
+    "作詞": [
+     "向井太一"
+    ]
+   },
+   "tellmetellmeinstrumentalversion": {
+    "作曲": [
+     "eill",
+     "m‐flo",
+     "向井太一",
+     "Sik‐K"
+    ]
+   },
+   "午後8時": {
+    "ミックス": [
+     "Atsushi Asada"
+    ],
+    "プロデュース": [
+     "Grooveman Spot",
+     "向井太一"
+    ],
+    "録音": [
+     "CELSIOR COUPE"
+    ],
+    "作曲": [
+     "Grooveman Spot",
+     "向井太一"
+    ],
+    "作詞": [
+     "向井太一"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "권남우": "f5889278-1c49-47e4-9d11-569c3a193e3b",
+  "Studio Aimai": "306c69b7-35c6-493b-8f28-a08878bf91c8",
+  "諏訪内保": "da2f43ba-d0b7-491b-ac7f-1e76ef04e15f",
+  "井崎竜太朗": "5564fc1b-3081-4f96-a2a2-a0a8096a0270",
+  "稲葉貢一": "3aa52548-5525-4756-8e6e-33f8fa2ce660",
+  "KONQUEST": "ec8fe018-7d54-401c-8f72-e7bf07350155",
+  "NEUL": "99562786-3489-445b-bd6d-cc49d08858db",
+  "NOIZEWAVE": "0d208790-c3bc-42af-8b76-e3c00ceb18b0",
+  "U1": "68bcf6b7-80eb-4244-8515-a5a5a9ea5621",
+  "WHO$": "43063b28-620d-42bf-afb9-8a139fffb22e",
+  "向井太一": "859a8473-b72b-4d12-a637-aadb8efd1b26",
+  "CELSIOR COUPE": "be083b85-15a8-48c4-9369-50e8de9bf042",
+  "2hak": "ca317142-b8c0-469e-b706-446795b7de07",
+  "Lumel": "12797723-2bb3-400f-b76b-fd5ad4840d48",
+  "Atsushi Asada": "4fe27e95-5dff-44d1-b026-9a51c8abc473",
+  "Grooveman Spot": "61a93b7c-512a-4551-a9a9-2a69be2ed634",
+  "FLAME": "21959367-35a1-4f04-8bb1-48c6a854d612",
+  "haku2": "9c3bd4de-43f5-4d28-b5e8-dd4e3a8ebda5",
+  "HEMIAN": "85fcd484-421f-4a1e-9d03-374dda8decd7",
+  "NEXX": "b3de4659-bc41-43a4-90f1-04f1d8d950e8",
+  "湯本淳希": "6e1db196-5f18-4a6a-b748-5d85156076da",
+  "蔦谷好位置": "c7d876f1-9b95-4683-a395-83bb785c43dc",
+  "石垣美隆": "430c70c5-c38f-4773-90b2-a0e39230c559",
+  "KREVA": "255ca2fd-c88d-4d7e-8e9e-3905f7ecbcbf",
+  "BON3AI": "fe74e6c8-9d59-43ab-8820-657e381d9855",
+  "omshy": "51e1161c-07ff-4505-b4c8-c1ddb71d94de",
+  "高橋海": "f7272fc0-1e90-4008-8095-5360d89ae189",
+  "Kotaro Abe": "5125f812-2c99-4bb0-9c79-724ef491abf5",
+  "JiNeous": "32f91a20-42d1-4aa2-88dc-c3b12b52e3a0",
+  "Mitsunori Ikeda": "5fa9d486-a221-470f-8653-8a4a079e84ec",
+  "☆Taku Takahashi": "353823eb-08a8-47c8-9aeb-c6c8a369cce0",
+  "George": "a61d9aa5-a0a6-463d-9be9-b96aeda8bcaa",
+  "mabanua": "972b5e82-9062-4053-8688-28007d856db2",
+  "me-mai": "b7b61aba-84d4-4295-889a-c6baf7069a61",
+  "yahyel": "2a1b94eb-ea43-4417-aa7d-dd0dc057a232",
+  "滑石蒼": "bd0fe181-cea0-4dad-8547-93a8e750075e",
+  "Shingo.S": "56d18ea3-b11c-408e-ba29-b952519277c9",
+  "tofubeats": "6c6869ac-cd89-4740-b808-949bff1652fa",
+  "Joyce Wrice": "04fa0b75-c2fa-4fdd-9f0e-8c62f221ba8f",
+  "eill": "ddd72af5-34b6-4321-8338-47c4b67cb247",
+  "m‐flo": "22dd2db3-88ea-4428-a7a8-5cd3acf23175",
+  "Sik‐K": "bbf6aa09-987b-46b6-8dd9-89c6ade3c00f",
+  "GREG": "d739ef04-e720-4cda-8fee-61407e20cf5e",
+  "starRo": "0f4a632a-0024-44ad-9df6-34cf624dc67a"
+ },
+ "credits_tried": "2026-12-17"
 }

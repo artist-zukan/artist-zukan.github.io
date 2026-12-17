@@ -950,5 +950,341 @@
   "1443351777": "",
   "1443370689": ""
  },
- "passed": true
+ "passed": true,
+ "bands": [
+  {
+   "name": "忌野清志郎 & 2・3’s",
+   "mbid": "1bd9bd69-1ac1-4680-8f10-71fbe2c3e73f",
+   "member": true,
+   "ended": true
+  },
+  {
+   "name": "忌野清志郎 Little Screaming Revue",
+   "mbid": "a709062e-bc85-410a-bf41-dcc769d05c0a",
+   "member": true,
+   "ended": true
+  },
+  {
+   "name": "RCサクセション",
+   "mbid": "d521d3dc-64ef-4ee0-9d09-f6a8e77777ff",
+   "member": true,
+   "ended": false
+  },
+  {
+   "name": "HIS",
+   "mbid": "e8a381c7-7372-4c27-8106-f2ca9b3baabc",
+   "member": true,
+   "ended": false
+  },
+  {
+   "name": "ラフィータフィー",
+   "mbid": "74c9ef1f-0769-4046-8967-aff55a9ab6cf",
+   "member": true,
+   "ended": false
+  },
+  {
+   "name": "DANGER",
+   "mbid": "0eb77194-c031-4380-ade4-a541d5a10d52",
+   "member": true,
+   "ended": false
+  },
+  {
+   "name": "忌野清志郎 With Booker T. & the M.G.'s",
+   "mbid": "436557b7-3c62-473a-8cde-3f28fe6899fd",
+   "member": true,
+   "ended": false
+  },
+  {
+   "name": "忌野清志郎&NICE MIDDLE with NEW BLUE DAY HORNS",
+   "mbid": "5365d0da-f5df-4526-9e31-4a7ddeff7557",
+   "member": true,
+   "ended": false
+  },
+  {
+   "name": "Screaming Revue",
+   "mbid": "1a71a026-7c3f-42df-b821-4c263cd3c905",
+   "member": true,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {},
+  "songs": {
+   "inthemidnighthourライヴバージョン": {
+    "作詞・作曲": [
+     "Steve Cropper",
+     "Wilson Pickett"
+    ]
+   },
+   "standbyme": {
+    "作詞・作曲": [
+     "Ben E. King",
+     "Jerry Leiber",
+     "Mike Stoller"
+    ]
+   },
+   "ohradio": {
+    "作曲": [
+     "忌野清志郎"
+    ],
+    "作詞": [
+     "忌野清志郎"
+    ]
+   },
+   "rubytuesday": {
+    "作詞・作曲": [
+     "Mick Jagger",
+     "Keith Richards"
+    ]
+   },
+   "いけないルージュマジックinstrumental": {
+    "作曲": [
+     "忌野清志郎",
+     "坂本龍一"
+    ],
+    "作詞": [
+     "忌野清志郎",
+     "坂本龍一"
+    ]
+   },
+   "greenonionsライヴバージョン": {
+    "作曲": [
+     "Steve Cropper",
+     "Al Jackson, Jr.",
+     "Booker T. Jones",
+     "Lewie Steinberg"
+    ]
+   },
+   "dontletmedown": {
+    "作詞・作曲": [
+     "John Lennon",
+     "Paul McCartney"
+    ]
+   },
+   "sittinonthedockofthebayライヴバージョン": {
+    "作詞・作曲": [
+     "Steve Cropper",
+     "Otis Redding"
+    ]
+   },
+   "melody": {
+    "ミックス": [
+     "ZAK"
+    ],
+    "作曲": [
+     "佐藤伸治"
+    ],
+    "作詞": [
+     "佐藤伸治"
+    ]
+   },
+   "shakeライヴバージョン": {
+    "作曲": [
+     "Sam Cooke"
+    ],
+    "作詞": [
+     "Sam Cooke"
+    ]
+   },
+   "sexdrugsrockroll": {
+    "作曲": [
+     "Chaz Jankel"
+    ],
+    "作詞": [
+     "Ian Dury"
+    ]
+   },
+   "いけないルージュマジック": {
+    "編曲": [
+     "忌野清志郎",
+     "坂本龍一"
+    ],
+    "作曲": [
+     "忌野清志郎",
+     "坂本龍一"
+    ],
+    "作詞": [
+     "忌野清志郎",
+     "坂本龍一"
+    ]
+   },
+   "ぼくの好きな先生sensei87": {
+    "作曲": [
+     "忌野清志郎"
+    ],
+    "作詞": [
+     "忌野清志郎"
+    ]
+   },
+   "ぼくの目は猫の目": {
+    "作曲": [
+     "忌野清志郎"
+    ],
+    "作詞": [
+     "忌野清志郎"
+    ]
+   },
+   "ぼくの好きな先生": {
+    "作曲": [
+     "忌野清志郎"
+    ],
+    "作詞": [
+     "忌野清志郎"
+    ]
+   },
+   "メドレーholdonimcominknockonwoodlastnightライヴバージョン": {
+    "作詞・作曲": [
+     "Hayes & Porter",
+     "Isaac Hayes",
+     "David Porter",
+     "Steve Cropper",
+     "Eddie Floyd",
+     "Charles “Packy” Axton",
+     "Gil Caple",
+     "Chips Moman",
+     "Floyd Newman",
+     "Jerry Lee \"Smoochy\" Smith"
+    ],
+    "作曲": [
+     "The Mar‐Keys"
+    ]
+   },
+   "トランジスタラジオ": {
+    "作曲": [
+     "G1 238 471",
+     "忌野清志郎"
+    ],
+    "作詞": [
+     "G1 238 471",
+     "忌野清志郎"
+    ]
+   },
+   "スローバラード完全復活祭live": {
+    "作曲": [
+     "忌野清志郎",
+     "みかん"
+    ],
+    "作詞": [
+     "忌野清志郎",
+     "みかん"
+    ]
+   },
+   "ブーアの森へみんなのうたバージョン": {
+    "作曲": [
+     "忌野清志郎"
+    ],
+    "作詞": [
+     "忌野清志郎"
+    ]
+   },
+   "フェル先生": {
+    "編曲": [
+     "桜井順"
+    ],
+    "プロデュース": [
+     "桜井順",
+     "仙波知司"
+    ],
+    "作曲": [
+     "桜井順"
+    ],
+    "作詞": [
+     "和田誠"
+    ]
+   },
+   "ブーアの森ドラマ": {
+    "作曲": [
+     "忌野清志郎"
+    ],
+    "作詞": [
+     "忌野清志郎"
+    ]
+   },
+   "デイドリームビリーバー": {
+    "作曲": [
+     "John Stewart"
+    ],
+    "作詞": [
+     "John Stewart"
+    ]
+   },
+   "ブーアの森へロングバージョンカラオケ": {
+    "作曲": [
+     "忌野清志郎"
+    ],
+    "作詞": [
+     "忌野清志郎"
+    ]
+   },
+   "トランジスタラジオライヴバージョン": {
+    "作曲": [
+     "G1 238 471",
+     "忌野清志郎"
+    ],
+    "作詞": [
+     "G1 238 471",
+     "忌野清志郎"
+    ]
+   },
+   "ブーアの森へロングバージョン": {
+    "作曲": [
+     "忌野清志郎"
+    ],
+    "作詞": [
+     "忌野清志郎"
+    ]
+   },
+   "愛の行方": {
+    "編曲": [
+     "吉田建"
+    ],
+    "作曲": [
+     "忌野清志郎"
+    ],
+    "作詞": [
+     "忌野清志郎"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "Steve Cropper": "4387a8ed-8a80-453c-a863-73dc0b23900c",
+  "Wilson Pickett": "fc6214b3-6d82-4803-be74-01ece1723e42",
+  "Ben E. King": "837555ba-012e-45f1-9a9c-9628da13ee54",
+  "Jerry Leiber": "24252d8a-38e7-4358-bfe7-70d845f156ba",
+  "Mike Stoller": "02f314c0-2136-4172-8ea0-07149c77c722",
+  "忌野清志郎": "c2ee3fed-2f9d-42bf-b524-a19cee50d616",
+  "Mick Jagger": "b5ffc3aa-b868-4b88-905f-d73d51dbe51c",
+  "Keith Richards": "f0ed72a3-ae8f-4cf7-b51d-2696a2330230",
+  "坂本龍一": "a7f7df4a-77d8-4f12-8acd-5c60c93f4de8",
+  "Al Jackson, Jr.": "1a3be88e-ace6-47e2-b092-66f9314b7e35",
+  "Booker T. Jones": "b0ee191c-7b75-445e-8416-b8f9918d3b6b",
+  "Lewie Steinberg": "9bf33cac-fbce-461b-a681-51653aa1f790",
+  "John Lennon": "4d5447d7-c61c-4120-ba1b-d7f471d385b9",
+  "Paul McCartney": "ba550d0e-adac-4864-b88b-407cab5e76af",
+  "Otis Redding": "82b1f5fd-cd31-41a9-b5d4-7e33f0eb9751",
+  "ZAK": "9613a8a2-638f-4595-8c34-7db8953709f7",
+  "佐藤伸治": "94431612-302f-40b9-8f38-57e068099dd2",
+  "Sam Cooke": "6c8fd0be-d961-454c-aee0-4366a6dbc993",
+  "Chaz Jankel": "ae49f3a6-8610-4bd2-97b9-795f5e78cd3e",
+  "Ian Dury": "3d5c6889-2471-43c4-b853-08fc5fda810a",
+  "Hayes & Porter": "b53d3cfb-248d-409a-9f99-bd1026bf7db9",
+  "Isaac Hayes": "a2361c7d-ddb6-41c1-a9a0-be09fbbb8d21",
+  "David Porter": "f072fd2b-1ffa-4e54-a4c4-678741234ee2",
+  "Eddie Floyd": "484e8d72-ad54-43cf-bceb-283529ac2b62",
+  "The Mar‐Keys": "afbb9b08-8d51-4df5-b8a3-d2c5a8b86f35",
+  "Charles “Packy” Axton": "beac0537-ba1e-4045-b874-bf98aed2d78a",
+  "Gil Caple": "09b461ee-f821-42b6-affa-0222de100662",
+  "Chips Moman": "19fe57dc-9d1a-4598-b116-0b2be2003cce",
+  "Floyd Newman": "9c295b6a-42d8-4c2b-b37c-b72251bea3b3",
+  "Jerry Lee \"Smoochy\" Smith": "bdcbabb6-e935-442d-a175-1e0290f2b765",
+  "G1 238 471": "d52a7af9-cdd2-4623-a8bf-d8b7c9d811d0",
+  "みかん": "625e00c6-d6e2-46f3-8ef9-160d2194105d",
+  "桜井順": "e011f79d-6d63-48e7-a9cd-e0836118706c",
+  "仙波知司": "4c3b0ba7-688d-48ed-9c8e-36d3a13e0bd2",
+  "和田誠": "aa0e3839-d1f0-442f-9d8d-90093515ffc0",
+  "John Stewart": "775f55c0-1ea8-43fd-a5d0-0817a5085575",
+  "吉田建": "d205f3fd-e22f-4df0-95d5-80026416da08"
+ },
+ "credits_tried": "2026-12-17"
 }

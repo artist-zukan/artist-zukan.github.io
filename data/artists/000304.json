@@ -624,5 +624,361 @@
  },
  "deezer_tried": "2026-12-17",
  "deezer_id": 4019983,
- "jp_titles": {}
+ "jp_titles": {},
+ "bands": [
+  {
+   "name": "ウルフルズ",
+   "mbid": "07e857bd-ca54-4754-ba6a-a0f3a5d7d1c4",
+   "member": true,
+   "ended": false
+  },
+  {
+   "name": "ROOTS66 Party with 松野家6兄弟",
+   "mbid": "27450bad-01c3-4b2f-8819-a60beb7a201d",
+   "member": true,
+   "ended": false
+  },
+  {
+   "name": "Radio Kamones",
+   "mbid": "9e07272d-b927-4317-b540-f2933883d1eb",
+   "member": true,
+   "ended": false
+  },
+  {
+   "name": "カーリングシトーンズ",
+   "mbid": "e0f5a301-943e-4436-9c5b-e206903f87b6",
+   "member": true,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {},
+  "songs": {
+   "onewayout": {
+    "作詞・作曲": [
+     "Elmore James",
+     "Marshall E. Sehorn",
+     "Sonny Boy Williamson"
+    ]
+   },
+   "sugardumpling": {
+    "作曲": [
+     "Sam Cooke"
+    ],
+    "作詞": [
+     "Sam Cooke"
+    ]
+   },
+   "ふしぎなふしぎな生きもの": {
+    "作曲": [
+     "岡崎体育"
+    ],
+    "作詞": [
+     "岡崎体育"
+    ]
+   },
+   "sootheme": {
+    "作曲": [
+     "Sam Cooke"
+    ],
+    "作詞": [
+     "Sam Cooke"
+    ]
+   },
+   "twistininthekitchenwithdinah": {
+    "作曲": [
+     "Sam Cooke"
+    ],
+    "作詞": [
+     "Sam Cooke"
+    ]
+   },
+   "thetwist": {
+    "作曲": [
+     "Hank Ballard"
+    ],
+    "作詞": [
+     "Hank Ballard"
+    ]
+   },
+   "ストレイトミュージックビデオ": {
+    "作曲": [
+     "トータス松本"
+    ],
+    "作詞": [
+     "トータス松本"
+    ]
+   },
+   "ふしぎなふしぎな生きものショートムービー": {
+    "作曲": [
+     "岡崎体育"
+    ],
+    "作詞": [
+     "岡崎体育"
+    ]
+   },
+   "awholelottawoman": {
+    "作詞・作曲": [
+     "James Woodie Alexander",
+     "Lowell Jordan"
+    ]
+   },
+   "starsトータス松本vocalonly": {
+    "編曲": [
+     "蔦谷好位置"
+    ],
+    "作曲": [
+     "トータス松本"
+    ],
+    "作詞": [
+     "トータス松本"
+    ]
+   },
+   "thatsitiquitimmovinon": {
+    "作詞・作曲": [
+     "Roy Alfred",
+     "Cirino Colacrai"
+    ]
+   },
+   "talktomebaby": {
+    "作詞・作曲": [
+     "Robert Emmett Dolan",
+     "Johnny Mercer"
+    ]
+   },
+   "ストレイト": {
+    "作曲": [
+     "トータス松本"
+    ],
+    "作詞": [
+     "トータス松本"
+    ]
+   },
+   "あっというまっ": {
+    "作曲": [
+     "トータス松本"
+    ],
+    "作詞": [
+     "トータス松本"
+    ]
+   },
+   "overtherainbow": {
+    "作曲": [
+     "Harold Arlen"
+    ],
+    "作詞": [
+     "Yip Harburg"
+    ]
+   },
+   "givemebackmywig": {
+    "作詞・作曲": [
+     "Hound Dog Taylor"
+    ]
+   },
+   "stars": {
+    "編曲": [
+     "蔦谷好位置"
+    ],
+    "作曲": [
+     "トータス松本"
+    ],
+    "作詞": [
+     "トータス松本"
+    ]
+   },
+   "stubbornkindoffellow": {
+    "作曲": [
+     "Marvin Gaye",
+     "George Gordy",
+     "William Stevenson"
+    ]
+   },
+   "hardtohandle": {
+    "作詞・作曲": [
+     "Alvertis Isbell",
+     "Allen Jones",
+     "Otis Redding"
+    ]
+   },
+   "twistinintheoldtowntonight": {
+    "作曲": [
+     "Mack David"
+    ],
+    "作詞": [
+     "Mack David"
+    ]
+   },
+   "twistinthenightaway": {
+    "作曲": [
+     "Sam Cooke"
+    ],
+    "作詞": [
+     "Sam Cooke"
+    ]
+   },
+   "lucille": {
+    "作詞・作曲": [
+     "Albert Collins",
+     "Little Richard"
+    ]
+   },
+   "somebodysgonnamissme": {
+    "作詞・作曲": [
+     "L. Brown",
+     "Arthur Lee"
+    ]
+   },
+   "ijustwantalittlebit": {
+    "作詞・作曲": [
+     "Ralph Bass",
+     "Sonny Thompson",
+     "John Thornton",
+     "Earl Washington"
+    ]
+   },
+   "lookinforalove": {
+    "作曲": [
+     "Neil Young"
+    ],
+    "作詞": [
+     "Neil Young"
+    ]
+   },
+   "tiredofbeingalone": {
+    "作曲": [
+     "Al Green"
+    ],
+    "作詞": [
+     "Al Green"
+    ]
+   },
+   "みいつけた": {
+    "作曲": [
+     "トータス松本"
+    ],
+    "作詞": [
+     "トータス松本"
+    ]
+   },
+   "ストレイトメイキング": {
+    "作曲": [
+     "トータス松本"
+    ],
+    "作詞": [
+     "トータス松本"
+    ]
+   },
+   "homeinyourheart": {
+    "作詞・作曲": [
+     "Otis Blackwell",
+     "Winfield Scott"
+    ]
+   },
+   "johnnycomehome": {
+    "作詞・作曲": [
+     "Roland Gift",
+     "David Steele"
+    ]
+   },
+   "starsinstrumental": {
+    "編曲": [
+     "蔦谷好位置"
+    ],
+    "作曲": [
+     "トータス松本"
+    ],
+    "作詞": [
+     "トータス松本"
+    ]
+   },
+   "bringitonhometome": {
+    "作曲": [
+     "Willie Dixon"
+    ],
+    "作詞": [
+     "Willie Dixon"
+    ]
+   },
+   "lawdymissclawdy": {
+    "作曲": [
+     "Lloyd Price"
+    ],
+    "作詞": [
+     "Lloyd Price"
+    ]
+   },
+   "imyourhoochiecoochieman": {
+    "作曲": [
+     "Willie Dixon"
+    ],
+    "作詞": [
+     "Willie Dixon"
+    ]
+   },
+   "somebodyhavemercy": {
+    "作曲": [
+     "Sam Cooke"
+    ],
+    "作詞": [
+     "Sam Cooke"
+    ]
+   },
+   "目抜き通り": {
+    "編曲": [
+     "斎藤ネコ"
+    ],
+    "作曲": [
+     "椎名林檎"
+    ],
+    "作詞": [
+     "椎名林檎"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "Elmore James": "6fbd2cfb-5f9c-497c-8e06-3c6668367681",
+  "Marshall E. Sehorn": "564b1822-2372-4e57-864a-48a68ed75379",
+  "Sonny Boy Williamson": "3b8403b6-72c8-4953-b966-5fc555923baf",
+  "Sam Cooke": "6c8fd0be-d961-454c-aee0-4366a6dbc993",
+  "岡崎体育": "3c3e122d-25f1-4bfb-a60c-ced6e45703b7",
+  "Hank Ballard": "dbcc2052-7085-48ba-9c00-850b61978ada",
+  "トータス松本": "f5989e42-11b9-49d2-a752-7768ac2d4b3c",
+  "James Woodie Alexander": "e6273c9d-390b-4539-8fcc-e11c07a7aadf",
+  "Lowell Jordan": "4bcd66a7-4653-4617-bd36-ab773d2f04e6",
+  "蔦谷好位置": "c7d876f1-9b95-4683-a395-83bb785c43dc",
+  "Roy Alfred": "fa49956a-ab48-48e5-984c-bb8c9375967b",
+  "Cirino Colacrai": "099de157-15da-46ec-a76f-6fb9ac593f1a",
+  "Robert Emmett Dolan": "c0b661d3-b667-4dec-b96f-0097fef4ab5b",
+  "Johnny Mercer": "b342d50e-401c-4c77-b7e4-2b3e7beaf00a",
+  "Harold Arlen": "3508f3fd-3b18-493c-a362-376736bb6cde",
+  "Yip Harburg": "42e52c03-27bb-4545-8924-cabff6fab531",
+  "Hound Dog Taylor": "3a798d75-8ae4-4198-bda3-3a9728a646f3",
+  "Marvin Gaye": "afdb7919-059d-43c1-b668-ba1d265e7e42",
+  "George Gordy": "b6bee565-7807-4727-86cd-4f836b113bd7",
+  "William Stevenson": "85fb6de0-6af9-4f30-8896-87c01d0984d5",
+  "Alvertis Isbell": "ce74d16c-be5a-4c8b-9215-0a9eb4bc5afe",
+  "Allen Jones": "5a9d8b49-643a-4f6f-9402-f339e50a5523",
+  "Otis Redding": "82b1f5fd-cd31-41a9-b5d4-7e33f0eb9751",
+  "Mack David": "a738ce72-a2e8-412a-806d-c371147a4fc1",
+  "Albert Collins": "5ea2c7d2-cd9c-41ba-a1c2-42889e9c4584",
+  "Little Richard": "95c2339b-8277-49a6-9aaf-08d8eeeaa0be",
+  "L. Brown": "d03e41d4-decb-4449-9de4-7b99046e85ab",
+  "Arthur Lee": "4e0a7e0d-bd05-4210-a654-72c4d437fda5",
+  "Ralph Bass": "5d31e3d6-afc7-4a42-8b0b-1109f842ec98",
+  "Sonny Thompson": "b96094c1-e2c8-43cd-a436-0b626fa74440",
+  "John Thornton": "40dd3e3f-2caf-4a3a-bec0-f5b2dc99036a",
+  "Earl Washington": "3f5a639f-3fb8-40c2-9956-a9ec284de209",
+  "Neil Young": "75167b8b-44e4-407b-9d35-effe87b223cf",
+  "Al Green": "fb7272ba-f130-4f0a-934d-6eeea4c18c9a",
+  "Otis Blackwell": "778f22a1-236d-44e2-8e77-bbe17bc8f0f1",
+  "Winfield Scott": "cd5a4b73-50a1-47e1-ab6b-f451af843938",
+  "Roland Gift": "8c110d0c-17a5-4192-83eb-e6e9ad446765",
+  "David Steele": "3d6e9a6f-b94a-4243-adb4-450fdd1d5f38",
+  "Willie Dixon": "ff4c8d42-4871-4778-885b-d41b01245133",
+  "Lloyd Price": "d047ee24-6fac-401a-8769-34edbda52113",
+  "斎藤ネコ": "e2874a89-1e0d-44d5-a256-07496b0c9f6e",
+  "椎名林檎": "9e414497-23b7-4ab7-9ec6-8ea9864c9e87"
+ },
+ "credits_tried": "2026-12-17"
 }

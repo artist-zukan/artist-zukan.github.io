@@ -1003,5 +1003,249 @@
  "deezer_id": 4512696,
  "jp_titles": {
   "2016-03-18": "Kouen Kyoudai 公園兄弟"
- }
+ },
+ "bands": [
+  {
+   "name": "NATSUMEN",
+   "mbid": "bc66e0fa-2141-4a26-8703-7c62dd4883ed",
+   "member": true,
+   "ended": false
+  },
+  {
+   "name": "Kafka’s Ibiki",
+   "mbid": "da85b991-7a08-410d-8e5e-86504b175feb",
+   "member": true,
+   "ended": false
+  },
+  {
+   "name": "Eiko Ishibashi Trio",
+   "mbid": "c8b2f191-0bb4-4ee5-a38f-7d3ce8564504",
+   "member": true,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {
+   "sakuraza": {
+    "写真": [
+     "Olya Oleinic"
+    ]
+   },
+   "gaspingsighingsobbing": {
+    "ミックス": [
+     "Jim O’Rourke"
+    ]
+   },
+   "formccoy": {
+    "イラスト": [
+     "石橋英子"
+    ]
+   },
+   "kouenkyoudai公園兄弟": {
+    "写真": [
+     "Shunichiro Okada"
+    ]
+   },
+   "公園兄弟": {
+    "写真": [
+     "Shunichiro Okada"
+    ],
+    "デザイン": [
+     "Jacob Cates"
+    ]
+   },
+   "置大石": {
+    "アートワーク": [
+     "Jim O’Rourke"
+    ]
+   },
+   "liveatincubus": {
+    "マスタリング": [
+     "Jim O’Rourke"
+    ]
+   },
+   "orbit": {
+    "デザイン": [
+     "Joe Gilmore"
+    ]
+   },
+   "hyakkiyagyō": {
+    "マスタリング": [
+     "Jim O’Rourke"
+    ]
+   },
+   "tokyo2021variantic": {
+    "デザイン": [
+     "Joe Gilmore"
+    ]
+   },
+   "追体兼vicarious": {
+    "アートワーク": [
+     "石橋英子"
+    ]
+   }
+  },
+  "songs": {
+   "hanav2": {
+    "ミックス": [
+     "Jim O’Rourke"
+    ],
+    "作曲": [
+     "石橋英子"
+    ]
+   },
+   "deerblood": {
+    "ミックス": [
+     "Jim O’Rourke"
+    ],
+    "作曲": [
+     "石橋英子"
+    ]
+   },
+   "evildoesnotexistv2": {
+    "ミックス": [
+     "Jim O’Rourke"
+    ],
+    "作曲": [
+     "石橋英子"
+    ]
+   },
+   "evildoesnotexist": {
+    "ミックス": [
+     "Jim O’Rourke"
+    ],
+    "作曲": [
+     "石橋英子"
+    ]
+   },
+   "fether": {
+    "ミックス": [
+     "Jim O’Rourke"
+    ],
+    "作曲": [
+     "石橋英子"
+    ]
+   },
+   "smoke": {
+    "ミックス": [
+     "Jim O’Rourke"
+    ],
+    "作曲": [
+     "石橋英子"
+    ]
+   },
+   "slide": {
+    "ミックス": [
+     "Jim O’Rourke"
+    ],
+    "録音": [
+     "Jim O’Rourke"
+    ]
+   },
+   "october": {
+    "作詞・作曲": [
+     "石橋英子"
+    ]
+   },
+   "hyakkiyagyōpart1": {
+    "ミックス": [
+     "Jim O’Rourke"
+    ]
+   },
+   "missingv2": {
+    "ミックス": [
+     "Jim O’Rourke"
+    ],
+    "作曲": [
+     "石橋英子"
+    ]
+   },
+   "junglegym": {
+    "ミックス": [
+     "Jim O’Rourke"
+    ],
+    "録音": [
+     "Jim O’Rourke"
+    ]
+   },
+   "hyakkiyagyōpart2": {
+    "ミックス": [
+     "Jim O’Rourke"
+    ]
+   },
+   "獣けもの": {
+    "ミックス": [
+     "Jim O’Rourke"
+    ],
+    "作曲": [
+     "石橋英子"
+    ]
+   },
+   "焉舞百景えんぶひゃっけい": {
+    "ミックス": [
+     "Jim O’Rourke"
+    ],
+    "作曲": [
+     "石橋英子"
+    ]
+   },
+   "置置置": {
+    "ミックス": [
+     "Jim O’Rourke"
+    ],
+    "録音": [
+     "Jim O’Rourke"
+    ]
+   },
+   "十掉尾じゅっとうび": {
+    "ミックス": [
+     "Jim O’Rourke"
+    ],
+    "作曲": [
+     "石橋英子"
+    ]
+   },
+   "儀結ぎけつ": {
+    "ミックス": [
+     "Jim O’Rourke"
+    ],
+    "作曲": [
+     "石橋英子"
+    ]
+   },
+   "改起かいき": {
+    "ミックス": [
+     "Jim O’Rourke"
+    ],
+    "作曲": [
+     "石橋英子"
+    ]
+   },
+   "夢弾ゆめびき": {
+    "ミックス": [
+     "Jim O’Rourke"
+    ],
+    "作曲": [
+     "石橋英子"
+    ]
+   },
+   "秋霜しゅうそう": {
+    "ミックス": [
+     "Jim O’Rourke"
+    ],
+    "作曲": [
+     "石橋英子"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "Olya Oleinic": "cac333bf-1190-45ae-be73-ab82424bfa95",
+  "Jim O’Rourke": "172aab84-4c01-4dc0-b2ad-e723033e10ec",
+  "石橋英子": "7a505472-ef0a-4a38-86cc-15e3f2a4261c",
+  "Shunichiro Okada": "b9322206-1170-444e-9af6-55b942d267bd",
+  "Joe Gilmore": "eff24dec-f592-43c2-b9c1-d8a9ac37f1c9",
+  "Jacob Cates": "bf6fb83a-3ecb-4cc9-b368-afb65d0657a3"
+ },
+ "credits_tried": "2026-12-17"
 }

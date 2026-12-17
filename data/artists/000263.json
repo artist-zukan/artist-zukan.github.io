@@ -1104,5 +1104,221 @@
   "1535510089": "",
   "1535507898": "",
   "1535506012": ""
- }
+ },
+ "bands": [],
+ "credits": {
+  "works": {
+   "lostincolors": {
+    "マスタリング": [
+     "Ryosuke “Dr.R” Sakai",
+     "塩田浩"
+    ]
+   }
+  },
+  "songs": {
+   "prem": {
+    "作曲": [
+     "JASMINE"
+    ],
+    "作詞": [
+     "JASMINE"
+    ]
+   },
+   "sadtosay": {
+    "作曲": [
+     "篤志",
+     "JASMINE",
+     "Jeff Miyahara"
+    ],
+    "作詞": [
+     "JASMINE",
+     "Jeff Miyahara"
+    ]
+   },
+   "karma": {
+    "プロデュース": [
+     "DaBook",
+     "Sam is Ohm"
+    ],
+    "作曲": [
+     "DaBook",
+     "JASMINE",
+     "Sam is Ohm"
+    ],
+    "作詞": [
+     "JASMINE"
+    ]
+   },
+   "rakurai": {
+    "ミックス": [
+     "松澤友和"
+    ],
+    "プロデュース": [
+     "松澤友和"
+    ],
+    "作曲": [
+     "ASOBOiSM",
+     "JASMINE",
+     "松澤友和"
+    ],
+    "作詞": [
+     "ASOBOiSM",
+     "JASMINE"
+    ]
+   },
+   "brownsugar": {
+    "作曲": [
+     "JASMINE",
+     "松澤友和"
+    ],
+    "作詞": [
+     "JASMINE"
+    ]
+   },
+   "noid": {
+    "作曲": [
+     "UZ"
+    ],
+    "作詞": [
+     "いしわたり淳治",
+     "MOMIKEN"
+    ]
+   },
+   "one": {
+    "作曲": [
+     "Mikkel Storleer Eriksen",
+     "Tor Erik Hermansen",
+     "Taj Jackson",
+     "Autumn Rowe"
+    ],
+    "作詞": [
+     "JASMINE"
+    ]
+   },
+   "jealous": {
+    "作曲": [
+     "JASMINE",
+     "Jeff Miyahara",
+     "Jeremy Soule"
+    ],
+    "作詞": [
+     "JASMINE",
+     "Jeff Miyahara"
+    ]
+   },
+   "brownsugarremix": {
+    "プロデュース": [
+     "松澤友和"
+    ],
+    "作曲": [
+     "JASMINE",
+     "松澤友和"
+    ],
+    "作詞": [
+     "JASMINE"
+    ]
+   },
+   "nomore": {
+    "作曲": [
+     "DAIDO",
+     "JASMINE",
+     "Jeff Miyahara",
+     "POCHI"
+    ],
+    "作詞": [
+     "JASMINE"
+    ]
+   },
+   "reallove": {
+    "作曲": [
+     "CAMEL BEATS",
+     "JASMINE"
+    ],
+    "作詞": [
+     "JASMINE"
+    ]
+   },
+   "orange": {
+    "作曲": [
+     "Alenoise",
+     "Hanah Spring",
+     "JASMINE"
+    ],
+    "作詞": [
+     "Hanah Spring",
+     "JASMINE"
+    ]
+   },
+   "run": {
+    "ミックス": [
+     "Ryosuke “Dr.R” Sakai"
+    ],
+    "プロデュース": [
+     "Ryosuke “Dr.R” Sakai"
+    ],
+    "録音": [
+     "Ryosuke “Dr.R” Sakai"
+    ],
+    "作曲": [
+     "JASMINE"
+    ],
+    "作詞": [
+     "JASMINE"
+    ]
+   },
+   "ivegotyourback": {
+    "プロデュース": [
+     "Modesty Beats"
+    ],
+    "作曲": [
+     "AISHA",
+     "JASMINE",
+     "Modesty Beats"
+    ],
+    "作詞": [
+     "AISHA",
+     "JASMINE",
+     "Modesty Beats"
+    ]
+   },
+   "oneinstrumental": {
+    "作曲": [
+     "Mikkel Storleer Eriksen",
+     "Tor Erik Hermansen",
+     "Taj Jackson",
+     "Autumn Rowe"
+    ],
+    "作詞": [
+     "JASMINE"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "Ryosuke “Dr.R” Sakai": "6f5985f7-78a5-4e96-8f0b-97e85a0340a1",
+  "塩田浩": "b249747f-415d-450a-96c8-49fd41a4f2cc",
+  "JASMINE": "d172a33f-0368-43d0-922c-26f869f09925",
+  "篤志": "af70dbb5-d79c-4b4d-86c6-df5deb1a432b",
+  "Jeff Miyahara": "0ca2d920-b3e4-46b5-af74-1fd40fd1f762",
+  "DaBook": "95c90c1a-17fe-4120-b2f6-deb0371156ad",
+  "Sam is Ohm": "1a13dd8d-2b28-41e9-b391-887aeabc6a30",
+  "松澤友和": "43109cd3-13c1-4cf0-9e3d-533770012958",
+  "ASOBOiSM": "2568b300-a995-4872-a305-3bcb0f79b12d",
+  "UZ": "e65359e3-9804-4ce2-a29f-36d692c4a0d4",
+  "いしわたり淳治": "33f9baf5-00be-450c-b93a-de2b36d66abd",
+  "MOMIKEN": "464e6392-e03e-43cf-b31a-a554341abc19",
+  "Mikkel Storleer Eriksen": "3394771a-a36b-4739-bcd9-301d09121af8",
+  "Tor Erik Hermansen": "04c39fec-5b44-4f11-9c73-af4f562334c7",
+  "Taj Jackson": "28a05909-452b-4b88-b718-b0ec2c4825a5",
+  "Autumn Rowe": "0eb05e2e-9e12-47d7-8c0d-c02422446d16",
+  "Jeremy Soule": "f413369d-d72f-46b9-8744-2d09344a9c6a",
+  "DAIDO": "e024edce-4e4c-42e5-83d3-2be6af10d881",
+  "POCHI": "c20c04ce-7749-43b7-befe-9cfce3dc31d8",
+  "CAMEL BEATS": "1cd80d42-0b7d-42d6-aafc-b454492f107c",
+  "Alenoise": "e7a5c348-48b9-4504-99dd-893acf7f4c3c",
+  "Hanah Spring": "9ad5483b-41dc-496b-93e5-f178702cfecc",
+  "Modesty Beats": "7510f39d-501b-4ec3-9ca8-ed74531b3f24",
+  "AISHA": "7bb23e3e-b059-4218-808e-6e738bce7f85"
+ },
+ "credits_tried": "2026-12-17"
 }
