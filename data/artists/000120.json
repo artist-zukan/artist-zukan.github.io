@@ -1,12 +1,12 @@
 {
  "id": 120,
  "name": "結花乃",
- "kana": null,
+ "kana": "ゆかの",
  "roma": "Yukano",
  "genres": [
   "ssw"
  ],
- "pref": null,
+ "pref": "静岡県",
  "qid": "Q30927727",
  "mbid": "7689fdb7-842b-462c-bab9-27caa3249ce8",
  "added": "2026-12-16",
@@ -238,7 +238,7 @@
    "url": "https://ja.wikipedia.org/wiki/%E7%B5%90%E8%8A%B1%E4%B9%83"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "tracks": {
   "1720315001": [
    "PON!PON!ポンパドール",
@@ -345,5 +345,16 @@
   "1240770916": "いただきへの、はじまり",
   "1196550310": "恋占",
   "1141275617": "花一匁 はないちもんめ"
+ },
+ "submitted_links": [
+  {
+   "type": "x",
+   "url": "https://x.com/yukanoyukano1"
+  }
+ ],
+ "fixed": {
+  "name": "結花乃",
+  "kana": "ゆかの",
+  "pref": "静岡県"
  }
 }
