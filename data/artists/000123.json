@@ -816,5 +816,327 @@
   "275187478": "",
   "271555996": "39108 (通常盤)",
   "271600655": ""
- }
+ },
+ "bands": [
+  {
+   "name": "THE YELLOW MONKEY",
+   "mbid": "889c9e81-d4c0-4963-99af-66581b266b68",
+   "member": false,
+   "ended": true
+  },
+  {
+   "name": "THE YELLOW MONKEY",
+   "mbid": "889c9e81-d4c0-4963-99af-66581b266b68",
+   "member": false,
+   "ended": false
+  },
+  {
+   "name": "J.K.RADIOFISH",
+   "mbid": "5f8a8cc3-c360-488f-9967-ff95d8435d3a",
+   "member": false,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {},
+  "songs": {
+   "4000粒の恋の唄welcomebacktotriadlivetracks": {
+    "作曲": [
+     "吉井和哉"
+    ],
+    "作詞": [
+     "吉井和哉"
+    ]
+   },
+   "chozetsdynamic": {
+    "編曲": [
+     "吉井和哉"
+    ],
+    "作曲": [
+     "吉井和哉"
+    ],
+    "作詞": [
+     "森雪之丞"
+    ]
+   },
+   "jamwelcomebacktotriadlivetracks": {
+    "作曲": [
+     "吉井和哉"
+    ],
+    "作詞": [
+     "吉井和哉"
+    ]
+   },
+   "bemylast": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "hellsrider": {
+    "編曲": [
+     "吉井和哉",
+     "武嶋聡"
+    ],
+    "作曲": [
+     "高橋喜一"
+    ],
+    "作詞": [
+     "高橋喜一"
+    ]
+   },
+   "action100000volt": {
+    "編曲": [
+     "吉井和哉",
+     "武嶋聡"
+    ],
+    "作曲": [
+     "Yoshiro"
+    ],
+    "作詞": [
+     "Yoshiro"
+    ]
+   },
+   "polly": {
+    "作曲": [
+     "Chad Channing",
+     "Kurt Cobain",
+     "Krist Novoselic"
+    ],
+    "作詞": [
+     "Kurt Cobain"
+    ]
+   },
+   "ガンダーラ": {
+    "編曲": [
+     "吉井和哉"
+    ],
+    "作曲": [
+     "タケカワユキヒデ"
+    ],
+    "作詞": [
+     "奈良橋陽子",
+     "山上路夫"
+    ]
+   },
+   "ウォンテッド指名手配": {
+    "作曲": [
+     "都倉俊一"
+    ],
+    "作詞": [
+     "阿久悠"
+    ]
+   },
+   "mrサマータイムunebellehistoire": {
+    "編曲": [
+     "吉井和哉"
+    ],
+    "作曲": [
+     "Michel Fugain"
+    ],
+    "作詞": [
+     "Pierre Delanoë"
+    ]
+   },
+   "おまえがパラダイス": {
+    "作曲": [
+     "加瀬邦彦"
+    ],
+    "作詞": [
+     "三浦徳子"
+    ]
+   },
+   "mrcrowleyopening": {
+    "編曲": [
+     "吉井和哉"
+    ],
+    "作曲": [
+     "Bob Daisley",
+     "Ozzy Osbourne",
+     "Randy Rhoads"
+    ],
+    "作詞": [
+     "Bob Daisley",
+     "Ozzy Osbourne",
+     "Randy Rhoads"
+    ]
+   },
+   "suckoflifewelcomebacktotriadlivetracks": {
+    "作曲": [
+     "吉井和哉"
+    ],
+    "作詞": [
+     "吉井和哉"
+    ]
+   },
+   "あの日にかえりたい": {
+    "作曲": [
+     "松任谷由実"
+    ],
+    "作詞": [
+     "松任谷由実"
+    ]
+   },
+   "trextributemedley20thcenturyboymetalguruhotlovechildrenoftherevolutiondandyintheunderworldtelegramsamgetiton": {
+    "作曲": [
+     "Marc Bolan"
+    ],
+    "作詞": [
+     "Marc Bolan"
+    ]
+   },
+   "mrcrowleyending": {
+    "編曲": [
+     "吉井和哉"
+    ],
+    "作曲": [
+     "Bob Daisley",
+     "Ozzy Osbourne",
+     "Randy Rhoads"
+    ],
+    "作詞": [
+     "Bob Daisley",
+     "Ozzy Osbourne",
+     "Randy Rhoads"
+    ]
+   },
+   "くちびるモーション": {
+    "作曲": [
+     "吉井和哉"
+    ],
+    "作詞": [
+     "吉井和哉"
+    ]
+   },
+   "くちびるモーションinstrumental": {
+    "作曲": [
+     "吉井和哉"
+    ],
+    "作詞": [
+     "吉井和哉"
+    ]
+   },
+   "vermilionhandswelcomebacktotriadlivetracks": {
+    "作曲": [
+     "吉井和哉"
+    ],
+    "作詞": [
+     "吉井和哉"
+    ]
+   },
+   "さらばシベリア鉄道": {
+    "作曲": [
+     "大滝詠一"
+    ],
+    "作詞": [
+     "松本隆"
+    ]
+   },
+   "人形の家": {
+    "作曲": [
+     "川口真"
+    ],
+    "作詞": [
+     "なかにし礼"
+    ]
+   },
+   "ロマンティックあげるよ": {
+    "編曲": [
+     "吉井和哉"
+    ],
+    "作曲": [
+     "池毅"
+    ],
+    "作詞": [
+     "吉田健美"
+    ]
+   },
+   "ロマンティックあげるよinstrumental": {
+    "編曲": [
+     "吉井和哉"
+    ],
+    "作曲": [
+     "池毅"
+    ],
+    "作詞": [
+     "吉田健美"
+    ]
+   },
+   "夢の途中": {
+    "作曲": [
+     "来生たかお"
+    ],
+    "作詞": [
+     "来生えつこ"
+    ]
+   },
+   "リンゴ追分": {
+    "編曲": [
+     "吉井和哉"
+    ],
+    "作曲": [
+     "米山正夫"
+    ],
+    "作詞": [
+     "小沢不二夫"
+    ]
+   },
+   "噂の女": {
+    "作曲": [
+     "猪俣公章"
+    ],
+    "作詞": [
+     "山口洋子"
+    ]
+   },
+   "太陽が燃えている": {
+    "作曲": [
+     "吉井和哉"
+    ],
+    "作詞": [
+     "吉井和哉"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "吉井和哉": "b06a9c15-99f5-4d20-898e-031806687ed9",
+  "森雪之丞": "eab0cd8d-b868-4c97-b946-ac9a8d757744",
+  "宇多田ヒカル": "b539e453-c4fe-47e3-8a07-8517eac74429",
+  "武嶋聡": "287c8eea-5fef-4664-9199-1096b6b5408d",
+  "高橋喜一": "c2c0acfa-d68b-4008-8068-e2a51deabbad",
+  "Yoshiro": "d63d57e8-55d6-422c-ae15-78dc3df21f59",
+  "Chad Channing": "e2f28104-72bb-4c8f-b0f9-78d4eaf492fd",
+  "Kurt Cobain": "3c9b356d-d1db-4f4e-a7a3-2d00c1d70255",
+  "Krist Novoselic": "ac05e29f-0561-4445-bb26-5562d2389531",
+  "タケカワユキヒデ": "0c1f57ed-9a2f-480c-a054-585b3abcf388",
+  "奈良橋陽子": "a63687ad-a691-454b-b3db-9ecbc9ee0af2",
+  "山上路夫": "c243168b-4c19-46d4-8af8-8724d79dd33a",
+  "都倉俊一": "0beb43fa-e2aa-41fb-a851-2e3ef9462c6d",
+  "阿久悠": "83ff4414-969c-480d-9800-c77893b66d45",
+  "Michel Fugain": "622a275f-659f-4dc6-9964-0d33c34a786e",
+  "Pierre Delanoë": "dac9570a-b380-40ec-af47-c8c0dae5810e",
+  "加瀬邦彦": "9de291e6-017d-4638-8ad7-cb3e9ebb442c",
+  "三浦徳子": "171b5b56-76c9-4aea-9bad-3e4d07c0da7f",
+  "Bob Daisley": "af49ecbb-a0b9-4805-9cec-f97eac794c81",
+  "Ozzy Osbourne": "8aa5b65a-5b3c-4029-92bf-47a544356934",
+  "Randy Rhoads": "19dccaac-efa8-413f-9042-28006792e0f2",
+  "松任谷由実": "0d27f48b-c8d7-464b-85e5-5a2b823436c9",
+  "Marc Bolan": "ce0630f0-3f89-49c1-b5f0-acd88dfc9353",
+  "大滝詠一": "e4aa4f0c-3d21-4ad2-ad2a-7d34da50373e",
+  "松本隆": "06a8c77c-9151-4be8-9968-7cce63dc634a",
+  "川口真": "c9b2780b-371a-439e-b8e1-86f379394d92",
+  "なかにし礼": "289f31b9-780d-4570-a2f1-c4e912592d47",
+  "池毅": "a8ada606-9f18-43e1-93e6-50c37d380e10",
+  "吉田健美": "e99ff745-e5e1-4853-bb33-82b29c18f5b8",
+  "来生たかお": "5c45e24b-b812-4567-a374-71806a1fbe5d",
+  "来生えつこ": "14c4fcfa-c7a6-4b9c-8f06-2c5288b4bd21",
+  "米山正夫": "0f1f8cc8-c4b7-4c1e-925d-1e9a1f9418f2",
+  "小沢不二夫": "67cf7afe-6d33-4fac-bbb1-7b2006b57112",
+  "猪俣公章": "d4f0bb15-010c-43d2-9663-1ed93e0c6115",
+  "山口洋子": "e00f9b12-aac4-4404-9678-52cd5907efe4"
+ },
+ "credits_tried": "2026-12-17"
 }

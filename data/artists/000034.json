@@ -709,5 +709,70 @@
   "1631824352": "",
   "1631821952": "15 1/2 フィフティーンハーフ",
   "1631825198": "蜃気楼"
- }
+ },
+ "bands": [
+  {
+   "name": "L’Arc〜en〜Ciel",
+   "mbid": "62b61409-d13e-4281-9e3f-06941c2c5f5f",
+   "member": false,
+   "ended": false
+  },
+  {
+   "name": "Like-an-Angel",
+   "mbid": "d5802e4a-fcce-404e-96c2-48f68322f9d8",
+   "member": false,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {},
+  "songs": {
+   "timegoesonawanoyowni": {
+    "作曲": [
+     "TETSUYA"
+    ],
+    "作詞": [
+     "TETSUYA"
+    ]
+   },
+   "timegoesonawanoyouni": {
+    "作曲": [
+     "TETSUYA"
+    ],
+    "作詞": [
+     "TETSUYA"
+    ]
+   },
+   "milkywaysunadokeilinklive2019thankyou4950": {
+    "作曲": [
+     "TETSUYA"
+    ],
+    "作詞": [
+     "HYDE",
+     "TETSUYA"
+    ]
+   },
+   "hitominojuuninlive2019thankyou4950": {
+    "作曲": [
+     "TETSUYA"
+    ],
+    "作詞": [
+     "HYDE"
+    ]
+   },
+   "timegoeson泡のように": {
+    "作曲": [
+     "TETSUYA"
+    ],
+    "作詞": [
+     "TETSUYA"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "TETSUYA": "3d9ef373-3591-401d-96e3-13d13ce93826",
+  "HYDE": "be702739-f872-413a-89fb-0a5afee100a9"
+ },
+ "credits_tried": "2026-12-17"
 }

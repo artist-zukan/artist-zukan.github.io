@@ -2167,5 +2167,233 @@
   "265834170": "",
   "265759302": "",
   "265743140": ""
- }
+ },
+ "bands": [
+  {
+   "name": "MALICE MIZER",
+   "mbid": "3897cf7f-9aac-4eef-aacb-ca0accdee9a2",
+   "member": false,
+   "ended": true
+  },
+  {
+   "name": "S.K.I.N.",
+   "mbid": "21117dcc-a0e8-4206-80d3-425f023bfb1b",
+   "member": false,
+   "ended": false
+  },
+  {
+   "name": "S.K.I.N.",
+   "mbid": "21117dcc-a0e8-4206-80d3-425f023bfb1b",
+   "member": false,
+   "ended": false
+  },
+  {
+   "name": "YELLOW FRIED CHICKENz",
+   "mbid": "2556d653-1faf-4b20-8691-185918bee70e",
+   "member": false,
+   "ended": true
+  },
+  {
+   "name": "Cains:Feel",
+   "mbid": "236e6461-8eeb-4a05-a268-0fbe027d6de5",
+   "member": false,
+   "ended": true
+  }
+ ],
+ "credits": {
+  "works": {
+   "野に咲く花のように": {
+    "編曲": [
+     "藤村幸広",
+     "GACKT"
+    ]
+   },
+   "月の詩": {
+    "イラスト": [
+     "安倍吉俊"
+    ]
+   },
+   "thenextdecade": {
+    "アートディレクション": [
+     "森崎恵美子"
+    ],
+    "マスタリング": [
+     "山形カズヒロ"
+    ],
+    "写真": [
+     "Duke Okada"
+    ],
+    "プロデュース": [
+     "Hiroshi Hasegawa",
+     "堀健一郎"
+    ]
+   }
+  },
+  "songs": {
+   "anotherworldtakutakahashiremix": {
+    "作曲": [
+     "GACKT"
+    ],
+    "作詞": [
+     "GACKT"
+    ]
+   },
+   "arroworchestraverinstrumental": {
+    "作曲": [
+     "GACKT"
+    ],
+    "作詞": [
+     "GACKT"
+    ]
+   },
+   "arroworchestraver": {
+    "作曲": [
+     "GACKT"
+    ],
+    "作詞": [
+     "GACKT"
+    ]
+   },
+   "arrow": {
+    "作曲": [
+     "GACKT"
+    ],
+    "作詞": [
+     "GACKT"
+    ]
+   },
+   "arrowinstrumental": {
+    "作曲": [
+     "GACKT"
+    ],
+    "作詞": [
+     "GACKT"
+    ]
+   },
+   "episode0instrumental": {
+    "作曲": [
+     "mathru"
+    ],
+    "作詞": [
+     "mathru"
+    ]
+   },
+   "cubedancefloorexperiencemixmarcpanther": {
+    "作曲": [
+     "GACKT"
+    ],
+    "作詞": [
+     "GACKT"
+    ]
+   },
+   "blüepianosolo": {
+    "作曲": [
+     "GACKT"
+    ]
+   },
+   "dybbuk": {
+    "作曲": [
+     "GACKT"
+    ],
+    "作詞": [
+     "GACKT"
+    ],
+    "編曲": [
+     "藤村幸広",
+     "GACKT"
+    ]
+   },
+   "episode0musicclip": {
+    "作曲": [
+     "mathru"
+    ],
+    "作詞": [
+     "mathru"
+    ]
+   },
+   "claymoreultradjremixdjkoo": {
+    "作曲": [
+     "GACKT"
+    ],
+    "作詞": [
+     "GACKT"
+    ]
+   },
+   "episode0": {
+    "作曲": [
+     "mathru"
+    ],
+    "作詞": [
+     "mathru"
+    ]
+   },
+   "journeythroughthedecade": {
+    "編曲": [
+     "中川幸太郎",
+     "Ryo"
+    ],
+    "作曲": [
+     "Ryo"
+    ],
+    "作詞": [
+     "藤林聖子"
+    ]
+   },
+   "jesusteddyloidremix": {
+    "作曲": [
+     "GACKT"
+    ],
+    "作詞": [
+     "GACKT"
+    ]
+   },
+   "journeythroughthedecadeinstrumental": {
+    "作曲": [
+     "Ryo"
+    ],
+    "作詞": [
+     "藤林聖子"
+    ]
+   },
+   "graffiti": {
+    "作曲": [
+     "Ryo"
+    ],
+    "作詞": [
+     "藤林聖子"
+    ]
+   },
+   "journeythroughthedecadetvsize": {
+    "作曲": [
+     "Ryo"
+    ],
+    "作詞": [
+     "藤林聖子"
+    ]
+   },
+   "graffitiinstrumental": {
+    "作曲": [
+     "Ryo"
+    ],
+    "作詞": [
+     "藤林聖子"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "藤村幸広": "8b8e77b2-adee-4029-a91e-3455a4d2f559",
+  "GACKT": "e7a8e086-16df-44a7-91e4-640986bcff72",
+  "安倍吉俊": "116ce9c6-c664-4063-863c-448ab332b17e",
+  "森崎恵美子": "066c69d3-ee50-44b6-93cb-6922f7577454",
+  "山形カズヒロ": "268f99ac-878c-453c-bf4e-49f931ff4f8d",
+  "Duke Okada": "8f90a62b-ef2c-42f7-8593-8cda64babcd0",
+  "Hiroshi Hasegawa": "e7f3c601-df48-4c7f-b2c4-64462cd93543",
+  "堀健一郎": "66853417-8c43-452a-a721-e4d275e85a92",
+  "mathru": "78894e53-0417-42e0-ae2b-2ee3a284269f",
+  "中川幸太郎": "4379f1b3-d8a7-4bb6-8b3f-4303e63ccdb3",
+  "Ryo": "f80c04df-e7ae-427f-857d-8536064339c1",
+  "藤林聖子": "89cf1d6b-2999-4a37-af06-70ea0039fadd"
+ },
+ "credits_tried": "2026-12-17"
 }

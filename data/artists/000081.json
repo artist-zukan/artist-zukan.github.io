@@ -1824,5 +1824,537 @@
   "1405948803": "いろはにこんぺいとう",
   "1404717250": "",
   "486688742": ""
- }
+ },
+ "bands": [
+  {
+   "name": "yanokami",
+   "mbid": "498adc41-4779-43ff-bb60-90f76b98c0d3",
+   "member": false,
+   "ended": false
+  },
+  {
+   "name": "やもり",
+   "mbid": "2b05c3d1-6c4d-406b-9241-cba5ddc311a8",
+   "member": false,
+   "ended": false
+  },
+  {
+   "name": "やのとあがつま",
+   "mbid": "e0639df5-561d-45af-bb97-2def59345a9c",
+   "member": false,
+   "ended": false
+  },
+  {
+   "name": "The Hammonds",
+   "mbid": "df73c096-cf40-4735-8e68-6852faa08565",
+   "member": false,
+   "ended": false
+  },
+  {
+   "name": "矢野顕子×上原ひろみ",
+   "mbid": "ea239a7f-99c8-47d3-81d8-21cbbd0bb377",
+   "member": false,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {
+   "いろはにこんぺいとう": {
+    "編曲": [
+     "矢野顕子",
+     "矢野誠"
+    ],
+    "作曲": [
+     "矢野顕子"
+    ],
+    "エンジニア": [
+     "David Baker",
+     "マーキー野村",
+     "宮坂剛",
+     "吉野金次"
+    ],
+    "作詞": [
+     "矢野顕子"
+    ],
+    "ミックス": [
+     "吉野金次"
+    ],
+    "プロデュース": [
+     "矢野誠"
+    ],
+    "アートディレクション": [
+     "石岡瑛子"
+    ],
+    "デザイン": [
+     "秋山政美"
+    ],
+    "写真": [
+     "十文字美信"
+    ]
+   },
+   "elephanthotel": {
+    "アートディレクション": [
+     "中嶋佐和子"
+    ],
+    "デザイン・イラスト": [
+     "河原光"
+    ],
+    "デザイン": [
+     "中嶋佐和子"
+    ],
+    "マスタリング": [
+     "Ted Jensen"
+    ],
+    "写真": [
+     "十文字美信"
+    ],
+    "プロデュース": [
+     "岸栄司",
+     "目黒育郎"
+    ]
+   },
+   "lovelife": {
+    "編曲": [
+     "矢野顕子"
+    ],
+    "アートディレクション": [
+     "立花ハジメ"
+    ],
+    "エンジニア": [
+     "Chris Albert",
+     "Dan Gellert",
+     "石塚真一",
+     "室克己",
+     "Todd Whitelock"
+    ],
+    "マスタリング": [
+     "Tony Dawsey"
+    ],
+    "ミックス": [
+     "Larry Alexander"
+    ],
+    "写真": [
+     "操上和美"
+    ],
+    "プロデュース": [
+     "矢野顕子"
+    ],
+    "録音": [
+     "Steve Boyer",
+     "Roy Hendrickson",
+     "奥原秀明"
+    ]
+   },
+   "irohanikonpeitou": {
+    "アートディレクション": [
+     "石岡瑛子"
+    ],
+    "デザイン": [
+     "秋山政美"
+    ],
+    "エンジニア": [
+     "David Baker",
+     "マーキー野村",
+     "宮坂剛",
+     "吉野金次"
+    ],
+    "ミックス": [
+     "吉野金次"
+    ],
+    "写真": [
+     "十文字美信"
+    ],
+    "プロデュース": [
+     "矢野誠"
+    ]
+   },
+   "akiko": {
+    "プロデュース": [
+     "T‐Bone Burnett"
+    ]
+   }
+  },
+  "songs": {
+   "friendsagain": {
+    "編曲": [
+     "矢野顕子"
+    ],
+    "ミックス": [
+     "Steve Boyer"
+    ],
+    "プロデュース": [
+     "矢野顕子"
+    ],
+    "録音": [
+     "Steve Boyer"
+    ],
+    "作曲": [
+     "矢野顕子"
+    ],
+    "作詞": [
+     "矢野顕子"
+    ]
+   },
+   "dieforellethetrout": {
+    "作詞": [
+     "Christian Friedrich Daniel Schubart"
+    ]
+   },
+   "itsforyou": {
+    "作曲": [
+     "Lyle Mays",
+     "Pat Metheny"
+    ]
+   },
+   "anglerssummer": {
+    "作曲": [
+     "矢野顕子"
+    ],
+    "作詞": [
+     "矢野顕子"
+    ]
+   },
+   "500マイル": {
+    "作曲": [
+     "Hedy West"
+    ],
+    "作詞": [
+     "忌野清志郎"
+    ]
+   },
+   "elephanthotel": {
+    "編曲": [
+     "矢野顕子"
+    ],
+    "プロデュース": [
+     "矢野顕子"
+    ],
+    "録音": [
+     "Steve Boyer"
+    ],
+    "作曲": [
+     "矢野顕子"
+    ]
+   },
+   "glorydays": {
+    "作曲": [
+     "平川達也"
+    ],
+    "作詞": [
+     "渡瀬マキ"
+    ]
+   },
+   "frommpiety": {
+    "作曲": [
+     "Anton Webern"
+    ]
+   },
+   "babyiloveyou": {
+    "作曲": [
+     "岸田繁"
+    ],
+    "作詞": [
+     "岸田繁"
+    ]
+   },
+   "beausoirbeautifulevening": {
+    "作曲": [
+     "Claude Debussy"
+    ]
+   },
+   "bakabon": {
+    "編曲": [
+     "Gil Goldstein"
+    ],
+    "作曲": [
+     "矢野顕子"
+    ],
+    "作詞": [
+     "矢野顕子"
+    ]
+   },
+   "david": {
+    "作曲": [
+     "矢野顕子"
+    ],
+    "作詞": [
+     "矢野顕子"
+    ]
+   },
+   "diewetterfahnethevane": {
+    "作曲": [
+     "Franz Schubert"
+    ],
+    "作詞": [
+     "Wilhelm Müller"
+    ]
+   },
+   "chevauxdeboiswoodenhorses": {
+    "作曲": [
+     "Claude Debussy"
+    ]
+   },
+   "derlindenbaumthelindentree": {
+    "作曲": [
+     "Franz Schubert"
+    ],
+    "作詞": [
+     "Wilhelm Müller"
+    ]
+   },
+   "chansonfrançaisefrenchsong": {
+    "作曲": [
+     "Maurice Ravel"
+    ]
+   },
+   "castalia": {
+    "作曲": [
+     "坂本龍一"
+    ]
+   },
+   "kawaji": {
+    "編曲": [
+     "矢野顕子"
+    ],
+    "作曲": [
+     "矢野顕子"
+    ]
+   },
+   "hardtimescomeagainnomore": {
+    "作曲": [
+     "Stephen Foster"
+    ],
+    "作詞": [
+     "Stephen Foster"
+    ]
+   },
+   "letempsalaissésonmanteauoldtimenowhismantlehathdoffed": {
+    "作曲": [
+     "Claude Debussy"
+    ],
+    "作詞": [
+     "Charles duc d’Orléans"
+    ]
+   },
+   "ilpleuredansmoncoeurtearsfallinmyheart": {
+    "作曲": [
+     "Claude Debussy"
+    ],
+    "作詞": [
+     "Arthur Rimbaud",
+     "Paul Verlaine"
+    ]
+   },
+   "kyoto": {
+    "作詞・作曲": [
+     "John Durrill",
+     "Jerry McGee",
+     "Mel Taylor",
+     "Don Wilson"
+    ]
+   },
+   "lovelife": {
+    "作曲": [
+     "矢野顕子"
+    ],
+    "作詞": [
+     "矢野顕子"
+    ]
+   },
+   "imsolonesomeicouldcry": {
+    "作曲": [
+     "Hank Williams"
+    ],
+    "作詞": [
+     "Hank Williams"
+    ]
+   },
+   "meandmyseaotter": {
+    "編曲": [
+     "矢野顕子"
+    ],
+    "ミックス": [
+     "Larry Alexander"
+    ],
+    "プロデュース": [
+     "矢野顕子"
+    ],
+    "録音": [
+     "Steve Boyer"
+    ],
+    "作曲": [
+     "高野寛",
+     "矢野顕子"
+    ],
+    "作詞": [
+     "高野寛",
+     "矢野顕子"
+    ]
+   },
+   "sayonaracherokee": {
+    "編曲": [
+     "Jeff Bova"
+    ],
+    "作曲": [
+     "吉田长谷川"
+    ],
+    "作詞": [
+     "Freddy Morgan"
+    ]
+   },
+   "pipoca": {
+    "編曲": [
+     "Gil Goldstein"
+    ],
+    "ミックス": [
+     "Neil Dorfsman"
+    ],
+    "プロデュース": [
+     "矢野顕子"
+    ],
+    "録音": [
+     "Steve Boyer"
+    ],
+    "作曲": [
+     "Hermeto Pascoal"
+    ]
+   },
+   "pastoralepastoral": {
+    "作曲": [
+     "Игорь Фёдорович Стравинский"
+    ]
+   },
+   "stringofpearls": {
+    "ミックス": [
+     "Neil Dorfsman"
+    ],
+    "プロデュース": [
+     "矢野顕子"
+    ],
+    "録音": [
+     "Steve Boyer"
+    ],
+    "作曲": [
+     "Michael Franks"
+    ],
+    "作詞": [
+     "Michael Franks"
+    ]
+   },
+   "ständchenserenade": {
+    "作曲": [
+     "Franz Schubert"
+    ],
+    "作詞": [
+     "William Shakespeare"
+    ]
+   },
+   "prayer": {
+    "作曲": [
+     "Pat Metheny"
+    ],
+    "作詞": [
+     "矢野顕子"
+    ]
+   },
+   "peoplearestrange": {
+    "作詞・作曲": [
+     "John Densmore",
+     "Robby Krieger",
+     "Ray Manzarek",
+     "Jim Morrison"
+    ]
+   },
+   "ohdad": {
+    "編曲": [
+     "Jeff Bova"
+    ],
+    "ミックス": [
+     "Larry Alexander"
+    ],
+    "プロデュース": [
+     "矢野顕子"
+    ],
+    "録音": [
+     "Steve Boyer"
+    ],
+    "作曲": [
+     "大貫妙子"
+    ],
+    "作詞": [
+     "菊池まみ",
+     "矢野顕子"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "矢野顕子": "b215b03a-8e0b-48ca-b832-bbbd0db504f0",
+  "矢野誠": "83ce3baa-236e-4e18-bc8e-a692e8ebd32e",
+  "David Baker": "893adada-3551-4aed-aaa1-e691027ebc13",
+  "マーキー野村": "5a91c5a7-4d5f-4788-b6be-17dfb97c88f0",
+  "宮坂剛": "b2ab5651-812a-430d-ac4e-29631d34e13b",
+  "吉野金次": "7dafa063-9a8a-4a77-aac3-bd13ca16bffc",
+  "中嶋佐和子": "28e930d6-c36e-4522-8609-7a6eb91d34e8",
+  "河原光": "990e97ea-0c36-47d2-a45c-c56fbc89a8e9",
+  "Ted Jensen": "2bf1575f-88f7-4df0-8f9d-28be403f1891",
+  "十文字美信": "da838540-5d44-4b5e-bf66-32aca50ae305",
+  "岸栄司": "82f7c80a-17a3-4b19-88be-a2d9367e09f9",
+  "目黒育郎": "6b266786-9484-41e1-980e-58cf68e727be",
+  "立花ハジメ": "4ba3ddb8-4dc6-49e0-8706-a448630843da",
+  "Chris Albert": "166e748d-7d6a-4d7f-a6f7-2fb64f98a555",
+  "Dan Gellert": "fba10a58-e8d4-4459-a2e9-f2825386e9de",
+  "石塚真一": "0a351697-e578-49e1-ac9a-8abf00fb1d06",
+  "室克己": "eae3bfe8-1761-4ce2-ab82-e67249fc41ad",
+  "Todd Whitelock": "7774cecb-e7b0-4646-8b73-e6330c49268a",
+  "Tony Dawsey": "eb72b6ac-e910-445e-986f-2968b31c056f",
+  "Larry Alexander": "b57ec08b-29f5-4e22-99fc-d64a8ce30ca5",
+  "操上和美": "d6f1de52-dcdd-4740-bb98-812777503f55",
+  "Steve Boyer": "1b700ab4-4c17-4075-ba49-7bb08be7a6b5",
+  "Roy Hendrickson": "f7f15f1f-7bf3-447a-9cfa-67614f0a3b62",
+  "奥原秀明": "e450fafe-6797-4552-9f1e-9ddfa598a604",
+  "石岡瑛子": "ed5cb634-669d-4bfb-bdfc-0c5628084ec2",
+  "秋山政美": "26c702e8-50c1-4017-a58b-1fc58e968e0c",
+  "T‐Bone Burnett": "b821dd8c-4583-4385-9293-6f1015b74ef9",
+  "Christian Friedrich Daniel Schubart": "1b19c97c-44ed-45c6-b97d-7ca0a27da0d6",
+  "Lyle Mays": "210b51ef-bece-44c6-aa94-0ad7756dd538",
+  "Pat Metheny": "7daac7f9-8fcc-485f-a14f-f8091d98cf25",
+  "Hedy West": "62df28ac-4c6f-462a-8247-3332ccebae38",
+  "忌野清志郎": "c2ee3fed-2f9d-42bf-b524-a19cee50d616",
+  "平川達也": "87104462-8bac-4bb3-8d2d-06ffd2b9fdbd",
+  "渡瀬マキ": "de223c73-4744-45e3-9715-226417f5d185",
+  "Anton Webern": "7be0b588-030c-4904-836f-71ff43a2dfec",
+  "岸田繁": "6adf8ab0-4685-42e0-b673-3f10f330ed01",
+  "Claude Debussy": "be50643c-0377-4968-b48c-47e06b2e2a3b",
+  "Gil Goldstein": "09489527-d978-473b-98db-04880a9ec416",
+  "Franz Schubert": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+  "Wilhelm Müller": "93023238-9560-4b39-8253-c3c2d178badf",
+  "Maurice Ravel": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a",
+  "坂本龍一": "a7f7df4a-77d8-4f12-8acd-5c60c93f4de8",
+  "Stephen Foster": "dd28ee68-673e-4fe9-acfc-fa3c81877469",
+  "Charles duc d’Orléans": "421abe08-a73e-414d-92d7-0a521a7b53bc",
+  "Arthur Rimbaud": "1f1b51eb-ebc8-49d9-b52c-d7d6e1ab53c6",
+  "Paul Verlaine": "8394b1aa-606c-449f-a46e-cf9cfaa035e2",
+  "John Durrill": "2c8bbaf8-9272-4f6d-86e0-48417b326c12",
+  "Jerry McGee": "8cfdb0bf-6b47-48d1-9a2b-a214fc852633",
+  "Mel Taylor": "480dae7f-dd0c-49f0-9d59-6d34189db5af",
+  "Don Wilson": "932445c3-b316-48e9-82a4-539f718c8c3b",
+  "Hank Williams": "906bddec-bc73-49f8-ac1e-eaee691c6cf9",
+  "高野寛": "5aae7d63-db86-4d2c-a249-907f1d039c00",
+  "Jeff Bova": "a0228360-f89a-4747-8c35-163556300402",
+  "吉田长谷川": "198dec4c-54d5-4148-963c-2db955dbc084",
+  "Freddy Morgan": "1663f387-31a0-4d83-9ae3-7bac29246a12",
+  "Neil Dorfsman": "1c8886f6-313b-46fa-b5e9-e4f8cb065569",
+  "Hermeto Pascoal": "c7a4c4a0-9544-44e3-87f2-5779d18b753f",
+  "Игорь Фёдорович Стравинский": "c278de2c-9696-4fdf-a919-0781cd945e2c",
+  "Michael Franks": "8e9b8133-0592-4699-aec1-2f4dccdc93e5",
+  "William Shakespeare": "a4ba11db-ae2b-4ec3-9084-2136db11acfa",
+  "John Densmore": "83d3cc07-60e7-4139-b5f0-3cda9f5aa99b",
+  "Robby Krieger": "b553f0ad-4543-46f2-88ea-1dc94a11c91a",
+  "Ray Manzarek": "fe93a178-183a-42c9-b3c7-53102b8c724d",
+  "Jim Morrison": "c6619f89-5454-4e2d-aa19-b5596ba3b4c6",
+  "大貫妙子": "8370abe0-dbe1-48f4-99d5-6646ff2d8264",
+  "菊池まみ": "90b17422-1771-46a2-8e0e-89cc2abef271"
+ },
+ "credits_tried": "2026-12-17"
 }

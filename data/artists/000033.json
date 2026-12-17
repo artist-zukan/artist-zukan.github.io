@@ -774,7 +774,7 @@
  "links": [
   {
    "type": "official",
-   "url": "https://kawashimaai.com"
+   "url": "https://kawashimaai.com/"
   },
   {
    "type": "ameblo",
@@ -1366,5 +1366,21 @@
   "1534146862": "525ページ",
   "1537622557": "12個の季節〜4度目の春〜",
   "1537625859": "天使たちのメロディー/旅立ちの朝"
+ },
+ "units": [
+  {
+   "name": "I WiSH",
+   "page": "I WiSH",
+   "about": "川嶋あいさんが「ai」の名前でボーカルをつとめる2人組。2003年に「明日への扉」でデビュー。2023年に活動を再開。"
+  }
+ ],
+ "submitted_links": [
+  {
+   "type": "official",
+   "url": "https://kawashimaai.com/"
+  }
+ ],
+ "fixed": {
+  "name": "川嶋あい"
  }
 }

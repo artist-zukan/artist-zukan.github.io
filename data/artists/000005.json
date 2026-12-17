@@ -1283,5 +1283,940 @@
   "1535983134": "",
   "1535982933": "",
   "1535982685": ""
- }
+ },
+ "bands": [
+  {
+   "name": "Peach & Apricot",
+   "mbid": "b3e8cd5f-09fa-4215-98ef-acd580df7b66",
+   "member": false,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {
+   "lovesongs": {
+    "マスタリング": [
+     "野見山静夫"
+    ],
+    "写真": [
+     "Takuhiro Sugihara"
+    ],
+    "プロデュース": [
+     "Kenichi Makimura",
+     "宮田茂樹"
+    ],
+    "録音": [
+     "Baker Bigsby",
+     "益本憲之",
+     "Geoff Sykes"
+    ]
+   }
+  },
+  "songs": {
+   "brokenheart": {
+    "編曲": [
+     "山下達郎"
+    ],
+    "作曲": [
+     "竹内まりや"
+    ],
+    "作詞": [
+     "竹内まりや"
+    ]
+   },
+   "ififell": {
+    "作詞・作曲": [
+     "John Lennon",
+     "Paul McCartney"
+    ]
+   },
+   "jboy": {
+    "作曲": [
+     "杉真理"
+    ],
+    "作詞": [
+     "杉真理"
+    ]
+   },
+   "imhappyjusttodancewithyou": {
+    "作詞・作曲": [
+     "John Lennon",
+     "Paul McCartney"
+    ]
+   },
+   "letitbeme": {
+    "作曲": [
+     "Gilbert Bécaud"
+    ],
+    "作詞": [
+     "Pierre Delanoë"
+    ]
+   },
+   "dearangieあなたは負けない": {
+    "作曲": [
+     "杉真理"
+    ],
+    "作詞": [
+     "杉真理"
+    ]
+   },
+   "september": {
+    "作曲": [
+     "林哲司"
+    ],
+    "作詞": [
+     "松本隆"
+    ]
+   },
+   "ohnoohyes": {
+    "作曲": [
+     "竹内まりや"
+    ],
+    "作詞": [
+     "竹内まりや"
+    ]
+   },
+   "nowhereman": {
+    "作詞・作曲": [
+     "John Lennon",
+     "Paul McCartney"
+    ]
+   },
+   "natalielivever": {
+    "作曲": [
+     "竹内まりや"
+    ],
+    "作詞": [
+     "竹内まりや"
+    ]
+   },
+   "commenttedireadieuさよならを教えて": {
+    "編曲": [
+     "牧戸太郎"
+    ],
+    "作曲": [
+     "さっぽろももこ"
+    ],
+    "作詞": [
+     "長岡建蔵",
+     "さっぽろももこ"
+    ]
+   },
+   "heybaby": {
+    "編曲": [
+     "山下達郎"
+    ],
+    "プロデュース": [
+     "山下達郎"
+    ],
+    "作曲": [
+     "竹内まりや"
+    ],
+    "作詞": [
+     "竹内まりや"
+    ]
+   },
+   "dontitmakemybrowneyesblue瞳のささやき": {
+    "編曲": [
+     "佐橋佳幸"
+    ],
+    "作曲": [
+     "Richard Leigh"
+    ],
+    "作詞": [
+     "Richard Leigh"
+    ]
+   },
+   "oneafter909": {
+    "作詞・作曲": [
+     "John Lennon",
+     "Paul McCartney"
+    ]
+   },
+   "dearangieあなたは負けないオリジナルカラオケ": {
+    "作曲": [
+     "杉真理"
+    ],
+    "作詞": [
+     "杉真理"
+    ]
+   },
+   "hearttoheart": {
+    "作曲": [
+     "Roger Nichols"
+    ],
+    "作詞": [
+     "竹内まりや"
+    ]
+   },
+   "foryourlove": {
+    "編曲": [
+     "山下達郎"
+    ],
+    "作曲": [
+     "Ed Townsend"
+    ],
+    "作詞": [
+     "Ed Townsend"
+    ]
+   },
+   "outoftheblue": {
+    "作曲": [
+     "Robbie Robertson"
+    ],
+    "作詞": [
+     "Robbie Robertson"
+    ]
+   },
+   "johnnyangel": {
+    "作曲": [
+     "Lee Pockriss"
+    ],
+    "作詞": [
+     "Lyn Duddy"
+    ]
+   },
+   "haveagoodtimehere": {
+    "作曲": [
+     "竹内まりや"
+    ],
+    "作詞": [
+     "竹内まりや"
+    ]
+   },
+   "musicianitsnotaneasylife": {
+    "作曲": [
+     "Brent Mydland"
+    ],
+    "作詞": [
+     "Brent Mydland"
+    ]
+   },
+   "everynight": {
+    "作曲": [
+     "山下達郎"
+    ],
+    "作詞": [
+     "Alan O’Day"
+    ]
+   },
+   "crymeariver": {
+    "編曲": [
+     "松木恒秀"
+    ],
+    "作曲": [
+     "Arthur Hamilton"
+    ],
+    "作詞": [
+     "Arthur Hamilton"
+    ]
+   },
+   "majiでkoiする5秒前demotrack": {
+    "作曲": [
+     "竹内まりや"
+    ],
+    "作詞": [
+     "竹内まりや"
+    ]
+   },
+   "onenightstand": {
+    "編曲": [
+     "山下達郎"
+    ],
+    "コーラス編曲": [
+     "告井延隆"
+    ],
+    "作曲": [
+     "竹内まりや"
+    ],
+    "作詞": [
+     "竹内まりや"
+    ]
+   },
+   "flymetothemoon": {
+    "編曲": [
+     "松木恒秀"
+    ],
+    "作曲": [
+     "Bart Howard"
+    ],
+    "作詞": [
+     "Bart Howard"
+    ]
+   },
+   "devilinherheart": {
+    "作曲": [
+     "Richard Drapkin"
+    ],
+    "作詞": [
+     "Richard Drapkin"
+    ]
+   },
+   "nevercrybutterfly": {
+    "編曲": [
+     "Piccadilly Circus"
+    ],
+    "作曲": [
+     "伊豆田洋之",
+     "杉真理"
+    ],
+    "作詞": [
+     "杉真理"
+    ]
+   },
+   "scotchandsoda": {
+    "編曲": [
+     "野力奏一"
+    ],
+    "作曲": [
+     "Dave Guard"
+    ],
+    "作詞": [
+     "Dave Guard"
+    ]
+   },
+   "iloveyouforsentimentalreasons": {
+    "編曲": [
+     "松木恒秀"
+    ],
+    "作曲": [
+     "William “Pat” Best"
+    ],
+    "作詞": [
+     "Ivory “Deek” Watson"
+    ]
+   },
+   "noreply": {
+    "作詞・作曲": [
+     "John Lennon",
+     "Paul McCartney"
+    ]
+   },
+   "drivemycar": {
+    "作詞・作曲": [
+     "John Lennon",
+     "Paul McCartney"
+    ]
+   },
+   "footsteps": {
+    "作詞・作曲": [
+     "Hank Hunter",
+     "Barry Mann"
+    ]
+   },
+   "nonholetà": {
+    "作曲": [
+     "Gene Colonnello",
+     "Nisa",
+     "Mario Panzeri"
+    ],
+    "作詞": [
+     "Gene Colonnello",
+     "Mario Panzeri"
+    ]
+   },
+   "natalie": {
+    "作曲": [
+     "竹内まりや"
+    ],
+    "作詞": [
+     "竹内まりや"
+    ]
+   },
+   "plasticlove": {
+    "作曲": [
+     "竹内まりや"
+    ],
+    "作詞": [
+     "竹内まりや"
+    ]
+   },
+   "chevuolequestamusicastaseraガラスの部屋": {
+    "編曲": [
+     "牧戸太郎"
+    ],
+    "作曲": [
+     "Gaetano Amendola",
+     "Roberto Murolo"
+    ],
+    "作詞": [
+     "Gaetano Amendola"
+    ]
+   },
+   "morningglory": {
+    "作曲": [
+     "山下達郎"
+    ],
+    "作詞": [
+     "山下達郎"
+    ]
+   },
+   "friendslovebelievingぬくもりをありがとう": {
+    "編曲": [
+     "服部克久"
+    ],
+    "作曲": [
+     "服部克久"
+    ],
+    "作詞": [
+     "湯川れい子"
+    ]
+   },
+   "unbuconellasabbia": {
+    "作曲": [
+     "Piero Soffici"
+    ],
+    "作詞": [
+     "Alberto Testa"
+    ]
+   },
+   "southboundtrain": {
+    "編曲": [
+     "センチメンタル・シティ・ロマンス"
+    ],
+    "作曲": [
+     "Graham Nash"
+    ],
+    "作詞": [
+     "Graham Nash"
+    ]
+   },
+   "tequilasunrise": {
+    "編曲": [
+     "センチメンタル・シティ・ロマンス"
+    ],
+    "作曲": [
+     "Glenn Frey",
+     "Don Henley"
+    ]
+   },
+   "カムフラージュ": {
+    "作曲": [
+     "竹内まりや"
+    ],
+    "作詞": [
+     "竹内まりや"
+    ]
+   },
+   "theshadowofyoursmile": {
+    "作曲": [
+     "Johnny Mandel"
+    ],
+    "作詞": [
+     "Paul Francis Webster"
+    ]
+   },
+   "アンフィシアターの夜": {
+    "編曲": [
+     "山下達郎",
+     "椎名和夫"
+    ],
+    "作曲": [
+     "竹内まりや"
+    ],
+    "作詞": [
+     "竹内まりや"
+    ]
+   },
+   "ジョニーエンジェルカラオケ": {
+    "作曲": [
+     "Lee Pockriss"
+    ],
+    "作詞": [
+     "Lyn Duddy"
+    ]
+   },
+   "walkrightback": {
+    "作曲": [
+     "Sonny Curtis"
+    ],
+    "作詞": [
+     "Sonny Curtis"
+    ]
+   },
+   "シェットランドに頬をうずめて": {
+    "編曲": [
+     "山下達郎",
+     "乾裕樹"
+    ],
+    "作曲": [
+     "竹内まりや"
+    ],
+    "作詞": [
+     "竹内まりや"
+    ]
+   },
+   "けんかをやめて": {
+    "作曲": [
+     "竹内まりや"
+    ],
+    "作詞": [
+     "竹内まりや"
+    ]
+   },
+   "クリスマスは一緒に": {
+    "編曲": [
+     "山下達郎"
+    ],
+    "作曲": [
+     "竹内まりや"
+    ],
+    "作詞": [
+     "竹内まりや"
+    ]
+   },
+   "thisboy": {
+    "作詞・作曲": [
+     "John Lennon",
+     "Paul McCartney"
+    ]
+   },
+   "アップルパップルプリンセス08newremaster": {
+    "作曲": [
+     "加瀬邦彦"
+    ],
+    "作詞": [
+     "柴田陽平"
+    ]
+   },
+   "winterlovers": {
+    "作曲": [
+     "竹内まりや"
+    ],
+    "作詞": [
+     "竹内まりや"
+    ]
+   },
+   "thewindmillsofyourmind": {
+    "作曲": [
+     "Michel Legrand"
+    ],
+    "作詞": [
+     "Alan Bergman",
+     "Marilyn Bergman"
+    ]
+   },
+   "シングルアゲイン": {
+    "作曲": [
+     "竹内まりや"
+    ],
+    "作詞": [
+     "竹内まりや"
+    ],
+    "編曲": [
+     "山下達郎"
+    ],
+    "プロデュース": [
+     "山下達郎"
+    ]
+   },
+   "winterloversオリジナルカラオケ": {
+    "作曲": [
+     "竹内まりや"
+    ],
+    "作詞": [
+     "竹内まりや"
+    ]
+   },
+   "wheretheboysare": {
+    "作詞・作曲": [
+     "Howard Greenfield",
+     "Neil Sedaka"
+    ]
+   },
+   "シンクロニシティ素敵な偶然": {
+    "編曲": [
+     "センチメンタル・シティ・ロマンス",
+     "山下達郎"
+    ],
+    "作曲": [
+     "竹内まりや"
+    ],
+    "作詞": [
+     "竹内まりや"
+    ]
+   },
+   "tellmewhy": {
+    "作詞・作曲": [
+     "John Lennon",
+     "Paul McCartney"
+    ]
+   },
+   "アンフィシアターの夜karaoke": {
+    "編曲": [
+     "山下達郎"
+    ]
+   },
+   "カムフラージュオリジナルカラオケ": {
+    "作曲": [
+     "竹内まりや"
+    ],
+    "作詞": [
+     "竹内まりや"
+    ]
+   },
+   "somethingstupid": {
+    "作曲": [
+     "Carson Parks"
+    ],
+    "作詞": [
+     "Carson Parks"
+    ]
+   },
+   "youregoingtolosethatgirl": {
+    "作詞・作曲": [
+     "John Lennon",
+     "Paul McCartney"
+    ]
+   },
+   "アロハ式恋愛指南": {
+    "作曲": [
+     "竹内まりや"
+    ],
+    "作詞": [
+     "竹内まりや"
+    ]
+   },
+   "theendoftheworld": {
+    "作曲": [
+     "Arthur Kent"
+    ],
+    "作詞": [
+     "Sylvia Dee"
+    ]
+   },
+   "シャンプー": {
+    "作曲": [
+     "山下達郎"
+    ],
+    "作詞": [
+     "康珍化"
+    ]
+   },
+   "sweetestmusic": {
+    "作詞・作曲": [
+     "Peter Allen",
+     "David Lasley"
+    ]
+   },
+   "yourmothershouldknow": {
+    "作詞・作曲": [
+     "John Lennon",
+     "Paul McCartney"
+    ]
+   },
+   "thenightbefore": {
+    "作詞・作曲": [
+     "John Lennon",
+     "Paul McCartney"
+    ]
+   },
+   "もう一度": {
+    "作曲": [
+     "竹内まりや"
+    ],
+    "作詞": [
+     "竹内まりや"
+    ],
+    "編曲": [
+     "山下達郎"
+    ]
+   },
+   "リンダ": {
+    "作曲": [
+     "竹内まりや"
+    ],
+    "作詞": [
+     "竹内まりや"
+    ]
+   },
+   "五線紙": {
+    "作曲": [
+     "安部恭弘"
+    ],
+    "作詞": [
+     "松本隆"
+    ]
+   },
+   "たそがれダイアリーオリジナルカラオケ": {
+    "作曲": [
+     "竹内まりや"
+    ],
+    "作詞": [
+     "竹内まりや"
+    ]
+   },
+   "すてきなホリデイ": {
+    "作曲": [
+     "竹内まりや"
+    ],
+    "作詞": [
+     "竹内まりや"
+    ]
+   },
+   "プラスティックラブ": {
+    "作曲": [
+     "竹内まりや"
+    ],
+    "作詞": [
+     "竹内まりや"
+    ],
+    "編曲": [
+     "山下達郎"
+    ]
+   },
+   "プラスティックラブkaraoke": {
+    "編曲": [
+     "山下達郎"
+    ],
+    "作曲": [
+     "竹内まりや"
+    ],
+    "作詞": [
+     "竹内まりや"
+    ]
+   },
+   "マージービートで唄わせて": {
+    "編曲": [
+     "山下達郎"
+    ],
+    "作曲": [
+     "竹内まりや"
+    ],
+    "作詞": [
+     "竹内まりや"
+    ]
+   },
+   "ミックジャガーに微笑みをdemotrack": {
+    "作曲": [
+     "竹内まりや"
+    ],
+    "作詞": [
+     "竹内まりや"
+    ]
+   },
+   "不思議なピーチパイ": {
+    "作曲": [
+     "加藤和彦"
+    ],
+    "作詞": [
+     "安井かずみ"
+    ]
+   },
+   "マージービートで唄わせてkaraoke": {
+    "編曲": [
+     "山下達郎"
+    ]
+   },
+   "とどかぬ想い": {
+    "編曲": [
+     "山下達郎"
+    ],
+    "作曲": [
+     "竹内まりや"
+    ],
+    "作詞": [
+     "竹内まりや"
+    ]
+   },
+   "プラスティックラブ12extendedclubmix": {
+    "編曲": [
+     "山下達郎"
+    ],
+    "作曲": [
+     "竹内まりや"
+    ],
+    "作詞": [
+     "竹内まりや"
+    ]
+   },
+   "ふたりはステディ": {
+    "編曲": [
+     "山下達郎"
+    ],
+    "作曲": [
+     "竹内まりや"
+    ],
+    "作詞": [
+     "竹内まりや"
+    ]
+   },
+   "みんなひとり": {
+    "作曲": [
+     "竹内まりや"
+    ],
+    "作詞": [
+     "竹内まりや"
+    ],
+    "編曲": [
+     "山下達郎"
+    ]
+   },
+   "スローラヴ": {
+    "編曲": [
+     "山下達郎"
+    ],
+    "作曲": [
+     "竹内まりや"
+    ],
+    "作詞": [
+     "竹内まりや"
+    ]
+   },
+   "プラスティックラヴfromsouvenirmariyatakeuchilive": {
+    "作曲": [
+     "竹内まりや"
+    ],
+    "作詞": [
+     "竹内まりや"
+    ]
+   },
+   "ラストデイト": {
+    "編曲": [
+     "山下達郎"
+    ],
+    "作曲": [
+     "竹内まりや"
+    ],
+    "作詞": [
+     "竹内まりや"
+    ]
+   },
+   "ボーイハントwheretheboysare": {
+    "作詞・作曲": [
+     "Howard Greenfield",
+     "Neil Sedaka"
+    ]
+   },
+   "ボーイハント英語": {
+    "作曲": [
+     "Neil Sedaka"
+    ],
+    "作詞": [
+     "Howard Greenfield"
+    ]
+   },
+   "ときめきの季節demotrack": {
+    "作曲": [
+     "竹内まりや"
+    ],
+    "作詞": [
+     "竹内まりや"
+    ]
+   },
+   "たそがれダイアリー": {
+    "作曲": [
+     "竹内まりや"
+    ],
+    "作詞": [
+     "竹内まりや"
+    ]
+   },
+   "ロンサムシーズン": {
+    "作曲": [
+     "竹内まりや"
+    ],
+    "作詞": [
+     "竹内まりや"
+    ]
+   },
+   "プラスティックラブ12originallengthremix": {
+    "編曲": [
+     "山下達郎"
+    ],
+    "作曲": [
+     "竹内まりや"
+    ],
+    "作詞": [
+     "竹内まりや"
+    ]
+   },
+   "ボーイハントカラオケ": {
+    "作曲": [
+     "Neil Sedaka"
+    ],
+    "作詞": [
+     "Howard Greenfield"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "野見山静夫": "2f64fa5b-4f57-4e86-9d1f-5a9aecfdb4de",
+  "Takuhiro Sugihara": "ec58454e-6263-4739-af71-43daddb10635",
+  "Kenichi Makimura": "cd5c39f1-3bbf-4418-b8dc-e94d589a72bf",
+  "宮田茂樹": "e3193473-119f-46ae-bf7d-da3593951c5e",
+  "Baker Bigsby": "7cf86f47-fbb0-44a5-949e-ba539b0ef93c",
+  "益本憲之": "7769e372-9dda-4c61-95ef-ca5cc4988afe",
+  "Geoff Sykes": "47ca1f9e-8f3e-4cfb-abd7-0f128c07fab2",
+  "山下達郎": "ad62391d-ab7e-4ac9-9ce8-3704bc6746bb",
+  "竹内まりや": "02bdc7ec-d102-4698-85e2-789a42d40b9c",
+  "John Lennon": "4d5447d7-c61c-4120-ba1b-d7f471d385b9",
+  "Paul McCartney": "ba550d0e-adac-4864-b88b-407cab5e76af",
+  "杉真理": "c9a5e176-dc8d-4a4b-b7c5-b60a468d07e7",
+  "Gilbert Bécaud": "e9a4b76a-cf82-46f5-a166-e93473624189",
+  "Pierre Delanoë": "dac9570a-b380-40ec-af47-c8c0dae5810e",
+  "林哲司": "ea5630af-6e55-4271-ba3a-a5b236e61ccb",
+  "松本隆": "06a8c77c-9151-4be8-9968-7cce63dc634a",
+  "牧戸太郎": "ed513547-32c5-4cec-a29b-bdda768f3276",
+  "さっぽろももこ": "7eb44104-1617-42c3-b694-4c64a404270a",
+  "長岡建蔵": "8b2ba2f7-4c22-416d-a88f-56ef35706007",
+  "佐橋佳幸": "c01e7560-d3c9-4965-b749-ece16446bd85",
+  "Richard Leigh": "97e9379c-090e-44ca-b21e-d62f9c7d42ff",
+  "Roger Nichols": "552da8ff-2c8f-4060-8352-48dea991e92b",
+  "Ed Townsend": "4afd9d7b-93d4-4b0c-9d23-2bfcb57783c8",
+  "Robbie Robertson": "a0920ae6-2968-4f92-ac14-67448452bd18",
+  "Lee Pockriss": "7d90cac9-3b28-42a5-85ee-09d2a7aea4ae",
+  "Lyn Duddy": "ee9bffdb-6656-408e-8c01-8aafc5938f3a",
+  "Brent Mydland": "54956d43-7638-49b8-b4bd-b281cdb5e534",
+  "Alan O’Day": "7a5bc5cb-ce7e-46d6-8575-49b1dbe062b0",
+  "松木恒秀": "9eb1a0bb-4ac1-4a62-aaa4-5890982e2544",
+  "Arthur Hamilton": "55b83fcc-7f1e-4d2d-a8bf-751152fd9fac",
+  "告井延隆": "97f7e7c5-1cd0-4927-b226-70b47b0f958d",
+  "Bart Howard": "1febab34-36bb-499c-a370-10080d3079f2",
+  "Richard Drapkin": "185a669f-45a0-4e63-a6f1-2ba51f5b1bad",
+  "Piccadilly Circus": "e79d6a0f-89cf-410e-9935-c31601328b01",
+  "伊豆田洋之": "16d75a3f-d159-40dc-bdef-ded4fc6a31cf",
+  "野力奏一": "fb6911bf-e59c-4332-b1b5-7699738e213c",
+  "Dave Guard": "1bc02b91-bd9b-464b-9c2a-c75e7580912a",
+  "William “Pat” Best": "4a09bc4a-f829-4d0b-bf8d-441bfed12b91",
+  "Ivory “Deek” Watson": "ac6666bd-b3f3-4227-998f-7aada402400d",
+  "Hank Hunter": "7d44dc75-b922-47df-b443-70a66839c4ee",
+  "Barry Mann": "6a231fdd-160e-40bc-bcd1-76da3c569a3c",
+  "Gene Colonnello": "2a1a533b-805e-41ef-bc6e-2fd680fa4d8c",
+  "Nisa": "abf2f512-26fa-489a-8a2c-7edbbff677f0",
+  "Mario Panzeri": "ed6e8c96-9a2b-4472-96f6-952d9c370b45",
+  "Gaetano Amendola": "f1cd323a-adef-4660-8206-029398fcbefe",
+  "Roberto Murolo": "9e966f4c-3d37-4675-8c04-10e7632f6226",
+  "服部克久": "b1fa0709-3ad9-4420-b779-2a51d66f4741",
+  "湯川れい子": "f8ad2e62-79aa-4d36-9878-7c71d8d23e75",
+  "Piero Soffici": "f6e7d8ba-1500-44ed-9991-1740949597c1",
+  "Alberto Testa": "3d5b6a5d-e6a2-4fa7-8504-4bd25748aa8f",
+  "センチメンタル・シティ・ロマンス": "74eca182-4c86-41f5-9a73-9e8dbaf810ee",
+  "Graham Nash": "2ed8ecda-5bb9-4d9f-8c99-0bf9b85b3624",
+  "Glenn Frey": "a717be4f-8b3d-4355-b33c-2b84f88fe40d",
+  "Don Henley": "b2c2d4fe-8c1e-44ec-8be6-ff500e105a90",
+  "Johnny Mandel": "95c95dee-0dbc-4d5f-a428-6a465a5b32f3",
+  "Paul Francis Webster": "b7d69ea7-2f72-43cf-881b-6dc142afdb48",
+  "椎名和夫": "7bd24507-8f7e-4161-a70f-7bbbb1454257",
+  "Sonny Curtis": "3d01cbe9-b68a-461e-9221-25bd2448ec6f",
+  "乾裕樹": "5777bfd0-e96a-45c1-b97c-6147b75500cc",
+  "加瀬邦彦": "9de291e6-017d-4638-8ad7-cb3e9ebb442c",
+  "柴田陽平": "114d0f65-b348-4e43-bd7a-61b45a203438",
+  "Michel Legrand": "2c330f54-9245-488b-b678-dc8a236d06b3",
+  "Alan Bergman": "32434ee8-8f04-4c95-a963-796faa298651",
+  "Marilyn Bergman": "0a2bd34d-0cf9-4e34-9854-fd8990977d00",
+  "Howard Greenfield": "d4e8f01e-908e-453d-8df3-5916e9c409e5",
+  "Neil Sedaka": "577d92bd-32ac-48b6-86df-4db6b0b52fbf",
+  "Carson Parks": "0e84ffe2-993a-4629-9389-dce05309caaa",
+  "Arthur Kent": "5aeccef2-d95f-4de5-bcd8-a8719b6da80b",
+  "Sylvia Dee": "4ce55ba7-d8e5-414a-8cff-30f2a758b4c8",
+  "康珍化": "d87db40f-6b94-4cbe-be71-7eede7e4b727",
+  "Peter Allen": "606a2d8e-2ac3-494d-bf6c-f903a37fc7ca",
+  "David Lasley": "434d2e8f-3e85-4576-8d71-826fe378b2d2",
+  "安部恭弘": "79b155ef-98d8-479a-993d-b8a01f005ea9",
+  "加藤和彦": "b280e3c0-43f0-4f44-83fb-e0f8c676dfe7",
+  "安井かずみ": "7c54668e-2876-4d16-ae0e-286855deb9b8"
+ },
+ "credits_tried": "2026-12-17"
 }

@@ -1970,5 +1970,1440 @@
   "1538458090": "僕が僕であるために",
   "1537417410": "リトルガール",
   "1537414675": ""
- }
+ },
+ "bands": [
+  {
+   "name": "Radio Kamones",
+   "mbid": "9e07272d-b927-4317-b540-f2933883d1eb",
+   "member": false,
+   "ended": false
+  },
+  {
+   "name": "J.K.RADIOFISH",
+   "mbid": "5f8a8cc3-c360-488f-9967-ff95d8435d3a",
+   "member": false,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {
+   "リブート": {
+    "アートディレクション": [
+     "横山功",
+     "吉村みなみ"
+    ],
+    "デザイン": [
+     "横山功",
+     "吉村みなみ"
+    ],
+    "マスタリング": [
+     "中村優太"
+    ],
+    "写真": [
+     "有泉伸一郎"
+    ]
+   },
+   "ハルノオト": {
+    "アートディレクション": [
+     "仲尾幸時"
+    ],
+    "デザイン": [
+     "仲尾幸時"
+    ],
+    "マスタリング": [
+     "中村優太"
+    ],
+    "写真": [
+     "岡田貴之"
+    ],
+    "プロデュース": [
+     "吉竹直樹"
+    ]
+   },
+   "storytellerティーンエイジドリーム": {
+    "マスタリング": [
+     "吉良武男"
+    ]
+   }
+  },
+  "songs": {
+   "2月14日": {
+    "編曲": [
+     "NAOKI-T"
+    ],
+    "作曲": [
+     "miwa"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "girlcrush": {
+    "編曲": [
+     "NAOKI-T"
+    ],
+    "作曲": [
+     "miwa",
+     "NAOKI-T"
+    ],
+    "作詞": [
+     "miwa",
+     "NAOKI-T",
+     "心之助"
+    ]
+   },
+   "hikarieremixenglishversion": {
+    "作曲": [
+     "miwa"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "dontcryanymore": {
+    "編曲": [
+     "NAOKI-T",
+     "Quatre-M"
+    ],
+    "作曲": [
+     "miwa"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "buzz": {
+    "編曲": [
+     "96Savages"
+    ],
+    "作曲": [
+     "96Savages",
+     "miwa"
+    ],
+    "作詞": [
+     "96Savages",
+     "miwa"
+    ]
+   },
+   "change": {
+    "作曲": [
+     "miwa"
+    ],
+    "作詞": [
+     "miwa"
+    ],
+    "編曲": [
+     "NAOKI-T"
+    ]
+   },
+   "deardays": {
+    "編曲": [
+     "松浦晃久"
+    ],
+    "プロデュース": [
+     "松浦晃久"
+    ],
+    "作曲": [
+     "miwa"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "daitan": {
+    "編曲": [
+     "山口隆志"
+    ],
+    "作曲": [
+     "jam",
+     "miwa",
+     "NAOKI-T"
+    ],
+    "作詞": [
+     "jam",
+     "miwa",
+     "NAOKI-T"
+    ]
+   },
+   "aredraytvサイズ": {
+    "作曲": [
+     "SUGIZO"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "friend君が笑えば": {
+    "編曲": [
+     "NAOKI-T"
+    ],
+    "作曲": [
+     "miwa"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "2月14日弾き語りver": {
+    "ミックス": [
+     "木村信章",
+     "鈴木Daichi秀行"
+    ],
+    "録音": [
+     "木村信章",
+     "鈴木Daichi秀行"
+    ],
+    "作曲": [
+     "miwa"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "7days": {
+    "編曲": [
+     "NAOKI-T"
+    ],
+    "作曲": [
+     "miwa",
+     "NAOKI-T",
+     "Rude-α"
+    ],
+    "作詞": [
+     "miwa",
+     "NAOKI-T",
+     "Rude-α"
+    ]
+   },
+   "changeinstrumental": {
+    "編曲": [
+     "NAOKI-T"
+    ],
+    "作曲": [
+     "miwa"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "aye": {
+    "作曲": [
+     "Ale Alberti",
+     "her0ism",
+     "miwa"
+    ],
+    "作詞": [
+     "Ale Alberti",
+     "her0ism",
+     "miwa"
+    ]
+   },
+   "diveintosummer": {
+    "編曲": [
+     "her0ism"
+    ],
+    "作曲": [
+     "Paulina Cerrilla",
+     "her0ism",
+     "miwa"
+    ],
+    "作詞": [
+     "Paulina Cerrilla",
+     "her0ism",
+     "miwa"
+    ]
+   },
+   "daydream在りし日の夢": {
+    "編曲": [
+     "NAOKI-T"
+    ],
+    "作曲": [
+     "miwa",
+     "NAOKI-T"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "goodbyedays": {
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "ティーンエイジドリームvideoclip": {
+    "作曲": [
+     "miwa",
+     "杉山勝彦"
+    ],
+    "作詞": [
+     "miwa",
+     "杉山勝彦"
+    ]
+   },
+   "attention": {
+    "作曲": [
+     "miwa",
+     "NAOKI-T"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "タイトルvideoclip": {
+    "作曲": [
+     "miwa"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "daitaninstrumental": {
+    "作曲": [
+     "jam",
+     "miwa",
+     "NAOKI-T"
+    ],
+    "作詞": [
+     "jam",
+     "miwa",
+     "NAOKI-T"
+    ]
+   },
+   "441instrumental": {
+    "作曲": [
+     "miwa"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "daydream在りし日の夢instrumental": {
+    "作曲": [
+     "miwa",
+     "NAOKI-T"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "chasinghearts": {
+    "プロデュース": [
+     "NAOKI-T"
+    ],
+    "作曲": [
+     "miwa"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "リブートvideoclip": {
+    "作曲": [
+     "miwa"
+    ],
+    "作詞": [
+     "miwa",
+     "杉山勝彦"
+    ]
+   },
+   "downtownboy武部聡志pianover": {
+    "ミックス": [
+     "武岡博紀"
+    ],
+    "作曲": [
+     "松任谷由実"
+    ],
+    "作詞": [
+     "松任谷由実"
+    ]
+   },
+   "360": {
+    "作曲": [
+     "miwa",
+     "NAOKI-T"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "441": {
+    "作曲": [
+     "miwa"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "storytellervideoclip": {
+    "作曲": [
+     "miwa"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "fridaymamagic": {
+    "作曲": [
+     "miwa"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "441miwaliveat下北沢loftremoteacoguissimo": {
+    "作曲": [
+     "miwa"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "faith": {
+    "作曲": [
+     "miwa",
+     "NAOKI-T"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "faraway": {
+    "作曲": [
+     "miwa",
+     "NAOKI-T"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "clear": {
+    "作曲": [
+     "miwa",
+     "NAOKI-T",
+     "大知正紘"
+    ],
+    "作詞": [
+     "miwa",
+     "NAOKI-T",
+     "大知正紘"
+    ]
+   },
+   "441ビデオクリップ": {
+    "作曲": [
+     "miwa"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "aredray": {
+    "作曲": [
+     "SUGIZO"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "fightingφgirls": {
+    "作曲": [
+     "miwa",
+     "NAOKI-T"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "dontcryanymorefromthefirsttake": {
+    "作曲": [
+     "miwa"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "bloom": {
+    "編曲": [
+     "her0ism"
+    ],
+    "作曲": [
+     "her0ism",
+     "miwa"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "answer武部聡志pianover": {
+    "ミックス": [
+     "武岡博紀"
+    ],
+    "作曲": [
+     "槇原敬之"
+    ],
+    "作詞": [
+     "槇原敬之"
+    ]
+   },
+   "holiday": {
+    "作曲": [
+     "miwa"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "oarto": {
+    "編曲": [
+     "96Savages"
+    ],
+    "作曲": [
+     "96Savages",
+     "miwa"
+    ],
+    "作詞": [
+     "96Savages",
+     "miwa"
+    ]
+   },
+   "uuu": {
+    "作曲": [
+     "miwa",
+     "NAOKI-T",
+     "大知正紘"
+    ],
+    "作詞": [
+     "miwa",
+     "NAOKI-T",
+     "大知正紘"
+    ]
+   },
+   "アイオクリ": {
+    "作曲": [
+     "内澤崇仁"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "wearethelight": {
+    "作曲": [
+     "her0ism",
+     "Tova Litvin",
+     "miwa"
+    ],
+    "作詞": [
+     "her0ism",
+     "Tova Litvin",
+     "miwa"
+    ]
+   },
+   "superheroine": {
+    "作曲": [
+     "miwa",
+     "NAOKI-T"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "loveme": {
+    "編曲": [
+     "her0ism"
+    ],
+    "作曲": [
+     "her0ism",
+     "miwa"
+    ],
+    "作詞": [
+     "her0ism",
+     "miwa"
+    ]
+   },
+   "storyteller": {
+    "編曲": [
+     "akkin"
+    ],
+    "ミックス": [
+     "荒井健一"
+    ],
+    "プロデュース": [
+     "akkin"
+    ],
+    "録音": [
+     "馬場毅",
+     "西川陽介"
+    ],
+    "作曲": [
+     "miwa"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "lovelovelove": {
+    "編曲": [
+     "eji"
+    ],
+    "作曲": [
+     "中村正人"
+    ],
+    "作詞": [
+     "吉田美和"
+    ]
+   },
+   "whoiammiwaliveat下北沢loftremoteacoguissimo": {
+    "作曲": [
+     "her0ism",
+     "Tova Litvin",
+     "miwa"
+    ],
+    "作詞": [
+     "her0ism",
+     "Tova Litvin",
+     "miwa"
+    ]
+   },
+   "voiceless": {
+    "プロデュース": [
+     "Chang Jui-Chan"
+    ]
+   },
+   "mahalo": {
+    "編曲": [
+     "山口隆志"
+    ],
+    "作曲": [
+     "miwa"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "princess": {
+    "作曲": [
+     "miwa",
+     "NAOKI-T"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "storytellerinstrumental": {
+    "編曲": [
+     "akkin"
+    ],
+    "ミックス": [
+     "荒井健一"
+    ],
+    "プロデュース": [
+     "akkin"
+    ],
+    "録音": [
+     "馬場毅",
+     "西川陽介"
+    ],
+    "作曲": [
+     "miwa"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "アイヲトウinstrumental": {
+    "作曲": [
+     "miwa",
+     "NAOKI-T"
+    ],
+    "作詞": [
+     "jam",
+     "miwa"
+    ]
+   },
+   "wearethelightinstrumental": {
+    "作曲": [
+     "her0ism",
+     "Tova Litvin",
+     "miwa"
+    ],
+    "作詞": [
+     "her0ism",
+     "Tova Litvin",
+     "miwa"
+    ]
+   },
+   "runfunrun": {
+    "編曲": [
+     "NAOKI-T"
+    ],
+    "プロデュース": [
+     "NAOKI-T"
+    ],
+    "作曲": [
+     "miwa",
+     "NAOKI-T"
+    ],
+    "作詞": [
+     "miwa",
+     "NAOKI-T"
+    ]
+   },
+   "napamiwaliveat下北沢loftremoteacoguissimo": {
+    "作曲": [
+     "miwa"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "wearethelightmiwaliveat下北沢loftremoteacoguissimo": {
+    "作曲": [
+     "her0ism",
+     "Tova Litvin",
+     "miwa"
+    ],
+    "作詞": [
+     "her0ism",
+     "Tova Litvin",
+     "miwa"
+    ]
+   },
+   "weddingwish": {
+    "編曲": [
+     "NAOKI-T"
+    ],
+    "作曲": [
+     "miwa"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "itsyou": {
+    "作曲": [
+     "miwa",
+     "NAOKI-T"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "アイヲトウ": {
+    "作曲": [
+     "miwa",
+     "NAOKI-T"
+    ],
+    "作詞": [
+     "jam",
+     "miwa"
+    ]
+   },
+   "lookatmenow": {
+    "作曲": [
+     "miwa",
+     "RUNN",
+     "Ryosuke “Dr.R” Sakai"
+    ],
+    "作詞": [
+     "miwa",
+     "RUNN",
+     "Ryosuke “Dr.R” Sakai"
+    ]
+   },
+   "あたりまえに": {
+    "編曲": [
+     "her0ism"
+    ],
+    "作曲": [
+     "miwa"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "wearethelight武部聡志pianover": {
+    "ミックス": [
+     "武岡博紀"
+    ],
+    "作曲": [
+     "her0ism",
+     "Tova Litvin",
+     "miwa"
+    ],
+    "作詞": [
+     "her0ism",
+     "Tova Litvin",
+     "miwa"
+    ]
+   },
+   "whoiam": {
+    "作曲": [
+     "her0ism",
+     "Tova Litvin",
+     "miwa"
+    ],
+    "作詞": [
+     "her0ism",
+     "Tova Litvin",
+     "miwa"
+    ]
+   },
+   "unchainedlove": {
+    "作曲": [
+     "miwa",
+     "NAOKI-T"
+    ],
+    "作詞": [
+     "藤林聖子",
+     "miwa",
+     "NAOKI-T"
+    ]
+   },
+   "アップデート": {
+    "作曲": [
+     "miwa",
+     "NAOKI-T"
+    ],
+    "作詞": [
+     "miwa",
+     "NAOKI-T"
+    ]
+   },
+   "アコースティックストーリー": {
+    "作曲": [
+     "her0ism"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "whoiamalbumversion": {
+    "作曲": [
+     "her0ism",
+     "Tova Litvin",
+     "miwa"
+    ],
+    "作詞": [
+     "her0ism",
+     "Tova Litvin",
+     "miwa"
+    ]
+   },
+   "princessinstrumental": {
+    "作曲": [
+     "miwa",
+     "NAOKI-T"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "kissyou": {
+    "作曲": [
+     "miwa"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "hys": {
+    "編曲": [
+     "松浦晃久"
+    ],
+    "プロデュース": [
+     "松浦晃久"
+    ],
+    "作曲": [
+     "miwa"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "oneness": {
+    "作曲": [
+     "miwa",
+     "NAOKI-T"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "sparkle": {
+    "作曲": [
+     "her0ism",
+     "miwa"
+    ],
+    "作詞": [
+     "her0ism",
+     "miwa"
+    ]
+   },
+   "youcandoit": {
+    "編曲": [
+     "松浦晃久"
+    ],
+    "作曲": [
+     "miwa"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "アコースティックストーリーmiwaliveat下北沢loftremoteacoguissimo": {
+    "作曲": [
+     "her0ism"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "napa": {
+    "編曲": [
+     "根岸孝旨"
+    ],
+    "作曲": [
+     "miwa"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "mahaloinstrumental": {
+    "編曲": [
+     "山口隆志"
+    ],
+    "作曲": [
+     "miwa"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "splash": {
+    "作曲": [
+     "miwa",
+     "NAOKI-T"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "princessビデオクリップ": {
+    "作曲": [
+     "miwa",
+     "NAOKI-T"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "スマイル": {
+    "作曲": [
+     "miwa"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "タイトル": {
+    "編曲": [
+     "山口隆志"
+    ],
+    "プロデュース": [
+     "山口隆志"
+    ],
+    "作曲": [
+     "miwa"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "オトシモノリトルガールchange春になったら": {
+    "作曲": [
+     "miwa"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "サザエさん": {
+    "編曲": [
+     "本間昭光"
+    ],
+    "エンジニア": [
+     "笹川景太",
+     "椎葉爽"
+    ],
+    "ミックス": [
+     "山内“Dr.”隆義"
+    ],
+    "プロデュース": [
+     "本間昭光"
+    ],
+    "録音": [
+     "坂田幸亮"
+    ],
+    "作曲": [
+     "筒美京平"
+    ],
+    "作詞": [
+     "林春生"
+    ]
+   },
+   "オトシモノビデオクリップ": {
+    "作曲": [
+     "miwa"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "ハルノオト": {
+    "編曲": [
+     "NAOKI-T"
+    ],
+    "ミックス": [
+     "NAOKI-T"
+    ],
+    "録音": [
+     "NAOKI-T"
+    ],
+    "作曲": [
+     "miwa"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "フィロソフィー": {
+    "作曲": [
+     "miwa",
+     "NAOKI-T"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "ハツナツ": {
+    "編曲": [
+     "松浦晃久"
+    ],
+    "作曲": [
+     "miwa"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "それでもただ": {
+    "編曲": [
+     "NAOKI-T"
+    ],
+    "作曲": [
+     "miwa",
+     "杉山勝彦"
+    ],
+    "作詞": [
+     "miwa",
+     "杉山勝彦"
+    ]
+   },
+   "ストレスフリー": {
+    "作曲": [
+     "miwa",
+     "NAOKI-T"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "ヒカリへ": {
+    "編曲": [
+     "NAOKI-T"
+    ],
+    "作曲": [
+     "miwa"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "シャンランランアニメver": {
+    "編曲": [
+     "NAOKI-T"
+    ],
+    "作曲": [
+     "miwa",
+     "NAOKI-T"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "つよくなりたい": {
+    "編曲": [
+     "Quatre-M"
+    ],
+    "作曲": [
+     "miwa"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "キットカナウ": {
+    "作曲": [
+     "miwa",
+     "NAOKI-T"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "ありえない": {
+    "編曲": [
+     "NAOKI-T"
+    ],
+    "プロデュース": [
+     "NAOKI-T"
+    ],
+    "作曲": [
+     "miwa"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "ティーンエイジドリームinstrumental": {
+    "編曲": [
+     "NAOKI-T"
+    ],
+    "ミックス": [
+     "永井はじめ"
+    ],
+    "プロデュース": [
+     "NAOKI-T"
+    ],
+    "録音": [
+     "中里隆夫",
+     "NAOKI-T",
+     "澤本哲朗"
+    ],
+    "作曲": [
+     "miwa",
+     "杉山勝彦"
+    ],
+    "作詞": [
+     "miwa",
+     "杉山勝彦"
+    ]
+   },
+   "いくつになっても": {
+    "作曲": [
+     "miwa"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "アンダーザシー": {
+    "作曲": [
+     "Alan Menken"
+    ],
+    "作詞": [
+     "Howard Ashman"
+    ]
+   },
+   "ハルノオトtvsize": {
+    "編曲": [
+     "NAOKI-T"
+    ],
+    "ミックス": [
+     "NAOKI-T"
+    ],
+    "録音": [
+     "NAOKI-T"
+    ],
+    "作曲": [
+     "miwa"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "オトシモノ": {
+    "編曲": [
+     "松浦晃久"
+    ],
+    "作曲": [
+     "miwa"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "シャンランラン": {
+    "作曲": [
+     "miwa",
+     "NAOKI-T"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "キミはナガレボシ": {
+    "編曲": [
+     "her0ism"
+    ],
+    "作曲": [
+     "her0ism",
+     "miwa"
+    ],
+    "作詞": [
+     "her0ism",
+     "miwa"
+    ]
+   },
+   "ヒカリヘfromthefirsttake": {
+    "編曲": [
+     "eji",
+     "NAOKI-T"
+    ],
+    "プロデュース": [
+     "NAOKI-T"
+    ],
+    "作曲": [
+     "miwa"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "ドライブソング": {
+    "作曲": [
+     "miwa"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "あなたがここにいて抱きしめることができるなら": {
+    "作曲": [
+     "miwa"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "ヒカリへmiwaliveat下北沢loftremoteacoguissimo": {
+    "作曲": [
+     "miwa"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "シャイニー": {
+    "作曲": [
+     "miwa",
+     "NAOKI-T"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "オトシモノ武部聡志pianover": {
+    "ミックス": [
+     "武岡博紀"
+    ],
+    "作曲": [
+     "miwa"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "それでもただinstrumental": {
+    "編曲": [
+     "NAOKI-T"
+    ],
+    "作曲": [
+     "miwa",
+     "杉山勝彦"
+    ],
+    "作詞": [
+     "miwa",
+     "杉山勝彦"
+    ]
+   },
+   "ヒカリへinstrumental": {
+    "編曲": [
+     "NAOKI-T"
+    ],
+    "作曲": [
+     "miwa"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "シャンランランinstrumental": {
+    "作曲": [
+     "miwa",
+     "NAOKI-T"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "ハルノオトwithensemble": {
+    "作曲": [
+     "miwa"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "あまやどり": {
+    "編曲": [
+     "Quatre-M"
+    ],
+    "作曲": [
+     "miwa"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "オトシモノinstrumental": {
+    "作曲": [
+     "miwa"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "すべて捨てても": {
+    "編曲": [
+     "Quatre-M"
+    ],
+    "ミックス": [
+     "永井はじめ"
+    ],
+    "プロデュース": [
+     "Quatre-M"
+    ],
+    "録音": [
+     "永井はじめ"
+    ],
+    "作曲": [
+     "miwa"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "シンクロ": {
+    "編曲": [
+     "久保田真悟"
+    ],
+    "作曲": [
+     "久保田真悟",
+     "栗原暁",
+     "miwa"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "ティーンエイジドリーム": {
+    "編曲": [
+     "NAOKI-T"
+    ],
+    "ミックス": [
+     "永井はじめ"
+    ],
+    "プロデュース": [
+     "NAOKI-T"
+    ],
+    "録音": [
+     "中里隆夫",
+     "NAOKI-T",
+     "澤本哲朗"
+    ],
+    "作曲": [
+     "miwa",
+     "杉山勝彦"
+    ],
+    "作詞": [
+     "miwa",
+     "杉山勝彦"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "横山功": "a6a6aa71-8d42-4e3f-81f5-0c50dbfb56fe",
+  "吉村みなみ": "f36612b2-f99d-4b97-b721-a0e4218798c6",
+  "中村優太": "90f84815-3fd7-40f5-8a30-aaa3d47c1fad",
+  "有泉伸一郎": "1a0b0cf5-6957-482e-94da-f078167e6df0",
+  "仲尾幸時": "bb6c2df7-b710-466b-9613-4a94225f3f79",
+  "岡田貴之": "089383a6-49c2-4d56-a882-9821e66d9a28",
+  "吉竹直樹": "6284f439-496f-4c7d-a57b-74c58f19803b",
+  "吉良武男": "9c46bc20-bd91-4204-99e6-3cd6c79ddac6",
+  "NAOKI-T": "eae89b12-590f-4b87-a80f-121414978675",
+  "miwa": "a83e47fb-d486-4c15-9919-ed8351cc395c",
+  "心之助": "0b5ee2c0-55fd-4b34-a91c-c612c51d91e5",
+  "Quatre-M": "ed060633-bbee-4881-9926-5a48c71884ad",
+  "96Savages": "42c94dbc-2161-401b-b898-cc3763383550",
+  "松浦晃久": "afe1f342-39b2-4d2a-9c79-f1940623e1e1",
+  "山口隆志": "f8820b77-3aa0-4684-b060-5e9bee1f1083",
+  "jam": "bb599eb9-23d4-40d5-b911-7ea726ff2fa1",
+  "SUGIZO": "45e71083-f657-4d51-8f70-d2aa50ce6669",
+  "木村信章": "66eb22e3-1455-4112-b1f7-6daba560a0e5",
+  "鈴木Daichi秀行": "b84ff383-0aa4-4f27-99fc-1fa58dc2c4d8",
+  "Rude-α": "ed8a316a-d862-4697-87c8-d1436b66daf2",
+  "Ale Alberti": "cc8744c3-a0c7-4070-9d1e-e74587bd9503",
+  "her0ism": "d8c9baeb-663d-44e4-85f5-4fe721cff280",
+  "Paulina Cerrilla": "82b2ac64-4ef4-470f-b2f9-58074a4b9c13",
+  "YUI": "80d1d7e0-fdab-4009-8375-54bd63d74c0e",
+  "杉山勝彦": "0d93c590-2615-41f9-b7b9-b575567e8427",
+  "武岡博紀": "80631549-d2ff-42d6-986f-f1f32f5f2fe7",
+  "松任谷由実": "0d27f48b-c8d7-464b-85e5-5a2b823436c9",
+  "大知正紘": "ef7ae6b3-88df-4651-947a-ed5b55a23046",
+  "槇原敬之": "18fba8c3-76b4-42b3-b630-931166d91e1b",
+  "内澤崇仁": "b2a9e0ae-e782-440b-8d94-c68ea1ebd0af",
+  "Tova Litvin": "ce945bd6-f22b-4a04-a297-f8aece5aab0e",
+  "akkin": "a5af1c05-a597-449a-b32e-efc888a5d28d",
+  "荒井健一": "c3c57773-646a-46e7-ab28-97ca7549e34f",
+  "馬場毅": "b9fbc3dd-79f4-498a-a404-10aed96fae75",
+  "西川陽介": "a3ec1aee-8a1e-4d80-bbcd-b3ba37291adb",
+  "eji": "faa1b86d-eeab-4f53-9b88-b4dba9c7b125",
+  "中村正人": "ccd52f00-cdd6-4551-984b-e045be63c2f5",
+  "吉田美和": "024f0dcd-6ab3-4b79-90e9-7ed0fff30f10",
+  "Chang Jui-Chan": "fc0df928-4df0-435d-9cf7-cb94941ba2fa",
+  "RUNN": "98f6b420-c524-4f16-a8a8-2585263b8f52",
+  "Ryosuke “Dr.R” Sakai": "6f5985f7-78a5-4e96-8f0b-97e85a0340a1",
+  "藤林聖子": "89cf1d6b-2999-4a37-af06-70ea0039fadd",
+  "根岸孝旨": "dad13cc3-1d7b-4b75-b094-314db6a11848",
+  "本間昭光": "7948f6b5-1177-4a76-80bc-d4e604537ca0",
+  "笹川景太": "df94d6cf-26b4-449e-a024-6ff982a47270",
+  "椎葉爽": "11d6df16-e4cb-46a5-af9c-7e82210f418b",
+  "山内“Dr.”隆義": "46f303bf-fb4b-4028-bd84-410345e7a422",
+  "坂田幸亮": "4d0e42be-ea7e-481f-96bc-b88036b3ad8e",
+  "筒美京平": "0016a318-0d7f-468e-a373-133bbce92716",
+  "林春生": "77b434e8-db74-4458-b596-9551ca8f459d",
+  "永井はじめ": "3caec612-d004-4142-b7dc-f3514c77b68b",
+  "中里隆夫": "7cdb69a9-660b-4b82-b6fc-6fbf864b6bff",
+  "澤本哲朗": "7135e641-a2b9-4454-a6e5-10ec5a61ddf6",
+  "Alan Menken": "817c68f4-e110-4529-82fa-aec902e9768f",
+  "Howard Ashman": "7a45c6ea-bb66-4e85-8643-271658fe935e",
+  "久保田真悟": "664ec30b-a470-416e-84c5-adb704f7edbf",
+  "栗原暁": "fd264707-6b06-4029-a924-6521914bdbb8"
+ },
+ "credits_tried": "2026-12-17"
 }

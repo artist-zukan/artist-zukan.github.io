@@ -898,5 +898,554 @@
   "1536470569": "",
   "1536470503": "",
   "1536470623": ""
- }
+ },
+ "bands": [
+  {
+   "name": "L’Arc〜en〜Ciel",
+   "mbid": "62b61409-d13e-4281-9e3f-06941c2c5f5f",
+   "member": false,
+   "ended": false
+  },
+  {
+   "name": "VAMPS",
+   "mbid": "3a6888b1-d520-406e-afc0-bd2e8b289ce7",
+   "member": false,
+   "ended": false
+  },
+  {
+   "name": "THE LAST ROCKSTARS",
+   "mbid": "e114e00e-22c4-40bf-ae46-88514a6bb032",
+   "member": false,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {
+   "shallowsleep": {
+    "プロデュース": [
+     "HYDE"
+    ]
+   },
+   "faith": {
+    "編曲": [
+     "HYDE",
+     "K.A.Z"
+    ],
+    "作曲": [
+     "HYDE",
+     "K.A.Z"
+    ],
+    "作詞": [
+     "HYDE"
+    ],
+    "マスタリング": [
+     "Brian Gardner"
+    ],
+    "ミックス": [
+     "Sean Beavan"
+    ],
+    "プロデュース": [
+     "HYDE",
+     "K.A.Z"
+    ]
+   },
+   "hello": {
+    "プロデュース": [
+     "HYDE"
+    ]
+   },
+   "horizon": {
+    "プロデュース": [
+     "HYDE"
+    ]
+   },
+   "666": {
+    "プロデュース": [
+     "HYDE",
+     "K.A.Z"
+    ]
+   },
+   "seasonscall": {
+    "プロデュース": [
+     "HYDE",
+     "K.A.Z"
+    ]
+   },
+   "roentgen": {
+    "プロデュース": [
+     "HYDE"
+    ]
+   },
+   "angelstale": {
+    "プロデュース": [
+     "HYDE"
+    ]
+   },
+   "countdown": {
+    "プロデュース": [
+     "HYDE",
+     "K.A.Z"
+    ]
+   },
+   "roentgenenglish": {
+    "プロデュース": [
+     "HYDE"
+    ]
+   },
+   "evergreen": {
+    "プロデュース": [
+     "HYDE"
+    ]
+   }
+  },
+  "songs": {
+   "fruitsofchaos": {
+    "編曲": [
+     "HYDE",
+     "K.A.Z"
+    ],
+    "作曲": [
+     "HYDE"
+    ],
+    "作詞": [
+     "HYDE",
+     "Anis Shimada"
+    ]
+   },
+   "icanfeel": {
+    "作曲": [
+     "K.A.Z"
+    ]
+   },
+   "dolly": {
+    "作曲": [
+     "K.A.Z"
+    ]
+   },
+   "mission": {
+    "作曲": [
+     "HYDE"
+    ]
+   },
+   "helloalbummix": {
+    "編曲": [
+     "HYDE",
+     "K.A.Z"
+    ],
+    "作曲": [
+     "HYDE"
+    ],
+    "作詞": [
+     "Lynne Hobday",
+     "HYDE"
+    ]
+   },
+   "lucyintheskywithdiamonds": {
+    "作曲": [
+     "John Lennon",
+     "Paul McCartney"
+    ],
+    "作詞": [
+     "John Lennon",
+     "Paul McCartney"
+    ]
+   },
+   "kissofdeath": {
+    "作曲": [
+     "HYDE"
+    ],
+    "作詞": [
+     "HYDE"
+    ]
+   },
+   "madeinheaven": {
+    "作曲": [
+     "HYDE"
+    ]
+   },
+   "hideaway": {
+    "編曲": [
+     "HYDE",
+     "K.A.Z"
+    ],
+    "作曲": [
+     "HYDE"
+    ],
+    "作詞": [
+     "Lynne Hobday",
+     "HYDE"
+    ]
+   },
+   "masquerade": {
+    "編曲": [
+     "HYDE",
+     "K.A.Z"
+    ],
+    "作曲": [
+     "HYDE"
+    ],
+    "作詞": [
+     "Lynne Hobday",
+     "HYDE"
+    ]
+   },
+   "itssad": {
+    "作曲": [
+     "K.A.Z"
+    ]
+   },
+   "midnightcelebration": {
+    "編曲": [
+     "HYDE",
+     "K.A.Z"
+    ],
+    "作曲": [
+     "HYDE"
+    ],
+    "作詞": [
+     "HYDE",
+     "Anis Shimada"
+    ]
+   },
+   "departuresorchestraver": {
+    "作曲": [
+     "小室哲哉"
+    ],
+    "作詞": [
+     "小室哲哉"
+    ]
+   },
+   "countdown": {
+    "作曲": [
+     "HYDE"
+    ]
+   },
+   "departures": {
+    "編曲": [
+     "小室哲哉"
+    ],
+    "作曲": [
+     "小室哲哉"
+    ],
+    "作詞": [
+     "小室哲哉"
+    ]
+   },
+   "afterlight": {
+    "作曲": [
+     "HYDE",
+     "PABLO",
+     "WZRD BLD"
+    ],
+    "作詞": [
+     "HYDE",
+     "WZRD BLD"
+    ]
+   },
+   "fakedivine": {
+    "作詞・作曲": [
+     "HYDE",
+     "SHO",
+     "WZRD BLD"
+    ]
+   },
+   "halloweenparty": {
+    "作曲": [
+     "HYDE"
+    ],
+    "作詞・作曲": [
+     "HYDE"
+    ]
+   },
+   "halloweenpartymv血文字付き": {
+    "作曲": [
+     "HYDE"
+    ],
+    "作詞・作曲": [
+     "HYDE"
+    ]
+   },
+   "jesuschrist": {
+    "作曲": [
+     "HYDE"
+    ]
+   },
+   "glamorousskyenglishver": {
+    "編曲": [
+     "HYDE",
+     "K.A.Z"
+    ],
+    "作曲": [
+     "HYDE"
+    ],
+    "作詞": [
+     "矢沢あい"
+    ]
+   },
+   "memories": {
+    "作曲": [
+     "K.A.Z"
+    ],
+    "作詞": [
+     "HYDE"
+    ]
+   },
+   "faith": {
+    "作曲": [
+     "K.A.Z"
+    ]
+   },
+   "horizon": {
+    "編曲": [
+     "HYDE",
+     "K.A.Z"
+    ],
+    "作曲": [
+     "HYDE"
+    ],
+    "作詞": [
+     "Lynne Hobday",
+     "HYDE"
+    ]
+   },
+   "halloweenpartymv": {
+    "作曲": [
+     "HYDE"
+    ],
+    "作詞・作曲": [
+     "HYDE"
+    ]
+   },
+   "shiningoveryou": {
+    "編曲": [
+     "HYDE",
+     "K.A.Z"
+    ],
+    "作曲": [
+     "HYDE"
+    ],
+    "作詞": [
+     "HYDE",
+     "Anis Shimada"
+    ]
+   },
+   "unexpecteddist": {
+    "作曲": [
+     "HYDE"
+    ],
+    "作詞": [
+     "HYDE"
+    ]
+   },
+   "テレビアニメ鬼滅の刃柱稽古編ノンクレジットed映像": {
+    "作曲": [
+     "梶浦由記"
+    ],
+    "作詞": [
+     "梶浦由記"
+    ]
+   },
+   "prayer": {
+    "編曲": [
+     "HYDE",
+     "K.A.Z"
+    ],
+    "作曲": [
+     "HYDE"
+    ],
+    "作詞": [
+     "Lynne Hobday",
+     "HYDE"
+    ]
+   },
+   "永久トコシエtvver": {
+    "作曲": [
+     "梶浦由記"
+    ],
+    "作詞": [
+     "梶浦由記"
+    ]
+   },
+   "whosgonnasaveus": {
+    "作曲": [
+     "HYDE"
+    ],
+    "作詞": [
+     "Nicholas Furlong",
+     "HYDE"
+    ]
+   },
+   "永久トコシエ": {
+    "編曲": [
+     "梶浦由記"
+    ],
+    "作曲": [
+     "梶浦由記"
+    ],
+    "作詞": [
+     "梶浦由記"
+    ]
+   },
+   "テレビアニメ鬼滅の刃柱稽古編ノンクレジットop映像": {
+    "作曲": [
+     "CHIMERAZ",
+     "MY FIRST STORY"
+    ],
+    "作詞": [
+     "CHIMERAZ",
+     "MY FIRST STORY"
+    ]
+   },
+   "redswantvedit": {
+    "作曲": [
+     "YOSHIKI"
+    ],
+    "作詞": [
+     "YOSHIKI"
+    ]
+   },
+   "sweetvanilla": {
+    "編曲": [
+     "HYDE",
+     "K.A.Z"
+    ],
+    "作曲": [
+     "HYDE"
+    ],
+    "作詞": [
+     "Lynne Hobday",
+     "HYDE"
+    ]
+   },
+   "redswaninstrumental": {
+    "作曲": [
+     "YOSHIKI"
+    ],
+    "作詞": [
+     "YOSHIKI"
+    ]
+   },
+   "夢幻instrumental": {
+    "作曲": [
+     "CHIMERAZ",
+     "MY FIRST STORY"
+    ],
+    "作詞": [
+     "CHIMERAZ",
+     "MY FIRST STORY"
+    ]
+   },
+   "seasonscall": {
+    "作曲": [
+     "K.A.Z",
+     "KAZ"
+    ],
+    "作詞": [
+     "HYDE"
+    ]
+   },
+   "redswan": {
+    "編曲": [
+     "YOSHIKI"
+    ],
+    "ミックス": [
+     "Mark Needham"
+    ],
+    "プロデュース": [
+     "YOSHIKI"
+    ],
+    "録音": [
+     "Ryan Boesch",
+     "Toshi Minesaki",
+     "Daniel Sternbaum",
+     "杉山勇司",
+     "渡辺久之"
+    ],
+    "作曲": [
+     "YOSHIKI"
+    ],
+    "作詞": [
+     "YOSHIKI"
+    ]
+   },
+   "夢幻": {
+    "編曲": [
+     "CHIMERAZ",
+     "MY FIRST STORY"
+    ],
+    "作曲": [
+     "CHIMERAZ",
+     "MY FIRST STORY"
+    ],
+    "作詞": [
+     "CHIMERAZ",
+     "MY FIRST STORY"
+    ]
+   },
+   "wordsoflove": {
+    "編曲": [
+     "HYDE",
+     "K.A.Z"
+    ],
+    "作曲": [
+     "HYDE"
+    ],
+    "作詞": [
+     "HYDE",
+     "Anis Shimada"
+    ]
+   },
+   "perfectmoment": {
+    "作曲": [
+     "HYDE"
+    ]
+   },
+   "夢幻tvver": {
+    "作曲": [
+     "CHIMERAZ",
+     "MY FIRST STORY"
+    ],
+    "作詞": [
+     "CHIMERAZ",
+     "MY FIRST STORY"
+    ]
+   },
+   "永久トコシエinstrumental": {
+    "作曲": [
+     "梶浦由記"
+    ],
+    "作詞": [
+     "梶浦由記"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "HYDE": "be702739-f872-413a-89fb-0a5afee100a9",
+  "K.A.Z": "ed446a2c-3717-4c28-8cef-ed6ac8fdf608",
+  "Brian Gardner": "fb2e2987-c49f-49e5-bc95-78e4193f4a26",
+  "Sean Beavan": "7006bf97-c63a-4098-aa81-d637ccbe01e5",
+  "Anis Shimada": "2d1f8580-b4ce-4ff0-a4e3-2fd31e35e252",
+  "Lynne Hobday": "56a5d55e-2c23-49ae-bf82-4a779bad16ac",
+  "John Lennon": "4d5447d7-c61c-4120-ba1b-d7f471d385b9",
+  "Paul McCartney": "ba550d0e-adac-4864-b88b-407cab5e76af",
+  "小室哲哉": "de242082-2f3e-4ce5-99e1-7839559da089",
+  "PABLO": "0b1dc2ff-7a4c-47a8-8858-2c1f7faf9ae7",
+  "WZRD BLD": "1ad3880f-4c62-4521-8cb6-bbf5bf828d24",
+  "SHO": "c3d93202-ed45-477c-bf69-4e237b54c467",
+  "矢沢あい": "17c2ed44-a47c-4e07-b90d-893258aa0b76",
+  "梶浦由記": "67e344da-ec54-4e26-b2a4-8351d744a14c",
+  "Nicholas Furlong": "ae5abe55-0f46-4316-af7d-7038f657d0e1",
+  "CHIMERAZ": "d022f0b5-3171-4273-8886-2962ba3bc6df",
+  "MY FIRST STORY": "fa626cc0-3274-428a-872e-9d471b564486",
+  "YOSHIKI": "c64da7fc-a073-49fc-a26e-494217afbc6a",
+  "KAZ": "c7dd8543-0a0d-4727-9985-6ad2a1f4111d",
+  "Mark Needham": "93f4e093-fc0b-42ec-b96a-5b992155622f",
+  "Ryan Boesch": "4ce12706-89db-4eb1-8ce2-158bbbf8ebe8",
+  "Toshi Minesaki": "89da8193-b838-4f4b-ac24-ee7bac68e96f",
+  "Daniel Sternbaum": "192ccbd4-9c06-4302-be05-c2cd494b86d5",
+  "杉山勇司": "4cca07c9-c8c1-48cd-a019-0bca3e9a8638",
+  "渡辺久之": "22934c0c-4778-4fb7-8767-2049f136ecb1"
+ },
+ "credits_tried": "2026-12-17"
 }

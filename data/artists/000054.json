@@ -945,5 +945,1374 @@
   "361119275": "",
   "297097542": "",
   "118215709": ""
- }
+ },
+ "bands": [],
+ "credits": {
+  "works": {
+   "memorialdays": {
+    "アートディレクション": [
+     "OverDriveDesign"
+    ],
+    "デザイン": [
+     "OverDriveDesign"
+    ],
+    "マスタリング": [
+     "川崎洋"
+    ],
+    "プロデュース": [
+     "井上俊次",
+     "小島冬樹",
+     "指田英司"
+    ]
+   },
+   "fate": {
+    "デザイン": [
+     "OverDriveDesign"
+    ],
+    "ミックス": [
+     "近藤圭司"
+    ],
+    "プロデュース": [
+     "小池克実"
+    ],
+    "録音": [
+     "近藤圭司"
+    ]
+   },
+   "karma": {
+    "エンジニア": [
+     "西沢栄一"
+    ],
+    "デザイン": [
+     "OverDriveDesign"
+    ],
+    "プロデュース": [
+     "平野重之",
+     "伊藤善之"
+    ]
+   },
+   "aigakikoeru": {
+    "マスタリング": [
+     "橋本陽英"
+    ],
+    "ミックス": [
+     "朝野克彦"
+    ],
+    "プロデュース": [
+     "KOKIA"
+    ]
+   },
+   "aigakikoerulistenforthelove": {
+    "マスタリング": [
+     "橋本陽英"
+    ],
+    "ミックス": [
+     "朝野克彦"
+    ],
+    "プロデュース": [
+     "KOKIA"
+    ]
+   },
+   "記憶の光": {
+    "デザイン": [
+     "OverDriveDesign"
+    ],
+    "プロデュース": [
+     "井上俊次",
+     "伊藤善之"
+    ]
+   },
+   "melody": {
+    "作曲": [
+     "河村隆一"
+    ],
+    "作詞": [
+     "河村隆一"
+    ]
+   },
+   "missing": {
+    "作曲": [
+     "河村隆一"
+    ],
+    "作詞": [
+     "河村隆一"
+    ]
+   }
+  },
+  "songs": {
+   "avemaria": {
+    "編曲": [
+     "澤近泰輔",
+     "中西亮輔"
+    ],
+    "作曲": [
+     "Charles Gounod",
+     "Johann Sebastian Bach"
+    ],
+    "作詞": [
+     "[anonymous]"
+    ]
+   },
+   "faraway": {
+    "編曲": [
+     "浦清英"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "followthenightingalegameeditversion": {
+    "編曲": [
+     "澤近泰輔"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "goesonforeverpianoacousticguitarversion": {
+    "作曲": [
+     "河村隆一"
+    ],
+    "作詞": [
+     "河村隆一"
+    ]
+   },
+   "hallelujah": {
+    "編曲": [
+     "浦清英"
+    ],
+    "作曲": [
+     "Leonard Cohen"
+    ],
+    "作詞": [
+     "Leonard Cohen"
+    ]
+   },
+   "私にできること": {
+    "編曲": [
+     "KOKIA"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "followthenightingaleオリジナルカラオケ": {
+    "編曲": [
+     "澤近泰輔"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "amazinggrace": {
+    "編曲": [
+     "KOKIA"
+    ],
+    "作曲": [
+     "[traditional]",
+     "Edwin Othello Excell"
+    ],
+    "作詞": [
+     "John Newton"
+    ]
+   },
+   "goesonforever": {
+    "作曲": [
+     "河村隆一"
+    ],
+    "作詞": [
+     "河村隆一"
+    ]
+   },
+   "0からの始まりoffvocal": {
+    "編曲": [
+     "伊藤真澄"
+    ],
+    "ミックス": [
+     "白井康裕"
+    ],
+    "プロデュース": [
+     "伊藤善之"
+    ],
+    "録音": [
+     "白井康裕"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "givetake": {
+    "編曲": [
+     "華原大輔"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "blizzard": {
+    "作曲": [
+     "松任谷由実"
+    ],
+    "作詞": [
+     "松任谷由実"
+    ]
+   },
+   "christmasmedley": {
+    "編曲": [
+     "Sunny",
+     "Davies Gilbert",
+     "Sir John Stainer"
+    ],
+    "作曲": [
+     "Katherine K. Davis",
+     "Henry Onorati",
+     "Harry Simeone",
+     "James Lord Pierpont",
+     "Jule Styne",
+     "J. Fred Coots",
+     "[traditional]"
+    ],
+    "作詞": [
+     "Katherine K. Davis",
+     "James Lord Pierpont",
+     "Sammy Cahn",
+     "Haven Gillespie",
+     "Davies Gilbert",
+     "[traditional]"
+    ]
+   },
+   "differentway": {
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "everlasting": {
+    "編曲": [
+     "澤近泰輔"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "agirl": {
+    "編曲": [
+     "中西亮輔"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "execcosmoflips": {
+    "編曲": [
+     "伊藤真澄"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "from16": {
+    "編曲": [
+     "浦清英"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "happybirthdaytome": {
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "sing": {
+    "ミックス": [
+     "笹原与志一"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "farawayオリジナルカラオケ": {
+    "編曲": [
+     "浦清英"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "followthenightingale": {
+    "編曲": [
+     "澤近泰輔"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "desperado": {
+    "作詞・作曲": [
+     "Glenn Frey",
+     "Don Henley"
+    ]
+   },
+   "agift": {
+    "編曲": [
+     "吉村龍太"
+    ],
+    "ミックス": [
+     "中原正幸"
+    ],
+    "録音": [
+     "中原正幸"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "hellopassingdays": {
+    "編曲": [
+     "澤近泰輔"
+    ],
+    "ミックス": [
+     "新銅“V”康晃"
+    ],
+    "録音": [
+     "新銅“V”康晃"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "home": {
+    "エンジニア": [
+     "山本恭久"
+    ],
+    "ミックス": [
+     "平野重之"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "bluenight": {
+    "編曲": [
+     "日向敏文"
+    ],
+    "作曲": [
+     "日向敏文"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "5つ目の季節": {
+    "編曲": [
+     "浦清英"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "dancewiththewind": {
+    "編曲": [
+     "浦清英"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "candleintheheart": {
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "0からの始まり": {
+    "編曲": [
+     "伊藤真澄"
+    ],
+    "ミックス": [
+     "白井康裕"
+    ],
+    "プロデュース": [
+     "伊藤善之"
+    ],
+    "録音": [
+     "白井康裕"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "fate": {
+    "編曲": [
+     "伊藤真澄"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "goesonforeverforyou": {
+    "作曲": [
+     "河村隆一"
+    ],
+    "作詞": [
+     "河村隆一"
+    ]
+   },
+   "dandelion": {
+    "編曲": [
+     "林有三"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "bridge": {
+    "編曲": [
+     "中西亮輔"
+    ],
+    "ミックス": [
+     "朝野克彦"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "execrebirthiaprotocol": {
+    "編曲": [
+     "伊藤真澄"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "dandelioninstrumentalversion": {
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "clapyourhands": {
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "fateoffvocal": {
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "bluenightbackingtrack": {
+    "作曲": [
+     "日向敏文"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "itcameuponthemidnightclear": {
+    "編曲": [
+     "山本恭久"
+    ],
+    "作曲": [
+     "Richard Storrs Willis"
+    ],
+    "作詞": [
+     "Edmund Sears"
+    ]
+   },
+   "karmainstrumental": {
+    "編曲": [
+     "七瀬光"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "karmatvedit": {
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "moonlightshadow": {
+    "作曲": [
+     "Mike Oldfield"
+    ],
+    "作詞": [
+     "Mike Oldfield"
+    ]
+   },
+   "lifegoeson": {
+    "ミックス": [
+     "笹原与志一"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "iしてる": {
+    "編曲": [
+     "中西亮輔"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "moment今を生きる": {
+    "編曲": [
+     "浦清英"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "princesséhime": {
+    "編曲": [
+     "KOKIA"
+    ],
+    "ミックス": [
+     "中原正幸"
+    ],
+    "録音": [
+     "中原正幸"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "life生命の響オリジナルカラオケ": {
+    "編曲": [
+     "伊藤真澄"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "karma": {
+    "編曲": [
+     "七瀬光"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "life生命の響": {
+    "編曲": [
+     "伊藤真澄"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "memorialdaysoffvocal": {
+    "編曲": [
+     "伊藤真澄"
+    ],
+    "ミックス": [
+     "白井康裕"
+    ],
+    "プロデュース": [
+     "伊藤善之"
+    ],
+    "録音": [
+     "白井康裕"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "memorialdays": {
+    "編曲": [
+     "伊藤真澄"
+    ],
+    "ミックス": [
+     "白井康裕"
+    ],
+    "プロデュース": [
+     "伊藤善之"
+    ],
+    "録音": [
+     "白井康裕"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "newdaynewlife": {
+    "編曲": [
+     "石塚徹"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "justicewithoutvocal": {
+    "編曲": [
+     "中西亮輔"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "rememberthekiss": {
+    "編曲": [
+     "澤近泰輔"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "noelsthemefinaljourneyabstractsetone": {
+    "編曲": [
+     "水田直志",
+     "鈴木光人"
+    ]
+   },
+   "infinity": {
+    "編曲": [
+     "山本恭久",
+     "川畑淳"
+    ],
+    "ミックス": [
+     "朝野克彦"
+    ],
+    "録音": [
+     "山本恭久"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "insonniainstrumental": {
+    "編曲": [
+     "七瀬光"
+    ],
+    "作曲": [
+     "七瀬光"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "insonnia": {
+    "編曲": [
+     "七瀬光"
+    ],
+    "作曲": [
+     "七瀬光"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "icatchacold": {
+    "編曲": [
+     "日向敏文"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "ibelieve海の底から": {
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "lastlovesong": {
+    "編曲": [
+     "中西亮輔"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "liarliarロマンティックワルツ": {
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "illbehomeforchristmas": {
+    "編曲": [
+     "中西亮輔"
+    ],
+    "作曲": [
+     "Walter Kent"
+    ],
+    "作詞": [
+     "Kim Gannon"
+    ],
+    "作詞・作曲": [
+     "Buck Ram"
+    ]
+   },
+   "newdaynewlifeオリジナルカラオケ": {
+    "編曲": [
+     "石塚徹"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "livealone": {
+    "編曲": [
+     "日向敏文"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "prologuerememberme": {
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "newseason夢に向かって吹く風": {
+    "編曲": [
+     "KOKIAn'S"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "moment今を生きるthe5thseasonconcertversion": {
+    "編曲": [
+     "浦清英"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "onebyonedaybydaythe5thseasonconcertver": {
+    "編曲": [
+     "浦清英"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "rememberthekissawish": {
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "thepowerofsmile": {
+    "編曲": [
+     "五十嵐“IGAO”淳一"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "wethreekingsoforientare": {
+    "編曲": [
+     "山本恭久"
+    ],
+    "作曲": [
+     "John Henry Hopkins, Jr."
+    ],
+    "作詞": [
+     "John Henry Hopkins, Jr."
+    ]
+   },
+   "transparent": {
+    "編曲": [
+     "七瀬光"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "tearsinlovebackingtrack": {
+    "作曲": [
+     "日向敏文"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "saygoodbyegooddaygameeditversion": {
+    "編曲": [
+     "澤近泰輔"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "wheretogomylove": {
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "saygoodbyegooddayオリジナルカラオケ": {
+    "編曲": [
+     "澤近泰輔"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "usaghi": {
+    "編曲": [
+     "山本恭久"
+    ],
+    "ミックス": [
+     "朝野克彦"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "tearsinlove": {
+    "編曲": [
+     "日向敏文"
+    ],
+    "作曲": [
+     "日向敏文"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "whatawonderfulworld": {
+    "編曲": [
+     "浦清英"
+    ],
+    "作詞・作曲": [
+     "Bob Thiele",
+     "George David Weiss"
+    ]
+   },
+   "rememberthekissduetkokiapiano": {
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "wheretogomylovepianover": {
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "songofpocchong": {
+    "編曲": [
+     "Seán Whelan"
+    ]
+   },
+   "thepowerofsmileinstrumentalversion": {
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "transparentinstrumental": {
+    "編曲": [
+     "七瀬光"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "theruleoftheuniverse": {
+    "編曲": [
+     "澤近泰輔"
+    ],
+    "ミックス": [
+     "新銅“V”康晃"
+    ],
+    "録音": [
+     "新銅“V”康晃"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "spiritsinstrumental": {
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "rememberthekissdedicatedtonewny": {
+    "編曲": [
+     "Toney Rhodes"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "tomoni": {
+    "編曲": [
+     "吉村龍太"
+    ],
+    "ミックス": [
+     "新銅“V”康晃"
+    ],
+    "録音": [
+     "新銅“V”康晃"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "timetosaygoodbye": {
+    "編曲": [
+     "中西亮輔"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "whisper": {
+    "編曲": [
+     "KOKIA"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "spirits": {
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "sayhi": {
+    "編曲": [
+     "澤近泰輔"
+    ],
+    "ミックス": [
+     "新銅“V”康晃"
+    ],
+    "録音": [
+     "新銅“V”康晃"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "river": {
+    "編曲": [
+     "日向敏文"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "somethingbluesomethingred": {
+    "編曲": [
+     "浦清英"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "teate": {
+    "編曲": [
+     "浦清英"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "teotorriatteletusclingtogether": {
+    "編曲": [
+     "Sunny"
+    ],
+    "作曲": [
+     "Brian May"
+    ],
+    "作詞": [
+     "Brian May"
+    ]
+   },
+   "sigh": {
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "somuchloveforyou": {
+    "編曲": [
+     "華原大輔"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "timetosaygoodbyeduetkokiapiano": {
+    "編曲": [
+     "KOKIA"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "rememberthekissinstrumentalversion": {
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "telltell坊主": {
+    "編曲": [
+     "澤近泰輔"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "vintagelove": {
+    "ミックス": [
+     "笹原与志一"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "wheretogomylovesinglever": {
+    "編曲": [
+     "山本恭久"
+    ],
+    "ミックス": [
+     "笹原与志一"
+    ],
+    "録音": [
+     "平野重之",
+     "笹原与志一"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "transparenttvedit": {
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   },
+   "saygoodbyegoodday": {
+    "編曲": [
+     "澤近泰輔"
+    ],
+    "作曲": [
+     "KOKIA"
+    ],
+    "作詞": [
+     "KOKIA"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "OverDriveDesign": "c43b8d57-be69-4ef4-89c4-a5ad8611d919",
+  "川崎洋": "c4eb98ff-db65-4a87-9681-ea2b924ff40a",
+  "井上俊次": "19653162-a050-4cfe-8c9a-610f00bdca6d",
+  "小島冬樹": "879b206e-42d6-4a9a-a4ce-12b62a6da8fb",
+  "指田英司": "b1474bbc-784d-416c-b4fc-697613017498",
+  "近藤圭司": "67d8e45d-e183-4ef7-bad5-65f15a14c1e4",
+  "小池克実": "d1d9dc73-e520-4109-8ab4-6cbc2424b937",
+  "西沢栄一": "5d57ea1d-d28b-4a53-86ca-e08b7e89b1d5",
+  "平野重之": "5f0af8c9-e7bd-4d2e-a390-8db2a7f010a8",
+  "伊藤善之": "b2c16453-0d75-49b7-9d3f-f3988cbf6341",
+  "橋本陽英": "974650c3-ec5a-42cf-b657-9a11fc1d4fd5",
+  "朝野克彦": "f8351006-68b0-46a8-b1f2-1f0609d93f99",
+  "KOKIA": "9e090eeb-8e2b-441c-b892-5dad97b67fee",
+  "河村隆一": "442db9c0-b637-472e-a4bf-b189a4c52f00",
+  "澤近泰輔": "43eb5a71-f71f-4ccc-a5a9-c2a59adff931",
+  "浦清英": "7167dee4-198e-404b-8f34-7459c4b7dae6",
+  "Leonard Cohen": "65314b12-0e08-43fa-ba33-baaa7b874c15",
+  "[traditional]": "9be7f096-97ec-4615-8957-8d40b5dcbc41",
+  "Edwin Othello Excell": "364c40f5-020d-41e1-917d-ade1431f60a2",
+  "John Newton": "9484dbd2-849b-42e8-ab23-a3c1b9012e9c",
+  "伊藤真澄": "2eba391e-791d-4668-838d-56777ffc66e7",
+  "白井康裕": "6f6f198f-cd13-425a-b52f-b7c486a2d2c0",
+  "華原大輔": "bc0ec97d-621d-458f-b8ee-e97e9b80a22c",
+  "松任谷由実": "0d27f48b-c8d7-464b-85e5-5a2b823436c9",
+  "Sunny": "c8f5172c-9dd9-4cc4-8c7e-7b033ecfeda3",
+  "Katherine K. Davis": "0a58d67d-7701-4910-bebe-d912c64ea607",
+  "Henry Onorati": "bfec63b0-9f24-487b-aa74-1cf9aa2d31f7",
+  "Harry Simeone": "9aae2bfc-6514-4069-a9ec-563bb11e1a8b",
+  "James Lord Pierpont": "ff98b821-de0d-4a0e-9002-507bf323a97d",
+  "Jule Styne": "1b3a1e49-2494-441c-9818-3fbbe73d09b4",
+  "Sammy Cahn": "5fd5aa4f-02b0-4747-ad4c-8a3b4f0f3f79",
+  "J. Fred Coots": "3bcb90e6-c8d9-463d-870a-3cc1e480a060",
+  "Haven Gillespie": "d0693759-d13d-4661-871d-0eb8500acecc",
+  "Davies Gilbert": "1be97b31-9ac8-4d0e-837a-b66dbf4f241f",
+  "Sir John Stainer": "476108c0-8a52-4cef-b319-d6054274635b",
+  "中西亮輔": "f42ac3ef-ecbd-42fe-b558-ec1cf99e5fae",
+  "笹原与志一": "4b1c19f2-44aa-4a06-a670-96b9085245f7",
+  "Charles Gounod": "cd4636e1-06a3-41fc-848a-624b84bbb023",
+  "Johann Sebastian Bach": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+  "[anonymous]": "f731ccc4-e22a-43af-a747-64213329e088",
+  "Glenn Frey": "a717be4f-8b3d-4355-b33c-2b84f88fe40d",
+  "Don Henley": "b2c2d4fe-8c1e-44ec-8be6-ff500e105a90",
+  "吉村龍太": "7fb3bc07-60ab-4ee8-8734-0dbe0414ef5c",
+  "中原正幸": "9b8b6f11-c779-4517-b2d7-81b74db48ae3",
+  "新銅“V”康晃": "ee354cb4-f7b5-45d6-a79d-aeb8668ac553",
+  "山本恭久": "cf06952c-6cbb-4341-b694-0529e5e3c32f",
+  "日向敏文": "0efcb23b-cc34-42e7-b60a-747c142666c3",
+  "林有三": "7caaea6c-55c6-4b7c-bb43-bb299217135b",
+  "Richard Storrs Willis": "7eb17272-ac63-41e7-aeec-a38088014fb5",
+  "Edmund Sears": "e3081870-f29a-4fc1-a7e7-ea9a7549b78b",
+  "七瀬光": "6508a8fe-5018-444d-baab-9212c98c1d11",
+  "Mike Oldfield": "a1684a49-feaa-4150-b758-d9412fc59f12",
+  "石塚徹": "18efade6-4714-4340-a4c2-478ce0cb07f9",
+  "水田直志": "44e5c9b8-252e-40be-8034-7104f9b0ea62",
+  "鈴木光人": "0a0e9b09-3eec-4c66-9153-a2964d888ee6",
+  "Walter Kent": "be20278d-c066-4ef5-9a4b-48b546e39f3f",
+  "Kim Gannon": "cdef887c-9798-4a3b-ad1c-8292c19dc61d",
+  "Buck Ram": "10d9b154-7c29-4bed-93da-3ba5965ae918",
+  "川畑淳": "e2bd3203-43db-4c1d-a74d-17929ab4cb7f",
+  "KOKIAn'S": "449cceb8-3edb-449b-94df-5d3fa11e3035",
+  "五十嵐“IGAO”淳一": "e95cb930-8699-496c-aadf-9a0b7bba9edc",
+  "John Henry Hopkins, Jr.": "79680330-f206-4237-97e7-603fd7fd0f2d",
+  "Bob Thiele": "14955018-4a03-430c-9d99-97fbbd83c619",
+  "George David Weiss": "95bcfc2e-1517-4af3-b7b9-c1679fdf53c3",
+  "Seán Whelan": "a86e4173-d1ef-4745-af0d-cce56130ee36",
+  "Toney Rhodes": "6dd8c71b-0f65-457c-8e97-a4c9bf74fa84",
+  "Brian May": "6d24f102-5c43-453a-8664-4ee092f441cf"
+ },
+ "credits_tried": "2026-12-17"
 }

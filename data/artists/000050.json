@@ -329,5 +329,120 @@
   "766265274": "BUTTERFLY/いま逢いたくて…",
   "671367980": "無限∞REBIRTH/いつも抱きしめて",
   "671358808": "いつも抱きしめて/無限∞REBIRTH"
- }
+ },
+ "bands": [
+  {
+   "name": "JZEIL",
+   "mbid": "d4f29ecc-e764-426e-90a9-2427cabe3080",
+   "member": false,
+   "ended": true
+  },
+  {
+   "name": "BREAKERZ",
+   "mbid": "6d6dbe98-9de8-4c02-83e4-ea28c45d930f",
+   "member": false,
+   "ended": false
+  },
+  {
+   "name": "OSLT BAND",
+   "mbid": "b0dc8d16-8d0a-472c-adbc-cc6198786999",
+   "member": false,
+   "ended": false
+  },
+  {
+   "name": "BUSHI★7",
+   "mbid": "ee8cf067-7259-4283-be06-d3cabd624b9f",
+   "member": false,
+   "ended": false
+  },
+  {
+   "name": "HALLOWEEN JUNKY ORCHESTRA",
+   "mbid": "16f7da31-5798-4b0a-abac-ee22ae1b963a",
+   "member": false,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {},
+  "songs": {
+   "dearsunshine": {
+    "編曲": [
+     "DAIGO"
+    ],
+    "作曲": [
+     "DAIGO"
+    ],
+    "作詞": [
+     "DAIGO"
+    ]
+   },
+   "change": {
+    "作曲": [
+     "DAIGO"
+    ],
+    "作詞": [
+     "DAIGO"
+    ]
+   },
+   "ultrabrave": {
+    "編曲": [
+     "高見沢俊彦"
+    ],
+    "作曲": [
+     "高見沢俊彦"
+    ],
+    "作詞": [
+     "DAIGO"
+    ]
+   },
+   "無限rebirth": {
+    "編曲": [
+     "宅見将典"
+    ],
+    "作曲": [
+     "DAIGO"
+    ],
+    "作詞": [
+     "DAIGO"
+    ]
+   },
+   "ksk": {
+    "作曲": [
+     "DAIGO"
+    ],
+    "作詞": [
+     "DAIGO"
+    ]
+   },
+   "いま逢いたくて": {
+    "作曲": [
+     "DAIGO"
+    ],
+    "作詞": [
+     "DAIGO"
+    ],
+    "編曲": [
+     "宅見将典"
+    ]
+   },
+   "unravel": {
+    "編曲": [
+     "飯田匡彦"
+    ],
+    "作曲": [
+     "DAIGO"
+    ],
+    "作詞": [
+     "DAIGO"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "DAIGO": "700b2453-aefb-4048-a907-c62c3d908b98",
+  "高見沢俊彦": "948a0f7c-bf87-4395-836b-45f7eddf0412",
+  "宅見将典": "4d262ced-7da9-4bcb-987d-52da30676f40",
+  "飯田匡彦": "2e8cfd8a-b044-4e58-895a-262c93f664a6"
+ },
+ "credits_tried": "2026-12-17"
 }

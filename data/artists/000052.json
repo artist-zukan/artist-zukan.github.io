@@ -2783,5 +2783,2798 @@
   "1440763349": "",
   "1444601422": "",
   "1444899395": ""
- }
+ },
+ "bands": [
+  {
+   "name": "U³",
+   "mbid": "221802cd-e4f2-4157-b6d7-8b7e8140b581",
+   "member": false,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {
+   "addictedtoyou": {
+    "アートディレクション": [
+     "高橋歩"
+    ],
+    "デザイン": [
+     "高橋歩",
+     "Masatomo Kimura"
+    ],
+    "マスタリング": [
+     "Andy VanDette"
+    ],
+    "写真": [
+     "Richard Avedon"
+    ],
+    "プロデュース": [
+     "三宅彰",
+     "宇多田照實"
+    ]
+   },
+   "traveling": {
+    "アートディレクション": [
+     "紀里谷和明",
+     "Namaiki"
+    ],
+    "デザイン": [
+     "Namaiki"
+    ],
+    "写真": [
+     "紀里谷和明"
+    ]
+   },
+   "colors": {
+    "アートディレクション": [
+     "紀里谷和明"
+    ],
+    "デザイン": [
+     "Cho Kenji"
+    ],
+    "イラスト": [
+     "宇多田ヒカル"
+    ],
+    "写真": [
+     "伊島薫"
+    ],
+    "プロデュース": [
+     "三宅彰",
+     "宇多田ヒカル",
+     "宇多田照實"
+    ]
+   },
+   "heartstation": {
+    "アートディレクション": [
+     "青木克憲"
+    ],
+    "デザイン": [
+     "butterfly・stroke inc."
+    ],
+    "エンジニア": [
+     "石田晃一",
+     "小森雅仁",
+     "齊藤俊",
+     "齋藤裕也"
+    ],
+    "マスタリング": [
+     "Ted Jensen"
+    ],
+    "プロデュース": [
+     "堂山昌司",
+     "三宅彰"
+    ]
+   },
+   "exodus": {
+    "アートディレクション": [
+     "Jane Morledge"
+    ],
+    "デザイン": [
+     "Jane Morledge"
+    ],
+    "マスタリング": [
+     "Tom Coyne"
+    ],
+    "写真": [
+     "Patrick Ibanez"
+    ],
+    "プロデュース": [
+     "宇多田ヒカル",
+     "宇多田照實"
+    ]
+   },
+   "canyoukeepasecret": {
+    "アートディレクション": [
+     "青木克憲"
+    ],
+    "デザイン": [
+     "btf"
+    ],
+    "マスタリング": [
+     "Andy VanDette"
+    ],
+    "写真": [
+     "紀里谷和明"
+    ]
+   },
+   "firstlove": {
+    "アートディレクション": [
+     "高橋歩",
+     "Osamu Oohashi"
+    ],
+    "デザイン": [
+     "高橋歩",
+     "Masashi Kai",
+     "Takanori Moriya"
+    ],
+    "マスタリング": [
+     "Ted Jensen"
+    ],
+    "写真": [
+     "久家靖秀",
+     "三浦健司"
+    ],
+    "プロデュース": [
+     "三宅彰",
+     "宇多田照實",
+     "宇多田ヒカル"
+    ],
+    "デザイン・イラスト": [
+     "高橋歩"
+    ],
+    "ミックス": [
+     "ゴウ・ホトダ"
+    ],
+    "録音": [
+     "宇賀神正明"
+    ],
+    "エンジニア": [
+     "秋田裕之",
+     "Satomi Hasegawa",
+     "犬童充弘",
+     "石川照幸",
+     "加藤英一",
+     "マツイアツシ",
+     "宮坂知恵",
+     "Mayumi Niikura",
+     "Alex Olsson",
+     "斉藤匡崇",
+     "栄田全晃",
+     "佐藤潔",
+     "鈴木瞳",
+     "内門一昭",
+     "山田晋平"
+    ]
+   },
+   "ultrablue": {
+    "アートディレクション": [
+     "Cho Kenji",
+     "紀里谷和明"
+    ],
+    "デザイン": [
+     "Cho Kenji"
+    ],
+    "エンジニア": [
+     "Heath Aiken",
+     "Dave Emery",
+     "小森雅仁",
+     "Taketoshi Nakauchi",
+     "Francesco Perlangeli",
+     "斎藤悠弥",
+     "Matt Snedecor",
+     "山本靖貴"
+    ],
+    "マスタリング": [
+     "Tom Coyne"
+    ],
+    "写真": [
+     "紀里谷和明"
+    ],
+    "プロデュース": [
+     "堂山昌司",
+     "三宅彰"
+    ]
+   },
+   "passion": {
+    "アートディレクション": [
+     "紀里谷和明",
+     "信藤三雄"
+    ],
+    "デザイン": [
+     "Takayuki Aoya",
+     "信藤三雄"
+    ],
+    "マスタリング": [
+     "Tom Coyne"
+    ],
+    "写真": [
+     "紀里谷和明"
+    ]
+   },
+   "deepriver": {
+    "アートディレクション": [
+     "Cho Kenji",
+     "紀里谷和明"
+    ],
+    "デザイン": [
+     "Cho Kenji"
+    ],
+    "マスタリング": [
+     "Ted Jensen"
+    ],
+    "写真": [
+     "紀里谷和明"
+    ],
+    "プロデュース": [
+     "宇多田ヒカル"
+    ],
+    "録音": [
+     "秋葉知伸",
+     "ゴウ・ホトダ",
+     "飯塚明",
+     "加藤竜",
+     "川面晴友",
+     "小林健",
+     "マツイアツシ",
+     "森和孝",
+     "中田武士",
+     "Taketoshi Nakauchi",
+     "岡村友篤",
+     "宇賀神正明",
+     "山本靖貴"
+    ]
+   },
+   "waitseeリスク": {
+    "アートディレクション": [
+     "青木克憲"
+    ],
+    "マスタリング": [
+     "Andy VanDette"
+    ],
+    "写真": [
+     "桐島ローランド"
+    ],
+    "プロデュース": [
+     "三宅彰",
+     "宇多田照實"
+    ]
+   },
+   "utadahikaruunplugged": {
+    "プロデュース": [
+     "藤圭子"
+    ]
+   },
+   "distance": {
+    "アートディレクション": [
+     "青木克憲"
+    ],
+    "デザイン": [
+     "Sakai Yuji",
+     "Shiraoka Takashi"
+    ],
+    "マスタリング": [
+     "Ted Jensen"
+    ],
+    "写真": [
+     "紀里谷和明"
+    ]
+   },
+   "光": {
+    "アートディレクション": [
+     "青木克憲"
+    ],
+    "写真": [
+     "瀧本幹也"
+    ]
+   },
+   "beautifulworldkisscry": {
+    "マスタリング": [
+     "Tom Coyne"
+    ]
+   },
+   "bemylast": {
+    "アートディレクション": [
+     "紀里谷和明"
+    ],
+    "デザイン": [
+     "Hiroshi Shimada"
+    ],
+    "マスタリング": [
+     "Tom Coyne"
+    ],
+    "写真": [
+     "紀里谷和明"
+    ]
+   },
+   "finaldistance": {
+    "アートディレクション": [
+     "青木克憲"
+    ],
+    "デザイン": [
+     "btf"
+    ],
+    "写真": [
+     "紀里谷和明"
+    ]
+   },
+   "fantôme": {
+    "アートディレクション": [
+     "Yu Seida"
+    ],
+    "デザイン": [
+     "Atushi Kunimine",
+     "Yu Seida"
+    ],
+    "マスタリング": [
+     "Tom Coyne"
+    ],
+    "写真": [
+     "Marc-Antoine Lorcy",
+     "Julien Mignot",
+     "Ava du Parc"
+    ],
+    "プロデュース": [
+     "藤倉尚"
+    ]
+   },
+   "桜流し": {
+    "デザイン": [
+     "貞本義行"
+    ],
+    "マスタリング": [
+     "Ted Jensen"
+    ]
+   },
+   "thisistheone": {
+    "デザイン": [
+     "青木克憲",
+     "Masatomo Kimura"
+    ],
+    "マスタリング": [
+     "Tom Coyne"
+    ],
+    "写真": [
+     "Yasunari Kikuma"
+    ],
+    "プロデュース": [
+     "L.A. Reid",
+     "宇多田ヒカル",
+     "宇多田照實"
+    ]
+   }
+  },
+  "songs": {
+   "addictedtoyou": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "asap": {
+    "編曲": [
+     "本田優一郎",
+     "河野圭",
+     "宇多田ヒカル"
+    ],
+    "ミックス": [
+     "ゴウ・ホトダ"
+    ],
+    "プロデュース": [
+     "藤圭子",
+     "三宅彰",
+     "宇多田ヒカル",
+     "宇多田照實"
+    ],
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "automatic": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ],
+    "ミックス": [
+     "Steve Fitzmaurice",
+     "Darren Heelis",
+     "ゴウ・ホトダ",
+     "加藤英一",
+     "マツイアツシ"
+    ],
+    "録音": [
+     "Steve Fitzmaurice",
+     "齋藤裕也",
+     "斉藤裕司郎",
+     "高山欣也"
+    ],
+    "編曲": [
+     "河野圭",
+     "西平彰",
+     "Taka & Speedy"
+    ],
+    "プロデュース": [
+     "三宅彰",
+     "宇多田照實"
+    ]
+   },
+   "automatictvmix": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "anotherchance": {
+    "編曲": [
+     "西平彰",
+     "Taka & Speedy"
+    ],
+    "ミックス": [
+     "ゴウ・ホトダ",
+     "加藤英一",
+     "マツイアツシ"
+    ],
+    "プロデュース": [
+     "三宅彰",
+     "宇多田照實"
+    ],
+    "録音": [
+     "工藤雅史",
+     "宇賀神正明",
+     "斉藤裕司郎",
+     "高山欣也"
+    ],
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "beautifulworld": {
+    "ミックス": [
+     "Steve Fitzmaurice",
+     "Darren Heelis",
+     "Goetz B."
+    ],
+    "録音": [
+     "Steve Fitzmaurice",
+     "齋藤裕也",
+     "マツイアツシ"
+    ],
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ],
+    "編曲": [
+     "宇多田ヒカル"
+    ],
+    "プロデュース": [
+     "三宅彰",
+     "宇多田ヒカル",
+     "宇多田照實"
+    ]
+   },
+   "automaticpartii": {
+    "エンジニア": [
+     "Madame Buttons",
+     "Chris “Tek” O’Ryan"
+    ],
+    "ミックス": [
+     "Jaycen Joshua",
+     "Dave Pensado",
+     "Randy Urbanski",
+     "Andrew Wuepper"
+    ],
+    "プロデュース": [
+     "Christy Hall",
+     "Sean Hall",
+     "Kuk Harrell",
+     "Christopher Stewart",
+     "宇多田ヒカル"
+    ],
+    "録音": [
+     "Kuk Harrell",
+     "Brian “B‐Luv” Thomas"
+    ],
+    "作詞・作曲": [
+     "Sean Hall",
+     "Christopher Stewart",
+     "宇多田ヒカル",
+     "宇多田照實"
+    ]
+   },
+   "automatic2024fullhdremastered": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "bemylast2024fullhdremastered": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "aboutme": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ],
+    "ミックス": [
+     "ゴウ・ホトダ",
+     "Steve Fitzmaurice"
+    ],
+    "プロデュース": [
+     "宇多田ヒカル",
+     "宇多田照實"
+    ],
+    "録音": [
+     "ゴウ・ホトダ",
+     "山本靖貴",
+     "Steve Fitzmaurice"
+    ]
+   },
+   "automaticdemoversion": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "acrosstheuniverse": {
+    "作詞・作曲": [
+     "John Lennon",
+     "Paul McCartney"
+    ]
+   },
+   "bemylast": {
+    "編曲": [
+     "宇多田ヒカル"
+    ],
+    "エンジニア": [
+     "Dave Emery",
+     "中内岳智",
+     "齋藤裕也"
+    ],
+    "ミックス": [
+     "Goetz B."
+    ],
+    "プロデュース": [
+     "三宅彰",
+     "宇多田ヒカル",
+     "宇多田照實"
+    ],
+    "録音": [
+     "マツイアツシ"
+    ],
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "beautifulworlddacapoversion": {
+    "ミックス": [
+     "Steve Fitzmaurice"
+    ],
+    "録音": [
+     "Steve Fitzmaurice",
+     "小森雅仁",
+     "小袋成彬",
+     "宇多田ヒカル"
+    ],
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ],
+    "編曲": [
+     "坂東祐大"
+    ],
+    "プロデュース": [
+     "小袋成彬",
+     "宇多田ヒカル"
+    ]
+   },
+   "addictedtoyouunderwatermixinstrumental": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "anotherchancetvmix": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "beautifulworlddacapoversionendrollsizeedit": {
+    "編曲": [
+     "坂東祐大"
+    ],
+    "ミックス": [
+     "Steve Fitzmaurice"
+    ],
+    "プロデュース": [
+     "小袋成彬",
+     "宇多田ヒカル"
+    ],
+    "録音": [
+     "Steve Fitzmaurice",
+     "小森雅仁",
+     "小袋成彬",
+     "宇多田ヒカル"
+    ],
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "badモード": {
+    "作曲": [
+     "Jodi Milliner",
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ],
+    "ミックス": [
+     "Steve Fitzmaurice",
+     "Darren Heelis"
+    ],
+    "プロデュース": [
+     "Floating Points",
+     "宇多田ヒカル"
+    ],
+    "録音": [
+     "Steve Fitzmaurice",
+     "宇多田ヒカル",
+     "齋藤裕也"
+    ]
+   },
+   "bokuwakumaimabear": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "badmode": {
+    "作曲": [
+     "Jodi Milliner",
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "automaticjohnnyviciousremix": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "bridgeinterlude": {
+    "編曲": [
+     "河野圭",
+     "宇多田ヒカル"
+    ],
+    "ミックス": [
+     "ゴウ・ホトダ"
+    ],
+    "プロデュース": [
+     "藤圭子",
+     "三宅彰",
+     "宇多田ヒカル",
+     "宇多田照實"
+    ],
+    "作曲": [
+     "宇多田ヒカル"
+    ]
+   },
+   "blue": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ],
+    "編曲": [
+     "宇多田ヒカル"
+    ],
+    "ミックス": [
+     "Goetz B."
+    ],
+    "プロデュース": [
+     "三宅彰",
+     "宇多田ヒカル",
+     "宇多田照實"
+    ],
+    "録音": [
+     "マツイアツシ"
+    ]
+   },
+   "anata": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "blowmywhistle": {
+    "編曲": [
+     "Chad Hugo",
+     "Pharrell Williams"
+    ],
+    "ミックス": [
+     "Serban Ghenea"
+    ],
+    "プロデュース": [
+     "The Neptunes"
+    ],
+    "録音": [
+     "Andrew Coleman"
+    ],
+    "作詞・作曲": [
+     "Foxy Brown",
+     "Chad Hugo",
+     "宇多田ヒカル",
+     "Pharrell Williams"
+    ]
+   },
+   "automatic2024mix": {
+    "編曲": [
+     "河野圭",
+     "西平彰",
+     "Taka & Speedy"
+    ],
+    "ミックス": [
+     "Steve Fitzmaurice"
+    ],
+    "プロデュース": [
+     "三宅彰",
+     "宇多田照實"
+    ],
+    "録音": [
+     "工藤雅史",
+     "宇賀神正明"
+    ],
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "bc": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "addictedtoyouupinheavenmixinstrumental": {
+    "プロデュース": [
+     "Jimmy Jam",
+     "Terry Lewis",
+     "Alex Richbourg"
+    ],
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "addictedtoyouupinheavenmix2024fullhdremastered": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "anotherchancedemoversion": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "addictedtoyouupinheavenmix": {
+    "編曲": [
+     "Jimmy Jam",
+     "Terry Lewis",
+     "Alex Richbourg"
+    ],
+    "エンジニア": [
+     "Xavier Smith",
+     "Jeff Taylor"
+    ],
+    "プロデュース": [
+     "Jimmy Jam",
+     "Terry Lewis",
+     "Alex Richbourg"
+    ],
+    "録音": [
+     "Steve Hodge"
+    ],
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "automaticalbumedit": {
+    "編曲": [
+     "河野圭",
+     "西平彰",
+     "Taka & Speedy"
+    ],
+    "ミックス": [
+     "ゴウ・ホトダ"
+    ],
+    "プロデュース": [
+     "三宅彰",
+     "宇多田照實"
+    ],
+    "録音": [
+     "工藤雅史",
+     "宇賀神正明"
+    ],
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "bcdemoversion": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "automaticcmversion": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "addictedtoyouunderwatermix": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "bcalbumversion": {
+    "編曲": [
+     "西平彰",
+     "Taka & Speedy"
+    ],
+    "ミックス": [
+     "ゴウ・ホトダ"
+    ],
+    "プロデュース": [
+     "三宅彰",
+     "宇多田照實"
+    ],
+    "録音": [
+     "工藤雅史",
+     "宇賀神正明"
+    ],
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "anatayou": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "automaticoriginalkaraoke": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "automaticinstrumental": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "beautifulworld2024mix": {
+    "編曲": [
+     "宇多田ヒカル"
+    ],
+    "ミックス": [
+     "Steve Fitzmaurice"
+    ],
+    "プロデュース": [
+     "三宅彰",
+     "宇多田ヒカル",
+     "宇多田照實"
+    ],
+    "録音": [
+     "マツイアツシ"
+    ],
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "appleandcinnamon": {
+    "ミックス": [
+     "Josh Houghkirk",
+     "Phil Tan"
+    ],
+    "プロデュース": [
+     "StarGate",
+     "宇多田ヒカル",
+     "宇多田照實"
+    ],
+    "録音": [
+     "Mikkel Storleer Eriksen",
+     "Kouichi Ishida",
+     "マツイアツシ"
+    ],
+    "作詞・作曲": [
+     "Mikkel Storleer Eriksen",
+     "Tor Erik Hermansen",
+     "宇多田ヒカル",
+     "宇多田照實"
+    ]
+   },
+   "bcinstrumental": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "addictedtoyourerecording": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ],
+    "ミックス": [
+     "Steve Fitzmaurice"
+    ],
+    "プロデュース": [
+     "A. G. Cook",
+     "宇多田ヒカル"
+    ],
+    "録音": [
+     "齋藤裕也"
+    ]
+   },
+   "beautifulworldplanitbacousticamix": {
+    "ミックス": [
+     "Goetz B."
+    ],
+    "プロデュース": [
+     "Russell McNamara"
+    ],
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "animato": {
+    "ミックス": [
+     "ゴウ・ホトダ"
+    ],
+    "プロデュース": [
+     "宇多田ヒカル",
+     "宇多田照實"
+    ],
+    "録音": [
+     "ゴウ・ホトダ"
+    ],
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "beautifulworldoriginalkaraoke": {
+    "編曲": [
+     "宇多田ヒカル"
+    ],
+    "ミックス": [
+     "Goetz B."
+    ],
+    "プロデュース": [
+     "三宅彰",
+     "宇多田ヒカル",
+     "宇多田照實"
+    ],
+    "録音": [
+     "マツイアツシ"
+    ],
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "bctvmix": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "beautifulworlddacapoversioninstrumental": {
+    "編曲": [
+     "坂東祐大"
+    ],
+    "ミックス": [
+     "Steve Fitzmaurice"
+    ],
+    "プロデュース": [
+     "小袋成彬",
+     "宇多田ヒカル"
+    ],
+    "録音": [
+     "Steve Fitzmaurice",
+     "小森雅仁"
+    ],
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "electricityarcaremix": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "documentaryofthesciencefictiontour": {
+    "プロデュース": [
+     "新井雅仁",
+     "Yuma Okubo"
+    ]
+   },
+   "distance": {
+    "ミックス": [
+     "Steve Fitzmaurice",
+     "Darren Heelis",
+     "ゴウ・ホトダ"
+    ],
+    "録音": [
+     "Steve Fitzmaurice",
+     "齋藤裕也",
+     "ゴウ・ホトダ",
+     "宇賀神正明",
+     "渡辺修一"
+    ],
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ],
+    "編曲": [
+     "河野圭",
+     "宇多田ヒカル"
+    ],
+    "エンジニア": [
+     "マツイアツシ",
+     "森和孝"
+    ],
+    "プロデュース": [
+     "藤圭子",
+     "三宅彰",
+     "宇多田照實"
+    ]
+   },
+   "distancemfloremix": {
+    "編曲": [
+     "河野伸"
+    ],
+    "ミックス": [
+     "Bassy Bob Brockmann"
+    ],
+    "プロデュース": [
+     "中西亮輔",
+     "☆Taku Takahashi"
+    ],
+    "録音": [
+     "関根青磁"
+    ],
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "electricity": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ],
+    "ミックス": [
+     "Steve Fitzmaurice",
+     "Darren Heelis"
+    ],
+    "録音": [
+     "Steve Fitzmaurice",
+     "齋藤裕也"
+    ],
+    "プロデュース": [
+     "Floating Points",
+     "宇多田ヒカル"
+    ]
+   },
+   "canyoukeepasecret2024mix": {
+    "編曲": [
+     "本田優一郎",
+     "西平彰"
+    ],
+    "ミックス": [
+     "Steve Fitzmaurice"
+    ],
+    "プロデュース": [
+     "三宅彰",
+     "宇多田照實"
+    ],
+    "録音": [
+     "ゴウ・ホトダ",
+     "工藤雅史",
+     "宇賀神正明"
+    ],
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "dirtydesiremikerizzoradioedit": {
+    "エンジニア": [
+     "Josh Harris"
+    ],
+    "作詞・作曲": [
+     "Christopher Stewart",
+     "宇多田ヒカル",
+     "宇多田照實"
+    ]
+   },
+   "eternally": {
+    "編曲": [
+     "村山晋一郎",
+     "河野圭"
+    ],
+    "エンジニア": [
+     "マツイアツシ",
+     "Michael McCoy",
+     "Claudius Mittendorfer",
+     "森和孝",
+     "Kevin Scott"
+    ],
+    "ミックス": [
+     "ゴウ・ホトダ"
+    ],
+    "プロデュース": [
+     "藤圭子",
+     "三宅彰",
+     "宇多田照實"
+    ],
+    "録音": [
+     "ゴウ・ホトダ",
+     "渡辺修一"
+    ],
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "eclipse": {
+    "作曲": [
+     "宇多田ヒカル"
+    ]
+   },
+   "distanceplanitbremix": {
+    "プロデュース": [
+     "Russell McNamara"
+    ],
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "colors": {
+    "ミックス": [
+     "Steve Fitzmaurice",
+     "Darren Heelis",
+     "ゴウ・ホトダ"
+    ],
+    "録音": [
+     "Steve Fitzmaurice",
+     "齋藤裕也",
+     "マツイアツシ"
+    ],
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ],
+    "編曲": [
+     "河野圭",
+     "宇多田ヒカル"
+    ],
+    "プロデュース": [
+     "三宅彰",
+     "宇多田ヒカル",
+     "宇多田照實"
+    ]
+   },
+   "canyoukeepasecret": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ],
+    "編曲": [
+     "西平彰"
+    ],
+    "エンジニア": [
+     "マツイアツシ",
+     "Michael McCoy",
+     "Claudius Mittendorfer",
+     "森和孝",
+     "Kevin Scott"
+    ],
+    "ミックス": [
+     "ゴウ・ホトダ"
+    ],
+    "プロデュース": [
+     "藤圭子",
+     "三宅彰",
+     "宇多田照實"
+    ],
+    "録音": [
+     "ゴウ・ホトダ",
+     "工藤雅史",
+     "宇賀神正明"
+    ]
+   },
+   "devilinsidethescumfrogvocalmix": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "closetoyou": {
+    "作曲": [
+     "Burt Bacharach"
+    ],
+    "作詞": [
+     "Hal David"
+    ]
+   },
+   "celebrate": {
+    "ミックス": [
+     "Goetz B."
+    ],
+    "プロデュース": [
+     "三宅彰",
+     "宇多田ヒカル",
+     "宇多田照實"
+    ],
+    "録音": [
+     "マツイアツシ"
+    ],
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "comebacktometonymoranwarrenriggclubmix": {
+    "作詞・作曲": [
+     "Mikkel Storleer Eriksen",
+     "Tor Erik Hermansen",
+     "宇多田ヒカル",
+     "宇多田照實"
+    ]
+   },
+   "exodus04doublejradioedit": {
+    "プロデュース": [
+     "JJ Flores"
+    ],
+    "作曲": [
+     "Danja",
+     "Timbaland",
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "comebacktomeseamushajipaulemanuelradioedit": {
+    "プロデュース": [
+     "Paul Emanuel",
+     "Seamus Haji"
+    ],
+    "作詞・作曲": [
+     "Mikkel Storleer Eriksen",
+     "Tor Erik Hermansen",
+     "宇多田ヒカル",
+     "宇多田照實"
+    ]
+   },
+   "colors2024mix": {
+    "編曲": [
+     "河野圭",
+     "宇多田ヒカル"
+    ],
+    "ミックス": [
+     "Steve Fitzmaurice"
+    ],
+    "プロデュース": [
+     "三宅彰",
+     "宇多田ヒカル",
+     "宇多田照實"
+    ],
+    "録音": [
+     "マツイアツシ"
+    ],
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "dirtydesiremikerizzodubmix": {
+    "作詞・作曲": [
+     "Christopher Stewart",
+     "宇多田ヒカル",
+     "宇多田照實"
+    ]
+   },
+   "devilinsidethescumfrogdub": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "exodus04jjfloresdub1": {
+    "プロデュース": [
+     "JJ Flores"
+    ],
+    "作曲": [
+     "Danja",
+     "Timbaland",
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "devilinsidethescumfrogmixshowedit": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "cantwaittilchristmas": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "deepriver": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ],
+    "編曲": [
+     "河野圭",
+     "宇多田ヒカル"
+    ],
+    "ミックス": [
+     "ゴウ・ホトダ"
+    ],
+    "プロデュース": [
+     "藤圭子",
+     "三宅彰",
+     "宇多田ヒカル",
+     "宇多田照實"
+    ]
+   },
+   "dirtydesiremixshowedit": {
+    "作詞・作曲": [
+     "Christopher Stewart",
+     "宇多田ヒカル",
+     "宇多田照實"
+    ]
+   },
+   "devilinsiderjd2remix": {
+    "作詞・作曲": [
+     "Ernesto Phillips",
+     "宇多田ヒカル"
+    ]
+   },
+   "dirtydesiredigitaldogradioedit": {
+    "作詞・作曲": [
+     "Christopher Stewart",
+     "宇多田ヒカル",
+     "宇多田照實"
+    ]
+   },
+   "distanceoriginalkaraoke": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "canyoukeepasecretoriginalkaraoke": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "devilinside": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ],
+    "エンジニア": [
+     "Jason Dale",
+     "Pat Woodward"
+    ],
+    "ミックス": [
+     "ゴウ・ホトダ"
+    ],
+    "プロデュース": [
+     "宇多田ヒカル",
+     "宇多田照實"
+    ],
+    "録音": [
+     "ゴウ・ホトダ"
+    ]
+   },
+   "comebacktome": {
+    "ミックス": [
+     "Josh Houghkirk",
+     "Phil Tan"
+    ],
+    "プロデュース": [
+     "Kuk Harrell",
+     "StarGate",
+     "宇多田ヒカル",
+     "宇多田照實"
+    ],
+    "録音": [
+     "Mikkel Storleer Eriksen",
+     "小森雅仁",
+     "マツイアツシ"
+    ],
+    "作詞・作曲": [
+     "Mikkel Storleer Eriksen",
+     "Tor Erik Hermansen",
+     "宇多田ヒカル",
+     "宇多田照實"
+    ]
+   },
+   "comebacktometonymoranwarrenriggradioedit": {
+    "プロデュース": [
+     "Tony Moran",
+     "Warren Rigg"
+    ],
+    "作詞・作曲": [
+     "Mikkel Storleer Eriksen",
+     "Tor Erik Hermansen",
+     "宇多田ヒカル",
+     "宇多田照實"
+    ]
+   },
+   "dirtydesiredigitaldogclubmix": {
+    "作詞・作曲": [
+     "Christopher Stewart",
+     "宇多田ヒカル",
+     "宇多田照實"
+    ]
+   },
+   "electricitykarennyamekgremix": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "dirtydesire": {
+    "エンジニア": [
+     "Chris “Tek” O’Ryan"
+    ],
+    "ミックス": [
+     "Jaycen Joshua",
+     "Dave Pensado",
+     "Randy Urbanski",
+     "Andrew Wuepper"
+    ],
+    "プロデュース": [
+     "Christy Hall",
+     "Kuk Harrell",
+     "Christopher Stewart",
+     "宇多田ヒカル",
+     "宇多田照實"
+    ],
+    "録音": [
+     "Bojan Dugić",
+     "Kuk Harrell",
+     "小森雅仁",
+     "マツイアツシ",
+     "Brian “B‐Luv” Thomas"
+    ],
+    "作詞・作曲": [
+     "Christopher Stewart",
+     "宇多田ヒカル",
+     "宇多田照實"
+    ]
+   },
+   "comebacktometonymoranwarrenriggdub": {
+    "作詞・作曲": [
+     "Mikkel Storleer Eriksen",
+     "Tor Erik Hermansen",
+     "宇多田ヒカル",
+     "宇多田照實"
+    ]
+   },
+   "devilinsiderichardvissionexperience": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "dirtydesirerazornguidomainmix": {
+    "作詞・作曲": [
+     "Christopher Stewart",
+     "宇多田ヒカル",
+     "宇多田照實"
+    ]
+   },
+   "dirtydesiremikerizzoclubmix": {
+    "作詞・作曲": [
+     "Christopher Stewart",
+     "宇多田ヒカル",
+     "宇多田照實"
+    ]
+   },
+   "colorsoriginalkaraoke": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "deepriver2024fullhdremastered": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "doyou": {
+    "作詞・作曲": [
+     "Marcus Allen",
+     "Melvin Sparkman"
+    ]
+   },
+   "comebacktomequentinharrisradioedit": {
+    "作詞・作曲": [
+     "Mikkel Storleer Eriksen",
+     "Tor Erik Hermansen",
+     "宇多田ヒカル",
+     "宇多田照實"
+    ]
+   },
+   "dirtydesirerazornguidoradioedit": {
+    "作詞・作曲": [
+     "Christopher Stewart",
+     "宇多田ヒカル",
+     "宇多田照實"
+    ]
+   },
+   "easybreezycallouthook": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "electricitysaluteremix": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "easybreezy": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ],
+    "ミックス": [
+     "ゴウ・ホトダ"
+    ],
+    "プロデュース": [
+     "宇多田ヒカル",
+     "宇多田照實"
+    ],
+    "録音": [
+     "ゴウ・ホトダ"
+    ]
+   },
+   "dontthinktwice": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "exodus04doublejextendedmix": {
+    "プロデュース": [
+     "JJ Flores"
+    ],
+    "作曲": [
+     "Danja",
+     "Timbaland",
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "crossoverinterlude": {
+    "ミックス": [
+     "ゴウ・ホトダ"
+    ],
+    "プロデュース": [
+     "宇多田ヒカル",
+     "宇多田照實"
+    ],
+    "録音": [
+     "ゴウ・ホトダ"
+    ],
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "dirtydesiredigitaldogdub": {
+    "プロデュース": [
+     "Digital Dog"
+    ],
+    "作詞・作曲": [
+     "Christopher Stewart",
+     "宇多田ヒカル",
+     "宇多田照實"
+    ]
+   },
+   "eclipseinterlude": {
+    "編曲": [
+     "宇多田ヒカル"
+    ],
+    "ミックス": [
+     "Goetz B."
+    ],
+    "プロデュース": [
+     "三宅彰",
+     "宇多田ヒカル",
+     "宇多田照實"
+    ],
+    "録音": [
+     "マツイアツシ"
+    ],
+    "作曲": [
+     "宇多田ヒカル"
+    ]
+   },
+   "eternallydramamix": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "darekanonegaigakanaukorowhensomeoneswishcomestrue": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "exodus04": {
+    "エンジニア": [
+     "Patrick Magee"
+    ],
+    "ミックス": [
+     "ゴウ・ホトダ"
+    ],
+    "プロデュース": [
+     "Timbaland"
+    ],
+    "録音": [
+     "Demacio Castellón",
+     "ゴウ・ホトダ"
+    ],
+    "作曲": [
+     "Danja",
+     "Timbaland",
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "canyoukeepasecret2024fullhdremastered": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "colors2024fullhdremastered": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "devilinsiderichardvissionduberience": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "devilinsiderichardvissionradioedit": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "devilinsidethescumfrogradioedit": {
+    "プロデュース": [
+     "The Scumfrog"
+    ],
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "firstlove": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ],
+    "ミックス": [
+     "Steve Fitzmaurice",
+     "Darren Heelis",
+     "ゴウ・ホトダ",
+     "加藤英一",
+     "マツイアツシ"
+    ],
+    "録音": [
+     "Steve Fitzmaurice",
+     "齋藤裕也",
+     "宇賀神正明",
+     "斉藤裕司郎",
+     "高山欣也"
+    ],
+    "編曲": [
+     "河野圭"
+    ],
+    "プロデュース": [
+     "三宅彰",
+     "宇多田照實"
+    ]
+   },
+   "exodus04joshharrisvsthempcradio": {
+    "プロデュース": [
+     "Josh Harris"
+    ],
+    "作曲": [
+     "Danja",
+     "Timbaland",
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "givemeareason": {
+    "ミックス": [
+     "ゴウ・ホトダ",
+     "加藤英一",
+     "マツイアツシ"
+    ],
+    "プロデュース": [
+     "三宅彰",
+     "宇多田照實"
+    ],
+    "録音": [
+     "斉藤裕司郎",
+     "高山欣也",
+     "工藤雅史",
+     "宇賀神正明"
+    ],
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ],
+    "編曲": [
+     "西平彰"
+    ]
+   },
+   "facemyfearsjapaneseversion": {
+    "ミックス": [
+     "Steve Fitzmaurice"
+    ],
+    "録音": [
+     "Steve Fitzmaurice"
+    ],
+    "作曲": [
+     "Poo Bear",
+     "Skrillex",
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "Poo Bear",
+     "Skrillex",
+     "宇多田ヒカル"
+    ],
+    "編曲": [
+     "Skrillex",
+     "宇多田ヒカル"
+    ]
+   },
+   "flavoroflifeballadversion2024mix": {
+    "編曲": [
+     "Alexis Smith",
+     "冨田謙",
+     "宇多田ヒカル",
+     "山本拓夫"
+    ],
+    "ミックス": [
+     "Steve Fitzmaurice"
+    ],
+    "プロデュース": [
+     "三宅彰",
+     "宇多田ヒカル",
+     "宇多田照實"
+    ],
+    "録音": [
+     "マツイアツシ"
+    ],
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "givemeareasontvmix": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "foryouunreleasedversion2024fullhdremastered": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "flavoroflifeoriginalkaraoke": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "flymetothemooninotherwords": {
+    "作曲": [
+     "Bart Howard"
+    ],
+    "作詞": [
+     "Bart Howard"
+    ],
+    "編曲": [
+     "河野圭"
+    ],
+    "ミックス": [
+     "ゴウ・ホトダ"
+    ],
+    "プロデュース": [
+     "三宅彰",
+     "宇多田照實"
+    ]
+   },
+   "exodus04jjfloresdub2": {
+    "プロデュース": [
+     "JJ Flores"
+    ],
+    "作曲": [
+     "Danja",
+     "Timbaland",
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "findlove": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ],
+    "ミックス": [
+     "Steve Fitzmaurice"
+    ],
+    "録音": [
+     "Steve Fitzmaurice"
+    ]
+   },
+   "exodus04joshharrisexodusexperience": {
+    "プロデュース": [
+     "Josh Harris"
+    ],
+    "作曲": [
+     "Danja",
+     "Timbaland",
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "finaldistanceinstrumental": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "gentlebeastinterlude": {
+    "ミックス": [
+     "Goetz B."
+    ],
+    "プロデュース": [
+     "三宅彰",
+     "宇多田ヒカル",
+     "宇多田照實"
+    ],
+    "録音": [
+     "マツイアツシ"
+    ],
+    "作曲": [
+     "宇多田ヒカル"
+    ]
+   },
+   "firstlovedemoversion": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "flymetothemoonboballeccaremix": {
+    "作曲": [
+     "Bart Howard"
+    ],
+    "作詞": [
+     "Bart Howard"
+    ]
+   },
+   "firstlovetvmix": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "facemyfearsenglishversion": {
+    "作曲": [
+     "Poo Bear",
+     "Skrillex",
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "Poo Bear",
+     "Skrillex",
+     "宇多田ヒカル"
+    ],
+    "ミックス": [
+     "Steve Fitzmaurice"
+    ],
+    "録音": [
+     "Steve Fitzmaurice"
+    ]
+   },
+   "flavoroflifeballadversion": {
+    "編曲": [
+     "Alexis Smith",
+     "冨田謙",
+     "宇多田ヒカル",
+     "山本拓夫"
+    ],
+    "ミックス": [
+     "Goetz B."
+    ],
+    "プロデュース": [
+     "三宅彰",
+     "宇多田ヒカル",
+     "宇多田照實"
+    ],
+    "録音": [
+     "マツイアツシ"
+    ],
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "foryou": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ],
+    "ミックス": [
+     "Steve Fitzmaurice",
+     "Darren Heelis",
+     "ゴウ・ホトダ"
+    ],
+    "録音": [
+     "Steve Fitzmaurice",
+     "齋藤裕也",
+     "宇賀神正明"
+    ],
+    "編曲": [
+     "河野圭"
+    ],
+    "エンジニア": [
+     "飯塚明",
+     "小林健",
+     "Shinobu Mitsuoka",
+     "Mike Tocci"
+    ],
+    "プロデュース": [
+     "藤圭子",
+     "三宅彰",
+     "宇多田照實"
+    ]
+   },
+   "flymetothemooninotherwords2007mix": {
+    "編曲": [
+     "河野圭"
+    ],
+    "プロデュース": [
+     "三宅彰",
+     "宇多田照實"
+    ],
+    "録音": [
+     "ゴウ・ホトダ",
+     "宇賀神正明"
+    ],
+    "作曲": [
+     "Bart Howard"
+    ],
+    "作詞": [
+     "Bart Howard"
+    ]
+   },
+   "finaldistance2024fullhdremastered": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "firstlove2022mix": {
+    "編曲": [
+     "河野圭"
+    ],
+    "ミックス": [
+     "Steve Fitzmaurice"
+    ],
+    "プロデュース": [
+     "三宅彰",
+     "宇多田照實"
+    ],
+    "録音": [
+     "宇賀神正明"
+    ],
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "exodus04kiriyavsvelezelectrohousemix": {
+    "プロデュース": [
+     "Kriya",
+     "Erik Velez"
+    ],
+    "作曲": [
+     "Danja",
+     "Timbaland",
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "finaldistance": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ],
+    "編曲": [
+     "河野圭",
+     "宇多田ヒカル",
+     "斎藤ネコ"
+    ],
+    "ミックス": [
+     "ゴウ・ホトダ"
+    ],
+    "プロデュース": [
+     "藤圭子",
+     "三宅彰",
+     "宇多田ヒカル",
+     "宇多田照實"
+    ],
+    "録音": [
+     "ゴウ・ホトダ",
+     "宇賀神正明"
+    ]
+   },
+   "foryouoriginalkaraoke": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "facemyfearskingdomorchestrainstrumentalversion": {
+    "編曲": [
+     "和田薫"
+    ],
+    "作曲": [
+     "Poo Bear",
+     "Skrillex",
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "Poo Bear",
+     "Skrillex",
+     "宇多田ヒカル"
+    ]
+   },
+   "flymetothemoonvc2sclubmix": {
+    "作曲": [
+     "Bart Howard"
+    ],
+    "作詞": [
+     "Bart Howard"
+    ]
+   },
+   "firstlovecmversion": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "flymetothemoonjamesmcquaderemix": {
+    "作曲": [
+     "Bart Howard"
+    ],
+    "作詞": [
+     "Bart Howard"
+    ]
+   },
+   "flavoroflifeantidotemix": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "givemeareasondemoversion": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "exodus04joshharriselektrikradio": {
+    "プロデュース": [
+     "Josh Harris"
+    ],
+    "作曲": [
+     "Danja",
+     "Timbaland",
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "forevermore": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ],
+    "エンジニア": [
+     "Tom Bailey",
+     "Nathanael Graham",
+     "Jules Gulon",
+     "Darren Heelis",
+     "Amanda Merdzan",
+     "John Prestage",
+     "Will Purton"
+    ],
+    "編曲": [
+     "Simon Hale",
+     "宇多田ヒカル"
+    ],
+    "ミックス": [
+     "Steve Fitzmaurice"
+    ],
+    "プロデュース": [
+     "三宅彰",
+     "宇多田ヒカル",
+     "宇多田照實"
+    ],
+    "録音": [
+     "Steve Fitzmaurice",
+     "小森雅仁"
+    ]
+   },
+   "firstlovedjtenmix": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "foryou2024fullhdremastered": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "firstlove2024fullhdremastered": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "flavoroflife": {
+    "ミックス": [
+     "Goetz B."
+    ],
+    "プロデュース": [
+     "三宅彰",
+     "宇多田ヒカル",
+     "宇多田照實"
+    ],
+    "録音": [
+     "マツイアツシ"
+    ],
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "finaldistance13yearsdistancemix": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "flavoroflifeballadversion2024fullhdremastered": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "exodus04kiriyavsvelezprogressivetrancemix": {
+    "プロデュース": [
+     "Kriya",
+     "Erik Velez"
+    ],
+    "作曲": [
+     "Danja",
+     "Timbaland",
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "firstloveacappellamix": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "firstlovefromthefirsttake": {
+    "プロデュース": [
+     "宇多田ヒカル"
+    ],
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "flavoroflifeballadversionoriginalkaraoke": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "facemyfearsnocvedit": {
+    "作曲": [
+     "Poo Bear",
+     "Skrillex",
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "Poo Bear",
+     "Skrillex",
+     "宇多田ヒカル"
+    ]
+   },
+   "firstlovestringsmix": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "facemyfearsagcookremix": {
+    "作曲": [
+     "Poo Bear",
+     "Skrillex",
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "Poo Bear",
+     "Skrillex",
+     "宇多田ヒカル"
+    ]
+   },
+   "flymetothemoonmikebrownremix": {
+    "作曲": [
+     "Bart Howard"
+    ],
+    "作詞": [
+     "Bart Howard"
+    ]
+   },
+   "flymetothemooninotherwords2007mixoriginalkaraoke": {
+    "編曲": [
+     "河野圭"
+    ],
+    "プロデュース": [
+     "三宅彰",
+     "宇多田照實"
+    ],
+    "録音": [
+     "ゴウ・ホトダ",
+     "宇賀神正明"
+    ],
+    "作曲": [
+     "Bart Howard"
+    ],
+    "作詞": [
+     "Bart Howard"
+    ]
+   },
+   "firstlovedanceremix": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "givemeareasoninstrumental": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "firstlovejohnluongoremix": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "fighttheblues": {
+    "ミックス": [
+     "Goetz B."
+    ],
+    "プロデュース": [
+     "三宅彰",
+     "宇多田ヒカル",
+     "宇多田照實"
+    ],
+    "録音": [
+     "マツイアツシ"
+    ],
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "exodus04peterbaileydub": {
+    "作曲": [
+     "Danja",
+     "Timbaland",
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   },
+   "firstloveoriginalkaraoke": {
+    "作曲": [
+     "宇多田ヒカル"
+    ],
+    "作詞": [
+     "宇多田ヒカル"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "高橋歩": "128d5161-c551-4b16-b9ee-a208adfa3aa6",
+  "Masatomo Kimura": "3fa82ce0-ecaf-4574-ad8b-4f73b82657e3",
+  "Andy VanDette": "d3a68788-a5d5-4ca4-9bbe-411167c2ae7d",
+  "Richard Avedon": "ef72caeb-95ca-444c-9403-a46b99a03120",
+  "三宅彰": "72aec715-6bab-43bb-8ad7-5cec75f39abf",
+  "宇多田照實": "70eea049-e411-4dd1-92df-5e29c93190c6",
+  "紀里谷和明": "9f8de0b8-d2b1-4ac7-9099-fdc30a4c8598",
+  "Namaiki": "48c01bf6-9bc5-4bfa-a7ea-5f367a4e98e3",
+  "Cho Kenji": "b5c2e653-647b-4b94-8604-b691180767dc",
+  "宇多田ヒカル": "b539e453-c4fe-47e3-8a07-8517eac74429",
+  "伊島薫": "728fae8b-8bd4-47c1-a500-f4db4e874a86",
+  "青木克憲": "20c82488-135f-4438-abce-3304b577ae3b",
+  "butterfly・stroke inc.": "8310b5c6-99ce-4efc-ab4d-ce3666a839fb",
+  "石田晃一": "933fb0ed-8bcb-421e-a9b8-2fcdce4a1954",
+  "小森雅仁": "8689eed5-5b70-4635-8d34-fedf79890f2f",
+  "齊藤俊": "922dc4e9-a7cd-406d-9a74-09720307d486",
+  "齋藤裕也": "d2793dee-dbcc-4853-85e2-8f75aa11ca84",
+  "Ted Jensen": "2bf1575f-88f7-4df0-8f9d-28be403f1891",
+  "堂山昌司": "ff25586f-6e42-4b66-b8e8-c9c0117df151",
+  "Jane Morledge": "470d2a75-9b0c-4f52-a7cb-f02c10fb2db0",
+  "Tom Coyne": "557b0c60-295a-4f8f-9138-ab2257025f77",
+  "Patrick Ibanez": "a007798d-2346-4833-a9f9-947351922a6a",
+  "btf": "61a8e43e-2f28-4797-a5af-a5b009bac1c9",
+  "久家靖秀": "20132277-4c46-419b-8f06-8843f1345683",
+  "Heath Aiken": "671fda61-d281-43e5-9d9e-cf715731fd5c",
+  "Dave Emery": "7c8d6ecf-4b37-483e-a391-7dde4b92f62c",
+  "Taketoshi Nakauchi": "710d0d09-7eba-470e-9af4-b0469e1fe00a",
+  "Francesco Perlangeli": "47399ca6-8c59-453a-aa43-5a10116bf68c",
+  "斎藤悠弥": "8b1d75bf-53bf-4dd4-a3df-66e6c01e9677",
+  "Matt Snedecor": "5e39cb0d-7271-48c8-a193-fb27e22cc6e5",
+  "山本靖貴": "416a26c4-f8bb-44d5-b0f4-83d223ca4d1b",
+  "信藤三雄": "2e7fcb51-2f28-4d6a-8096-246410532113",
+  "Takayuki Aoya": "7e8408eb-429b-46c1-ab50-295ff9c4645d",
+  "秋葉知伸": "f0e54a0f-566b-4966-8f03-8b0ff919bff6",
+  "ゴウ・ホトダ": "317a85fd-81b8-48c3-b2da-e3d634609280",
+  "飯塚明": "526366e6-ee86-44b2-8ffe-822638b87d51",
+  "加藤竜": "70124608-cd60-410c-82cb-e4700d26774c",
+  "川面晴友": "ed4a085c-93d3-4ba4-afd5-2be1dca1b9f9",
+  "小林健": "02bd9c23-2d80-4f4e-89ad-969235e88687",
+  "マツイアツシ": "cc31b195-d748-49bb-a4e5-1c9066855254",
+  "森和孝": "2e4ece01-4960-4761-9fe5-0d0b8139307f",
+  "中田武士": "a0580d7b-eaba-4293-afdb-3b7f6e97faea",
+  "岡村友篤": "989dfe06-a577-445f-81a8-a45b1107cc46",
+  "宇賀神正明": "235184d1-b816-4770-abcc-44c84dd05be9",
+  "桐島ローランド": "0e34fed8-0c42-4501-bc5c-496e4f5d2f23",
+  "藤圭子": "3d5ebe93-dfa1-434f-807f-ddab40247c4b",
+  "Sakai Yuji": "78741220-ebde-4b39-b4dc-6ffe10160c8f",
+  "Shiraoka Takashi": "56e6cfc4-ad98-4e4c-9d84-22d419ccffbc",
+  "瀧本幹也": "65bd1841-7d06-42e1-a298-2d3a15b3baec",
+  "Hiroshi Shimada": "0068a2f3-1998-4944-8e2b-8fd83bdb330b",
+  "Yu Seida": "d52caf0e-0fb3-4a53-8867-c21d2bd28ff8",
+  "Atushi Kunimine": "493f47e8-c0bc-4c98-a3f5-4334db50e676",
+  "Marc-Antoine Lorcy": "1e693e48-cba2-4cfc-bc61-eed41c0c15b7",
+  "Julien Mignot": "a0f32164-0a99-4112-860b-5f5792239ceb",
+  "Ava du Parc": "7653ac83-00e3-42d3-80aa-89087c722b56",
+  "藤倉尚": "42135211-b3d6-477d-8a4f-f6a748fcdf5f",
+  "貞本義行": "4bacaa6f-b7a2-42ff-973f-b136202881b1",
+  "Yasunari Kikuma": "f0bb359e-2873-4233-bbba-87f34998643d",
+  "L.A. Reid": "67467a70-3754-44e0-9c3c-151fd210f4f9",
+  "Osamu Oohashi": "7e48af09-e507-43a9-8fda-ef61d244b4c3",
+  "Masashi Kai": "36d8899a-4b34-4fe3-8ec9-49683d0d147d",
+  "Takanori Moriya": "0d7ba084-0ee5-40c4-82c8-5f6da6a0eddc",
+  "秋田裕之": "b38add1f-d3ff-42df-9d3f-a572cf03a281",
+  "Satomi Hasegawa": "106b43ff-6946-4a16-a2a9-b8afbcefcc03",
+  "犬童充弘": "1f42c054-c27c-4d0d-8be1-84b6641241b0",
+  "石川照幸": "5f3b282b-b3d5-42b2-bf08-e66a0c1611d8",
+  "加藤英一": "563ef874-ca93-4aba-9b45-3d4fb6d95453",
+  "宮坂知恵": "40395868-3d21-4d3b-bccd-fb951ba78cb9",
+  "Mayumi Niikura": "10a56aec-eee1-422f-82f1-f258a6ba089f",
+  "Alex Olsson": "f7c12ba9-36c8-47ef-98b7-afd3f509c741",
+  "斉藤匡崇": "d0afcfeb-1f8d-4496-982a-3fc1694bb127",
+  "栄田全晃": "2fc35ee8-3d94-43b5-b279-0da866b691c9",
+  "佐藤潔": "468e271f-632c-4a63-8682-73278184e65e",
+  "鈴木瞳": "8e281336-523f-4a84-b6c7-b44dc2208231",
+  "内門一昭": "af5ae9fb-6b9b-4e95-9cd9-29e4a6c9db9a",
+  "山田晋平": "2d88526a-317b-4a69-9e4b-7f8a609bd31d",
+  "三浦健司": "f0c09d7a-0edb-4cb3-8f8e-45b51ad775e0",
+  "本田優一郎": "0a735e1a-8670-45c6-919f-33b64fb0acf3",
+  "河野圭": "70907452-4fe3-4a1e-9946-4567200e876c",
+  "西平彰": "d42debf4-8e3e-43cb-9ed9-0a5e87c0244b",
+  "Taka & Speedy": "0c289a1a-d995-4aac-86ef-098e80b85c2b",
+  "工藤雅史": "073bd4f6-1a5a-4445-abd8-a15575104314",
+  "Steve Fitzmaurice": "b45d7e59-6af2-4ff7-a39d-42e0e3c761ac",
+  "Darren Heelis": "402b5190-be45-42a6-9b8c-aa148f4be5d6",
+  "Madame Buttons": "6f3200b4-b6ef-4dec-9cbf-183d790e16d6",
+  "Chris “Tek” O’Ryan": "64238c4b-a098-4fd7-bb88-0d1b94459b0d",
+  "Jaycen Joshua": "ead18ab2-410b-4778-960d-f417f3bb2a40",
+  "Dave Pensado": "ee7f4289-9a08-487f-bf21-c71eac7246b9",
+  "Randy Urbanski": "8a309ec7-58a4-4746-83cb-52d48bca532b",
+  "Andrew Wuepper": "d3d0a3fd-ea02-41e1-9b0c-9f970d73d493",
+  "Christy Hall": "b71f11b6-2c0d-4ea4-8371-46a3cae9cb83",
+  "Sean Hall": "ebfe846f-63ec-4b79-b50a-b8024c6a651e",
+  "Kuk Harrell": "95203764-45d1-4bb8-bd54-d5b87a83d36f",
+  "Christopher Stewart": "6f693bc7-2f9d-437a-808f-ec7c796fcff4",
+  "Brian “B‐Luv” Thomas": "5d01064c-503b-4bfd-8e99-011d7a56f983",
+  "John Lennon": "4d5447d7-c61c-4120-ba1b-d7f471d385b9",
+  "Paul McCartney": "ba550d0e-adac-4864-b88b-407cab5e76af",
+  "中内岳智": "40b74c4f-9e51-458a-bcec-4434264cb67c",
+  "Goetz B.": "4564c39c-144b-4655-8cd0-49a43a3ba7f6",
+  "坂東祐大": "4d3caf42-1b40-40b8-8574-bf632284b423",
+  "小袋成彬": "a672ed48-a0f0-47bc-8969-a52f9a11b6ea",
+  "Jodi Milliner": "89853c7f-e067-4d63-91b5-ac9282f53c65",
+  "Chad Hugo": "7c33a306-87ad-4cb6-9f69-bfdb8586b302",
+  "Pharrell Williams": "149f91ef-1287-46da-9a8e-87fee02f1471",
+  "Serban Ghenea": "d1f01df7-fcac-4c64-a530-0f49aacf98bb",
+  "The Neptunes": "253bfe58-d68a-4f96-9b7a-70d977cbf66d",
+  "Andrew Coleman": "97c8b66f-7d3f-408c-9980-33dcd5dd5a92",
+  "Foxy Brown": "9a0038da-314c-4cfa-a320-9a620d20cf34",
+  "Jimmy Jam": "d79976d7-d895-480e-83c2-877f4cdd7073",
+  "Terry Lewis": "e458eba7-ccb7-47bb-8057-473330c61040",
+  "Alex Richbourg": "423492ba-ae26-4efd-9ac6-79da57388475",
+  "Xavier Smith": "1575a9f8-7100-4129-8a4f-c9b783848b06",
+  "Jeff Taylor": "501eb6b0-9b96-4226-8a7a-c4ee6a9c4a1e",
+  "Steve Hodge": "a7ebc5da-b3aa-405b-ac45-520d13f9a459",
+  "斉藤裕司郎": "ead1a5ff-bb1f-44bd-90d6-293b8c8f0594",
+  "高山欣也": "975a85df-80de-46fe-9c2f-2e29563333da",
+  "Floating Points": "69d9c5ba-7bba-4cb7-ab32-8ccc48ad4f97",
+  "Josh Houghkirk": "5a9553df-6a7a-4683-8f59-c3e18d847795",
+  "Phil Tan": "14102906-da3c-469c-96b0-3e9ca2bf48de",
+  "StarGate": "509d1ba6-dcf4-4ed1-a422-157ecdffef72",
+  "Mikkel Storleer Eriksen": "3394771a-a36b-4739-bcd9-301d09121af8",
+  "Kouichi Ishida": "fe88e958-7064-47fd-a089-1a3ad2564dbf",
+  "Tor Erik Hermansen": "04c39fec-5b44-4f11-9c73-af4f562334c7",
+  "A. G. Cook": "b12ef43e-72ad-43d0-b216-a8cd32f78852",
+  "Russell McNamara": "7b408a2f-b95c-4da1-acb6-cbc87ed37c2b",
+  "新井雅仁": "561ec3cc-63ea-48b2-a961-4a2d1d5fb5b0",
+  "Yuma Okubo": "1b30d780-60dd-4936-af8f-0dc80fef022a",
+  "河野伸": "a04fe615-1c5d-447e-8300-30dc7e2420f5",
+  "Bassy Bob Brockmann": "a8eba463-6a23-4eaf-ba67-331722cdefc2",
+  "中西亮輔": "f42ac3ef-ecbd-42fe-b558-ec1cf99e5fae",
+  "☆Taku Takahashi": "353823eb-08a8-47c8-9aeb-c6c8a369cce0",
+  "関根青磁": "f0ccdda9-4b63-4988-b41c-ca53a05c30ad",
+  "Josh Harris": "a3a35717-ee2e-42e1-997c-c3e6c1ab7465",
+  "村山晋一郎": "cbcf7736-aae6-4359-bab9-ec944ccbe896",
+  "Michael McCoy": "5ca972e6-0f11-4ec2-8dbd-21ae563e1285",
+  "Claudius Mittendorfer": "01b0461c-6f7d-4a95-9ab4-3bd7ebcba1d5",
+  "Kevin Scott": "b4d403ef-156b-4882-b30b-090ebe25f7e6",
+  "渡辺修一": "5c42f4d7-315f-4630-baad-d90a62c911e6",
+  "Burt Bacharach": "2882ffa3-dec9-4055-a842-a950728bcb02",
+  "Hal David": "41f5d2cd-672b-460e-8ab6-e29db2f1e088",
+  "JJ Flores": "8cfc7670-0f0a-438e-af2a-c940d68905ab",
+  "Danja": "791bb864-a45e-462b-8444-f6c0baacddec",
+  "Timbaland": "daa09819-5da5-4c7a-8bef-eb372bb27ff1",
+  "Paul Emanuel": "e19374c7-bd9c-46fa-bad2-dcf5884fd617",
+  "Seamus Haji": "dee99b8d-c5b2-4293-8e95-af49114d6ea0",
+  "Ernesto Phillips": "590fbd3c-5c23-469f-91e5-9b5bc9066b95",
+  "Tony Moran": "22091103-3a80-4d80-b320-2a3ff018451c",
+  "Warren Rigg": "57cf1715-2205-4551-a8a6-1d442794f4a7",
+  "Bojan Dugić": "20cace6f-77a0-4fe5-aa4b-aab0322270df",
+  "Marcus Allen": "ed9f4595-9f1a-44e5-8156-d73ec7af9abb",
+  "Melvin Sparkman": "a9e3e2df-2b0a-47bf-aa5b-fe922a831f78",
+  "Jason Dale": "c8efa35f-1b06-4a81-bc7a-c1828add6497",
+  "Pat Woodward": "b077f60c-94d4-4862-922d-6b958b1ef237",
+  "Digital Dog": "d657338c-7e8c-420a-9851-459978ba8af9",
+  "Patrick Magee": "fc8c0e16-7d77-4c4e-bc02-b803bb82e744",
+  "Demacio Castellón": "a414f657-bd76-436c-b58a-350845565b8f",
+  "The Scumfrog": "af99dd4d-47b6-427f-9b11-891d5f923155",
+  "Poo Bear": "9fd05d1b-04e9-42e6-a9ee-2d23bfbfcd4e",
+  "Skrillex": "ae002c5d-aac6-490b-a39a-30aa9e2edf2b",
+  "Alexis Smith": "ea54f707-29ba-4632-be3d-2b5449fda394",
+  "冨田謙": "063fc7a2-ab0a-41f6-85ae-69557ef66fb1",
+  "山本拓夫": "873a0852-f4ac-446a-950c-dae45c9149d4",
+  "Bart Howard": "1febab34-36bb-499c-a370-10080d3079f2",
+  "Kriya": "361b72d7-a595-4596-ae0b-bc72f8099f75",
+  "Erik Velez": "36fe1a40-9f8c-4a44-8567-3f54dde73737",
+  "和田薫": "9df481a9-04b5-4dd7-ae85-39a6bebd9f60",
+  "Tom Bailey": "601c68f5-9863-4481-b47f-736928db1874",
+  "Nathanael Graham": "47d09585-7b70-493f-ad35-b62458186603",
+  "Jules Gulon": "37a6b128-0e99-4cf5-94db-1b25684dacc9",
+  "Amanda Merdzan": "88f7ab49-a3d8-4bd7-bc4b-dd7fd9fdb706",
+  "John Prestage": "4a78045f-048e-4176-8488-a1e36c698f7c",
+  "Will Purton": "423addf8-6a79-4abc-b656-eec966ba8d67",
+  "Simon Hale": "4f3d1959-3115-41c6-9592-5da3404c0b71",
+  "斎藤ネコ": "e2874a89-1e0d-44d5-a256-07496b0c9f6e",
+  "Shinobu Mitsuoka": "7434a876-a959-4e1a-bfe0-147aacc5c494",
+  "Mike Tocci": "c3b12358-d51c-49d5-8141-947a10d4e876"
+ },
+ "credits_tried": "2026-12-17"
 }
