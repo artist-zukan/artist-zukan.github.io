@@ -149,5 +149,55 @@
   "style": "ピアノの弾き語りをSNSで届けながら、路上ライブでも歌っています。2026年は新宿や日本橋で歌いました。",
   "checked": "2026-12-17",
   "events": []
+ },
+ "97": {
+  "name": "erica",
+  "page": "https://auroraerica.jp/contents/live",
+  "style": "",
+  "checked": "2026-12-18",
+  "events": [
+   {
+    "date": "2027-01-08",
+    "title": "A'nimyk WONDER LIVE vol.2（出演）",
+    "pref": "神奈川",
+    "venue": "CLUB CITTA'",
+    "time": "13:00開場 / 13:40開演",
+    "address": "神奈川県川崎市川崎区小川町5-7",
+    "venue_url": "https://clubcitta.co.jp/",
+    "url": "https://auroraerica.jp/contents/1138815"
+   }
+  ]
+ },
+ "116": {
+  "name": "ハジ→",
+  "style": "",
+  "events": [
+   {
+    "date": "2027-01-08",
+    "title": "A'nimyk WONDER LIVE vol.2（出演）",
+    "pref": "神奈川",
+    "venue": "CLUB CITTA'",
+    "time": "13:00開場 / 13:40開演",
+    "address": "神奈川県川崎市川崎区小川町5-7",
+    "venue_url": "https://clubcitta.co.jp/",
+    "url": "https://ticketdive.com/event/animyk_0108"
+   }
+  ]
+ },
+ "335": {
+  "name": "chay",
+  "style": "",
+  "events": [
+   {
+    "date": "2027-01-08",
+    "title": "A'nimyk WONDER LIVE vol.2（出演）",
+    "pref": "神奈川",
+    "venue": "CLUB CITTA'",
+    "time": "13:00開場 / 13:40開演",
+    "address": "神奈川県川崎市川崎区小川町5-7",
+    "venue_url": "https://clubcitta.co.jp/",
+    "url": "https://ticketdive.com/event/animyk_0108"
+   }
+  ]
  }
 }
