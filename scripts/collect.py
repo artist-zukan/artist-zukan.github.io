@@ -223,6 +223,8 @@ def add_works(rel, works):
         if not hit:
             hit = {"title": w["title"], "kind": w.get("kind", "Single"), "date": w.get("date", ""), "links": [], **({"songs": w["songs"]} if w.get("songs") else {})}
             rel.append(hit)
+        elif w.get("date"):         # 再発売や配信の日付ではなく、最初に出た日にそろえる
+            hit["date"] = w["date"]
         for u in w.get("links", []):
             add_link(hit["links"], u)
         hit["links"].sort(key=lambda l: ORDER[l["type"]])
@@ -839,13 +841,14 @@ def main():
     waiting = [c for c in queue if (c["qid"] or c["mbid"]) in later and norm(c.get("name")) not in first][:quota]
     head = [c for c in queue if norm(c.get("name")) in first]
     added = fails = 0
+    byhand = {norm(a["name"]) for a in artists if not a.get("qid") and not a.get("mbid")}     # 手で足した人を、もう一度足さない
     for c in head + waiting + queue:
         if added >= o.new or fails >= 5 or time.monotonic() > deadline - CONFIG["max_minutes"] * 24:
             break
         key = c["qid"] or c["mbid"]
         if key in later and past >= quota and norm(c.get("name")) not in first:
             continue
-        if {c["qid"], c["mbid"]} & (blocked | skipped) or c["qid"] in qids or c["mbid"] in mbids:
+        if norm(c.get("name")) in byhand or {c["qid"], c["mbid"]} & (blocked | skipped) or c["qid"] in qids or c["mbid"] in mbids:
             continue
         a = {"id": nid, "name": None, "kana": None, "roma": None, "genres": [c["genre"]],
              "pref": None, "qid": c["qid"], "mbid": c["mbid"], "added": TODAY}

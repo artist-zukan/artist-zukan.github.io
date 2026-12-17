@@ -494,7 +494,8 @@
   "links": [
    "https://music.apple.com/jp/artist/288357710",
    "https://open.spotify.com/artist/5YQX51PLEtKQAKnMFt5jnG"
-  ]
+  ],
+  "big": true
  },
  {
   "name": "かぐや姫",
@@ -506,7 +507,8 @@
    "https://music.apple.com/jp/artist/552292837",
    "https://open.spotify.com/artist/47qUQ1YSIuAvBgmBqSX5gR",
    "https://ja.wikipedia.org/wiki/%E3%81%8B%E3%81%90%E3%82%84%E5%A7%AB_(%E3%83%95%E3%82%A9%E3%83%BC%E3%82%AF%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97)"
-  ]
+  ],
+  "big": true
  },
  {
   "id": 191,
@@ -699,6 +701,16 @@
     "title": "LOVE SONGS 4 YOU",
     "kind": "EP",
     "date": "2008-02-14"
+   },
+   {
+    "title": "BEST WiSHES",
+    "kind": "Album",
+    "date": "2006-02-08"
+   },
+   {
+    "title": "THE COMPLETE COLLECTION OF I WiSH",
+    "kind": "Album",
+    "date": "2008-02-14"
    }
   ],
   "units": [
@@ -711,7 +723,8 @@
   "skip_works": [
    "Off Your Mind"
   ],
-  "skip_deezer": true
+  "skip_deezer": true,
+  "big": true
  },
  {
   "name": "かなん",
@@ -877,7 +890,8 @@
     "page": "FLOWER FLOWER",
     "about": "YUIさんが「yui」の名前で、ボーカルとギターをつとめるロックバンド。2013年から活動。"
    }
-  ]
+  ],
+  "big": true
  },
  {
   "name": "FLOWER FLOWER",
@@ -906,7 +920,8 @@
     "page": "YUI",
     "about": "ボーカルとギターのyuiさんの、ソロでの名前。"
    }
-  ]
+  ],
+  "big": true
  },
  {
   "name": "万登香",
@@ -1017,7 +1032,8 @@
     "page": "Cocco",
     "about": "ボーカル。ほとんどの曲の作詞・作曲もつとめた。"
    }
-  ]
+  ],
+  "big": true
  },
  {
   "id": 168,
@@ -1032,6 +1048,162 @@
      "https://open.spotify.com/artist/7mzdjhqXuJ5Kx2uNWfHVzq",
      "https://music.apple.com/jp/album/barairo-pop/261397704"
     ]
+   }
+  ],
+  "big": true
+ },
+ {
+  "name": "Chara",
+  "kana": "ちゃら",
+  "pref": "埼玉県",
+  "big": true,
+  "works": [
+   "Junior Sweet",
+   "Sweet",
+   "Adorable"
+  ],
+  "links": [
+   "https://charaweb.net/",
+   "https://x.com/Chara_xxx_",
+   "https://www.instagram.com/chara_official_/",
+   "https://www.youtube.com/@Chara_official",
+   "https://www.facebook.com/Chara.Official",
+   "https://open.spotify.com/artist/2v3eFzDOUnyWP1drW2dPTp",
+   "https://ja.wikipedia.org/wiki/CHARA"
+  ],
+  "units": [
+   {
+    "name": "Chara+YUKI",
+    "about": "YUKIさんとの2人組。1999年に「愛の火 3つ オレンジ」、2020年にミニアルバム「echo」を出した。"
+   },
+   {
+    "name": "Mean Machine",
+    "about": "YUKIさん、ちわきまゆみさん、伊藤歩さん、YUKARIEさんとのバンド。Charaさんはドラム。",
+    "links": [
+     "https://music.apple.com/jp/artist/1508169591"
+    ]
+   },
+   {
+    "name": "YEN TOWN BAND",
+    "about": "映画「スワロウテイル」から生まれたバンドのボーカル。"
+   }
+  ]
+ },
+ {
+  "name": "JUDY AND MARY",
+  "kana": "じゅでぃ あんど まりー",
+  "qid": "Q1092848",
+  "genres": [
+   "band"
+  ],
+  "big": true,
+  "ended": true,
+  "works": [
+   "そばかす",
+   "Over Drive",
+   "クラシック",
+   "くじら12号",
+   "POP LIFE"
+  ],
+  "links": [
+   "https://open.spotify.com/artist/7unNuvk3OEqGmegHTaxRA9",
+   "https://ja.wikipedia.org/wiki/JUDY_AND_MARY"
+  ],
+  "units": [
+   {
+    "name": "YUKI",
+    "page": "YUKI",
+    "about": "ボーカル。解散のあと、2002年からソロで活動している。"
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "name": "YUKI",
+  "big": true,
+  "links": [],
+  "units": [
+   {
+    "name": "JUDY AND MARY",
+    "page": "JUDY AND MARY",
+    "about": "YUKIさんがボーカルをつとめたロックバンド。2001年に解散。"
+   },
+   {
+    "name": "Chara+YUKI",
+    "page": "Chara",
+    "about": "Charaさんとの2人組。2020年にミニアルバム「echo」を出した。"
+   },
+   {
+    "name": "Mean Machine",
+    "about": "Charaさんたちとのバンド。YUKIさんはドラム。",
+    "links": [
+     "https://music.apple.com/jp/artist/1508169591"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "TARAKO",
+  "kana": "たらこ",
+  "pref": "群馬県",
+  "big": true,
+  "ended": true,
+  "works": [
+   "とっておきの瞬間",
+   "風がちがう",
+   "告白",
+   "笑わない恋人"
+  ],
+  "links": [
+   "https://music.apple.com/jp/artist/282766379",
+   "https://troubadour.tokyo/info/discography-title/discography-title",
+   "https://ja.wikipedia.org/wiki/TARAKO"
+  ],
+  "extra_works": [
+   {
+    "title": "とっておきの瞬間",
+    "kind": "Album",
+    "date": "1983-06-21"
+   },
+   {
+    "title": "風がちがう",
+    "kind": "Album",
+    "date": "1984"
+   },
+   {
+    "title": "告白",
+    "kind": "Album",
+    "date": "1985"
+   },
+   {
+    "title": "笑わない恋人",
+    "kind": "Album",
+    "date": "1985"
+   },
+   {
+    "title": "少しだけ愛が足りない",
+    "kind": "Album",
+    "date": "1986-12"
+   },
+   {
+    "title": "あなたが大好き",
+    "kind": "Album",
+    "date": "1990-11-21"
+   },
+   {
+    "title": "彼女",
+    "kind": "Album",
+    "date": "1991"
+   },
+   {
+    "title": "My dear",
+    "kind": "Album",
+    "date": "1991"
+   },
+   {
+    "title": "天国より高いとこ行こうよ",
+    "kind": "Album",
+    "date": "1993"
    }
   ]
  }

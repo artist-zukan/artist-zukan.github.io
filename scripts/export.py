@@ -244,7 +244,7 @@ def main():
     life = {a["id"]: about(a, people) for a in arts}
     today = dt.datetime.now(dt.timezone(dt.timedelta(hours=9))).date()
     m = DATA / "manual.json"
-    picked = {norm(e.get("name")) for e in json.loads(m.read_text("utf-8"))} if m.exists() else set()
+    picked = {norm(e.get("name")) for e in json.loads(m.read_text("utf-8")) if not e.get("big")} if m.exists() else set()
     lives = json.loads((DATA / "live.json").read_text("utf-8")) if (DATA / "live.json").exists() else {}
     halls = place(lives)
     for a in arts:

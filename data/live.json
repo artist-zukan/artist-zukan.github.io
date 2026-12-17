@@ -199,5 +199,21 @@
     "url": "https://ticketdive.com/event/animyk_0108"
    }
   ]
+ },
+ "Chara": {
+  "name": "Chara",
+  "page": "https://charaweb.net/",
+  "style": "",
+  "checked": "2026-12-18",
+  "events": [
+   {
+    "date": "2027-05-08",
+    "title": "内房国際芸術祭 アート×ミックス2027（出演：Chara、小林武史ほか）",
+    "pref": "千葉",
+    "venue": "KURKKU FIELDS",
+    "address": "千葉県木更津市矢那2503",
+    "url": "https://charaweb.net/"
+   }
+  ]
  }
 }
