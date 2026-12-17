@@ -160,20 +160,20 @@ def wikidata_entity(qid):
     return ent if ent and "missing" not in ent else None
 
 
-SINGS = {"Q177220", "Q488205", "Q639669", "Q753110", "Q36834", "Q215380", "Q5741069", "Q2088357", "Q9212979", "Q55960555", "Q2643890"}
 
 
 def wiki_qid(title):
-    """日本語版Wikipediaの記事名から、歌手・音楽家・バンドの項目を見つける。同じ名前の別の職業の人は使わない。"""
-    r = get("https://www.wikidata.org/w/api.php", {"action": "wbgetentities", "sites": "jawiki", "titles": title, "format": "json",
-            "props": "claims|descriptions", "languages": "ja"}) or {}
-    for q, e in r.get("entities", {}).items():
-        if not q.startswith("Q") or "missing" in e:
-            continue
-        kinds = {v["id"] for p in ("P106", "P31") for v in claims(e, p) if isinstance(v, dict) and "id" in v}
-        text = (e.get("descriptions", {}).get("ja") or {}).get("value", "")
-        if kinds & SINGS or re.search("歌手|シンガー|ミュージシャン|音楽|バンド", text):
-            return q
+    """日本語版Wikipediaの記事名から、歌手・音楽家・バンドの項目を見つける。同じ名前の別の職業の人は使わない。転送もたどる。"""
+    r = get("https://ja.wikipedia.org/w/api.php", {"action": "query", "format": "json", "formatversion": 2, "redirects": 1, "titles": title,
+            "prop": "pageprops|extracts", "ppprop": "wikibase_item|disambiguation", "exintro": 1, "explaintext": 1}) or {}
+    for p in (r.get("query") or {}).get("pages", []):
+        props = p.get("pageprops") or {}
+        if p.get("missing") or "disambiguation" in props:
+            print(f"  ? Wikipediaに記事がないか、同名の一覧: {title}")
+        elif re.search("歌手|シンガー|ミュージシャン|音楽|バンド|ボーカル|ヴォーカル", (p.get("extract") or "")[:400]):
+            return props.get("wikibase_item")
+        else:
+            print(f"  ? 歌手の記事ではない: {title} … {(p.get('extract') or '')[:60]}")
 
 
 def prefecture(qid):

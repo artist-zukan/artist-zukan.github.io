@@ -672,5 +672,46 @@
   "tags": [
    "路上ライブ"
   ]
+ },
+ "高橋あず美": {
+  "name": "高橋あず美",
+  "note": "",
+  "articles": [],
+  "roles": [
+   "乗鞍高原 観光大使",
+   "座間味村 観光大使"
+  ]
+ },
+ "YURiKA": {
+  "name": "YURiKA",
+  "note": "",
+  "articles": [],
+  "roles": [
+   "はすだ広報大使"
+  ]
+ },
+ "水咲加奈": {
+  "name": "水咲加奈",
+  "note": "",
+  "articles": [
+   {
+    "media": "Real Sound",
+    "year": 2026,
+    "about": "訪れた喫茶店を毎週1曲にする『水咲カフェ』と、ふるさと福井への思い",
+    "url": "https://realsound.jp/2026/08/post-2491991.html"
+   }
+  ],
+  "tags": [
+   "ピアノ"
+  ]
+ },
+ "荒牧リョウ": {
+  "name": "荒牧リョウ",
+  "note": "",
+  "articles": [],
+  "tags": [
+   "ギター",
+   "ピアノ"
+  ]
  }
 }

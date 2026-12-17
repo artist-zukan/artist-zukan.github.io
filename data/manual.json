@@ -1217,19 +1217,44 @@
  },
  {
   "name": "水咲加奈",
-  "wiki": "水咲加奈",
   "genres": [
    "ssw"
   ],
-  "links": []
+  "links": [
+   "https://kana-mizusaki.net/",
+   "https://x.com/kana_mizusaki",
+   "https://www.instagram.com/kana_mizusaki/",
+   "https://www.youtube.com/@kana_mizusaki"
+  ],
+  "kana": "みずさき かな",
+  "pref": "福井県",
+  "works": [
+   "IN n' OUT",
+   "鏡よ鏡",
+   "蜃気楼",
+   "yayuyo"
+  ]
  },
  {
   "name": "美根",
-  "wiki": "美根",
   "genres": [
    "ssw"
   ],
-  "links": []
+  "links": [
+   "https://eggs.mu/artist/me_chat_3ne/",
+   "https://www.powerpop.co.jp/minekomine/info.html"
+  ],
+  "wiki": "みねこ美根",
+  "kana": "みね",
+  "aka": [
+   "みねこ美根"
+  ],
+  "pref": "東京都",
+  "works": [
+   "焔心の砦",
+   "心火を従えて愈々",
+   "数式"
+  ]
  },
  {
   "name": "Leola",
@@ -1320,11 +1345,25 @@
  },
  {
   "name": "姫乃たま",
-  "wiki": "姫乃たま",
   "genres": [
    "singer"
   ],
-  "links": []
+  "links": [
+   "http://himenotama.com/",
+   "https://x.com/Himeeeno",
+   "https://www.instagram.com/himenotama_official/",
+   "https://www.youtube.com/channel/UCATQwMpkfUA2OQaawdf58gw",
+   "https://note.com/himenotama"
+  ],
+  "shops": [
+   "https://himenotama.theshop.jp/"
+  ],
+  "kana": "ひめの たま",
+  "pref": "東京都",
+  "works": [
+   "パノラマ街道まっしぐら",
+   "僕とジョルジュ"
+  ]
  },
  {
   "name": "プー・ルイ",
@@ -1344,11 +1383,24 @@
  },
  {
   "name": "YURiKA",
-  "wiki": "YURiKA",
   "genres": [
    "singer"
   ],
-  "links": []
+  "links": [
+   "http://www.yu-ri-ka.com/",
+   "https://x.com/_YURiKA29_",
+   "https://www.instagram.com/yurika29_official/",
+   "https://www.youtube.com/@YURiKAOfficialYouTube"
+  ],
+  "wiki": "YURiKA (歌手)",
+  "kana": "ゆりか",
+  "pref": "埼玉県",
+  "works": [
+   "Shiny Ray",
+   "鏡面の波",
+   "ふたりの羽根",
+   "Feeling Heart"
+  ]
  },
  {
   "name": "bless4",
@@ -1376,59 +1428,95 @@
  },
  {
   "name": "梶有紀子",
-  "wiki": "梶有紀子",
   "genres": [
    "ssw"
   ],
-  "links": []
- },
- {
-  "name": "池上幸太朗",
-  "wiki": "池上幸太朗",
-  "genres": [
-   "ssw"
+  "links": [
+   "http://www.yukikokaji.com/",
+   "https://x.com/yukko1112",
+   "https://www.instagram.com/kajiyukiko1112/",
+   "https://www.youtube.com/c/yukikokaji"
   ],
-  "links": []
+  "shops": [
+   "https://yukikokaji.official.ec/"
+  ],
+  "kana": "かじ ゆきこ",
+  "pref": "大阪府",
+  "works": [
+   "RISE",
+   "Ambitious"
+  ]
  },
  {
   "name": "有坂ちあき",
-  "wiki": "有坂ちあき",
-  "genres": [
-   "singer"
-  ],
-  "links": []
- },
- {
-  "name": "西村奈央",
-  "wiki": "西村奈央",
   "genres": [
    "ssw"
   ],
-  "links": []
+  "links": [
+   "https://ameblo.jp/utautaichiaki/"
+  ],
+  "kana": "ありさか ちあき",
+  "pref": "兵庫県",
+  "works": [
+   "月と太陽",
+   "人魚姫",
+   "リアル"
+  ]
  },
  {
   "name": "高橋あず美",
-  "wiki": "高橋あず美",
-  "genres": [
-   "singer"
-  ],
-  "links": []
- },
- {
-  "name": "ソラリナ",
-  "wiki": "ソラリナ",
-  "genres": [
-   "singer"
-  ],
-  "links": []
- },
- {
-  "name": "荒牧リョウ",
-  "wiki": "荒牧リョウ",
   "genres": [
    "ssw"
   ],
-  "links": []
+  "links": [
+   "https://www.azumitakahashiweb.com/",
+   "https://x.com/Azumi_Takahashi",
+   "https://www.instagram.com/azumi_takahashi/",
+   "https://www.youtube.com/@Takahashi_Azumi"
+  ],
+  "kana": "たかはし あずみ",
+  "pref": "長野県",
+  "works": [
+   "25 to 26",
+   "今だけ",
+   "愛って"
+  ]
+ },
+ {
+  "name": "ソラリナ",
+  "genres": [
+   "ssw"
+  ],
+  "links": [
+   "http://solarina03.com/",
+   "https://x.com/solarina03"
+  ],
+  "kana": "そらりな",
+  "pref": "東京都"
+ },
+ {
+  "name": "荒牧リョウ",
+  "genres": [
+   "ssw"
+  ],
+  "links": [
+   "https://x.com/xxRyoAramakixx",
+   "https://www.instagram.com/ryoaramaki_official/",
+   "https://www.youtube.com/channel/UCrqpgCnxafbjAnl1tubSHGQ",
+   "https://www.tiktok.com/@ryoaramaki",
+   "https://ameblo.jp/shake-do/"
+  ],
+  "shops": [
+   "https://ryoaramaki.thebase.in/"
+  ],
+  "kana": "あらまき りょう",
+  "pref": "東京都",
+  "works": [
+   "BRIGHTFULL",
+   "DARKFULL",
+   "タカラモノ",
+   "夜明けを待つ〜この刹那に〜"
+  ]
  },
  {
   "name": "浅川マキ",

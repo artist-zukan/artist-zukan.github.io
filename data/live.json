@@ -251,5 +251,44 @@
    }
   ],
   "events": []
+ },
+ "YURiKA": {
+  "name": "YURiKA",
+  "style": "",
+  "events": [
+   {
+    "date": "2027-02-22",
+    "title": "ライブ",
+    "pref": "東京",
+    "venue": "SHIBUYA PLEASURE PLEASURE",
+    "url": "https://eplus.jp/sf/word/69700",
+    "time": "18:30開場 / 19:00開演",
+    "address": "東京都渋谷区道玄坂2-29-5 渋谷プライム6階",
+    "venue_url": "https://www.pleasure-pleasure.jp/"
+   }
+  ]
+ },
+ "荒牧リョウ": {
+  "name": "荒牧リョウ",
+  "style": "",
+  "events": [
+   {
+    "date": "2026-12-31",
+    "title": "YOU THE BEYOND（出演 16:45から）",
+    "pref": "滋賀",
+    "venue": "彦根COCOZA",
+    "url": "https://x.com/Info_RyoA",
+    "time": "14:30開場 / 15:00開演"
+   },
+   {
+    "date": "2027-02-20",
+    "title": "加藤ヒロ・小板橋博司・荒牧リョウ",
+    "pref": "兵庫",
+    "venue": "神戸 CHICKEN SHACK",
+    "url": "https://x.com/Info_RyoA",
+    "time": "17:30開場 / 18:00開演",
+    "venue_url": "https://chickenshack-mk.com/"
+   }
+  ]
  }
 }
