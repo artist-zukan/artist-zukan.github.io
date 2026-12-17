@@ -96,7 +96,7 @@ def main():
     st = DATA / "status.json"
     out = ROOT / "web" / ".data" / "site.json"
     out.parent.mkdir(exist_ok=True)
-    out.write_text(json.dumps({"site": {"name": S["site_name"], "tagline": S["tagline"], "origin": ORIGIN, "base": BASE, "repo": REPO, "form": safe_url(S.get("form_url")) or "",
+    out.write_text(json.dumps({"site": {"name": S["site_name"], "tagline": S["tagline"], "origin": ORIGIN, "base": BASE, "repo": REPO, "form": safe_url(S.get("form_url")) or "", "entries": S.get("form_entries", {}),
         "genres": [{"key": g["key"], "label": g["label"]} for g in S["genres"]],
         "updated": json.loads(st.read_text("utf-8"))["date"] if st.exists() else ""},
         "index": index, "faces": faces, "news": news[:200], "artists": [{**detail(a), **life[a["id"]]} for a in arts]}, ensure_ascii=False), "utf-8")

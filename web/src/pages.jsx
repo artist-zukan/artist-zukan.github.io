@@ -128,6 +128,7 @@ export function Home({ data, hydrating }) {
           <ul className="list">{data.faces.map((a) => (
             <li key={a.i}><Link to={`artist/${a.i}/`} className="card row" onOpen={morph}><Avatar id={a.i} name={a.n} icon={a.v} size="m" />
               <span className="grow"><b>{a.n}</b><small>{a.t}</small></span><Icon name="next" /></Link></li>))}</ul></section>}
+        {site.form && <section className="card join"><div className="grow"><h2>歌を作っている方へ</h2><p>有名かどうかは関係ありません。名前とリンクを送るだけで、無料で載せられます。</p></div><Out className="btn main" href={site.form}>掲載を申し込む</Out></section>}
         <section><h2>新しく追加された人</h2>
           <ul className="rail">{data.recent.map((a) => (
             <li key={a.i}><Link to={`artist/${a.i}/`} className="card tile" onOpen={morph}><Avatar id={a.i} name={a.n} icon={a.v} size="l" />
@@ -145,7 +146,6 @@ export function Home({ data, hydrating }) {
           : <Empty icon="note" title="まだ登録がありません" text="最初の収集が終わると、ここに並びます。" />)}
         {total > show && <button type="button" className="btn wide" disabled={!list} onClick={more}>もっと見る</button>}
       </section>
-      {site.form && <section className="card join"><div className="grow"><h2>シンガーソングライターの方へ</h2><p>名前とリンクを送るだけで、無料で載せられます。</p></div><Out className="btn main" href={site.form}>登録を申し込む</Out></section>}
       {site.updated && <p className="note">{site.updated.replaceAll('-', '/')} 更新　毎日少しずつ増えています</p>}
     </main>
   )
@@ -198,7 +198,8 @@ export function Artist({ data: a }) {
   const subs = a.links.filter((l) => l.g === 'サブスク'), links = a.links.filter((l) => l.g !== 'サブスク')
   const twice = (t) => links.filter((l) => l.t === t).length > 1
   const rel = every ? a.releases : a.releases.slice(0, 12)
-  const fix = site.form || `https://github.com/${site.repo}/issues/new?template=fix.yml&title=${encodeURIComponent(`修正・削除: ${a.name}（${a.id}）`)}`
+  const en = site.entries ?? {}
+  const fix = site.form ? site.form + (en.page ? '?usp=pp_url' + [[en.kind, '載っている内容を直す'], [en.name, a.name], [en.kana, a.kana], [en.page, `${site.origin}${site.base}artist/${a.id}/`]].filter(([k, v]) => k && v).map(([k, v]) => `&${k}=${encodeURIComponent(v)}`).join('') : '') : `https://github.com/${site.repo}/issues/new?template=fix.yml&title=${encodeURIComponent(`修正・削除: ${a.name}（${a.id}）`)}`
   const e = a.embed
   return (
     <main className="page">
@@ -265,7 +266,7 @@ export function About() {
       <p>有名かどうかより、自分の歌を作り、歌い続けているかを大切にしています。大きく取り上げられる機会が少ない人ほど、出会える場所でありたいと考えています。</p>
       <section><h2>情報の集め方</h2><p><Out href="https://www.wikidata.org/">Wikidata</Out>と<Out href="https://musicbrainz.org/">MusicBrainz</Out>という公開データベースと、Apple Musicの公開検索から自動で集めています。載せる人は、日本語版Wikipediaの紹介文などをもとに自動で選んでいます。誤りや抜けが含まれることがあります。画像は保存せず、Spotifyなどの各サービスが公開しているものを表示しています。</p></section>
       <section id="request"><h2>掲載・修正・削除の依頼</h2><p>{site.form ? 'アーティストご本人や事務所の方は、フォームから無料で登録できます。内容を確認してから載せるので、反映まで数日かかることがあります。連絡先は公開しません。' : 'ご本人からの依頼を優先して対応します。送信にはGitHubのアカウント（無料）が必要です。送った内容は公開されるので、電話番号などは書かないでください。'}</p>
-        <p className="lead"><Out className="btn main" href={issue('add')}>{site.form ? '登録・修正・削除のフォームを開く' : '掲載を依頼する'}</Out>{!site.form && <Out className="btn" href={issue('fix')}>修正・削除を依頼する</Out>}</p></section>
+        <p className="lead"><Out className="btn main" href={issue('add')}>{site.form ? '掲載・修正・削除のフォームを開く' : '掲載を依頼する'}</Out>{!site.form && <Out className="btn" href={issue('fix')}>修正・削除を依頼する</Out>}</p></section>
     </main>
   )
 }
