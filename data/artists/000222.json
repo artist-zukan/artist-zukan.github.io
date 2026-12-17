@@ -99,5 +99,42 @@
  },
  "album_names": {
   "1436577208": "CHAGE 大いに唄う in 武道館 20th Anniversary Edition (Live)"
- }
+ },
+ "bands": [
+  {
+   "name": "CHAGE and ASKA",
+   "mbid": "02a58b34-8b88-438d-9e90-01c84adc6957",
+   "member": true,
+   "ended": false
+  },
+  {
+   "name": "MULTI MAX",
+   "mbid": "39372f71-a72f-4b27-acc2-0ddece41bcf8",
+   "member": true,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {},
+  "songs": {
+   "ふたりの愛ランド": {
+    "編曲": [
+     "平野孝幸"
+    ],
+    "作曲": [
+     "CHAGE"
+    ],
+    "作詞": [
+     "CHAGE",
+     "松井五郎"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "平野孝幸": "ceb4ae83-919c-4e17-9cf4-f74cf0e70881",
+  "CHAGE": "00f138ea-00db-4d5a-8e0c-691f6ad9ed1c",
+  "松井五郎": "b816d2f2-e72b-40eb-8a13-91cad4c3eb23"
+ },
+ "credits_tried": "2026-12-17"
 }
