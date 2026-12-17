@@ -1,12 +1,12 @@
 {
  "id": 284,
  "name": "惣領智子",
- "kana": null,
- "roma": "Sōryō Tomoko",
+ "kana": "そうりょう ともこ",
+ "roma": "Tomoko Sōryō",
  "genres": [
   "ssw"
  ],
- "pref": null,
+ "pref": "東京都",
  "qid": "Q11492975",
  "mbid": "9376dc16-2298-456e-a0b4-242df67329f1",
  "added": "2026-12-16",
@@ -106,7 +106,7 @@
    ]
   }
  ],
- "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b53f9c2f23f589799dbd7044",
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b53f9c2f23f589799dbd7044",
  "links": [
   {
    "type": "spotify",
@@ -119,9 +119,13 @@
   {
    "type": "deezer",
    "url": "https://www.deezer.com/artist/96447912"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E6%83%A3%E9%A0%98%E6%99%BA%E5%AD%90"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "tracks": {
   "968658273": [
    "花",
