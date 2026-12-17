@@ -1658,13 +1658,13 @@
   {
    "name": "楽しい音楽",
    "mbid": "1bf8a0ef-899a-408d-9669-ca59b8758384",
-   "member": false,
+   "member": true,
    "ended": false
   },
   {
    "name": "Virgin VS",
    "mbid": "7fc2ae4b-909c-4689-b5f5-ce6d4a74baaf",
-   "member": false,
+   "member": true,
    "ended": false
   }
  ],

@@ -275,13 +275,13 @@
   {
    "name": "パル",
    "mbid": "331490c0-eebc-40d7-9edb-4a22d5e0a04e",
-   "member": false,
+   "member": true,
    "ended": true
   },
   {
    "name": "BRAND NEW OMEGA TRIBE",
    "mbid": "5a361ae0-d075-47b5-93f9-ed664672bdd7",
-   "member": false,
+   "member": true,
    "ended": true
   }
  ],

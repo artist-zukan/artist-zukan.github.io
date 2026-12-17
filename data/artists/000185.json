@@ -1428,13 +1428,13 @@
   {
    "name": "THE★THREE SOUL PIGREES",
    "mbid": "2d3f11b6-8eee-4dcd-a4e9-3d623fd33b9c",
-   "member": false,
+   "member": true,
    "ended": false
   },
   {
    "name": "Try Angle",
    "mbid": "15b1f53e-cc77-49f2-b340-267df5fbbb4d",
-   "member": false,
+   "member": true,
    "ended": false
   }
  ],

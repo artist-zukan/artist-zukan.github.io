@@ -2510,7 +2510,7 @@
   {
    "name": "UGUISS",
    "mbid": "c17fd435-50d0-4477-bffd-a8a9c30b6bc7",
-   "member": false,
+   "member": true,
    "ended": true
   }
  ],

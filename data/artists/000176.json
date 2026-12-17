@@ -327,25 +327,25 @@
   {
    "name": "SlideLab",
    "mbid": "5f767ad5-ec26-47ae-8753-17b5a99550a6",
-   "member": false,
+   "member": true,
    "ended": false
   },
   {
    "name": "Tujiko Noriko Trio",
    "mbid": "76b56e57-cb16-45a6-ac77-0882e61e1fdf",
-   "member": false,
+   "member": true,
    "ended": false
   },
   {
    "name": "TNTN",
    "mbid": "3a89c082-b009-4ea6-ac29-534b709bc531",
-   "member": false,
+   "member": true,
    "ended": false
   },
   {
    "name": "CxBxT",
    "mbid": "15208858-dd97-468b-82cc-063ee59fd191",
-   "member": false,
+   "member": true,
    "ended": false
   }
  ],

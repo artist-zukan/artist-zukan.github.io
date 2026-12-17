@@ -1130,13 +1130,13 @@
   {
    "name": "After the Rain",
    "mbid": "d88ac2b5-aa85-4362-bc70-f442bfa092af",
-   "member": false,
+   "member": true,
    "ended": false
   },
   {
    "name": "そらまふうらさか",
    "mbid": "f4810fe7-0f2e-464f-bc4f-cf62117c7643",
-   "member": false,
+   "member": true,
    "ended": false
   }
  ],

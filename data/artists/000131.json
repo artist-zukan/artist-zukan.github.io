@@ -1933,13 +1933,13 @@
   {
    "name": "REOL",
    "mbid": "8852b087-c17d-4df5-9699-96d52cb31fc5",
-   "member": false,
+   "member": true,
    "ended": false
   },
   {
    "name": "ギガれをる",
    "mbid": "717ac3f4-7adc-47ee-b316-b75bacb2684b",
-   "member": false,
+   "member": true,
    "ended": false
   }
  ],

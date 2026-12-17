@@ -762,25 +762,25 @@
   {
    "name": "SUGAR BABE",
    "mbid": "08614e29-9470-4547-9d2c-d13287727173",
-   "member": false,
+   "member": true,
    "ended": true
   },
   {
    "name": "ココナツ・バンク",
    "mbid": "01588423-5229-4dbd-abd7-3f68e0167b26",
-   "member": false,
+   "member": true,
    "ended": false
   },
   {
    "name": "ごまのはえ",
    "mbid": "efe1618a-d941-443d-b28a-d607852ca9a9",
-   "member": false,
+   "member": true,
    "ended": false
   },
   {
    "name": "ナイアガラ・トライアングル",
    "mbid": "0f4f906e-911a-4a76-acfc-cd7ce2d49772",
-   "member": false,
+   "member": true,
    "ended": false
   }
  ],

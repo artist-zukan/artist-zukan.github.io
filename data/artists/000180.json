@@ -1491,13 +1491,13 @@
   {
    "name": "チェッカーズ",
    "mbid": "081fd4e0-a888-40ce-8269-ff366d6a2420",
-   "member": false,
+   "member": true,
    "ended": true
   },
   {
    "name": "F-BLOOD",
    "mbid": "3c51ef5c-26bd-4719-bbd1-5885864793b6",
-   "member": false,
+   "member": true,
    "ended": false
   }
  ],

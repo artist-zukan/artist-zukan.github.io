@@ -1619,7 +1619,7 @@
   {
    "name": "米米CLUB",
    "mbid": "db060c42-4879-4539-9472-54973abe5f17",
-   "member": false,
+   "member": true,
    "ended": true
   }
  ],

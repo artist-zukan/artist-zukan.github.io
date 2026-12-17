@@ -1446,7 +1446,7 @@
   {
    "name": "SINGER SONGER",
    "mbid": "a4880dcc-cdaf-4d58-8c1f-144f4492c627",
-   "member": false,
+   "member": true,
    "ended": false
   }
  ],

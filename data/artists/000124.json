@@ -2615,13 +2615,13 @@
   {
    "name": "Folder",
    "mbid": "dacc339a-765e-44da-a46b-3ae48125aac9",
-   "member": false,
+   "member": true,
    "ended": true
   },
   {
    "name": "RADIO MONKEES",
    "mbid": "8adfbad6-6358-42aa-9cc2-a83afe87b0ea",
-   "member": false,
+   "member": true,
    "ended": false
   }
  ],

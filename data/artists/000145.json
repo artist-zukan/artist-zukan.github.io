@@ -1228,13 +1228,13 @@
   {
    "name": "A Lunch",
    "mbid": "3c698618-a2d4-4e41-93af-43b3c4d0bf39",
-   "member": false,
+   "member": true,
    "ended": false
   },
   {
    "name": "秘密サークルタイガーマシーン",
    "mbid": "76d6a4e4-0e37-4567-9a4a-9844498cc8d6",
-   "member": false,
+   "member": true,
    "ended": false
   }
  ],

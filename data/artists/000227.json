@@ -1718,31 +1718,31 @@
   {
    "name": "kōkua",
    "mbid": "d14acf8a-7f0f-4642-ab59-0fdc12c1e33c",
-   "member": false,
+   "member": true,
    "ended": false
   },
   {
    "name": "Shikao & the Family Sugar",
    "mbid": "8ae0d675-22b1-48cd-adc5-d9065fe22c63",
-   "member": false,
+   "member": true,
    "ended": false
   },
   {
    "name": "Radio Bestsellers",
    "mbid": "35ba5f4d-c8f6-4057-a049-d27c3e299c12",
-   "member": false,
+   "member": true,
    "ended": false
   },
   {
    "name": "Sugar & The Radio Fire",
    "mbid": "273c4ed0-4fd3-4e23-b234-cfa1fd63591a",
-   "member": false,
+   "member": true,
    "ended": false
   },
   {
    "name": "RADIO SOUL20",
    "mbid": "a9423fad-c1c0-47f6-8d0f-24e260e376f9",
-   "member": false,
+   "member": true,
    "ended": false
   }
  ],

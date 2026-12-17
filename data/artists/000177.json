@@ -1075,19 +1075,19 @@
   {
    "name": "Project Yamato 2199",
    "mbid": "c91cf551-028c-4c21-bdac-4d41425b4c2b",
-   "member": false,
+   "member": true,
    "ended": false
   },
   {
    "name": "LR harmony",
    "mbid": "523a49c9-906f-4bac-a4e9-1e458811aaa2",
-   "member": false,
+   "member": true,
    "ended": false
   },
   {
    "name": "M.A.R.Y. 4 TUNES",
    "mbid": "9ffdfbde-292e-4b6c-9fa9-42ba7511d5c7",
-   "member": false,
+   "member": true,
    "ended": false
   }
  ],

@@ -986,7 +986,7 @@
   {
    "name": "バナナジュース",
    "mbid": "8162acc4-c74d-4df0-b26d-6c2b9fcb5190",
-   "member": false,
+   "member": true,
    "ended": false
   }
  ],

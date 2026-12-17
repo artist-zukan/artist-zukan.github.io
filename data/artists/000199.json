@@ -1537,13 +1537,13 @@
   {
    "name": "メガネツインズ",
    "mbid": "bf939291-e1e6-42e7-8151-7e141ee7d83d",
-   "member": false,
+   "member": true,
    "ended": false
   },
   {
    "name": "RADIO BLOSSOMS",
    "mbid": "6ef64bff-a542-44d2-97ce-802e1589cf68",
-   "member": false,
+   "member": true,
    "ended": false
   }
  ],

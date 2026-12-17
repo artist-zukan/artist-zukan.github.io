@@ -1251,13 +1251,13 @@
   {
    "name": "オフコース",
    "mbid": "fd7aa6ad-9ecc-47d5-9cd6-446a578de6bc",
-   "member": false,
+   "member": true,
    "ended": true
   },
   {
    "name": "オフコース",
    "mbid": "fd7aa6ad-9ecc-47d5-9cd6-446a578de6bc",
-   "member": false,
+   "member": true,
    "ended": true
   }
  ],

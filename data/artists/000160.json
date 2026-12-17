@@ -4652,7 +4652,7 @@
   {
    "name": "グレープ",
    "mbid": "dd6d7db8-273b-453a-8cac-389908a8509e",
-   "member": false,
+   "member": true,
    "ended": true
   }
  ],

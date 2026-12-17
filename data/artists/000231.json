@@ -1725,7 +1725,7 @@
   {
    "name": "Radio Kamones",
    "mbid": "9e07272d-b927-4317-b540-f2933883d1eb",
-   "member": false,
+   "member": true,
    "ended": false
   }
  ],

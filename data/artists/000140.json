@@ -1840,43 +1840,43 @@
   {
    "name": "UNICORN",
    "mbid": "57fb3a95-f283-4b6c-b1ca-7d4db54eb210",
-   "member": false,
+   "member": true,
    "ended": false
   },
   {
    "name": "THE BAND HAS NO NAME",
    "mbid": "1b38991a-da4f-4e51-8b5e-0925cd3d1410",
-   "member": false,
+   "member": true,
    "ended": false
   },
   {
    "name": "地球三兄弟",
    "mbid": "7ed63db4-69d2-461c-ab81-937b23c36652",
-   "member": false,
+   "member": true,
    "ended": false
   },
   {
    "name": "ULTIMATE LAZY for MAZINGER",
    "mbid": "f79e12bc-6401-4caa-b43b-5947ed22b94f",
-   "member": false,
+   "member": true,
    "ended": false
   },
   {
    "name": "レディオカリー",
    "mbid": "d387bf21-f248-47f8-8847-698265051097",
-   "member": false,
+   "member": true,
    "ended": false
   },
   {
    "name": "カーリングシトーンズ",
    "mbid": "e0f5a301-943e-4436-9c5b-e206903f87b6",
-   "member": false,
+   "member": true,
    "ended": false
   },
   {
    "name": "サンフジンズ",
    "mbid": "2632f0a8-d492-4e5c-a579-f816ba67ba87",
-   "member": false,
+   "member": true,
    "ended": false
   }
  ],

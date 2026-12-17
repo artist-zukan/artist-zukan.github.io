@@ -4054,31 +4054,31 @@
   {
    "name": "BAHO",
    "mbid": "2eb27d10-13ec-4cdf-8582-fbb2504b5111",
-   "member": false,
+   "member": true,
    "ended": false
   },
   {
    "name": "Moo-Gie Maraidle",
    "mbid": "96e46fec-97dd-44a1-befb-96790c4b15d5",
-   "member": false,
+   "member": true,
    "ended": false
   },
   {
    "name": "PINK CLOUD",
    "mbid": "7407f09a-1107-4af5-95d6-65bdbf1a49ff",
-   "member": false,
+   "member": true,
    "ended": false
   },
   {
    "name": "PSYCHEDELIX",
    "mbid": "5bdc814b-fc92-4571-9349-82022bd132c2",
-   "member": false,
+   "member": true,
    "ended": false
   },
   {
    "name": "Char, Bogert, & Appice",
    "mbid": "a489c66a-aa05-4e12-8f64-1ea1b69c185f",
-   "member": false,
+   "member": true,
    "ended": false
   }
  ],

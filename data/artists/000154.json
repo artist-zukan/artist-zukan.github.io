@@ -2118,13 +2118,13 @@
   {
    "name": "DaiKichi〜大吉〜",
    "mbid": "591c5dc4-b723-4e32-a24b-d9db734d10ec",
-   "member": false,
+   "member": true,
    "ended": false
   },
   {
    "name": "Rockin' MaMa",
    "mbid": "5b5889d7-e320-4018-a073-a29d248cf4d0",
-   "member": false,
+   "member": true,
    "ended": false
   }
  ],

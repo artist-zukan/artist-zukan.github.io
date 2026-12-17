@@ -129,19 +129,19 @@
   {
    "name": "SHOW‐YA",
    "mbid": "78e967d0-06f3-4f79-965d-6e30444ee541",
-   "member": false,
+   "member": true,
    "ended": true
   },
   {
    "name": "SHOW‐YA",
    "mbid": "78e967d0-06f3-4f79-965d-6e30444ee541",
-   "member": false,
+   "member": true,
    "ended": false
   },
   {
    "name": "西寺実",
    "mbid": "f752a55c-60b9-4ad4-97db-a8356ee5e011",
-   "member": false,
+   "member": true,
    "ended": false
   }
  ],

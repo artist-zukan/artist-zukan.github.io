@@ -1344,7 +1344,7 @@
   {
    "name": "安全地帯",
    "mbid": "c9966482-268c-4a30-b951-7eb72b539268",
-   "member": false,
+   "member": true,
    "ended": false
   }
  ],

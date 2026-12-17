@@ -1988,25 +1988,25 @@
   {
    "name": "OxT",
    "mbid": "fd914094-6fb6-4ece-ae9a-20ee27ba9e7f",
-   "member": false,
+   "member": true,
    "ended": false
   },
   {
    "name": "Sound Schedule",
    "mbid": "35da72ec-71d1-4d75-a397-946a909dbd0d",
-   "member": false,
+   "member": true,
    "ended": false
   },
   {
    "name": "アイベヤ",
    "mbid": "ecfd75f9-f9b0-4018-916a-1b5d26097f9d",
-   "member": false,
+   "member": true,
    "ended": false
   },
   {
    "name": "アニサマ2024出演アーティスト DAY1",
    "mbid": "8bf6651c-30e8-4525-9657-d27d31809184",
-   "member": false,
+   "member": true,
    "ended": false
   }
  ],

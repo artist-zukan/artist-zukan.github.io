@@ -806,13 +806,13 @@
   {
    "name": "sweetbox",
    "mbid": "6a987199-99f9-4531-960f-16e18002bd80",
-   "member": false,
+   "member": true,
    "ended": true
   },
   {
    "name": "RADIO MONKEES",
    "mbid": "8adfbad6-6358-42aa-9cc2-a83afe87b0ea",
-   "member": false,
+   "member": true,
    "ended": false
   }
  ],
