@@ -27,6 +27,20 @@ const Row = ({ a, hit }) => (
     <span className="grow"><b>{a.n}</b><small>{sub(a)}</small>{hit && <small className="hit">{hit}</small>}</span><Icon name="next" />
   </Link></li>
 )
+// 一覧の見せ方: 名前を読む「リスト」と、写真が並ぶ「タイル」。選んだほうを、この端末で覚えておく
+const Tile = ({ a }) => (
+  <li><Link to={`artist/${a.i}/`} className="cube" onOpen={morph}><Avatar id={a.i} name={a.n} icon={a.v} size="cube" /><b>{a.n}</b></Link></li>
+)
+const keep = { get: () => { try { return localStorage.getItem('view') === 'tile' } catch { return false } }, set: (v) => { try { localStorage.setItem('view', v ? 'tile' : 'list') } catch { /* 保存できない環境 */ } } }
+function useTiles(hydrating) {
+  const [tiles, setTiles] = useState(() => (hydrating ? false : keep.get()))
+  useEffect(() => { if (hydrating) setTiles(keep.get()) }, [])
+  return [tiles, (v) => { keep.set(v); setTiles(v) }]
+}
+const ViewSwitch = ({ tiles, onChange }) => (
+  <div className="switch" role="group" aria-label="並べ方">{[[false, 'rows', 'リスト'], [true, 'tiles', 'タイル']].map(([v, icon, label]) => (
+    <button key={icon} type="button" aria-pressed={tiles === v} onClick={() => onChange(v)}><Icon name={icon} size={18} />{label}</button>))}</div>
+)
 const Empty = ({ icon, title, text, children }) => (
   <div className="card empty"><span className="av av-m plain"><Icon name={icon} size={26} /></span><h3>{title}</h3><p>{text}</p>{children}</div>
 )
@@ -172,6 +186,7 @@ export function Home({ data, hydrating }) {
   const [loaded, failed] = useIndex()
   const all = loaded ?? (hydrating ? null : indexNow() ?? null)
   const [f, setF] = useState(() => (hydrating ? BLANK : fromURL()))
+  const [tiles, setTiles] = useTiles(hydrating)
   const [show, setShow] = useState(() => (hydrating ? 40 : history.state?.show ?? 40))
   useEffect(() => { if (hydrating) { setF(fromURL()); setShow(history.state?.show ?? 40) } }, [])
   const set = (patch) => {
@@ -193,6 +208,7 @@ export function Home({ data, hydrating }) {
   }, [all, f])
   const rows = list ?? (filtering || f.sort !== 'new' ? [] : data.list)
   const total = list ? list.length : data.total
+  const shown = tiles ? show * 1.5 : show
   return (
     <main className="page">
       <form role="search" className="searchbar" onSubmit={(e) => { e.preventDefault(); document.activeElement?.blur() }}>
@@ -241,14 +257,14 @@ export function Home({ data, hydrating }) {
           <NewsList items={data.news} withDate /><Link to="new/" className="btn wide more">新作をもっと見る</Link></section>}
       </>}
       <section aria-label="アーティスト一覧">
-        <div className="head"><h2>{filtering ? '見つかった人' : 'アーティスト一覧'}</h2><span className="count" aria-live="polite">{total}組</span></div>
-        <ul className="list">{rows.slice(0, show).map((a) => <Row key={a.i} a={a} hit={f.q && talk(a).includes(hira(f.q)) ? a.t?.join('・') || 'この人の記事や言葉に一致' : a.t?.join('・')} />)}</ul>
+        <div className="head"><h2>{filtering ? '見つかった人' : 'アーティスト一覧'} <span className="count" aria-live="polite">{total}組</span></h2><ViewSwitch tiles={tiles} onChange={setTiles} /></div>
+        {tiles ? <ul className="cubes">{rows.slice(0, shown).map((a) => <Tile key={a.i} a={a} />)}</ul> : <ul className="list">{rows.slice(0, show).map((a) => <Row key={a.i} a={a} hit={f.q && talk(a).includes(hira(f.q)) ? a.t?.join('・') || 'この人の記事や言葉に一致' : a.t?.join('・')} />)}</ul>}
         {!list && !rows.length && data.total > 0 && <p className="note">{failed ? '一覧を読み込めませんでした。通信を確認して、ページを開き直してください。' : '読み込んでいます…'}</p>}
         {list && !list.length && (filtering
           ? <Empty icon="search" title="見つかりませんでした" text="ひらがなやローマ字に変えるか、名前の一部だけで探してみてください。">
               <button type="button" className="btn main" onClick={() => set(BLANK)}>条件をリセット</button></Empty>
           : <Empty icon="note" title="まだ登録がありません" text="最初の収集が終わると、ここに並びます。" />)}
-        {total > show && <button type="button" className="btn wide" disabled={!list} onClick={more}>もっと見る</button>}
+        {total > shown && <button type="button" className="btn wide" disabled={!list} onClick={more}>もっと見る</button>}
       </section>
       {site.updated && <p className="note">{site.updated.replaceAll('-', '/')} 更新　毎日少しずつ増えています</p>}
     </main>
@@ -415,14 +431,16 @@ export function Artist({ data: a }) {
   )
 }
 
-export function Favorites() {
+export function Favorites({ hydrating }) {
+  const [tiles, setTiles] = useTiles(hydrating)
   const [all, failed] = useIndex(), ids = useFavs()
   const list = all && ids.map((i) => all.find((a) => a.i === i)).filter(Boolean)
   return (
     <main className="page"><section>
       {failed ? <p className="note">一覧を読み込めませんでした。通信を確認して、ページを開き直してください。</p>
         : !list ? <p className="note">読み込んでいます…</p>
-        : list.length ? <ul className="list">{list.map((a) => <Row key={a.i} a={a} />)}</ul>
+        : list.length ? <><div className="head"><span className="count">{list.length}組</span><ViewSwitch tiles={tiles} onChange={setTiles} /></div>
+          {tiles ? <ul className="cubes">{list.map((a) => <Tile key={a.i} a={a} />)}</ul> : <ul className="list">{list.map((a) => <Row key={a.i} a={a} />)}</ul>}</>
         : <Empty icon="heart" title="まだありません" text="アーティストのページでハートを押すと、ここに並びます。"><Link to="" className="btn main">さがしに行く</Link></Empty>}
       <p className="note">お気に入りは、この端末のブラウザにだけ保存されます。</p></section></main>
   )
