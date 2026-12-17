@@ -1,12 +1,12 @@
 {
  "id": 80,
  "name": "SAICO",
- "kana": "すずき さいこ",
- "roma": "SAICO",
+ "kana": "サイコ",
+ "roma": "Saiko Suzuki",
  "genres": [
   "ssw"
  ],
- "pref": null,
+ "pref": "宮城県",
  "qid": "Q3461614",
  "mbid": "43f01d75-1efb-4cfd-9954-fa9dd26e5ec0",
  "added": "2026-12-16",
@@ -1420,7 +1420,7 @@
    ]
   }
  ],
- "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e022ae82ad99f1df5f29a03647d",
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022ae82ad99f1df5f29a03647d",
  "links": [
   {
    "type": "official",
@@ -1441,9 +1441,13 @@
   {
    "type": "deezer",
    "url": "https://www.deezer.com/artist/5209662"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/SAICO"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "deezer_tried": "2026-12-16",
  "deezer_id": 5209662,
  "jp_titles": {},

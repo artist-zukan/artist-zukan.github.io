@@ -1,12 +1,12 @@
 {
  "id": 88,
  "name": "米倉利紀",
- "kana": "よねくらとしのり",
- "roma": "Yonekura Toshinori",
+ "kana": "よねくら としのり",
+ "roma": "Toshinori Yonekura",
  "genres": [
   "ssw"
  ],
- "pref": null,
+ "pref": "大阪府",
  "qid": "Q3543896",
  "mbid": "c7b5d567-cc03-4b92-a909-9131e21c5e24",
  "added": "2026-12-16",
@@ -19,60 +19,6 @@
     {
      "type": "apple",
      "url": "https://music.apple.com/jp/album/yellow-bear/1861668591"
-    }
-   ]
-  },
-  {
-   "title": "yone's BODY & SOUL",
-   "kind": "Album",
-   "date": "2025-03-24",
-   "links": [
-    {
-     "type": "spotify",
-     "url": "https://open.spotify.com/album/5mUIAfEdgftDvG4CEGewpg"
-    },
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/gb/album/1804641978"
-    },
-    {
-     "type": "mora",
-     "url": "https://mora.jp/package/43000008/A10302B0011540963W/"
-    },
-    {
-     "type": "deezer",
-     "url": "https://www.deezer.com/album/733353851"
-    },
-    {
-     "type": "tidal",
-     "url": "https://tidal.com/album/426392552"
-    }
-   ]
-  },
-  {
-   "title": "Single Collection I 1992-1996",
-   "kind": "Album",
-   "date": "2025-03-19",
-   "links": [
-    {
-     "type": "spotify",
-     "url": "https://open.spotify.com/album/09HgmyWQjMpf4B4pr1Ld4d"
-    },
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/gb/album/1804640063"
-    },
-    {
-     "type": "mora",
-     "url": "https://mora.jp/package/43000008/A10302B00115263485/"
-    },
-    {
-     "type": "deezer",
-     "url": "https://www.deezer.com/album/733281651"
-    },
-    {
-     "type": "tidal",
-     "url": "https://tidal.com/album/426369798"
     }
    ]
   },
@@ -284,17 +230,6 @@
    ]
   },
   {
-   "title": "sensitive sources",
-   "kind": "Album",
-   "date": "2009-10-21",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/sensitive-sources/1443272422"
-    }
-   ]
-  },
-  {
    "title": "Superwoman/Superman",
    "kind": "Single",
    "date": "2009-03-25",
@@ -302,6 +237,17 @@
     {
      "type": "apple",
      "url": "https://music.apple.com/jp/album/superwoman-superman-single/1445317593"
+    }
+   ]
+  },
+  {
+   "title": "sensitive sources",
+   "kind": "Album",
+   "date": "2009-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sensitive-sources/1443272422"
     }
    ]
   },
@@ -450,6 +396,33 @@
    ]
   },
   {
+   "title": "Single Collection I 1992-1996",
+   "kind": "Album",
+   "date": "2002-03-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/09HgmyWQjMpf4B4pr1Ld4d"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1804640063"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/A10302B00115263485/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/733281651"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/426369798"
+    }
+   ]
+  },
+  {
    "title": "roots of style",
    "kind": "Album",
    "date": "2002-03-13",
@@ -468,17 +441,6 @@
     {
      "type": "apple",
      "url": "https://music.apple.com/jp/album/yones-body-soul-ii/1804630359"
-    }
-   ]
-  },
-  {
-   "title": "passióne",
-   "kind": "Album",
-   "date": "2001-07-25",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/passi%C3%B3ne/1804627426"
     }
    ]
   },
@@ -611,6 +573,33 @@
     {
      "type": "apple",
      "url": "https://music.apple.com/jp/album/tsukitotaiyo-single/1804643802"
+    }
+   ]
+  },
+  {
+   "title": "yone's BODY & SOUL",
+   "kind": "Album",
+   "date": "1998-09-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5mUIAfEdgftDvG4CEGewpg"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1804641978"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/A10302B0011540963W/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/733353851"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/426392552"
     }
    ]
   },
@@ -820,6 +809,17 @@
    ]
   },
   {
+   "title": "passióne",
+   "kind": "Album",
+   "date": "1993-10-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/passi%C3%B3ne/1804627426"
+    }
+   ]
+  },
+  {
    "title": "きっとできないじっとしない",
    "kind": "Single",
    "date": "1993-09-25",
@@ -961,9 +961,13 @@
   {
    "type": "tidal",
    "url": "https://tidal.com/artist/29708060"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E7%B1%B3%E5%80%89%E5%88%A9%E7%B4%80"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "deezer_id": 67984,
  "icon": "https://cdn-images.dzcdn.net/images/artist/e92af5a88e2065c7b90933eb2df52bfe/250x250-000000-80-0-0.jpg",
  "deezer_tried": "2026-12-16",

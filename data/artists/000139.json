@@ -42,6 +42,17 @@
    "links": []
   },
   {
+   "title": "Bokutachino Shippai Doji Morita Best Collection",
+   "kind": "Album",
+   "date": "2003-03-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bokutachino-shippai-doji-morita-best-collection/1439290786"
+    }
+   ]
+  },
+  {
    "title": "たとえばぼくが死んだら",
    "kind": "Single",
    "date": "1993-10-10",
@@ -66,10 +77,43 @@
    "links": []
   },
   {
+   "title": "Wolf Boy",
+   "kind": "Album",
+   "date": "1983-11-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/wolf-boy/1439288909"
+    }
+   ]
+  },
+  {
    "title": "Nocturne 夜想曲",
    "kind": "Album",
    "date": "1982-11-20",
    "links": []
+  },
+  {
+   "title": "Nocturne",
+   "kind": "Album",
+   "date": "1982-11-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nocturne/1439287764"
+    }
+   ]
+  },
+  {
+   "title": "Tomoeno Tegami Doji Morita Jisenshu",
+   "kind": "Album",
+   "date": "1981-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tomoeno-tegami-doji-morita-jisenshu/1439290125"
+    }
+   ]
   },
   {
    "title": "ラスト・ワルツ un deux trois",
@@ -78,10 +122,43 @@
    "links": []
   },
   {
+   "title": "Last Waltz",
+   "kind": "Album",
+   "date": "1980-11-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/last-waltz/1439288748"
+    }
+   ]
+  },
+  {
    "title": "東京カテドラル聖マリア大聖堂録音盤",
    "kind": "Album",
    "date": "1978-11-01",
    "links": []
+  },
+  {
+   "title": "Tokyo Cathedral Saint Mary Live",
+   "kind": "Album",
+   "date": "1978-11-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tokyo-cathedral-saint-mary-live/1439288395"
+    }
+   ]
+  },
+  {
+   "title": "Celluloid No Shoujo",
+   "kind": "Single",
+   "date": "1978-03-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/celluloid-no-shoujo-single/1716541802"
+    }
+   ]
   },
   {
    "title": "a Boy ボーイ",
@@ -90,16 +167,71 @@
    "links": []
   },
   {
+   "title": "A Boy",
+   "kind": "Album",
+   "date": "1977-12-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/a-boy/1439283332"
+    }
+   ]
+  },
+  {
    "title": "マザー・スカイ",
    "kind": "Album",
    "date": "1976-11-21",
    "links": []
   },
   {
+   "title": "Mother Sky",
+   "kind": "Album",
+   "date": "1976-11-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mother-sky/1439288245"
+    }
+   ]
+  },
+  {
+   "title": "Bokutachino Shippai",
+   "kind": "Single",
+   "date": "1976-11-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bokutachino-shippai-single/1716543779"
+    }
+   ]
+  },
+  {
    "title": "GOOD BYEグッド・バイ",
    "kind": "Album",
    "date": "1975-11-21",
    "links": []
+  },
+  {
+   "title": "Sayonara Bokuno Tomodachi",
+   "kind": "Single",
+   "date": "1975-10-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sayonara-bokuno-tomodachi-single/1716543822"
+    }
+   ]
+  },
+  {
+   "title": "Good-bye",
+   "kind": "Album",
+   "date": "1975-10-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/good-bye/1439288391"
+    }
+   ]
   }
  ],
  "links": [
@@ -108,11 +240,175 @@
    "url": "http://www.gogorocket.jp/doji/h/"
   },
   {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/2X6ievxZC17kNuvn1LN5Q6"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/272153401"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E6%A3%AE%E7%94%B0%E7%AB%A5%E5%AD%90"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "deezer_tried": "2026-12-16",
- "apple_tried": "2026-12-17"
+ "apple_tried": "2026-12-17",
+ "submitted_links": [
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/2X6ievxZC17kNuvn1LN5Q6"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/272153401"
+  }
+ ],
+ "fixed": {
+  "name": "森田童子"
+ },
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a3bbfce0d8cb71bd0dea61e8",
+ "tracks": {
+  "1439290786": [
+   "ぼくたちの失敗",
+   "雨のクロール",
+   "淋しい雲",
+   "ぼくと観光バスに乗ってみませんか",
+   "君と淋しい風になる",
+   "ふるえているネ",
+   "ぼくが君の思い出になってあげよう",
+   "G線上にひとり",
+   "赤いダウンパーカー、ぼくのともだち",
+   "みんな夢でありました",
+   "たとえば ぼくが死んだら",
+   "ラスト・ワルツ",
+   "蒸留反応",
+   "ぼくは16角形",
+   "孤立無援の唄",
+   "ひとり遊び"
+  ],
+  "1439288909": [
+   "愛情練習(ロシアン・ルーレット)",
+   "ぼくを見つけてくれないかなァ",
+   "ぼくは流星になる",
+   "151680時間の夢",
+   "球根栽培の唄(ときわ荘にて録音)",
+   "ぼくのせいですか",
+   "憂鬱デス",
+   "狼少年・ウルフボーイ"
+  ],
+  "1439287764": [
+   "蒸留反応",
+   "淋しい猫",
+   "ぼくは16角形",
+   "麗子像",
+   "サナトリウム",
+   "船がくるぞ",
+   "孤立無援の唄",
+   "哀悼夜曲",
+   "ラスト・ワルツ"
+  ],
+  "1439290125": [
+   "菜の花あかり",
+   "逆光線",
+   "まぶしい夏",
+   "赤いダウンパーカー、ぼくのともだち",
+   "ニューヨークからの手紙 (1981 Jisenshu Version)",
+   "蒼き夜は",
+   "ふるえているネ",
+   "終曲のために 第3番 「友への手紙」 (1981 Jisenshu Version)",
+   "ラスト・ワルツ",
+   "早春にて (1981 Jisenshu Version)",
+   "ぼくたちの失敗",
+   "淋しい素描 (1981 Jisenshu Version)",
+   "雨のクロール (Live)",
+   "ぼくと観光バスに乗ってみませんか (Live)",
+   "さよならぼくのともだち (Live)",
+   "風さわぐ原地の中に (Live)"
+  ],
+  "1439288748": [
+   "赤いダウンパーカー、ぼくのともだち",
+   "菜の花あかり",
+   "海が死んでもいいョって鳴いている",
+   "グリーン大佐答えて下さい",
+   "みんな夢でありました",
+   "きれいに咲いた",
+   "たとえば ぼくが死んだら",
+   "ラスト・ワルツ"
+  ],
+  "1439288395": [
+   "地平線 (Live)",
+   "逆光線 (Live)",
+   "君は変わっちゃったネ (Live)",
+   "雨のクロール (Live)",
+   "ぼくと観光バスに乗ってみませんか (Live)",
+   "友よ泣かないのか (Live)",
+   "海を見たいと思った (Live)",
+   "センチメンタル通り (Live)",
+   "さよならぼくのともだち (Live)",
+   "風さわぐ原地の中に (Live)"
+  ],
+  "1716541802": [
+   "セルロイドの少女",
+   "蒼き夜は"
+  ],
+  "1439283332": [
+   "蒼き夜は",
+   "君と淋しい風になる",
+   "ふるえているネ",
+   "ぼくを見かけませんでしたか",
+   "セルロイドの少女",
+   "淋しい素描",
+   "ぼくが君の思い出になってあげよう",
+   "G線上にひとり",
+   "終曲のために 第3番 「友への手紙」"
+  ],
+  "1439288245": [
+   "ぼくたちの失敗",
+   "ぼくと観光バスに乗ってみませんか",
+   "伝書鳩",
+   "逆光線",
+   "ピラビタール",
+   "海を見たいと思った",
+   "男のくせに泣いてくれた",
+   "ニューヨークからの手紙",
+   "春爛漫",
+   "今日は奇蹟の朝です"
+  ],
+  "1716543779": [
+   "ぼくたちの失敗",
+   "ぼくと観光バスに乗ってみませんか"
+  ],
+  "1716543822": [
+   "さよならぼくのともだち",
+   "まぶしい夏"
+  ],
+  "1439288391": [
+   "早春にて",
+   "君は変わっちゃったネ",
+   "まぶしい夏",
+   "雨のクロール",
+   "地平線",
+   "センチメンタル通り",
+   "淋しい雲",
+   "たんごの節句",
+   "驟雨",
+   "さよならぼくのともだち"
+  ]
+ },
+ "album_names": {
+  "1439290786": "ぼくたちの失敗 森田童子ベストコレクション",
+  "1439288909": "狼少年 wolf boy",
+  "1439287764": "夜想曲",
+  "1439290125": "友への手紙 森田童子自選集",
+  "1439288748": "ラスト・ワルツ",
+  "1439288395": "東京カテドラル聖マリア大聖堂録音盤",
+  "1716541802": "セルロイドの少女",
+  "1439283332": "A BOY ボーイ",
+  "1439288245": "マザー・スカイ -きみは悲しみの青い空をひとりで飛べるか-",
+  "1716543779": "ぼくたちの失敗",
+  "1716543822": "さよならぼくのともだち",
+  "1439288391": "GOOD BYE グッドバイ"
+ }
 }

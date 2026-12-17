@@ -1,12 +1,12 @@
 {
  "id": 84,
- "name": "May’n",
+ "name": "May'n",
  "kana": "めいん",
- "roma": "May’n",
+ "roma": "May'n",
  "genres": [
   "ssw"
  ],
- "pref": null,
+ "pref": "愛知県",
  "qid": "Q259396",
  "mbid": "990ebd8c-34f1-4083-adaa-475ce7a9a4bf",
  "added": "2026-12-16",
@@ -1596,7 +1596,7 @@
  "links": [
   {
    "type": "official",
-   "url": "http://mayn.jp/"
+   "url": "https://mayn.jp/"
   },
   {
    "type": "official",
@@ -1619,12 +1619,16 @@
    "url": "https://www.instagram.com/mayn1021/"
   },
   {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@maynofficial"
+  },
+  {
    "type": "facebook",
    "url": "https://www.facebook.com/mayn.official"
   },
   {
    "type": "youtube",
-   "url": "https://www.youtube.com/user/MaynOfficial"
+   "url": "https://www.youtube.com/channel/UCA1W2vPEHkRbfRTEljBPK1w"
   },
   {
    "type": "spotify",
@@ -1649,9 +1653,13 @@
   {
    "type": "tidal",
    "url": "https://tidal.com/artist/13533396"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/May%27n"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "deezer_tried": "2026-12-16",
  "deezer_id": 58282972,
  "jp_titles": {},

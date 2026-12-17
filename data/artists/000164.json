@@ -7,7 +7,12 @@
  "works": [
   "Sing It"
  ],
- "submitted_links": [],
+ "submitted_links": [
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/cjlimusic/"
+  }
+ ],
  "fixed": {
   "name": "CJ Li",
   "kana": "しーじぇー りー"
@@ -131,11 +136,15 @@
  ],
  "links": [
   {
+   "type": "instagram",
+   "url": "https://www.instagram.com/cjlimusic/"
+  },
+  {
    "type": "apple",
    "url": "https://music.apple.com/jp/artist/160888413"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "deezer_tried": "2026-12-16",
  "tracks": {
   "1711312790": [

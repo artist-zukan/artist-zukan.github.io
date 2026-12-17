@@ -72,6 +72,17 @@
    ]
   },
   {
+   "title": "人誑し / ひとたらし",
+   "kind": "Album",
+   "date": "2026-04-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hitotarashi/6775422354"
+    }
+   ]
+  },
+  {
    "title": "HITOTARASHI",
    "kind": "Album",
    "date": "2026-04-03",
@@ -164,7 +175,7 @@
    "links": []
   },
   {
-   "title": "Gohan Misoshiru Nori Otsukemono Tamagoyaki (feat. Umeboshi)",
+   "title": "ごはん味噌汁海苔お漬物卵焼き feat. 梅干し",
    "kind": "EP",
    "date": "2021-09-15",
    "links": [
@@ -253,7 +264,7 @@
    "links": []
   },
   {
-   "title": "Yin Yang",
+   "title": "Yin Yang(イヤン)/涙をぶっとばせ!!/おいしい秘密",
    "kind": "Single",
    "date": "2013-03-13",
    "links": [
@@ -281,7 +292,7 @@
    "links": []
   },
   {
-   "title": "Marching Towards Tomorrow",
+   "title": "明日へのマーチ / Let's try again ～kuwata keisuke ver.～ / ハダカ DE 音頭 ～祭りだ!! Naked～",
    "kind": "Single",
    "date": "2011-08-17",
    "links": [
@@ -309,7 +320,7 @@
    "links": []
   },
   {
-   "title": "Honto wa Kowai Ai to Romannce",
+   "title": "本当は怖い愛とロマンス",
    "kind": "Single",
    "date": "2010-08-25",
    "links": [
@@ -326,7 +337,7 @@
    "links": []
   },
   {
-   "title": "Kimi ni Sayonara wo",
+   "title": "君にサヨナラを",
    "kind": "EP",
    "date": "2009-12-09",
    "links": [
@@ -360,7 +371,7 @@
    "links": []
   },
   {
-   "title": "Darling",
+   "title": "ダーリン",
    "kind": "Single",
    "date": "2007-12-05",
    "links": [
@@ -377,7 +388,7 @@
    "links": []
   },
   {
-   "title": "Kaze no Uta wo Kikasete",
+   "title": "風の詩を聴かせて",
    "kind": "Single",
    "date": "2007-08-22",
    "links": [
@@ -394,7 +405,7 @@
    "links": []
   },
   {
-   "title": "Ashita Harerukana",
+   "title": "明日晴れるかな",
    "kind": "Single",
    "date": "2007-05-16",
    "links": [
@@ -433,7 +444,7 @@
    "links": []
   },
   {
-   "title": "Tokyo",
+   "title": "東京",
    "kind": "EP",
    "date": "2002-06-26",
    "links": [
@@ -450,7 +461,7 @@
    "links": []
   },
   {
-   "title": "Shiroi Koibitotachi",
+   "title": "白い恋人達",
    "kind": "Single",
    "date": "2001-10-24",
    "links": [
@@ -467,7 +478,7 @@
    "links": []
   },
   {
-   "title": "Naminori Johnny",
+   "title": "波乗りジョニー",
    "kind": "Single",
    "date": "2001-07-04",
    "links": [
@@ -490,7 +501,7 @@
    "links": []
   },
   {
-   "title": "Matsuri no Ato",
+   "title": "祭りのあと",
    "kind": "Single",
    "date": "1994-10-31",
    "links": [
@@ -524,7 +535,7 @@
    "links": []
   },
   {
-   "title": "Tsuki",
+   "title": "月",
    "kind": "Single",
    "date": "1994-08-24",
    "links": [
@@ -541,7 +552,7 @@
    "links": []
   },
   {
-   "title": "Mayonaka no Dandy",
+   "title": "真夜中のダンディー",
    "kind": "Single",
    "date": "1993-10-06",
    "links": [
@@ -584,13 +595,7 @@
    ]
   },
   {
-   "title": "いつか何処かで(I FEEL THE ECHO)",
-   "kind": "Single",
-   "date": "1988-03-16",
-   "links": []
-  },
-  {
-   "title": "Ituska Dokokade (I Feel the Echo)",
+   "title": "いつか何処かで（I FEEL THE ECHO）",
    "kind": "Single",
    "date": "1988-03-16",
    "links": [
@@ -601,13 +606,19 @@
    ]
   },
   {
+   "title": "いつか何処かで(I FEEL THE ECHO)",
+   "kind": "Single",
+   "date": "1988-03-16",
+   "links": []
+  },
+  {
    "title": "悲しい気持ち（JUST A MAN IN LOVE）",
    "kind": "Single",
    "date": "1987-10-06",
    "links": []
   },
   {
-   "title": "Kanashii Kimochi (Just a Man in Love)",
+   "title": "悲しい気持ち（JUST A MAN IN LOVE）",
    "kind": "Single",
    "date": "1987-10-06",
    "links": [
@@ -645,7 +656,7 @@
    "url": "https://ja.wikipedia.org/wiki/%E6%A1%91%E7%94%B0%E4%BD%B3%E7%A5%90"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "deezer_tried": "2026-12-16",
  "deezer_id": 6064188,
  "jp_titles": {
