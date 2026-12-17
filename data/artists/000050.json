@@ -334,31 +334,31 @@
   {
    "name": "JZEIL",
    "mbid": "d4f29ecc-e764-426e-90a9-2427cabe3080",
-   "member": false,
+   "member": true,
    "ended": true
   },
   {
    "name": "BREAKERZ",
    "mbid": "6d6dbe98-9de8-4c02-83e4-ea28c45d930f",
-   "member": false,
+   "member": true,
    "ended": false
   },
   {
    "name": "OSLT BAND",
    "mbid": "b0dc8d16-8d0a-472c-adbc-cc6198786999",
-   "member": false,
+   "member": true,
    "ended": false
   },
   {
    "name": "BUSHI★7",
    "mbid": "ee8cf067-7259-4283-be06-d3cabd624b9f",
-   "member": false,
+   "member": true,
    "ended": false
   },
   {
    "name": "HALLOWEEN JUNKY ORCHESTRA",
    "mbid": "16f7da31-5798-4b0a-abac-ee22ae1b963a",
-   "member": false,
+   "member": true,
    "ended": false
   }
  ],

@@ -565,13 +565,13 @@
   {
    "name": "B’z",
    "mbid": "20172e89-b8a5-4675-bd79-792d50d846a9",
-   "member": false,
+   "member": true,
    "ended": false
   },
   {
    "name": "Inaba/Salas",
    "mbid": "09019044-116c-4099-b123-69149b5f045f",
-   "member": false,
+   "member": true,
    "ended": false
   }
  ],

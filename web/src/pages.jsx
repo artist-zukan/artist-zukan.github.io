@@ -389,7 +389,7 @@ export function Request() {
 
 export function Artist({ data: a }) {
   const { site } = useContext(Nav)
-  const [sheet, setSheet] = useState(null), [insta, setInsta] = useState(false), [every, setEvery] = useState(false)
+  const [sheet, setSheet] = useState(null), [insta, setInsta] = useState(false), [every, setEvery] = useState(false), [ties, setTies] = useState(false)
   const fav = useFavs().includes(a.id)
   const subs = a.links.filter((l) => l.g === 'サブスク'), links = a.links.filter((l) => l.g !== 'サブスク')
   const twice = (t) => links.filter((l) => l.t === t).length > 1
@@ -422,10 +422,10 @@ export function Artist({ data: a }) {
         {a.note && <div className="card voice"><p>{a.note}</p><p className="note">編集部のひとこと</p></div>}
         {a.arts?.map((x) => <Out key={x.u} href={x.u} className="card row"><Icon name="book" /><span className="grow"><b>{x.t}</b><small>{[x.m, x.y && `${x.y}年`].filter(Boolean).join(' ・ ')}</small></span><Icon name="next" /></Out>)}
       </div></section>}
-      {a.units?.length > 0 && <section><h2>つながり</h2><div className="stack">{a.units.map((u) => (u.p && !u.l.length
+      {a.units?.length > 0 && <section><h2>つながり</h2><div className="stack">{(ties ? a.units : a.units.slice(0, 6)).map((u) => (u.p && !u.l.length
         ? <Link key={u.n} to={`artist/${u.p}/`} className="card row" onOpen={morph}><Avatar id={u.p} name={u.n} icon="" size="s" /><span className="grow"><b>{u.n}</b><small>{u.d}</small></span><Icon name="next" /></Link>
         : <div key={u.n} className="card voice"><p><b>{u.n}</b></p>{u.d && <p>{u.d}</p>}
-          <div className="wraps">{u.p && <Link to={`artist/${u.p}/`} className="chip" onOpen={morph}>{u.n}のページへ</Link>}{u.l.map((l) => <Out key={l.u} href={l.u} className="chip">{l.l}</Out>)}</div></div>))}</div></section>}
+          <div className="wraps">{u.p && <Link to={`artist/${u.p}/`} className="chip" onOpen={morph}>{u.n}のページへ</Link>}{u.l.map((l) => <Out key={l.u} href={l.u} className="chip">{l.l}</Out>)}</div></div>))}{!ties && a.units.length > 6 && <button type="button" className="btn wide" onClick={() => setTies(true)}>残り{a.units.length - 6}組を見る</button>}</div></section>}
       {(e.spotify || e.youtube || e.instagram) && <section><h2>まずは聴いてみる</h2>
         <div className="embeds">
           {e.spotify && <iframe title="Spotifyプレーヤー" loading="lazy" height="352" src={`https://open.spotify.com/embed/artist/${e.spotify}`} allow="encrypted-media; fullscreen" />}

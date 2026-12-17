@@ -821,19 +821,19 @@
   {
    "name": "THE YELLOW MONKEY",
    "mbid": "889c9e81-d4c0-4963-99af-66581b266b68",
-   "member": false,
+   "member": true,
    "ended": true
   },
   {
    "name": "THE YELLOW MONKEY",
    "mbid": "889c9e81-d4c0-4963-99af-66581b266b68",
-   "member": false,
+   "member": true,
    "ended": false
   },
   {
    "name": "J.K.RADIOFISH",
    "mbid": "5f8a8cc3-c360-488f-9967-ff95d8435d3a",
-   "member": false,
+   "member": true,
    "ended": false
   }
  ],

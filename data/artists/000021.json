@@ -385,25 +385,25 @@
   {
    "name": "Power Age",
    "mbid": "bd0cfd46-e4d5-47f3-bcd9-386b998b785b",
-   "member": false,
+   "member": true,
    "ended": true
   },
   {
    "name": "ももいろクローバーZ",
    "mbid": "3862143a-a878-4176-88d5-a0cfae83cdf6",
-   "member": false,
+   "member": true,
    "ended": true
   },
   {
    "name": "てんかすトリオ",
    "mbid": "5c0e51d5-cf9d-4e4f-8bec-1788fb50fb16",
-   "member": false,
+   "member": true,
    "ended": true
   },
   {
    "name": "桃黒亭一門",
    "mbid": "40c14334-fe4a-41fb-b550-0ad8c5fa4804",
-   "member": false,
+   "member": true,
    "ended": false
   }
  ],

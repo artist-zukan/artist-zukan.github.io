@@ -1197,13 +1197,13 @@
   {
    "name": "音羽ゆりかごから墓場まで会",
    "mbid": "520e903a-1a0f-4e17-ad9b-94453243614e",
-   "member": false,
+   "member": true,
    "ended": false
   },
   {
    "name": "PAROME",
    "mbid": "40906fb7-4224-4143-8dd7-6d0b5d58e12e",
-   "member": false,
+   "member": true,
    "ended": false
   }
  ],

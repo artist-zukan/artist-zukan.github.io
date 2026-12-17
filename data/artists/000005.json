@@ -1288,7 +1288,7 @@
   {
    "name": "Peach & Apricot",
    "mbid": "b3e8cd5f-09fa-4215-98ef-acd580df7b66",
-   "member": false,
+   "member": true,
    "ended": false
   }
  ],

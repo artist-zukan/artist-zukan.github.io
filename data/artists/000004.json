@@ -1914,25 +1914,25 @@
   {
    "name": "I’ve",
    "mbid": "9eea0562-cb2c-4a61-8587-a6abcb2e6396",
-   "member": false,
+   "member": true,
    "ended": true
   },
   {
    "name": "Love Planet Five",
    "mbid": "a80831ff-49ea-449f-9a5f-6e08241a859b",
-   "member": false,
+   "member": true,
    "ended": false
   },
   {
    "name": "Outer",
    "mbid": "fed64c4b-4ccd-4ea4-b717-93cc5d6e7086",
-   "member": false,
+   "member": true,
    "ended": false
   },
   {
    "name": "I’ve Special Unit",
    "mbid": "a2e2359c-fd1b-46aa-9eb1-06f39245cec2",
-   "member": false,
+   "member": true,
    "ended": false
   }
  ],

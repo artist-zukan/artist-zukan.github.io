@@ -1293,7 +1293,7 @@
   {
    "name": "ZOCX",
    "mbid": "9f57d9af-f3a4-436f-80e7-79c3b86c46ab",
-   "member": false,
+   "member": true,
    "ended": false
   }
  ],

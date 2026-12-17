@@ -2035,7 +2035,7 @@
   {
    "name": "Radio Darlings",
    "mbid": "23c50eb0-d6c6-41c9-8ada-b869744d4c0b",
-   "member": false,
+   "member": true,
    "ended": false
   }
  ],

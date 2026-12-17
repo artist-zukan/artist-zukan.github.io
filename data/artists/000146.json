@@ -1655,7 +1655,7 @@
   {
    "name": "Radio Bestsellers",
    "mbid": "35ba5f4d-c8f6-4057-a049-d27c3e299c12",
-   "member": false,
+   "member": true,
    "ended": false
   }
  ],

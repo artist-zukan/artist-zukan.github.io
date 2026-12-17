@@ -2269,7 +2269,7 @@
   {
    "name": "Astronauts",
    "mbid": "0d388f5b-dda8-4e78-9a21-18ea26e09d01",
-   "member": false,
+   "member": true,
    "ended": false
   }
  ],

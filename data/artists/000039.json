@@ -1104,13 +1104,13 @@
   {
    "name": "delofamilia",
    "mbid": "9cccfd62-1550-4aa3-8fa9-1d4fcec3c35b",
-   "member": false,
+   "member": true,
    "ended": false
   },
   {
    "name": "東京酒吐座",
    "mbid": "a26f7ca4-d14c-408b-9f9c-c8d847286bd0",
-   "member": false,
+   "member": true,
    "ended": true
   }
  ],

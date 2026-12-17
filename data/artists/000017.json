@@ -507,7 +507,7 @@
   {
    "name": "D&D",
    "mbid": "6613f58a-4a84-4b72-9eee-fd396c658807",
-   "member": false,
+   "member": true,
    "ended": true
   }
  ],

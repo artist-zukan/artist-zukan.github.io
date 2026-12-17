@@ -623,7 +623,7 @@
   {
    "name": "POSSESSION=80.2 POR CENTO",
    "mbid": "6c25ac2f-2c9f-4cbb-82b8-8018c39777d3",
-   "member": false,
+   "member": true,
    "ended": false
   }
  ],

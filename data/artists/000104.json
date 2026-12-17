@@ -1067,7 +1067,7 @@
   {
    "name": "ザ・プールサイド",
    "mbid": "c8f02519-3344-436c-8bd2-cf61228e9b24",
-   "member": false,
+   "member": true,
    "ended": false
   }
  ],

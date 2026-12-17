@@ -813,13 +813,13 @@
   {
    "name": "SUGAR BABE",
    "mbid": "08614e29-9470-4547-9d2c-d13287727173",
-   "member": false,
+   "member": true,
    "ended": true
   },
   {
    "name": "ティン・パン・アレー",
    "mbid": "21914c00-4e74-48e8-9f58-15b4af1b38d8",
-   "member": false,
+   "member": true,
    "ended": false
   }
  ],

@@ -3122,25 +3122,25 @@
   {
    "name": "CorLeonis",
    "mbid": "d687a73d-a5e9-4d4b-8c68-3449f034785f",
-   "member": false,
+   "member": true,
    "ended": false
   },
   {
    "name": "いのちここのつ",
    "mbid": "1cf03898-e435-4a6b-a4b3-768072148b36",
-   "member": false,
+   "member": true,
    "ended": true
   },
   {
    "name": "binaria",
    "mbid": "282713c0-97eb-4dc8-a839-5fa212c38527",
-   "member": false,
+   "member": true,
    "ended": false
   },
   {
    "name": "mamenoi",
    "mbid": "21e04b92-3735-4e7a-929b-9049a7b5593f",
-   "member": false,
+   "member": true,
    "ended": false
   }
  ],

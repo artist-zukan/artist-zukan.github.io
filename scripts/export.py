@@ -50,6 +50,12 @@ def in_order(c):
     c = {k: list(v) if isinstance(v, list) else [v] for k, v in c.items() if v}
     if c.get("作詞") and c.get("作詞") == c.get("作曲"):
         c["作詞・作曲"] = list(dict.fromkeys([*c.pop("作詞"), *c.get("作詞・作曲", [])])); c.pop("作曲")
+    both = set(c.get("作詞・作曲", []))      # 「作詞・作曲」に名前があれば、作詞・作曲それぞれには重ねて出さない
+    for k in ("作詞", "作曲"):
+        if k in c:
+            c[k] = [n for n in c[k] if n not in both]
+            if not c[k]:
+                c.pop(k)
     return [[k, c[k]] for k in sorted(c, key=lambda k: ROLE_ORDER.index(k) if k in ROLE_ORDER else 99)]
 
 
@@ -104,8 +110,13 @@ def relate(arts, pages):
                     if ids.get(n) in by_mbid:
                         jobs.setdefault(ids[n], {})[k] = 1
         for m, ks in jobs.items():
-            b, job = by_mbid[m], "・".join(sorted(ks, key=lambda k: ROLE_ORDER.index(k) if k in ROLE_ORDER else 99)[:3])
-            tie(a, b, f"{a['name']}さんの作品で{job}"); tie(b, a, f"{a['name']}さんの作品で{job}")
+            b, song = by_mbid[m], [k for k in ("作詞", "作曲", "作詞・作曲") if k in ks]
+            made = "作詞・作曲" if len(song) > 1 else song[0] if song else ""
+            rest = "・".join(sorted(set(ks) - set(song), key=lambda k: ROLE_ORDER.index(k) if k in ROLE_ORDER else 99)[:3])
+            if made:        # 提供した曲も、カバーも含む
+                tie(a, b, f"歌った曲の{made}"); tie(b, a, f"{made}した曲を歌っている")
+            if rest:
+                tie(a, b, f"作品で{rest}を担当"); tie(b, a, f"この人の作品で{rest}を担当")
     return {k: {b: list(dict.fromkeys(ts))[:2] for b, ts in v.items()} for k, v in out.items()}
 
 
@@ -118,12 +129,12 @@ def units(a, pages, ties=None, mbids=None):
             add_link(ls, x, "official")
         out.append({"n": u["name"], "d": u.get("about", ""), "l": slim(ls), **({"p": pages[norm(u["page"])]} if norm(u.get("page")) in pages else {})})
     have = {norm(x["n"]) for x in out} | {norm(a["name"])}
-    for b in a.get("bands", []):
+    for b in sorted(a.get("bands", []), key=lambda b: b["ended"]):
         if norm(b["name"]) not in have:
             have.add(norm(b["name"]))
             p = (mbids or {}).get(b["mbid"]) or pages.get(norm(b["name"]) if len(norm(b["name"])) >= 5 else "")
             out.append({"n": b["name"], "d": ("メンバーとして参加" if b["member"] else "メンバー") + ("（過去）" if b["ended"] else ""), "l": [], **({"p": p} if p else {})})
-    for i, text in sorted((ties or {}).items(), key=lambda x: -len(x[1]))[:12]:
+    for i, text in sorted((ties or {}).items(), key=lambda x: -len(x[1]))[:30]:
         if norm(text[0]) not in have:
             out.append({"n": text[0], "d": "、".join(text[1:]), "l": [], "p": i})
     return out

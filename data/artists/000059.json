@@ -925,61 +925,61 @@
   {
    "name": "MAD CATZ",
    "mbid": "1b5ff465-a112-4146-9e46-27046a3b6ad2",
-   "member": false,
+   "member": true,
    "ended": true
   },
   {
    "name": "NMB48",
    "mbid": "e3e715b3-2e88-4902-869c-131f4e9a5c01",
-   "member": false,
+   "member": true,
    "ended": true
   },
   {
    "name": "チームN",
    "mbid": "bbd7bd24-4824-4e87-a6c2-0fe41fccda70",
-   "member": false,
+   "member": true,
    "ended": true
   },
   {
    "name": "AKB48",
    "mbid": "be547bca-8718-4762-bf1b-34a3bdb4938f",
-   "member": false,
+   "member": true,
    "ended": true
   },
   {
    "name": "チームK",
    "mbid": "b8aa2e98-44e3-475a-8e9e-3fa077f2c22e",
-   "member": false,
+   "member": true,
    "ended": true
   },
   {
    "name": "AKB48 チームサプライズ",
    "mbid": "5aa85d7b-f665-40b0-8852-58ab75a7c821",
-   "member": false,
+   "member": true,
    "ended": true
   },
   {
    "name": "チームN",
    "mbid": "bbd7bd24-4824-4e87-a6c2-0fe41fccda70",
-   "member": false,
+   "member": true,
    "ended": true
   },
   {
    "name": "れなっち総選挙選抜",
    "mbid": "727f33ee-36cb-41cd-a79f-1b5014e75b55",
-   "member": false,
+   "member": true,
    "ended": false
   },
   {
    "name": "さやみるきー",
    "mbid": "b72c9e4b-b229-4bf5-85b6-78fc744aca10",
-   "member": false,
+   "member": true,
    "ended": false
   },
   {
    "name": "俺ら",
    "mbid": "223d7753-e7e3-49fc-8e15-486f19de9a29",
-   "member": false,
+   "member": true,
    "ended": false
   }
  ],

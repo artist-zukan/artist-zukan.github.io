@@ -2669,19 +2669,19 @@
   {
    "name": "東京事変",
    "mbid": "b3d0f168-cb34-47c6-8529-fc05d1fce3ee",
-   "member": false,
+   "member": true,
    "ended": true
   },
   {
    "name": "東京事変",
    "mbid": "b3d0f168-cb34-47c6-8529-fc05d1fce3ee",
-   "member": false,
+   "member": true,
    "ended": false
   },
   {
    "name": "東京事変",
    "mbid": "b3d0f168-cb34-47c6-8529-fc05d1fce3ee",
-   "member": false,
+   "member": true,
    "ended": false
   }
  ],

@@ -903,19 +903,19 @@
   {
    "name": "L’Arc〜en〜Ciel",
    "mbid": "62b61409-d13e-4281-9e3f-06941c2c5f5f",
-   "member": false,
+   "member": true,
    "ended": false
   },
   {
    "name": "VAMPS",
    "mbid": "3a6888b1-d520-406e-afc0-bd2e8b289ce7",
-   "member": false,
+   "member": true,
    "ended": false
   },
   {
    "name": "THE LAST ROCKSTARS",
    "mbid": "e114e00e-22c4-40bf-ae46-88514a6bb032",
-   "member": false,
+   "member": true,
    "ended": false
   }
  ],

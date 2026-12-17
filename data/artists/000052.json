@@ -2788,7 +2788,7 @@
   {
    "name": "U³",
    "mbid": "221802cd-e4f2-4157-b6d7-8b7e8140b581",
-   "member": false,
+   "member": true,
    "ended": false
   }
  ],

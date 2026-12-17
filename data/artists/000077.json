@@ -1058,25 +1058,25 @@
   {
    "name": "サザンオールスターズ",
    "mbid": "24d9e513-c215-4901-87ee-b66aa769ab9d",
-   "member": false,
+   "member": true,
    "ended": false
   },
   {
    "name": "KUWATA BAND",
    "mbid": "8113c97b-2d17-4be8-a412-d88867dbe88e",
-   "member": false,
+   "member": true,
    "ended": false
   },
   {
    "name": "SUPER CHIMPANZEE",
    "mbid": "f2665adc-979a-45aa-8ab9-9dc59672021e",
-   "member": false,
+   "member": true,
    "ended": false
   },
   {
    "name": "桑田佳祐 & The Pin Boys",
    "mbid": "1317259d-6417-432c-8d0b-a5d08d7297e3",
-   "member": false,
+   "member": true,
    "ended": false
   }
  ],

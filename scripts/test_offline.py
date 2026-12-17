@@ -30,7 +30,7 @@ def fake(url, params=None, headers=None):
     if url.endswith("/ws/2/artist"):
         return {"count": 0, "artists": []}
     if "/ws/2/artist/" in url:
-        return {"relations": [{"type": "member of band", "direction": "backward", "ended": True, "artist": {"name": "見本バンド", "id": "mb-b"}}]} if p.get("inc") == "artist-rels" else MB
+        return {"relations": [{"type": "member of band", "direction": "forward", "ended": True, "artist": {"name": "見本バンド", "id": "mb-b"}}]} if p.get("inc") == "artist-rels" else MB
     if url.endswith("/recording"):
         who = lambda n: {"name": n, "id": "id-" + n}
         return {"recording-count": 1, "recordings": [{"title": "夜明けの歌", "relations": [{"type": "arranger", "artist": who("編曲 太郎")},

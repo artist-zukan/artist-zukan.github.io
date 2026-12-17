@@ -1644,7 +1644,7 @@
   {
    "name": "NUUAMM",
    "mbid": "4c4517f8-cab0-4259-bc3f-249fcdfc4437",
-   "member": false,
+   "member": true,
    "ended": false
   }
  ],

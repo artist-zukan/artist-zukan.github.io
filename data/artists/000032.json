@@ -1613,7 +1613,7 @@
   {
    "name": "Project Yamato 2199",
    "mbid": "c91cf551-028c-4c21-bdac-4d41425b4c2b",
-   "member": false,
+   "member": true,
    "ended": false
   }
  ],

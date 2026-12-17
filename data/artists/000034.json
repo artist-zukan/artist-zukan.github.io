@@ -714,13 +714,13 @@
   {
    "name": "L’Arc〜en〜Ciel",
    "mbid": "62b61409-d13e-4281-9e3f-06941c2c5f5f",
-   "member": false,
+   "member": true,
    "ended": false
   },
   {
    "name": "Like-an-Angel",
    "mbid": "d5802e4a-fcce-404e-96c2-48f68322f9d8",
-   "member": false,
+   "member": true,
    "ended": false
   }
  ],

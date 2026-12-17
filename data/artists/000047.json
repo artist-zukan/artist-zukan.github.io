@@ -2029,19 +2029,19 @@
   {
    "name": "Hi5",
    "mbid": "5f8f6e63-b615-43ea-b5ab-16a36ce3d85b",
-   "member": false,
+   "member": true,
    "ended": false
   },
   {
    "name": "POSSESSION=80.2 POR CENTO",
    "mbid": "6c25ac2f-2c9f-4cbb-82b8-8018c39777d3",
-   "member": false,
+   "member": true,
    "ended": false
   },
   {
    "name": "M＆THE RADIODOGS",
    "mbid": "a8e4e6f7-4885-497b-acf3-4539d15fef7d",
-   "member": false,
+   "member": true,
    "ended": false
   }
  ],

@@ -1739,7 +1739,7 @@
   {
    "name": "LA DIVA",
    "mbid": "32e20ea5-0a08-47e8-b134-2c80a0425beb",
-   "member": false,
+   "member": true,
    "ended": false
   }
  ],

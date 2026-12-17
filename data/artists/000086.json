@@ -1593,7 +1593,7 @@
   {
    "name": "RADIO SOUL20",
    "mbid": "a9423fad-c1c0-47f6-8d0f-24e260e376f9",
-   "member": false,
+   "member": true,
    "ended": false
   }
  ],

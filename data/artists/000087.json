@@ -1780,13 +1780,13 @@
   {
    "name": "Buzz Connections",
    "mbid": "0f77fb87-bd60-461f-aae9-c116f2f6f3bf",
-   "member": false,
+   "member": true,
    "ended": false
   },
   {
    "name": "M＆THE RADIODOGS",
    "mbid": "a8e4e6f7-4885-497b-acf3-4539d15fef7d",
-   "member": false,
+   "member": true,
    "ended": false
   }
  ],

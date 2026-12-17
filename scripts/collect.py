@@ -451,7 +451,7 @@ def fill_credits(artists, deadline, limit=60):
                 if c and norm(r.get("title")):
                     merge_roles(songs.setdefault(norm(r["title"]), {}), c)
             me = get(f"https://musicbrainz.org/ws/2/artist/{a['mbid']}", {"inc": "artist-rels", "fmt": "json"}) or {}
-            a["bands"] = [{"name": x["artist"]["name"], "mbid": x["artist"]["id"], "member": x.get("direction") == "backward", "ended": bool(x.get("ended"))}
+            a["bands"] = [{"name": x["artist"]["name"], "mbid": x["artist"]["id"], "member": x.get("direction") != "backward", "ended": bool(x.get("ended"))}
                           for x in me.get("relations", []) if x.get("type") == "member of band" and x.get("artist")]
         except Exception as e:
             print(f"  ! クレジット {a['name']}: {type(e).__name__}: {e}")

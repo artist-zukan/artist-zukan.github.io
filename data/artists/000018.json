@@ -912,55 +912,55 @@
   {
    "name": "P-MODEL",
    "mbid": "bcc5fb7c-e8c8-4c2e-8f64-c46f1ea2b974",
-   "member": false,
+   "member": true,
    "ended": false
   },
   {
    "name": "P-MODEL",
    "mbid": "bcc5fb7c-e8c8-4c2e-8f64-c46f1ea2b974",
-   "member": false,
+   "member": true,
    "ended": false
   },
   {
    "name": "旬",
    "mbid": "58f57426-ffec-402e-85cf-00985dc55895",
-   "member": false,
+   "member": true,
    "ended": false
   },
   {
    "name": "不幸のプロジェクト",
    "mbid": "33f0a463-55c2-4dac-b41d-a1931d921f52",
-   "member": false,
+   "member": true,
    "ended": false
   },
   {
    "name": "Mandrake",
    "mbid": "aa09be7e-e2bf-4b1e-ac32-3230e84d7fdc",
-   "member": false,
+   "member": true,
    "ended": false
   },
   {
    "name": "Ikari",
    "mbid": "f0ebe7ed-beb1-4f4d-a275-11cd03316e68",
-   "member": false,
+   "member": true,
    "ended": false
   },
   {
    "name": "Global Trotters",
    "mbid": "00f687a7-cd48-4a20-acf4-8cb1abe1fac9",
-   "member": false,
+   "member": true,
    "ended": false
   },
   {
    "name": "此岸のパラダイス亀有永遠のワンパターンバンド",
    "mbid": "ef9ff88f-d618-4406-9405-4c7f8ef9078f",
-   "member": false,
+   "member": true,
    "ended": false
   },
   {
    "name": "E-Project",
    "mbid": "bc7b98b7-dd71-41f0-b663-5c30e80b92ae",
-   "member": false,
+   "member": true,
    "ended": false
   }
  ],
