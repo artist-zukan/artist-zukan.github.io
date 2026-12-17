@@ -784,6 +784,9 @@ def manual_entries(artists, next_id):
             add_link(s["submitted_links"], u, "official")
         s["submitted_links"] += [{"type": "shop", "url": u} for u in e.get("shops", []) if safe_url(u)]
         page_id = e.get("id") or next((x["id"] for x in artists if e.get("qid") and x.get("qid") == e["qid"]), None)
+        same = [x["id"] for x in artists if norm(x["name"]) == norm(e["name"])]
+        if not page_id and len(same) == 1 and not e.get("another"):     # すでに載っている人のページを二重に作らない。同姓同名の別人なら "another": true
+            page_id = same[0]
         try:
             n += apply_submission(artists, s, next_id + n, page_id, e.get("qid"),
                                   {k: e[k] for k in ("aka", "works", "apple_ids", "apple_albums", "extra_works", "genres", "units", "skip_works", "ended", "skip_deezer") if e.get(k)})
