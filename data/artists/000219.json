@@ -821,5 +821,27 @@
   "1844792549": "",
   "1713007097": "",
   "110585033": "アンコール・ベスト・1994"
- }
+ },
+ "bands": [
+  {
+   "name": "ゴダイゴ",
+   "mbid": "fb5f7361-375c-4bb1-ad6f-b0ebb99e1c92",
+   "member": true,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {},
+  "songs": {
+   "ssopening永遠の親友andthoughyoucouldhaveanyone英語バージョン": {
+    "作曲": [
+     "タケカワユキヒデ"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "タケカワユキヒデ": "0c1f57ed-9a2f-480c-a054-585b3abcf388"
+ },
+ "credits_tried": "2026-12-18"
 }

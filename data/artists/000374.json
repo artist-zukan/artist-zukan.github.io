@@ -290,5 +290,12 @@
   "1674745752": "教訓"
  },
  "deezer_tried": "2026-12-17",
- "passed": true
+ "passed": true,
+ "bands": [],
+ "credits": {
+  "works": {},
+  "songs": {}
+ },
+ "credit_ids": {},
+ "credits_tried": "2026-12-18"
 }

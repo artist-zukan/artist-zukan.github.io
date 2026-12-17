@@ -38,5 +38,53 @@
  ],
  "updated": "2026-12-17",
  "apple_tried": "2026-12-17",
- "deezer_tried": "2026-12-17"
+ "deezer_tried": "2026-12-17",
+ "bands": [
+  {
+   "name": "SEKAI NO OWARI",
+   "mbid": "d9dbfe6a-8346-4337-8614-fe96aab63927",
+   "member": true,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {},
+  "songs": {
+   "takeyourway": {
+    "編曲": [
+     "kz"
+    ],
+    "ミックス": [
+     "kz",
+     "奥田泰次"
+    ],
+    "録音": [
+     "高桑秋朝"
+    ],
+    "作曲": [
+     "kz"
+    ],
+    "作詞": [
+     "kz"
+    ]
+   },
+   "takeyourwaylivetuneremix": {
+    "編曲": [
+     "kz"
+    ],
+    "作曲": [
+     "kz"
+    ],
+    "作詞": [
+     "kz"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "kz": "169bcab4-7821-4f1e-8052-c0a6736b65db",
+  "奥田泰次": "f03d8284-20d4-435d-87cf-58be61438b37",
+  "高桑秋朝": "d6bb1be2-d8e3-4d82-8272-d68c5349e2eb"
+ },
+ "credits_tried": "2026-12-18"
 }
