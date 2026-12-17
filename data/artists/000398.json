@@ -1,0 +1,127 @@
+{
+ "id": 398,
+ "added": "2026-12-17",
+ "genres": [
+  "folk"
+ ],
+ "works": [
+  "三線の音"
+ ],
+ "extra_works": [
+  {
+   "title": "三線の音",
+   "kind": "Single",
+   "date": "2019"
+  }
+ ],
+ "submitted_links": [
+  {
+   "type": "official",
+   "url": "http://yomochi.net/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/skr_y2"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/sakurayomochi/"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E4%B8%96%E6%8C%81%E6%A1%9C"
+  }
+ ],
+ "fixed": {
+  "name": "世持桜",
+  "kana": "よもち さくら",
+  "pref": "沖縄県"
+ },
+ "name": "世持桜",
+ "kana": "よもち さくら",
+ "pref": "沖縄県",
+ "apple_ids": [
+  1456090409
+ ],
+ "releases": [
+  {
+   "title": "三線の音",
+   "kind": "Single",
+   "date": "2019-03-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%B8%89%E7%B7%9A%E3%81%AE%E9%9F%B3-single/1456119091"
+    }
+   ]
+  },
+  {
+   "title": "Yukui",
+   "kind": "EP",
+   "date": "2017-10-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yukui-ep/1649926081"
+    }
+   ]
+  },
+  {
+   "title": "Yokaruhi",
+   "kind": "EP",
+   "date": "2016-07-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yokaruhi-ep/1649917741"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://yomochi.net/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/skr_y2"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/sakurayomochi/"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1456090409"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E4%B8%96%E6%8C%81%E6%A1%9C"
+  }
+ ],
+ "updated": "2026-12-17",
+ "tracks": {
+  "1456119091": [
+   "三線の音"
+  ],
+  "1649926081": [
+   "白保節",
+   "三線の音",
+   "夏花",
+   "あの場所で"
+  ],
+  "1649917741": [
+   "胡蝶の唄",
+   "あるぃからありおーる",
+   "その日まで",
+   "えんどうの花"
+  ]
+ },
+ "album_names": {
+  "1456119091": "三線の音",
+  "1649926081": "ゆくい",
+  "1649917741": "世かる日"
+ },
+ "deezer_tried": "2026-12-17"
+}

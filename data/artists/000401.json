@@ -1,0 +1,116 @@
+{
+ "id": 401,
+ "added": "2026-12-17",
+ "genres": [
+  "ssw"
+ ],
+ "works": [
+  "アネモネ",
+  "眠れる森"
+ ],
+ "extra_works": [
+  {
+   "title": "アネモネ",
+   "kind": "Album",
+   "date": "2005-09-10"
+  },
+  {
+   "title": "眠れる森",
+   "kind": "Album",
+   "date": "2009-04-26"
+  }
+ ],
+ "submitted_links": [
+  {
+   "type": "x",
+   "url": "https://x.com/okada_jun"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/junokada78/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCiA5xnCwf5HEN50s8LvCWdw"
+  },
+  {
+   "type": "official",
+   "url": "http://blog.okadajun.com/"
+  },
+  {
+   "type": "shop",
+   "url": "https://www.zipangu-label.com/product/25"
+  }
+ ],
+ "fixed": {
+  "name": "岡田淳",
+  "kana": "おかだ じゅん",
+  "pref": "和歌山県"
+ },
+ "name": "岡田淳",
+ "kana": "おかだ じゅん",
+ "pref": "和歌山県",
+ "apple_ids": [
+  1708204870
+ ],
+ "releases": [
+  {
+   "title": "眠れる森",
+   "kind": "Album",
+   "date": "2009-04-26",
+   "links": []
+  },
+  {
+   "title": "アネモネ",
+   "kind": "EP",
+   "date": "2005-09-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A2%E3%83%8D%E3%83%A2%E3%83%8D-ep/1708205420"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://blog.okadajun.com/"
+  },
+  {
+   "type": "shop",
+   "url": "https://www.zipangu-label.com/product/25"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/okada_jun"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/junokada78/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCiA5xnCwf5HEN50s8LvCWdw"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1708204870"
+  }
+ ],
+ "updated": "2026-12-17",
+ "tracks": {
+  "1708205420": [
+   "Bitter",
+   "未知数",
+   "ぶきようなワルツ",
+   "人魚の泪",
+   "アネモネ",
+   "くじらの水しぶき"
+  ]
+ },
+ "album_names": {
+  "1708205420": "アネモネ"
+ },
+ "deezer_tried": "2026-12-17"
+}

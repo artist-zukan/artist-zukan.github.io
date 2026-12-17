@@ -1,0 +1,756 @@
+{
+ "id": 397,
+ "added": "2026-12-17",
+ "genres": [
+  "ssw"
+ ],
+ "works": [
+  "春風",
+  "Last Love",
+  "The Legacy EP"
+ ],
+ "submitted_links": [
+  {
+   "type": "official",
+   "url": "https://rihwa.net/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/Rihwa_Park"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/rihwa_official/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@rihwa_official"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCQNs8YLDKVW1rLgWGEkrxiw"
+  },
+  {
+   "type": "fanclub",
+   "url": "https://rihwa.bitfan.id/"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/Rihwa"
+  }
+ ],
+ "fixed": {
+  "name": "Rihwa",
+  "kana": "りふぁ",
+  "pref": "北海道"
+ },
+ "name": "Rihwa",
+ "kana": "りふぁ",
+ "pref": "北海道",
+ "apple_ids": [
+  405196435
+ ],
+ "releases": [
+  {
+   "title": "Endless Love",
+   "kind": "Single",
+   "date": "2026-09-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/endless-love-single/6809152974"
+    }
+   ]
+  },
+  {
+   "title": "Twin Butterflies",
+   "kind": "Single",
+   "date": "2026-09-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/twin-butterflies-single/6809153182"
+    }
+   ]
+  },
+  {
+   "title": "Big Big Hug",
+   "kind": "Single",
+   "date": "2026-09-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/big-big-hug-single/6808980550"
+    }
+   ]
+  },
+  {
+   "title": "Nostalgia",
+   "kind": "Album",
+   "date": "2024-09-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nostalgia/1766911325"
+    }
+   ]
+  },
+  {
+   "title": "Shinpu No Tonari",
+   "kind": "Single",
+   "date": "2024-08-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shinpu-no-tonari-single/1764504639"
+    }
+   ]
+  },
+  {
+   "title": "Belleville No Aoiheya",
+   "kind": "Single",
+   "date": "2024-08-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/belleville-no-aoiheya-single/1762277925"
+    }
+   ]
+  },
+  {
+   "title": "Good Is Good",
+   "kind": "Single",
+   "date": "2024-07-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/good-is-good-single/1759724494"
+    }
+   ]
+  },
+  {
+   "title": "Primary",
+   "kind": "Single",
+   "date": "2024-07-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/primary-single/1756661392"
+    }
+   ]
+  },
+  {
+   "title": "Go Girl",
+   "kind": "Single",
+   "date": "2024-07-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/go-girl-single/1754953691"
+    }
+   ]
+  },
+  {
+   "title": "Harukaze (Orchestra Ver.)",
+   "kind": "Single",
+   "date": "2024-02-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/harukaze-orchestra-ver-single/1729816590"
+    }
+   ]
+  },
+  {
+   "title": "Hey Ho Hey",
+   "kind": "Single",
+   "date": "2023-11-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hey-ho-hey-single/1715829002"
+    }
+   ]
+  },
+  {
+   "title": "The Legacy",
+   "kind": "EP",
+   "date": "2022-07-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-legacy-ep/1634924701"
+    }
+   ]
+  },
+  {
+   "title": "Wisdom",
+   "kind": "Single",
+   "date": "2022-07-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/wisdom-single/1632146823"
+    }
+   ]
+  },
+  {
+   "title": "Suddenly I See",
+   "kind": "Single",
+   "date": "2022-07-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/suddenly-i-see-single/1632410997"
+    }
+   ]
+  },
+  {
+   "title": "Who You R",
+   "kind": "Album",
+   "date": "2019-12-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/who-you-r/1490564460"
+    }
+   ]
+  },
+  {
+   "title": "Love Today!",
+   "kind": "Single",
+   "date": "2019-09-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-today-single/1480642029"
+    }
+   ]
+  },
+  {
+   "title": "Ichibyou",
+   "kind": "Single",
+   "date": "2019-03-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ichibyou-single/1452792284"
+    }
+   ]
+  },
+  {
+   "title": "Wild Inside",
+   "kind": "Album",
+   "date": "2018-10-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/wild-inside/1439176471"
+    }
+   ]
+  },
+  {
+   "title": "My Life Is Beautiful - 1Pint No Yuuki / Sun Comes Up (Special Edition)",
+   "kind": "EP",
+   "date": "2018-09-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/my-life-is-beautiful-1pint-no-yuuki-sun-comes-up-special/1435873632"
+    }
+   ]
+  },
+  {
+   "title": "Swing Swing♪",
+   "kind": "Single",
+   "date": "2018-03-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/swing-swing-single/1360162411"
+    }
+   ]
+  },
+  {
+   "title": "Michishirube",
+   "kind": "Single",
+   "date": "2017-09-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/michishirube-single/1276526128"
+    }
+   ]
+  },
+  {
+   "title": "Rihwa the Singles",
+   "kind": "Album",
+   "date": "2017-07-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rihwa-the-singles/1255078190"
+    }
+   ]
+  },
+  {
+   "title": "Having a Good Time",
+   "kind": "Single",
+   "date": "2016-08-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/having-a-good-time-single/1136975948"
+    }
+   ]
+  },
+  {
+   "title": "Hurray!",
+   "kind": "Single",
+   "date": "2016-07-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hurray-single/1131105233"
+    }
+   ]
+  },
+  {
+   "title": "Kujira",
+   "kind": "Single",
+   "date": "2016-07-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kujira-single/1125929569"
+    }
+   ]
+  },
+  {
+   "title": "Arigatou,Deattekurete",
+   "kind": "Single",
+   "date": "2016-03-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/arigatou-deattekurete-single/1089092974"
+    }
+   ]
+  },
+  {
+   "title": "Ashitahakittoiihininaru",
+   "kind": "Single",
+   "date": "2016-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ashitahakittoiihininaru-single/1063183138"
+    }
+   ]
+  },
+  {
+   "title": "Ashitawa Kitto Iihininaru (CM ver.)",
+   "kind": "Single",
+   "date": "2015-09-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ashitawa-kitto-iihininaru-cm-ver-single/1037769502"
+    }
+   ]
+  },
+  {
+   "title": "TO: Summer",
+   "kind": "Single",
+   "date": "2015-07-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/to-summer-single/1009256729"
+    }
+   ]
+  },
+  {
+   "title": "Bestie",
+   "kind": "Single",
+   "date": "2015-04-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bestie-single/977058625"
+    }
+   ]
+  },
+  {
+   "title": "Snowing Day",
+   "kind": "EP",
+   "date": "2015-01-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/snowing-day-ep/958066467"
+    }
+   ]
+  },
+  {
+   "title": "Chou Cream",
+   "kind": "Single",
+   "date": "2014-07-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/chou-cream-single/891595061"
+    }
+   ]
+  },
+  {
+   "title": "Borderless",
+   "kind": "Album",
+   "date": "2014-04-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/borderless/853559858"
+    }
+   ]
+  },
+  {
+   "title": "Haru Kaze",
+   "kind": "Single",
+   "date": "2014-02-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/haru-kaze-single/854175966"
+    }
+   ]
+  },
+  {
+   "title": "Last Love",
+   "kind": "Single",
+   "date": "2013-06-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/last-love-single/652760530"
+    }
+   ]
+  },
+  {
+   "title": "Monster-No Kakurenbo / Good Love with Michelle Branch",
+   "kind": "Single",
+   "date": "2013-02-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/monster-no-kakurenbo-good-love-with-michelle-branch-single/854171117"
+    }
+   ]
+  },
+  {
+   "title": "Yakusoku",
+   "kind": "Single",
+   "date": "2012-10-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yakusoku-single/854162989"
+    }
+   ]
+  },
+  {
+   "title": "Change",
+   "kind": "Single",
+   "date": "2012-07-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/change-single/540594700"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "https://rihwa.net/"
+  },
+  {
+   "type": "fanclub",
+   "url": "https://rihwa.bitfan.id/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/Rihwa_Park"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/rihwa_official/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@rihwa_official"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCQNs8YLDKVW1rLgWGEkrxiw"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/405196435"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/9287870"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/Rihwa"
+  }
+ ],
+ "updated": "2026-12-17",
+ "tracks": {
+  "6809152974": [
+   "終わらない愛"
+  ],
+  "6809153182": [
+   "Twin Butterflies"
+  ],
+  "6808980550": [
+   "BIG BIG HUG"
+  ],
+  "1766911325": [
+   "Bellevilleの青い部屋",
+   "Good is Good",
+   "Cheap Perfume",
+   "新婦の隣",
+   "Primary",
+   "ただ",
+   "Backpack",
+   "Moving On"
+  ],
+  "1764504639": [
+   "新婦の隣"
+  ],
+  "1762277925": [
+   "Bellevilleの青い部屋"
+  ],
+  "1759724494": [
+   "Good is Good"
+  ],
+  "1756661392": [
+   "Primary"
+  ],
+  "1754953691": [
+   "GO GIRL"
+  ],
+  "1729816590": [
+   "春風 (Orchestra Ver.)",
+   "春風 (Orchestra Ver.) [Instrumental]"
+  ],
+  "1715829002": [
+   "Hey Ho Hey"
+  ],
+  "1634924701": [
+   "Wisdom",
+   "Legacy",
+   "The Gift",
+   "Beautiful Woman",
+   "Alanis",
+   "Suddenly I see (Cover)"
+  ],
+  "1632146823": [
+   "Wisdom"
+  ],
+  "1632410997": [
+   "Suddenly I see"
+  ],
+  "1490564460": [
+   "Madeleine",
+   "Love Today!",
+   "DON'T GET IT",
+   "BOY",
+   "cold",
+   "MARIMO",
+   "一秒",
+   "夢灯り",
+   "This is Christmas!",
+   "You Are My Road",
+   "Carnation"
+  ],
+  "1480642029": [
+   "Love Today!",
+   "BOY",
+   "ハイタッチ (Rihwa ver.)"
+  ],
+  "1452792284": [
+   "一秒"
+  ],
+  "1439176471": [
+   "PutYourGunDown",
+   "Sun Comes Up",
+   "MY LIFE IS BEAUTIFUL ~1パイントの勇気~",
+   "Too Late To Change My Mind",
+   "Sky Rocket",
+   "ふたりのOrion",
+   "Shooting Star",
+   "ミチシルベ",
+   "Wedding Day",
+   "Finally",
+   "Swing Swing♪",
+   "Marie&Joey",
+   "WILD INSIDE"
+  ],
+  "1435873632": [
+   "MY LIFE IS BEAUTIFUL ~1パイントの勇気~",
+   "Sun Comes Up",
+   "Hidey-Ho!!",
+   "ミチシルベ (Live ver.)",
+   "ありがとう、出会ってくれて (Live ver.)"
+  ],
+  "1360162411": [
+   "Swing Swing♪"
+  ],
+  "1276526128": [
+   "ミチシルベ",
+   "羽",
+   "THE GATE"
+  ],
+  "1255078190": [
+   "CHANGE",
+   "Bestie",
+   "春風",
+   "GOOD LOVE (with Michelle Branch)",
+   "シュークリーム",
+   "モンスターのかくれんぼ",
+   "くじら",
+   "TO: Summer",
+   "Last Love",
+   "約束",
+   "Snowing Day",
+   "Having a Good Time",
+   "明日はきっといい日になる",
+   "ありがとう、出会ってくれて",
+   "フレ!",
+   "諦める勇気なんて無いよ(The first Rec.)"
+  ],
+  "1136975948": [
+   "Having a Good Time"
+  ],
+  "1131105233": [
+   "フレ!"
+  ],
+  "1125929569": [
+   "くじら"
+  ],
+  "1089092974": [
+   "ありがとう、出会ってくれて"
+  ],
+  "1063183138": [
+   "明日はきっといい日になる",
+   "恋",
+   "一歩ずつ"
+  ],
+  "1037769502": [
+   "明日はきっといい日になる ~CM ver.~"
+  ],
+  "1009256729": [
+   "TO: Summer",
+   "EVERYTIME",
+   "私の願い事"
+  ],
+  "977058625": [
+   "Bestie"
+  ],
+  "958066467": [
+   "Snowing Day",
+   "BETTER REASON",
+   "ホットミルク",
+   "春風(instrumental)"
+  ],
+  "891595061": [
+   "シュークリーム"
+  ],
+  "853559858": [
+   "CHANGE",
+   "Little Tokyo",
+   "モンスターのかくれんぼ",
+   "春風",
+   "Don't be afraid !",
+   "LOVE ME DO",
+   "GOOD LOVE with Michelle Branch",
+   "約束",
+   "変わらないコト",
+   "カラフル",
+   "CREATURE",
+   "Last Love",
+   "bird"
+  ],
+  "854175966": [
+   "春風",
+   "Lovely Country"
+  ],
+  "652760530": [
+   "Last Love"
+  ],
+  "854171117": [
+   "モンスターのかくれんぼ",
+   "GOOD LOVE with Michelle Branch",
+   "It's you !"
+  ],
+  "854162989": [
+   "約束",
+   "好きなのに",
+   "Whatever"
+  ],
+  "540594700": [
+   "CHANGE",
+   "月とウサギとカメ",
+   "S.O.S"
+  ]
+ },
+ "album_names": {
+  "6809152974": "終わらない愛",
+  "6809153182": "",
+  "6808980550": "",
+  "1766911325": "",
+  "1764504639": "新婦の隣",
+  "1762277925": "Bellevilleの青い部屋",
+  "1759724494": "",
+  "1756661392": "",
+  "1754953691": "",
+  "1729816590": "春風 (Orchestra Ver.)",
+  "1715829002": "",
+  "1634924701": "",
+  "1632146823": "",
+  "1632410997": "",
+  "1490564460": "",
+  "1480642029": "",
+  "1452792284": "一秒",
+  "1439176471": "",
+  "1435873632": "MY LIFE IS BEAUTIFUL ~1パイントの勇気~ / Sun Comes Up (Special Edition)",
+  "1360162411": "",
+  "1276526128": "ミチシルベ",
+  "1255078190": "",
+  "1136975948": "",
+  "1131105233": "フレ!",
+  "1125929569": "くじら",
+  "1089092974": "ありがとう、出会ってくれて",
+  "1063183138": "明日はきっといい日になる",
+  "1037769502": "明日はきっといい日になる ~CM ver.~",
+  "1009256729": "",
+  "977058625": "",
+  "958066467": "",
+  "891595061": "シュークリーム",
+  "853559858": "",
+  "854175966": "春風",
+  "652760530": "",
+  "854171117": "モンスターのかくれんぼ / GOOD LOVE with Michelle Branch",
+  "854162989": "約束",
+  "540594700": ""
+ },
+ "deezer_tried": "2026-12-17",
+ "deezer_id": 9287870,
+ "jp_titles": {},
+ "icon": "https://cdn-images.dzcdn.net/images/artist/b670b2396896c069eedfdef8332a66ce/250x250-000000-80-0-0.jpg"
+}

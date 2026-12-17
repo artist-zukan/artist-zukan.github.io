@@ -1,0 +1,311 @@
+{
+ "id": 402,
+ "added": "2026-12-17",
+ "genres": [
+  "ssw"
+ ],
+ "works": [
+  "Really Like You",
+  "Everybody!!"
+ ],
+ "submitted_links": [
+  {
+   "type": "official",
+   "url": "https://gyubin.net/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/Gyubin_JP"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/official_gyubin"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/baggyubin73/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@gyubin1128"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/@Gyubin"
+  },
+  {
+   "type": "threads",
+   "url": "https://www.threads.net/@baggyubin73"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1468409731"
+  }
+ ],
+ "fixed": {
+  "name": "Gyubin",
+  "kana": "ぎゅびん"
+ },
+ "name": "Gyubin",
+ "kana": "ぎゅびん",
+ "releases": [
+  {
+   "title": "Everybody!!",
+   "kind": "Single",
+   "date": "2026-10-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/everybody-single/6808115837"
+    }
+   ]
+  },
+  {
+   "title": "Our Summer",
+   "kind": "Single",
+   "date": "2026-09-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/our-summer-single/6808134068"
+    }
+   ]
+  },
+  {
+   "title": "You Light Up My Life (Korean Version)",
+   "kind": "Single",
+   "date": "2026-08-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/you-light-up-my-life-korean-version-single/6793971126"
+    }
+   ]
+  },
+  {
+   "title": "You Light Up My Life",
+   "kind": "Single",
+   "date": "2026-06-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/you-light-up-my-life-single/6770814458"
+    }
+   ]
+  },
+  {
+   "title": "Really Like You (Japanese Version)",
+   "kind": "Single",
+   "date": "2025-11-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/really-like-you-japanese-version-single/1852518255"
+    }
+   ]
+  },
+  {
+   "title": "CAPPUCCINO",
+   "kind": "Single",
+   "date": "2025-10-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cappuccino-single/1845818876"
+    }
+   ]
+  },
+  {
+   "title": "Flowering",
+   "kind": "Album",
+   "date": "2025-02-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/flowering/1797279778"
+    }
+   ]
+  },
+  {
+   "title": "Satellite",
+   "kind": "Single",
+   "date": "2024-06-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/satellite-single/1752818479"
+    }
+   ]
+  },
+  {
+   "title": "Special",
+   "kind": "Single",
+   "date": "2024-04-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/special-single/1742099911"
+    }
+   ]
+  },
+  {
+   "title": "Really Like You (Spring Version)",
+   "kind": "Single",
+   "date": "2024-04-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/really-like-you-spring-version-single/1738360761"
+    }
+   ]
+  },
+  {
+   "title": "Really Like You",
+   "kind": "Single",
+   "date": "2024-01-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/really-like-you-single/1725079521"
+    }
+   ]
+  },
+  {
+   "title": "Start To Shine (feat. Gaeko)",
+   "kind": "Single",
+   "date": "2023-11-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/start-to-shine-feat-gaeko-single/1714557473"
+    }
+   ]
+  },
+  {
+   "title": "Scribble",
+   "kind": "Single",
+   "date": "2023-09-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/scribble-single/1707325732"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "https://gyubin.net/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/Gyubin_JP"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/official_gyubin"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/baggyubin73/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@gyubin1128"
+  },
+  {
+   "type": "threads",
+   "url": "https://www.threads.net/@baggyubin73"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/@Gyubin"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1468409731"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/99728322"
+  }
+ ],
+ "updated": "2026-12-17",
+ "tracks": {
+  "6808115837": [
+   "Everybody!!"
+  ],
+  "6808134068": [
+   "Our Summer"
+  ],
+  "6793971126": [
+   "You Light Up My Life (Korean Version)"
+  ],
+  "6770814458": [
+   "You Light Up My Life"
+  ],
+  "1852518255": [
+   "Really Like You (Japanese Version)"
+  ],
+  "1845818876": [
+   "CAPPUCCINO",
+   "CAPPUCCINO (English Version)",
+   "CAPPUCCINO (Instrumental)"
+  ],
+  "1797279778": [
+   "LIKE U 100",
+   "Evergreen",
+   "Oops!",
+   "So Yeah, LOVE!",
+   "Born To Love You",
+   "LIKE U 100 (English Version)",
+   "LIKE U 100 (Instrumental)"
+  ],
+  "1752818479": [
+   "Satellite",
+   "Satellite (English Version)",
+   "Satellite (Instrumental)"
+  ],
+  "1742099911": [
+   "Special",
+   "Special (Instrumental)"
+  ],
+  "1738360761": [
+   "Really Like You (Spring Version)",
+   "Really Like You (English) [Spring Version]",
+   "Really Like You (Instrumental) [Spring Version]"
+  ],
+  "1725079521": [
+   "Really Like You",
+   "Really Like You (English Version)",
+   "Really Like You (Instrumental)"
+  ],
+  "1714557473": [
+   "Start To Shine (feat. Gaeko)"
+  ],
+  "1707325732": [
+   "Scribble (feat. Wonstein)",
+   "Scribble (Instrumental)"
+  ]
+ },
+ "album_names": {
+  "6808115837": "",
+  "6808134068": "",
+  "6793971126": "",
+  "6770814458": "",
+  "1852518255": "",
+  "1845818876": "",
+  "1797279778": "",
+  "1752818479": "",
+  "1742099911": "",
+  "1738360761": "",
+  "1725079521": "",
+  "1714557473": "",
+  "1707325732": ""
+ },
+ "deezer_tried": "2026-12-17",
+ "deezer_id": 99728322,
+ "jp_titles": {},
+ "icon": "https://cdn-images.dzcdn.net/images/artist/953730d7df85f9402e1f46bd6d8575ea/250x250-000000-80-0-0.jpg"
+}

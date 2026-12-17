@@ -808,5 +808,1529 @@
   "1537515682": "",
   "1537515053": "",
   "1537515232": ""
- }
+ },
+ "bands": [
+  {
+   "name": "FLOWER FLOWER",
+   "mbid": "cefc541b-89bb-47ee-a895-5c962dada086",
+   "member": true,
+   "ended": false
+  },
+  {
+   "name": "e.u.Band",
+   "mbid": "4c29a45f-e720-44ac-abdd-c12772d5a021",
+   "member": true,
+   "ended": false
+  },
+  {
+   "name": "e.u.Band",
+   "mbid": "4c29a45f-e720-44ac-abdd-c12772d5a021",
+   "member": true,
+   "ended": false
+  },
+  {
+   "name": "OCEANS",
+   "mbid": "7faa867a-6e0d-4173-a8d5-b193951163e6",
+   "member": true,
+   "ended": false
+  },
+  {
+   "name": "OCEANS",
+   "mbid": "7faa867a-6e0d-4173-a8d5-b193951163e6",
+   "member": true,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {
+   "life": {
+    "アートディレクション": [
+     "本田宏一"
+    ],
+    "デザイン": [
+     "本田宏一"
+    ],
+    "マスタリング": [
+     "茅根裕司"
+    ],
+    "写真": [
+     "澁谷征司"
+    ],
+    "プロデュース": [
+     "細野義朗",
+     "今野義雄",
+     "村松俊亮"
+    ]
+   },
+   "again": {
+    "マスタリング": [
+     "小島康太郎"
+    ],
+    "録音": [
+     "渥美隆三"
+    ]
+   },
+   "natural": {
+    "アートディレクション": [
+     "石田有里恵"
+    ],
+    "デザイン": [
+     "石田有里恵"
+    ],
+    "マスタリング": [
+     "山崎翼"
+    ],
+    "写真": [
+     "北岡稔章"
+    ],
+    "プロデュース": [
+     "赤川弘記",
+     "平尾和宏",
+     "村松俊亮",
+     "中村隆志",
+     "菅谷憲",
+     "辻野学"
+    ]
+   }
+  },
+  "songs": {
+   "howcrazy": {
+    "編曲": [
+     "northa+"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "greenalive": {
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ],
+    "編曲": [
+     "近藤ひさし"
+    ]
+   },
+   "daydreamer": {
+    "作曲": [
+     "COZZi"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "goodbyedays": {
+    "編曲": [
+     "FLOWER FLOWER",
+     "皆川真人",
+     "まふまふ",
+     "徳澤青弦",
+     "松浦晃久"
+    ],
+    "ミックス": [
+     "小森雅仁"
+    ],
+    "プロデュース": [
+     "まふまふ"
+    ],
+    "録音": [
+     "馬場毅",
+     "高須寛光"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "gloria": {
+    "ミックス": [
+     "高須寛光"
+    ],
+    "プロデュース": [
+     "まふまふ"
+    ],
+    "録音": [
+     "馬場毅"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ],
+    "編曲": [
+     "近藤ひさし"
+    ]
+   },
+   "cherry": {
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ],
+    "編曲": [
+     "FLOWER FLOWER",
+     "northa+"
+    ],
+    "ミックス": [
+     "高須寛光"
+    ],
+    "プロデュース": [
+     "まふまふ"
+    ],
+    "録音": [
+     "馬場毅"
+    ]
+   },
+   "cherrybossaliveversion": {
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "happybirthdaytoyouyouyuiacousticversion": {
+    "編曲": [
+     "northa+",
+     "YUI"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "helloparadisekiss": {
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ],
+    "編曲": [
+     "近藤ひさし"
+    ]
+   },
+   "cinnamon": {
+    "編曲": [
+     "northa+"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "help": {
+    "編曲": [
+     "YUI"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "cherryinstrumental": {
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "again": {
+    "編曲": [
+     "近藤ひさし"
+    ],
+    "ミックス": [
+     "玉乃井光紀"
+    ],
+    "録音": [
+     "玉乃井光紀"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "againinstrumental": {
+    "編曲": [
+     "近藤ひさし"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "goodbyedaysinstrumental": {
+    "編曲": [
+     "松浦晃久"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "drivinghappylife": {
+    "編曲": [
+     "northa+"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "crossroad": {
+    "編曲": [
+     "鈴木Daichi秀行"
+    ],
+    "ミックス": [
+     "片岡恭久"
+    ],
+    "録音": [
+     "Ryuzo Suzuki"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "goodbyedaysyuiacousticversion": {
+    "編曲": [
+     "northa+"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "gloriayuiacousticversion": {
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "hello": {
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "amiwrong": {
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "againtvsize": {
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "fight": {
+    "編曲": [
+     "COZZi"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "cloudy": {
+    "編曲": [
+     "northa+"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "highwaychance": {
+    "編曲": [
+     "COZZi"
+    ],
+    "作曲": [
+     "COZZi"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "feelmysoul": {
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ],
+    "編曲": [
+     "FLOWER FLOWER",
+     "皆川真人",
+     "鈴木Daichi秀行"
+    ],
+    "ミックス": [
+     "高須寛光"
+    ],
+    "プロデュース": [
+     "まふまふ"
+    ],
+    "録音": [
+     "馬場毅",
+     "高須寛光"
+    ]
+   },
+   "feelmysoulinstrumental": {
+    "編曲": [
+     "鈴木Daichi秀行"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "feelmysoulyuiacousticversion": {
+    "編曲": [
+     "鈴木Daichi秀行",
+     "YUI"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "drivingtoday": {
+    "編曲": [
+     "northa+"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "fightinstrumental": {
+    "編曲": [
+     "COZZi"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "escar": {
+    "編曲": [
+     "e.u.Band",
+     "近藤ひさし"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "cooking": {
+    "編曲": [
+     "近藤ひさし"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "againyuiacousticversion": {
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "freebird": {
+    "編曲": [
+     "鈴木Daichi秀行"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "helloinstrumental": {
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "happybirthdaytoyouyou": {
+    "編曲": [
+     "northa+"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "cherryfromthefirsttake": {
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "bluewind": {
+    "編曲": [
+     "COZZi"
+    ],
+    "作曲": [
+     "COZZi"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "getbackhome": {
+    "編曲": [
+     "近藤ひさし"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "05thopeningthemerollingstar": {
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "gloriainstrumental": {
+    "編曲": [
+     "近藤ひさし"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "goodnight": {
+    "編曲": [
+     "近藤ひさし"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "cherryyuiacousticversion": {
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "findme": {
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "ohyeah": {
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "mygenerationyuiacousticversion": {
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "irememberyou": {
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ],
+    "編曲": [
+     "northa+"
+    ]
+   },
+   "life": {
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ],
+    "編曲": [
+     "northa+"
+    ],
+    "ミックス": [
+     "片岡恭久"
+    ],
+    "録音": [
+     "Ryuzo Suzuki"
+    ]
+   },
+   "muffler": {
+    "編曲": [
+     "northa+"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "noway": {
+    "作曲": [
+     "COZZi"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "lifeinstrumental": {
+    "編曲": [
+     "northa+"
+    ],
+    "ミックス": [
+     "片岡恭久"
+    ],
+    "録音": [
+     "Ryuzo Suzuki"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "iwannabe": {
+    "編曲": [
+     "northa+"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "justmyway": {
+    "編曲": [
+     "northa+"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "松本有加",
+     "YUI"
+    ]
+   },
+   "laughaway": {
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "illbe": {
+    "編曲": [
+     "northa+"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "lovetruth": {
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "loveisall": {
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "namidairo": {
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "itshappyline": {
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ],
+    "編曲": [
+     "松浦晃久",
+     "鈴木Daichi秀行"
+    ]
+   },
+   "lasttrain": {
+    "編曲": [
+     "鈴木Daichi秀行"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "irememberyouyuiacousticversion": {
+    "編曲": [
+     "溝下創",
+     "YUI"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "jam": {
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "howcrazyyuiacousticversion": {
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "itsmylife": {
+    "編曲": [
+     "近藤ひさし"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "merrygoround": {
+    "編曲": [
+     "northa+",
+     "YUI"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "icantsay": {
+    "編曲": [
+     "COZZi"
+    ],
+    "作曲": [
+     "COZZi"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "iwillloveyou": {
+    "作曲": [
+     "COZZi"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "lovetruthinstrumental": {
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "itsalltoomuchyuiacousticversion": {
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "ohmygod": {
+    "編曲": [
+     "northa+"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "irememberyouinstrumental": {
+    "編曲": [
+     "northa+"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "kissme": {
+    "編曲": [
+     "northa+"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "iknow": {
+    "編曲": [
+     "鈴木Daichi秀行"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "itsalltoomuch": {
+    "編曲": [
+     "近藤ひさし"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "myfriend": {
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "mygeneration": {
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "lovetruthyuiacousticversion": {
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "parade": {
+    "編曲": [
+     "northa+"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "idoit": {
+    "編曲": [
+     "近藤ひさし"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "AIMI"
+    ]
+   },
+   "itsallright": {
+    "編曲": [
+     "northa+"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "ifyou": {
+    "編曲": [
+     "近藤ひさし"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "lockon": {
+    "編曲": [
+     "近藤ひさし"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "noreason": {
+    "編曲": [
+     "northa+"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "pleasestaywithme": {
+    "編曲": [
+     "近藤ひさし"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "itsalltoomuchinstrumental": {
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "lifeyuiacousticversion": {
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "neversaydie": {
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "laughawayyuiacousticversion": {
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "nobodyknows": {
+    "編曲": [
+     "COZZi"
+    ],
+    "作曲": [
+     "COZZi"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "namidairoinstrumental": {
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "mygenerationinstrumental": {
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "summersong": {
+    "編曲": [
+     "northa+",
+     "まふまふ"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ],
+    "ミックス": [
+     "小森雅仁"
+    ],
+    "プロデュース": [
+     "まふまふ"
+    ],
+    "録音": [
+     "馬場毅",
+     "小森雅仁"
+    ]
+   },
+   "separation": {
+    "編曲": [
+     "近藤ひさし"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "winterhotmusic": {
+    "編曲": [
+     "northa+"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "tomother": {
+    "編曲": [
+     "近藤ひさし"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "readytolove": {
+    "編曲": [
+     "COZZi"
+    ],
+    "作曲": [
+     "COZZi"
+    ],
+    "作詞": [
+     "松本有加",
+     "YUI"
+    ]
+   },
+   "tomotherinstrumental": {
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "tomorrowswayinstrumental": {
+    "編曲": [
+     "弦一徹",
+     "鈴木Daichi秀行"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "swingoflie": {
+    "編曲": [
+     "northa+"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "sea": {
+    "編曲": [
+     "e.u.Band",
+     "近藤ひさし"
+    ],
+    "ミックス": [
+     "矢作寿江"
+    ],
+    "録音": [
+     "矢作寿江"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "whyme": {
+    "編曲": [
+     "鈴木Daichi秀行"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "tomorrowswayyuiacousticversion": {
+    "編曲": [
+     "鈴木Daichi秀行"
+    ],
+    "ミックス": [
+     "片岡恭久"
+    ],
+    "録音": [
+     "Ryuzo Suzuki"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "tokyo": {
+    "作曲": [
+     "COZZi"
+    ],
+    "作詞": [
+     "YUI"
+    ],
+    "編曲": [
+     "COZZi",
+     "YUI",
+     "Ikoman",
+     "岡村美央"
+    ]
+   },
+   "rollingstarinstrumental": {
+    "編曲": [
+     "northa+"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "ruido": {
+    "作曲": [
+     "小倉健二"
+    ],
+    "作詞": [
+     "YUI"
+    ],
+    "編曲": [
+     "小倉健二"
+    ]
+   },
+   "why": {
+    "編曲": [
+     "northa+"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "summersonginstrumental": {
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "rain": {
+    "編曲": [
+     "近藤ひさし"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "you": {
+    "編曲": [
+     "近藤ひさし"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "umbrella": {
+    "編曲": [
+     "northa+"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "skyline": {
+    "編曲": [
+     "松浦晃久"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "thankyoumyteens": {
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "wewillgo": {
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "rollingstar": {
+    "編曲": [
+     "FLOWER FLOWER",
+     "northa+"
+    ],
+    "ミックス": [
+     "小森雅仁"
+    ],
+    "プロデュース": [
+     "まふまふ"
+    ],
+    "録音": [
+     "馬場毅"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "understand": {
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ],
+    "編曲": [
+     "northa+"
+    ]
+   },
+   "yourheaven": {
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "tomorrowsway": {
+    "編曲": [
+     "鈴木Daichi秀行",
+     "弦一徹ストリングス"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "uniform": {
+    "編曲": [
+     "northa+"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "tokyoinstrumental": {
+    "作曲": [
+     "COZZi"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "windingroad": {
+    "編曲": [
+     "northa+"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "spiralescape": {
+    "編曲": [
+     "Ikoman"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "raininstrumental": {
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "simplywhite": {
+    "編曲": [
+     "northa+"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "rollingstaryuiacousticversion": {
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "shakemyheart": {
+    "編曲": [
+     "木恵つよし"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "tokyofromthefirsttake": {
+    "作曲": [
+     "COZZi"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   },
+   "summersongyuiacousticversion": {
+    "編曲": [
+     "northa+",
+     "YUI"
+    ],
+    "ミックス": [
+     "矢作寿江"
+    ],
+    "録音": [
+     "矢作寿江"
+    ],
+    "作曲": [
+     "YUI"
+    ],
+    "作詞": [
+     "YUI"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "本田宏一": "bae6d886-db2d-4188-b591-882f36a40ec1",
+  "茅根裕司": "e96e6361-aacb-4786-af76-708e47fdafdf",
+  "澁谷征司": "ecbd791e-320e-484b-a6f2-aca928cc5b8b",
+  "細野義朗": "6cd5df14-0c31-4d45-88f6-41e8f46c2f30",
+  "今野義雄": "2df7edad-5f7f-4724-931b-3466356b4a0e",
+  "村松俊亮": "d06e8051-f273-4ced-9a60-f5144728c9c9",
+  "小島康太郎": "3d920ecf-76fa-4585-aed2-3741d8ba8804",
+  "渥美隆三": "56007d3d-8f16-4fc0-8578-9b6d68ab3ed7",
+  "石田有里恵": "64f07ff7-1a91-4975-9360-4a7335d07360",
+  "山崎翼": "842ea2c6-a841-484e-8af3-63327a7003f8",
+  "北岡稔章": "da3044d6-ab15-46a6-8e98-1c315485bec9",
+  "赤川弘記": "f5444fff-4351-42d9-b90b-df6f3d806dcb",
+  "平尾和宏": "4cfc6f86-c2b4-4a58-9216-d5bc7121e545",
+  "中村隆志": "8e5aee6e-edd6-4faf-bb4a-e0a0d0350cba",
+  "菅谷憲": "e097a4de-0762-40d2-86f3-02eb548f30bf",
+  "辻野学": "b3a32f20-0c3f-484c-938b-7ad81ce505d0",
+  "northa+": "30aaaf68-dfdc-420f-bd0a-09df5d210c62",
+  "YUI": "80d1d7e0-fdab-4009-8375-54bd63d74c0e",
+  "COZZi": "27a9cd14-19e2-41db-857d-f4817c6803d3",
+  "FLOWER FLOWER": "cefc541b-89bb-47ee-a895-5c962dada086",
+  "皆川真人": "541d3a25-f29f-4ba8-a4cf-51e34fde0fcd",
+  "まふまふ": "8c37481e-8a91-4df1-b77b-864b5808b14d",
+  "徳澤青弦": "654694e7-158f-4380-b2e4-31629e5f7ff2",
+  "小森雅仁": "8689eed5-5b70-4635-8d34-fedf79890f2f",
+  "馬場毅": "b9fbc3dd-79f4-498a-a404-10aed96fae75",
+  "高須寛光": "f969ebf6-f8dd-47fa-9c0d-50769a14cb8c",
+  "近藤ひさし": "f8cc2ecb-5c22-4d50-8a1a-54135a0b9fb5",
+  "玉乃井光紀": "2c028538-f8a2-4b48-bea6-f0c3f405edf0",
+  "松浦晃久": "afe1f342-39b2-4d2a-9c79-f1940623e1e1",
+  "鈴木Daichi秀行": "b84ff383-0aa4-4f27-99fc-1fa58dc2c4d8",
+  "片岡恭久": "fc6e99a0-ff9d-4d2c-a59e-433ebe781ae0",
+  "Ryuzo Suzuki": "6bbfea88-a801-4816-a871-a943323fdeae",
+  "e.u.Band": "4c29a45f-e720-44ac-abdd-c12772d5a021",
+  "松本有加": "644fe338-93e1-4dbc-af74-0bcfe455e280",
+  "溝下創": "e2f95770-3bd5-4b34-a771-193d444db4b4",
+  "AIMI": "bcfc5487-ba7a-4193-be66-506aefd9746a",
+  "弦一徹": "5c3c9553-c105-44b5-8205-104b21a51d08",
+  "矢作寿江": "a69b4440-6c39-48c9-8620-4c54441ffc28",
+  "小倉健二": "2f009d8e-d37b-4d42-a602-ab493b27e9d8",
+  "弦一徹ストリングス": "5c913d38-8676-46ae-91f2-b315fbd27d08",
+  "Ikoman": "4a44e3a7-b153-4fea-b760-7faa7f199ab5",
+  "岡村美央": "39004c5e-c281-44d2-9399-748c65c21668",
+  "木恵つよし": "faa5c69d-169d-4a9f-89b9-bf8f070ad0e1"
+ },
+ "credits_tried": "2026-12-17"
 }

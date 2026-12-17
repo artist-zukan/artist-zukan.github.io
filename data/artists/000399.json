@@ -1,0 +1,160 @@
+{
+ "id": 399,
+ "added": "2026-12-17",
+ "genres": [
+  "ssw"
+ ],
+ "works": [
+  "シティガール",
+  "花火",
+  "Stay Home"
+ ],
+ "submitted_links": [
+  {
+   "type": "official",
+   "url": "https://flowentertainment.tokyo/satosakirisa"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/risamusic925"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/risasatosaki/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@satosakirisa"
+  },
+  {
+   "type": "note",
+   "url": "https://note.com/satosakirisa"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E9%87%8C%E5%92%B2%E3%82%8A%E3%81%95"
+  }
+ ],
+ "fixed": {
+  "name": "里咲りさ",
+  "kana": "さとさき りさ"
+ },
+ "name": "里咲りさ",
+ "kana": "さとさき りさ",
+ "apple_ids": [
+  986632081
+ ],
+ "releases": [
+  {
+   "title": "R",
+   "kind": "Single",
+   "date": "2021-12-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/r-single/1601983379"
+    }
+   ]
+  },
+  {
+   "title": "Love is over",
+   "kind": "EP",
+   "date": "2020-10-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-is-over-ep/1535193387"
+    }
+   ]
+  },
+  {
+   "title": "Stay Home",
+   "kind": "Single",
+   "date": "2020-04-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/stay-home-single/1505696979"
+    }
+   ]
+  },
+  {
+   "title": "売れるまで待てない",
+   "kind": "Album",
+   "date": "2016-09-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A3%B2%E3%82%8C%E3%82%8B%E3%81%BE%E3%81%A7%E5%BE%85%E3%81%A6%E3%81%AA%E3%81%84/1236621740"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "https://flowentertainment.tokyo/satosakirisa"
+  },
+  {
+   "type": "note",
+   "url": "https://note.com/satosakirisa"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/risamusic925"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/risasatosaki/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@satosakirisa"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/986632081"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E9%87%8C%E5%92%B2%E3%82%8A%E3%81%95"
+  }
+ ],
+ "updated": "2026-12-17",
+ "tracks": {
+  "1601983379": [
+   "君は微炭酸",
+   "輪廻転生",
+   "深夜料金割増"
+  ],
+  "1535193387": [
+   "Intro",
+   "Love is over",
+   "Dance Again",
+   "Coffee",
+   "太陽の仕業"
+  ],
+  "1505696979": [
+   "STAY HOME"
+  ],
+  "1236621740": [
+   "さよならキャンディ",
+   "Little Bee",
+   "小年小女",
+   "WALCALLOID",
+   "Would Be Good Day",
+   "ファストガール",
+   "窓辺に小鳥はいない",
+   "TURE",
+   "ディアティア",
+   "最後の曲が決まらない"
+  ]
+ },
+ "album_names": {
+  "1601983379": "",
+  "1535193387": "",
+  "1505696979": "",
+  "1236621740": "売れるまで待てない"
+ },
+ "deezer_tried": "2026-12-17"
+}
