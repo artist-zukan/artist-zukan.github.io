@@ -1,0 +1,154 @@
+{
+ "id": 393,
+ "added": "2026-12-17",
+ "genres": [
+  "ssw"
+ ],
+ "works": [
+  "世界でたった一人のあなた",
+  "feel"
+ ],
+ "submitted_links": [
+  {
+   "type": "official",
+   "url": "https://www.onoarisa.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/Hamukoman"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/ono_arisa.official/"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/arisarun-white-flower/"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E9%87%8E%E4%BA%9C%E9%87%8C%E6%B2%99"
+  }
+ ],
+ "fixed": {
+  "name": "小野亜里沙",
+  "kana": "おの ありさ",
+  "pref": "福岡県"
+ },
+ "name": "小野亜里沙",
+ "kana": "おの ありさ",
+ "pref": "福岡県",
+ "apple_ids": [
+  1583223922
+ ],
+ "releases": [
+  {
+   "title": "Kibou no hana",
+   "kind": "Single",
+   "date": "2025-10-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kibou-no-hana-single/1837899234"
+    }
+   ]
+  },
+  {
+   "title": "Feel",
+   "kind": "EP",
+   "date": "2024-08-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/feel-ep/1758246617"
+    }
+   ]
+  },
+  {
+   "title": "Bokudakegaegakerumirai",
+   "kind": "Album",
+   "date": "2023-12-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bokudakegaegakerumirai/1715435398"
+    }
+   ]
+  },
+  {
+   "title": "ありがとうは奇跡の言葉",
+   "kind": "Single",
+   "date": "2021-09-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86%E3%81%AF%E5%A5%87%E8%B7%A1%E3%81%AE%E8%A8%80%E8%91%89-single/1583223911"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "https://www.onoarisa.com/"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/arisarun-white-flower/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/Hamukoman"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/ono_arisa.official/"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1583223922"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E9%87%8E%E4%BA%9C%E9%87%8C%E6%B2%99"
+  }
+ ],
+ "updated": "2026-12-17",
+ "tracks": {
+  "1837899234": [
+   "希望の花",
+   "世界でたった一人のあなた",
+   "We are ONE!"
+  ],
+  "1758246617": [
+   "アイノウタ",
+   "いちごハート",
+   "ガラクタ",
+   "傷跡",
+   "うさぎ雲",
+   "うつむいた先に"
+  ],
+  "1715435398": [
+   "新しい扉inst",
+   "はちみつ",
+   "Farside",
+   "白い綿毛",
+   "ONE",
+   "キミノウタ",
+   "希望の歌",
+   "すべてはここから",
+   "僕だけが描ける未来"
+  ],
+  "1583223911": [
+   "ありがとうは奇跡の言葉",
+   "Myself"
+  ]
+ },
+ "album_names": {
+  "1837899234": "希望の花",
+  "1758246617": "",
+  "1715435398": "僕だけが描ける未来",
+  "1583223911": "ありがとうは奇跡の言葉"
+ },
+ "deezer_tried": "2026-12-17"
+}

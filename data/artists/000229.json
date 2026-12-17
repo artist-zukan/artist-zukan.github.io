@@ -2,11 +2,11 @@
  "id": 229,
  "name": "宇徳敬子",
  "kana": "うとく けいこ",
- "roma": "Utoku Keiko",
+ "roma": "Keiko Utoku",
  "genres": [
   "ssw"
  ],
- "pref": null,
+ "pref": "鹿児島県",
  "qid": "Q1046973",
  "mbid": "baeb18b7-ab6a-4084-8726-a379f99b96ba",
  "added": "2026-12-16",
@@ -448,12 +448,20 @@
    "url": "https://www.instagram.com/utoku_keiko/"
   },
   {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@utokukeiko_official"
+  },
+  {
    "type": "facebook",
    "url": "https://www.facebook.com/keiko.utoku"
   },
   {
    "type": "youtube",
-   "url": "https://www.youtube.com/channel/UCbGNToBGJAqcse3VaEn-Wlg/"
+   "url": "https://www.youtube.com/channel/UCbGNToBGJAqcse3VaEn-Wlg"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/522EjqfzfK5u58yKNNGFN2"
   },
   {
    "type": "apple",
@@ -462,13 +470,17 @@
   {
    "type": "deezer",
    "url": "https://www.deezer.com/artist/14855691"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E5%BE%B3%E6%95%AC%E5%AD%90"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "deezer_tried": "2026-12-16",
  "deezer_id": 14855691,
  "jp_titles": {},
- "icon": "https://cdn-images.dzcdn.net/images/artist/debc84642a433ee1e8c4d796d87db929/250x250-000000-80-0-0.jpg",
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d723db65921d354dc77cb891",
  "tracks": {
   "1786562986": [
    "SILENT NIGHT (Cover)"
