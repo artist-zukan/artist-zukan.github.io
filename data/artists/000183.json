@@ -17,12 +17,12 @@
    "date": "2022-03-23",
    "links": [
     {
-     "type": "mora",
-     "url": "https://mora.jp/package/43000087/MHXX03819B00Z/"
-    },
-    {
      "type": "apple",
      "url": "https://music.apple.com/jp/album/%E3%81%B2%E3%81%8B%E3%82%8A-%E6%A1%9C%E6%97%A5%E5%92%8C-best%E3%82%BF%E3%83%83%E3%82%B0-single/1613475671"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/MHXX03819B00Z/"
     }
    ]
   },
@@ -34,6 +34,17 @@
     {
      "type": "apple",
      "url": "https://music.apple.com/jp/album/myselection2010-2013/1545525169"
+    }
+   ]
+  },
+  {
+   "title": "GoodToday",
+   "kind": "EP",
+   "date": "2020-12-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/goodtoday-ep/1545525635"
     }
    ]
   },
@@ -52,12 +63,7 @@
    "title": "Good Today",
    "kind": "Single",
    "date": "2013-10-22",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/goodtoday-ep/1545525635"
-    }
-   ]
+   "links": []
   },
   {
    "title": "evergreen",
@@ -262,7 +268,7 @@
    "url": "https://ja.wikipedia.org/wiki/%E6%98%9F%E6%9D%91%E9%BA%BB%E8%A1%A3"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "deezer_id": 5200026,
  "icon": "https://cdn-images.dzcdn.net/images/artist/45fdf33778d3386264b92665195f2b75/250x250-000000-80-0-0.jpg",
  "deezer_tried": "2026-12-16",

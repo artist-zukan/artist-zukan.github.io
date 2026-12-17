@@ -1,21 +1,54 @@
 {
  "id": 182,
  "name": "桑名正博",
- "kana": null,
- "roma": "Kuwana Masahiro",
+ "kana": "くわな まさひろ",
+ "roma": "Masahiro Kuwana",
  "genres": [
   "ssw"
  ],
- "pref": null,
+ "pref": "大阪府",
  "qid": "Q2790246",
  "mbid": "2a1dc90d-c6c5-4009-9fd2-97b61500f3f5",
  "added": "2026-12-16",
  "releases": [
   {
+   "title": "月のあかり / セクシャルバイオレット No.1 BESTタッグ",
+   "kind": "Single",
+   "date": "2022-02-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%9C%88%E3%81%AE%E3%81%82%E3%81%8B%E3%82%8A-%E3%82%BB%E3%82%AF%E3%82%B7%E3%83%A3%E3%83%AB%E3%83%90%E3%82%A4%E3%82%AA%E3%83%AC%E3%83%83%E3%83%88-no-1-best%E3%82%BF%E3%83%83%E3%82%B0-single/1605719204"
+    }
+   ]
+  },
+  {
+   "title": "MASAHIRO COLLECTED SONGS",
+   "kind": "Album",
+   "date": "2012-12-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/masahiro-collected-songs/1536888071"
+    }
+   ]
+  },
+  {
    "title": "ゴールデン☆ベスト 桑名正博",
    "kind": "Album",
    "date": "2012-11-14",
    "links": []
+  },
+  {
+   "title": "桑名正博 下田逸郎と唄う",
+   "kind": "Album",
+   "date": "2012-08-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%A1%91%E5%90%8D%E6%AD%A3%E5%8D%9A-%E4%B8%8B%E7%94%B0%E9%80%B8%E9%83%8E%E3%81%A8%E5%94%84%E3%81%86/1675233985"
+    }
+   ]
   },
   {
    "title": "桑名正博35周年BEST Masahiro Kuwana Tracks on the 35th anniversary〜神の国まで〜",
@@ -60,10 +93,32 @@
    "links": []
   },
   {
+   "title": "Hyakumannin Ni Hitori No Onna (2012 Remaster)",
+   "kind": "Album",
+   "date": "1992-06-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hyakumannin-ni-hitori-no-onna-2012-remaster/1653967947"
+    }
+   ]
+  },
+  {
    "title": "フォー・パラダイス",
    "kind": "Album",
    "date": "1989-09-10",
    "links": []
+  },
+  {
+   "title": "For Paradise (2012 Remaster)",
+   "kind": "Album",
+   "date": "1989-09-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/for-paradise-2012-remaster/1653968302"
+    }
+   ]
   },
   {
    "title": "イッツ・オンリー・ラヴ",
@@ -72,15 +127,31 @@
    "links": []
   },
   {
+   "title": "It's Only Love (2012 Remaster)",
+   "kind": "Album",
+   "date": "1988-11-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/its-only-love-2012-remaster/1653968539"
+    }
+   ]
+  },
+  {
+   "title": "Kuwana (2012 Remaster)",
+   "kind": "Album",
+   "date": "1988-02-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kuwana-2012-remaster/1653961268"
+    }
+   ]
+  },
+  {
    "title": "KUWANA",
    "kind": "Album",
    "date": "1988-02-25",
-   "links": []
-  },
-  {
-   "title": "Communication",
-   "kind": "Album",
-   "date": "1979-12-16",
    "links": []
   },
   {
@@ -94,6 +165,17 @@
    "kind": "Album",
    "date": "1979-06-21",
    "links": []
+  },
+  {
+   "title": "Communication",
+   "kind": "Album",
+   "date": "1979-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/communication/1536766166"
+    }
+   ]
   },
   {
    "title": "テキーラ・ムーン",
@@ -110,18 +192,150 @@
  ],
  "links": [
   {
+   "type": "official",
+   "url": "http://www.kuwana.com/"
+  },
+  {
    "type": "x",
    "url": "https://x.com/masayan987"
   },
   {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCJUT9WNMCniUiQlWxqc3tkw"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/3XmsESMVqSekUJaxmXWwxV"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/356833032"
+  },
+  {
    "type": "deezer",
    "url": "https://www.deezer.com/artist/6969431"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E6%A1%91%E5%90%8D%E6%AD%A3%E5%8D%9A"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "deezer_tried": "2026-12-16",
  "deezer_id": 6969431,
  "jp_titles": {},
- "icon": "https://cdn-images.dzcdn.net/images/artist/143ade028f837f97499626d36b145830/250x250-000000-80-0-0.jpg",
- "apple_tried": "2026-12-17"
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f50596719024881111a708ad",
+ "apple_tried": "2026-12-17",
+ "tracks": {
+  "1605719204": [
+   "月のあかり",
+   "セクシャルバイオレット No.1"
+  ],
+  "1536888071": [
+   "セクシャルバイオレット No.1",
+   "馬鹿な男のR&R",
+   "夜の海",
+   "哀愁トゥナイト",
+   "恋とブギウギ",
+   "カリフォルニアが遠ざかる",
+   "オン・ザ・ハイウェイ",
+   "ダンシング",
+   "セントラル パーク",
+   "薔薇と海賊",
+   "ロード・マシーン",
+   "テキーラ・ムーン",
+   "サード・レディー",
+   "エボニー・アイズ",
+   "The Super Star",
+   "スコーピオン",
+   "ロンリネス",
+   "夢の砂漠",
+   "ブラックジャック",
+   "ダーティーヒーロー",
+   "ミラー・ドライブ",
+   "月のあかり"
+  ],
+  "1675233985": [
+   "はじめようと思う (下田逸郎ひとり唄い)",
+   "夜の海",
+   "紅い花咲いた",
+   "サンデーモーニングブルース",
+   "セクシィ",
+   "月の明かり",
+   "ひとひら",
+   "帰ろう",
+   "早く抱いて",
+   "はじめようと思う (桑名正博ひとり唄い)",
+   "この世の夢"
+  ],
+  "1653967947": [
+   "百万人に一人の女 (2012 Remaster)",
+   "Bye Bye Bay Baby (2012 Remaster)",
+   "マーロウ～気障でなければ生きられない (2012 Remaster)",
+   "初夜 (2012 Remaster)",
+   "回転木馬 (2012 Remaster)",
+   "浪漫写真館 (2012 Remaster)",
+   "スターダスト (2012 Remaster)",
+   "ドレス (2012 Remaster)",
+   "タフガイ (2012 Remaster)",
+   "悪いなボウヤもう終りなんだよ (2012 Remaster)"
+  ],
+  "1653968302": [
+   "そこからがパラダイス (2012 Remaster)",
+   "ステップ&ターン (2012 Remaster)",
+   "まさかクイレジーラブ (2012 Remaster)",
+   "ロンリィ・ボーイ (2012 Remaster)",
+   "SEA LOVES YOU (2012 Remaster)",
+   "BAD MOON (2012 Remaster)",
+   "マイ・スウィート・ホーム (2012 Remaster)",
+   "ねがえり (2012 Remaster)",
+   "ララバイ・アイランド (2012 Remaster)",
+   "LAST TRIP (2012 Remaster)"
+  ],
+  "1653968539": [
+   "TRICK TOWN (2012 Remaster)",
+   "IT'S ONLY LOVE (2012 Remaster)",
+   "THE TRUE HEARTS (2012 Remaster)",
+   "彼奴 (2012 Remaster)",
+   "月のあかり (2012 Remaster)",
+   "UPPER (2012 Remaster)",
+   "愛しのレイラ (2012 Remaster)",
+   "IN THE WIND (2012 Remaster)",
+   "レイダウン・ベイサイド (2012 Remaster)",
+   "やりきれないけれど (2012 Remaster)"
+  ],
+  "1653961268": [
+   "いいヤツ (2012 Remaster)",
+   "10 YEARS AFTER (2012 Remaster)",
+   "悲しみに堕ちたまま ～Close to my heart～ (2012 Remaster)",
+   "COLD AS ICE ～愛の冷たさの中で～ (2012 Remaster)",
+   "トーキョー・ローリング・ダウン (2012 Remaster)",
+   "AGAIN (2012 Remaster)",
+   "ハンキー・パンキー・レディー ～She don't understand～ (2012 Remaster)",
+   "ROCK'N ROLL MAN (2012 Remaster)",
+   "ドレスのすきま (2012 Remaster)",
+   "遠い砂漠 (2012 Remaster)"
+  ],
+  "1536766166": [
+   "セクシャルバイオレット No.1",
+   "You're my baby",
+   "毛皮のヴィーナス",
+   "ムーディー・ウーマン",
+   "To Be Or Not To Be",
+   "The Super Star",
+   "テキーラ・ムーン",
+   "満潮",
+   "哀愁トゥナイト"
+  ]
+ },
+ "album_names": {
+  "1605719204": "月のあかり / セクシャルバイオレット No.1 BESTタッグ",
+  "1536888071": "",
+  "1675233985": "桑名正博 下田逸郎と唄う",
+  "1653967947": "百万人に一人の女 (2012 Remaster)",
+  "1653968302": "",
+  "1653968539": "",
+  "1653961268": "",
+  "1536766166": ""
+ }
 }

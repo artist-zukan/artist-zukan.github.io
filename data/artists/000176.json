@@ -12,6 +12,17 @@
  "added": "2026-12-16",
  "releases": [
   {
+   "title": "Nū (DJ ojo Remix)",
+   "kind": "Single",
+   "date": "2026-07-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7Mrc4aeW0JIVr3wlji6WRa"
+    }
+   ]
+  },
+  {
    "title": "PON",
    "kind": "Album",
    "date": "2026-06-12",
@@ -262,7 +273,7 @@
    "url": "https://ja.wikipedia.org/wiki/%E3%83%84%E3%82%B8%E3%82%B3%E3%83%8E%E3%83%AA%E3%82%B3"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "deezer_id": 63871,
  "deezer_tried": "2026-12-16",
  "jp_titles": {},

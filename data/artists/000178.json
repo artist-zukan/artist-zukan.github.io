@@ -2,7 +2,7 @@
  "id": 178,
  "name": "国分友里恵",
  "kana": "こくぶゆりえ",
- "roma": "Kokubu Yurie",
+ "roma": "Yurie Kokubu",
  "genres": [
   "ssw"
  ],
@@ -183,9 +183,13 @@
   {
    "type": "deezer",
    "url": "https://www.deezer.com/artist/4455107"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E5%88%86%E5%8F%8B%E9%87%8C%E6%81%B5"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "tracks": {
   "1536782794": [
    "I Got You Inside Out",

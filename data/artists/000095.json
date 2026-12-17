@@ -65,6 +65,30 @@
    ]
   },
   {
+   "title": "baadbye",
+   "kind": "Single",
+   "date": "2024-10-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/baadbye-single/1766029106"
+    }
+   ],
+   "by": "アオ"
+  },
+  {
+   "title": "タイムカプセル",
+   "kind": "Single",
+   "date": "2024-09-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%BF%E3%82%A4%E3%83%A0%E3%82%AB%E3%83%97%E3%82%BB%E3%83%AB-single/1766028826"
+    }
+   ],
+   "by": "アオ"
+  },
+  {
    "title": "六等星",
    "kind": "Single",
    "date": "2024-07-19",
@@ -200,6 +224,12 @@
   ],
   "1680484980": [
    "スイミー"
+  ],
+  "1766029106": [
+   "baadbye"
+  ],
+  "1766028826": [
+   "タイムカプセル"
   ]
  },
  "album_names": {
@@ -211,6 +241,24 @@
   "1692534755": "",
   "1691864575": "心が星になった夜",
   "1683500968": "キライキライ",
-  "1680484980": "スイミー"
- }
+  "1680484980": "スイミー",
+  "1766029106": "",
+  "1766028826": "タイムカプセル"
+ },
+ "units": [
+  {
+   "name": "アオ",
+   "about": "ざらめさんがボーカルとギターをつとめる、2024年4月結成の3人組バンド。",
+   "albums": [
+    1766028826,
+    1766029106
+   ],
+   "links": [
+    "https://aobandofficial.ryzm.jp/",
+    "https://x.com/AOofficial0426",
+    "https://www.instagram.com/ao_officialaccount/",
+    "https://www.youtube.com/@AOofficial0426"
+   ]
+  }
+ ]
 }
