@@ -221,7 +221,7 @@ def add_works(rel, works):
     for w in works:
         hit = next((r for r in rel if norm(r["title"]) == norm(w["title"])), None)
         if not hit:
-            hit = {"title": w["title"], "kind": w.get("kind", "Single"), "date": w.get("date", ""), "links": []}
+            hit = {"title": w["title"], "kind": w.get("kind", "Single"), "date": w.get("date", ""), "links": [], **({"songs": w["songs"]} if w.get("songs") else {})}
             rel.append(hit)
         for u in w.get("links", []):
             add_link(hit["links"], u)

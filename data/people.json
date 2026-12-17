@@ -30,6 +30,60 @@
     "about": "悩みをノートに書いていた中学生のころと、初めてのオーディション",
     "url": "https://utaten.com/specialArticle/index/1607"
    }
+  ],
+  "roles": [
+   "やまなし大使",
+   "北杜市ふるさと親善大使"
+  ],
+  "guest": [
+   {
+    "title": "ニガテオソロイ",
+    "by": "櫻井優衣（FRUITS ZIPPER）",
+    "kind": "提供",
+    "role": "作曲",
+    "year": 2026
+   },
+   {
+    "title": "君と出逢うために feat. CHEHON & erica",
+    "by": "SPICY CHOCOLATE",
+    "kind": "コラボ",
+    "role": "作詞・作曲・歌",
+    "year": 2020
+   },
+   {
+    "title": "世界中のどんなラブソングよりも feat. erica",
+    "by": "ベリーグッドマン",
+    "kind": "コラボ",
+    "role": "作詞・作曲・歌",
+    "year": 2018
+   },
+   {
+    "title": "1日遅れのバレンタイン feat. erica",
+    "by": "H!dE",
+    "kind": "コラボ",
+    "role": "歌",
+    "year": 2017
+   },
+   {
+    "title": "恋ノ夢。 feat. erica",
+    "by": "ハジ→",
+    "kind": "コラボ",
+    "role": "作詞・歌",
+    "year": 2017
+   }
+  ],
+  "only": [
+   {
+    "title": "あなたは先生",
+    "where": "LINE MUSIC限定で配信された曲（YouTubeで聴けます）",
+    "year": 2018,
+    "url": "https://www.youtube.com/watch?v=xqoG-gPYo5w"
+   },
+   {
+    "title": "YouTubeショートの一覧",
+    "where": "本人の公式チャンネル",
+    "url": "https://www.youtube.com/@ericapromo/shorts"
+   }
   ]
  },
  "102": {
@@ -118,6 +172,9 @@
     "about": "デビューで変わった1年と、「フシギな夢」ができるまで",
     "url": "https://www.phileweb.com/interview/article/201602/24/352.html"
    }
+  ],
+  "roles": [
+   "高知県観光特使"
   ]
  },
  "114": {
@@ -181,6 +238,10 @@
   ],
   "tags": [
    "看護師"
+  ],
+  "roles": [
+   "富良野市観光親善大使",
+   "比布町応援大使"
   ]
  },
  "121": {
@@ -342,6 +403,9 @@
     "about": "看護師を辞めて夢へ踏み出した日のこと",
     "url": "https://fuji-ohenbu.jp/7932/"
    }
+  ],
+  "roles": [
+   "富士市シティプロモーション大使"
   ]
  },
  "286": {
@@ -439,6 +503,46 @@
   "tags": [
    "ギター",
    "ピアノ"
+  ]
+ },
+ "397": {
+  "name": "Rihwa",
+  "note": "",
+  "articles": [],
+  "roles": [
+   "北海道観光応援隊"
+  ]
+ },
+ "112": {
+  "name": "足立佳奈",
+  "note": "",
+  "articles": [],
+  "roles": [
+   "かいづシティアンバサダー（岐阜県海津市）"
+  ]
+ },
+ "66": {
+  "name": "植村花菜",
+  "note": "",
+  "articles": [],
+  "roles": [
+   "かわにしふるさと大使（兵庫県川西市）"
+  ]
+ },
+ "33": {
+  "name": "川嶋あい",
+  "note": "",
+  "articles": [],
+  "roles": [
+   "明石こども大使"
+  ]
+ },
+ "H!dE": {
+  "name": "H!dE",
+  "note": "",
+  "articles": [],
+  "roles": [
+   "倉敷ふるさと大使"
   ]
  }
 }

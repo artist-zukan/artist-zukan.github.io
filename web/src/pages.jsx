@@ -418,6 +418,7 @@ export function Artist({ data: a }) {
         {a.kana && <p className="yomi">{a.kana}</p>}
         <h1>{a.name}</h1>
         {a.aka.length > 0 && <p className="yomi aka">旧名義：{a.aka.join('、')}</p>}
+        {a.roles?.length > 0 && <p className="roles">{a.roles.join(' ・ ')}</p>}
         <p className="kw">{a.pref && <span><Icon name="pin" size={15} />{a.pref}出身</span>}{a.genres.map((g) => <span key={g}>{g}</span>)}</p>
       </section>
       <section aria-label="公式リンクとサブスク" className="actions">
@@ -456,6 +457,10 @@ export function Artist({ data: a }) {
           : <p className="note">リリース情報はまだ集まっていません。</p>}
         {rel.length < a.releases.length && <button type="button" className="btn wide" onClick={() => setEvery(true)}>残り{a.releases.length - rel.length}作品を見る</button>}
       </section>
+      {a.guest?.length > 0 && <section><h2>参加・提供した曲</h2><ul className="list">{a.guest.map((x) => (
+        <li key={x.t} className="card"><div className="work"><div className="grow"><p>{x.y && <span className="mono">{x.y}</span>}<small>{x.k}</small>{x.r && <small>{x.r}</small>}</p><h3>{x.t}</h3><small>{x.b}</small></div>
+          <button type="button" className="btn small main" aria-label={`${x.t}をサブスクで聴く`} onClick={() => setSheet({ title: x.t, query: `${x.b.replace(/（.*/, '')} ${x.t.replace(/\s*feat.*/i, '')}`, links: x.u ? [{ t: 'youtube', l: 'YouTube', u: x.u }] : [] })}>聴く</button></div></li>))}</ul></section>}
+      {a.only?.length > 0 && <section><h2>ここだけで聴ける曲</h2><div className="stack">{a.only.map((x) => <Out key={x.u} href={x.u} className="card row"><Icon name="video" /><span className="grow"><b>{x.t}</b><small>{[x.w, x.y && `${x.y}年`].filter(Boolean).join(' ・ ')}</small></span><Icon name="next" /></Out>)}</div></section>}
       <p className="note">{a.updated.replaceAll('-', '/')} 確認　{site.entries?.link ? <a href={fix}>この情報を直す・消す</a> : <Out href={fix}>この情報を直す・消す</Out>}</p>
       {big && <Photo src={a.icon} name={a.name} onClose={() => setBig(false)} />}
       {sheet && <Listen {...sheet} onClose={() => setSheet(null)} />}

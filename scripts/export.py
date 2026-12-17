@@ -39,14 +39,16 @@ def inside(a, r):
 
 def songs(a, r):
     """収録曲。題名と同じ1曲だけのシングルなら出さない。"""
-    ts = next((a.get("tracks", {}).get(i) for l in r["links"] if l["type"] == "apple" and (i := apple_id(l["url"]))), None) or []
+    ts = r.get("songs") or next((a.get("tracks", {}).get(i) for l in r["links"] if l["type"] == "apple" and (i := apple_id(l["url"]))), None) or []
     return [] if len(ts) == 1 and norm(ts[0]) == norm(r["title"]) else ts
 
 
 def about(a, people):
     """人となり: 本人の言葉（申請フォーム）、編集部のひとこと、取材記事（題名は載せず、自前の紹介文とリンクだけ）。"""
     p = people.get(str(a["id"])) or people.get(a["name"], {})
-    return {"voice": a.get("voice", []), "note": p.get("note", ""), "tags": p.get("tags", []),
+    return {"voice": a.get("voice", []), "note": p.get("note", ""), "tags": p.get("tags", []), "roles": p.get("roles", []),
+            "guest": [{"t": x["title"], "b": x["by"], "k": x["kind"], "r": x.get("role", ""), "y": str(x.get("year") or ""), "u": safe_url(x.get("url")) or ""} for x in p.get("guest", [])],
+            "only": [{"t": x["title"], "w": x["where"], "y": str(x.get("year") or ""), "u": x["url"]} for x in p.get("only", []) if safe_url(x["url"])],
             "arts": [{"t": x["about"], "m": x["media"], "y": str(x.get("year") or ""), "u": x["url"]} for x in p.get("articles", []) if safe_url(x["url"])]}
 
 
@@ -176,7 +178,7 @@ def live(a, lives, picked, today, halls):
 
 def words(w):
     """検索で当てる言葉: キーワード、記事の紹介文、本人の回答、編集部のひとこと。"""
-    return " ".join([*w["tags"], *(x["t"] for x in w["arts"]), *(t for _, t in w["voice"]), w["note"]]).strip()
+    return " ".join([*w["tags"], *w["roles"], *(f"{x['t']} {x['b']}" for x in w["guest"]), *(x["t"] for x in w["only"]), *(x["t"] for x in w["arts"]), *(t for _, t in w["voice"]), w["note"]]).strip()
 
 
 def detail(a, pages, ties, mbids, hand):

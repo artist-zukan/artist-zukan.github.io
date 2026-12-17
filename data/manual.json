@@ -113,6 +113,35 @@
    "https://x.com/erica1119_music",
    "https://www.facebook.com/erica1119music/",
    "https://recochoku.jp/artist/2002749579/"
+  ],
+  "id": 97,
+  "skip_works": [
+   "さよならの告白 Type"
+  ],
+  "extra_works": [
+   {
+    "title": "さよならの告白 [Type-A]",
+    "kind": "Single",
+    "date": "2016-11-23",
+    "songs": [
+     "さよならの告白",
+     "会いたい",
+     "LOVE LOVE STEP～新しい私～"
+    ]
+   },
+   {
+    "title": "さよならの告白 [Type-B]",
+    "kind": "Single",
+    "date": "2016-11-23",
+    "songs": [
+     "さよならの告白",
+     "会いたい",
+     "ミライビリーバー"
+    ],
+    "links": [
+     "https://music.apple.com/jp/album/%E3%81%95%E3%82%88%E3%81%AA%E3%82%89%E3%81%AE%E5%91%8A%E7%99%BD-type-b-single/1207547657"
+    ]
+   }
   ]
  },
  {
@@ -935,6 +964,75 @@
   "name": "ハジ→",
   "links": [
    "https://open.spotify.com/artist/087QaLOI8MKeT9yHgjPu7P"
+  ]
+ },
+ {
+  "name": "由薫",
+  "kana": "ゆうか",
+  "pref": "沖縄県",
+  "works": [
+   "星月夜",
+   "lullaby",
+   "Brighter",
+   "No Stars"
+  ],
+  "links": [
+   "https://yu-ka.jp/",
+   "https://x.com/yukayu_ka79",
+   "https://www.instagram.com/yukayu_ka79/",
+   "https://www.tiktok.com/@yuuka_0709",
+   "https://open.spotify.com/artist/1mnAFQLFTaUbccNqvK5pqX",
+   "https://music.apple.com/jp/artist/1550070156"
+  ]
+ },
+ {
+  "name": "SINGER SONGER",
+  "kana": "しんがー そんがー",
+  "genres": [
+   "band"
+  ],
+  "ended": true,
+  "works": [
+   "ばらいろポップ",
+   "初花凛々"
+  ],
+  "links": [
+   "https://www.jvcmusic.co.jp/-/Artist/A019691.html",
+   "https://open.spotify.com/artist/7mzdjhqXuJ5Kx2uNWfHVzq",
+   "https://ja.wikipedia.org/wiki/SINGER_SONGER"
+  ],
+  "apple_albums": [
+   261397704
+  ],
+  "extra_works": [
+   {
+    "title": "初花凜々",
+    "kind": "Single",
+    "date": "2005-05-25"
+   }
+  ],
+  "units": [
+   {
+    "name": "Cocco",
+    "page": "Cocco",
+    "about": "ボーカル。ほとんどの曲の作詞・作曲もつとめた。"
+   }
+  ]
+ },
+ {
+  "id": 168,
+  "name": "Cocco",
+  "links": [],
+  "units": [
+   {
+    "name": "SINGER SONGER",
+    "page": "SINGER SONGER",
+    "about": "Coccoさんと、くるりの岸田繁さん・佐藤征史さんたちのバンド。2005年にシングル「初花凜々」とアルバム「ばらいろポップ」を出した。",
+    "links": [
+     "https://open.spotify.com/artist/7mzdjhqXuJ5Kx2uNWfHVzq",
+     "https://music.apple.com/jp/album/barairo-pop/261397704"
+    ]
+   }
   ]
  }
 ]
