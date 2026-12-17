@@ -1,0 +1,245 @@
+{
+ "id": 467,
+ "name": "ありましの",
+ "kana": "ありましの",
+ "roma": "Arima Shino",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q11258675",
+ "mbid": "982bb0ab-541d-4c55-8f07-f4e23343d8a9",
+ "added": "2026-12-18",
+ "releases": [
+  {
+   "title": "そこはかとなく",
+   "kind": "Single",
+   "date": "2022-08-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%9D%E3%81%93%E3%81%AF%E3%81%8B%E3%81%A8%E3%81%AA%E3%81%8F-single/1638702109"
+    }
+   ]
+  },
+  {
+   "title": "菜種梅雨",
+   "kind": "Single",
+   "date": "2012-01-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%8F%9C%E7%A8%AE%E6%A2%85%E9%9B%A8-single/490082843"
+    }
+   ]
+  },
+  {
+   "title": "Recollection",
+   "kind": "Album",
+   "date": "2010-11-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/recollection/398971286"
+    }
+   ]
+  },
+  {
+   "title": "今日も一日いい日だったかなぁ…?",
+   "kind": "Album",
+   "date": "2008-10-22",
+   "links": []
+  },
+  {
+   "title": "Kyo Mo Ichinichi Ii Hi Datta Kana",
+   "kind": "Album",
+   "date": "2008-10-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kyo-mo-ichinichi-ii-hi-datta-kana/292713360"
+    }
+   ]
+  },
+  {
+   "title": "コノセカイ",
+   "kind": "Album",
+   "date": "2007-04-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B3%E3%83%8E%E3%82%BB%E3%82%AB%E3%82%A4/251339182"
+    }
+   ]
+  },
+  {
+   "title": "くじら橋",
+   "kind": "Single",
+   "date": "2007-01-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%8F%E3%81%98%E3%82%89%E6%A9%8B-single/1700871102"
+    }
+   ]
+  },
+  {
+   "title": "ヒカリノワ",
+   "kind": "Album",
+   "date": "2006-04-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%92%E3%82%AB%E3%83%AA%E3%83%8E%E3%83%AF/144723250"
+    }
+   ]
+  },
+  {
+   "title": "アイノウタ",
+   "kind": "Album",
+   "date": "2005-01-26",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.shunon.net/"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/144723261"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%81%82%E3%82%8A%E3%81%BE%E3%81%97%E3%81%AE"
+  }
+ ],
+ "updated": "2026-12-18",
+ "apple_tried": "2026-12-18",
+ "apple_ids": [
+  144723261
+ ],
+ "tracks": {
+  "1638702109": [
+   "君、ヒトヒラ",
+   "きっと大丈夫"
+  ],
+  "490082843": [
+   "菜種梅雨"
+  ],
+  "398971286": [
+   "Don't dream it's over",
+   "蘇州夜曲",
+   "ワインレッドの心",
+   "The water is wide",
+   "木蘭の涙",
+   "Eternal flame",
+   "悲しくてやりきれない",
+   "The rose",
+   "True colors",
+   "秋の気配",
+   "If"
+  ],
+  "292713360": [
+   "はじまり・はじまり",
+   "平行線",
+   "Forever song",
+   "さよならのサイン",
+   "手紙",
+   "Chilly days and Sundays",
+   "ゆりかごをゆらすうた",
+   "十年日記",
+   "ノスタルジア",
+   "Happiness",
+   "ダイヤモンドのなみだ",
+   "しのの子守唄"
+  ],
+  "251339182": [
+   "コノセカイ",
+   "27 ~twenty seven~",
+   "青白い花",
+   "最終バス",
+   "A WEDDING GIFT",
+   "本当に悲しい時の為に",
+   "虹色",
+   "DEFINITION",
+   "美しいひと",
+   "くじら橋"
+  ],
+  "1700871102": [
+   "くじら橋"
+  ],
+  "144723250": [
+   "夢の中で",
+   "おはようのうた",
+   "ヒカリノワ",
+   "twinkle",
+   "夕なぎ",
+   "風にまかせて",
+   "線香花火",
+   "新しい靴音",
+   "夜の声",
+   "The water is wide"
+  ]
+ },
+ "album_names": {
+  "1638702109": "そこはかとなく",
+  "490082843": "菜種梅雨",
+  "398971286": "",
+  "292713360": "今日も一日いい日だったかなぁ・・・?",
+  "251339182": "コノセカイ",
+  "1700871102": "くじら橋",
+  "144723250": "ヒカリノワ"
+ },
+ "bands": [],
+ "credits": {
+  "works": {},
+  "songs": {
+   "ようらんか": {
+    "作曲": [
+     "S.E.N.S. Project"
+    ],
+    "作詞": [
+     "S.E.N.S. Project"
+    ]
+   },
+   "君ヒトヒラinstrumental": {
+    "編曲": [
+     "S.E.N.S. Project"
+    ],
+    "作曲": [
+     "カワノミチオ"
+    ],
+    "作詞": [
+     "ありましの"
+    ]
+   },
+   "君ヒトヒラ": {
+    "編曲": [
+     "S.E.N.S. Project"
+    ],
+    "作曲": [
+     "カワノミチオ"
+    ],
+    "作詞": [
+     "ありましの"
+    ]
+   },
+   "ようらんかshortsize": {
+    "作曲": [
+     "S.E.N.S. Project"
+    ],
+    "作詞": [
+     "S.E.N.S. Project"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "S.E.N.S. Project": "3532211e-6323-4129-82d5-bbd8102d7db1",
+  "カワノミチオ": "0dc8cd85-9e55-424c-9860-1970189502b2",
+  "ありましの": "982bb0ab-541d-4c55-8f07-f4e23343d8a9"
+ },
+ "credits_tried": "2026-12-18"
+}

@@ -76,5 +76,27 @@
  ],
  "updated": "2026-12-17",
  "apple_tried": "2026-12-17",
- "deezer_tried": "2026-12-17"
+ "deezer_tried": "2026-12-17",
+ "bands": [
+  {
+   "name": "Claíomh Solais",
+   "mbid": "1e3d6304-b08a-4edd-82a0-bcf244620d33",
+   "member": true,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {},
+  "songs": {
+   "whitepromise": {
+    "編曲": [
+     "Islet"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "Islet": "87602c74-5383-475a-9ef6-9018b80690e0"
+ },
+ "credits_tried": "2026-12-18"
 }

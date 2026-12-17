@@ -70,5 +70,171 @@
  ],
  "updated": "2026-12-18",
  "apple_tried": "2026-12-18",
- "deezer_tried": "2026-12-18"
+ "deezer_tried": "2026-12-18",
+ "bands": [
+  {
+   "name": "BiS",
+   "mbid": "03215924-4c6d-4ac8-b41e-9e0866bed680",
+   "member": true,
+   "ended": true
+  },
+  {
+   "name": "DiS",
+   "mbid": "ce2de78b-6093-4fd3-b70a-bacc9c26d243",
+   "member": true,
+   "ended": true
+  },
+  {
+   "name": "BiS階段",
+   "mbid": "dcf54da3-b525-4a06-a2b4-93f7cd6f10e4",
+   "member": true,
+   "ended": true
+  },
+  {
+   "name": "LUI FRONTiC 赤羽 JAPAN",
+   "mbid": "15040fc1-0134-4243-96e8-ab9528a901a5",
+   "member": true,
+   "ended": true
+  },
+  {
+   "name": "BiS",
+   "mbid": "03215924-4c6d-4ac8-b41e-9e0866bed680",
+   "member": true,
+   "ended": true
+  },
+  {
+   "name": "SAiNT SEX",
+   "mbid": "e8b4a4e3-6cb6-4950-bdd1-fcf1e6f56548",
+   "member": true,
+   "ended": true
+  },
+  {
+   "name": "BILLIE IDLE®",
+   "mbid": "feb2af11-8f4a-4e42-a72b-cb46c23eee65",
+   "member": true,
+   "ended": true
+  },
+  {
+   "name": "PIGGS",
+   "mbid": "4ebe37eb-288c-43a5-8c71-219f5e9a1451",
+   "member": true,
+   "ended": false
+  },
+  {
+   "name": "IRF",
+   "mbid": "f204bab6-9d7b-4f51-8c84-1129eb18aa01",
+   "member": true,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {},
+  "songs": {
+   "story": {
+    "作曲": [
+     "TKC"
+    ],
+    "作詞": [
+     "J×S×K"
+    ]
+   },
+   "givemepain": {
+    "作曲": [
+     "松隈ケンタ"
+    ],
+    "作詞": [
+     "榎本陽平"
+    ]
+   },
+   "why": {
+    "作曲": [
+     "松隈ケンタ"
+    ],
+    "作詞": [
+     "プー・ルイ"
+    ]
+   },
+   "youtoo": {
+    "作曲": [
+     "松隈ケンタ"
+    ],
+    "作詞": [
+     "プー・ルイ"
+    ]
+   },
+   "エレガントの怪物pinkver": {
+    "作曲": [
+     "菊地成孔"
+    ],
+    "作詞": [
+     "菊地成孔"
+    ]
+   },
+   "限られた時間の中で": {
+    "作曲": [
+     "松隈ケンタ"
+    ],
+    "作詞": [
+     "ＳＨＩＯＭＩ"
+    ]
+   },
+   "エレガントの怪物whitever": {
+    "作曲": [
+     "菊地成孔"
+    ],
+    "作詞": [
+     "菊地成孔"
+    ]
+   },
+   "れーぞんでーとる": {
+    "作曲": [
+     "miifuu"
+    ],
+    "作詞": [
+     "竜宮寺育"
+    ]
+   },
+   "フライングヒューマノイド": {
+    "作曲": [
+     "松隈ケンタ"
+    ],
+    "作詞": [
+     "松隈ケンタ"
+    ]
+   },
+   "oneday": {
+    "作曲": [
+     "松隈ケンタ"
+    ],
+    "作詞": [
+     "プー・ルイ"
+    ]
+   },
+   "goodbyescissors": {
+    "作詞・作曲": [
+     "プー・ルイ"
+    ]
+   },
+   "imcoming": {
+    "作曲": [
+     "松隈ケンタ"
+    ],
+    "作詞": [
+     "プー・ルイ"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "TKC": "4c24af0d-1159-4922-a0ef-19a07ef9e891",
+  "J×S×K": "a1e1c031-2581-4422-8e8d-149c1fcc5179",
+  "松隈ケンタ": "f927cf52-8578-4876-9c27-25ceb911332f",
+  "榎本陽平": "c41be1a5-aed9-4a03-b1b0-1bd327ae3a73",
+  "プー・ルイ": "e3e41a35-d7e0-4eec-ba13-2c306792e701",
+  "菊地成孔": "4b1fbfac-7773-433e-a923-4861503d66f8",
+  "ＳＨＩＯＭＩ": "792f460f-b368-4ddb-9235-1dd346aa2055",
+  "miifuu": "32dac80b-0d9a-428b-b7df-49542ad276aa",
+  "竜宮寺育": "dec18320-f5b2-4550-abfe-6964aea016e8"
+ },
+ "credits_tried": "2026-12-18"
 }

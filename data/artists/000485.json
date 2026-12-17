@@ -1,0 +1,345 @@
+{
+ "id": 485,
+ "name": "ヒナタカコ",
+ "kana": "ヒナタカコ",
+ "roma": "Hinatakako",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q11330140",
+ "mbid": "5c2dac67-6e83-4040-a87d-5854277d3c6a",
+ "added": "2026-12-18",
+ "releases": [
+  {
+   "title": "Dear My Today",
+   "kind": "Album",
+   "date": "2024-04-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dear-my-today/1740729827"
+    }
+   ]
+  },
+  {
+   "title": "Shin Harukaze",
+   "kind": "Single",
+   "date": "2023-03-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shin-harukaze-single/1860495054"
+    }
+   ]
+  },
+  {
+   "title": "Kokoro No Koe",
+   "kind": "Single",
+   "date": "2021-06-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kokoro-no-koe-single/6787040680"
+    }
+   ]
+  },
+  {
+   "title": "On Your Marks",
+   "kind": "Single",
+   "date": "2021-03-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/on-your-marks-single/1557186876"
+    }
+   ]
+  },
+  {
+   "title": "Air",
+   "kind": "Single",
+   "date": "2021-03-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/air-single/1775608922"
+    }
+   ]
+  },
+  {
+   "title": "Riaison (Strings Live 2019)",
+   "kind": "Album",
+   "date": "2019-11-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/riaison-strings-live-2019/6848603265"
+    }
+   ]
+  },
+  {
+   "title": "10th Best [Liaison]",
+   "kind": "Album",
+   "date": "2019-11-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/10th-best-liaison/6846396624"
+    }
+   ]
+  },
+  {
+   "title": "Hitotsu No Hoshide",
+   "kind": "Single",
+   "date": "2019-02-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hitotsu-no-hoshide-single/6786804717"
+    }
+   ]
+  },
+  {
+   "title": "Hinatakako Collabo Techno Houyou (feat. Gyouen Asakura)",
+   "kind": "Single",
+   "date": "2018-10-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hinatakako-collabo-techno-houyou-feat-gyouen-asakura/6786804040"
+    }
+   ]
+  },
+  {
+   "title": "Hinatakako Chorus Collection",
+   "kind": "EP",
+   "date": "2016-11-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hinatakako-chorus-collection-ep/1697674158"
+    }
+   ]
+  },
+  {
+   "title": "僕らの光",
+   "kind": "Single",
+   "date": "2014-05-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%83%95%E3%82%89%E3%81%AE%E5%85%89-single/866909885"
+    }
+   ]
+  },
+  {
+   "title": "にほん こころメロディ",
+   "kind": "Album",
+   "date": "2013-10-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%AB%E3%81%BB%E3%82%93-%E3%81%93%E3%81%93%E3%82%8D%E3%83%A1%E3%83%AD%E3%83%87%E3%82%A3/722861500"
+    }
+   ]
+  },
+  {
+   "title": "夢のかなた",
+   "kind": "Album",
+   "date": "2013-01-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%A2%E3%81%AE%E3%81%8B%E3%81%AA%E3%81%9F-ep/588666832"
+    }
+   ]
+  },
+  {
+   "title": "いずこの空",
+   "kind": "Single",
+   "date": "2012-05-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%84%E3%81%9A%E3%81%93%E3%81%AE%E7%A9%BA-ep/520719126"
+    }
+   ]
+  },
+  {
+   "title": "花筐-ハナガタミ-",
+   "kind": "Album",
+   "date": "2009-11-18",
+   "links": []
+  },
+  {
+   "title": "潤",
+   "kind": "Album",
+   "date": "2008-12-03",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.hinatakako.com/"
+  },
+  {
+   "type": "blog",
+   "url": "http://blog.excite.co.jp/hinatakako/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/hinatakako"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/hinatakako.info"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/user/HINATAKAKO"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/296458415"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%92%E3%83%8A%E3%82%BF%E3%82%AB%E3%82%B3"
+  }
+ ],
+ "updated": "2026-12-18",
+ "tracks": {
+  "1740729827": [
+   "光のドア",
+   "春待つ春 (Strings ver.)",
+   "Summer Night Swimming",
+   "タイムトンネル",
+   "雨のちくもり",
+   "Ray up",
+   "月がきれいと",
+   "Brand New Days",
+   "Peace for the World",
+   "あてなき旅",
+   "今日という日が",
+   "Dear Today"
+  ],
+  "1860495054": [
+   "新/春風"
+  ],
+  "6787040680": [
+   "こころの声"
+  ],
+  "1557186876": [
+   "On Your Marks"
+  ],
+  "1775608922": [
+   "air"
+  ],
+  "6848603265": [
+   "有明の時 (Strings Live version)",
+   "Visionary My Truth (Strings Live version)",
+   "最後のいたずら (Strings Live version)",
+   "浚いの風 (Strings Live version)",
+   "時雨通り (Strings Live version)",
+   "街 (Strings Live version)",
+   "愛の灯 (Strings Live version)",
+   "秘めて放たじ (Strings Live version)",
+   "去らば去れ (Strings Live version)",
+   "いずこの空 (Strigns Live version)",
+   "夢のかなた (Strings Live version)"
+  ],
+  "6846396624": [
+   "三つ窓の光",
+   "碁盤の女(め)",
+   "街",
+   "こころの海",
+   "一揃いのつるべ",
+   "春の花",
+   "月",
+   "去らば去れ",
+   "いずこの空",
+   "愛の灯",
+   "夢のかなた (Strings version)",
+   "私であること",
+   "むこう岸 (self cover version)",
+   "たからもの"
+  ],
+  "6786804717": [
+   "ひとつの星で"
+  ],
+  "6786804040": [
+   "真宗宗歌 (feat. 朝倉行宣)",
+   "AMIDASAMA (feat. 朝倉行宣)",
+   "春の花-Techno mix- (feat. 朝倉行宣)"
+  ],
+  "1697674158": [
+   "僕たちの景色",
+   "いのちの川",
+   "坂井高等学校校歌",
+   "しあわせの花",
+   "ふるさと讃歌〜いのち息づくまち〜"
+  ],
+  "866909885": [
+   "僕らの光",
+   "僕らの光 (harmonic version)"
+  ],
+  "722861500": [
+   "故郷",
+   "夕焼け小焼け",
+   "たき火",
+   "元日",
+   "冬景色",
+   "朧月夜",
+   "雪",
+   "冬の星座",
+   "ペチカ",
+   "早春賦",
+   "浜辺の歌",
+   "蛍の光",
+   "仰げば尊し",
+   "春が来た",
+   "ゆりかごのうた",
+   "春の小川",
+   "こいのぼり",
+   "茶摘み",
+   "しゃぼんだま",
+   "荒城の月"
+  ],
+  "588666832": [
+   "有明の時",
+   "最後のいたずら",
+   "夢のかなた",
+   "おやすみなさい"
+  ],
+  "520719126": [
+   "いずこの空",
+   "春の花",
+   "月",
+   "愛の灯"
+  ]
+ },
+ "album_names": {
+  "1740729827": "",
+  "1860495054": "新/春風",
+  "6787040680": "こころの声",
+  "1557186876": "",
+  "1775608922": "",
+  "6848603265": "Riaison-リエゾン",
+  "6846396624": "10th BEST 「Liaison-リエゾン」",
+  "6786804717": "ひとつの星で",
+  "6786804040": "ヒナタカコ×テクノ法要 (feat. 朝倉行宣)",
+  "1697674158": "ヒナタカコ合唱曲集",
+  "866909885": "僕らの光",
+  "722861500": "にほん こころメロディ",
+  "588666832": "夢のかなた",
+  "520719126": "いずこの空"
+ },
+ "bands": [],
+ "credits": {
+  "works": {},
+  "songs": {}
+ },
+ "credit_ids": {},
+ "credits_tried": "2026-12-18"
+}

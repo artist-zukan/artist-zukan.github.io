@@ -1,0 +1,45 @@
+{
+ "id": 473,
+ "name": "るり",
+ "kana": "るり",
+ "roma": "Ruri",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "滋賀県",
+ "qid": "Q11281533",
+ "mbid": "440676ea-5808-4dca-8ba8-e72ab1211215",
+ "added": "2026-12-18",
+ "releases": [
+  {
+   "title": "[迷曲喫茶] あかずの間",
+   "kind": "Album",
+   "date": "2009-10-07",
+   "links": []
+  },
+  {
+   "title": "朱鷺色セレナーデ",
+   "kind": "Album",
+   "date": "2006-12-06",
+   "links": []
+  },
+  {
+   "title": "キミの中に棲む虫",
+   "kind": "Album",
+   "date": "2005-05-25",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.azukiinu.com/"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%8B%E3%82%8A"
+  }
+ ],
+ "updated": "2026-12-18",
+ "apple_tried": "2026-12-18"
+}

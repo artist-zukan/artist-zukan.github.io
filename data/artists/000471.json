@@ -1,0 +1,686 @@
+{
+ "id": 471,
+ "name": "つるうちはな",
+ "kana": "つるうちはな",
+ "roma": "Hana Tsuruuchi",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "東京都",
+ "qid": "Q11272535",
+ "mbid": "32d3ddb8-177a-436c-981f-3633eeca1974",
+ "added": "2026-12-18",
+ "releases": [
+  {
+   "title": "Bibimbap!",
+   "kind": "Single",
+   "date": "2026-11-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bibimbap-single/6826972310"
+    }
+   ]
+  },
+  {
+   "title": "踊る星",
+   "kind": "Single",
+   "date": "2025-03-03",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/18EUaTcBEZOFwrWdccU2dD"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1796075255"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000071/BAZOO000622/"
+    }
+   ]
+  },
+  {
+   "title": "Odoru Hoshi",
+   "kind": "Single",
+   "date": "2025-03-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/odoru-hoshi-single/1796075255"
+    }
+   ]
+  },
+  {
+   "title": "こてんぱん食堂",
+   "kind": "Album",
+   "date": "2021-12-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7croVwLs5n16eNC29Rk0dn"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1599995670"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000071/HTP1030/"
+    }
+   ]
+  },
+  {
+   "title": "Kotennpan Syokudou",
+   "kind": "Album",
+   "date": "2021-12-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kotennpan-syokudou/1599995670"
+    }
+   ]
+  },
+  {
+   "title": "Salvage",
+   "kind": "Album",
+   "date": "2019-10-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/salvage/1480811075"
+    }
+   ]
+  },
+  {
+   "title": "サルベージ",
+   "kind": "Album",
+   "date": "2019-10-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5xbFvBYaujhgOaCDq4Yu2G"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1480811075"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000013/COCP-40964/"
+    }
+   ]
+  },
+  {
+   "title": "おまじないを君に",
+   "kind": "Single",
+   "date": "2019-05-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2ofkv8uoMCBIVgUKFQXcoU"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1463527205"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000013/COKM-42345/"
+    }
+   ]
+  },
+  {
+   "title": "Omajinai Wo Kimini",
+   "kind": "Single",
+   "date": "2019-05-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/omajinai-wo-kimini-single/1463527205"
+    }
+   ]
+  },
+  {
+   "title": "ぶっちぎって光",
+   "kind": "Single",
+   "date": "2018-02-28",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5XMdfn3X5t6eA2nlCvlddG"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1348160519"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000035/11648900/"
+    }
+   ]
+  },
+  {
+   "title": "Bucchigitte Hikari",
+   "kind": "Single",
+   "date": "2018-02-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bucchigitte-hikari-single/1348160519"
+    }
+   ]
+  },
+  {
+   "title": "メロディー",
+   "kind": "Album",
+   "date": "2017-07-09",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4ikKqoCOaWIZJ31yJ9dr5g"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1255056452"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000035/11523200/"
+    }
+   ]
+  },
+  {
+   "title": "DAY GIRL",
+   "kind": "EP",
+   "date": "2017-07-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/day-girl-ep/1255060857"
+    }
+   ]
+  },
+  {
+   "title": "LOVE",
+   "kind": "Album",
+   "date": "2016-11-30",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7ojsash5aXkphNpwh1vaXm"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1255057390"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000035/HTP-1015/"
+    }
+   ]
+  },
+  {
+   "title": "あいゆうえにい",
+   "kind": "Single",
+   "date": "2015-09-11",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5jnzjuNQyjfIxcXsSC5xFD"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1255057242"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000035/HTP-1001/"
+    }
+   ]
+  },
+  {
+   "title": "つるうちはな",
+   "kind": "Album",
+   "date": "2012-01-11",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2k2UmBTgjtFJkIAJStLHvO"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1255056983"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000035/11523500/"
+    }
+   ]
+  },
+  {
+   "title": "あたしバカ/恋愛",
+   "kind": "Single",
+   "date": "2008-01-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0BuPyrhrhFDGmYEe5y4P3H"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1255056751"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000035/11523400/"
+    }
+   ]
+  },
+  {
+   "title": "DAY GIRL",
+   "kind": "Album",
+   "date": "2008-01-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/768obVvyXobXHCsBWWXceu"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1255060857"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000035/11523300/"
+    }
+   ]
+  },
+  {
+   "title": "メロディー",
+   "kind": "Album",
+   "date": "2006-10-04",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174d28092e747fc2c926659d55e",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://columbia.jp/artist-info/tsuruuchihana/"
+  },
+  {
+   "type": "official",
+   "url": "https://tsuruuchihana.hanatopops.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/HanaTsuruuchi"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/hanatsuruuchi/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCI0W-cShruMlUXkYvdaCMaQ"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/7mvXz88kmJIc9z8BmfOp8K"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/199050796"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/1138403/"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%81%A4%E3%82%8B%E3%81%86%E3%81%A1%E3%81%AF%E3%81%AA"
+  }
+ ],
+ "updated": "2026-12-18",
+ "tracks": {
+  "6826972310": [
+   "Bibimbap!"
+  ],
+  "1796075255": [
+   "踊る星",
+   "愛の果て"
+  ],
+  "1599995670": [
+   "いってらっしゃい",
+   "かわいいまほう",
+   "おそうじワルツ",
+   "さくらんぼう",
+   "コーンマヨパン",
+   "マイバスケット",
+   "あなたとバーグ",
+   "やさしいひみつ"
+  ],
+  "1480811075": [
+   "新次元ガール",
+   "おまじないを君に",
+   "apple in my eyes",
+   "タイムライン",
+   "あの子の裸を見たくない",
+   "tears for dear",
+   "天国",
+   "花",
+   "宇宙の神秘女の子",
+   "ぶっちぎって光 -サルベージ ver. -",
+   "ハレルヤ -新約 ver. -",
+   "やさしい魔神"
+  ],
+  "1463527205": [
+   "おまじないを君に"
+  ],
+  "1348160519": [
+   "ぶっちぎって光",
+   "ハレルヤ"
+  ],
+  "1255056452": [
+   "メロディー",
+   "普通の女の子",
+   "魔法の指先",
+   "初恋です",
+   "きみのバカ",
+   "乙女賛歌",
+   "サタニティマーチ"
+  ],
+  "1255060857": [
+   "DAY GIRL",
+   "PARTY",
+   "コンダクター",
+   "ID",
+   "グーチョキグー"
+  ],
+  "1255057390": [
+   "Grimm",
+   "むすんでひらいた",
+   "赤いハート",
+   "I HATE YOU",
+   "LOVE",
+   "Why?",
+   "YOU & ME そんで世界",
+   "いびきポップ",
+   "一緒にいようよ",
+   "あいゆうえにい"
+  ],
+  "1255057242": [
+   "あいゆうえにい",
+   "I AM ア 人間~愛mix~",
+   "パープルサンデー~平和mix~"
+  ],
+  "1255056983": [
+   "アンコール",
+   "パープルサンデー",
+   "I AM ア 人間",
+   "星ガール",
+   "思春期",
+   "マーブルミックス",
+   "彗星ラブソング",
+   "ちいさなひかり",
+   "STEP",
+   "YOU",
+   "smile & tears"
+  ],
+  "1255056751": [
+   "あたしバカ",
+   "恋愛"
+  ]
+ },
+ "album_names": {
+  "6826972310": "",
+  "1796075255": "踊る星",
+  "1599995670": "こてんぱん食堂",
+  "1480811075": "サルベージ",
+  "1463527205": "おまじないを君に",
+  "1348160519": "ぶっちぎって光",
+  "1255056452": "メロディー",
+  "1255060857": "",
+  "1255057390": "",
+  "1255057242": "あいゆうえにい",
+  "1255056983": "つるうちはな",
+  "1255056751": "あたしバカ/恋愛"
+ },
+ "bands": [],
+ "credits": {
+  "works": {
+   "サルベージ": {
+    "アートディレクション": [
+     "フグモトェミ"
+    ],
+    "マスタリング": [
+     "田林正弘"
+    ],
+    "写真": [
+     "森岡千織"
+    ]
+   }
+  },
+  "songs": {
+   "ぶっちぎって光サルベージver": {
+    "編曲": [
+     "西村晋弥"
+    ],
+    "ミックス": [
+     "上條雄次"
+    ],
+    "録音": [
+     "タカユキカトー"
+    ],
+    "作曲": [
+     "つるうちはな"
+    ],
+    "作詞": [
+     "つるうちはな"
+    ]
+   },
+   "花": {
+    "編曲": [
+     "高田泰介"
+    ],
+    "ミックス": [
+     "タカユキカトー"
+    ],
+    "録音": [
+     "タカユキカトー"
+    ],
+    "作曲": [
+     "つるうちはな"
+    ],
+    "作詞": [
+     "つるうちはな"
+    ]
+   },
+   "新次元ガール": {
+    "編曲": [
+     "湯浅篤"
+    ],
+    "ミックス": [
+     "上條雄次"
+    ],
+    "録音": [
+     "湯浅篤"
+    ],
+    "作曲": [
+     "つるうちはな"
+    ],
+    "作詞": [
+     "つるうちはな"
+    ]
+   },
+   "appleinmyeyes": {
+    "編曲": [
+     "タカユキカトー"
+    ],
+    "ミックス": [
+     "タカユキカトー"
+    ],
+    "録音": [
+     "タカユキカトー"
+    ],
+    "作曲": [
+     "つるうちはな"
+    ],
+    "作詞": [
+     "つるうちはな"
+    ]
+   },
+   "おまじないを君に": {
+    "編曲": [
+     "湯浅篤"
+    ],
+    "ミックス": [
+     "上條雄次"
+    ],
+    "録音": [
+     "湯浅篤"
+    ],
+    "作曲": [
+     "つるうちはな"
+    ],
+    "作詞": [
+     "つるうちはな"
+    ]
+   },
+   "天国": {
+    "編曲": [
+     "湯浅篤"
+    ],
+    "ミックス": [
+     "湯浅篤"
+    ],
+    "録音": [
+     "湯浅篤"
+    ],
+    "作曲": [
+     "つるうちはな"
+    ],
+    "作詞": [
+     "つるうちはな"
+    ]
+   },
+   "やさしい魔神": {
+    "編曲": [
+     "高田泰介"
+    ],
+    "ミックス": [
+     "タカユキカトー"
+    ],
+    "録音": [
+     "タカユキカトー"
+    ],
+    "作曲": [
+     "つるうちはな"
+    ],
+    "作詞": [
+     "つるうちはな"
+    ]
+   },
+   "あの子の裸を見たくない": {
+    "編曲": [
+     "坪光成樹"
+    ],
+    "ミックス": [
+     "タカユキカトー"
+    ],
+    "録音": [
+     "タカユキカトー"
+    ],
+    "作曲": [
+     "つるうちはな"
+    ],
+    "作詞": [
+     "つるうちはな"
+    ]
+   },
+   "宇宙の神秘女の子": {
+    "編曲": [
+     "湯浅篤"
+    ],
+    "ミックス": [
+     "上條雄次"
+    ],
+    "録音": [
+     "湯浅篤"
+    ],
+    "作曲": [
+     "つるうちはな"
+    ],
+    "作詞": [
+     "つるうちはな"
+    ]
+   },
+   "tearsfordear": {
+    "編曲": [
+     "坪光成樹"
+    ],
+    "ミックス": [
+     "タカユキカトー"
+    ],
+    "録音": [
+     "タカユキカトー"
+    ],
+    "作曲": [
+     "つるうちはな"
+    ],
+    "作詞": [
+     "つるうちはな"
+    ]
+   },
+   "ハレルヤ新約ver": {
+    "編曲": [
+     "湯浅篤"
+    ],
+    "ミックス": [
+     "上條雄次"
+    ],
+    "録音": [
+     "湯浅篤"
+    ],
+    "作曲": [
+     "つるうちはな"
+    ],
+    "作詞": [
+     "つるうちはな"
+    ]
+   },
+   "タイムライン": {
+    "編曲": [
+     "タカユキカトー"
+    ],
+    "ミックス": [
+     "タカユキカトー"
+    ],
+    "録音": [
+     "タカユキカトー"
+    ],
+    "作曲": [
+     "つるうちはな"
+    ],
+    "作詞": [
+     "つるうちはな"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "フグモトェミ": "515a3441-313b-4964-8772-5c6ff639ce58",
+  "田林正弘": "2377a51e-4cc0-47b8-8e44-10023f14a6f1",
+  "森岡千織": "ead5c0d7-b09e-409a-9d20-0eb541e2910f",
+  "西村晋弥": "9f5047aa-be32-4a6a-81de-90b191d30c97",
+  "上條雄次": "867ccfe7-f743-4bc5-bd8f-29501713b1cc",
+  "タカユキカトー": "4613d60d-2770-4183-b030-fe5093a7b6db",
+  "つるうちはな": "32d3ddb8-177a-436c-981f-3633eeca1974",
+  "高田泰介": "06dec6af-0562-4fb8-b4da-70791cc7dc61",
+  "湯浅篤": "e170385b-6ba5-45d1-8942-48cddf14d655",
+  "坪光成樹": "2d30961e-8429-4f0f-b402-5fa55663af24"
+ },
+ "credits_tried": "2026-12-18"
+}

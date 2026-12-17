@@ -1,0 +1,43 @@
+{
+ "id": 476,
+ "name": "こなかりゆ",
+ "kana": "こなか りゆ",
+ "roma": "Riyu Konaka",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q11266606",
+ "mbid": "4dc33f39-ca03-4495-b361-8ad4c1ddb01d",
+ "added": "2026-12-18",
+ "releases": [
+  {
+   "title": "やっぱり女の方がいいや",
+   "kind": "Single",
+   "date": "1999-08-01",
+   "links": []
+  },
+  {
+   "title": "OOPS!",
+   "kind": "EP",
+   "date": "1997-10-25",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "https://web.archive.org/web/20140812214607/http://www18.ocn.ne.jp/~riyuhi/"
+  },
+  {
+   "type": "official",
+   "url": "http://www18.ocn.ne.jp/~riyuhi/"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%81%93%E3%81%AA%E3%81%8B%E3%82%8A%E3%82%86"
+  }
+ ],
+ "updated": "2026-12-18",
+ "apple_tried": "2026-12-18"
+}

@@ -1,0 +1,30 @@
+{
+ "id": 468,
+ "name": "いなむら一志",
+ "kana": "いなむら かずし",
+ "roma": "Kazushi Inamura",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "北海道",
+ "qid": "Q11259870",
+ "mbid": "660f4ca9-3d84-4cca-b11f-858f99bf619c",
+ "added": "2026-12-18",
+ "passed": true,
+ "releases": [
+  {
+   "title": "Heat Island",
+   "kind": "Album",
+   "date": "1982",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%81%84%E3%81%AA%E3%82%80%E3%82%89%E4%B8%80%E5%BF%97"
+  }
+ ],
+ "updated": "2026-12-18",
+ "apple_tried": "2026-12-18"
+}

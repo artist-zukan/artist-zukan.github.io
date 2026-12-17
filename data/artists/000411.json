@@ -765,5 +765,391 @@
   "1536309059": "",
   "1536309457": ""
  },
- "deezer_tried": "2026-12-18"
+ "deezer_tried": "2026-12-18",
+ "bands": [
+  {
+   "name": "五十嵐公太",
+   "mbid": "85fc6a35-e13c-47f8-bde0-2dad29824e4d",
+   "member": false,
+   "ended": true
+  },
+  {
+   "name": "恩田快人",
+   "mbid": "04d74517-c123-4e03-84a6-0e587e8033ae",
+   "member": false,
+   "ended": true
+  },
+  {
+   "name": "TAKUYA",
+   "mbid": "b75b1f7c-225e-4955-833f-269f9db9f071",
+   "member": false,
+   "ended": true
+  },
+  {
+   "name": "YUKI",
+   "mbid": "c45f4716-448b-42ef-8e56-1d711672077b",
+   "member": false,
+   "ended": true
+  }
+ ],
+ "credits": {
+  "works": {
+   "thepowersource": {
+    "マスタリング": [
+     "Tim Young"
+    ]
+   }
+  },
+  "songs": {
+   "ガールフレンド": {
+    "作曲": [
+     "TAKUYA"
+    ],
+    "作詞": [
+     "YUKI"
+    ]
+   },
+   "birthdaysong": {
+    "ミックス": [
+     "Michael Zimmerling"
+    ],
+    "プロデュース": [
+     "佐久間正英",
+     "TAKUYA"
+    ],
+    "録音": [
+     "阿部充泰",
+     "Michael Zimmerling"
+    ],
+    "作曲": [
+     "TAKUYA"
+    ],
+    "作詞": [
+     "Tack and Yukky"
+    ]
+   },
+   "brandnewwaveupperground": {
+    "作曲": [
+     "TAKUYA"
+    ],
+    "作詞": [
+     "YUKI"
+    ]
+   },
+   "kyoto": {
+    "作曲": [
+     "TAKUYA"
+    ],
+    "作詞": [
+     "TAKUYA"
+    ]
+   },
+   "bluetears": {
+    "作曲": [
+     "恩田快人"
+    ],
+    "作詞": [
+     "YUKI"
+    ]
+   },
+   "pinkyloveshim": {
+    "ミックス": [
+     "Michael Zimmerling"
+    ],
+    "プロデュース": [
+     "佐久間正英",
+     "TAKUYA"
+    ],
+    "録音": [
+     "阿部充泰",
+     "Michael Zimmerling"
+    ],
+    "作曲": [
+     "TAKUYA"
+    ],
+    "作詞": [
+     "YUKI"
+    ]
+   },
+   "くじら12号": {
+    "ミックス": [
+     "Michael Zimmerling"
+    ],
+    "プロデュース": [
+     "佐久間正英",
+     "TAKUYA"
+    ],
+    "録音": [
+     "阿部充泰",
+     "Michael Zimmerling"
+    ],
+    "作曲": [
+     "TAKUYA"
+    ],
+    "作詞": [
+     "Tack and Yukky"
+    ],
+    "編曲": [
+     "JUDY AND MARY"
+    ]
+   },
+   "mottö": {
+    "作曲": [
+     "TAKUYA"
+    ],
+    "作詞": [
+     "TAKUYA",
+     "Yukky"
+    ]
+   },
+   "kissの温度": {
+    "ミックス": [
+     "Michael Zimmerling"
+    ],
+    "プロデュース": [
+     "佐久間正英",
+     "TAKUYA"
+    ],
+    "録音": [
+     "阿部充泰",
+     "Michael Zimmerling"
+    ],
+    "作曲": [
+     "恩田快人"
+    ],
+    "作詞": [
+     "YUKI"
+    ]
+   },
+   "loversoulbackingtrack": {
+    "作曲": [
+     "TAKUYA"
+    ],
+    "作詞": [
+     "YUKI"
+    ]
+   },
+   "happy": {
+    "ミックス": [
+     "Michael Zimmerling"
+    ],
+    "プロデュース": [
+     "佐久間正英",
+     "TAKUYA"
+    ],
+    "録音": [
+     "阿部充泰",
+     "Michael Zimmerling"
+    ],
+    "作曲": [
+     "TAKUYA"
+    ],
+    "作詞": [
+     "YUKI"
+    ]
+   },
+   "daydream": {
+    "作曲": [
+     "恩田快人"
+    ],
+    "作詞": [
+     "YUKI"
+    ]
+   },
+   "thegreatescape": {
+    "ミックス": [
+     "Michael Zimmerling"
+    ],
+    "プロデュース": [
+     "佐久間正英",
+     "TAKUYA"
+    ],
+    "録音": [
+     "阿部充泰",
+     "Michael Zimmerling"
+    ],
+    "作曲": [
+     "恩田快人"
+    ],
+    "作詞": [
+     "YUKI"
+    ]
+   },
+   "loversoul": {
+    "作曲": [
+     "TAKUYA"
+    ],
+    "作詞": [
+     "YUKI"
+    ]
+   },
+   "radio": {
+    "作曲": [
+     "TAKUYA"
+    ],
+    "作詞": [
+     "TAKUYA",
+     "YUKI"
+    ]
+   },
+   "overdrive": {
+    "作曲": [
+     "TAKUYA"
+    ],
+    "作詞": [
+     "YUKI"
+    ]
+   },
+   "ドキドキ": {
+    "作曲": [
+     "恩田快人"
+    ],
+    "作詞": [
+     "YUKI"
+    ]
+   },
+   "そばかす": {
+    "ミックス": [
+     "内海“うっちぃ”幸雄"
+    ],
+    "プロデュース": [
+     "佐久間正英",
+     "TAKUYA"
+    ],
+    "録音": [
+     "内海“うっちぃ”幸雄"
+    ],
+    "作曲": [
+     "恩田快人"
+    ],
+    "作詞": [
+     "YUKI"
+    ]
+   },
+   "帰れない2人": {
+    "作曲": [
+     "恩田快人"
+    ],
+    "作詞": [
+     "YUKI"
+    ]
+   },
+   "クリスマス": {
+    "作曲": [
+     "恩田快人"
+    ],
+    "作詞": [
+     "YUKI"
+    ]
+   },
+   "散歩道": {
+    "編曲": [
+     "JUDY AND MARY"
+    ],
+    "作曲": [
+     "五十嵐公太"
+    ],
+    "作詞": [
+     "YUKI"
+    ]
+   },
+   "クラシック": {
+    "ミックス": [
+     "沖津徹"
+    ],
+    "プロデュース": [
+     "藤井武",
+     "TAKUYA"
+    ],
+    "録音": [
+     "沖津徹"
+    ],
+    "作曲": [
+     "TAKUYA"
+    ],
+    "作詞": [
+     "Tack and Yukky"
+    ]
+   },
+   "小さな頃から": {
+    "作曲": [
+     "恩田快人"
+    ],
+    "作詞": [
+     "YUKI"
+    ]
+   },
+   "自転車": {
+    "作曲": [
+     "恩田快人"
+    ],
+    "作詞": [
+     "YUKI"
+    ]
+   },
+   "ラブリーベイベー": {
+    "ミックス": [
+     "佐久間正英"
+    ],
+    "プロデュース": [
+     "佐久間正英",
+     "TAKUYA"
+    ],
+    "録音": [
+     "河野英之"
+    ],
+    "作曲": [
+     "TAKUYA"
+    ],
+    "作詞": [
+     "YUKI"
+    ]
+   },
+   "帰れない2人アフリカンカジュアルヴァージョン": {
+    "作曲": [
+     "恩田快人"
+    ],
+    "作詞": [
+     "YUKI"
+    ]
+   },
+   "風に吹かれて": {
+    "ミックス": [
+     "Michael Zimmerling"
+    ],
+    "プロデュース": [
+     "佐久間正英",
+     "TAKUYA"
+    ],
+    "録音": [
+     "阿部充泰",
+     "Michael Zimmerling"
+    ],
+    "作曲": [
+     "恩田快人"
+    ],
+    "作詞": [
+     "YUKI"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "Tim Young": "33c3aebe-f9c2-47ec-a2b1-4915cfe1ba2e",
+  "TAKUYA": "b75b1f7c-225e-4955-833f-269f9db9f071",
+  "YUKI": "c45f4716-448b-42ef-8e56-1d711672077b",
+  "Michael Zimmerling": "2b6e4ab8-456f-407b-a087-eafd06e0ff7e",
+  "佐久間正英": "1268f72d-7715-4e62-a5ed-b8cd067633ee",
+  "阿部充泰": "546699f1-9326-4642-9b01-032a82f1f33a",
+  "Tack and Yukky": "96987b4c-601f-4c23-8c2d-af3a1469382b",
+  "恩田快人": "04d74517-c123-4e03-84a6-0e587e8033ae",
+  "Yukky": "2a2843fb-f675-4d4b-8624-2985859fadb7",
+  "内海“うっちぃ”幸雄": "f82504b5-c39d-40a0-9d71-573e2f8cc0f8",
+  "JUDY AND MARY": "63b6dd9a-916d-4076-b898-43763aac6bce",
+  "五十嵐公太": "85fc6a35-e13c-47f8-bde0-2dad29824e4d",
+  "沖津徹": "866ba596-6156-43d3-9762-da32196138fb",
+  "藤井武": "6617316b-02b3-4b30-8080-b8e0c37cc531",
+  "河野英之": "6b1e9dc1-685d-4ea3-bf04-8ee385918858"
+ },
+ "credits_tried": "2026-12-18"
 }

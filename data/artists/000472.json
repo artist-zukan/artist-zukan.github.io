@@ -1,0 +1,154 @@
+{
+ "id": 472,
+ "name": "尾﨑愛",
+ "kana": "おざきあい",
+ "roma": "Ozakiai",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "東京都",
+ "qid": "Q17224841",
+ "mbid": "036f29c3-ea66-464b-9bfc-f3f157b8aa1f",
+ "added": "2026-12-18",
+ "releases": [
+  {
+   "title": "ずっと、ずっと",
+   "kind": "Album",
+   "date": "2010-03-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%9A%E3%81%A3%E3%81%A8-%E3%81%9A%E3%81%A3%E3%81%A8/360677043"
+    }
+   ]
+  },
+  {
+   "title": "I will never forget~出会えた奇跡~",
+   "kind": "Single",
+   "date": "2010-03-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-will-never-forget-%E5%87%BA%E4%BC%9A%E3%81%88%E3%81%9F%E5%A5%87%E8%B7%A1-single/356348647"
+    }
+   ]
+  },
+  {
+   "title": "そのコトバ",
+   "kind": "EP",
+   "date": "2009-11-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%9D%E3%81%AE%E3%82%B3%E3%83%88%E3%83%90-ep/339491415"
+    }
+   ]
+  },
+  {
+   "title": "私の味方",
+   "kind": "Single",
+   "date": "2009-07-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%A7%81%E3%81%AE%E5%91%B3%E6%96%B9-single/322068371"
+    }
+   ]
+  },
+  {
+   "title": "How Special You Were (ハウ・スペシャル・ユー・ワー)",
+   "kind": "EP",
+   "date": "2009-04-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/how-special-you-were-%E3%83%8F%E3%82%A6-%E3%82%B9%E3%83%9A%E3%82%B7%E3%83%A3%E3%83%AB-%E3%83%A6%E3%83%BC-%E3%83%AF%E3%83%BC-ep/312291907"
+    }
+   ]
+  },
+  {
+   "title": "How Special You Were",
+   "kind": "Single",
+   "date": "2009-04-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/how-special-you-were-single/309685991"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.tsubaki-ozakiai.com"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/309686000"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B0%BE%E5%B4%8E%E6%84%9B_%28%E6%AD%8C%E6%89%8B%29"
+  }
+ ],
+ "updated": "2026-12-18",
+ "apple_tried": "2026-12-18",
+ "apple_ids": [
+  309686000
+ ],
+ "tracks": {
+  "360677043": [
+   "ジユウジザイ",
+   "I will never forget~出会えた奇跡~",
+   "ずっと、ずっと",
+   "How Special You Were (日本語ヴァージョン)",
+   "振り返るあなたを私は見ない",
+   "もしも",
+   "私の味方",
+   "そのコトバ",
+   "会いたくしてる",
+   "夕暮れ",
+   "無情",
+   "ただいま",
+   "ひとりにしないで",
+   "I will never forget~出会えた奇跡~ (Album Version)"
+  ],
+  "356348647": [
+   "I will never forget~出会えた奇跡~"
+  ],
+  "339491415": [
+   "そのコトバ",
+   "会いたくしてる",
+   "サイレント・イヴ"
+  ],
+  "322068371": [
+   "私の味方"
+  ],
+  "312291907": [
+   "How Special You Were",
+   "会うまで",
+   "陽はまた昇る",
+   "ひとりにしないで"
+  ],
+  "309685991": [
+   "How Special You Were",
+   "What If I Had Never Met You"
+  ]
+ },
+ "album_names": {
+  "360677043": "ずっと、ずっと",
+  "356348647": "I will never forget~出会えた奇跡~",
+  "339491415": "そのコトバ",
+  "322068371": "私の味方",
+  "312291907": "How Special You Were (ハウ・スペシャル・ユー・ワー)",
+  "309685991": ""
+ },
+ "bands": [],
+ "credits": {
+  "works": {},
+  "songs": {}
+ },
+ "credit_ids": {},
+ "credits_tried": "2026-12-18"
+}

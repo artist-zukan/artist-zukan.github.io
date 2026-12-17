@@ -352,5 +352,34 @@
  "deezer_tried": "2026-12-18",
  "deezer_id": 58381392,
  "jp_titles": {},
- "icon": "https://cdn-images.dzcdn.net/images/artist/6a6221b3eafe3b6e3b98989104590eca/250x250-000000-80-0-0.jpg"
+ "icon": "https://cdn-images.dzcdn.net/images/artist/6a6221b3eafe3b6e3b98989104590eca/250x250-000000-80-0-0.jpg",
+ "bands": [],
+ "credits": {
+  "works": {},
+  "songs": {
+   "だめだめだ": {
+    "作曲": [
+     "大塚愛"
+    ],
+    "作詞": [
+     "大塚愛"
+    ]
+   },
+   "エンドレスゲーム": {
+    "作曲": [
+     "木下裕晴"
+    ],
+    "作詞": [
+     "木下裕晴",
+     "トミタ栞"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "大塚愛": "e476adc4-d5e7-427a-b86f-70ecc970b009",
+  "木下裕晴": "5c8edcfa-4958-4b27-b43c-aea4d3e30515",
+  "トミタ栞": "47beeb34-0aa7-4a18-93a9-532ebe093a5d"
+ },
+ "credits_tried": "2026-12-18"
 }

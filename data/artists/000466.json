@@ -1,0 +1,49 @@
+{
+ "id": 466,
+ "name": "東郷晶子",
+ "kana": "とうごう あきこ",
+ "roma": "Akiko Tōgō",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q17161617",
+ "mbid": "f02460dc-3376-431a-8073-c9abdc4dd8f1",
+ "added": "2026-12-18",
+ "releases": [
+  {
+   "title": "Home Sweet Home 〜ただいま〜",
+   "kind": "Album",
+   "date": "2013-04-18",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174a7bd6697407d67059c56f2b4",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://akiko-togo.com/"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/togoakiko/"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/1wz5zuUhEb93jhvYyZlj8i"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E9%83%B7%E6%99%B6%E5%AD%90"
+  }
+ ],
+ "updated": "2026-12-18",
+ "apple_tried": "2026-12-18",
+ "bands": [],
+ "credits": {
+  "works": {},
+  "songs": {}
+ },
+ "credit_ids": {},
+ "credits_tried": "2026-12-18"
+}

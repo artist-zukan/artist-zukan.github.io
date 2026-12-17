@@ -1,0 +1,407 @@
+{
+ "id": 479,
+ "name": "まきちゃんぐ",
+ "kana": "まきちゃんぐ",
+ "roma": "Maki Chang",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q11278183",
+ "mbid": "32fd6665-350c-4ead-a878-2ff224a5214d",
+ "added": "2026-12-18",
+ "releases": [
+  {
+   "title": "オルロイの歯車",
+   "kind": "Single",
+   "date": "2026-09-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AA%E3%83%AB%E3%83%AD%E3%82%A4%E3%81%AE%E6%AD%AF%E8%BB%8A-single/6808499079"
+    }
+   ]
+  },
+  {
+   "title": "逆光",
+   "kind": "Album",
+   "date": "2025-06-11",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3PHkz1NUz6zoFLgwN79bqt"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/A10302B00119364590/"
+    }
+   ]
+  },
+  {
+   "title": "GYAKKOU",
+   "kind": "Album",
+   "date": "2025-06-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/gyakkou/1818995786"
+    }
+   ]
+  },
+  {
+   "title": "SAKURA SOUL",
+   "kind": "Single",
+   "date": "2018-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sakura-soul-single/1551428684"
+    }
+   ]
+  },
+  {
+   "title": "パンドラ",
+   "kind": "Album",
+   "date": "2014-12-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%91%E3%83%B3%E3%83%89%E3%83%A9/939475368"
+    }
+   ]
+  },
+  {
+   "title": "Magic",
+   "kind": "Single",
+   "date": "2013-06-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/magic-single/648940465"
+    }
+   ]
+  },
+  {
+   "title": "Single Collection 2008-2011",
+   "kind": "Album",
+   "date": "2012-06-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/single-collection-2008-2011/537965621"
+    }
+   ]
+  },
+  {
+   "title": "誰が為に鐘は鳴る",
+   "kind": "EP",
+   "date": "2011-11-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%AA%B0%E3%81%8C%E7%82%BA%E3%81%AB%E9%90%98%E3%81%AF%E9%B3%B4%E3%82%8B-ep/484455304"
+    }
+   ]
+  },
+  {
+   "title": "ワタシノウタ",
+   "kind": "Album",
+   "date": "2011-02-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%AF%E3%82%BF%E3%82%B7%E3%83%8E%E3%82%A6%E3%82%BF/418110862"
+    }
+   ]
+  },
+  {
+   "title": "愛と星",
+   "kind": "Album",
+   "date": "2011-01-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%84%9B%E3%81%A8%E6%98%9F/414220410"
+    }
+   ]
+  },
+  {
+   "title": "夢だもの / 貴方のいない部屋に慣れる日が来るまで",
+   "kind": "Single",
+   "date": "2010-10-27",
+   "links": []
+  },
+  {
+   "title": "愛と愛の間に",
+   "kind": "Single",
+   "date": "2010-09-08",
+   "links": []
+  },
+  {
+   "title": "満海",
+   "kind": "Single",
+   "date": "2010-08-04",
+   "links": []
+  },
+  {
+   "title": "鼓動",
+   "kind": "EP",
+   "date": "2009-11-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%BC%93%E5%8B%95-ep/337708420"
+    }
+   ]
+  },
+  {
+   "title": "愛の雫",
+   "kind": "Single",
+   "date": "2009-06-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%84%9B%E3%81%AE%E9%9B%AB-ep/1725744129"
+    }
+   ]
+  },
+  {
+   "title": "知と性、毛布とセックス",
+   "kind": "Album",
+   "date": "2008-12-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%9F%A5%E3%81%A8%E6%80%A7-%E6%AF%9B%E5%B8%83%E3%81%A8%E3%82%BB%E3%83%83%E3%82%AF%E3%82%B9/304298532"
+    }
+   ]
+  },
+  {
+   "title": "鋼の心",
+   "kind": "Single",
+   "date": "2008-11-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%8B%BC%E3%81%AE%E5%BF%83-ep/402719343"
+    }
+   ]
+  },
+  {
+   "title": "煙",
+   "kind": "Single",
+   "date": "2008-05-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%85%99-ep/279845963"
+    }
+   ]
+  },
+  {
+   "title": "ハニー / ちぐさ",
+   "kind": "Single",
+   "date": "2008-01-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%8F%E3%83%8B%E3%83%BC-%E3%81%A1%E3%81%90%E3%81%95-ep/274057233"
+    }
+   ]
+  },
+  {
+   "title": "まきちゃんぐ",
+   "kind": "EP",
+   "date": "2007-12-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%BE%E3%81%8D%E3%81%A1%E3%82%83%E3%82%93%E3%81%90-ep/268525561"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.makichang.com/"
+  },
+  {
+   "type": "official",
+   "url": "http://www.vap.co.jp/makichang/"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/makichan-g/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/makichang_info"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/207340907"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%81%BE%E3%81%8D%E3%81%A1%E3%82%83%E3%82%93%E3%81%90"
+  }
+ ],
+ "updated": "2026-12-18",
+ "apple_tried": "2026-12-18",
+ "apple_ids": [
+  207340907
+ ],
+ "tracks": {
+  "6808499079": [
+   "オルロイの歯車"
+  ],
+  "1818995786": [
+   "風が強い日の旗は美しい",
+   "鉄のうた",
+   "不器用",
+   "木造アパート",
+   "シャドウ",
+   "ジンジャエールで乾杯",
+   "はなのたねまき",
+   "愛が消えないように"
+  ],
+  "1551428684": [
+   "SAKURA SOUL"
+  ],
+  "939475368": [
+   "八日目の蝉",
+   "パンドラの箱はオルゴール",
+   "凪",
+   "マジック (Album Mix)",
+   "そうじゃろ",
+   "蝮",
+   "愛してる",
+   "レイン (acoustic live ver.)"
+  ],
+  "648940465": [
+   "マジック",
+   "山鳩",
+   "トゲトゲ"
+  ],
+  "537965621": [
+   "ハニー",
+   "ちぐさ",
+   "煙",
+   "雨と傘と繋いだ手",
+   "鋼の心",
+   "からまる毛糸",
+   "愛の雫",
+   "レイン",
+   "サプリ",
+   "泣きたい夜に",
+   "鼓動",
+   "罪の果実",
+   "愛と星",
+   "誕生",
+   "誰が為に鐘は鳴る"
+  ],
+  "484455304": [
+   "誰が為に鐘は鳴る",
+   "光",
+   "恋",
+   "ベランダ",
+   "海月"
+  ],
+  "418110862": [
+   "世界の終わり",
+   "愛しさが止まらない",
+   "愛と愛の間に",
+   "満海",
+   "愛と星",
+   "貴方のいない部屋に慣れる日が来るまで",
+   "灰色のピアノ",
+   "鼓動",
+   "名前",
+   "大都会のモンスター",
+   "愛の雫",
+   "夢だもの"
+  ],
+  "414220410": [
+   "愛と星",
+   "愛と星 (オリジナル・カラオケ)"
+  ],
+  "337708420": [
+   "鼓動",
+   "罪の果実",
+   "鼓動 (Acoustic Version)",
+   "罪の果実 (Karaoke Version)",
+   "鼓動 (Karaoke Version)"
+  ],
+  "1725744129": [
+   "愛の雫",
+   "レイン",
+   "サプリ",
+   "泣きたい夜に"
+  ],
+  "304298532": [
+   "9cmのプライド",
+   "レプリカ",
+   "鋼の心",
+   "あの丘へ行こう",
+   "メトロノーム",
+   "ハニー",
+   "さなぎ",
+   "煙",
+   "ポラロイド",
+   "「愛してる」が聞こえない",
+   "砂の城"
+  ],
+  "402719343": [
+   "鋼の心",
+   "からまる毛糸",
+   "鋼の心 (Piano Version)",
+   "からまる毛糸 (Karaoke)",
+   "鋼の心 (Karaoke)"
+  ],
+  "279845963": [
+   "煙",
+   "雨と傘と繋いだ手",
+   "煙 (カラオケ)",
+   "雨と傘と繋いだ手 (カラオケ)"
+  ],
+  "274057233": [
+   "ハニー",
+   "ちぐさ",
+   "ハニー (Piano Version)",
+   "ちぐさ (karaoke)",
+   "ハニー (karaoke)"
+  ],
+  "268525561": [
+   "雨と傘と繋いだ手",
+   "メトロノーム",
+   "からまる毛糸",
+   "ハニー (Live ver)"
+  ]
+ },
+ "album_names": {
+  "6808499079": "オルロイの歯車",
+  "1818995786": "逆光",
+  "1551428684": "",
+  "939475368": "パンドラ",
+  "648940465": "マジック",
+  "537965621": "",
+  "484455304": "誰が為に鐘は鳴る",
+  "418110862": "ワタシノウタ",
+  "414220410": "愛と星",
+  "337708420": "鼓動",
+  "1725744129": "愛の雫",
+  "304298532": "知と性、毛布とセックス",
+  "402719343": "鋼の心",
+  "279845963": "煙",
+  "274057233": "ハニー/ちぐさ",
+  "268525561": "まきちゃんぐ"
+ },
+ "bands": [],
+ "credits": {
+  "works": {},
+  "songs": {}
+ },
+ "credit_ids": {},
+ "credits_tried": "2026-12-18"
+}

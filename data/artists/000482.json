@@ -1,0 +1,581 @@
+{
+ "id": 482,
+ "name": "TOMOVSKY",
+ "kana": null,
+ "roma": "Tomovsky",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "千葉県",
+ "qid": "Q11249809",
+ "mbid": "448413e4-d3d8-44dc-90d4-f272a13af89b",
+ "added": "2026-12-18",
+ "releases": [
+  {
+   "title": "The Sound of Higurashi",
+   "kind": "Single",
+   "date": "2025-12-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-sound-of-higurashi-single/1859926106"
+    }
+   ]
+  },
+  {
+   "title": "To the Christmas Illuminations",
+   "kind": "Single",
+   "date": "2025-11-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/to-the-christmas-illuminations-single/1853219671"
+    }
+   ]
+  },
+  {
+   "title": "The Wind Stop Once At Midnight",
+   "kind": "Single",
+   "date": "2024-08-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-wind-stop-once-at-midnight-single/1763361751"
+    }
+   ]
+  },
+  {
+   "title": "Vacant Lot (feat. ROLLY)",
+   "kind": "Single",
+   "date": "2024-05-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/vacant-lot-feat-rolly-single/1746718519"
+    }
+   ]
+  },
+  {
+   "title": "Vacant Lot",
+   "kind": "Single",
+   "date": "2024-05-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6q8A42HzQ4TmrvQchmMGPA"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1746718519"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/587589472"
+    }
+   ]
+  },
+  {
+   "title": "A Kind System",
+   "kind": "Single",
+   "date": "2023-01-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1662854131"
+    }
+   ]
+  },
+  {
+   "title": "３時とか４時",
+   "kind": "Single",
+   "date": "2022-12-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1661397287"
+    }
+   ]
+  },
+  {
+   "title": "Around 3 or 4 , ,, Am",
+   "kind": "Single",
+   "date": "2022-12-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/around-3-or-4-am-single/1661397287"
+    }
+   ]
+  },
+  {
+   "title": "白鵬",
+   "kind": "Single",
+   "date": "2022-02-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%99%BD%E9%B5%AC-single/1607786554"
+    }
+   ]
+  },
+  {
+   "title": "冬の実験",
+   "kind": "Single",
+   "date": "2022-02-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%86%AC%E3%81%AE%E5%AE%9F%E9%A8%93-single/1607787912"
+    }
+   ]
+  },
+  {
+   "title": "立派な浮遊霊",
+   "kind": "Single",
+   "date": "2020-07-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%AB%8B%E6%B4%BE%E3%81%AA%E6%B5%AE%E9%81%8A%E9%9C%8A-single/1618364879"
+    }
+   ]
+  },
+  {
+   "title": "Life Recorder",
+   "kind": "Album",
+   "date": "2020",
+   "links": []
+  },
+  {
+   "title": "作戦会議",
+   "kind": "Single",
+   "date": "2018-03-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%BD%9C%E6%88%A6%E4%BC%9A%E8%AD%B0-single/1618374216"
+    }
+   ]
+  },
+  {
+   "title": "不死身FUNK",
+   "kind": "Single",
+   "date": "2018-03-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%B8%8D%E6%AD%BB%E8%BA%ABfunk-single/1618580747"
+    }
+   ]
+  },
+  {
+   "title": "Fujimi 生きてるあいだは一度も死なない",
+   "kind": "Album",
+   "date": "2018-03-21",
+   "links": []
+  },
+  {
+   "title": "希望の星",
+   "kind": "Single",
+   "date": "2016-09-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%B8%8C%E6%9C%9B%E3%81%AE%E6%98%9F-single/1618363561"
+    }
+   ]
+  },
+  {
+   "title": "不在",
+   "kind": "Single",
+   "date": "2016-09-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%B8%8D%E5%9C%A8-single/1618582553"
+    }
+   ]
+  },
+  {
+   "title": "BEST3",
+   "kind": "Album",
+   "date": "2015-09-09",
+   "links": []
+  },
+  {
+   "title": "終わらない映画",
+   "kind": "Album",
+   "date": "2013-11-13",
+   "links": []
+  },
+  {
+   "title": "映画の中",
+   "kind": "Single",
+   "date": "2013-11-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%98%A0%E7%94%BB%E3%81%AE%E4%B8%AD-single/1618557384"
+    }
+   ]
+  },
+  {
+   "title": "人生は無限だ",
+   "kind": "Single",
+   "date": "2013-11-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%BA%BA%E7%94%9F%E3%81%AF%E7%84%A1%E9%99%90%E3%81%A0-single/1618410979"
+    }
+   ]
+  },
+  {
+   "title": "こころ動け",
+   "kind": "Single",
+   "date": "2012-02-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%93%E3%81%93%E3%82%8D%E5%8B%95%E3%81%91-single/1618377371"
+    }
+   ]
+  },
+  {
+   "title": "いい星じゃんか",
+   "kind": "Single",
+   "date": "2012-02-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%84%E3%81%84%E6%98%9F%E3%81%98%E3%82%83%E3%82%93%E3%81%8B-single/1618406987"
+    }
+   ]
+  },
+  {
+   "title": "我に返るスキマを埋めろ",
+   "kind": "Single",
+   "date": "2009-06-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1583512264"
+    }
+   ]
+  },
+  {
+   "title": "Waiting for Santa Claus in February",
+   "kind": "Single",
+   "date": "2009-02-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/waiting-for-santa-claus-in-february-single/1728989152"
+    }
+   ]
+  },
+  {
+   "title": "大航海",
+   "kind": "Album",
+   "date": "2007-07-25",
+   "links": []
+  },
+  {
+   "title": "その2つ以外は",
+   "kind": "Single",
+   "date": "2007-07-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%9D%E3%81%AE2%E3%81%A4%E4%BB%A5%E5%A4%96%E3%81%AF-single/1618402619"
+    }
+   ]
+  },
+  {
+   "title": "Skip",
+   "kind": "Single",
+   "date": "2007-07-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/skip-single/1597610449"
+    }
+   ]
+  },
+  {
+   "title": "スポンジマン",
+   "kind": "Single",
+   "date": "2005-06-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B9%E3%83%9D%E3%83%B3%E3%82%B8%E3%83%9E%E3%83%B3-single/1618377760"
+    }
+   ]
+  },
+  {
+   "title": "脳",
+   "kind": "Single",
+   "date": "2005-01-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1597609986"
+    }
+   ]
+  },
+  {
+   "title": "39",
+   "kind": "Album",
+   "date": "2005-01-26",
+   "links": []
+  },
+  {
+   "title": "Go",
+   "kind": "Album",
+   "date": "2003-07-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/go/1646321126"
+    }
+   ]
+  },
+  {
+   "title": "36",
+   "kind": "Album",
+   "date": "2002-12-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1639098858"
+    }
+   ]
+  },
+  {
+   "title": "ORANGE FICTION",
+   "kind": "Album",
+   "date": "2000-06-07",
+   "links": []
+  },
+  {
+   "title": "天国は天国じゃなさそう",
+   "kind": "Single",
+   "date": "2000-05-03",
+   "links": []
+  },
+  {
+   "title": "イソイデナイノニ",
+   "kind": "Single",
+   "date": "2000-04-01",
+   "links": []
+  },
+  {
+   "title": "Leisure",
+   "kind": "Album",
+   "date": "1999-06-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0SVpER9mxPwzyxgE4MlIxs"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1537210337"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/151862972"
+    }
+   ]
+  },
+  {
+   "title": "Expo",
+   "kind": "Album",
+   "date": "1998-01-21",
+   "links": []
+  },
+  {
+   "title": "Negachov & Posicov",
+   "kind": "Album",
+   "date": "1996-03-21",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.tomovsky.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/TOMOV_official"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/tomov_staff"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UC1oApNO3h0vjl-w3mg5jKIw"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1583142750"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/TOMOVSKY"
+  }
+ ],
+ "updated": "2026-12-18",
+ "apple_tried": "2026-12-18",
+ "apple_ids": [
+  1583142750
+ ],
+ "tracks": {
+  "1859926106": [
+   "ヒグラシの声"
+  ],
+  "1853219671": [
+   "イルミネーションバカ"
+  ],
+  "1763361751": [
+   "夜中一度、風がとまる"
+  ],
+  "1746718519": [
+   "更地 (feat. ROLLY)"
+  ],
+  "1662854131": [
+   "やさしいしくみ"
+  ],
+  "1661397287": [
+   "3時とか4時"
+  ],
+  "1607786554": [
+   "白鵬"
+  ],
+  "1607787912": [
+   "冬の実験"
+  ],
+  "1618364879": [
+   "立派な浮遊霊"
+  ],
+  "1618374216": [
+   "作戦会議"
+  ],
+  "1618580747": [
+   "不死身FUNK"
+  ],
+  "1618363561": [
+   "希望の星"
+  ],
+  "1618582553": [
+   "不在"
+  ],
+  "1618557384": [
+   "映画の中"
+  ],
+  "1618410979": [
+   "人生は無限だ"
+  ],
+  "1618377371": [
+   "こころ動け"
+  ],
+  "1618406987": [
+   "いい星じゃんか"
+  ],
+  "1583512264": [
+   "我に返るスキマを埋めろ"
+  ],
+  "1728989152": [
+   "サンタクロースを待ってる。2月に"
+  ],
+  "1618402619": [
+   "その2つ以外は"
+  ],
+  "1597610449": [
+   "SKIP"
+  ],
+  "1618377760": [
+   "スポンジマン"
+  ],
+  "1597609986": [
+   "脳"
+  ],
+  "1646321126": [
+   "GOGOGO",
+   "ひとりに戻るんだ",
+   "TPO",
+   "コドクはゴラク",
+   "幻想",
+   "カオが変わってゆくよ",
+   "中国のことわざ",
+   "魔法",
+   "接続",
+   "世界は終わってなかった"
+  ],
+  "1639098858": [
+   "36",
+   "HOW DO YOU DO?",
+   "Bad dreams also come true",
+   "みたかった夕立ち",
+   "20years",
+   "たりる",
+   "歌う36歳",
+   "36’カウント",
+   "恋を急げ!"
+  ],
+  "1537210337": [
+   "メトロ",
+   "アドバイス",
+   "デンワデスマソウ",
+   "デモ ケド ノニ",
+   "ゲンキガナカッタナ",
+   "メデシャベル",
+   "ハナシアイテハマクラ",
+   "イショライター",
+   "コイビトトグライシカ",
+   "ウソナンダ",
+   "リセット",
+   "フユニナッチャエ",
+   "ムカシミタイニハアソベナイ",
+   "コーキシン"
+  ]
+ },
+ "album_names": {
+  "1859926106": "ヒグラシの声",
+  "1853219671": "イルミネーションバカ",
+  "1763361751": "夜中一度、風がとまる",
+  "1746718519": "更地 (feat. ROLLY)",
+  "1662854131": "やさしいしくみ",
+  "1661397287": "3時とか4時",
+  "1607786554": "白鵬",
+  "1607787912": "冬の実験",
+  "1618364879": "立派な浮遊霊",
+  "1618374216": "作戦会議",
+  "1618580747": "不死身FUNK",
+  "1618363561": "希望の星",
+  "1618582553": "不在",
+  "1618557384": "映画の中",
+  "1618410979": "人生は無限だ",
+  "1618377371": "こころ動け",
+  "1618406987": "いい星じゃんか",
+  "1583512264": "我に返るスキマを埋めろ",
+  "1728989152": "サンタクロースを待ってる。2月に",
+  "1618402619": "その2つ以外は",
+  "1597610449": "",
+  "1618377760": "スポンジマン",
+  "1597609986": "脳",
+  "1646321126": "",
+  "1639098858": "",
+  "1537210337": ""
+ },
+ "bands": [],
+ "credits": {
+  "works": {},
+  "songs": {}
+ },
+ "credit_ids": {},
+ "credits_tried": "2026-12-18"
+}

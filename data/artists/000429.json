@@ -411,5 +411,140 @@
  "deezer_tried": "2026-12-18",
  "deezer_id": 4897574,
  "jp_titles": {},
- "icon": "https://cdn-images.dzcdn.net/images/artist/86bbc1f0152d47b727830ca6f94376f5/250x250-000000-80-0-0.jpg"
+ "icon": "https://cdn-images.dzcdn.net/images/artist/86bbc1f0152d47b727830ca6f94376f5/250x250-000000-80-0-0.jpg",
+ "bands": [],
+ "credits": {
+  "works": {},
+  "songs": {
+   "あの男が死んだら": {
+    "作曲": [
+     "Irving Berlin"
+    ]
+   },
+   "konnafūnisugiteikunonara": {
+    "作曲": [
+     "浅川マキ"
+    ],
+    "作詞": [
+     "浅川マキ"
+    ]
+   },
+   "yukigafuru": {
+    "作曲": [
+     "Adamo"
+    ]
+   },
+   "トラブルインマイマインド": {
+    "作曲": [
+     "Richard M. Jones"
+    ]
+   },
+   "こんな風に過ぎて行くのならsingleversion": {
+    "作曲": [
+     "浅川マキ"
+    ],
+    "作詞": [
+     "浅川マキ"
+    ]
+   },
+   "セントジェームス病院": {
+    "作曲": [
+     "[anonymous]"
+    ]
+   },
+   "こんな風に過ぎて行くのなら": {
+    "作曲": [
+     "浅川マキ"
+    ],
+    "作詞": [
+     "浅川マキ"
+    ]
+   },
+   "マイマン": {
+    "作曲": [
+     "Maurice Yvain"
+    ],
+    "作詞": [
+     "Channing Pollock"
+    ]
+   },
+   "ロンサムロード": {
+    "作曲": [
+     "Nathaniel Shilkret"
+    ],
+    "作詞": [
+     "Gene Austin"
+    ]
+   },
+   "マイマンmyman": {
+    "作曲": [
+     "Maurice Yvain"
+    ],
+    "作詞": [
+     "Channing Pollock"
+    ]
+   },
+   "マイマンsingleversion": {
+    "作曲": [
+     "Maurice Yvain"
+    ],
+    "作詞": [
+     "Channing Pollock"
+    ]
+   },
+   "夜が明けたら": {
+    "作曲": [
+     "浅川マキ"
+    ],
+    "作詞": [
+     "浅川マキ"
+    ]
+   },
+   "町の酒場で": {
+    "作曲": [
+     "浅川マキ"
+    ],
+    "作詞": [
+     "浅川マキ"
+    ]
+   },
+   "奇妙な果実": {
+    "作曲": [
+     "Lewis Allan"
+    ],
+    "作詞": [
+     "Lewis Allan"
+    ]
+   },
+   "引っ越し": {
+    "作曲": [
+     "浅川マキ"
+    ],
+    "作詞": [
+     "浅川マキ"
+    ]
+   },
+   "奇妙な果実strangefruit": {
+    "作曲": [
+     "Lewis Allan"
+    ],
+    "作詞": [
+     "Lewis Allan"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "Irving Berlin": "5e645519-a175-4fe0-9a9b-eb9dc9f506b5",
+  "浅川マキ": "2d16719b-d1c2-4b0e-a7cf-8d10567aa4aa",
+  "Adamo": "d3132eab-36d1-476e-a736-cb6dbb08a4a2",
+  "Richard M. Jones": "a9fea45b-07d0-49b1-87c7-30585d813fbf",
+  "[anonymous]": "f731ccc4-e22a-43af-a747-64213329e088",
+  "Maurice Yvain": "5622a060-c54d-4622-98f2-d20a9c94bfbd",
+  "Channing Pollock": "786c6d81-1bab-44b0-87a0-abb9f6ba4bd2",
+  "Nathaniel Shilkret": "01d498d4-f8eb-4b41-95d3-a1b32d91bc34",
+  "Gene Austin": "2199743b-58de-4552-98cb-6ef436f632ea",
+  "Lewis Allan": "7c90af88-bb42-4761-bade-3bf898041732"
+ },
+ "credits_tried": "2026-12-18"
 }

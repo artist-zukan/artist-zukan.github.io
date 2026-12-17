@@ -1,0 +1,849 @@
+{
+ "id": 481,
+ "name": "LOVE",
+ "kana": null,
+ "roma": "Love",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "大阪府",
+ "qid": "Q17230703",
+ "mbid": "9ea7a0af-1b8e-4fac-b51c-5d7a1db574bd",
+ "added": "2026-12-18",
+ "releases": [
+  {
+   "title": "君在月",
+   "kind": "Single",
+   "date": "2026-10-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%90%9B%E5%9C%A8%E6%9C%88-single/6820888736"
+    }
+   ]
+  },
+  {
+   "title": "十五のお礼参り～師匠の六弦と三人兎～",
+   "kind": "Album",
+   "date": "2025-02-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%8D%81%E4%BA%94%E3%81%AE%E3%81%8A%E7%A4%BC%E5%8F%82%E3%82%8A-%E5%B8%AB%E5%8C%A0%E3%81%AE%E5%85%AD%E5%BC%A6%E3%81%A8%E4%B8%89%E4%BA%BA%E5%85%8E/1793019804"
+    }
+   ]
+  },
+  {
+   "title": "十五のお礼参り～必須の四弦と新年祭～",
+   "kind": "Album",
+   "date": "2025-01-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%8D%81%E4%BA%94%E3%81%AE%E3%81%8A%E7%A4%BC%E5%8F%82%E3%82%8A-%E5%BF%85%E9%A0%88%E3%81%AE%E5%9B%9B%E5%BC%A6%E3%81%A8%E6%96%B0%E5%B9%B4%E7%A5%AD/1787116408"
+    }
+   ]
+  },
+  {
+   "title": "Both Sides Now (Live at Haremame with Konosuke Osaka)",
+   "kind": "Single",
+   "date": "2024-12-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/both-sides-now-live-at-haremame-with-konosuke-osaka-single/1782049213"
+    }
+   ]
+  },
+  {
+   "title": "ツリーを飾ろう (Live at Haremame)",
+   "kind": "Single",
+   "date": "2024-12-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%84%E3%83%AA%E3%83%BC%E3%82%92%E9%A3%BE%E3%82%8D%E3%81%86-live-at-haremame-single/1781829841"
+    }
+   ]
+  },
+  {
+   "title": "TVドラマ「セレブ男子は手に負えません」オリジナルサウンドトラック",
+   "kind": "Album",
+   "date": "2024-02-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tv%E3%83%89%E3%83%A9%E3%83%9E-%E3%82%BB%E3%83%AC%E3%83%96%E7%94%B7%E5%AD%90%E3%81%AF%E6%89%8B%E3%81%AB%E8%B2%A0%E3%81%88%E3%81%BE%E3%81%9B%E3%82%93-%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%8A%E3%83%AB%E3%82%B5%E3%82%A6%E3%83%B3%E3%83%89%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF/1727463389"
+    }
+   ]
+  },
+  {
+   "title": "Flame",
+   "kind": "Single",
+   "date": "2023-06-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/flame-single/1691241005"
+    }
+   ]
+  },
+  {
+   "title": "We Only Live Once",
+   "kind": "Single",
+   "date": "2022-07-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/we-only-live-once-single/1633414803"
+    }
+   ]
+  },
+  {
+   "title": "Someone To Love",
+   "kind": "Single",
+   "date": "2022-03-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/someone-to-love-single/1612627374"
+    }
+   ]
+  },
+  {
+   "title": "Resonant Grace",
+   "kind": "Album",
+   "date": "2020-05-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/resonant-grace/1507902670"
+    }
+   ]
+  },
+  {
+   "title": "LIFE -grace-",
+   "kind": "Single",
+   "date": "2020-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/life-grace-single/1491274046"
+    }
+   ]
+  },
+  {
+   "title": "いつでも僕ら",
+   "kind": "Single",
+   "date": "2019-11-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%84%E3%81%A4%E3%81%A7%E3%82%82%E5%83%95%E3%82%89-single/1486552061"
+    }
+   ]
+  },
+  {
+   "title": "Go See The World",
+   "kind": "Single",
+   "date": "2019-09-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/go-see-the-world-single/1478086911"
+    }
+   ]
+  },
+  {
+   "title": "1000日の夏",
+   "kind": "Single",
+   "date": "2019-07-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1000%E6%97%A5%E3%81%AE%E5%A4%8F-single/1467847222"
+    }
+   ]
+  },
+  {
+   "title": "Love rises... 2007–2018",
+   "kind": "Album",
+   "date": "2018-03-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-rises-2007-2018-single/1353327885"
+    }
+   ]
+  },
+  {
+   "title": "Pearl",
+   "kind": "Album",
+   "date": "2017-04-19",
+   "links": []
+  },
+  {
+   "title": "水都音頭",
+   "kind": "Single",
+   "date": "2015-07-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B0%B4%E9%83%BD%E9%9F%B3%E9%A0%AD-single/1019066370"
+    }
+   ]
+  },
+  {
+   "title": "Osaka On My Mind",
+   "kind": "Single",
+   "date": "2015-07-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/osaka-on-my-mind-single/1019068257"
+    }
+   ]
+  },
+  {
+   "title": "春の歌",
+   "kind": "Single",
+   "date": "2015-03-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%98%A5%E3%81%AE%E6%AD%8C-single/970266948"
+    }
+   ]
+  },
+  {
+   "title": "ひかりのゆくへ",
+   "kind": "Album",
+   "date": "2015-03-07",
+   "links": []
+  },
+  {
+   "title": "FORTUNE LADY",
+   "kind": "Album",
+   "date": "2014-03-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fortune-lady-ep/872434165"
+    }
+   ]
+  },
+  {
+   "title": "LOVE LIVE FILM : 20121110",
+   "kind": "Album",
+   "date": "2013-02-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-live-film-20121110/598863134"
+    }
+   ]
+  },
+  {
+   "title": "Antidote Love Songs",
+   "kind": "Album",
+   "date": "2012-10-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/antidote-love-songs/588645804"
+    }
+   ]
+  },
+  {
+   "title": "Telepathic Love Songs",
+   "kind": "Album",
+   "date": "2011-04-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/telepathic-love-songs/428871042"
+    }
+   ]
+  },
+  {
+   "title": "テレパス",
+   "kind": "Album",
+   "date": "2010-10-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%86%E3%83%AC%E3%83%91%E3%82%B9/394880301"
+    }
+   ]
+  },
+  {
+   "title": "パレード",
+   "kind": "Single",
+   "date": "2010-09-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%91%E3%83%AC%E3%83%BC%E3%83%89-single/389351145"
+    }
+   ]
+  },
+  {
+   "title": "Stay",
+   "kind": "EP",
+   "date": "2010-06-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/stay-ep/375931489"
+    }
+   ]
+  },
+  {
+   "title": "君は僕のセンユウ",
+   "kind": "EP",
+   "date": "2009-12-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%90%9B%E3%81%AF%E5%83%95%E3%81%AE%E3%82%BB%E3%83%B3%E3%83%A6%E3%82%A6-ep/341745205"
+    }
+   ]
+  },
+  {
+   "title": "Ayamachi No Sunny (Live@Shibuya 2008)",
+   "kind": "Single",
+   "date": "2009-03-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ayamachi-no-sunny-live-shibuya-2008-single/305044360"
+    }
+   ]
+  },
+  {
+   "title": "Sick and Tired - Live @ Shibuya 2008",
+   "kind": "Single",
+   "date": "2009-02-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sick-and-tired-live-shibuya-2008-single/302344389"
+    }
+   ]
+  },
+  {
+   "title": "ノーサイド",
+   "kind": "Single",
+   "date": "2009-01-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%8E%E3%83%BC%E3%82%B5%E3%82%A4%E3%83%89-single/300407156"
+    }
+   ]
+  },
+  {
+   "title": "Confetti Love Songs",
+   "kind": "Album",
+   "date": "2009-01-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/confetti-love-songs/300406841"
+    }
+   ]
+  },
+  {
+   "title": "Baby and Teddy",
+   "kind": "Single",
+   "date": "2009-01-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/baby-and-teddy-single/300371073"
+    }
+   ]
+  },
+  {
+   "title": "Cross the River (Live@Shibuya 2008)",
+   "kind": "Single",
+   "date": "2009-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cross-the-river-live-shibuya-2008-single/299996264"
+    }
+   ]
+  },
+  {
+   "title": "Life Like a Tree (Asunaro) [Live@shibuya 2008]",
+   "kind": "Single",
+   "date": "2008-12-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/life-like-a-tree-asunaro-live-shibuya-2008-single/297541141"
+    }
+   ]
+  },
+  {
+   "title": "Tree Wo Kazarou (Live@Shibuya 2008)",
+   "kind": "Single",
+   "date": "2008-11-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tree-wo-kazarou-live-shibuya-2008-single/293792646"
+    }
+   ]
+  },
+  {
+   "title": "Subarashiki Hibi",
+   "kind": "Single",
+   "date": "2008-11-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/subarashiki-hibi-single/292073980"
+    }
+   ]
+  },
+  {
+   "title": "Trigger - Live @ Shibuya 2008",
+   "kind": "Single",
+   "date": "2008-10-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/trigger-live-shibuya-2008-single/291453059"
+    }
+   ]
+  },
+  {
+   "title": "Garakuta Light (Live @ Shibuya 2008)",
+   "kind": "Single",
+   "date": "2008-09-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/garakuta-light-live-shibuya-2008-single/288217584"
+    }
+   ]
+  },
+  {
+   "title": "Embryonic (Live@Shibuya 2008)",
+   "kind": "Single",
+   "date": "2008-08-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/embryonic-live-shibuya-2008-single/285690022"
+    }
+   ]
+  },
+  {
+   "title": "Oddoray",
+   "kind": "Single",
+   "date": "2008-07-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/oddoray-single/283568692"
+    }
+   ]
+  },
+  {
+   "title": "LOOK AROUND – LIVE@Shibuya 2008",
+   "kind": "Single",
+   "date": "2008-07-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/look-around-live-shibuya-2008-single/283566585"
+    }
+   ]
+  },
+  {
+   "title": "My Name Is Love (Live @ Shibuya 2008)",
+   "kind": "Single",
+   "date": "2008-07-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/my-name-is-love-live-shibuya-2008-single/284674914"
+    }
+   ]
+  },
+  {
+   "title": "Embryo Love Songs",
+   "kind": "Album",
+   "date": "2007-12-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/embryo-love-songs/268543277"
+    }
+   ]
+  },
+  {
+   "title": "ツリーを飾ろう",
+   "kind": "Single",
+   "date": "2007-11-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%84%E3%83%AA%E3%83%BC%E3%82%92%E9%A3%BE%E3%82%8D%E3%81%86-single/268590849"
+    }
+   ]
+  },
+  {
+   "title": "がらくたライト",
+   "kind": "Single",
+   "date": "2007-10-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%8C%E3%82%89%E3%81%8F%E3%81%9F%E3%83%A9%E3%82%A4%E3%83%88-single/264059262"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174cf6a78c330f52dab16f83556",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://love-sings.com"
+  },
+  {
+   "type": "official",
+   "url": "http://lovesings.jp/"
+  },
+  {
+   "type": "blog",
+   "url": "http://lovesingsgallery.tumblr.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/loveyanen"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/loveyanen_official/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/lovesings.jp"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCc4EWqzUXJsQ5HHVROAw-1A"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/64EpdwLEepqN9ouRfBM3kf"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/251772816"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/LOVE_%28%E6%AD%8C%E6%89%8B%29"
+  }
+ ],
+ "updated": "2026-12-18",
+ "tracks": {
+  "6820888736": [
+   "君在月"
+  ],
+  "1793019804": [
+   "オドレイ (Live at Grapefruit Moon with Shinjiroh Inoue)",
+   "OP・PAI・BLUES (Live at Grapefruit Moon with Shinjiroh Inoue)",
+   "優しさの逆襲 (Live at Grapefruit Moon with Shinjiroh Inoue)",
+   "Blossom (Live at Grapefruit Moon with Shinjiroh Inoue)",
+   "ヒヒノハ (Live at Haremame with Mafune & Saji)",
+   "1000日の夏 (Live at Haremame with Mafune & Saji)",
+   "共鳴",
+   "明日への自由 (Live at Haremame with Mafune & Saji)",
+   "Confetti (Live at Haremame with Mafune & Saji)",
+   "ツリーを飾ろう (Live at Haremame)"
+  ],
+  "1787116408": [
+   "君は僕のセンユウ (Live at 440 with Katsuhiro Mafune)",
+   "遠い声 (Live from 440 at Katsuhiro Mafune)",
+   "蒼氓～SOMA BLUE (Live at 440 with Katsuhiro Mafune)",
+   "沈黙のスコーピオ (Live at 440 with Katsuhiro Mafune)",
+   "がらくたライト (Live at Grapefruit Moon with Norihide Saji)",
+   "Another Home (Live at Grapefruit Moon with Norihide Saji)",
+   "Proving Your Love (Live at Grapefruit Moon with Norihide Saji)",
+   "We Only Live Once (Live at Grapefruit Moon with Norihide Saji)",
+   "Both Sides Now (Live at Haremame with Konosuke Osaka)"
+  ],
+  "1782049213": [
+   "Both Sides Now (Live at Haremame with Konosuke Osaka)"
+  ],
+  "1781829841": [
+   "ツリーを飾ろう (Live at Haremame)"
+  ],
+  "1727463389": [
+   "Everybody Needs To Be In Love -Main Theme-",
+   "ママのマフラー",
+   "Gypsy Fire",
+   "LUKA!!!",
+   "まずは掃除から",
+   "一口で幸せ",
+   "Piano Craze",
+   "No More",
+   "Can’t Let You Go",
+   "これが恋なら",
+   "Girl Power",
+   "Everybody Needs To Be In Love -American Rock-",
+   "Everybody Needs To Be In Love -Virgin Road-"
+  ],
+  "1691241005": [
+   "Flame"
+  ],
+  "1633414803": [
+   "We Only Live Once"
+  ],
+  "1612627374": [
+   "Someone To Love"
+  ],
+  "1507902670": [
+   "共鳴",
+   "Go See The World",
+   "明日への自由",
+   "優しさの逆襲",
+   "1000日の夏",
+   "いつでも僕ら",
+   "Happy Birthday",
+   "Blossom",
+   "Waiting List Of Dreams",
+   "LIFE -grace-"
+  ],
+  "1491274046": [
+   "LIFE -grace-"
+  ],
+  "1486552061": [
+   "いつでも僕ら"
+  ],
+  "1478086911": [
+   "Go See The World"
+  ],
+  "1467847222": [
+   "1000日の夏"
+  ],
+  "1353327885": [
+   "Soma Blue"
+  ],
+  "1019066370": [
+   "水都音頭"
+  ],
+  "1019068257": [
+   "Osaka On My Mind"
+  ],
+  "970266948": [
+   "春の歌"
+  ],
+  "872434165": [
+   "Fortune Lady",
+   "Proving Your Love",
+   "Burn Like A Star, Sing Like The Sun",
+   "Betty",
+   "74億分の1の願い事"
+  ],
+  "598863134": [
+   "愛に生きれば ~LIVE:20121110~",
+   "KISS ME IN THE RAIN ~LIVE:20121110~",
+   "Let Your Love Sing! ~LIVE:20121110~",
+   "過ちのサニー ~LIVE:20121110~",
+   "沈黙のスコーピオ ~LIVE:20121110~",
+   "Trigger ~LIVE:20121110~",
+   "Another Home ~LIVE:20121110~",
+   "チェルノブイリのねずみ ~LIVE:20121110~",
+   "YES YES YES ~LIVE:20121110~",
+   "ALWAYS NEW AGE ~LIVE:20121110~",
+   "EDUCATION ~LIVE:20121110~",
+   "Fool's Paradise ~LIVE:20121110~",
+   "時間泥棒 ~LIVE:20121110~",
+   "VOYAGER ~LIVE:20121110~",
+   "オドレイ ~LIVE:20121110~",
+   "優しい出来事 ~LIVE:20121110~",
+   "Sha-la-la ~LIVE:20121110~",
+   "素晴らしき日々 ~LIVE:20121110~",
+   "Antidote For Life ~LIVE:20121110~"
+  ],
+  "588645804": [
+   "優しい出来事",
+   "Fool's Paradise",
+   "EDUCATION",
+   "ALWAYS NEW AGE",
+   "チェルノブイリのねずみ",
+   "Another Home",
+   "YES YES YES",
+   "愛に生きれば",
+   "時間泥棒",
+   "Mirror Mirror",
+   "Antidote For Life",
+   "Sha-la-la",
+   "Antidote For Life -LIVE 20121110-"
+  ],
+  "428871042": [
+   "Welcome Back",
+   "テレパス",
+   "Let Your Love",
+   "Lady Daisy",
+   "遠い声",
+   "君は僕のセンユウ",
+   "Tonite Tonite",
+   "Stay",
+   "The First & the Final",
+   "Kiss Me In the Rain",
+   "ヒヒノハ",
+   "Voyager"
+  ],
+  "394880301": [
+   "テレパス",
+   "パレード",
+   "東京JUNCTION"
+  ],
+  "389351145": [
+   "パレード"
+  ],
+  "375931489": [
+   "STAY",
+   "遠い声",
+   "未来へ帰ろう"
+  ],
+  "341745205": [
+   "君は僕のセンユウ",
+   "KISS ME IN THE RAIN",
+   "地上のAngels"
+  ],
+  "305044360": [
+   "過ちのサニー"
+  ],
+  "302344389": [
+   "Sick And Tired - LIVE@Shibuya 2008 -"
+  ],
+  "300407156": [
+   "ノーサイド"
+  ],
+  "300406841": [
+   "Confetti",
+   "オドレイ",
+   "Blue Finch",
+   "MABATAKI",
+   "沈黙のスコーピオ",
+   "Devil's Cry",
+   "Don't Be Sorry",
+   "あなたを忘れるその前に",
+   "素晴らしき日々"
+  ],
+  "300371073": [
+   "Baby and Teddy"
+  ],
+  "299996264": [
+   "Cross The River - LIVE@Shibuya 2008 -"
+  ],
+  "297541141": [
+   "Life Like A Tree~あすなろ~"
+  ],
+  "293792646": [
+   "ツリーを飾ろう"
+  ],
+  "292073980": [
+   "素晴らしき日々",
+   "ツリーを飾ろう ~Pf.poliphonia~"
+  ],
+  "291453059": [
+   "Trigger - LIVE@Shibuya 2008 -"
+  ],
+  "288217584": [
+   "がらくたライト"
+  ],
+  "285690022": [
+   "Embryonic - LIVE@Shibuya 2008 -"
+  ],
+  "283568692": [
+   "オドレイ"
+  ],
+  "283566585": [
+   "LOOK AROUND – LIVE@Shibuya 2008 -"
+  ],
+  "284674914": [
+   "My Name Is LOVE - LIVE@Shibuya 2008 -"
+  ],
+  "268543277": [
+   "My Name Is LOVE",
+   "Embryonic",
+   "過ちのサニー",
+   "がらくたライト",
+   "Cross The River",
+   "Life Like A Tree ~あすなろ~",
+   "Trigger",
+   "Sick And Tired",
+   "LOOK AROUND"
+  ],
+  "268590849": [
+   "ツリーを飾ろう"
+  ],
+  "264059262": [
+   "がらくたライト",
+   "過ちのサニー"
+  ]
+ },
+ "album_names": {
+  "6820888736": "君在月",
+  "1793019804": "十五のお礼参り～師匠の六弦と三人兎～",
+  "1787116408": "十五のお礼参り～必須の四弦と新年祭～",
+  "1782049213": "",
+  "1781829841": "ツリーを飾ろう (Live at Haremame)",
+  "1727463389": "TVドラマ「セレブ男子は手に負えません」オリジナルサウンドトラック",
+  "1691241005": "",
+  "1633414803": "",
+  "1612627374": "",
+  "1507902670": "",
+  "1491274046": "",
+  "1486552061": "いつでも僕ら",
+  "1478086911": "",
+  "1467847222": "1000日の夏",
+  "1353327885": "",
+  "1019066370": "水都音頭",
+  "1019068257": "",
+  "970266948": "春の歌",
+  "872434165": "",
+  "598863134": "",
+  "588645804": "",
+  "428871042": "",
+  "394880301": "テレパス",
+  "389351145": "パレード",
+  "375931489": "",
+  "341745205": "君は僕のセンユウ",
+  "305044360": "過ちのサニー",
+  "302344389": "",
+  "300407156": "ノーサイド",
+  "300406841": "",
+  "300371073": "",
+  "299996264": "",
+  "297541141": "Life Like A Tree~あすなろ~",
+  "293792646": "ツリーを飾ろう",
+  "292073980": "素晴らしき日々",
+  "291453059": "",
+  "288217584": "がらくたライト",
+  "285690022": "",
+  "283568692": "オドレイ",
+  "283566585": "",
+  "284674914": "",
+  "268543277": "",
+  "268590849": "ツリーを飾ろう",
+  "264059262": "がらくたライト"
+ },
+ "bands": [],
+ "credits": {
+  "works": {},
+  "songs": {}
+ },
+ "credit_ids": {},
+ "credits_tried": "2026-12-18"
+}

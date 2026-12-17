@@ -1,0 +1,269 @@
+{
+ "id": 484,
+ "name": "せりかな",
+ "kana": "せりかな",
+ "roma": "Serikana",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "福井県",
+ "qid": "Q21700196",
+ "mbid": "be7a7cd3-a915-4f76-aca9-432eb13bb18a",
+ "added": "2026-12-18",
+ "releases": [
+  {
+   "title": "The Voice of the Wind",
+   "kind": "Single",
+   "date": "2026-10-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-voice-of-the-wind-single/6822635797"
+    }
+   ]
+  },
+  {
+   "title": "未来",
+   "kind": "Single",
+   "date": "2025-11-11",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2hghLoN6LfXpmkSjl0dskf"
+    }
+   ]
+  },
+  {
+   "title": "地球より愛を込めて",
+   "kind": "Album",
+   "date": "2025-01-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7p5Oo0Pbi4QIJsLbTQyKEA"
+    }
+   ]
+  },
+  {
+   "title": "With Love, from the Earth",
+   "kind": "Album",
+   "date": "2025-01-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/with-love-from-the-earth/1792386541"
+    }
+   ]
+  },
+  {
+   "title": "灯火",
+   "kind": "Single",
+   "date": "2023-12-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2eLPPEMMajI9hQAu8UOQ3V"
+    }
+   ]
+  },
+  {
+   "title": "Sprout (Re-Recording)",
+   "kind": "Single",
+   "date": "2023-12-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sprout-re-recording-single/1890088475"
+    }
+   ]
+  },
+  {
+   "title": "Past",
+   "kind": "Single",
+   "date": "2023-12-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/past-single/1889426976"
+    }
+   ]
+  },
+  {
+   "title": "serikana best3 \"second to none\"",
+   "kind": "Album",
+   "date": "2022-02-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/serikana-best3-second-to-none/1610671842"
+    }
+   ]
+  },
+  {
+   "title": "Town With Pastel Colors (Acoustic Ver.)",
+   "kind": "Single",
+   "date": "2021-03-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/town-with-pastel-colors-acoustic-ver-single/1890220108"
+    }
+   ]
+  },
+  {
+   "title": "Serikana Best2 \"Down to Earth\"",
+   "kind": "Album",
+   "date": "2020-09-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/serikana-best2-down-to-earth/6809455117"
+    }
+   ]
+  },
+  {
+   "title": "Serikana Best [Love & Earth]",
+   "kind": "Album",
+   "date": "2017-02-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/serikana-best-love-earth/1890215257"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029bbf03d5fe20438a37bd5a53",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://serikana.com/"
+  },
+  {
+   "type": "official",
+   "url": "https://serikana.mystrikingly.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/seri_kana"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/seri_kana/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/serikanapage"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/6EYaJYPbUsodJqqVVChFqw"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/959224752"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%81%9B%E3%82%8A%E3%81%8B%E3%81%AA"
+  }
+ ],
+ "updated": "2026-12-18",
+ "tracks": {
+  "6822635797": [
+   "風の声"
+  ],
+  "1792386541": [
+   "キミと",
+   "星空花火",
+   "六等星",
+   "dry",
+   "優しい手",
+   "エール",
+   "嘘まで愛して",
+   "brave new world",
+   "Mr.DawnBreaker",
+   "ねえ未来人",
+   "風になって",
+   "光の方へと",
+   "絆の向こうへ",
+   "dinosaur",
+   "ending"
+  ],
+  "1890088475": [
+   "萌芽 (re"
+  ],
+  "1889426976": [
+   "Past"
+  ],
+  "1610671842": [
+   "ポケット",
+   "六等星",
+   "ねえ未来人",
+   "年下",
+   "僕という花 (pf ver)",
+   "マーメイド・カルーセル",
+   "君の好きなハンバーグ",
+   "年上 (gt ver)",
+   "drawing",
+   "competitor",
+   "さくら風 (pf ver)",
+   "ひとりはなび",
+   "照れ笑い (gt ver)",
+   "いつかまた"
+  ],
+  "1890220108": [
+   "淡色の街 (acoustic ver.)"
+  ],
+  "6809455117": [
+   "優しい手",
+   "星がこぼれたら",
+   "propose",
+   "光の方へと",
+   "一泊二日",
+   "ending",
+   "who am I ?",
+   "past (acoustic ver.)",
+   "dinosaur",
+   "メロディ",
+   "cry & step up",
+   "百人一首の奏",
+   "fortune teller",
+   "Oitachi",
+   "ナマケモノのうた"
+  ],
+  "1890215257": [
+   "the Seven Seas",
+   "brave new world",
+   "太陽とキミと朝ごはん",
+   "風になって (BEST ver.)",
+   "百人一首の奏",
+   "星空花火",
+   "理系女子のうた〜恋における証明〜",
+   "嘘まで愛して",
+   "アイスクリームのうた (BEST ver.)",
+   "僕らの夏の日",
+   "コウノトリ",
+   "夢の通いみち",
+   "Night Rainbow",
+   "萌芽〜hoga〜"
+  ]
+ },
+ "album_names": {
+  "6822635797": "風の声",
+  "1792386541": "地球より愛を込めて",
+  "1890088475": "萌芽 (re",
+  "1889426976": "",
+  "1610671842": "",
+  "1890220108": "淡色の街 (acoustic ver.)",
+  "6809455117": "",
+  "1890215257": ""
+ },
+ "bands": [],
+ "credits": {
+  "works": {},
+  "songs": {}
+ },
+ "credit_ids": {},
+ "credits_tried": "2026-12-18"
+}

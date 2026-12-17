@@ -1,0 +1,915 @@
+{
+ "id": 480,
+ "name": "吉澤嘉代子",
+ "kana": "よしざわ かよこ",
+ "roma": "Kayoko Yoshizawa",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "埼玉県",
+ "qid": "Q18457617",
+ "mbid": "540e047e-c3c5-4116-96cc-19f32f55fe75",
+ "added": "2026-12-18",
+ "releases": [
+  {
+   "title": "幽霊家族",
+   "kind": "Album",
+   "date": "2026-03-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5n4Z4UZb18e5txg9Qke1WX"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1873849522"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/932902741"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/504460370"
+    }
+   ]
+  },
+  {
+   "title": "Yurei Kazoku",
+   "kind": "Album",
+   "date": "2026-03-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yurei-kazoku/1873849522"
+    }
+   ]
+  },
+  {
+   "title": "Usagi no hikari",
+   "kind": "Single",
+   "date": "2025-09-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/usagi-no-hikari-single/1836370126"
+    }
+   ]
+  },
+  {
+   "title": "Memory",
+   "kind": "Single",
+   "date": "2025-05-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/memory-single/1811051486"
+    }
+   ]
+  },
+  {
+   "title": "たそかれ",
+   "kind": "Single",
+   "date": "2025-02-19",
+   "links": []
+  },
+  {
+   "title": "Tasokare (\"TASOKARE HOTEL\" Opening Theme)",
+   "kind": "Single",
+   "date": "2025-02-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tasokare-tasokare-hotel-opening-theme-single/1793706212"
+    }
+   ]
+  },
+  {
+   "title": "Tasokare",
+   "kind": "Single",
+   "date": "2025-02-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tasokare-single/1793706657"
+    }
+   ]
+  },
+  {
+   "title": "Wakakusa Rikka (Live)",
+   "kind": "Album",
+   "date": "2024-08-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/wakakusa-rikka-live/1758287063"
+    }
+   ]
+  },
+  {
+   "title": "六花",
+   "kind": "EP",
+   "date": "2024-03-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/474FUwICSQNdsbRN0hr9GM"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1734148411"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/556642442"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/349491579"
+    }
+   ]
+  },
+  {
+   "title": "Rikka",
+   "kind": "EP",
+   "date": "2024-03-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rikka-ep/1734148411"
+    }
+   ]
+  },
+  {
+   "title": "Namida no Kuni",
+   "kind": "Single",
+   "date": "2024-01-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/namida-no-kuni-single/1725455151"
+    }
+   ]
+  },
+  {
+   "title": "若草",
+   "kind": "EP",
+   "date": "2023-11-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2tzJbY8StOkbuM52pfLU3E"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1714202412"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-65892/"
+    }
+   ]
+  },
+  {
+   "title": "Wakakusa",
+   "kind": "EP",
+   "date": "2023-11-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/wakakusa-ep/1714202412"
+    }
+   ]
+  },
+  {
+   "title": "Korigashi",
+   "kind": "Single",
+   "date": "2023-07-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/korigashi-single/1694271326"
+    }
+   ]
+  },
+  {
+   "title": "Oni Remixed By Yusuke Sato",
+   "kind": "Single",
+   "date": "2022-01-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/oni-remixed-by-yusuke-sato-single/1604288486"
+    }
+   ]
+  },
+  {
+   "title": "赤星青星",
+   "kind": "Album",
+   "date": "2021-03-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3fuyTwhyTCMmV2rsIGUORy"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1554837058"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-65488_F/"
+    }
+   ]
+  },
+  {
+   "title": "Akaboshi Aoboshi",
+   "kind": "Album",
+   "date": "2021-03-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/akaboshi-aoboshi/1554837058"
+    }
+   ]
+  },
+  {
+   "title": "Shishu",
+   "kind": "Single",
+   "date": "2021-01-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shishu-single/1547970882"
+    }
+   ]
+  },
+  {
+   "title": "新・魔女図鑑",
+   "kind": "Album",
+   "date": "2020-11-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%96%B0-%E9%AD%94%E5%A5%B3%E5%9B%B3%E9%91%91/1538418247"
+    }
+   ]
+  },
+  {
+   "title": "Service Area",
+   "kind": "Single",
+   "date": "2020-11-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/service-area-single/1539362261"
+    }
+   ]
+  },
+  {
+   "title": "目が醒めるまで",
+   "kind": "Single",
+   "date": "2018-11-14",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3yvZHlgahUe4VJw7uKIeRw"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000014/KICM-91898/"
+    }
+   ]
+  },
+  {
+   "title": "女優姉妹",
+   "kind": "Album",
+   "date": "2018-11-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A5%B3%E5%84%AA%E5%A7%89%E5%A6%B9/1438859513"
+    }
+   ]
+  },
+  {
+   "title": "ミューズ",
+   "kind": "Single",
+   "date": "2018-06-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%BA-single/1385374025"
+    }
+   ]
+  },
+  {
+   "title": "残ってる",
+   "kind": "Single",
+   "date": "2017-10-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%AE%8B%E3%81%A3%E3%81%A6%E3%82%8B-single/1276095695"
+    }
+   ]
+  },
+  {
+   "title": "怪盗メタモルフォーゼ",
+   "kind": "Single",
+   "date": "2017-08-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%80%AA%E7%9B%97%E3%83%A1%E3%82%BF%E3%83%A2%E3%83%AB%E3%83%95%E3%82%A9%E3%83%BC%E3%82%BC-cm-version-single/1259749649"
+    }
+   ]
+  },
+  {
+   "title": "月曜日戦争",
+   "kind": "Single",
+   "date": "2017-05-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%9C%88%E6%9B%9C%E6%97%A5%E6%88%A6%E4%BA%89-single/1228477792"
+    }
+   ]
+  },
+  {
+   "title": "屋根裏獣",
+   "kind": "Album",
+   "date": "2017-03-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5XjkMIxoHwWRZjRSktzTVv"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1206761177"
+    }
+   ]
+  },
+  {
+   "title": "吉澤嘉代子とうつくしい人たち",
+   "kind": "EP",
+   "date": "2016-07-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%90%89%E6%BE%A4%E5%98%89%E4%BB%A3%E5%AD%90%E3%81%A8%E3%81%86%E3%81%A4%E3%81%8F%E3%81%97%E3%81%84%E4%BA%BA%E3%81%9F%E3%81%A1/1127774524"
+    }
+   ]
+  },
+  {
+   "title": "東京絶景",
+   "kind": "Album",
+   "date": "2016-02-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%9D%B1%E4%BA%AC%E7%B5%B6%E6%99%AF/1079294877"
+    }
+   ]
+  },
+  {
+   "title": "秘密公園",
+   "kind": "EP",
+   "date": "2015-10-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1036092602"
+    }
+   ]
+  },
+  {
+   "title": "箒星図鑑",
+   "kind": "Album",
+   "date": "2015-03-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id962236596"
+    }
+   ]
+  },
+  {
+   "title": "幻倶楽部",
+   "kind": "EP",
+   "date": "2014-10-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%B9%BB%E5%80%B6%E6%A5%BD%E9%83%A8-ep/917574592"
+    }
+   ]
+  },
+  {
+   "title": "変身少女",
+   "kind": "EP",
+   "date": "2014-05-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%89%E8%BA%AB%E5%B0%91%E5%A5%B3-ep/862938484"
+    }
+   ]
+  },
+  {
+   "title": "魔女図鑑",
+   "kind": "EP",
+   "date": "2013-06-05",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174770dd8704c7ac405c1624106",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://yoshizawakayoko.com/"
+  },
+  {
+   "type": "official",
+   "url": "https://www.yoshizawakayoko.jp/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/yoshizawakayoko"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/kayokogadaisuki"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/yoshizawakayoko/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@yoshizawakayoko_official"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/yoshizawakayoko"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCh1h5PlGxUotpXysxeFGUeg"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/7tBabqiwVyDG4VNrijrhE0"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/643570007"
+  },
+  {
+   "type": "line",
+   "url": "https://music.line.me/webapp/artist/mi0000000000292166"
+  },
+  {
+   "type": "recochoku",
+   "url": "https://recochoku.jp/artist/2001378253/"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/403966/"
+  },
+  {
+   "type": "soundcloud",
+   "url": "https://soundcloud.com/yoshizawakayoko"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%90%89%E6%BE%A4%E5%98%89%E4%BB%A3%E5%AD%90"
+  }
+ ],
+ "updated": "2026-12-18",
+ "tracks": {
+  "1873849522": [
+   "Into the dream",
+   "あの家はもうない",
+   "おとうと",
+   "わたしの犬",
+   "ピーマン",
+   "幽霊",
+   "うさぎのひかり",
+   "ほおづき",
+   "たそかれ",
+   "時の子",
+   "メモリー",
+   "Out of the dream"
+  ],
+  "1836370126": [
+   "うさぎのひかり"
+  ],
+  "1811051486": [
+   "メモリー"
+  ],
+  "1793706212": [
+   "たそかれ",
+   "たそかれ -ピアノと歌-"
+  ],
+  "1793706657": [
+   "たそかれ",
+   "たそかれ -ピアノと歌-",
+   "舞台"
+  ],
+  "1758287063": [
+   "セブンティーン (2024年1月18日 Live @Spotify O",
+   "みどりの月 (2024年4月21日 Live @LINE CUBE SHIBUYA)",
+   "青春なんて (2024年1月18日 Live @Spotify O",
+   "ギャルになりたい (2024年1月18日 Live @Spotify O",
+   "すずらん (2024年4月21日 Live @LINE CUBE SHIBUYA)",
+   "魔法はまだ (2024年4月21日 Live @LINE CUBE SHIBUYA)",
+   "オートバイ(2024年4月21日 Live @LINE CUBE SHIBUYA)",
+   "氷菓子 (2024年1月18日 Live @Spotify O",
+   "涙の国 (2024年1月18日 Live @Spotify O",
+   "抱きしめたいの (2024年4月21日 Live @LINE CUBE SHIBUYA)",
+   "ゆとり (2024年4月21日 Live @LINE CUBE SHIBUYA)",
+   "夢はアパート (2024年1月18日 Live @Spotify O"
+  ],
+  "1734148411": [
+   "みどりの月",
+   "すずらん",
+   "涙の国",
+   "オートバイ",
+   "魔法はまだ",
+   "ゆとり"
+  ],
+  "1725455151": [
+   "涙の国"
+  ],
+  "1714202412": [
+   "氷菓子",
+   "青春なんて",
+   "セブンティーン",
+   "ギャルになりたい",
+   "夢はアパート",
+   "抱きしめたいの"
+  ],
+  "1694271326": [
+   "氷菓子"
+  ],
+  "1604288486": [
+   "鬼 remixed by 佐藤優介"
+  ],
+  "1554837058": [
+   "ルシファー",
+   "サービスエリア",
+   "グミ",
+   "ニュー香港",
+   "鬼",
+   "ゼリーの恋人",
+   "リダイヤル",
+   "流星",
+   "リボン",
+   "刺繍"
+  ],
+  "1547970882": [
+   "刺繍"
+  ],
+  "1538418247": [
+   "らりるれりん -新・魔女図鑑-",
+   "未成年の主張",
+   "美少女",
+   "月曜日戦争",
+   "化粧落とし",
+   "ケケケ",
+   "恥ずかしい",
+   "綺麗",
+   "よるの向日葵",
+   "残ってる",
+   "がらんどう",
+   "東京絶景",
+   "泣き虫ジュゴン",
+   "ストッキング",
+   "movie",
+   "えらばれし子供たちの密話",
+   "地獄タクシー",
+   "ぶらんこ乗り"
+  ],
+  "1539362261": [
+   "サービスエリア",
+   "曇天"
+  ],
+  "1438859513": [
+   "鏡",
+   "月曜日戦争",
+   "怪盗メタモルフォーゼ",
+   "女優",
+   "ミューズ",
+   "洋梨",
+   "恥ずかしい",
+   "よるの向日葵",
+   "残ってる",
+   "最終回"
+  ],
+  "1385374025": [
+   "ミューズ",
+   "おとぎ話のように"
+  ],
+  "1276095695": [
+   "残ってる",
+   "残ってる -ピアノと歌-",
+   "怪盗メタモルフォーゼ"
+  ],
+  "1259749649": [
+   "怪盗メタモルフォーゼ"
+  ],
+  "1228477792": [
+   "月曜日戦争",
+   "フレフレフラレ",
+   "月曜日戦争 (instrumental)"
+  ],
+  "1206761177": [
+   "ユートピア",
+   "人魚",
+   "カフェテリア",
+   "ねえ中学生",
+   "屋根裏",
+   "えらばれし子供たちの密話",
+   "地獄タクシー",
+   "麻婆",
+   "ぶらんこ乗り",
+   "一角獣"
+  ],
+  "1127774524": [
+   "ものがたりは今日はじまるの feat.サンボマスター",
+   "ねえ中学生 feat.私立恵比寿中学",
+   "ゆりかご feat.岡崎体育",
+   "アボカド feat.伊澤一葉",
+   "じゃじゃじゃ feat.ザ・プーチンズ",
+   "綺麗 remixed by 小島英也(ORESAMA)",
+   "東京絶景 feat.曽我部恵一"
+  ],
+  "1079294877": [
+   "movie",
+   "ひゅー",
+   "胃",
+   "ガリ",
+   "ひょうひょう",
+   "ジャイアンみたい",
+   "手品",
+   "化粧落とし",
+   "綺麗",
+   "野暮",
+   "ユキカ",
+   "東京絶景"
+  ],
+  "1036092602": [
+   "綺麗",
+   "ユキカ",
+   "運命の人",
+   "キスはあせらず",
+   "必殺サイボーグ",
+   "真珠"
+  ],
+  "962236596": [
+   "ストッキング",
+   "逃飛行少女",
+   "未成年の主張",
+   "ブルーベリーシガレット",
+   "なかよしグルーヴ",
+   "キルキルキルミ",
+   "美少女",
+   "チョベリグ",
+   "ケケケ",
+   "シーラカンス通り",
+   "泣き虫ジュゴン",
+   "雪",
+   "23歳"
+  ],
+  "917574592": [
+   "ケケケ",
+   "シーラカンス通り",
+   "うそつき",
+   "恋愛倶楽部",
+   "ちょっとちょうだい",
+   "がらんどう"
+  ],
+  "862938484": [
+   "美少女",
+   "チョベリグ",
+   "ラブラブ",
+   "きらい",
+   "涙のイヤリング",
+   "ひゅるリメンバー"
+  ]
+ },
+ "album_names": {
+  "1873849522": "幽霊家族",
+  "1836370126": "うさぎのひかり",
+  "1811051486": "メモリー",
+  "1793706212": "たそかれ(TVアニメ『誰ソ彼ホテル』オープニング主題歌)",
+  "1793706657": "たそかれ",
+  "1758287063": "若草六花 (Live)",
+  "1734148411": "六花",
+  "1725455151": "涙の国",
+  "1714202412": "若草",
+  "1694271326": "氷菓子",
+  "1604288486": "鬼 remixed by 佐藤優介",
+  "1554837058": "赤星青星",
+  "1547970882": "刺繍",
+  "1538418247": "新・魔女図鑑",
+  "1539362261": "サービスエリア",
+  "1438859513": "女優姉妹",
+  "1385374025": "ミューズ",
+  "1276095695": "残ってる",
+  "1259749649": "怪盗メタモルフォーゼ",
+  "1228477792": "月曜日戦争",
+  "1206761177": "屋根裏獣",
+  "1127774524": "吉澤嘉代子とうつくしい人たち",
+  "1079294877": "東京絶景",
+  "1036092602": "秘密公園",
+  "962236596": "箒星図鑑",
+  "917574592": "幻倶楽部",
+  "862938484": "変身少女"
+ },
+ "bands": [],
+ "credits": {
+  "works": {
+   "刺繍": {
+    "マスタリング": [
+     "山崎翼"
+    ]
+   }
+  },
+  "songs": {
+   "ひゅるリメンバー": {
+    "作曲": [
+     "吉澤嘉代子"
+    ],
+    "作詞": [
+     "吉澤嘉代子"
+    ]
+   },
+   "ミューズ": {
+    "作曲": [
+     "吉澤嘉代子"
+    ],
+    "作詞": [
+     "吉澤嘉代子"
+    ]
+   },
+   "チョベリグ": {
+    "作曲": [
+     "吉澤嘉代子"
+    ],
+    "作詞": [
+     "吉澤嘉代子"
+    ]
+   },
+   "ラブラブ": {
+    "作曲": [
+     "吉澤嘉代子"
+    ],
+    "作詞": [
+     "吉澤嘉代子"
+    ]
+   },
+   "きらい": {
+    "作曲": [
+     "吉澤嘉代子"
+    ],
+    "作詞": [
+     "吉澤嘉代子"
+    ]
+   },
+   "刺繍": {
+    "編曲": [
+     "君島大空"
+    ],
+    "ミックス": [
+     "岸本浩幸"
+    ],
+    "録音": [
+     "岸本浩幸"
+    ],
+    "作曲": [
+     "吉澤嘉代子"
+    ],
+    "作詞": [
+     "吉澤嘉代子"
+    ]
+   },
+   "涙の国": {
+    "作曲": [
+     "吉澤嘉代子"
+    ],
+    "作詞": [
+     "吉澤嘉代子"
+    ]
+   },
+   "冷たいマーメイド": {
+    "作曲": [
+     "小宮颯斗"
+    ],
+    "作詞": [
+     "小宮颯斗"
+    ]
+   },
+   "涙のイヤリング": {
+    "作曲": [
+     "吉澤嘉代子"
+    ],
+    "作詞": [
+     "吉澤嘉代子"
+    ]
+   },
+   "美少女": {
+    "作曲": [
+     "吉澤嘉代子"
+    ],
+    "作詞": [
+     "吉澤嘉代子"
+    ]
+   },
+   "目が醒めるまでoffvocalver": {
+    "編曲": [
+     "井上鑑"
+    ],
+    "作曲": [
+     "清竜人"
+    ],
+    "作詞": [
+     "清竜人"
+    ]
+   },
+   "目が醒めるまで": {
+    "編曲": [
+     "井上鑑"
+    ],
+    "作曲": [
+     "清竜人"
+    ],
+    "作詞": [
+     "清竜人"
+    ]
+   },
+   "不治": {
+    "録音": [
+     "上條雄次"
+    ],
+    "作曲": [
+     "小宮颯斗"
+    ],
+    "作詞": [
+     "小宮颯斗"
+    ]
+   },
+   "哀歌": {
+    "編曲": [
+     "世武裕子"
+    ],
+    "ミックス": [
+     "小森雅仁"
+    ],
+    "プロデュース": [
+     "世武裕子"
+    ],
+    "録音": [
+     "甲斐俊郎",
+     "小森雅仁"
+    ],
+    "作曲": [
+     "水野良樹"
+    ],
+    "作詞": [
+     "皆川博子"
+    ]
+   },
+   "女優": {
+    "編曲": [
+     "権藤知彦"
+    ],
+    "作曲": [
+     "吉澤嘉代子"
+    ],
+    "作詞": [
+     "吉澤嘉代子"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "山崎翼": "842ea2c6-a841-484e-8af3-63327a7003f8",
+  "吉澤嘉代子": "540e047e-c3c5-4116-96cc-19f32f55fe75",
+  "君島大空": "da7425bc-31f7-4b75-8e72-b6b4786196ad",
+  "岸本浩幸": "239ba47a-c272-4648-b6b8-d79b8db612d4",
+  "小宮颯斗": "91679b01-6b62-414d-a965-be353aee116f",
+  "井上鑑": "16fdaffd-81af-4a9d-a6d6-a8938d4d4ebe",
+  "清竜人": "c7833465-870e-4491-b0b9-0d437899197e",
+  "上條雄次": "867ccfe7-f743-4bc5-bd8f-29501713b1cc",
+  "世武裕子": "e7d945b4-40e1-4c4b-84d1-bca10626c803",
+  "小森雅仁": "8689eed5-5b70-4635-8d34-fedf79890f2f",
+  "甲斐俊郎": "b4b9bb6c-7b59-4426-a183-31099928a6a1",
+  "水野良樹": "778ebe69-8f62-4b62-b164-4532e243ec46",
+  "皆川博子": "170ccebc-7003-49c8-8ef1-2d1567e45195",
+  "権藤知彦": "dd7e8ab6-d46b-40b9-9405-8fec8845b217"
+ },
+ "credits_tried": "2026-12-18"
+}
