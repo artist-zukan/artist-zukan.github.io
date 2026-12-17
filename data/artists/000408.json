@@ -1,0 +1,463 @@
+{
+ "id": 408,
+ "added": "2026-12-18",
+ "genres": [
+  "ssw"
+ ],
+ "works": [
+  "星月夜",
+  "lullaby",
+  "Brighter",
+  "No Stars"
+ ],
+ "submitted_links": [
+  {
+   "type": "official",
+   "url": "https://yu-ka.jp/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/yukayu_ka79"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/yukayu_ka79/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@yuuka_0709"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/1mnAFQLFTaUbccNqvK5pqX"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1550070156"
+  }
+ ],
+ "fixed": {
+  "name": "由薫",
+  "kana": "ゆうか",
+  "pref": "沖縄県"
+ },
+ "name": "由薫",
+ "kana": "ゆうか",
+ "pref": "沖縄県",
+ "releases": [
+  {
+   "title": "OUT",
+   "kind": "Single",
+   "date": "2026-08-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/out-single/6795011432"
+    }
+   ]
+  },
+  {
+   "title": "Ray",
+   "kind": "Single",
+   "date": "2026-03-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ray-single/1880620055"
+    }
+   ]
+  },
+  {
+   "title": "echo",
+   "kind": "Single",
+   "date": "2026-01-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/echo-single/1867375022"
+    }
+   ]
+  },
+  {
+   "title": "The rose",
+   "kind": "Single",
+   "date": "2025-10-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-rose-single/1843288959"
+    }
+   ]
+  },
+  {
+   "title": "Wild Nights",
+   "kind": "EP",
+   "date": "2025-03-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/wild-nights-ep/1781888426"
+    }
+   ]
+  },
+  {
+   "title": "Silent Parade",
+   "kind": "Single",
+   "date": "2025-02-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/silent-parade-single/1794274663"
+    }
+   ]
+  },
+  {
+   "title": "YU-KA & Toru works 2022-2024",
+   "kind": "EP",
+   "date": "2024-10-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yu-ka-toru-works-2022-2024-ep/1771028980"
+    }
+   ]
+  },
+  {
+   "title": "Sunshade",
+   "kind": "Single",
+   "date": "2024-06-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sunshade-single/1752636719"
+    }
+   ]
+  },
+  {
+   "title": "One more time",
+   "kind": "Single",
+   "date": "2024-05-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/one-more-time-single/1747664755"
+    }
+   ]
+  },
+  {
+   "title": "Brighter",
+   "kind": "Album",
+   "date": "2024-01-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/brighter/1720922280"
+    }
+   ]
+  },
+  {
+   "title": "Crystals (English Version)",
+   "kind": "Single",
+   "date": "2023-11-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/crystals-english-version-single/1713525865"
+    }
+   ]
+  },
+  {
+   "title": "Crystals",
+   "kind": "Single",
+   "date": "2023-10-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/crystals-single/1711354188"
+    }
+   ]
+  },
+  {
+   "title": "sugar",
+   "kind": "Single",
+   "date": "2023-07-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sugar-single/1696215753"
+    }
+   ]
+  },
+  {
+   "title": "Hoshizukiyo (From The First Take)",
+   "kind": "Single",
+   "date": "2023-07-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hoshizukiyo-from-the-first-take-single/1693765379"
+    }
+   ]
+  },
+  {
+   "title": "Alone Together",
+   "kind": "EP",
+   "date": "2023-05-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/alone-together-ep/1685203086"
+    }
+   ]
+  },
+  {
+   "title": "Blueberry Pie",
+   "kind": "Single",
+   "date": "2023-04-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/blueberry-pie-single/1680531179"
+    }
+   ]
+  },
+  {
+   "title": "Hoshizukiyo",
+   "kind": "Single",
+   "date": "2023-02-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hoshizukiyo-single/1667690700"
+    }
+   ]
+  },
+  {
+   "title": "gold",
+   "kind": "Single",
+   "date": "2022-12-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/gold-single/1658518069"
+    }
+   ]
+  },
+  {
+   "title": "No Stars",
+   "kind": "Single",
+   "date": "2022-11-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/no-stars-single/1652018216"
+    }
+   ]
+  },
+  {
+   "title": "lullaby",
+   "kind": "Single",
+   "date": "2022-06-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lullaby-single/1626384475"
+    }
+   ]
+  },
+  {
+   "title": "Reveal",
+   "kind": "EP",
+   "date": "2022-02-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/reveal-ep/1607244473"
+    }
+   ]
+  },
+  {
+   "title": "Kaze",
+   "kind": "Single",
+   "date": "2022-01-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kaze-single/1603743748"
+    }
+   ]
+  },
+  {
+   "title": "Yesterday",
+   "kind": "Single",
+   "date": "2021-12-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yesterday-single/1595054402"
+    }
+   ]
+  },
+  {
+   "title": "Fish",
+   "kind": "Single",
+   "date": "2021-11-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fish-single/1590337092"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174b795df168d3e26a242e96615",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://yu-ka.jp/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/yukayu_ka79"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/yukayu_ka79/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@yuuka_0709"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/1mnAFQLFTaUbccNqvK5pqX"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1550070156"
+  }
+ ],
+ "updated": "2026-12-18",
+ "tracks": {
+  "6795011432": [
+   "OUT"
+  ],
+  "1880620055": [
+   "Ray"
+  ],
+  "1867375022": [
+   "echo"
+  ],
+  "1843288959": [
+   "The rose"
+  ],
+  "1781888426": [
+   "Feel Like This",
+   "Dive Alive",
+   "1-2-3",
+   "Mermaid",
+   "Silent Parade"
+  ],
+  "1794274663": [
+   "Silent Parade"
+  ],
+  "1771028980": [],
+  "1752636719": [
+   "Sunshade"
+  ],
+  "1747664755": [
+   "もう一度"
+  ],
+  "1720922280": [
+   "Crystals",
+   "lullaby",
+   "No Stars",
+   "星月夜",
+   "gold",
+   "Hangry",
+   "Blueberry Pie",
+   "sugar",
+   "Rouge",
+   "E Y E S",
+   "Blue Moment",
+   "brighter"
+  ],
+  "1713525865": [
+   "Crystals (English ver.)"
+  ],
+  "1711354188": [
+   "Crystals"
+  ],
+  "1696215753": [
+   "sugar"
+  ],
+  "1693765379": [
+   "星月夜 (From THE FIRST TAKE)"
+  ],
+  "1685203086": [
+   "ミッドナイトダンス",
+   "June, I love you",
+   "欲",
+   "Swimmy",
+   "ヘッドホン"
+  ],
+  "1680531179": [
+   "Blueberry Pie"
+  ],
+  "1667690700": [
+   "星月夜"
+  ],
+  "1658518069": [
+   "gold"
+  ],
+  "1652018216": [
+   "No Stars"
+  ],
+  "1626384475": [
+   "lullaby"
+  ],
+  "1607244473": [
+   "Fish",
+   "Leon",
+   "風",
+   "Yesterday",
+   "ヒヤシンス"
+  ],
+  "1603743748": [
+   "風"
+  ],
+  "1595054402": [
+   "Yesterday"
+  ],
+  "1590337092": [
+   "Fish"
+  ]
+ },
+ "album_names": {
+  "6795011432": "",
+  "1880620055": "",
+  "1867375022": "",
+  "1843288959": "",
+  "1781888426": "",
+  "1794274663": "",
+  "1771028980": "",
+  "1752636719": "",
+  "1747664755": "もう一度",
+  "1720922280": "",
+  "1713525865": "",
+  "1711354188": "",
+  "1696215753": "",
+  "1693765379": "星月夜 (From THE FIRST TAKE)",
+  "1685203086": "",
+  "1680531179": "",
+  "1667690700": "星月夜",
+  "1658518069": "",
+  "1652018216": "",
+  "1626384475": "",
+  "1607244473": "",
+  "1603743748": "風",
+  "1595054402": "",
+  "1590337092": ""
+ },
+ "deezer_tried": "2026-12-18"
+}

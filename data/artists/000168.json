@@ -820,7 +820,7 @@
    "links": []
   }
  ],
- "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174c8881d295322508b4af2cb24",
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174c8881d295322508b4af2cb24",
  "links": [
   {
    "type": "official",
@@ -863,7 +863,7 @@
    "url": "https://ja.wikipedia.org/wiki/Cocco"
   }
  ],
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "deezer_tried": "2026-12-16",
  "deezer_id": 8864,
  "jp_titles": {},
@@ -1614,5 +1614,20 @@
   "こっこ": "54c748c2-6898-486d-af5e-7695cc3860ce",
   "柴草玲": "b276cfce-bb5e-4eeb-b0c1-30bde5d74d44"
  },
- "credits_tried": "2026-12-17"
+ "credits_tried": "2026-12-17",
+ "units": [
+  {
+   "name": "SINGER SONGER",
+   "page": "SINGER SONGER",
+   "about": "Coccoさんと、くるりの岸田繁さん・佐藤征史さんたちのバンド。2005年にシングル「初花凜々」とアルバム「ばらいろポップ」を出した。",
+   "links": [
+    "https://open.spotify.com/artist/7mzdjhqXuJ5Kx2uNWfHVzq",
+    "https://music.apple.com/jp/album/barairo-pop/261397704"
+   ]
+  }
+ ],
+ "submitted_links": [],
+ "fixed": {
+  "name": "Cocco"
+ }
 }

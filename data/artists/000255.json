@@ -354,5 +354,19 @@
   "1682825312": "",
   "1683064608": "貴女次第"
  },
- "deezer_tried": "2026-12-17"
+ "deezer_tried": "2026-12-17",
+ "bands": [
+  {
+   "name": "チェッカーズ",
+   "mbid": "081fd4e0-a888-40ce-8269-ff366d6a2420",
+   "member": true,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {},
+  "songs": {}
+ },
+ "credit_ids": {},
+ "credits_tried": "2026-12-18"
 }

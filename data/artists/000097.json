@@ -735,6 +735,33 @@
    ]
   },
   {
+   "title": "さよならの告白 [Type-B]",
+   "kind": "Single",
+   "date": "2016-11-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%95%E3%82%88%E3%81%AA%E3%82%89%E3%81%AE%E5%91%8A%E7%99%BD-type-b-single/1207547657"
+    }
+   ],
+   "songs": [
+    "さよならの告白",
+    "会いたい",
+    "ミライビリーバー"
+   ]
+  },
+  {
+   "title": "さよならの告白 [Type-A]",
+   "kind": "Single",
+   "date": "2016-11-23",
+   "links": [],
+   "songs": [
+    "さよならの告白",
+    "会いたい",
+    "LOVE LOVE STEP～新しい私～"
+   ]
+  },
+  {
    "title": "さよならの告白 Type",
    "kind": "Single",
    "date": "2016-11-23",
@@ -1156,7 +1183,7 @@
    "url": "https://ja.wikipedia.org/wiki/Erica_%28%E6%AD%8C%E6%89%8B%29"
   }
  ],
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "deezer_tried": "2026-12-16",
  "deezer_id": 391615,
  "jp_titles": {},
@@ -1587,5 +1614,33 @@
   "erica": "87a2af56-9ca4-401b-804f-27ac4dc0f2f5",
   "nao": "de7d1078-f950-40ef-b6fa-e9c6bdbe13ab"
  },
- "credits_tried": "2026-12-17"
+ "credits_tried": "2026-12-17",
+ "extra_works": [
+  {
+   "title": "さよならの告白 [Type-A]",
+   "kind": "Single",
+   "date": "2016-11-23",
+   "songs": [
+    "さよならの告白",
+    "会いたい",
+    "LOVE LOVE STEP～新しい私～"
+   ]
+  },
+  {
+   "title": "さよならの告白 [Type-B]",
+   "kind": "Single",
+   "date": "2016-11-23",
+   "songs": [
+    "さよならの告白",
+    "会いたい",
+    "ミライビリーバー"
+   ],
+   "links": [
+    "https://music.apple.com/jp/album/%E3%81%95%E3%82%88%E3%81%AA%E3%82%89%E3%81%AE%E5%91%8A%E7%99%BD-type-b-single/1207547657"
+   ]
+  }
+ ],
+ "skip_works": [
+  "さよならの告白 Type"
+ ]
 }

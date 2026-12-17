@@ -1,0 +1,103 @@
+{
+ "id": 409,
+ "added": "2026-12-18",
+ "genres": [
+  "band"
+ ],
+ "works": [
+  "ばらいろポップ",
+  "初花凛々"
+ ],
+ "apple_albums": [
+  261397704
+ ],
+ "extra_works": [
+  {
+   "title": "初花凜々",
+   "kind": "Single",
+   "date": "2005-05-25"
+  }
+ ],
+ "units": [
+  {
+   "name": "Cocco",
+   "page": "Cocco",
+   "about": "ボーカル。ほとんどの曲の作詞・作曲もつとめた。"
+  }
+ ],
+ "ended": true,
+ "submitted_links": [
+  {
+   "type": "official",
+   "url": "https://www.jvcmusic.co.jp/-/Artist/A019691.html"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/7mzdjhqXuJ5Kx2uNWfHVzq"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/SINGER_SONGER"
+  }
+ ],
+ "fixed": {
+  "name": "SINGER SONGER",
+  "kana": "しんがー そんがー"
+ },
+ "name": "SINGER SONGER",
+ "kana": "しんがー そんがー",
+ "apple_ids": [],
+ "releases": [
+  {
+   "title": "Barairo Pop",
+   "kind": "Album",
+   "date": "2005-07-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/barairo-pop/261397704"
+    }
+   ]
+  },
+  {
+   "title": "初花凜々",
+   "kind": "Single",
+   "date": "2005-05-25",
+   "links": []
+  }
+ ],
+ "icon": null,
+ "links": [
+  {
+   "type": "official",
+   "url": "https://www.jvcmusic.co.jp/-/Artist/A019691.html"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/7mzdjhqXuJ5Kx2uNWfHVzq"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/SINGER_SONGER"
+  }
+ ],
+ "updated": "2026-12-18",
+ "tracks": {
+  "261397704": [
+   "SING A SONG~NO MUSIC, NO LOVE LIFE~Album Edit",
+   "ロマンチックモード",
+   "雨のララバイ",
+   "雨降り星",
+   "Home",
+   "Millions of Kiss",
+   "Come on you",
+   "オアシス",
+   "Baby,tonight",
+   "初花凜々(しょかりんりん)"
+  ]
+ },
+ "album_names": {
+  "261397704": "ばらいろポップ"
+ },
+ "deezer_tried": "2026-12-18"
+}
