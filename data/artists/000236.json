@@ -6,7 +6,7 @@
  "genres": [
   "ssw"
  ],
- "pref": null,
+ "pref": "東京都",
  "qid": "Q112238097",
  "mbid": "e6fa111a-7ae0-489f-b4d2-4a1bdd7f06a3",
  "added": "2026-12-16",
@@ -823,9 +823,13 @@
   {
    "type": "tidal",
    "url": "https://tidal.com/artist/42967866"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/NOA_%28%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%B7%E3%83%A3%E3%83%B3%29"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "deezer_tried": "2026-12-16",
  "deezer_id": 72497792,
  "jp_titles": {

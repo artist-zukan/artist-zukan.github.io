@@ -1,12 +1,12 @@
 {
  "id": 244,
  "name": "柴田聡子",
- "kana": null,
- "roma": "Shibata Satoko",
+ "kana": "しばた さとこ",
+ "roma": "Satoko Shibata",
  "genres": [
   "ssw"
  ],
- "pref": null,
+ "pref": "北海道",
  "qid": "Q38278493",
  "mbid": "b9c0edaa-37ff-4115-847d-14ff604fa952",
  "added": "2026-12-16",
@@ -675,10 +675,14 @@
   },
   {
    "type": "soundcloud",
-   "url": "https://soundcloud.com/shibata-satoko"
+   "url": "https://soundcloud.com/chaitiancongzi"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E6%9F%B4%E7%94%B0%E8%81%A1%E5%AD%90"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "tracks": {
   "6828676680": [
    "たつおねつ (Eテレ 0655/2355)"

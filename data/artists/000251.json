@@ -2,11 +2,11 @@
  "id": 251,
  "name": "渡辺真知子",
  "kana": "わたなべ まちこ",
- "roma": "Watanabe Machiko",
+ "roma": "Machiko Watanabe",
  "genres": [
   "ssw"
  ],
- "pref": null,
+ "pref": "神奈川県",
  "qid": "Q11562445",
  "mbid": "545216f0-3285-41bd-a504-d2af818ba4c0",
  "added": "2026-12-16",
@@ -341,7 +341,11 @@
  "links": [
   {
    "type": "official",
-   "url": "http://www.ozawamusic.co.jp/a_watanabe/pro.html"
+   "url": "http://www.ozawamusic.co.jp/artist/machiko.html"
+  },
+  {
+   "type": "official",
+   "url": "https://kamome-music.com/"
   },
   {
    "type": "blog",
@@ -354,9 +358,13 @@
   {
    "type": "apple",
    "url": "https://music.apple.com/jp/artist/300839135"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E6%B8%A1%E8%BE%BA%E7%9C%9F%E7%9F%A5%E5%AD%90"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "tracks": {
   "6775779726": [
    "かもめが翔んだ日",

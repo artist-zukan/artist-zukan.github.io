@@ -203,17 +203,6 @@
    "links": []
   },
   {
-   "title": "天使のラブソング",
-   "kind": "Single",
-   "date": "1996-08-21",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/%E5%A4%A9%E4%BD%BF%E3%81%AE%E3%83%A9%E3%83%96%E3%82%BD%E3%83%B3%E3%82%B0-single/1536884887"
-    }
-   ]
-  },
-  {
    "title": "colored",
    "kind": "Album",
    "date": "1994-12-08",
@@ -242,17 +231,6 @@
    ]
   },
   {
-   "title": "Call Me Nightlife",
-   "kind": "Album",
-   "date": "1993-05-20",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/call-me-nightlife/1537341124"
-    }
-   ]
-  },
-  {
    "title": "I Will Catch U.",
    "kind": "Album",
    "date": "1993-04-01",
@@ -264,13 +242,35 @@
    ]
   },
   {
+   "title": "Call Me Nightlife",
+   "kind": "Album",
+   "date": "1993-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/call-me-nightlife/1537341124"
+    }
+   ]
+  },
+  {
    "title": "ハレルヤ",
    "kind": "Album",
-   "date": "1992-03-25",
+   "date": "1992-01-01",
    "links": [
     {
      "type": "apple",
      "url": "https://music.apple.com/jp/album/%E3%83%8F%E3%83%AC%E3%83%AB%E3%83%A4/1536881654"
+    }
+   ]
+  },
+  {
+   "title": "天使のラブソング",
+   "kind": "Single",
+   "date": "1986-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%A9%E4%BD%BF%E3%81%AE%E3%83%A9%E3%83%96%E3%82%BD%E3%83%B3%E3%82%B0-single/1536884887"
     }
    ]
   }
@@ -309,7 +309,7 @@
    "url": "https://ja.wikipedia.org/wiki/NOKKO"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "deezer_tried": "2026-12-16",
  "deezer_id": 4918035,
  "jp_titles": {

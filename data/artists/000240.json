@@ -2,11 +2,11 @@
  "id": 240,
  "name": "新井英一",
  "kana": null,
- "roma": "Arai Eiichi",
+ "roma": "Park Yong-il",
  "genres": [
   "ssw"
  ],
- "pref": null,
+ "pref": "福岡県",
  "qid": "Q11501258",
  "mbid": "387dd969-8c35-4642-b6ad-44de1b1e7209",
  "added": "2026-12-16",
@@ -86,9 +86,13 @@
   {
    "type": "official",
    "url": "http://www.j-music.com/arai/"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E4%BA%95%E8%8B%B1%E4%B8%80"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "deezer_tried": "2026-12-16",
  "apple_tried": "2026-12-17"
 }

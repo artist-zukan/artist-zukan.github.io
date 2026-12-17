@@ -1,12 +1,12 @@
 {
  "id": 247,
  "name": "高木麻早",
- "kana": null,
- "roma": "Takagi Masa",
+ "kana": "たかぎ まさ",
+ "roma": "Masa Takagi",
  "genres": [
   "ssw"
  ],
- "pref": null,
+ "pref": "愛知県",
  "qid": "Q11670180",
  "mbid": "17d49a61-40f8-497a-a7c2-daff7432e7a0",
  "added": "2026-12-16",
@@ -160,7 +160,7 @@
   {
    "title": "麻早 こころの扉",
    "kind": "Album",
-   "date": "1975-07-05",
+   "date": "1975-01-01",
    "links": [
     {
      "type": "apple",
@@ -177,7 +177,7 @@
   {
    "title": "麻早",
    "kind": "Album",
-   "date": "1974-05-10",
+   "date": "1974-01-01",
    "links": [
     {
      "type": "apple",
@@ -197,17 +197,6 @@
    ]
   },
   {
-   "title": "高木麻早",
-   "kind": "Album",
-   "date": "1973-10-10",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/%E9%AB%98%E6%9C%A8%E9%BA%BB%E6%97%A9/75718781"
-    }
-   ]
-  },
-  {
    "title": "ひとりぼっちの部屋",
    "kind": "Single",
    "date": "1973-09-10",
@@ -217,15 +206,38 @@
      "url": "https://music.apple.com/jp/album/%E3%81%B2%E3%81%A8%E3%82%8A%E3%81%BC%E3%81%A3%E3%81%A1%E3%81%AE%E9%83%A8%E5%B1%8B-single/261127257"
     }
    ]
+  },
+  {
+   "title": "高木麻早",
+   "kind": "Album",
+   "date": "1973-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%AB%98%E6%9C%A8%E9%BA%BB%E6%97%A9/75718781"
+    }
+   ]
   }
  ],
  "links": [
   {
+   "type": "official",
+   "url": "https://masatakagi.com/"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/5HdqP1WIZd73cGIiPZiC4H"
+  },
+  {
    "type": "apple",
    "url": "https://music.apple.com/jp/artist/74866326"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E6%9C%A8%E9%BA%BB%E6%97%A9"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "deezer_tried": "2026-12-16",
  "apple_tried": "2026-12-17",
  "apple_ids": [
@@ -395,5 +407,6 @@
   "75724003": "",
   "75718781": "高木麻早",
   "261127257": "ひとりぼっちの部屋"
- }
+ },
+ "icon": null
 }

@@ -187,17 +187,6 @@
    ]
   },
   {
-   "title": "ベスト",
-   "kind": "Album",
-   "date": "2009-09-30",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/%E3%83%99%E3%82%B9%E3%83%88/1536258540"
-    }
-   ]
-  },
-  {
    "title": "ロデオ",
    "kind": "Single",
    "date": "2009-09-16",
@@ -209,31 +198,9 @@
    ]
   },
   {
-   "title": "バースデー",
-   "kind": "Album",
-   "date": "2008-11-12",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/%E3%83%90%E3%83%BC%E3%82%B9%E3%83%87%E3%83%BC/1536902526"
-    }
-   ]
-  },
-  {
-   "title": "共犯者",
-   "kind": "Single",
-   "date": "2008-10-29",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/%E5%85%B1%E7%8A%AF%E8%80%85-single/1536256423"
-    }
-   ]
-  },
-  {
    "title": "言いたいことはいつも",
    "kind": "Single",
-   "date": "2008-07-23",
+   "date": "2008-01-01",
    "links": [
     {
      "type": "apple",
@@ -242,13 +209,24 @@
    ]
   },
   {
-   "title": "伝えてよ / 気まぐれな季節のせいで",
+   "title": "共犯者",
    "kind": "Single",
-   "date": "2007-08-01",
+   "date": "2008-01-01",
    "links": [
     {
      "type": "apple",
-     "url": "https://music.apple.com/jp/album/%E4%BC%9D%E3%81%88%E3%81%A6%E3%82%88-%E6%B0%97%E3%81%BE%E3%81%90%E3%82%8C%E3%81%AA%E5%AD%A3%E7%AF%80%E3%81%AE%E3%81%9B%E3%81%84%E3%81%A7-ep/1536901853"
+     "url": "https://music.apple.com/jp/album/%E5%85%B1%E7%8A%AF%E8%80%85-single/1536256423"
+    }
+   ]
+  },
+  {
+   "title": "バースデー",
+   "kind": "Album",
+   "date": "2008-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%90%E3%83%BC%E3%82%B9%E3%83%87%E3%83%BC/1536902526"
     }
    ]
   },
@@ -264,9 +242,20 @@
    ]
   },
   {
+   "title": "伝えてよ / 気まぐれな季節のせいで",
+   "kind": "Single",
+   "date": "2007-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%BC%9D%E3%81%88%E3%81%A6%E3%82%88-%E6%B0%97%E3%81%BE%E3%81%90%E3%82%8C%E3%81%AA%E5%AD%A3%E7%AF%80%E3%81%AE%E3%81%9B%E3%81%84%E3%81%A7-ep/1536901853"
+    }
+   ]
+  },
+  {
    "title": "やさしいうた",
    "kind": "Single",
-   "date": "2007-01-24",
+   "date": "2007-01-01",
    "links": [
     {
      "type": "apple",
@@ -277,7 +266,7 @@
   {
    "title": "スプリット",
    "kind": "Single",
-   "date": "2006-08-23",
+   "date": "2006-01-01",
    "links": [
     {
      "type": "apple",
@@ -288,7 +277,7 @@
   {
    "title": "headphone music",
    "kind": "Single",
-   "date": "2006-05-24",
+   "date": "2006-01-01",
    "links": [
     {
      "type": "apple",
@@ -308,17 +297,6 @@
    ]
   },
   {
-   "title": "悲しみロックフェスティバル",
-   "kind": "Single",
-   "date": "2005-11-23",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/%E6%82%B2%E3%81%97%E3%81%BF%E3%83%AD%E3%83%83%E3%82%AF%E3%83%95%E3%82%A7%E3%82%B9%E3%83%86%E3%82%A3%E3%83%90%E3%83%AB-single/1536228164"
-    }
-   ]
-  },
-  {
    "title": "Sun! Neo! Air! (Remastered Edition)",
    "kind": "Album",
    "date": "2005-07-07",
@@ -330,9 +308,20 @@
    ]
   },
   {
+   "title": "悲しみロックフェスティバル",
+   "kind": "Single",
+   "date": "2005-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%82%B2%E3%81%97%E3%81%BF%E3%83%AD%E3%83%83%E3%82%AF%E3%83%95%E3%82%A7%E3%82%B9%E3%83%86%E3%82%A3%E3%83%90%E3%83%AB-single/1536228164"
+    }
+   ]
+  },
+  {
    "title": "ワルツ",
    "kind": "Single",
-   "date": "2005-05-25",
+   "date": "2005-01-01",
    "links": [
     {
      "type": "apple",
@@ -343,7 +332,7 @@
   {
    "title": "フォーク",
    "kind": "Album",
-   "date": "2005-02-23",
+   "date": "2004-12-15",
    "links": [
     {
      "type": "apple",
@@ -352,9 +341,31 @@
    ]
   },
   {
+   "title": "東京ビバーク",
+   "kind": "Album",
+   "date": "2004-08-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%9D%B1%E4%BA%AC%E3%83%93%E3%83%90%E3%83%BC%E3%82%AF/1536224648"
+    }
+   ]
+  },
+  {
+   "title": "ヒコウ",
+   "kind": "Single",
+   "date": "2004-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%92%E3%82%B3%E3%82%A6-single/1536224776"
+    }
+   ]
+  },
+  {
    "title": "テノヒラ",
    "kind": "Single",
-   "date": "2004-11-26",
+   "date": "2004-01-01",
    "links": [
     {
      "type": "apple",
@@ -365,7 +376,7 @@
   {
    "title": "ストライク",
    "kind": "Single",
-   "date": "2004-10-06",
+   "date": "2004-01-01",
    "links": [
     {
      "type": "apple",
@@ -374,26 +385,10 @@
    ]
   },
   {
-   "title": "ヒコウ",
-   "kind": "Single",
-   "date": "2004-04-21",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/%E3%83%92%E3%82%B3%E3%82%A6-single/1536224776"
-    }
-   ]
-  },
-  {
    "title": "東京ビバーク",
    "kind": "EP",
    "date": "2003-11-19",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/%E6%9D%B1%E4%BA%AC%E3%83%93%E3%83%90%E3%83%BC%E3%82%AF/1536224648"
-    }
-   ]
+   "links": []
   },
   {
    "title": "a watercolor",
@@ -409,7 +404,7 @@
   {
    "title": "セイコウトウテイ",
    "kind": "Single",
-   "date": "2003-07-02",
+   "date": "2003-01-01",
    "links": [
     {
      "type": "apple",
@@ -420,7 +415,7 @@
   {
    "title": "ウグイス",
    "kind": "Single",
-   "date": "2003-04-23",
+   "date": "2003-01-01",
    "links": [
     {
      "type": "apple",
@@ -431,7 +426,7 @@
   {
    "title": "Over the River",
    "kind": "Single",
-   "date": "2003-01-22",
+   "date": "2003-01-01",
    "links": [
     {
      "type": "apple",
@@ -451,9 +446,15 @@
    ]
   },
   {
+   "title": "冬の翼",
+   "kind": "Album",
+   "date": "2002-02-22",
+   "links": []
+  },
+  {
    "title": "訳も知らないで",
    "kind": "Single",
-   "date": "2002-08-07",
+   "date": "2002-01-01",
    "links": [
     {
      "type": "apple",
@@ -462,24 +463,24 @@
    ]
   },
   {
-   "title": "アイボリー",
-   "kind": "Single",
-   "date": "2002-05-22",
+   "title": "ベスト",
+   "kind": "Album",
+   "date": "2002-01-01",
    "links": [
     {
      "type": "apple",
-     "url": "https://music.apple.com/jp/album/%E3%82%A2%E3%82%A4%E3%83%9C%E3%83%AA%E3%83%BC-single/1536222099"
+     "url": "https://music.apple.com/jp/album/%E3%83%99%E3%82%B9%E3%83%88/1536258540"
     }
    ]
   },
   {
-   "title": "冬の翼",
-   "kind": "Album",
-   "date": "2002-02-22",
+   "title": "アイボリー",
+   "kind": "Single",
+   "date": "2002-01-01",
    "links": [
     {
      "type": "apple",
-     "url": "https://music.apple.com/jp/album/%E5%86%AC%E3%81%AE%E7%BF%BC-ep/130039347"
+     "url": "https://music.apple.com/jp/album/%E3%82%A2%E3%82%A4%E3%83%9C%E3%83%AA%E3%83%BC-single/1536222099"
     }
    ]
   },
@@ -494,6 +495,17 @@
    "kind": "Single",
    "date": "2001-07-11",
    "links": []
+  },
+  {
+   "title": "冬の翼",
+   "kind": "EP",
+   "date": "2000-02-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%86%AC%E3%81%AE%E7%BF%BC-ep/130039347"
+    }
+   ]
   },
   {
    "title": "ノーパンライフ",
@@ -570,7 +582,7 @@
    "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%8D%E3%82%AA%E3%83%98%E3%82%A2%E3%83%BC"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "deezer_tried": "2026-12-16",
  "deezer_id": 58615622,
  "jp_titles": {
