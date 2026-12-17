@@ -352,5 +352,48 @@
    "ベビーシッター",
    "路上ライブ"
   ]
+ },
+ "392": {
+  "name": "HARUKA",
+  "note": "",
+  "articles": [
+   {
+    "media": "muevo media",
+    "year": 2020,
+    "about": "コーラス担当からひとりで歌う人へ。自信がつくまでの歩み",
+    "url": "https://media.muevo.jp/articles/7627"
+   }
+  ],
+  "tags": [
+   "弾き語り"
+  ]
+ },
+ "101": {
+  "name": "ハルノ雨",
+  "note": "",
+  "articles": [
+   {
+    "media": "muevo media",
+    "year": "",
+    "about": "19歳の女の子の物語を、2人の音楽で描いていくという試み",
+    "url": "https://media.muevo.jp/articles/8379"
+   }
+  ]
+ },
+ "393": {
+  "name": "小野亜里沙",
+  "note": "",
+  "articles": [
+   {
+    "media": "REASNOT",
+    "year": 2022,
+    "about": "路上とライブハウスを重ね、大きなホールの単独公演に立つまで",
+    "url": "https://www.reasnot.jp/feature/2022/12/261/"
+   }
+  ],
+  "tags": [
+   "ピアノ",
+   "ラジオ"
+  ]
  }
 }

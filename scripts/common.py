@@ -16,6 +16,7 @@ PLATFORMS = [
     ("note", "note", "公式", r"(^|\.)note\.com$"),
     ("ameblo", "アメブロ", "公式", r"(^|\.)ameblo\.jp$"),
     ("fanclub", "ファンクラブ", "公式", r"(^|\.)(fanicon\.net|bitfan\.id)$"),
+    ("shop", "グッズ・通販", "物販", r"(^|\.)(base\.shop|base\.ec|thebase\.in|theshop\.jp|stores\.jp|suzuri\.jp|booth\.pm|minne\.com|creema\.jp|myshopify\.com|up-t\.jp|ttrinity\.jp)$"),
     ("litlink", "リットリンク", "リンクまとめ", r"(^|\.)lit\.link$"),
     ("linktree", "Linktree", "リンクまとめ", r"(^|\.)linktr\.ee$"),
     ("linkcore", "LinkCore", "リンクまとめ", r"(^|\.)linkco\.re$"),
@@ -46,7 +47,7 @@ PLATFORMS = [
 LABEL = {k: l for k, l, _, _ in PLATFORMS}
 GROUP = {k: g for k, _, g, _ in PLATFORMS}
 ORDER = {k: i for i, (k, *_ ) in enumerate(PLATFORMS)}
-GROUP_ORDER = ["公式", "SNS", "動画", "サブスク", "資料"]
+GROUP_ORDER = ["公式", "物販", "SNS", "動画", "サブスク", "資料"]
 
 
 def shown(links):
@@ -112,7 +113,7 @@ def add_link(links, url, default=None):
     canon = lambda s: re.sub(r"^https?://(www\.)?", "", s).rstrip("/").lower()
     if any(canon(x["url"]) == canon(u) for x in links):
         return
-    if sum(x["type"] == key for x in links) >= (2 if key in ("official", "x", "instagram") else 1):
+    if sum(x["type"] == key for x in links) >= (2 if key in ("official", "shop", "x", "instagram") else 1):
         return
     links.append({"type": key, "url": u})
 

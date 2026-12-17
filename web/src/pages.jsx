@@ -223,7 +223,7 @@ export function Home({ data, hydrating }) {
         {data.gigs?.length > 0 && <section><div className="head"><h2>これからのライブ</h2><span className="count">{data.gigs.length}件</span></div>
           <ul className="list">{data.gigs.slice(0, gigs ? 60 : 4).map((g) => <Gig key={g.i + g.d + g.t} g={g} who />)}</ul>
           {!gigs && data.gigs.length > 4 && <button type="button" className="btn wide" onClick={() => setGigs(true)}>ほかのライブも見る</button>}</section>}
-        {site.form && <section className="card join"><div className="grow"><h2>歌を作っている方へ</h2><p>有名かどうかは関係ありません。名前とリンクを送るだけで、無料で載せられます。</p></div><Apply>掲載を申し込む</Apply></section>}
+        {site.form && <section className="card join"><div className="grow"><h2>歌を作っている方へ</h2><p>有名かどうかは関係ありません。名前とリンクを送るだけで、無料で載せられます。グッズや通販のページ、ライブの予定もどうぞ。</p></div><Apply>掲載を申し込む</Apply></section>}
         {data.decs?.length > 0 && <section><div className="head"><h2>年代でさがす</h2><span className="count">あの年の歌から</span></div>
           <div className="wraps">{data.decs.map((d) => <Link key={d} to={`years/${d}/`} className="chip">{d}年代</Link>)}</div></section>}
         <section><h2>新しく追加された人</h2>
@@ -310,6 +310,7 @@ export function Request() {
     const q = new URLSearchParams(location.search), id = q.get('id')
     if (/^\d+$/.test(id ?? '')) setF((x) => ({ ...x, kind: KINDS[1], name: q.get('name') ?? '', kana: q.get('kana') ?? '', page: `${site.origin}${site.base}artist/${id}/` }))
   }, [site])
+  const [shop, setShop] = useState(''), [gig, setGig] = useState('')
   const put = (k) => (e) => setF({ ...f, [k]: e.target.value })
   const edit = (k, v) => setLinks((ls) => ls.map((l) => (l.k === k ? { ...l, v } : l)))
   const add = (vs = ['']) => { setLinks((ls) => [...ls, ...vs.map((v) => ({ k: keys.current++, v }))]); setTimeout(() => last.current?.focus(), 0) }
@@ -319,10 +320,10 @@ export function Request() {
     e.preventDefault()
     setLinks((ls) => { const free = [...vs], out = ls.map((l) => ((l.k === k || (!l.v && ls.indexOf(l) > ls.findIndex((x) => x.k === k))) && free.length ? { ...l, v: free.shift() } : l)); return [...out, ...free.map((v) => ({ k: keys.current++, v }))] })
   }
-  const stop = f.kind === KINDS[2], urls = links.map((l) => toUrl(l.v)), bad = urls.includes(null)
+  const stop = f.kind === KINDS[2], urls = links.map((l) => toUrl(l.v)), bad = [...urls, toUrl(shop), toUrl(gig)].includes(null)
   const lack = !f.name.trim() || !f.kana.trim() ? 'アーティスト名とよみがなを入れてください。' : f.kind === KINDS[0] && !urls.some(Boolean) ? 'リンクを1つ以上入れてください。'
     : f.kind !== KINDS[0] && !f.page.trim() ? '掲載ページのURLを入れてください。' : bad && !stop ? '赤い欄のURLを確かめてください。' : ''
-  const href = formUrl(site, { ...f, page: f.kind === KINDS[0] ? '' : f.page, link: stop ? '' : [...new Set(urls.filter(Boolean))].join('\n') })
+  const href = formUrl(site, { ...f, page: f.kind === KINDS[0] ? '' : f.page, link: stop ? '' : [...new Set(urls.filter(Boolean)), toUrl(shop) && `グッズ ${toUrl(shop)}`, toUrl(gig) && `ライブ ${toUrl(gig)}`].filter(Boolean).join('\n') })
   return (
     <main className="page prose">
       <form className="ask" onSubmit={(e) => e.preventDefault()}>
@@ -337,7 +338,9 @@ export function Request() {
               <li key={l.k}><input ref={i === links.length - 1 ? last : null} type="url" inputMode="url" autoCapitalize="none" aria-label={`リンク${i + 1}`} aria-invalid={toUrl(l.v) === null} placeholder="https://"
                 value={l.v} onChange={(e) => edit(l.k, e.target.value)} onPaste={paste(l.k)} />
                 {links.length > 1 && <button type="button" className="round" aria-label={`リンク${i + 1}の欄を消す`} onClick={() => setLinks(links.filter((x) => x.k !== l.k))}><Icon name="close" /></button>}</li>))}</ul>
-            <button type="button" className="btn wide" onClick={() => add()}><Icon name="plus" />リンクの欄を足す</button></fieldset></>}
+            <button type="button" className="btn wide" onClick={() => add()}><Icon name="plus" />リンクの欄を足す</button></fieldset>
+          <label>グッズ・通販のページ<small>BASE、STORES、SUZURI、BOOTHなど。なければ空のままで</small><input type="url" inputMode="url" autoCapitalize="none" aria-invalid={toUrl(shop) === null} placeholder="https://" value={shop} onChange={(e) => setShop(e.target.value)} /></label>
+          <label>ライブの予定・チケットのページ<small>なければ空のままで</small><input type="url" inputMode="url" autoCapitalize="none" aria-invalid={toUrl(gig) === null} placeholder="https://" value={gig} onChange={(e) => setGig(e.target.value)} /></label></>}
         <div><p className="note">次に開くGoogleフォームに、ここまでの内容が入っています。連絡先と公開への同意を入れて、送信してください。まだ送信されていません。</p>
           {lack ? <button type="button" className="btn main big wide" disabled>{lack}</button> : <Out className="btn main big wide" href={href}>続きを入力する</Out>}</div>
       </form>
@@ -427,6 +430,8 @@ export function About() {
       <section><h2>情報の集め方</h2><p><Out href="https://www.wikidata.org/">Wikidata</Out>と<Out href="https://musicbrainz.org/">MusicBrainz</Out>という公開データベースと、Apple Musicの公開検索から自動で集めています。載せる人は、日本語版Wikipediaの紹介文などをもとに自動で選んでいます。誤りや抜けが含まれることがあります。画像は保存せず、Spotifyなどの各サービスが公開しているものを表示しています。</p></section>
       <section id="request"><h2>掲載・修正・削除の依頼</h2>
         <p>アーティストご本人や事務所の方は、フォームから無料で依頼できます。内容を確認してから反映するので、数日かかることがあります。連絡先は公開しません。</p>
+        <p><b>載せられるもの</b></p><ul><li>公式サイト、SNS、YouTube、サブスク</li><li>グッズや通販のページ（BASE、STORES、SUZURI、BOOTH、自分のサイトの通販など）</li><li>ライブの予定ページや、チケットのページ</li><li>歌い始めたきっかけなど、ご本人の言葉</li></ul>
+        <p>どれも、フォームの「リンク」の欄に1行に1つずつ書いてください。通販は「グッズ https://…」、ライブは「ライブ https://…」のように、頭にひとこと付けると、正しい場所に載ります。</p>
         <p className="lead"><Apply>掲載・修正・削除のフォームを開く</Apply></p>
         {site.mail && <p>フォームが使いにくい場合は、メールでもお送りください。<br /><a href={`mailto:${site.mail}?subject=${encodeURIComponent('アーティスト図鑑について')}`}>{site.mail}</a></p>}</section>
       <section><h2>お願い</h2>

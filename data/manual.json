@@ -503,6 +503,16 @@
    "https://x.com/mahina_uta",
    "https://www.instagram.com/mahina___official/",
    "https://www.youtube.com/channel/UCgqpoTmQ6MwARMrsm5JFRnA"
+  ],
+  "skip_works": [
+   "MarathiBana"
+  ],
+  "units": [
+   {
+    "name": "Softly",
+    "page": "Softly",
+    "about": "mahinaさんが、MUTSUKIの名前でボーカルをつとめた2人組。2017年末で活動休止。"
+   }
   ]
  },
  {
@@ -514,7 +524,9 @@
   ],
   "links": [
    "https://x.com/chou_ru_chou",
-   "https://www.instagram.com/haru_no_1997/"
+   "https://www.instagram.com/haru_no_1997/",
+   "https://www.youtube.com/channel/UCIADGKEt0qMLQ41C9D-MykQ",
+   "https://ameblo.jp/1997haruka"
   ],
   "units": [
    {
@@ -525,9 +537,7 @@
    {
     "name": "Softly",
     "about": "HARUKAさんがギターとコーラスを担当した、苫小牧で結成の2人組。2017年末で活動休止。",
-    "links": [
-     "https://ja.wikipedia.org/wiki/Softly_(%E9%9F%B3%E6%A5%BD%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97)"
-    ]
+    "page": "Softly"
    }
   ]
  },
@@ -545,6 +555,51 @@
    "https://www.instagram.com/ono_arisa.official/",
    "https://ameblo.jp/arisarun-white-flower/",
    "https://ja.wikipedia.org/wiki/%E5%B0%8F%E9%87%8E%E4%BA%9C%E9%87%8C%E6%B2%99"
+  ]
+ },
+ {
+  "name": "Softly",
+  "kana": "そふとりー",
+  "pref": "北海道",
+  "apple_albums": [
+   1442835455,
+   1444172318,
+   976498318,
+   1034228995
+  ],
+  "ended": true,
+  "extra_works": [
+   {
+    "title": "キミがいい",
+    "kind": "Single",
+    "date": "2016-02-03"
+   },
+   {
+    "title": "ふらわー",
+    "kind": "Single",
+    "date": "2015-02-25"
+   }
+  ],
+  "links": [
+   "https://softly1997.com/",
+   "https://www.universal-music.co.jp/softly/",
+   "https://x.com/softly_com",
+   "https://www.instagram.com/softly1997/",
+   "https://www.facebook.com/softly.mu.ha.music/",
+   "https://www.youtube.com/channel/UCejHD4YI-GP41nEJOVQeZDg",
+   "https://ja.wikipedia.org/wiki/Softly_(%E9%9F%B3%E6%A5%BD%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97)"
+  ],
+  "units": [
+   {
+    "name": "mahina",
+    "page": "mahina",
+    "about": "ボーカルのMUTSUKIさんが、2018年に始めたソロ。"
+   },
+   {
+    "name": "HARUKA",
+    "page": "HARUKA",
+    "about": "ギターのHARUKAさんの、ソロでの作品とリンク。"
+   }
   ]
  }
 ]

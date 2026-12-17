@@ -57,9 +57,9 @@ def live(a, lives, picked, today):
     x = lives.get(str(a["id"]), {})
     ev = sorted((e for e in x.get("events", []) if e["date"] >= today.isoformat()), key=lambda e: e["date"])
     out = {"ev": [{"d": e["date"], "t": e["title"], "v": " ".join(filter(None, [e.get("pref"), e.get("venue")])), "u": safe_url(e.get("url")) or ""} for e in ev],
-           "style": x.get("style", ""), "page": safe_url(x.get("page")) or "", "c": x.get("checked", "")}
+           "style": x.get("style", ""), "page": safe_url(x.get("page") or a.get("live_page")) or "", "c": x.get("checked", "")}
     recent = any(r["date"] >= f"{today.year - 3}" for r in a["releases"]) or norm(a["name"]) in picked
-    return out if out["ev"] or out["style"] or out["page"] else {"find": 1} if recent and not a.get("passed") else None
+    return out if out["ev"] or out["style"] or out["page"] else {"find": 1} if recent and not a.get("passed") and not a.get("ended") else None
 
 
 def words(w):
@@ -114,6 +114,8 @@ def main():
     arts = [a for a in load_artists() if not {f"site:{a['id']}", a.get("qid"), a.get("mbid")} & blocked]
     names = json.loads((DATA / "titles.json").read_text("utf-8")) if (DATA / "titles.json").exists() else {}
     for a in arts:      # 元データはそのまま残し、見せる時だけ整える
+        drop = {norm(t) for t in a.get("skip_works", [])}       # 同名の別人の作品
+        a["releases"] = [r for r in a["releases"] if norm(r["title"]) not in drop]
         from_names(a["releases"], lambda r: next((a.get("album_names", {}).get(i) for l in r["links"] if l["type"] == "apple" and (i := apple_id(l["url"]))), None))
         a["releases"] = unite(fold(rename(a["releases"], names.get(str(a["id"])))))
     people = json.loads((DATA / "people.json").read_text("utf-8")) if (DATA / "people.json").exists() else {}

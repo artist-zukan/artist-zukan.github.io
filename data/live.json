@@ -24,5 +24,28 @@
   "page": "https://aobandofficial.ryzm.jp/live",
   "checked": "2026-12-17",
   "events": []
+ },
+ "391": {
+  "name": "mahina",
+  "page": "https://mahina-official.bitfan.id/",
+  "checked": "2026-12-17",
+  "events": [
+   {
+    "date": "2026-12-27",
+    "title": "ブザライッ〜ガチンコライブ〜（出演）",
+    "url": "https://mahina-official.bitfan.id/"
+   },
+   {
+    "date": "2026-12-31",
+    "title": "Buzzer Entertainment 年越しカウントダウンライブ（出演）",
+    "url": "https://mahina-official.bitfan.id/"
+   }
+  ]
+ },
+ "393": {
+  "name": "小野亜里沙",
+  "page": "https://ameblo.jp/arisarun-white-flower/",
+  "checked": "2026-12-17",
+  "events": []
  }
 }
