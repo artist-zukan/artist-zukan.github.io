@@ -361,8 +361,17 @@
    "https://music.apple.com/jp/artist/1465677683",
    "https://eggs.mu/artist/aoikingyo_jp"
   ],
-  "apple_ids": [
-   1465677683
+  "extra_works": [
+   {
+    "title": "scene",
+    "kind": "EP",
+    "date": "2019-06-08"
+   },
+   {
+    "title": "八月/アネモネ",
+    "kind": "Single",
+    "date": "2019"
+   }
   ]
  },
  {
@@ -466,6 +475,27 @@
   "name": "岡本仁志",
   "links": [
    "https://open.spotify.com/artist/4yIIXi8Xi4O3SiKwff1KuT"
+  ]
+ },
+ {
+  "name": "mahina",
+  "kana": "まひな",
+  "pref": "北海道",
+  "qid": "Q97376279",
+  "works": [
+   "Night Distance",
+   "everyday",
+   "羊"
+  ],
+  "apple_ids": [
+   632997167
+  ],
+  "links": [
+   "https://mahina-official.bitfan.id/",
+   "https://x.com/mahina_sound",
+   "https://x.com/mahina_uta",
+   "https://www.instagram.com/mahina___official/",
+   "https://www.youtube.com/channel/UCgqpoTmQ6MwARMrsm5JFRnA"
   ]
  }
 ]

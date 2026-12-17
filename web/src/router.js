@@ -22,6 +22,7 @@ export function parse(pathname) {
   if (/^new\/?$/.test(p)) return { page: 'new' }
   if (/^favorites\/?$/.test(p)) return { page: 'favorites' }
   if (/^about\/?$/.test(p)) return { page: 'about' }
+  if (/^request\/?$/.test(p)) return { page: 'request' }
   return p === '' || p === 'index.html' ? { page: 'home' } : { page: '404' }
 }
 export const load = (route) =>
@@ -31,6 +32,6 @@ export const load = (route) =>
 export const titleOf = (route, data, site) =>
   ({ artist: () => `${data.name}のSNS・サブスク・作品リンク | ${site.name}`,
      years: () => `${route.dec ? `${route.dec}年代の歌とアーティスト` : '音楽年表'} | ${site.name}`,
-     new: () => `シンガーソングライターの新作・新曲 | ${site.name}`, favorites: () => `お気に入り | ${site.name}`, about: () => `このサイトについて | ${site.name}`,
+     new: () => `シンガーソングライターの新作・新曲 | ${site.name}`, favorites: () => `お気に入り | ${site.name}`, about: () => `このサイトについて | ${site.name}`, request: () => `掲載・修正・削除の申し込み | ${site.name}`,
      404: () => `ページが見つかりません | ${site.name}` }[route.page]
     || (() => `${site.name} | シンガーソングライターのSNS・サブスクリンク集`))()

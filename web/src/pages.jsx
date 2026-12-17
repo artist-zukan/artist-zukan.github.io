@@ -4,6 +4,9 @@ import { Avatar, Icon, ICON, Link, Nav, Out, Sheet, morph, toggleFav, useFavs } 
 
 const ROWS = ['あ', 'か', 'さ', 'た', 'な', 'は', 'ま', 'や', 'ら', 'わ', '他']
 const hira = (s) => s.normalize('NFKC').toLowerCase().replace(/[ァ-ヶ]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 96)).replace(/[\s・,.'’-]/g, '')
+// 英字で始まる名前は、五十音の行のほかに頭文字（A〜Z）からも探せる
+const initial = (a) => (a.e ??= a.n.normalize('NFKD').match(/^[^\p{L}\p{N}]*([A-Za-z])/u)?.[1].toUpperCase() ?? '')
+const inRow = (a, row) => (row === '英' ? !!initial(a) : /^[A-Z]$/.test(row) ? initial(a) === row : a.w === row)
 const hay = (a) => (a.h ??= [a.n, a.k, a.a, a.r, a.r.split(' ').reverse().join(' ')].map(hira).join('|'))
 const talk = (a) => (a.j ??= hira(a.s ?? ''))
 const key = (a) => (a.o ??= hira(a.k || a.r || a.n))
@@ -145,11 +148,12 @@ export function Home({ data, hydrating }) {
     setShow(40); setF(n)
   }
   const more = () => { history.replaceState({ ...history.state, show: show + 40 }, ''); setShow(show + 40) }
+  const latin = /^[A-Z]$/.test(f.row)
   const filtering = !!(f.q || f.row || f.pref || f.genre)
   const list = useMemo(() => {
     if (!all) return null
     const q = hira(f.q)
-    return all.filter((a) => (!f.row || a.w === f.row) && (!f.pref || a.p === f.pref) && (!f.genre || a.g.includes(f.genre)) && (!q || hay(a).includes(q) || talk(a).includes(q)))
+    return all.filter((a) => (!f.row || inRow(a, f.row)) && (!f.pref || a.p === f.pref) && (!f.genre || a.g.includes(f.genre)) && (!q || hay(a).includes(q) || talk(a).includes(q)))
       .sort((a, b) => (q ? hay(b).includes(q) - hay(a).includes(q) : 0) || SORTS[f.sort](a, b))
   }, [all, f])
   const rows = list ?? (filtering || f.sort !== 'new' ? [] : data.list)
@@ -162,11 +166,15 @@ export function Home({ data, hydrating }) {
         <button type="submit" className="round main" aria-label="検索する"><Icon name="search" /></button>
       </form>
       <section aria-label="絞り込み" className="filters">
-        <div className="chips" role="group" aria-label="五十音">
+        <div className="chips" role="group" aria-label="頭文字">
           {['', ...ROWS].map((r) => (
             <button key={r} type="button" className="chip" aria-pressed={f.row === r} onClick={() => set({ row: r })}>{r === '' ? 'すべて' : r === '他' ? 'その他' : r + '行'}</button>
           ))}
+          <button type="button" className="chip" aria-pressed={f.row === '英' || latin} aria-expanded={f.row === '英' || latin} onClick={() => set({ row: '英' })}>A–Z</button>
         </div>
+        {(f.row === '英' || latin) && <div className="chips" role="group" aria-label="英字の頭文字">
+          {[...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'].filter((c) => !all || c === f.row || all.some((a) => initial(a) === c)).map((c) => (
+            <button key={c} type="button" className="chip" aria-label={`${c}で始まる名前`} aria-pressed={f.row === c} onClick={() => set({ row: f.row === c ? '英' : c })}>{c}</button>))}</div>}
         <div className="selects">
           {site.genres.length > 1 && <select aria-label="ジャンル" value={f.genre} onChange={(e) => set({ genre: e.target.value })}>
             <option value="">ジャンル：すべて</option>{site.genres.map((g) => <option key={g.key} value={g.key}>{g.label}</option>)}</select>}
@@ -184,7 +192,7 @@ export function Home({ data, hydrating }) {
           <ul className="list">{data.faces.map((a) => (
             <li key={a.i}><Link to={`artist/${a.i}/`} className="card row" onOpen={morph}><Avatar id={a.i} name={a.n} icon={a.v} size="m" />
               <span className="grow"><b>{a.n}</b><small>{a.t}</small></span><Icon name="next" /></Link></li>))}</ul></section>}
-        {site.form && <section className="card join"><div className="grow"><h2>歌を作っている方へ</h2><p>有名かどうかは関係ありません。名前とリンクを送るだけで、無料で載せられます。</p></div><Out className="btn main" href={site.form}>掲載を申し込む</Out></section>}
+        {site.form && <section className="card join"><div className="grow"><h2>歌を作っている方へ</h2><p>有名かどうかは関係ありません。名前とリンクを送るだけで、無料で載せられます。</p></div><Apply>掲載を申し込む</Apply></section>}
         {data.decs?.length > 0 && <section><div className="head"><h2>年代でさがす</h2><span className="count">あの年の歌から</span></div>
           <div className="wraps">{data.decs.map((d) => <Link key={d} to={`years/${d}/`} className="chip">{d}年代</Link>)}</div></section>}
         <section><h2>新しく追加された人</h2>
@@ -249,6 +257,63 @@ function YouTube({ channel, origin }) {
   </div>
 }
 
+const Apply = ({ children }) => {
+  const { site } = useContext(Nav)
+  return site.entries?.link ? <Link to="request/" className="btn main">{children}</Link> : <Out className="btn main" href={site.form}>{children}</Out>
+}
+const KINDS = ['新しく載せる', '載っている内容を直す', '掲載をやめる（削除）']
+/** 入力した内容を書き込んだ状態でGoogleフォームを開くURL。 */
+const formUrl = (site, v) => {
+  const q = new URLSearchParams({ usp: 'pp_url' })
+  for (const k in v) if (v[k] && site.entries?.[k]) q.set(site.entries[k], v[k])
+  return `${site.form}?${q}`
+}
+const toUrl = (s) => { const t = s.trim(); return !t ? '' : /^https?:\/\//i.test(t) ? t : /^[\w-]+(\.[\w-]+)+(\/|$)/.test(t) ? 'https://' + t : null }
+
+/** 申し込みの前半。リンクは＋で好きなだけ足せる。連絡先と同意は、次に開くGoogleフォームで入力する。 */
+export function Request() {
+  const { site } = useContext(Nav), keys = useRef(3), last = useRef(null)
+  const [f, setF] = useState({ kind: KINDS[0], name: '', kana: '', pref: '', page: '' })
+  const [links, setLinks] = useState([{ k: 0, v: '' }, { k: 1, v: '' }, { k: 2, v: '' }])
+  useEffect(() => {
+    const q = new URLSearchParams(location.search), id = q.get('id')
+    if (/^\d+$/.test(id ?? '')) setF((x) => ({ ...x, kind: KINDS[1], name: q.get('name') ?? '', kana: q.get('kana') ?? '', page: `${site.origin}${site.base}artist/${id}/` }))
+  }, [site])
+  const put = (k) => (e) => setF({ ...f, [k]: e.target.value })
+  const edit = (k, v) => setLinks((ls) => ls.map((l) => (l.k === k ? { ...l, v } : l)))
+  const add = (vs = ['']) => { setLinks((ls) => [...ls, ...vs.map((v) => ({ k: keys.current++, v }))]); setTimeout(() => last.current?.focus(), 0) }
+  const paste = (k) => (e) => {       // まとめて貼ったら、1つずつの欄に分ける
+    const vs = e.clipboardData.getData('text').split(/\s+/).filter(Boolean)
+    if (vs.length < 2) return
+    e.preventDefault()
+    setLinks((ls) => { const free = [...vs], out = ls.map((l) => ((l.k === k || (!l.v && ls.indexOf(l) > ls.findIndex((x) => x.k === k))) && free.length ? { ...l, v: free.shift() } : l)); return [...out, ...free.map((v) => ({ k: keys.current++, v }))] })
+  }
+  const stop = f.kind === KINDS[2], urls = links.map((l) => toUrl(l.v)), bad = urls.includes(null)
+  const lack = !f.name.trim() || !f.kana.trim() ? 'アーティスト名とよみがなを入れてください。' : f.kind === KINDS[0] && !urls.some(Boolean) ? 'リンクを1つ以上入れてください。'
+    : f.kind !== KINDS[0] && !f.page.trim() ? '掲載ページのURLを入れてください。' : bad && !stop ? '赤い欄のURLを確かめてください。' : ''
+  const href = formUrl(site, { ...f, page: f.kind === KINDS[0] ? '' : f.page, link: stop ? '' : [...new Set(urls.filter(Boolean))].join('\n') })
+  return (
+    <main className="page prose">
+      <form className="ask" onSubmit={(e) => e.preventDefault()}>
+        <fieldset><legend>依頼の内容</legend><div className="wraps">{KINDS.map((k) => (
+          <button key={k} type="button" className="chip" aria-pressed={f.kind === k} onClick={() => setF({ ...f, kind: k })}>{k}</button>))}</div></fieldset>
+        {f.kind !== KINDS[0] && <label>掲載ページのURL<input type="url" inputMode="url" value={f.page} onChange={put('page')} placeholder={`${site.origin}${site.base}artist/…`} /></label>}
+        <label>アーティスト名<input value={f.name} onChange={put('name')} autoComplete="off" /></label>
+        <label>よみがな（ひらがな）<input value={f.kana} onChange={put('kana')} autoComplete="off" /></label>
+        {!stop && <><label>出身の都道府県<small>公開してよい方だけ</small><input value={f.pref} onChange={put('pref')} autoComplete="off" /></label>
+          <fieldset><legend>リンク</legend><p className="note">公式サイト、X、Instagram、YouTube、Spotify、Apple Musicなど。1つの欄に1つずつ入れてください。</p>
+            <ul className="urls">{links.map((l, i) => (
+              <li key={l.k}><input ref={i === links.length - 1 ? last : null} type="url" inputMode="url" autoCapitalize="none" aria-label={`リンク${i + 1}`} aria-invalid={toUrl(l.v) === null} placeholder="https://"
+                value={l.v} onChange={(e) => edit(l.k, e.target.value)} onPaste={paste(l.k)} />
+                {links.length > 1 && <button type="button" className="round" aria-label={`リンク${i + 1}の欄を消す`} onClick={() => setLinks(links.filter((x) => x.k !== l.k))}><Icon name="close" /></button>}</li>))}</ul>
+            <button type="button" className="btn wide" onClick={() => add()}><Icon name="plus" />リンクの欄を足す</button></fieldset></>}
+        <div><p className="note">次に開くGoogleフォームに、ここまでの内容が入っています。連絡先と公開への同意を入れて、送信してください。まだ送信されていません。</p>
+          {lack ? <button type="button" className="btn main big wide" disabled>{lack}</button> : <Out className="btn main big wide" href={href}>続きを入力する</Out>}</div>
+      </form>
+    </main>
+  )
+}
+
 export function Artist({ data: a }) {
   const { site } = useContext(Nav)
   const [sheet, setSheet] = useState(null), [insta, setInsta] = useState(false), [every, setEvery] = useState(false)
@@ -257,7 +322,8 @@ export function Artist({ data: a }) {
   const twice = (t) => links.filter((l) => l.t === t).length > 1
   const rel = every ? a.releases : a.releases.slice(0, 12)
   const en = site.entries ?? {}
-  const fix = site.form ? site.form + (en.page ? '?usp=pp_url' + [[en.kind, '載っている内容を直す'], [en.name, a.name], [en.kana, a.kana], [en.page, `${site.origin}${site.base}artist/${a.id}/`]].filter(([k, v]) => k && v).map(([k, v]) => `&${k}=${encodeURIComponent(v)}`).join('') : '') : `https://github.com/${site.repo}/issues/new?template=fix.yml&title=${encodeURIComponent(`修正・削除: ${a.name}（${a.id}）`)}`
+  const fix = site.entries?.link ? `${site.base}request/?${new URLSearchParams({ id: a.id, name: a.name, kana: a.kana })}`
+    : formUrl(site, { kind: KINDS[1], name: a.name, kana: a.kana, page: `${site.origin}${site.base}artist/${a.id}/` })
   const e = a.embed
   return (
     <main className="page">
@@ -301,7 +367,7 @@ export function Artist({ data: a }) {
           : <p className="note">リリース情報はまだ集まっていません。</p>}
         {rel.length < a.releases.length && <button type="button" className="btn wide" onClick={() => setEvery(true)}>残り{a.releases.length - rel.length}作品を見る</button>}
       </section>
-      <p className="note">{a.updated.replaceAll('-', '/')} 確認　<Out href={fix}>この情報を直す・消す</Out></p>
+      <p className="note">{a.updated.replaceAll('-', '/')} 確認　{site.entries?.link ? <a href={fix}>この情報を直す・消す</a> : <Out href={fix}>この情報を直す・消す</Out>}</p>
       {sheet && <Listen {...sheet} onClose={() => setSheet(null)} />}
     </main>
   )
@@ -329,7 +395,7 @@ export function About() {
       <section><h2>情報の集め方</h2><p><Out href="https://www.wikidata.org/">Wikidata</Out>と<Out href="https://musicbrainz.org/">MusicBrainz</Out>という公開データベースと、Apple Musicの公開検索から自動で集めています。載せる人は、日本語版Wikipediaの紹介文などをもとに自動で選んでいます。誤りや抜けが含まれることがあります。画像は保存せず、Spotifyなどの各サービスが公開しているものを表示しています。</p></section>
       <section id="request"><h2>掲載・修正・削除の依頼</h2>
         <p>アーティストご本人や事務所の方は、フォームから無料で依頼できます。内容を確認してから反映するので、数日かかることがあります。連絡先は公開しません。</p>
-        <p className="lead"><Out className="btn main" href={site.form || `https://github.com/${site.repo}/issues/new/choose`}>掲載・修正・削除のフォームを開く</Out></p>
+        <p className="lead"><Apply>掲載・修正・削除のフォームを開く</Apply></p>
         {site.mail && <p>フォームが使いにくい場合は、メールでもお送りください。<br /><a href={`mailto:${site.mail}?subject=${encodeURIComponent('アーティスト図鑑について')}`}>{site.mail}</a></p>}</section>
       <section><h2>お願い</h2>
         <p>このサイトは、アーティストを応援するためのものです。気持ちよく使っていただくために、次のような内容は送らないでください。</p>

@@ -48,6 +48,7 @@ for (const d of years) {
   page(`years/${d.dec}/index.html`, `years/${d.dec}/`, { page: 'years', dec: d.dec }, data, `${d.dec}年代によく知られた歌と、その時代に作品を出したアーティスト。${sample && `${sample}など。`}`)
 }
 page('about/index.html', 'about/', { page: 'about' }, null, `${site.name}の情報の集め方と、掲載・修正・削除の依頼方法。`)
+if (site.entries?.link) page('request/index.html', 'request/', { page: 'request' }, null, 'アーティストの掲載・修正・削除の申し込み。', { noindex: true })
 page('favorites/index.html', 'favorites/', { page: 'favorites' }, null, 'お気に入りのアーティスト', { noindex: true })
 page('404.html', '404.html', { page: '404' }, null, 'ページが見つかりません', { noindex: true })
 for (const a of artists) {
