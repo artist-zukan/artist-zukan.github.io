@@ -273,7 +273,7 @@
  ],
  "updated": "2026-12-17",
  "deezer_id": 13689825,
- "icon": null,
+ "icon": "https://cdn-images.dzcdn.net/images/artist/5c673873042355ffe0d999a67c687669/250x250-000000-80-0-0.jpg",
  "jp_titles": {
   "2020-04-13": "ジャスミン",
   "2019-01-30": "てんとてん"
@@ -533,5 +533,6 @@
   "中島美嘉": "f8d6e5df-069e-4b8d-9a13-cc7e0a558dd1",
   "谷山浩子": "01fc079e-d89c-4631-aec1-2cabea2a0cb0"
  },
- "credits_tried": "2026-12-17"
+ "credits_tried": "2026-12-17",
+ "deezer_tried": "2026-12-17"
 }

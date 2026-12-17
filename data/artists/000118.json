@@ -324,9 +324,8 @@
   }
  ],
  "updated": "2026-12-17",
- "icon_tried": "2026-12-16",
  "deezer_id": 14312269,
- "icon": null,
+ "icon": "https://cdn-images.dzcdn.net/images/artist/f92db5b9c56231d081968cf6fc0bc137/250x250-000000-80-0-0.jpg",
  "apple_tried": "2026-12-17",
  "apple_ids": [
   1117326464
@@ -536,5 +535,7 @@
   "書上奈朋子": "3d6fa91f-ca98-4e33-8a5b-f03a357e09ab",
   "山口卓馬": "a542a6f9-de22-4449-a778-8e4e99203d40"
  },
- "credits_tried": "2026-12-17"
+ "credits_tried": "2026-12-17",
+ "deezer_tried": "2026-12-17",
+ "jp_titles": {}
 }

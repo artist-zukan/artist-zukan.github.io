@@ -715,7 +715,7 @@
  "jp_titles": {
   "1996-03-22": "奇蹟のゲーム"
  },
- "icon": null,
+ "icon": "https://cdn-images.dzcdn.net/images/artist/7fe326d0d1f36b685868195da9f76bb2/250x250-000000-80-0-0.jpg",
  "bands": [
   {
    "name": "Project D.M.M.",
@@ -844,5 +844,6 @@
   "林振強": "eff41f4e-5ffc-4fd0-9b56-7830d3122fbb",
   "T-OUT": "11458b00-553e-46e7-b612-f61aaa720123"
  },
- "credits_tried": "2026-12-17"
+ "credits_tried": "2026-12-17",
+ "deezer_tried": "2026-12-17"
 }

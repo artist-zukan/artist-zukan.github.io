@@ -157,7 +157,7 @@
  "updated": "2026-12-17",
  "deezer_id": 1597584,
  "jp_titles": {},
- "icon": null,
+ "icon": "https://cdn-images.dzcdn.net/images/artist/1fdb11564847866c659db289d091a990/250x250-000000-80-0-0.jpg",
  "tracks": {
   "1536379474": [
    "I'm On Earth",
@@ -235,5 +235,6 @@
   "1587822483": "サイコアメリカ",
   "1587823220": "",
   "1587823050": ""
- }
+ },
+ "deezer_tried": "2026-12-17"
 }

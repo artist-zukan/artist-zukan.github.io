@@ -232,7 +232,7 @@
  "updated": "2026-12-17",
  "deezer_id": 14311153,
  "jp_titles": {},
- "icon": null,
+ "icon": "https://cdn-images.dzcdn.net/images/artist/02388216890bfa4595ab3d096dd05146/250x250-000000-80-0-0.jpg",
  "apple_tried": "2026-12-17",
  "apple_ids": [
   79282861
@@ -353,5 +353,6 @@
   "1683075197": "暴れる女神～HURRICANE GIRL～",
   "1682825312": "",
   "1683064608": "貴女次第"
- }
+ },
+ "deezer_tried": "2026-12-17"
 }

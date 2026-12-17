@@ -245,7 +245,7 @@
  "jp_titles": {
   "1978-08-15": "俺の裡で鳴り止まない詩～中原中也作品集"
  },
- "icon": null,
+ "icon": "",
  "apple_tried": "2026-12-17",
  "bands": [],
  "credits": {
@@ -253,5 +253,6 @@
   "songs": {}
  },
  "credit_ids": {},
- "credits_tried": "2026-12-17"
+ "credits_tried": "2026-12-17",
+ "deezer_tried": "2026-12-17"
 }

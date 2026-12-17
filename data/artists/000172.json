@@ -245,7 +245,7 @@
  ],
  "updated": "2026-12-17",
  "deezer_id": 1327417,
- "icon": null,
+ "icon": "https://cdn-images.dzcdn.net/images/artist/b0deaa592929c5a6470c0d7f18c4f104/250x250-000000-80-0-0.jpg",
  "jp_titles": {},
  "apple_tried": "2026-12-17",
  "tracks": {
@@ -1341,5 +1341,6 @@
   "土肥真生": "e2868601-448a-4f5a-abcd-81c50d2e1c9b",
   "市川淳": "0416517b-2cc0-485e-8f0a-e9cbec2799a1"
  },
- "credits_tried": "2026-12-17"
+ "credits_tried": "2026-12-17",
+ "deezer_tried": "2026-12-17"
 }

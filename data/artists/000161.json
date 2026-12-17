@@ -668,7 +668,7 @@
  ],
  "updated": "2026-12-17",
  "deezer_id": 11413328,
- "icon": null,
+ "icon": "https://cdn-images.dzcdn.net/images/artist/9703b182e9fee695ccef12b81453fde6/250x250-000000-80-0-0.jpg",
  "jp_titles": {},
  "tracks": {
   "1753635141": [
@@ -1221,5 +1221,6 @@
   "清木場俊介": "751d785c-02d2-4380-a02e-2770fa376851",
   "亀田誠治": "5b08d9ea-9b5a-4c8b-99fa-6515c25d0c76"
  },
- "credits_tried": "2026-12-17"
+ "credits_tried": "2026-12-17",
+ "deezer_tried": "2026-12-17"
 }

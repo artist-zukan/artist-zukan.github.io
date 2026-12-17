@@ -111,7 +111,7 @@
  ],
  "updated": "2026-12-17",
  "deezer_id": 63307,
- "icon": null,
+ "icon": "",
  "jp_titles": {},
  "apple_tried": "2026-12-17",
  "tracks": {
@@ -131,5 +131,6 @@
  "album_names": {
   "98309976": ""
  },
- "passed": true
+ "passed": true,
+ "deezer_tried": "2026-12-17"
 }

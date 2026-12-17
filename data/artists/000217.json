@@ -366,7 +366,7 @@
   "1981-07-21": "うさぎの唄",
   "1981-04-12": "I Love You はひとりごと"
  },
- "icon": null,
+ "icon": "https://cdn-images.dzcdn.net/images/artist/f6d8ccfbfe575cceaafa3b04ba097936/250x250-000000-80-0-0.jpg",
  "apple_tried": "2026-12-17",
  "apple_ids": [
   415907571
@@ -1383,5 +1383,6 @@
   "Anton Karas": "c635851e-7da6-41cf-9a8a-4674f2c27d4a",
   "Michael Carr": "a991bdcb-77fd-4546-a937-3f0e553a1900"
  },
- "credits_tried": "2026-12-17"
+ "credits_tried": "2026-12-17",
+ "deezer_tried": "2026-12-17"
 }

@@ -175,7 +175,7 @@
  ],
  "updated": "2026-12-17",
  "deezer_id": 51557862,
- "icon": null,
+ "icon": "",
  "jp_titles": {},
  "apple_tried": "2026-12-17",
  "apple_ids": [
@@ -1097,5 +1097,6 @@
   "相良好章": "3ad22540-ffc2-4ad1-99ca-00b2c3189803",
   "村岡健": "d9e29a7c-390d-4aea-ae4a-c320b6994f27"
  },
- "credits_tried": "2026-12-17"
+ "credits_tried": "2026-12-17",
+ "deezer_tried": "2026-12-17"
 }

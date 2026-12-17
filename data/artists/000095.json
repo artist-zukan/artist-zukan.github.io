@@ -195,7 +195,7 @@
   "2023-05-16": "キライキライ",
   "2023-04-21": "スイミー"
  },
- "icon": null,
+ "icon": "https://cdn-images.dzcdn.net/images/artist/d4e48c87c612e112a39ff212e1bb7f68/250x250-000000-80-0-0.jpg",
  "tracks": {
   "6813638085": [
    "鼓動"
@@ -259,5 +259,6 @@
     "https://www.youtube.com/@AOofficial0426"
    ]
   }
- ]
+ ],
+ "deezer_tried": "2026-12-17"
 }

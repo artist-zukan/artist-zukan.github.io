@@ -186,7 +186,7 @@
  "updated": "2026-12-17",
  "deezer_id": 93005582,
  "jp_titles": {},
- "icon": null,
+ "icon": "https://cdn-images.dzcdn.net/images/artist/c4a2e3d97071b843b00abaeeefcfdc2d/250x250-000000-80-0-0.jpg",
  "apple_tried": "2026-12-17",
  "apple_ids": [
   259018672
@@ -790,5 +790,6 @@
   "石川あゆ子": "006b1867-00e6-4a7a-b2dc-d7df5b8ac92f",
   "鷺巣詩郎": "9b127d23-f877-4541-83cd-44f46393dfb7"
  },
- "credits_tried": "2026-12-17"
+ "credits_tried": "2026-12-17",
+ "deezer_tried": "2026-12-17"
 }

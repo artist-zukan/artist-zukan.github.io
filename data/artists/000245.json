@@ -590,7 +590,7 @@
   "2010-12-08": "赤いコート",
   "2010-06-23": "逆様ブリッジ"
  },
- "icon": null,
+ "icon": "https://cdn-images.dzcdn.net/images/artist/624fa56919348c6d0843ebe6fe6d562c/250x250-000000-80-0-0.jpg",
  "apple_tried": "2026-12-17",
  "apple_ids": [
   129649800
@@ -1261,5 +1261,6 @@
   "山崎まさよし": "9c98108e-ee2b-4d99-a54c-279e5f32b25b",
   "ナカムラヒロシ": "c4a21cc5-6018-43a2-82ce-3d39f54ff4f0"
  },
- "credits_tried": "2026-12-17"
+ "credits_tried": "2026-12-17",
+ "deezer_tried": "2026-12-17"
 }

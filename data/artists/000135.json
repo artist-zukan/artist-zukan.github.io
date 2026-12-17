@@ -1152,7 +1152,7 @@
  "updated": "2026-12-17",
  "deezer_id": 4476525,
  "jp_titles": {},
- "icon": null,
+ "icon": "https://cdn-images.dzcdn.net/images/artist/3d12cf7776c10a865bb3c7eda978b8a7/250x250-000000-80-0-0.jpg",
  "apple_tried": "2026-12-17",
  "apple_ids": [
   305455019
@@ -2796,5 +2796,6 @@
   "Raymond Donnez": "0c4898c9-76a8-4563-8aa1-c237985fb7fe",
   "深町純": "5b92cd77-e05c-4c6c-a0e2-1fd3caf032de"
  },
- "credits_tried": "2026-12-17"
+ "credits_tried": "2026-12-17",
+ "deezer_tried": "2026-12-17"
 }

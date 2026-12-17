@@ -270,7 +270,7 @@
  ],
  "updated": "2026-12-17",
  "deezer_id": 5200026,
- "icon": null,
+ "icon": "https://cdn-images.dzcdn.net/images/artist/45fdf33778d3386264b92665195f2b75/250x250-000000-80-0-0.jpg",
  "jp_titles": {},
  "apple_tried": "2026-12-17",
  "apple_ids": [
@@ -617,5 +617,6 @@
   "竹内まりや": "02bdc7ec-d102-4698-85e2-789a42d40b9c",
   "小杉麻樹": "f811d9c9-ce34-472d-9817-6ac4ecd30da7"
  },
- "credits_tried": "2026-12-17"
+ "credits_tried": "2026-12-17",
+ "deezer_tried": "2026-12-17"
 }

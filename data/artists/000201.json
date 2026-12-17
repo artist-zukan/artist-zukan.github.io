@@ -613,7 +613,7 @@
  "updated": "2026-12-17",
  "deezer_id": 7166718,
  "jp_titles": {},
- "icon": null,
+ "icon": "https://cdn-images.dzcdn.net/images/artist/3629db8906d6e8cca5c7988b34ececbd/250x250-000000-80-0-0.jpg",
  "apple_tried": "2026-12-17",
  "apple_ids": [
   289240833
@@ -1301,5 +1301,6 @@
   "仲井戸麗市": "e7805802-e95b-47e5-ab02-5930f6f4cdd5",
   "岡林信康": "c162ab9f-11cb-4581-99fb-b5e460545b64"
  },
- "credits_tried": "2026-12-17"
+ "credits_tried": "2026-12-17",
+ "deezer_tried": "2026-12-17"
 }

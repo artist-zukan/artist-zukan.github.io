@@ -246,7 +246,7 @@
    "links": []
   }
  ],
- "icon": null,
+ "icon": "",
  "links": [
   {
    "type": "official",
@@ -460,5 +460,6 @@
   "川端潤": "5d162859-0c50-44ab-890c-c06f185295aa",
   "木村威夫": "7d4bff2f-31dd-4705-98bc-0df89987658f"
  },
- "credits_tried": "2026-12-17"
+ "credits_tried": "2026-12-17",
+ "deezer_tried": "2026-12-17"
 }

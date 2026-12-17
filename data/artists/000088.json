@@ -969,7 +969,7 @@
  ],
  "updated": "2026-12-17",
  "deezer_id": 67984,
- "icon": null,
+ "icon": "https://cdn-images.dzcdn.net/images/artist/e92af5a88e2065c7b90933eb2df52bfe/250x250-000000-80-0-0.jpg",
  "jp_titles": {},
  "apple_tried": "2026-12-17",
  "apple_ids": [
@@ -1841,5 +1841,6 @@
   "松井五郎": "b816d2f2-e72b-40eb-8a13-91cad4c3eb23",
   "五輪真弓": "6da364fa-08c2-4755-a68a-ee519acd1664"
  },
- "credits_tried": "2026-12-17"
+ "credits_tried": "2026-12-17",
+ "deezer_tried": "2026-12-17"
 }

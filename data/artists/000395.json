@@ -47,6 +47,10 @@
   {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/I_WiSH"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/4XdblOIqVvdJSX3e1zKRyZ"
   }
  ],
  "fixed": {
@@ -169,12 +173,12 @@
  ],
  "links": [
   {
-   "type": "apple",
-   "url": "https://music.apple.com/jp/artist/311189569"
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/4XdblOIqVvdJSX3e1zKRyZ"
   },
   {
-   "type": "deezer",
-   "url": "https://www.deezer.com/artist/347123"
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/311189569"
   },
   {
    "type": "wikipedia",
@@ -278,9 +282,12 @@
   "1537270994": "伝えたい言葉 〜涙のおちる場所〜",
   "1537232762": ""
  },
- "deezer_id": 347123,
  "jp_titles": {
   "2023-02-14": "スノードーム"
  },
- "icon": null
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0201ab56f322593a9e99c78344",
+ "skip_works": [
+  "Off Your Mind"
+ ],
+ "skip_deezer": true
 }

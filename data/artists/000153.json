@@ -666,7 +666,7 @@
  ],
  "updated": "2026-12-17",
  "deezer_id": 4898710,
- "icon": null,
+ "icon": "https://cdn-images.dzcdn.net/images/artist/fe8f4a76193f391ca53739b95b352b32/250x250-000000-80-0-0.jpg",
  "jp_titles": {},
  "apple_tried": "2026-12-17",
  "apple_ids": [
@@ -1402,5 +1402,6 @@
   "松任谷由実": "0d27f48b-c8d7-464b-85e5-5a2b823436c9",
   "大坪稔明": "3146f0dd-a2c4-4dd6-923d-ddc6f87135b2"
  },
- "credits_tried": "2026-12-17"
+ "credits_tried": "2026-12-17",
+ "deezer_tried": "2026-12-17"
 }

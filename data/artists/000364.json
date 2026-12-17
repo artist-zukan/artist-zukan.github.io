@@ -1906,7 +1906,7 @@
  "jp_titles": {
   "2024-06-19": "静かな夜 Shizuka na Yoru"
  },
- "icon": null,
+ "icon": "https://cdn-images.dzcdn.net/images/artist/6a5f473eb34cd1719d84949118d3bbfc/250x250-000000-80-0-0.jpg",
  "bands": [
   {
    "name": "ANNA",
@@ -4226,5 +4226,6 @@
   "戸沢暢美": "46f2bf4c-970b-4fdd-b211-b67ca49fec58",
   "辻仁成": "3aa47d78-bfa9-409e-b88c-3f1c863a1aa5"
  },
- "credits_tried": "2026-12-17"
+ "credits_tried": "2026-12-17",
+ "deezer_tried": "2026-12-17"
 }

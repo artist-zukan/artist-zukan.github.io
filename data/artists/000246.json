@@ -314,7 +314,7 @@
  "jp_titles": {
   "2013-11-27": "もうすぐクリスマス"
  },
- "icon": null,
+ "icon": "https://cdn-images.dzcdn.net/images/artist/92626e10adbe41325b971c615310cf1a/250x250-000000-80-0-0.jpg",
  "apple_tried": "2026-12-17",
  "apple_ids": [
   76052806
@@ -822,5 +822,6 @@
   "鳥山雄司": "58cc50d3-0c81-481e-9e83-dab4033bdc50",
   "米米CLUB": "db060c42-4879-4539-9472-54973abe5f17"
  },
- "credits_tried": "2026-12-17"
+ "credits_tried": "2026-12-17",
+ "deezer_tried": "2026-12-17"
 }

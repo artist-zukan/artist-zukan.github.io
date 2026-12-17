@@ -272,6 +272,7 @@
  },
  "deezer_id": 412109,
  "jp_titles": {},
- "icon": null,
- "passed": true
+ "icon": "",
+ "passed": true,
+ "deezer_tried": "2026-12-17"
 }

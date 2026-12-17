@@ -354,9 +354,8 @@
   }
  ],
  "updated": "2026-12-17",
- "icon_tried": "2026-12-16",
  "deezer_id": 4898332,
- "icon": null,
+ "icon": "https://cdn-images.dzcdn.net/images/artist/ff444fed0104f7b2fb56da0c84304e0b/250x250-000000-80-0-0.jpg",
  "apple_tried": "2026-12-17",
  "apple_ids": [
   151351003
@@ -969,5 +968,11 @@
   "安井かずみ": "7c54668e-2876-4d16-ae0e-286855deb9b8",
   "松岡モトキ": "4e5ce2dd-bd9b-43dc-a2b5-0be4ecfacea7"
  },
- "credits_tried": "2026-12-17"
+ "credits_tried": "2026-12-17",
+ "deezer_tried": "2026-12-17",
+ "jp_titles": {
+  "2016-05-11": "愛のかたち",
+  "2012-08-01": "手と手(初回盤)",
+  "2014-08-01": "花菜 ～My Favorite Things～"
+ }
 }

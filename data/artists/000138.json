@@ -639,7 +639,7 @@
  ],
  "updated": "2026-12-17",
  "deezer_id": 4918640,
- "icon": null,
+ "icon": "https://cdn-images.dzcdn.net/images/artist/ef0a949946ddbee084dd6f0cb38a781f/250x250-000000-80-0-0.jpg",
  "apple_tried": "2026-12-17",
  "apple_ids": [
   74432374
@@ -1467,5 +1467,6 @@
   "千家和也": "9bf3d0be-1ab7-4b3b-9eaf-653518273ca8",
   "スガシカオ": "7a80fe36-c854-47a1-baed-4de2e2e9230b"
  },
- "credits_tried": "2026-12-17"
+ "credits_tried": "2026-12-17",
+ "deezer_tried": "2026-12-17"
 }

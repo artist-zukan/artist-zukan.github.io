@@ -183,7 +183,7 @@
  "updated": "2026-12-17",
  "deezer_id": 93793562,
  "jp_titles": {},
- "icon": null,
+ "icon": "https://cdn-images.dzcdn.net/images/artist/ec67ca2621a6b76c982675393c5c4b3c/250x250-000000-80-0-0.jpg",
  "apple_tried": "2026-12-17",
  "apple_ids": [
   137050233
@@ -283,5 +283,6 @@
   "songs": {}
  },
  "credit_ids": {},
- "credits_tried": "2026-12-17"
+ "credits_tried": "2026-12-17",
+ "deezer_tried": "2026-12-17"
 }

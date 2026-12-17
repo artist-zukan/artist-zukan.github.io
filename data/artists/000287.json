@@ -1089,7 +1089,7 @@
  },
  "deezer_id": 15085007,
  "jp_titles": {},
- "icon": null,
+ "icon": "https://cdn-images.dzcdn.net/images/artist/c7286f1f6dc5f86fdb0df5548aa59b6c/250x250-000000-80-0-0.jpg",
  "bands": [
   {
    "name": "東里梨生",
@@ -1384,5 +1384,6 @@
   "筒美京平": "0016a318-0d7f-468e-a373-133bbce92716",
   "松本隆": "06a8c77c-9151-4be8-9968-7cce63dc634a"
  },
- "credits_tried": "2026-12-17"
+ "credits_tried": "2026-12-17",
+ "deezer_tried": "2026-12-17"
 }

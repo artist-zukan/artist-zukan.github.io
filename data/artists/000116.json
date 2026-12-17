@@ -804,7 +804,7 @@
  ],
  "updated": "2026-12-17",
  "deezer_id": 7602940,
- "icon": null,
+ "icon": "https://cdn-images.dzcdn.net/images/artist/b27aaae494cdfba61edf9515c48dde9b/250x250-000000-80-0-0.jpg",
  "jp_titles": {},
  "tracks": {
   "6827866277": [
@@ -1282,5 +1282,6 @@
   "井上苑子": "83e65195-ece3-4335-9c4f-1671eb9d3b31",
   "中村瑛彦": "7e941c59-eca2-4d2e-aa5e-5e4cf8300814"
  },
- "credits_tried": "2026-12-17"
+ "credits_tried": "2026-12-17",
+ "deezer_tried": "2026-12-17"
 }

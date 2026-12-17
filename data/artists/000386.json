@@ -195,7 +195,7 @@
  },
  "deezer_id": 4121786,
  "jp_titles": {},
- "icon": null,
+ "icon": "",
  "bands": [
   {
    "name": "Lapis Lazuli",
@@ -315,5 +315,6 @@
   "吉田勝弥": "8f0ecdf9-72fa-44d2-a2d2-43c4e615350b",
   "藤林聖子": "89cf1d6b-2999-4a37-af06-70ea0039fadd"
  },
- "credits_tried": "2026-12-17"
+ "credits_tried": "2026-12-17",
+ "deezer_tried": "2026-12-17"
 }
