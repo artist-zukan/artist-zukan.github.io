@@ -442,5 +442,270 @@
   "1882012616": "ボーイ・ソプラノ (Remastered 2021)",
   "1573192568": "パラレリズム",
   "1569153054": "チュチュ"
- }
+ },
+ "bands": [
+  {
+   "name": "swing slow",
+   "mbid": "de46b7d1-3158-4810-87b6-0b83b51d1eb9",
+   "member": true,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {},
+  "songs": {
+   "lâmedespoètes": {
+    "作曲": [
+     "Charles Trenet"
+    ],
+    "作詞": [
+     "Charles Trenet"
+    ]
+   },
+   "boum": {
+    "作曲": [
+     "Charles Trenet"
+    ],
+    "作詞": [
+     "Charles Trenet"
+    ]
+   },
+   "avemaria": {
+    "作曲": [
+     "Franz Schubert"
+    ],
+    "作詞": [
+     "Sir Walter Scott"
+    ]
+   },
+   "aprèsunrêve": {
+    "作曲": [
+     "Gabriel Fauré"
+    ],
+    "作詞": [
+     "[anonymous]"
+    ]
+   },
+   "latragiquehistoiredupetitrené": {
+    "作曲": [
+     "Francis Poulenc"
+    ],
+    "作詞": [
+     "Jean Nohain"
+    ]
+   },
+   "cestsibon": {
+    "作曲": [
+     "Henri Betti"
+    ],
+    "作詞": [
+     "André Hornez"
+    ]
+   },
+   "caramelmou": {
+    "編曲": [
+     "Darius Milhaud"
+    ],
+    "作曲": [
+     "Darius Milhaud"
+    ]
+   },
+   "berceuse": {
+    "作曲": [
+     "Gabriel Fauré"
+    ]
+   },
+   "brazileira": {
+    "作曲": [
+     "Darius Milhaud"
+    ]
+   },
+   "baiao": {
+    "作曲": [
+     "Jean Françaix"
+    ]
+   },
+   "chansondamour": {
+    "作曲": [
+     "Gabriel Fauré"
+    ],
+    "作詞": [
+     "Paul-Armand Silvestre"
+    ]
+   },
+   "mademoiselledeparis": {
+    "作曲": [
+     "Paul Durand"
+    ],
+    "作詞": [
+     "Henri Contet"
+    ]
+   },
+   "souvenirdechopin": {
+    "作曲": [
+     "Arthur Honegger"
+    ]
+   },
+   "mandoline": {
+    "作曲": [
+     "Gabriel Fauré"
+    ],
+    "作詞": [
+     "Paul Verlaine"
+    ]
+   },
+   "padampadam": {
+    "作曲": [
+     "Norbert Glanzberg"
+    ],
+    "作詞": [
+     "Henri Contet"
+    ]
+   },
+   "mambo": {
+    "作曲": [
+     "Jean Françaix"
+    ]
+   },
+   "parlezmoidamour": {
+    "作曲": [
+     "Jean Lenoir"
+    ],
+    "作詞": [
+     "Jean Lenoir"
+    ],
+    "作詞・作曲": [
+     "Jean Bernard Neuberger"
+    ]
+   },
+   "sonbinocle": {
+    "作曲": [
+     "Erik Satie"
+    ]
+   },
+   "méquéméqué": {
+    "作曲": [
+     "Gilbert Bécaud"
+    ],
+    "作詞": [
+     "Charles Aznavour"
+    ]
+   },
+   "moulinrouge": {
+    "作曲": [
+     "Georges Auric"
+    ],
+    "作詞": [
+     "Jacques Larue"
+    ]
+   },
+   "lepetitcordonnier": {
+    "作曲": [
+     "Rudi Revil"
+    ],
+    "作詞": [
+     "Francis Lemarque"
+    ]
+   },
+   "lescheminsdelamour": {
+    "作曲": [
+     "Francis Poulenc"
+    ],
+    "作詞": [
+     "Jean Anouilh"
+    ]
+   },
+   "suruncàsque": {
+    "作曲": [
+     "Erik Satie"
+    ]
+   },
+   "lepetitgarçontropbienportant": {
+    "作曲": [
+     "Francis Poulenc"
+    ],
+    "作詞": [
+     "Jean Nohain"
+    ]
+   },
+   "souslecieldeparis": {
+    "作曲": [
+     "Hubert Giraud"
+    ],
+    "作詞": [
+     "Jean Dréjac",
+     "Hubert Giraud"
+    ]
+   },
+   "villageoises": {
+    "作曲": [
+     "Francis Poulenc"
+    ]
+   },
+   "わがままな片想い": {
+    "作曲": [
+     "細野晴臣"
+    ],
+    "作詞": [
+     "松本隆"
+    ]
+   },
+   "あなたのいない世界で": {
+    "作曲": [
+     "有近真澄"
+    ],
+    "作詞": [
+     "小西康陽"
+    ]
+   },
+   "アヴェマリア": {
+    "編曲": [
+     "越美晴"
+    ],
+    "作曲": [
+     "Johann Sebastian Bach",
+     "Charles Gounod"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "Charles Trenet": "cf97f8c4-f287-4c0c-a07e-6ca2fdd8e8c2",
+  "Franz Schubert": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+  "Sir Walter Scott": "627f5ca8-c745-4e1c-a646-facdfe1cabdf",
+  "Gabriel Fauré": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f",
+  "[anonymous]": "f731ccc4-e22a-43af-a747-64213329e088",
+  "Francis Poulenc": "5e1ef22b-310a-46ad-885b-4897b8c9c85a",
+  "Jean Nohain": "7fd28c69-b727-43cb-beba-49850eafec25",
+  "Henri Betti": "19060fcc-c687-46cd-a825-ec028ac59666",
+  "André Hornez": "bb130d5f-6ebe-466d-9115-1a1e56858778",
+  "Darius Milhaud": "a7ef6698-3056-4e80-880d-0f9d106cc8e2",
+  "Jean Françaix": "19c224c6-33f2-4403-8971-14aa3eb599fe",
+  "Paul-Armand Silvestre": "62b575f8-8594-468f-9fe5-59f788ff62ee",
+  "Paul Durand": "0102e571-9c8c-4f60-b37f-21932b17a043",
+  "Henri Contet": "fc37f98a-abd9-458c-9f23-0d0ac8c0c491",
+  "Arthur Honegger": "7bcfc64a-ce4a-4065-947c-d037bca1e230",
+  "Paul Verlaine": "8394b1aa-606c-449f-a46e-cf9cfaa035e2",
+  "Norbert Glanzberg": "343995f5-cc3f-4175-a7b4-b86282f3b3c1",
+  "Jean Lenoir": "148c1433-10a3-4002-833a-06bca569db9c",
+  "Jean Bernard Neuberger": "50530bd7-ccd2-4aa8-aeed-dc9072476495",
+  "Erik Satie": "e1d521ea-5b97-4981-987c-ba988b2a87d7",
+  "Gilbert Bécaud": "e9a4b76a-cf82-46f5-a166-e93473624189",
+  "Charles Aznavour": "5f264b87-d5f6-487d-aa3e-ae4c5f0c6fc9",
+  "Georges Auric": "862ba79a-784e-4ec1-a44f-87c9f0788e37",
+  "Jacques Larue": "65d165d3-434e-4bd0-9562-04ffe11d2b5c",
+  "Rudi Revil": "324130ed-ff8b-4bb2-b413-12227d01f5d1",
+  "Francis Lemarque": "c37edc9c-5a76-4022-bc5c-a473e7ebc4bd",
+  "Jean Anouilh": "552cc19d-73f2-49ae-8d97-2256f34e7312",
+  "Hubert Giraud": "fa8b0006-69cd-429e-a061-e7a4eae7d725",
+  "Jean Dréjac": "2c47e8f1-ada2-4243-bec3-3159a7458902",
+  "細野晴臣": "078be324-de92-4c72-9371-65bdcf324154",
+  "松本隆": "06a8c77c-9151-4be8-9968-7cce63dc634a",
+  "有近真澄": "72b432f0-76d0-46db-8384-14923da41d76",
+  "小西康陽": "400a22a9-55dc-4317-927f-c1a115f4916f",
+  "越美晴": "09c88499-fd98-4f0e-a4c2-7e763140b611",
+  "Johann Sebastian Bach": "24f1766e-9635-4d58-a4d4-9413f9f98a4c",
+  "Charles Gounod": "cd4636e1-06a3-41fc-848a-624b84bbb023"
+ },
+ "credits_tried": "2026-12-17"
 }
