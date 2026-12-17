@@ -1,12 +1,12 @@
 {
  "id": 151,
  "name": "さユり",
- "kana": "さゆり",
+ "kana": "さユり",
  "roma": "Sayuri",
  "genres": [
   "ssw"
  ],
- "pref": null,
+ "pref": "福岡県",
  "qid": "Q21015390",
  "mbid": "efc787f0-046f-4a60-beff-77b398c8cdf4",
  "added": "2026-12-16",
@@ -375,15 +375,15 @@
   },
   {
    "type": "official",
-   "url": "https://www.sonymusic.co.jp/artist/sayuri/"
-  },
-  {
-   "type": "x",
-   "url": "https://x.com/taltalasuka"
+   "url": "https://www.sayuri-official.com/en/"
   },
   {
    "type": "x",
    "url": "https://x.com/staff_sayuri"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/taltalasuka"
   },
   {
    "type": "instagram",
@@ -408,9 +408,13 @@
   {
    "type": "deezer",
    "url": "https://www.deezer.com/artist/4496484"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%81%95%E3%83%A6%E3%82%8A"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "tracks": {
   "1711548170": [
    "アクマノウタ - Devil's Song (feat. さユり)"

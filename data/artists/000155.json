@@ -1,16 +1,71 @@
 {
  "id": 155,
  "name": "伊藤銀次",
- "kana": "いとう かずとし",
- "roma": "Ito Ginji",
+ "kana": "いとう ぎんじ",
+ "roma": "Ginji Itō",
  "genres": [
   "ssw"
  ],
- "pref": null,
+ "pref": "大阪府",
  "qid": "Q11380473",
  "mbid": "fef6aaaa-f392-4a23-b847-b511a3cf3dd8",
  "added": "2026-12-16",
  "releases": [
+  {
+   "title": "Sayonara No Atogaki",
+   "kind": "Single",
+   "date": "2026-06-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sayonara-no-atogaki-single/6776105073"
+    }
+   ]
+  },
+  {
+   "title": "April Dancer",
+   "kind": "Single",
+   "date": "2026-04-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/april-dancer-single/1888372653"
+    }
+   ]
+  },
+  {
+   "title": "Hanabi No Otoga",
+   "kind": "Single",
+   "date": "2026-02-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hanabi-no-otoga-single/1877061060"
+    }
+   ]
+  },
+  {
+   "title": "Thank U for the Good Time",
+   "kind": "Single",
+   "date": "2026-01-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/thank-u-for-the-good-time-single/1868935574"
+    }
+   ]
+  },
+  {
+   "title": "Good Night Bangkok",
+   "kind": "Single",
+   "date": "2025-12-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/good-night-bangkok-single/1856558154"
+    }
+   ]
+  },
   {
    "title": "Golden Best Ginji Ito Deadly Drive 2025",
    "kind": "Album",
@@ -45,6 +100,17 @@
    ]
   },
   {
+   "title": "Deadly Drive (40th Anniversary Edition)",
+   "kind": "Album",
+   "date": "2017-05-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/deadly-drive-40th-anniversary-edition/1237718922"
+    }
+   ]
+  },
+  {
    "title": "THE BEST OF GINJI Sony Music Edition 1982-1985, 1993",
    "kind": "Album",
    "date": "2014-08-06",
@@ -59,23 +125,13 @@
    "title": "I STAND ALONE Vol.4",
    "kind": "Album",
    "date": "2013-06-05",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/i-stand-alone-vol-4-ep/674534540"
-    }
-   ]
+   "links": []
   },
   {
    "title": "I STAND ALONE Vol.3",
    "kind": "Album",
    "date": "2013-06-05",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/i-stand-alone-vol-3-ep/674492533"
-    }
-   ]
+   "links": []
   },
   {
    "title": "山羊座の魂",
@@ -120,6 +176,28 @@
    "links": []
   },
   {
+   "title": "I Stand Alone, Vol. 4",
+   "kind": "EP",
+   "date": "2010-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-stand-alone-vol-4-ep/674534540"
+    }
+   ]
+  },
+  {
+   "title": "I Stand Alone, Vol. 3",
+   "kind": "EP",
+   "date": "2010-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-stand-alone-vol-3-ep/674492533"
+    }
+   ]
+  },
+  {
    "title": "ベイビー・ブルー",
    "kind": "Album",
    "date": "2007-10-24",
@@ -144,39 +222,6 @@
    "links": []
   },
   {
-   "title": "POP STEADY #8",
-   "kind": "Album",
-   "date": "2007-10-24",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/pop-steady-8/1536976866"
-    }
-   ]
-  },
-  {
-   "title": "PERSON TO PERSON",
-   "kind": "Album",
-   "date": "2007-10-24",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/person-to-person/1536977980"
-    }
-   ]
-  },
-  {
-   "title": "BEAT CITY",
-   "kind": "Album",
-   "date": "2007-10-24",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/beat-city/1536977639"
-    }
-   ]
-  },
-  {
    "title": "デッドリイ・ドライブ",
    "kind": "Album",
    "date": "2001-02-21",
@@ -185,11 +230,22 @@
   {
    "title": "LOVE PARADE",
    "kind": "Album",
-   "date": "1993-07-21",
+   "date": "1993-01-01",
    "links": [
     {
      "type": "apple",
      "url": "https://music.apple.com/jp/album/love-parade/1536977296"
+    }
+   ]
+  },
+  {
+   "title": "Yagiza no Tamashii",
+   "kind": "Album",
+   "date": "1990-05-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yagiza-no-tamashii/720421970"
     }
    ]
   },
@@ -216,6 +272,17 @@
    ]
   },
   {
+   "title": "Nature Boy +1",
+   "kind": "Album",
+   "date": "1987-04-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nature-boy-1/720358472"
+    }
+   ]
+  },
+  {
    "title": "GET HAPPY +1",
    "kind": "Album",
    "date": "1986-07-23",
@@ -223,6 +290,39 @@
     {
      "type": "apple",
      "url": "https://music.apple.com/jp/album/get-happy-1/716436339"
+    }
+   ]
+  },
+  {
+   "title": "PERSON TO PERSON",
+   "kind": "Album",
+   "date": "1985-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/person-to-person/1536977980"
+    }
+   ]
+  },
+  {
+   "title": "POP STEADY #8",
+   "kind": "Album",
+   "date": "1984-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/pop-steady-8/1536976866"
+    }
+   ]
+  },
+  {
+   "title": "BEAT CITY",
+   "kind": "Album",
+   "date": "1984-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/beat-city/1536977639"
     }
    ]
   },
@@ -277,11 +377,19 @@
    "links": []
   }
  ],
- "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02febc843856e242b43f3efc1e",
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02febc843856e242b43f3efc1e",
  "links": [
   {
    "type": "official",
    "url": "http://www.silvertone.jp/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/silvertonejp"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/ginji.ito"
   },
   {
    "type": "spotify",
@@ -289,14 +397,18 @@
   },
   {
    "type": "apple",
-   "url": "https://music.apple.com/jp/artist/75148529"
+   "url": "https://music.apple.com/jp/artist/319650815"
   },
   {
    "type": "deezer",
    "url": "https://www.deezer.com/artist/4876949"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E8%97%A4%E9%8A%80%E6%AC%A1"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "apple_tried": "2026-12-17",
  "apple_ids": [
   75148529
@@ -540,6 +652,80 @@
    "BABY BLUE (Live Version)",
    "雨のステラ (Live Version)",
    "JUST A LITTLE LOVE (Live Version)"
+  ],
+  "6776105073": [
+   "サヨナラのあとがき"
+  ],
+  "1888372653": [
+   "April Dancer"
+  ],
+  "1877061060": [
+   "花火の音が"
+  ],
+  "1868935574": [
+   "Thank U for the Good Time"
+  ],
+  "1856558154": [
+   "Good Night Bangkok",
+   "こぬか雨 (In my room version)"
+  ],
+  "1237718922": [
+   "風になれるなら",
+   "I'm Tellig You Now(好きなんだ)",
+   "Deadly Drive",
+   "こぬか雨",
+   "King Kong",
+   "あの時はどしゃぶり",
+   "Sweet Daddy",
+   "Hobo's Lullaby",
+   "風になれるなら(2017 Re",
+   "I'm Telling You Now(好きなんだ) (2017 Re",
+   "こぬか雨(2017 Re",
+   "King Kong[No SE] (2017 Re-Mix Back Track)",
+   "あの時はどしゃぶり(2017 Re",
+   "Hobo's Lullaby(2017 Re-Mix Back Track)",
+   "風になれるなら(Single Version)",
+   "Deadly Drive(Single Version)",
+   "マセラティ メラクSS(実録効果音)",
+   "I'm Tellig You Now(好きなんだ) (2017 Re",
+   "Deadly Drive(2017 Re-Mix “No SE\" Long Version)",
+   "King Kong(2017 Re-Mix)",
+   "Sweet Daddy(2017 Re-Mix)",
+   "Hobo's Lullaby(2017 Re-Mix)",
+   "King Kong's SE(2017 Re-Mix)",
+   "Sweet Daddy(2017 Re-Mix Take 1 Outtake)",
+   "Hobo's Lullaby (2017 Re-Mix) [Take 1 Outtake Long Version]",
+   "風になれるなら(Live at 渋谷SONGLINES 2012/11/11)",
+   "こぬか雨(Live at 渋谷SONGLINES 2012/11/11)",
+   "こぬか雨(Live at 原宿ストロボカフェ 2016/10/30)"
+  ],
+  "720421970": [
+   "テクニカラー・タイムマシーン",
+   "モンキーランドへようこそ",
+   "僕達のSummer Days",
+   "Dancing Queen",
+   "想い出は止まらない",
+   "いとしのルネ",
+   "彼女にヒプノタイズ",
+   "山羊座の魂(インストゥルメンタル)",
+   "Sha La La",
+   "普通の男",
+   "ロックはつらいね",
+   "Raintown 2099",
+   "いとしのジョニー・マー"
+  ],
+  "720358472": [
+   "Destination",
+   "This love",
+   "Heaven",
+   "Heart and soul",
+   "Heart of garden",
+   "グラストゥリーの夜(GLASS TREE NIGHTS)",
+   "Whisper of a scream",
+   "Rock’n roll child",
+   "Tijuana moon",
+   "Nature boy",
+   "Whatever gets you thru the night"
   ]
  },
  "album_names": {
@@ -559,6 +745,17 @@
   "1536976981": "",
   "1536977059": "",
   "1536976662": "",
-  "1536976145": ""
- }
+  "1536976145": "",
+  "6776105073": "サヨナラのあとがき",
+  "1888372653": "",
+  "1877061060": "花火の音が",
+  "1868935574": "",
+  "1856558154": "",
+  "1237718922": "デッドリイ・ドライブ【40周年記念デラックス・エディション】",
+  "720421970": "山羊座の魂",
+  "720358472": ""
+ },
+ "deezer_tried": "2026-12-17",
+ "deezer_id": 4876949,
+ "jp_titles": {}
 }

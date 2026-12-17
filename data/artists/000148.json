@@ -1,12 +1,12 @@
 {
  "id": 148,
  "name": "菅井えり",
- "kana": "すがいえり",
- "roma": "Sugai Eri",
+ "kana": "すがい えり",
+ "roma": "Eri Sugai",
  "genres": [
   "ssw"
  ],
- "pref": null,
+ "pref": "大阪府",
  "qid": "Q5385912",
  "mbid": "50724fa4-d8cb-4992-b98b-0e018399baf0",
  "added": "2026-12-16",
@@ -103,9 +103,13 @@
   {
    "type": "deezer",
    "url": "https://www.deezer.com/artist/63307"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E8%8F%85%E4%BA%95%E3%81%88%E3%82%8A"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "deezer_id": 63307,
  "icon": "https://cdn-images.dzcdn.net/images/artist/a04c8ee97927726b29c688788ce35325/250x250-000000-80-0-0.jpg",
  "deezer_tried": "2026-12-16",

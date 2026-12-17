@@ -78,6 +78,17 @@
    ]
   },
   {
+   "title": "Crystal Scenery",
+   "kind": "Album",
+   "date": "2020-10-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/crystal-scenery/1807016448"
+    }
+   ]
+  },
+  {
    "title": "岡本真夜 25th Anniversary BEST ALBUM~Thanks a million~",
    "kind": "Album",
    "date": "2020-05-13",
@@ -356,7 +367,7 @@
   {
    "title": "Dear・・・",
    "kind": "Album",
-   "date": "2002-03-20",
+   "date": "2002-03-13",
    "links": [
     {
      "type": "apple",
@@ -434,12 +445,7 @@
    "title": "Crystal Scenery",
    "kind": "EP",
    "date": "1998-12-09",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/crystal-scenery/1807016448"
-    }
-   ]
+   "links": []
   },
   {
    "title": "Everlasting/銀色の週末",
@@ -658,7 +664,7 @@
    "url": "https://ja.wikipedia.org/wiki/%E5%B2%A1%E6%9C%AC%E7%9C%9F%E5%A4%9C"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "deezer_id": 4898710,
  "icon": "https://cdn-images.dzcdn.net/images/artist/fe8f4a76193f391ca53739b95b352b32/250x250-000000-80-0-0.jpg",
  "deezer_tried": "2026-12-16",

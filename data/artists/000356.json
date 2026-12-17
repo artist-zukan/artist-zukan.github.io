@@ -12,6 +12,10 @@
   {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E5%8D%97%E3%81%93%E3%81%86%E3%81%9B%E3%81%A4"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/05YT4pdGRdXfb1bpYNvrIu"
   }
  ],
  "fixed": {
@@ -851,6 +855,10 @@
   }
  ],
  "links": [
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/05YT4pdGRdXfb1bpYNvrIu"
+  },
   {
    "type": "apple",
    "url": "https://music.apple.com/jp/artist/193510413"
@@ -1745,5 +1753,6 @@
   "1615900019": "かえり道",
   "6813466634": "最後の世界/むなしいうた"
  },
- "deezer_tried": "2026-12-17"
+ "deezer_tried": "2026-12-17",
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174e3ebcc1ff6c5b69ef99e1363"
 }

@@ -144,6 +144,17 @@
    ]
   },
   {
+   "title": "からたち野道 / 朱鷺 (トキ)",
+   "kind": "EP",
+   "date": "2005-07-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%8B%E3%82%89%E3%81%9F%E3%81%A1%E9%87%8E%E9%81%93-%E6%9C%B1%E9%B7%BA-%E3%83%88%E3%82%AD-ep/1444897247"
+    }
+   ]
+  },
+  {
    "title": "コシカ",
    "kind": "Single",
    "date": "2005-04-20",
@@ -175,12 +186,7 @@
    "title": "からたち野道/朱鷺-トキ",
    "kind": "Single",
    "date": "2003-03-19",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/%E3%81%8B%E3%82%89%E3%81%9F%E3%81%A1%E9%87%8E%E9%81%93-%E6%9C%B1%E9%B7%BA-%E3%83%88%E3%82%AD-ep/1444897247"
-    }
-   ]
+   "links": []
   },
   {
    "title": "MIYAZAWA-SICK",
@@ -192,12 +198,12 @@
      "url": "https://open.spotify.com/album/6zMKEoLvbah7m14XbpblkQ"
     },
     {
-     "type": "deezer",
-     "url": "https://www.deezer.com/album/53580352"
-    },
-    {
      "type": "apple",
      "url": "https://music.apple.com/jp/album/miyazawa-sick/720592760"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/53580352"
     }
    ]
   },
@@ -241,7 +247,7 @@
    ]
   }
  ],
- "icon": "https://image-cdn-fa.spotifycdn.com/image/ab6761610000517410d3be46604c6b312b0ec7c8",
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab6761610000517410d3be46604c6b312b0ec7c8",
  "links": [
   {
    "type": "official",
@@ -280,7 +286,7 @@
    "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E6%B2%A2%E5%92%8C%E5%8F%B2"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "deezer_tried": "2026-12-16",
  "deezer_id": 4663272,
  "jp_titles": {},

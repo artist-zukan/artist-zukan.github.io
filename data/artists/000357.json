@@ -8,7 +8,16 @@
   "高橋40年",
   "桃色吐息"
  ],
- "submitted_links": [],
+ "submitted_links": [
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/150763744"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/061wx7ayIPhKImKfURbWxU"
+  }
+ ],
  "fixed": {
   "name": "高橋真梨子",
   "kana": "たかはし まりこ"
@@ -16,8 +25,2331 @@
  "name": "高橋真梨子",
  "kana": "たかはし まりこ",
  "apple_ids": [],
- "releases": [],
- "links": [],
+ "releases": [
+  {
+   "title": "Momoiro Toiki Remixed by yoshimi",
+   "kind": "Single",
+   "date": "2025-10-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/momoiro-toiki-remixed-by-yoshimi-single/1843825416"
+    }
+   ]
+  },
+  {
+   "title": "Momoiro Toiki Remixed by tadashi nambu",
+   "kind": "Single",
+   "date": "2025-10-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/momoiro-toiki-remixed-by-tadashi-nambu-single/1843824774"
+    }
+   ]
+  },
+  {
+   "title": "Momoiro Toiki Remixed by Woodruff",
+   "kind": "Single",
+   "date": "2025-10-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/momoiro-toiki-remixed-by-woodruff-single/1843825217"
+    }
+   ]
+  },
+  {
+   "title": "Momoiro Toiki Remixed by Toshihiro",
+   "kind": "Single",
+   "date": "2025-10-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/momoiro-toiki-remixed-by-toshihiro-single/1843825504"
+    }
+   ]
+  },
+  {
+   "title": "Momoiro Toiki Remixed by The Otak",
+   "kind": "Single",
+   "date": "2025-10-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/momoiro-toiki-remixed-by-the-otak-single/1843825412"
+    }
+   ]
+  },
+  {
+   "title": "Momoiro Toiki Remixed by SWING-O",
+   "kind": "Single",
+   "date": "2025-10-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/momoiro-toiki-remixed-by-swing-o-single/1843825248"
+    }
+   ]
+  },
+  {
+   "title": "Momoiro Toiki Remixed by S'capade",
+   "kind": "Single",
+   "date": "2025-10-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/momoiro-toiki-remixed-by-scapade-single/1843825527"
+    }
+   ]
+  },
+  {
+   "title": "Momoiro Toiki Remixed by Nel Gabriel",
+   "kind": "Single",
+   "date": "2025-10-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/momoiro-toiki-remixed-by-nel-gabriel-single/1843824984"
+    }
+   ]
+  },
+  {
+   "title": "Momoiro Toiki Remixed by Love Suplex",
+   "kind": "Single",
+   "date": "2025-10-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/momoiro-toiki-remixed-by-love-suplex-single/1843825368"
+    }
+   ]
+  },
+  {
+   "title": "Momoiro Toiki Remixed by Kalungi Kungoma",
+   "kind": "Single",
+   "date": "2025-10-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/momoiro-toiki-remixed-by-kalungi-kungoma-single/1843824784"
+    }
+   ]
+  },
+  {
+   "title": "Momoiro Toiki Remixed by Honey_B",
+   "kind": "Single",
+   "date": "2025-10-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/momoiro-toiki-remixed-by-honey-b-single/1843825238"
+    }
+   ]
+  },
+  {
+   "title": "Momoiro Toiki Remixed by GIRA MUNDO",
+   "kind": "Single",
+   "date": "2025-10-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/momoiro-toiki-remixed-by-gira-mundo-single/1843825167"
+    }
+   ]
+  },
+  {
+   "title": "Momoiro Toiki Remixed by Erenshisuto",
+   "kind": "Single",
+   "date": "2025-10-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/momoiro-toiki-remixed-by-erenshisuto-single/1843825239"
+    }
+   ]
+  },
+  {
+   "title": "LIVE EPILOGUE ~Last Tour Encore~",
+   "kind": "Album",
+   "date": "2025-10-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/live-epilogue-last-tour-encore/1840830799"
+    }
+   ]
+  },
+  {
+   "title": "EPILOGUE tour 2024-2025",
+   "kind": "Album",
+   "date": "2024-10-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/epilogue-tour-2024-2025/1770193381"
+    }
+   ]
+  },
+  {
+   "title": "Last Tour LIVE! our Days",
+   "kind": "Album",
+   "date": "2023-03-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/last-tour-live-our-days/1672907896"
+    }
+   ]
+  },
+  {
+   "title": "\"TAKAHASHI\" Kaiten 50th Anniversary",
+   "kind": "Album",
+   "date": "2023-03-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/takahashi-kaiten-50th-anniversary/1672907813"
+    }
+   ]
+  },
+  {
+   "title": "Our Days Tour 2022",
+   "kind": "Album",
+   "date": "2022-01-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/our-days-tour-2022/1604288948"
+    }
+   ]
+  },
+  {
+   "title": "Mariko Takahashi Royal Albert Hall In London[Live]",
+   "kind": "Album",
+   "date": "2021-12-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mariko-takahashi-royal-albert-hall-in-london-live/1595554776"
+    }
+   ]
+  },
+  {
+   "title": "Mariko Takahashi Live Premium 40 (with Henry Band)",
+   "kind": "Album",
+   "date": "2021-12-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mariko-takahashi-live-premium-40-with-henry-band/1595548475"
+    }
+   ]
+  },
+  {
+   "title": "Mariko Takahashi Live At Carnegie Hall N.Y.",
+   "kind": "Album",
+   "date": "2021-12-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mariko-takahashi-live-at-carnegie-hall-n-y/1595547452"
+    }
+   ]
+  },
+  {
+   "title": "Mariko Takahashi Friends Matsuri At Budokan[Live]",
+   "kind": "Album",
+   "date": "2021-12-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mariko-takahashi-friends-matsuri-at-budokan-live/1595555203"
+    }
+   ]
+  },
+  {
+   "title": "Mariko Takahashi \"Tip Top\" Hong Kong Special Version '97 (Live)",
+   "kind": "Album",
+   "date": "2021-12-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mariko-takahashi-tip-top-hong-kong-special-version-97-live/1595547961"
+    }
+   ]
+  },
+  {
+   "title": "Takahashi Senshuraku",
+   "kind": "Album",
+   "date": "2020-08-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/takahashi-senshuraku/1691042061"
+    }
+   ]
+  },
+  {
+   "title": "MariCovers tour'19",
+   "kind": "Album",
+   "date": "2019-09-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/maricovers-tour19/1479351229"
+    }
+   ]
+  },
+  {
+   "title": "MariCovers",
+   "kind": "Album",
+   "date": "2019-06-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/maricovers/1465564321"
+    }
+   ]
+  },
+  {
+   "title": "Katharsis tour'18",
+   "kind": "Album",
+   "date": "2018-10-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/katharsis-tour18/1436561890"
+    }
+   ]
+  },
+  {
+   "title": "Katharsis",
+   "kind": "Album",
+   "date": "2018-06-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/katharsis/1390980418"
+    }
+   ]
+  },
+  {
+   "title": "the best -STANDARDS-",
+   "kind": "Album",
+   "date": "2018-03-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-best-standards/1350398869"
+    }
+   ]
+  },
+  {
+   "title": "PRELUDE tour'17",
+   "kind": "Album",
+   "date": "2017-09-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/prelude-tour17/1281423585"
+    }
+   ]
+  },
+  {
+   "title": "Dramatic Best",
+   "kind": "Album",
+   "date": "2017-05-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dramatic-best/1237544921"
+    }
+   ]
+  },
+  {
+   "title": "infini tour'16 + Concert vol.1 1979 at Yomiuri Hall",
+   "kind": "Album",
+   "date": "2016-09-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/infini-tour16-concert-vol-1-1979-at-yomiuri-hall/1151281096"
+    }
+   ]
+  },
+  {
+   "title": "ClaChic2 -Hitohada Ondo-",
+   "kind": "Album",
+   "date": "2016-06-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/clachic2-hitohada-ondo/1114440834"
+    }
+   ]
+  },
+  {
+   "title": "ClaChic tour'15",
+   "kind": "Album",
+   "date": "2015-10-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/clachic-tour15/1048956760"
+    }
+   ]
+  },
+  {
+   "title": "ClaChic",
+   "kind": "Album",
+   "date": "2015-05-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/clachic/993599515"
+    }
+   ]
+  },
+  {
+   "title": "Adultica tour '14",
+   "kind": "Album",
+   "date": "2014-10-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/adultica-tour-14/928271731"
+    }
+   ]
+  },
+  {
+   "title": "Adultica-Ballad o Itsumo Tonari ni-",
+   "kind": "Album",
+   "date": "2014-06-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/adultica-ballad-o-itsumo-tonari-ni/879281428"
+    }
+   ]
+  },
+  {
+   "title": "出逢いに帰らせて<TV Size>",
+   "kind": "Single",
+   "date": "2013-07-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%87%BA%E9%80%A2%E3%81%84%E3%81%AB%E5%B8%B0%E3%82%89%E3%81%9B%E3%81%A6-tv-size-single/664995360"
+    }
+   ]
+  },
+  {
+   "title": "Takahashi 40 Nen Shin-Rokuon Ban[Anniversary Disc]",
+   "kind": "Album",
+   "date": "2013-06-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/takahashi-40-nen-shin-rokuon-ban-anniversary-disc/649787587"
+    }
+   ]
+  },
+  {
+   "title": "Takahashi 40 Nen",
+   "kind": "Album",
+   "date": "2013-06-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/takahashi-40-nen/773187530"
+    }
+   ]
+  },
+  {
+   "title": "Mariko Takahashi[Concert Vol.33 2009 [No Reason](Set List Studio Ver.)]",
+   "kind": "Album",
+   "date": "2013-03-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mariko-takahashi-concert-vol-33-2009-no-reason-set/323217447"
+    }
+   ]
+  },
+  {
+   "title": "No Reason 3 - Yogaku Omoi",
+   "kind": "Album",
+   "date": "2012-09-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/no-reason-3-yogaku-omoi/555622961"
+    }
+   ]
+  },
+  {
+   "title": "Superstar",
+   "kind": "Single",
+   "date": "2012-09-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/superstar-single/552314489"
+    }
+   ]
+  },
+  {
+   "title": "Besame Mucho",
+   "kind": "Single",
+   "date": "2012-09-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/besame-mucho-single/552348466"
+    }
+   ]
+  },
+  {
+   "title": "Soiree",
+   "kind": "Album",
+   "date": "2011-06-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/soiree/438878352"
+    }
+   ]
+  },
+  {
+   "title": "No Reason 2 -Motto Otoko Gokoro-",
+   "kind": "Album",
+   "date": "2010-05-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/no-reason-2-motto-otoko-gokoro/368707451"
+    }
+   ]
+  },
+  {
+   "title": "LIVE No Reason",
+   "kind": "Album",
+   "date": "2010-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/live-no-reason/385895619"
+    }
+   ]
+  },
+  {
+   "title": "No Reason -Otoko Gokoro-",
+   "kind": "Album",
+   "date": "2009-05-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/no-reason-otoko-gokoro/316537681"
+    }
+   ]
+  },
+  {
+   "title": "Mariko Takahashi[Concert Vol.32 2008 [Swing Heart](Set List Studio Ver.)]",
+   "kind": "Album",
+   "date": "2009-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mariko-takahashi-concert-vol-32-2008-swing-heart-set/318092871"
+    }
+   ]
+  },
+  {
+   "title": "Me o Mite Katare Koibitotachi yo",
+   "kind": "Single",
+   "date": "2008-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/me-o-mite-katare-koibitotachi-yo-single/1719571451"
+    }
+   ]
+  },
+  {
+   "title": "Orange(Single Version)",
+   "kind": "Album",
+   "date": "2007-12-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/orange-single-version/269673861"
+    }
+   ]
+  },
+  {
+   "title": "Stories-All Songs Requests-Vol.3",
+   "kind": "Album",
+   "date": "2007-09-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/stories-all-songs-requests-vol-3/1691041057"
+    }
+   ]
+  },
+  {
+   "title": "Stories All Songs Requests vol.2",
+   "kind": "Album",
+   "date": "2007-09-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/stories-all-songs-requests-vol-2/457820249"
+    }
+   ]
+  },
+  {
+   "title": "Stories All Songs Requests vol.1",
+   "kind": "Album",
+   "date": "2007-09-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/stories-all-songs-requests-vol-1/279397747"
+    }
+   ]
+  },
+  {
+   "title": "Fiesta",
+   "kind": "Album",
+   "date": "2006-06-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fiesta/154699088"
+    }
+   ]
+  },
+  {
+   "title": "Boku no Uso",
+   "kind": "Single",
+   "date": "2006-05-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/boku-no-uso-single/150763742"
+    }
+   ]
+  },
+  {
+   "title": "The Best -New Edition-",
+   "kind": "Album",
+   "date": "2004-11-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-best-new-edition/156144327"
+    }
+   ]
+  },
+  {
+   "title": "Cinema",
+   "kind": "Album",
+   "date": "2004-05-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cinema/156187557"
+    }
+   ]
+  },
+  {
+   "title": "Ballads II",
+   "kind": "Album",
+   "date": "2003-09-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ballads-ii/1037975928"
+    }
+   ]
+  },
+  {
+   "title": "Ballads",
+   "kind": "Album",
+   "date": "2003-09-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ballads/1037974635"
+    }
+   ]
+  },
+  {
+   "title": "Method",
+   "kind": "Album",
+   "date": "2003-06-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/method/155886305"
+    }
+   ]
+  },
+  {
+   "title": "Time of Love",
+   "kind": "Album",
+   "date": "2002-05-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/time-of-love/155883461"
+    }
+   ]
+  },
+  {
+   "title": "Musee",
+   "kind": "Album",
+   "date": "2000-05-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/musee/155881020"
+    }
+   ]
+  },
+  {
+   "title": "Two for Nine",
+   "kind": "Album",
+   "date": "1999-05-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/two-for-nine/156103516"
+    }
+   ]
+  },
+  {
+   "title": "Tip Top",
+   "kind": "Album",
+   "date": "1997-09-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tip-top/155875856"
+    }
+   ]
+  },
+  {
+   "title": "Ripple",
+   "kind": "Album",
+   "date": "1996-05-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ripple/155872790"
+    }
+   ]
+  },
+  {
+   "title": "Pure Connection",
+   "kind": "Album",
+   "date": "1995-04-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/pure-connection/155871657"
+    }
+   ]
+  },
+  {
+   "title": "Couplet",
+   "kind": "Album",
+   "date": "1994-09-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/couplet/156097553"
+    }
+   ]
+  },
+  {
+   "title": "Verse",
+   "kind": "Album",
+   "date": "1993-09-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/verse/156463612"
+    }
+   ]
+  },
+  {
+   "title": "Lady Coast",
+   "kind": "Album",
+   "date": "1992-08-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lady-coast/155731602"
+    }
+   ]
+  },
+  {
+   "title": "Triad",
+   "kind": "Album",
+   "date": "1992-07-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/triad/155723473"
+    }
+   ]
+  },
+  {
+   "title": "Tenderness",
+   "kind": "Album",
+   "date": "1992-07-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tenderness/168333291"
+    }
+   ]
+  },
+  {
+   "title": "Sunny Afternoon",
+   "kind": "Album",
+   "date": "1992-07-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sunny-afternoon/156281528"
+    }
+   ]
+  },
+  {
+   "title": "Pretend",
+   "kind": "Album",
+   "date": "1992-07-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/pretend/156315182"
+    }
+   ]
+  },
+  {
+   "title": "Monologue",
+   "kind": "Album",
+   "date": "1992-07-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/monologue/156444782"
+    }
+   ]
+  },
+  {
+   "title": "Mellow Lips",
+   "kind": "Album",
+   "date": "1992-07-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mellow-lips/1691040787"
+    }
+   ]
+  },
+  {
+   "title": "Lovendow",
+   "kind": "Album",
+   "date": "1992-07-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lovendow/156302406"
+    }
+   ]
+  },
+  {
+   "title": "Hitori Aruki",
+   "kind": "Album",
+   "date": "1992-07-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hitori-aruki/154696192"
+    }
+   ]
+  },
+  {
+   "title": "Garland",
+   "kind": "Album",
+   "date": "1992-07-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/garland/155723390"
+    }
+   ]
+  },
+  {
+   "title": "Forest",
+   "kind": "Album",
+   "date": "1992-07-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/forest/156884713"
+    }
+   ]
+  },
+  {
+   "title": "Eternally",
+   "kind": "Album",
+   "date": "1992-07-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/eternally/156307898"
+    }
+   ]
+  },
+  {
+   "title": "Dear",
+   "kind": "Album",
+   "date": "1992-07-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dear/155722937"
+    }
+   ]
+  },
+  {
+   "title": "BLUESette",
+   "kind": "Album",
+   "date": "1992-07-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bluesette/1691040764"
+    }
+   ]
+  },
+  {
+   "title": "After Hours",
+   "kind": "Album",
+   "date": "1992-07-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/after-hours/155723067"
+    }
+   ]
+  },
+  {
+   "title": "Sweet  Journey",
+   "kind": "Album",
+   "date": "1991-09-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sweet-journey/155731181"
+    }
+   ]
+  },
+  {
+   "title": "Fantasia",
+   "kind": "Album",
+   "date": "1990-09-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fantasia/155749721"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/061wx7ayIPhKImKfURbWxU"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/150763744"
+  }
+ ],
  "updated": "2026-12-17",
- "deezer_tried": "2026-12-17"
+ "deezer_tried": "2026-12-17",
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051745e36e5db5657957fbb3b1bf2",
+ "tracks": {
+  "1843825416": [
+   "桃色吐息 Remixed by yoshimi"
+  ],
+  "1843824774": [
+   "桃色吐息 Remixed by tadashi nambu"
+  ],
+  "1843825217": [
+   "桃色吐息 Remixed by Woodruff"
+  ],
+  "1843825504": [
+   "桃色吐息 Remixed by Toshihiro"
+  ],
+  "1843825412": [
+   "桃色吐息 Remixed by The Otak"
+  ],
+  "1843825248": [
+   "桃色吐息 Remixed by SWING"
+  ],
+  "1843825527": [
+   "桃色吐息 Remixed by S'capade"
+  ],
+  "1843824984": [
+   "桃色吐息 Remixed by Nel Gabriel"
+  ],
+  "1843825368": [
+   "桃色吐息 Remixed by Love Suplex"
+  ],
+  "1843824784": [
+   "桃色吐息 Remixed by Kalungi Kungoma"
+  ],
+  "1843825238": [
+   "桃色吐息 Remixed by Honey_B"
+  ],
+  "1843825167": [
+   "桃色吐息 Remixed by GIRA MUNDO"
+  ],
+  "1843825239": [
+   "桃色吐息 Remixed by Erenshisuto"
+  ],
+  "1840830799": [
+   "あなたの空を翔びたい (LIVE)",
+   "桃色吐息 (LIVE)",
+   "MC1 (LIVE)",
+   "蜃気楼 (LIVE)",
+   "五番街のマリーへ (LIVE)",
+   "OLD TIME JAZZ (LIVE)",
+   "Stardust (LIVE)",
+   "Unforgettable (LIVE)",
+   "遥かな人へ (LIVE)",
+   "はがゆい唇 (LIVE)",
+   "雲母の波 (LIVE)",
+   "旅の宿 (LIVE)",
+   "時の過ぎゆくままに (LIVE)",
+   "GLORIA (LIVE)",
+   "真っ白いシャツ～Lonely girl Lonely boy (LIVE)",
+   "Heart Breaker ―波紋の渦― (LIVE)",
+   "無伴奏 (LIVE)",
+   "フレンズ (LIVE)",
+   "グランパ (LIVE)",
+   "MC2 (LIVE)",
+   "ごめんね… (LIVE)",
+   "for you... (LIVE)",
+   "別れの朝 (LIVE)",
+   "MC3 (LIVE)",
+   "ジョニィへの伝言 (LIVE)",
+   "ランナー (LIVE)"
+  ],
+  "1770193381": [
+   "あなたの空を翔びたい",
+   "桃色吐息",
+   "蜃気楼",
+   "五番街のマリーへ",
+   "OLD TIME JAZZ",
+   "Stardust <from LIVE ClaChic>",
+   "Unforgettable",
+   "遥かな人へ",
+   "はがゆい唇",
+   "雲母の波",
+   "旅の宿",
+   "時の過ぎゆくままに",
+   "GLORIA",
+   "真っ白いシャツ～Lonely girl Lonely boy",
+   "Heart Breaker -波紋の渦-",
+   "無伴奏",
+   "フレンズ<Prelude version>",
+   "グランパ",
+   "ごめんね…",
+   "for you...",
+   "別れの朝",
+   "ジョニィへの伝言",
+   "ランナー"
+  ],
+  "1672907896": [
+   "ありがとう (LIVE)",
+   "遥かな人へ (LIVE)",
+   "MC1 (LIVE)",
+   "ジョニィへの伝言 (LIVE)",
+   "五番街のマリーへ (LIVE)",
+   "陽かげりの街 (LIVE)",
+   "桃色吐息 (LIVE)",
+   "ごめんね・・・ (LIVE)",
+   "OLD TIME JAZZ (LIVE)",
+   "Unforgettable (LIVE)",
+   "EVERYTIME I FEEL YOUR HEART ―君と生きたい― (LIVE)",
+   "You don't know what love is (LIVE)",
+   "やさしい夢 (LIVE)",
+   "はがゆい唇 (LIVE)",
+   "フレンズ (LIVE)",
+   "オレンヂ (LIVE)",
+   "この気分が好きよ (LIVE)",
+   "アナタの横顔 (LIVE)",
+   "for you... (LIVE)",
+   "海色の風 ～君住む場所へ～ (LIVE)",
+   "グランパ (LIVE)",
+   "MC2 (LIVE)",
+   "The Road (LIVE)",
+   "別れの朝 (LIVE)"
+  ],
+  "1672907813": [
+   "桃色吐息",
+   "for you...",
+   "グランパ",
+   "はがゆい唇",
+   "ごめんね・・・",
+   "あなたの空を翔びたい",
+   "五番街のマリーへ",
+   "ジョニィへの伝言",
+   "遥かな人へ",
+   "フレンズ",
+   "陽かげりの街",
+   "流れる…",
+   "ハッピーエンドは金庫の中",
+   "蜃気楼",
+   "ランナー"
+  ],
+  "1604288948": [
+   "ありがとう",
+   "遥かな人へ",
+   "ジョニィへの伝言",
+   "五番街のマリーへ",
+   "陽かげりの街",
+   "桃色吐息",
+   "ごめんね…",
+   "OLD TIME JAZZ",
+   "Unforgettable",
+   "EVERYTIME I FEEL YOUR HEART -君と生きたい-",
+   "やさしい夢",
+   "はがゆい唇",
+   "フレンズ",
+   "オレンヂ (SINGLE VERSION)",
+   "この気分が好きよ",
+   "for you...",
+   "アナタの横顔",
+   "愛する人へのメッセージ",
+   "海色の風 ～君住む場所へ～",
+   "グランパ",
+   "The Road"
+  ],
+  "1595554776": [
+   "Introduction[LIVE]",
+   "SCENE1/BGM:そっと・・・Lovin' you[LIVE]",
+   "帰り道を教えてよ[LIVE]",
+   "あなたの空を翔びたい[LIVE]",
+   "ジョニィへの伝言[LIVE]",
+   "桃色吐息[LIVE]",
+   "水の吐息[LIVE]",
+   "SCENE2/BGM:Sweet Pageから相棒へ[LIVE]",
+   "そっと・・・Lovin' you[LIVE]",
+   "遥かな人へ[LIVE]",
+   "Sincerely[LIVE]",
+   "OLD TIME JAZZ[LIVE]",
+   "SCENE3/BGM:泣かせないでよ～不思議な鳥(inst) [LIVE]",
+   "ノンフィクション[LIVE]",
+   "息もできないキスをして[LIVE]",
+   "STOP MY LOVE[LIVE]",
+   "はがゆい唇[LIVE]",
+   "for you...[LIVE]",
+   "五番街のマリーへ[LIVE]",
+   "SCENE4/BGM:そっと・・・Lovin' you(inst) [LIVE]",
+   "グレート・ブルー[LIVE]",
+   "ランナー[LIVE]"
+  ],
+  "1595548475": [
+   "オープニング[LIVE]",
+   "ジョニィへの伝言[LIVE]",
+   "五番街のマリーへ[LIVE]",
+   "陽かげりの街[LIVE]",
+   "ハート&ハード ～時には強く時には優しく[LIVE]",
+   "はがゆい唇[LIVE]",
+   "枯れない花[LIVE]",
+   "So in Love[LIVE]",
+   "遥かな人へ[LIVE]",
+   "アナタの横顔[LIVE]",
+   "OLD TIME JAZZ[LIVE]",
+   "for you...[LIVE]",
+   "Another Tomorrow[LIVE]",
+   "桃色吐息[LIVE]",
+   "ヒ・ラ・ヒ・ラ淫ら[LIVE]",
+   "ラスト・メール[LIVE]",
+   "真っ白いシャツ～Lonely girl Lonely boy[LIVE]",
+   "My Heart New York City[LIVE]",
+   "無伴奏[LIVE]",
+   "心のメッセージ[LIVE]",
+   "グランパ[LIVE]",
+   "ごめんね…[LIVE]",
+   "ありがとう[LIVE]",
+   "エンディング[LIVE]"
+  ],
+  "1595547452": [
+   "Introduction/BGM:五番街のマリーへ(inst) [LIVE]",
+   "Overture:Tchaikovsky Serenade 1st Movement[LIVE]",
+   "グランパ[LIVE]",
+   "あなたの空を翔びたい[LIVE]",
+   "とまどい小夜曲[LIVE]",
+   "五番街のマリーへ[LIVE]",
+   "New York, New York[LIVE]",
+   "水の吐息[LIVE]",
+   "Sincerely[LIVE]",
+   "Sentimental Journey[LIVE]",
+   "HENRY BAND QUIMBARA[LIVE]",
+   "STOP MY LOVE[LIVE]",
+   "はがゆい唇[LIVE]",
+   "桃色吐息[LIVE]",
+   "for you...[LIVE]",
+   "ジョニィへの伝言[LIVE]",
+   "漂流者へ[LIVE]",
+   "THANKS[LIVE]",
+   "Ending/BGM:My Heart New York City[LIVE]"
+  ],
+  "1595555203": [
+   "オープニング[LIVE]",
+   "涙の街角[LIVE]",
+   "あなたの空を翔びたい[LIVE]",
+   "遥かな人へ[LIVE]",
+   "君の海に[LIVE]",
+   "はがゆい唇[LIVE]",
+   "桃色吐息[LIVE]",
+   "ごめんね…[LIVE]",
+   "for you...[LIVE]",
+   "ハッピーエンドは金庫の中[LIVE]",
+   "UNFORGETTABLE ～Moon Light Serenade[LIVE]",
+   "THANKS[LIVE]",
+   "Excuse me[LIVE]",
+   "STOP MY LOVE[LIVE]",
+   "水の吐息[LIVE]",
+   "フレンズ[LIVE]",
+   "グランパ[LIVE]",
+   "無伴奏[LIVE]",
+   "ランナー[LIVE]",
+   "エンディング・フレンズ[LIVE]"
+  ],
+  "1595547961": [
+   "OPENING OVERTURE[LIVE]",
+   "ハッピーエンドは金庫の中[LIVE]",
+   "ヒ・ラ・ヒ・ラ淫ら[LIVE]",
+   "SCENE1/BGM:もうちょっと見つめて[LIVE]",
+   "君の海に[LIVE]",
+   "はがゆい唇[LIVE]",
+   "遥かな人へ[LIVE]",
+   "五番街のマリーへ[LIVE]",
+   "桃色吐息[LIVE]",
+   "軌道[LIVE]",
+   "フレンズ[LIVE]",
+   "HENRY BAND PLAY'97[LIVE]",
+   "SCENE2/BGM:不幸せになんか[LIVE]",
+   "背中から撃たないで[LIVE]",
+   "STOP MY LOVE[LIVE]",
+   "ごめんね…[LIVE]",
+   "for you...[LIVE]",
+   "グランパ[LIVE]",
+   "無伴奏[LIVE]",
+   "海色の風 ～君住む場所へ～[LIVE]",
+   "Ending/BGM:海色の風 ～君住む場所へ～(inst) [LIVE]"
+  ],
+  "1691042061": [
+   "別れの朝",
+   "ジョニィへの伝言",
+   "五番街のマリーへ",
+   "教会へ行く",
+   "わが町は…",
+   "陽かげりの街",
+   "メリーゴーラウンド",
+   "恋人たちの時間",
+   "あなたの空を翔びたい",
+   "YOU'RE SO FAR AWAY",
+   "おいでサマー・ホリディ",
+   "夢ゆらり",
+   "誕生日",
+   "ハート&ハード ～時には強く時には優しく",
+   "素足が似合う街で",
+   "アフロディーテ",
+   "Mary's Song",
+   "ランナー",
+   "裏窓",
+   "Brown Joe",
+   "THANKS",
+   "for you...",
+   "STOP MY LOVE",
+   "漂流者へ",
+   "OLD TIME JAZZ",
+   "桃色吐息",
+   "HEART",
+   "ジュン",
+   "蜃気楼",
+   "ノンフィクション",
+   "グランパ",
+   "虹の水",
+   "悲しまないで",
+   "ヒ・ラ・ヒ・ラ淫ら",
+   "ノスタルジア again",
+   "流れる…",
+   "はがゆい唇",
+   "Sincerely",
+   "My Heart New York City",
+   "遥かな人へ",
+   "そっと…Lovin' you",
+   "心のメッセージ",
+   "So in Love",
+   "ごめんね…",
+   "ハッピーエンドは金庫の中",
+   "無伴奏",
+   "不幸せになんか",
+   "海色の風 ～君住む場所へ～",
+   "フレンズ",
+   "Come Prima ～出逢った頃のように～",
+   "far away",
+   "say my name",
+   "ときめいて空に",
+   "連絡",
+   "真っ白いシャツ～Lonely girl Lonely boy",
+   "You turned to wind",
+   "淡き恋人",
+   "そばにきて",
+   "コバルトの海",
+   "目を見て語れ 恋人たちよ",
+   "ありがとう",
+   "The Road",
+   "出逢いに帰らせて",
+   "雲母の波",
+   "逢いにゆくよ",
+   "やさしい夢",
+   "愛する人へのメッセージ"
+  ],
+  "1479351229": [
+   "桃色吐息",
+   "逢いにゆくよ",
+   "キレイな女",
+   "crazy for you -愛しすぎて-",
+   "Silent Love",
+   "Mary's Song",
+   "祭りばやしが終わるまで",
+   "訪れ",
+   "ごめんね…",
+   "EVERYTIME I FEEL YOUR HEART ―君と生きたい―",
+   "この気分が好きよ",
+   "オレンヂ",
+   "ハッピーエンドは金庫の中",
+   "Heart Breaker -波紋の渦-",
+   "はがゆい唇",
+   "for you...",
+   "BAD BOY",
+   "グランパ",
+   "ジョニィへの伝言",
+   "アナタの横顔",
+   "far away"
+  ],
+  "1465564321": [
+   "MY CITY LIGHTS",
+   "サンライズ・サンセット",
+   "訪れ",
+   "アフロディーテ",
+   "BAD BOY",
+   "この気分が好きよ",
+   "小さなわたし",
+   "祭りばやしが終わるまで",
+   "黄昏の街から",
+   "忘れない",
+   "Mary's Song"
+  ],
+  "1436561890": [
+   "帰り道を教えてよ",
+   "流れる…",
+   "教会へ行く",
+   "五番街のマリーへ",
+   "ジョニィへの伝言",
+   "陽かげりの街",
+   "逢いにゆくよ",
+   "カリソメ",
+   "コバルトの海",
+   "桃色吐息",
+   "ごめんね…",
+   "雲母の波",
+   "追憶",
+   "ヒ・ラ・ヒ・ラ淫ら",
+   "勝手にしやがれ",
+   "酒と泪と男と女",
+   "はがゆい唇",
+   "for you...",
+   "グランパ",
+   "約束",
+   "あなたの空を翔びたい",
+   "アナタの横顔",
+   "海色の風 ～君住む場所へ～"
+  ],
+  "1390980418": [
+   "追憶",
+   "カリソメ",
+   "キレイな女",
+   "雲母の波",
+   "逢いにゆくよ",
+   "サンタマリアの青",
+   "黄昏motif",
+   "Gracias",
+   "ミントの靴音",
+   "あの恋",
+   "約束"
+  ],
+  "1350398869": [
+   "桃色吐息",
+   "連絡",
+   "ランナー",
+   "遥かな人へ",
+   "ハート&ハード ～時には強く時には優しく",
+   "出逢いに帰らせて",
+   "枯れない花",
+   "蜃気楼",
+   "無伴奏",
+   "恋ことば",
+   "貴方が生きたLove Song with 玉置浩二",
+   "say my name",
+   "Painter ～アグリジェントへ戻りたい",
+   "オレンヂ",
+   "アナタの横顔",
+   "for you...",
+   "グランパ",
+   "はがゆい唇",
+   "ジュン",
+   "あなたの空を翔びたい",
+   "my little song (english version)",
+   "ありがとう",
+   "そっと・・・Lovin' you",
+   "ごめんね…",
+   "テンダネス",
+   "君の海に",
+   "ハッピーエンドは金庫の中",
+   "幸せのかたち",
+   "フレンズ",
+   "ワンダフルナイト cinema",
+   "ジョニィへの伝言",
+   "五番街のマリーへ",
+   "別れの朝",
+   "教会へ行く",
+   "酒と泪と男と女",
+   "ルビーの指環",
+   "時間よ止まれ",
+   "Mr.サマータイム",
+   "いっそセレナーデ",
+   "SWEET MEMORIES",
+   "Superstar",
+   "GLORIA",
+   "勝手にしやがれ",
+   "ワインレッドの心",
+   "襟裳岬",
+   "黄昏のビギン",
+   "Imagine",
+   "時の過ぎゆくままに",
+   "夢の途中",
+   "New York State of Mind"
+  ],
+  "1281423585": [
+   "裏窓",
+   "Silent Love",
+   "ごめんね…",
+   "黄昏人",
+   "幸せのかたち",
+   "君の海に",
+   "ジョニィへの伝言",
+   "五番街のマリーへ",
+   "夢の途中",
+   "ワインレッドの心",
+   "アナタの横顔",
+   "そばにきて",
+   "オレンヂ",
+   "ハッピーエンドは金庫の中",
+   "ラスト・メール",
+   "桃色吐息",
+   "無伴奏",
+   "はがゆい唇",
+   "フレンズ<Prelude version>",
+   "ありがとう",
+   "for you...",
+   "グランパ",
+   "ランナー"
+  ],
+  "1237544921": [
+   "もしかしたら",
+   "愛はルフラン",
+   "come back to me ～フラワーホテルの女客",
+   "祭りばやしが終わるまで",
+   "もいちどロマンス ～街角物語",
+   "蜃気楼",
+   "黄昏人",
+   "十六夜",
+   "TRUE",
+   "戦士の休息",
+   "はがゆい唇",
+   "想い出はひかりの中",
+   "不思議な鳥",
+   "涙の街角",
+   "ごめんね…",
+   "君の海に",
+   "フレンズ",
+   "幸せのかたち",
+   "スフィア",
+   "枯れない花",
+   "淡き恋人",
+   "オレンヂ (SINGLE VERSION)",
+   "目を見て語れ 恋人たちよ",
+   "この蒼い地球のように",
+   "出逢いに帰らせて",
+   "フレンズ<Prelude version>"
+  ],
+  "1151281096": [
+   "もうちょっと見つめて",
+   "遥かな人へ",
+   "五番街のマリーへ",
+   "死ぬまで一緒に",
+   "Mr.サマータイム",
+   "襟裳岬",
+   "My Heart New York City",
+   "ごめんね…",
+   "はがゆい唇",
+   "OLD TIME JAZZ",
+   "EVERYTIME I FEEL YOUR HEART -君と生きたい-",
+   "君に会いたい",
+   "メロンの気持",
+   "時の過ぎゆくままに",
+   "Heart Breaker -波紋の渦-",
+   "フレンズ",
+   "グランパ",
+   "for you...",
+   "桃色吐息",
+   "アナタの横顔",
+   "海色の風 ～君住む場所へ～",
+   "陽かげりの街(Concert vol.1 1979 at よみうりホール) (Live)",
+   "ジョニィへの伝言(Concert vol.1 1979 at よみうりホール) (Live)",
+   "あなたの空を翔びたい(Concert vol.1 1979 at よみうりホール) (Live)",
+   "おいでサマー・ホリディ(Concert vol.1 1979 at よみうりホール) (Live)",
+   "竹田の子守唄(Concert vol.1 1979 at よみうりホール) (Live)"
+  ],
+  "1114440834": [
+   "君に会いたい",
+   "Mr.サマータイム",
+   "天使の誘惑",
+   "襟裳岬",
+   "思案橋ブルース",
+   "死ぬまで一緒に",
+   "メロンの気持",
+   "さらば恋人",
+   "いとしのエリー",
+   "白いサンゴ礁",
+   "瞳はダイアモンド",
+   "くちなしの花",
+   "New York State of Mind",
+   "黒いオルフェ",
+   "My Heart New York City"
+  ],
+  "1048956760": [
+   "雨に咲く花",
+   "黄昏のビギン",
+   "旅の宿",
+   "五番街のマリーへ",
+   "桃色吐息",
+   "ブルースを聞かせて",
+   "Sincerely",
+   "涙もろいペギー",
+   "Pocketful of Rainbows",
+   "素足のボレロ",
+   "GLORIA",
+   "虹の水",
+   "Painter ～アグリジェントへ戻りたい",
+   "目を見て語れ 恋人たちよ",
+   "はがゆい唇",
+   "for you...",
+   "グランパ",
+   "ごめんね…",
+   "アナタの横顔",
+   "酒と泪と男と女",
+   "家へ帰ろう"
+  ],
+  "993599515": [
+   "酒と泪と男と女",
+   "雨に咲く花",
+   "旅の宿",
+   "夢の途中",
+   "想い出まくら",
+   "バス・ストップ",
+   "黄昏のビギン",
+   "遠くへ行きたい",
+   "明日になれば",
+   "ふれあい",
+   "川は流れる",
+   "家へ帰ろう",
+   "Would I Love You (Love You, Love You)",
+   "Pocketful of Rainbows"
+  ],
+  "928271731": [
+   "YOU'RE SO FAR AWAY",
+   "軌道",
+   "恋する瞳",
+   "ジョニィへの伝言",
+   "五番街のマリーへ",
+   "別れの朝",
+   "はがゆい唇",
+   "愛のAxel",
+   "Romantic Puzzle",
+   "出逢いに帰らせて",
+   "涙の街角",
+   "漂流者へ",
+   "ノンフィクション",
+   "soy cantante",
+   "浪漫詩人",
+   "DJがいつもかけるうた",
+   "桃色吐息",
+   "グランパ",
+   "for you...",
+   "遥かな人へ",
+   "アナタの横顔",
+   "ごめんね…",
+   "far away"
+  ],
+  "879281428": [
+   "Romantic Puzzle",
+   "愛のAxel",
+   "砂漠の館",
+   "YOU'RE SO FAR AWAY",
+   "幸せ涙cry",
+   "DJがいつもかけるうた",
+   "キミ",
+   "出逢いに帰らせて",
+   "向日葵",
+   "道しるべ",
+   "for you...(2013 LIVE ver.)"
+  ],
+  "664995360": [
+   "出逢いに帰らせて<TV Size>"
+  ],
+  "649787587": [
+   "陽かげりの街 self",
+   "ネイチャーBOY self",
+   "桃色吐息 self",
+   "五番街のマリーへ〔FIFTH AVENUE〕 self",
+   "そっと・・・Lovin' you self",
+   "心のメッセージ self",
+   "アナタの横顔",
+   "メモワール～君がくれた未来"
+  ],
+  "773187530": [
+   "ジョニィへの伝言",
+   "五番街のマリーへ",
+   "別れの朝",
+   "あなたの空を翔びたい",
+   "アフロディーテ (モノローグ Version)",
+   "for you...(アルバムヴァージョン)",
+   "桃色吐息",
+   "グランパ",
+   "はがゆい唇",
+   "Sincerely",
+   "ごめんね…",
+   "海色の風 ～君住む場所へ～",
+   "フレンズ",
+   "連絡",
+   "ラスト・メール",
+   "The Road",
+   "裏窓",
+   "THANKS",
+   "涙もろいペギー",
+   "STOP MY LOVE",
+   "想い出の“SENZALA”",
+   "ジュン",
+   "ブルースを聞かせて",
+   "ノスタルジア again",
+   "EVERYTIME I FEEL YOUR HEART -君と生きたい-",
+   "CHESS",
+   "待ちきれない",
+   "遥かな人へ",
+   "彼女",
+   "向日葵",
+   "say my name",
+   "LIFE",
+   "陽かげりの街 self",
+   "ネイチャーBOY self",
+   "桃色吐息 self",
+   "五番街のマリーへ〔FIFTH AVENUE〕 self",
+   "そっと・・・Lovin' you self",
+   "心のメッセージ self",
+   "アナタの横顔",
+   "メモワール～君がくれた未来"
+  ],
+  "323217447": [
+   "TEAR",
+   "桃色吐息",
+   "蜃気楼",
+   "君といつまでも",
+   "恋心(L'AMOUR C'EST POUR RIEN)",
+   "サヨナラCOLOR",
+   "別れの朝",
+   "陽かげりの街",
+   "ジョニィへの伝言",
+   "はがゆい唇",
+   "涙もろいペギー",
+   "遥かな人へ",
+   "無伴奏",
+   "勝手にしやがれ",
+   "ラスト・メール",
+   "GLORIA",
+   "浪漫詩人",
+   "NOT SO BAD",
+   "グランパ",
+   "for you...",
+   "ワインレッドの心",
+   "ごめんね…",
+   "ランナー"
+  ],
+  "555622961": [
+   "Superstar",
+   "Besame Mucho",
+   "Smile",
+   "Imagine",
+   "Do Right Woman, Do Right Man",
+   "Quien Sera (Sway)",
+   "The End of the World",
+   "Love Letters",
+   "Oh! Carol",
+   "Unforgettable",
+   "Danny Boy",
+   "Johnny Guitar"
+  ],
+  "552314489": [
+   "Superstar"
+  ],
+  "552348466": [
+   "Besame Mucho"
+  ],
+  "438878352": [
+   "MUSEの誘い",
+   "ありがとう",
+   "この蒼い地球のように",
+   "Hold me, Rain～雨に抱かれて",
+   "Frustration",
+   "LIFE",
+   "目を見て語れ 恋人たちよ",
+   "Feliz",
+   "黄昏",
+   "夕暮れ星",
+   "The Road",
+   "明日へ…"
+  ],
+  "368707451": [
+   "時間よ止まれ",
+   "空に星があるように",
+   "ブルー・シャトウ",
+   "人間の証明のテーマ",
+   "もう君がいない",
+   "ネグレスコ・ホテル",
+   "例えば君の事",
+   "マイレディー",
+   "恋人",
+   "ルビーの指環",
+   "風のエオリア",
+   "鷲と鷹",
+   "奏(かなで)"
+  ],
+  "385895619": [
+   "桃色吐息『LIVE No Reason』",
+   "君といつまでも『LIVE No Reason』",
+   "別れの朝～陽かげりの街～五番街のマリーへ『LIVE No Reason』",
+   "はがゆい唇『LIVE No Reason』",
+   "勝手にしやがれ『LIVE No Reason』",
+   "グランパ『LIVE No Reason』",
+   "for you...『LIVE No Reason』",
+   "ワインレッドの心『LIVE No Reason』",
+   "ごめんね…『LIVE No Reason』",
+   "ランナー『LIVE No Reason』"
+  ],
+  "316537681": [
+   "ワインレッドの心",
+   "見上げてごらん夜の星を",
+   "ロビンソン",
+   "Everlasting Love",
+   "あいつ",
+   "勝手にしやがれ",
+   "サヨナラCOLOR",
+   "君といつまでも",
+   "桜",
+   "恋心(L'AMOUR C'EST POUR RIEN)",
+   "結詞"
+  ],
+  "318092871": [
+   "流れる…",
+   "遥かな人へ",
+   "ジョニィへの伝言",
+   "五番街のマリーへ",
+   "はがゆい唇",
+   "桃色吐息",
+   "NOT SO BAD",
+   "迷い鳩のように",
+   "My Heart New York City",
+   "ヒ・ラ・ヒ・ラ淫ら",
+   "多重人格",
+   "万華鏡 ～without you",
+   "オレンヂ (SINGLE VERSION)",
+   "真っ白いシャツ～Lonely girl Lonely boy",
+   "for you...",
+   "ワンダフルナイト cinema",
+   "ごめんね…",
+   "目を見て語れ 恋人たちよ",
+   "グランパ",
+   "far away"
+  ],
+  "1719571451": [
+   "目を見て語れ 恋人たちよ",
+   "NOT SO BAD",
+   "明日に架ける橋 (Live)"
+  ],
+  "269673861": [
+   "オレンヂ (SINGLE VERSION)",
+   "コバルトの海"
+  ],
+  "1691041057": [
+   "ランナー",
+   "水の吐息",
+   "涙の街角",
+   "海色の風 ～君住む場所へ～",
+   "Silent Love",
+   "THANKS",
+   "夜明けのララバイ (LOVENDOW Version)",
+   "心閉ざさないで",
+   "恋する瞳 (ETERNALLY Version)",
+   "サンライズ・サンセット",
+   "愛し方を間違えて",
+   "十六夜(じゅうろくや)",
+   "色のたより",
+   "漂流者へ",
+   "無伴奏",
+   "crazy for you -愛しすぎて-",
+   "スフィア"
+  ],
+  "457820249": [
+   "ジョニィへの伝言",
+   "恋ことば",
+   "そっと…Lovin' you",
+   "君の海に",
+   "OLD TIME JAZZ",
+   "幸せのかたち",
+   "とまどい小夜曲(セレナーデ)",
+   "そばにきて",
+   "ハッピーエンドは金庫の中",
+   "ハート&ハード ～時には強く時には優しく",
+   "テンダネス",
+   "陽かげりの街",
+   "僕の嘘",
+   "枯れない花",
+   "真昼の別れ",
+   "Sincerely",
+   "アフロディーテ (モノローグ Version)"
+  ],
+  "279397747": [
+   "for you...",
+   "ごめんね…",
+   "グランパ",
+   "はがゆい唇",
+   "淡き恋人",
+   "桃色吐息",
+   "ジュン",
+   "五番街のマリーへ",
+   "あなたの空を翔びたい",
+   "万華鏡 ～without you",
+   "遥かな人へ",
+   "オレンヂ",
+   "フレンズ",
+   "ヒ・ラ・ヒ・ラ淫ら",
+   "Heart Breaker -波紋の渦-",
+   "ラスト・メール"
+  ],
+  "154699088": [
+   "淡き恋人",
+   "僕の嘘",
+   "オレンヂ",
+   "そばにきて",
+   "哀愁の島",
+   "engage",
+   "可笑しなしあわせ",
+   "my Singer",
+   "やさしい指",
+   "時間(とき)のそよ風"
+  ],
+  "150763742": [
+   "僕の嘘",
+   "engage"
+  ],
+  "156144327": [
+   "桃色吐息",
+   "連絡",
+   "ランナー",
+   "遥かな人へ",
+   "ハート&ハード ～時には強く時には優しく",
+   "テンダネス",
+   "枯れない花",
+   "蜃気楼",
+   "無伴奏",
+   "恋ことば",
+   "貴方が生きたLove Song with 玉置浩二",
+   "say my name",
+   "グランパ",
+   "for you...",
+   "とまどい小夜曲(セレナーデ)",
+   "漂流者へ",
+   "はがゆい唇",
+   "ジュン",
+   "あなたの空を翔びたい",
+   "真昼の別れ",
+   "水の吐息",
+   "そっと…Lovin' you",
+   "ごめんね…",
+   "心閉ざさないで",
+   "君の海に",
+   "ハッピーエンドは金庫の中",
+   "幸せのかたち",
+   "フレンズ",
+   "ワンダフルナイト cinema",
+   "ジョニィへの伝言",
+   "五番街のマリーへ",
+   "別れの朝"
+  ],
+  "156187557": [
+   "心閉ざさないで",
+   "真っ白いシャツ～Lonely girl Lonely boy",
+   "Rainy street",
+   "夢って",
+   "月のダンス",
+   "色のたより",
+   "You turned to wind",
+   "my life",
+   "ワンダフルナイト cinema"
+  ],
+  "1037975928": [
+   "そばにきて",
+   "彼女",
+   "僕の嘘",
+   "素足のボレロ",
+   "ごめんね…",
+   "心のメッセージ",
+   "ジュン",
+   "グレート・ブルー",
+   "OLD TIME JAZZ",
+   "far away",
+   "心閉ざさないで",
+   "涙もろいペギー",
+   "for you...",
+   "ワンダフルナイト cinema"
+  ],
+  "1037974635": [
+   "とまどい小夜曲(セレナーデ)",
+   "そっと…Lovin' you",
+   "ごめんね…",
+   "貴方が生きたLove Song with 玉置浩二",
+   "THANKS",
+   "ランナー",
+   "EVERYTIME I FEEL YOUR HEART -君と生きたい-",
+   "フレンズ",
+   "for you... (Dear Version)",
+   "幸せのかたち",
+   "枯れない花",
+   "テンダネス",
+   "連絡",
+   "無伴奏",
+   "My Heart New York City",
+   "漂流者へ"
+  ],
+  "155886305": [
+   "真昼の別れ",
+   "連絡",
+   "Triangle",
+   "never my love",
+   "ラスト・メール",
+   "それから… ～Marieと海～",
+   "soy cantante",
+   "貴方がいる",
+   "プロポーズ"
+  ],
+  "155883461": [
+   "枯れない花",
+   "去る者は日々に疎し ~Out of sight, out of mind",
+   "Traffic~混雑",
+   "夜明けのミスト",
+   "say my name ~心をニュートラル~",
+   "電話",
+   "スフイア",
+   "街角",
+   "バイバイ",
+   "ときめいて空に",
+   "別れの朝",
+   "say my name"
+  ],
+  "155881020": [
+   "幸せのかたち",
+   "Bonita",
+   "蟹のつめ",
+   "Painter ～アグリジェントへ戻りたい",
+   "Silent Love",
+   "デルタ",
+   "遠い夜明け",
+   "黙秘権",
+   "貴方と"
+  ],
+  "156103516": [
+   "恋ことば",
+   "バースデー カード",
+   "万華鏡 ～without you",
+   "向日葵",
+   "フレンズ",
+   "夢一夜",
+   "センチメンタル",
+   "ライムライト ～分岐点～",
+   "Come Prima ～出逢った頃のように～",
+   "far away"
+  ],
+  "155875856": [
+   "君の海に",
+   "Excuse me",
+   "黄昏まで",
+   "もうちょっと見つめて",
+   "無伴奏",
+   "Good-by Love",
+   "軌道",
+   "薔薇の女",
+   "不幸せになんか",
+   "海色の風 ～君住む場所へ～"
+  ],
+  "155872790": [
+   "Lonely Subway",
+   "ごめんね…",
+   "ハッピーエンドは金庫の中",
+   "巴里の哀歌",
+   "多重人格",
+   "家へ帰ろう",
+   "Heart Breaker -波紋の渦-",
+   "日溜まりの Wedding day",
+   "夜明けの走者"
+  ],
+  "155871657": [
+   "涙の街角",
+   "ファジーレストラン",
+   "彼女",
+   "crazy for you -愛しすぎて-",
+   "たそがれのAnniversary ～リヨンの春～",
+   "愚かなマドンナ",
+   "車窓",
+   "私を知らない人",
+   "心のメッセージ"
+  ],
+  "156097553": [
+   "そっと…Lovin' you",
+   "遥かな人へ",
+   "Moon Tree",
+   "浪漫詩人",
+   "Sweet Pageから相棒へ",
+   "不思議な鳥",
+   "素足のボレロ",
+   "泣かせないでよ",
+   "そして愛は"
+  ],
+  "156463612": [
+   "Sincerely",
+   "想い出はひかりの中",
+   "帰り道を教えてよ",
+   "グレート・ブルー",
+   "Passage",
+   "待ちきれない",
+   "息もできないキスをして",
+   "鳥たちの行方",
+   "My Heart New York City"
+  ],
+  "155731602": [
+   "はがゆい唇",
+   "美しき戯れ",
+   "それでもあなたがいるだけで",
+   "夕暮れにルージュ",
+   "テンダネス",
+   "とまどい小夜曲(セレナーデ)",
+   "CHESS",
+   "-LOVERS BELL- 心のささやき",
+   "水の吐息",
+   "貴方が生きたLove Song with 玉置浩二"
+  ],
+  "155723473": [
+   "祥寺クィーン",
+   "モダン・デジャヴ",
+   "忘れない",
+   "背中から撃たないで",
+   "もいちどロマンス ～街角物語",
+   "桃色吐息",
+   "トパーズの湖",
+   "新しい五線紙",
+   "HEART"
+  ],
+  "168333291": [
+   "愛はルフラン",
+   "真昼の愁い",
+   "The Time To Say Goodbye",
+   "燃えさし",
+   "Brown Joe",
+   "まぼろし",
+   "Tea for Memory",
+   "主人公",
+   "Good Morning To Love",
+   "黄昏の街から"
+  ],
+  "156281528": [
+   "ハート&ハード ～時には強く時には優しく",
+   "もしかしたら",
+   "サンライズ・サンセット",
+   "グッバイ・チャーリー",
+   "すべて霧の中",
+   "陽だまりのように",
+   "ジャスト・ホールド・ミー",
+   "アップル・シティ",
+   "素足が似合う街で",
+   "愛はこれから"
+  ],
+  "156315182": [
+   "チャイナドレスでシルクロード",
+   "十六夜(じゅうろくや)",
+   "永遠の魚",
+   "戦士の休息",
+   "Liberty ～渚にて～",
+   "Police Story",
+   "都会の空",
+   "心揺れて",
+   "TRUE"
+  ],
+  "156444782": [
+   "アフロディーテ (モノローグ Version)",
+   "デイブレイク",
+   "Mary's Song",
+   "ランナー",
+   "歳月の窓",
+   "夕なぎ",
+   "ランブル",
+   "Remember Sea",
+   "裏窓",
+   "モノローグの九月"
+  ],
+  "1691040787": [
+   "ジュン",
+   "想い出の“SENZALA”",
+   "クロスワード",
+   "迷い鳩のように",
+   "フォローウインド",
+   "蜃気楼",
+   "New York, New York",
+   "ストライプ",
+   "OVER"
+  ],
+  "156302406": [
+   "夜明けのララバイ (LOVENDOW Version)",
+   "GOOD LUCK SORRY",
+   "NO MORE LOVE",
+   "ワインのようなKiss",
+   "THANKS",
+   "とうりゃんせ",
+   "STAY WITH ME HONEY",
+   "MORNING",
+   "BAD BOY"
+  ],
+  "154696192": [
+   "あなたの空を翔びたい",
+   "掌(てのひら)",
+   "さよならのエチュード",
+   "YOU'RE SO FAR AWAY",
+   "マイ・ドリーム",
+   "おいでサマー・ホリディ",
+   "訪れ",
+   "二人の物語",
+   "夜の顔",
+   "小さなわたし"
+  ],
+  "155723390": [
+   "にがいラプソディ",
+   "誤解",
+   "Close your eyes・・・ 瞳は貴方ゆえに",
+   "Rain",
+   "Remember",
+   "ララバイ・シーガル",
+   "祭りばやしが終わるまで",
+   "Love Me Hold Me Kiss Me",
+   "トワイライト・クール"
+  ],
+  "156884713": [
+   "デスティニー",
+   "二度目の恋人",
+   "ノンフィクション",
+   "ブルースを聞かせて",
+   "嵐ヶ丘",
+   "ジゴロに警告",
+   "上海BOY",
+   "黄昏人",
+   "レイトリー"
+  ],
+  "156307898": [
+   "恋する瞳 (ETERNALLY Version)",
+   "窓辺のアダージョ",
+   "グランパ",
+   "SOUVENIR",
+   "虹の水",
+   "Ma-Mo-Ru",
+   "捨てられない",
+   "愛のプライド",
+   "悲しまないで"
+  ],
+  "155722937": [
+   "STOP MY LOVE",
+   "MY CITY LIGHTS",
+   "SEE YOU AGAIN ・・・風にくちづけて",
+   "SAMBA MAGIC",
+   "フェアウェル",
+   "小さなメタモルフォーゼ",
+   "for you... (Dear Version)",
+   "TEAR",
+   "漂流者へ"
+  ],
+  "1691040764": [
+   "DIRTY MOON",
+   "cosmos in the rain",
+   "ネイチャーBOY",
+   "愛し方を間違えて",
+   "余韻",
+   "Midnight Chase",
+   "旅情",
+   "キャロル funny face",
+   "家"
+  ],
+  "155723067": [
+   "Lovesick Highway",
+   "涙もろいペギー",
+   "Jazz Singer",
+   "女友達",
+   "come back to me ～フラワーホテルの女客 (AFTER HOURS Version)",
+   "この気分が好きよ",
+   "DJがいつもかけるうた (AFTER HOURS Version)",
+   "OLD TIME JAZZ",
+   "二人でスローダンス"
+  ],
+  "155731181": [
+   "Summer Moon",
+   "流れる…",
+   "追憶のBlue",
+   "CRY",
+   "カイロから来た男",
+   "航海(さすらい)のヴァドゥーラ〔Re-Mix〕",
+   "Midnight Christmas Eve",
+   "After Love",
+   "さよならから・・・"
+  ],
+  "155749721": [
+   "ヒ・ラ・ヒ・ラ淫ら",
+   "しばらくはRainy day",
+   "ノスタルジア again",
+   "TENDERLY",
+   "DANCEはひとり",
+   "パハロ デル ソル -太陽の鳥-",
+   "時計仕掛けのエモーション",
+   "遠い Prophecy",
+   "EVERYTIME I FEEL YOUR HEART -君と生きたい-"
+  ]
+ },
+ "album_names": {
+  "1843825416": "桃色吐息 Remixed by yoshimi",
+  "1843824774": "桃色吐息 Remixed by tadashi nambu",
+  "1843825217": "桃色吐息 Remixed by Woodruff",
+  "1843825504": "桃色吐息 Remixed by Toshihiro",
+  "1843825412": "桃色吐息 Remixed by The Otak",
+  "1843825248": "桃色吐息 Remixed by SWING",
+  "1843825527": "桃色吐息 Remixed by S'capade",
+  "1843824984": "桃色吐息 Remixed by Nel Gabriel",
+  "1843825368": "桃色吐息 Remixed by Love Suplex",
+  "1843824784": "桃色吐息 Remixed by Kalungi Kungoma",
+  "1843825238": "桃色吐息 Remixed by Honey_B",
+  "1843825167": "桃色吐息 Remixed by GIRA MUNDO",
+  "1843825239": "桃色吐息 Remixed by Erenshisuto",
+  "1840830799": "",
+  "1770193381": "",
+  "1672907896": "",
+  "1672907813": "「高橋」開店50周年",
+  "1604288948": "",
+  "1595554776": "",
+  "1595548475": "",
+  "1595547452": "",
+  "1595555203": "高橋真梨子 フレンズまつり at 武道館[LIVE]",
+  "1595547961": "",
+  "1691042061": "高橋千秋楽",
+  "1479351229": "",
+  "1465564321": "",
+  "1436561890": "",
+  "1390980418": "",
+  "1350398869": "",
+  "1281423585": "",
+  "1237544921": "",
+  "1151281096": "infini tour'16 + Concert vol.1 1979 at よみうりホール",
+  "1114440834": "ClaChic2 -ヒトハダ℃-",
+  "1048956760": "",
+  "993599515": "",
+  "928271731": "",
+  "879281428": "Adultica～バラードを、いつも隣に～",
+  "664995360": "出逢いに帰らせて<TV Size>",
+  "649787587": "高橋40年 新録音盤【Anniversary Disc】",
+  "773187530": "高橋40年",
+  "323217447": "高橋真梨子「コンサートVol.33 2009「No Reason」(セット・リスト・スタジオVer.)」",
+  "555622961": "No Reason 3 ~洋樂想ひ",
+  "552314489": "",
+  "552348466": "",
+  "438878352": "",
+  "368707451": "No Reason 2 ～もっとオトコゴコロ～",
+  "385895619": "",
+  "316537681": "No Reason ～オトコゴコロ～",
+  "318092871": "高橋真梨子コンサートVol.32 2008「Swing Heart」(セット・リスト・スタジオVer.)",
+  "1719571451": "目を見て語れ 恋人たちよ",
+  "269673861": "オレンヂ(SINGLE VERSION)",
+  "1691041057": "",
+  "457820249": "",
+  "279397747": "",
+  "154699088": "",
+  "150763742": "僕の嘘",
+  "156144327": "",
+  "156187557": "",
+  "1037975928": "",
+  "1037974635": "",
+  "155886305": "",
+  "155883461": "",
+  "155881020": "",
+  "156103516": "",
+  "155875856": "",
+  "155872790": "",
+  "155871657": "",
+  "156097553": "",
+  "156463612": "",
+  "155731602": "",
+  "155723473": "",
+  "168333291": "",
+  "156281528": "",
+  "156315182": "",
+  "156444782": "モノローグ",
+  "1691040787": "",
+  "156302406": "",
+  "154696192": "ひとりあるき",
+  "155723390": "GARLAND 我蘭憧",
+  "156884713": "",
+  "156307898": "",
+  "155722937": "",
+  "1691040764": "",
+  "155723067": "",
+  "155731181": "",
+  "155749721": ""
+ }
 }

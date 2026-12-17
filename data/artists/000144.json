@@ -2,11 +2,11 @@
  "id": 144,
  "name": "佐野元春",
  "kana": "さの もとはる",
- "roma": "Sano Motoharu",
+ "roma": "Motoharu Sano",
  "genres": [
   "ssw"
  ],
- "pref": null,
+ "pref": "東京都",
  "qid": "Q6918007",
  "mbid": "013509c5-7444-4982-88ce-e0f60c6a3fab",
  "added": "2026-12-16",
@@ -343,6 +343,17 @@
    ]
   },
   {
+   "title": "或る秋の日",
+   "kind": "Single",
+   "date": "2016-11-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%88%96%E3%82%8B%E7%A7%8B%E3%81%AE%E6%97%A5-single/1170091274"
+    }
+   ]
+  },
+  {
    "title": "BLOOD MOON",
    "kind": "Album",
    "date": "2015-07-22",
@@ -466,7 +477,7 @@
   {
    "title": "月と専制君主",
    "kind": "Album",
-   "date": "2011-01-26",
+   "date": "2011-01-12",
    "links": [
     {
      "type": "apple",
@@ -525,29 +536,6 @@
    ]
   },
   {
-   "title": "THE SINGLES EPIC YEARS 1980-2004",
-   "kind": "Album",
-   "date": "2006-07-12",
-   "links": [
-    {
-     "type": "spotify",
-     "url": "https://open.spotify.com/album/4HWmardTHa76pSNDWMAS9b"
-    },
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/gb/album/1536889711"
-    },
-    {
-     "type": "deezer",
-     "url": "https://www.deezer.com/album/151904552"
-    },
-    {
-     "type": "tidal",
-     "url": "https://tidal.com/album/145182177"
-    }
-   ]
-  },
-  {
    "title": "星の下 路の上",
    "kind": "EP",
    "date": "2005-12-07",
@@ -559,20 +547,20 @@
    ]
   },
   {
-   "title": "THE SUN STUDIO EDITION",
-   "kind": "Album",
-   "date": "2005-12-07",
+   "title": "星の下 路の上",
+   "kind": "Single",
+   "date": "2005-11-16",
    "links": [
     {
      "type": "apple",
-     "url": "https://music.apple.com/jp/album/the-sun-studio-edition-ep/78742777"
+     "url": "https://music.apple.com/jp/album/%E6%98%9F%E3%81%AE%E4%B8%8B-%E8%B7%AF%E3%81%AE%E4%B8%8A-single/1604131595"
     }
    ]
   },
   {
    "title": "THE SUN LIVE AT NHK HALL",
    "kind": "Album",
-   "date": "2005-12-07",
+   "date": "2005-08-31",
    "links": [
     {
      "type": "apple",
@@ -610,6 +598,17 @@
     {
      "type": "apple",
      "url": "https://music.apple.com/jp/album/%E5%85%89-single/78742791"
+    }
+   ]
+  },
+  {
+   "title": "THE SUN STUDIO EDITION",
+   "kind": "Album",
+   "date": "2005-08-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-sun-studio-edition-ep/78742777"
     }
    ]
   },
@@ -965,17 +964,6 @@
    "links": []
   },
   {
-   "title": "Time Out!",
-   "kind": "Album",
-   "date": "1990-11-09",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/time-out/1536975764"
-    }
-   ]
-  },
-  {
    "title": "Home Planet—地球こそ私の家",
    "kind": "Single",
    "date": "1990-08-22",
@@ -1005,13 +993,13 @@
    ]
   },
   {
-   "title": "ナポレオンフィッシュと泳ぐ日",
+   "title": "Time Out!",
    "kind": "Album",
-   "date": "1989-06-01",
+   "date": "1990-01-01",
    "links": [
     {
      "type": "apple",
-     "url": "https://music.apple.com/jp/album/%E3%83%8A%E3%83%9D%E3%83%AC%E3%82%AA%E3%83%B3%E3%83%95%E3%82%A3%E3%83%83%E3%82%B7%E3%83%A5%E3%81%A8%E6%B3%B3%E3%81%90%E6%97%A5/1536975349"
+     "url": "https://music.apple.com/jp/album/time-out/1536975764"
     }
    ]
   },
@@ -1020,6 +1008,17 @@
    "kind": "Single",
    "date": "1989-04-21",
    "links": []
+  },
+  {
+   "title": "ナポレオンフィッシュと泳ぐ日",
+   "kind": "Album",
+   "date": "1989-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%8A%E3%83%9D%E3%83%AC%E3%82%AA%E3%83%B3%E3%83%95%E3%82%A3%E3%83%83%E3%82%B7%E3%83%A5%E3%81%A8%E6%B3%B3%E3%81%90%E6%97%A5/1536975349"
+    }
+   ]
   },
   {
    "title": "『ナポレオンフィッシュと泳ぐ日』 編集版",
@@ -1152,6 +1151,29 @@
      "url": "https://mora.jp/package/43000100/MHXX01170B00Z_96/"
     }
    ]
+  },
+  {
+   "title": "THE SINGLES EPIC YEARS 1980-2004",
+   "kind": "Album",
+   "date": "1980-01-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4HWmardTHa76pSNDWMAS9b"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1536889711"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/151904552"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/145182177"
+    }
+   ]
   }
  ],
  "links": [
@@ -1160,17 +1182,41 @@
    "url": "http://www.moto.co.jp/"
   },
   {
+   "type": "x",
+   "url": "https://x.com/DaisyMusicInfo"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/hellodaisyheads/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/motoharusano"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCS57xc1Bf-znC9_ouCc3SZw"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/286Db6EQmfgB3SJYulhGqb"
+  },
+  {
    "type": "apple",
    "url": "https://music.apple.com/jp/artist/78742728"
   },
   {
    "type": "deezer",
    "url": "https://www.deezer.com/artist/4898623"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E9%87%8E%E5%85%83%E6%98%A5"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "deezer_id": 4898623,
- "icon": "https://cdn-images.dzcdn.net/images/artist/5c5f2891585f0a72c159421362ef1656/250x250-000000-80-0-0.jpg",
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051744d36ebf4f5da8e3b4d2e271b",
  "deezer_tried": "2026-12-16",
  "jp_titles": {},
  "apple_tried": "2026-12-17",
@@ -2270,6 +2316,16 @@
    "バッド・ガール",
    "Back to the street",
    "Do What You Like (勝手にしなよ)"
+  ],
+  "1170091274": [
+   "新しい雨",
+   "或る秋の日",
+   "私の人生"
+  ],
+  "1604131595": [
+   "ヒナギク月に照らされて",
+   "裸の瞳",
+   "星の下 路の上"
   ]
  },
  "album_names": {
@@ -2355,6 +2411,8 @@
   "1536975368": "",
   "1536974104": "",
   "1536972196": "",
-  "1536973642": ""
+  "1536973642": "",
+  "1170091274": "或る秋の日",
+  "1604131595": "星の下 路の上"
  }
 }
