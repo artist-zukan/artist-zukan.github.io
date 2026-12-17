@@ -1,0 +1,351 @@
+{
+ "id": 405,
+ "added": "2026-12-18",
+ "genres": [
+  "band"
+ ],
+ "works": [
+  "実",
+  "スポットライト",
+  "ターゲット",
+  "色",
+  "宝物",
+  "はなうた"
+ ],
+ "units": [
+  {
+   "name": "YUI",
+   "page": "YUI",
+   "about": "ボーカルとギターのyuiさんの、ソロでの名前。"
+  }
+ ],
+ "submitted_links": [
+  {
+   "type": "official",
+   "url": "https://www.flowerflower-net.jp/"
+  },
+  {
+   "type": "official",
+   "url": "https://www.sonymusic.co.jp/artist/FLOWERFLOWER/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/FFLOWER_STAFF"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/1l34dKPJr1a9QOBCeedC6Y"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/FLOWER_FLOWER"
+  }
+ ],
+ "fixed": {
+  "name": "FLOWER FLOWER",
+  "kana": "ふらわー ふらわー"
+ },
+ "name": "FLOWER FLOWER",
+ "kana": "ふらわー ふらわー",
+ "apple_ids": [
+  664561490
+ ],
+ "releases": [
+  {
+   "title": "Namonaki Hero",
+   "kind": "Single",
+   "date": "2020-09-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/namonaki-hero-single/1529261016"
+    }
+   ]
+  },
+  {
+   "title": "Hanauta",
+   "kind": "Single",
+   "date": "2020-08-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hanauta-single/1527242149"
+    }
+   ]
+  },
+  {
+   "title": "ターゲット",
+   "kind": "Album",
+   "date": "2020-03-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%BF%E3%83%BC%E3%82%B2%E3%83%83%E3%83%88/1537504995"
+    }
+   ]
+  },
+  {
+   "title": "灯火",
+   "kind": "Single",
+   "date": "2019-03-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%81%AF%E7%81%AB-single/1537771138"
+    }
+   ]
+  },
+  {
+   "title": "インコのhave a nice day ツアー 2018.05.09 Zepp Tokyo",
+   "kind": "Album",
+   "date": "2018-08-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A4%E3%83%B3%E3%82%B3%E3%81%AEhave-a-nice-day-%E3%83%84%E3%82%A2%E3%83%BC-2018-05-09-zepp-tokyo/1537766985"
+    }
+   ]
+  },
+  {
+   "title": "スポットライト (Extra Edition)",
+   "kind": "Album",
+   "date": "2018-03-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B9%E3%83%9D%E3%83%83%E3%83%88%E3%83%A9%E3%82%A4%E3%83%88-extra-edition/1538282754"
+    }
+   ]
+  },
+  {
+   "title": "マネキン (Complete Edition)",
+   "kind": "EP",
+   "date": "2017-08-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%9E%E3%83%8D%E3%82%AD%E3%83%B3-complete-edition-ep/1537750537"
+    }
+   ]
+  },
+  {
+   "title": "宝物 (Complete Edition)",
+   "kind": "EP",
+   "date": "2016-09-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%AE%9D%E7%89%A9-complete-edition-ep/1537734808"
+    }
+   ]
+  },
+  {
+   "title": "色",
+   "kind": "EP",
+   "date": "2015-02-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%89%B2-ep/1538278570"
+    }
+   ]
+  },
+  {
+   "title": "実",
+   "kind": "Album",
+   "date": "2014-11-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%AE%9F/1538278734"
+    }
+   ]
+  },
+  {
+   "title": "夏/秋",
+   "kind": "Single",
+   "date": "2014-08-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%8F-%E7%A7%8B-single/1537529200"
+    }
+   ]
+  },
+  {
+   "title": "神様",
+   "kind": "Single",
+   "date": "2014-02-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%A5%9E%E6%A7%98-band-acoustic-ver-single/1537770907"
+    }
+   ]
+  },
+  {
+   "title": "月",
+   "kind": "Single",
+   "date": "2013-07-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%9C%88-band-acoustic-ver-single/1537769119"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051742583174bce7aaa7e7ad153ac",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://www.flowerflower-net.jp/"
+  },
+  {
+   "type": "official",
+   "url": "https://www.sonymusic.co.jp/artist/FLOWERFLOWER/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/FFLOWER_STAFF"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/1l34dKPJr1a9QOBCeedC6Y"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/664561490"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/8002088"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/FLOWER_FLOWER"
+  }
+ ],
+ "updated": "2026-12-18",
+ "tracks": {
+  "1529261016": [
+   "名もなきヒーロー"
+  ],
+  "1527242149": [
+   "はなうた",
+   "シンディ"
+  ],
+  "1537504995": [
+   "蜜",
+   "夢",
+   "Sunday",
+   "人魚",
+   "熱いアイツ (feat. ミゾベリョウ)",
+   "愛のうた",
+   "浄化",
+   "砂浜",
+   "ベン",
+   "旅の途中",
+   "ふたり (feat. ミゾベリョウ)",
+   "朝"
+  ],
+  "1537771138": [
+   "灯火"
+  ],
+  "1537766985": [
+   "命 (Live at Zepp Tokyo 2018)",
+   "パワフル (Live at Zepp Tokyo 2018)",
+   "マネキン (Live at Zepp Tokyo 2018)",
+   "アイス (Live at Zepp Tokyo 2018)",
+   "地図 (Live at Zepp Tokyo 2018)",
+   "産声 (Live at Zepp Tokyo 2018)",
+   "踊り (Live at Zepp Tokyo 2018)",
+   "時計 (Live at Zepp Tokyo 2018)",
+   "バイバイ (Live at Zepp Tokyo 2018)",
+   "ひかり (Live at Zepp Tokyo 2018)",
+   "小さな窓 (Live at Zepp Tokyo 2018)",
+   "CHE.R.RY (Live at Zepp Tokyo 2018)"
+  ],
+  "1538282754": [
+   "命",
+   "パワフル",
+   "コーヒー",
+   "あなたと太陽",
+   "地図",
+   "塵",
+   "アイス",
+   "踊り",
+   "産声",
+   "時計",
+   "小さな窓",
+   "日常",
+   "冬",
+   "マネキン Live at Ebisu The Garden Hall",
+   "炎 Live at Ebisu The Garden Hall"
+  ],
+  "1537750537": [
+   "マネキン",
+   "ドラマ",
+   "神様 Live at SHIBUYA CLUB QUATTRO",
+   "素晴らしい世界 Live at SHIBUYA CLUB QUATTRO",
+   "バイバイ Live at SHIBUYA CLUB QUATTRO"
+  ],
+  "1537734808": [
+   "宝物",
+   "炎",
+   "とうめいなうた(Live at Shibuya WWW)",
+   "宝物(Live at Shibuya WWW)",
+   "スタートライン(Live at Shibuya WWW)"
+  ],
+  "1538278570": [
+   "春",
+   "夏",
+   "秋",
+   "冬",
+   "postlude"
+  ],
+  "1538278734": [
+   "願い",
+   "神様",
+   "空気",
+   "とうめいなうた",
+   "おはようのキスを",
+   "水滴",
+   "素晴らしい世界",
+   "席を立つ",
+   "ひかり",
+   "きみのこと",
+   "スタートライン",
+   "月",
+   "バイバイ"
+  ],
+  "1537529200": [
+   "夏",
+   "秋"
+  ],
+  "1537770907": [
+   "神様"
+  ],
+  "1537769119": [
+   "月"
+  ]
+ },
+ "album_names": {
+  "1529261016": "名もなきヒーロー",
+  "1527242149": "はなうた",
+  "1537504995": "ターゲット",
+  "1537771138": "灯火",
+  "1537766985": "インコのhave a nice day ツアー 2018.05.09 Zepp Tokyo",
+  "1538282754": "スポットライト (Extra Edition)",
+  "1537750537": "マネキン (Complete Edition)",
+  "1537734808": "宝物 (Complete Edition)",
+  "1538278570": "色",
+  "1538278734": "実",
+  "1537529200": "夏/秋",
+  "1537770907": "神様",
+  "1537769119": "月"
+ },
+ "deezer_tried": "2026-12-18",
+ "deezer_id": 8002088,
+ "jp_titles": {}
+}

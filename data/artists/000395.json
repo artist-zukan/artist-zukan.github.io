@@ -34,6 +34,11 @@
    "title": "Precious days",
    "kind": "Single",
    "date": "2005-02-09"
+  },
+  {
+   "title": "LOVE SONGS 4 YOU",
+   "kind": "EP",
+   "date": "2008-02-14"
   }
  ],
  "units": [
@@ -95,6 +100,12 @@
      "url": "https://music.apple.com/jp/album/%E6%98%8E%E6%97%A5%E3%81%B8%E3%81%AE%E6%89%89-%E3%81%B5%E3%81%9F%E3%81%A4%E6%98%9F-best%E3%82%BF%E3%83%83%E3%82%B0-single/1611515259"
     }
    ]
+  },
+  {
+   "title": "LOVE SONGS 4 YOU",
+   "kind": "EP",
+   "date": "2008-02-14",
+   "links": []
   },
   {
    "title": "THE COMPLETE COLLECTION OF I WiSH",
@@ -185,7 +196,7 @@
    "url": "https://ja.wikipedia.org/wiki/I_WiSH"
   }
  ],
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "tracks": {
   "6771072556": [
    "Off Your Mind"

@@ -1,0 +1,527 @@
+{
+ "id": 407,
+ "added": "2026-12-18",
+ "genres": [
+  "ssw"
+ ],
+ "works": [
+  "STORIES",
+  "うたものがたり",
+  "うたものがたりコレクション",
+  "DAIJOBU",
+  "PinkyRing",
+  "君色",
+  "1日遅れのバレンタイン feat. erica"
+ ],
+ "units": [
+  {
+   "name": "ChocolatDog",
+   "about": "H!dEさんの、2024年12月からの新しい名前（ショコラドッグ）。",
+   "links": [
+    "https://x.com/ChocolatDoghide",
+    "https://www.instagram.com/chocolatdoghide/"
+   ]
+  }
+ ],
+ "submitted_links": [
+  {
+   "type": "x",
+   "url": "https://x.com/HidE_228"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCY3TSQx_V72xR6be_Lva2lQ"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/67ic8z5AlLcWCD9mXvEkkr"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/hide-228/"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/H!dE"
+  }
+ ],
+ "fixed": {
+  "name": "H!dE",
+  "kana": "ひで",
+  "pref": "岡山県"
+ },
+ "name": "H!dE",
+ "kana": "ひで",
+ "pref": "岡山県",
+ "apple_ids": [
+  535730295
+ ],
+ "releases": [
+  {
+   "title": "Sukininarunante",
+   "kind": "Single",
+   "date": "2024-09-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sukininarunante-single/1766463686"
+    }
+   ]
+  },
+  {
+   "title": "Aitakute",
+   "kind": "Single",
+   "date": "2024-08-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/aitakute-single/1762156722"
+    }
+   ]
+  },
+  {
+   "title": "626",
+   "kind": "Single",
+   "date": "2023-12-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/626-single/1720627460"
+    }
+   ]
+  },
+  {
+   "title": "Koi Monogatri - Love Song Covers",
+   "kind": "Album",
+   "date": "2021-07-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/koi-monogatri-love-song-covers/1573380380"
+    }
+   ]
+  },
+  {
+   "title": "未来Drive",
+   "kind": "Single",
+   "date": "2020-06-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%9C%AA%E6%9D%A5drive-single/1515061473"
+    }
+   ]
+  },
+  {
+   "title": "愛してるのに...",
+   "kind": "Single",
+   "date": "2019-08-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%84%9B%E3%81%97%E3%81%A6%E3%82%8B%E3%81%AE%E3%81%AB-single/1477271278"
+    }
+   ]
+  },
+  {
+   "title": "君色",
+   "kind": "Single",
+   "date": "2019-07-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%90%9B%E8%89%B2-single/1473246444"
+    }
+   ]
+  },
+  {
+   "title": "STORIES",
+   "kind": "Album",
+   "date": "2019-01-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/stories/1448829340"
+    }
+   ]
+  },
+  {
+   "title": "うたものがたりコレクション",
+   "kind": "Single",
+   "date": "2018-05-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%86%E3%81%9F%E3%82%82%E3%81%AE%E3%81%8B-%E3%81%9F%E3%82%8A%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3-single/1374121625"
+    }
+   ]
+  },
+  {
+   "title": "うたものがたり3",
+   "kind": "Single",
+   "date": "2018-02-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%86%E3%81%9F%E3%82%82%E3%81%AE%E3%81%8C%E3%81%9F%E3%82%8A3-single/1345161611"
+    }
+   ]
+  },
+  {
+   "title": "1日遅れのバレンタイン (feat. erica)",
+   "kind": "Single",
+   "date": "2017-12-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1%E6%97%A5%E9%81%85%E3%82%8C%E3%81%AE%E3%83%90%E3%83%AC%E3%83%B3%E3%82%BF%E3%82%A4%E3%83%B3-feat-erica-single/1324414397"
+    }
+   ]
+  },
+  {
+   "title": "BAKAみたい!",
+   "kind": "Single",
+   "date": "2017-09-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/baka%E3%81%BF%E3%81%9F%E3%81%84-single/1279768472"
+    }
+   ]
+  },
+  {
+   "title": "2.28",
+   "kind": "Single",
+   "date": "2017-02-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/2-28-single/1209375545"
+    }
+   ]
+  },
+  {
+   "title": "HITORIJANAI",
+   "kind": "Single",
+   "date": "2016-11-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hitorijanai-single/1167545280"
+    }
+   ]
+  },
+  {
+   "title": "うたものがたり2 メドレー",
+   "kind": "Single",
+   "date": "2016-04-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%86%E3%81%9F%E3%82%82%E3%81%AE%E3%81%8C%E3%81%9F%E3%82%8A2-%E3%83%A1%E3%83%89%E3%83%AC%E3%83%BC-single/1102501459"
+    }
+   ]
+  },
+  {
+   "title": "KITTO",
+   "kind": "Single",
+   "date": "2016-02-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kitto-single/1079091043"
+    }
+   ]
+  },
+  {
+   "title": "TOMODACHI",
+   "kind": "Single",
+   "date": "2015-12-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tomodachi-single/1064441071"
+    }
+   ]
+  },
+  {
+   "title": "SAYONARA",
+   "kind": "Single",
+   "date": "2015-11-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sayonara-single/1059124063"
+    }
+   ]
+  },
+  {
+   "title": "SUKOSHIDAKE",
+   "kind": "Single",
+   "date": "2015-10-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sukoshidake-single/1046529103"
+    }
+   ]
+  },
+  {
+   "title": "AIKAGI",
+   "kind": "Single",
+   "date": "2015-05-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/aikagi-single/991517124"
+    }
+   ]
+  },
+  {
+   "title": "DAIJOBU",
+   "kind": "Single",
+   "date": "2015-02-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/daijobu-single/960816523"
+    }
+   ]
+  },
+  {
+   "title": "OSOROI",
+   "kind": "Single",
+   "date": "2014-12-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/osoroi-single/941043810"
+    }
+   ]
+  },
+  {
+   "title": "kakushigoto",
+   "kind": "Single",
+   "date": "2014-08-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kakushigoto-single/908808520"
+    }
+   ]
+  },
+  {
+   "title": "kiseki~sairenstory~",
+   "kind": "Single",
+   "date": "2013-12-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kiseki-sairenstory-single/772958309"
+    }
+   ]
+  },
+  {
+   "title": "Aitai - Yakusoku No Basho",
+   "kind": "Single",
+   "date": "2013-11-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/aitai-yakusoku-no-basho-single/744935406"
+    }
+   ]
+  },
+  {
+   "title": "Pinky Ring",
+   "kind": "Single",
+   "date": "2013-10-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/pinky-ring-single/723490405"
+    }
+   ]
+  },
+  {
+   "title": "For You Ainokatachi",
+   "kind": "Single",
+   "date": "2013-08-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/for-you-ainokatachi-single/685630603"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174b42f2dcd427c8c9eea9e190c",
+ "links": [
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/hide-228/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/HidE_228"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCY3TSQx_V72xR6be_Lva2lQ"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/67ic8z5AlLcWCD9mXvEkkr"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/535730295"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/2767501"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/H!dE"
+  }
+ ],
+ "updated": "2026-12-18",
+ "tracks": {
+  "1766463686": [
+   "好きになるなんて…"
+  ],
+  "1762156722": [
+   "AITAKUTE"
+  ],
+  "1720627460": [
+   "626"
+  ],
+  "1573380380": [
+   "LOVE",
+   "恋におちたら",
+   "何度も",
+   "愛のうた",
+   "あなたに恋をしてみました",
+   "プラネタリウム",
+   "Song for…"
+  ],
+  "1515061473": [
+   "未来Drive"
+  ],
+  "1477271278": [
+   "愛してるのに..."
+  ],
+  "1473246444": [
+   "君色"
+  ],
+  "1448829340": [
+   "最後のキス",
+   "メゾン",
+   "君らしく",
+   "ロスタイム",
+   "No Rain No Rainbow",
+   "星の相合傘",
+   "忘れ雪",
+   "もしも神様がいるなら",
+   "ハッピーエンド",
+   "Ai",
+   "この先のものがたり"
+  ],
+  "1374121625": [
+   "Pinky Ring (うたものがたりコレクション ver.)",
+   "アイコトバ ~Pinky Ringの誓い~",
+   "負けんな!"
+  ],
+  "1345161611": [
+   "恋は幻",
+   "BAKAみたい!",
+   "夢恋"
+  ],
+  "1324414397": [
+   "1日遅れのバレンタイン (feat. erica)"
+  ],
+  "1279768472": [
+   "BAKAみたい!"
+  ],
+  "1209375545": [
+   "2.28"
+  ],
+  "1167545280": [
+   "HITORIJANAI"
+  ],
+  "1102501459": [
+   "うたものがたり2 メドレー"
+  ],
+  "1079091043": [
+   "KITTO"
+  ],
+  "1064441071": [
+   "TOMODACHI"
+  ],
+  "1059124063": [
+   "SAYONARA"
+  ],
+  "1046529103": [
+   "SUKOSHIDAKE"
+  ],
+  "991517124": [
+   "AIKAGI"
+  ],
+  "960816523": [
+   "DAIJOBU"
+  ],
+  "941043810": [
+   "OSOROI"
+  ],
+  "908808520": [
+   "KAKUSHIGOTO"
+  ],
+  "772958309": [
+   "キセキ~再恋story~"
+  ],
+  "744935406": [
+   "Aitai ~約束の場所~"
+  ],
+  "723490405": [
+   "Pinky Ring"
+  ],
+  "685630603": [
+   "Memory",
+   "カタチない恋",
+   "晴れのちくもり"
+  ]
+ },
+ "album_names": {
+  "1766463686": "好きになるなんて…",
+  "1762156722": "",
+  "1720627460": "",
+  "1573380380": "恋ものがたり〜love song covers〜",
+  "1515061473": "未来Drive",
+  "1477271278": "愛してるのに...",
+  "1473246444": "君色",
+  "1448829340": "",
+  "1374121625": "うたものがたりコレクション",
+  "1345161611": "うたものがたり3",
+  "1324414397": "1日遅れのバレンタイン (feat. erica)",
+  "1279768472": "BAKAみたい!",
+  "1209375545": "",
+  "1167545280": "",
+  "1102501459": "うたものがたり2 メドレー",
+  "1079091043": "",
+  "1064441071": "",
+  "1059124063": "",
+  "1046529103": "",
+  "991517124": "",
+  "960816523": "",
+  "941043810": "",
+  "908808520": "",
+  "772958309": "キセキ~再恋story~",
+  "744935406": "Aitai ~約束の場所~",
+  "723490405": "",
+  "685630603": "For you ~愛のカタチ~"
+ },
+ "deezer_tried": "2026-12-18",
+ "deezer_id": 2767501,
+ "jp_titles": {}
+}

@@ -253,16 +253,16 @@
      "url": "https://open.spotify.com/album/0UP6XGkInqisGiv2tAgtNi"
     },
     {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/11-elevens/1555633955"
+    },
+    {
      "type": "amazon",
      "url": "https://music.amazon.co.jp/albums/B08XZQXTPK"
     },
     {
      "type": "mora",
      "url": "https://mora.jp/package/43000152/LACA-15868/"
-    },
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/11-elevens/1555633955"
     }
    ]
   },
@@ -297,16 +297,16 @@
      "url": "https://open.spotify.com/album/10Wzd1BxTUHlZNtpqShZtR"
     },
     {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/happy-end/1420891532"
+    },
+    {
      "type": "amazon",
      "url": "https://music.amazon.co.jp/albums/B07GC1J7FK"
     },
     {
      "type": "mora",
      "url": "https://mora.jp/package/43000152/LACA-15740/"
-    },
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/happy-end/1420891532"
     }
    ]
   },
@@ -320,16 +320,16 @@
      "url": "https://open.spotify.com/album/1nVzjlOmf3MAFtwpcfK9uV"
     },
     {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%BD%E3%83%95%E3%82%A3%E3%82%A2-single/1309448790"
+    },
+    {
      "type": "amazon",
      "url": "https://music.amazon.co.jp/albums/B077JXYHC4"
     },
     {
      "type": "mora",
      "url": "https://mora.jp/package/43000152/LACM-14690/"
-    },
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/%E3%82%BD%E3%83%95%E3%82%A3%E3%82%A2-single/1309448790"
     }
    ]
   },
@@ -343,12 +343,12 @@
      "url": "https://open.spotify.com/album/7p25aksAOAnXneZTzR0jzG"
     },
     {
-     "type": "amazon",
-     "url": "https://music.amazon.co.jp/albums/B0753HKPNJ"
-    },
-    {
      "type": "apple",
      "url": "https://music.apple.com/jp/album/%E3%82%A4%E3%83%8E%E3%82%BB%E3%83%B3%E3%83%88%E3%83%90%E3%83%96%E3%83%AB-single/1270047461"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0753HKPNJ"
     }
    ]
   },
@@ -362,16 +362,16 @@
      "url": "https://open.spotify.com/album/1eI9Foe9WuBxIxF22lI3lZ"
     },
     {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/symbolic-bride/1000083620"
+    },
+    {
      "type": "amazon",
      "url": "https://music.amazon.co.jp/albums/B082WLB2XT"
     },
     {
      "type": "mora",
      "url": "https://mora.jp/package/43000152/LACA-15487/"
-    },
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/symbolic-bride/1000083620"
     }
    ]
   },
@@ -400,12 +400,12 @@
      "url": "https://open.spotify.com/album/3FDl2DMpZ71830Cczbwbhl"
     },
     {
-     "type": "amazon",
-     "url": "https://music.amazon.co.jp/albums/B082X8QPCJ"
-    },
-    {
      "type": "apple",
      "url": "https://music.apple.com/jp/album/%E3%82%BD%E3%83%A9%E3%83%8E%E3%82%A6%E3%82%BF-single/549755600"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B082X8QPCJ"
     }
    ]
   },
@@ -419,16 +419,16 @@
      "url": "https://open.spotify.com/album/1Fr3JfeaPHy6TcBUYdABFO"
     },
     {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-axel/539923530"
+    },
+    {
      "type": "amazon",
      "url": "https://music.amazon.co.jp/albums/B082XDD8P4"
     },
     {
      "type": "mora",
      "url": "https://mora.jp/package/43000152/LACA-15215/"
-    },
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/love-axel/539923530"
     }
    ]
   },
@@ -725,7 +725,7 @@
    "links": []
   },
   {
-   "title": "蜜-mitsu-",
+   "title": "蜜",
    "kind": "Single",
    "date": "2006-01-25",
    "links": []
@@ -1002,12 +1002,7 @@
    "title": "labyrinth",
    "kind": "Single",
    "date": "1999-07-02",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/labyrinth-ep/6817667891"
-    }
-   ]
+   "links": []
   },
   {
    "title": "STARSHIP GIRL YAMAMOTO YOHKO Action-1",
@@ -1072,10 +1067,21 @@
    ]
   },
   {
-   "title": "朱 -AKA-",
+   "title": "朱",
    "kind": "Single",
    "date": "1998-08-07",
    "links": []
+  },
+  {
+   "title": "labyrinth",
+   "kind": "EP",
+   "date": "1998-07-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/labyrinth-ep/6817667891"
+    }
+   ]
   },
   {
    "title": "Birth",
@@ -1117,13 +1123,13 @@
    ]
   },
   {
-   "title": "輪舞-revolution / truth",
+   "title": "輪舞",
    "kind": "Single",
    "date": "1997-05-21",
    "links": []
   },
   {
-   "title": "輪舞-revolution",
+   "title": "輪舞",
    "kind": "Single",
    "date": "1997-05-21",
    "links": []
@@ -1259,7 +1265,7 @@
    "links": []
   }
  ],
- "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174e751f5d25c4aa9e31fbd6036",
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174e751f5d25c4aa9e31fbd6036",
  "links": [
   {
    "type": "official",
@@ -1314,7 +1320,7 @@
    "url": "https://ja.wikipedia.org/wiki/%E5%A5%A5%E4%BA%95%E9%9B%85%E7%BE%8E"
   }
  ],
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "deezer_tried": "2026-12-16",
  "deezer_id": 4929099,
  "jp_titles": {},

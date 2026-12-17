@@ -22,6 +22,17 @@
  "pref": "沖縄県",
  "releases": [
   {
+   "title": "You are beautiful",
+   "kind": "Single",
+   "date": "2026-12-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/you-are-beautiful-single/6835803082"
+    }
+   ]
+  },
+  {
    "title": "カリフォルニア",
    "kind": "Single",
    "date": "2026-01-20",
@@ -1041,6 +1052,9 @@
   "956111428": [
    "Boys Blues",
    "あなたがいるだけで"
+  ],
+  "6835803082": [
+   "You are beautiful"
   ]
  },
  "album_names": {
@@ -1091,7 +1105,8 @@
   "1089071477": "",
   "1537556160": "太陽に笑え (Special Edition)",
   "1029446061": "",
-  "956111428": ""
+  "956111428": "",
+  "6835803082": ""
  },
  "deezer_tried": "2026-12-17",
  "deezer_id": 11233260,

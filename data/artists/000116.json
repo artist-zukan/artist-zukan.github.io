@@ -790,6 +790,10 @@
    "url": "https://www.facebook.com/hazzie.official"
   },
   {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/087QaLOI8MKeT9yHgjPu7P"
+  },
+  {
    "type": "apple",
    "url": "https://music.apple.com/jp/artist/408608328"
   },
@@ -802,9 +806,9 @@
    "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%82%B8%E2%86%92"
   }
  ],
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "deezer_id": 7602940,
- "icon": "https://cdn-images.dzcdn.net/images/artist/b27aaae494cdfba61edf9515c48dde9b/250x250-000000-80-0-0.jpg",
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051741f1fc2c165a1e8a101c7c5ef",
  "jp_titles": {},
  "tracks": {
   "6827866277": [
@@ -1283,5 +1287,14 @@
   "中村瑛彦": "7e941c59-eca2-4d2e-aa5e-5e4cf8300814"
  },
  "credits_tried": "2026-12-17",
- "deezer_tried": "2026-12-17"
+ "deezer_tried": "2026-12-17",
+ "submitted_links": [
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/087QaLOI8MKeT9yHgjPu7P"
+  }
+ ],
+ "fixed": {
+  "name": "ハジ→"
+ }
 }

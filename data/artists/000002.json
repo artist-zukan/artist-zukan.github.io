@@ -450,7 +450,7 @@
    "links": []
   }
  ],
- "icon": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051748f1a9645d31010a8f81b7e89",
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051748f1a9645d31010a8f81b7e89",
  "links": [
   {
    "type": "official",
@@ -2332,5 +2332,16 @@
   "岡村美央": "39004c5e-c281-44d2-9399-748c65c21668",
   "木恵つよし": "faa5c69d-169d-4a9f-89b9-bf8f070ad0e1"
  },
- "credits_tried": "2026-12-17"
+ "credits_tried": "2026-12-17",
+ "units": [
+  {
+   "name": "FLOWER FLOWER",
+   "page": "FLOWER FLOWER",
+   "about": "YUIさんが「yui」の名前で、ボーカルとギターをつとめるロックバンド。2013年から活動。"
+  }
+ ],
+ "submitted_links": [],
+ "fixed": {
+  "name": "YUI"
+ }
 }
