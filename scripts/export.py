@@ -41,14 +41,14 @@ def about(a, people):
             "arts": [{"t": x["about"], "m": x["media"], "y": str(x.get("year") or ""), "u": x["url"]} for x in p.get("articles", []) if safe_url(x["url"])]}
 
 
-def units(a):
+def units(a, pages):
     """本人が別の名義でしている活動（バンドなど）。"""
     out = []
     for u in a.get("units", []):
         ls = []
         for x in u.get("links", []):
             add_link(ls, x, "official")
-        out.append({"n": u["name"], "d": u.get("about", ""), "l": slim(ls)})
+        out.append({"n": u["name"], "d": u.get("about", ""), "l": slim(ls), **({"p": pages[norm(u["page"])]} if norm(u.get("page")) in pages else {})})
     return out
 
 
@@ -57,11 +57,11 @@ def words(w):
     return " ".join([*w["tags"], *(x["t"] for x in w["arts"]), *(t for _, t in w["voice"]), w["note"]]).strip()
 
 
-def detail(a):
+def detail(a, pages):
     first = lambda fn: next((fn(l["url"]) for l in a["links"] if fn(l["url"])), None)
     ig = first(lambda u: (re.fullmatch(r"https://www\.instagram\.com/([\w.]+)/?", u) or [None, None])[1])
     return {"id": a["id"], "name": a["name"], "kana": a.get("kana") or a.get("roma") or "", "pref": a.get("pref") or "",
-            "aka": a.get("aka", []), "units": units(a), "genres": [g["label"] for g in S["genres"] if g["key"] in a["genres"]], "updated": a["updated"],
+            "aka": a.get("aka", []), "units": units(a, pages), "genres": [g["label"] for g in S["genres"] if g["key"] in a["genres"]], "updated": a["updated"],
             "icon": safe_url(a.get("icon")) or "", "links": slim(a["links"]),
             "embed": {"spotify": first(spotify_id), "youtube": first(youtube_channel), "instagram": ig},
             "releases": [{"t": r["title"], "k": r["kind"], "y": r["date"][:4], "l": slim(r["links"]), **({"b": r["by"]} if r.get("by") else {}), **({"s": ts} if (ts := songs(a, r)) else {})} for r in a["releases"]]}
@@ -113,6 +113,7 @@ def main():
               "v": safe_url(a.get("icon")) or "", "y": max([r["date"] for r in a["releases"]], default=""), "d": a["added"],
               **({"s": x} if (x := " ".join([words(life[a["id"]]), *(u["name"] for u in a.get("units", []))]).strip()) else {}), **({"t": t} if (t := life[a["id"]]["tags"]) else {})}
              for a in arts]
+    pages = {norm(a["name"]): a["id"] for a in arts}
     today = dt.datetime.now(dt.timezone(dt.timedelta(hours=9))).date()
     since = (today - dt.timedelta(days=120)).isoformat()
     news = [{"i": a["id"], "n": a["name"], "v": safe_url(a.get("icon")) or "", "t": r["title"], "k": r["kind"], "d": r["date"], "l": slim(r["links"])}
@@ -148,7 +149,7 @@ def main():
     out.write_text(json.dumps({"site": {"name": S["site_name"], "tagline": S["tagline"], "origin": ORIGIN, "base": BASE, "repo": REPO, "form": safe_url(S.get("form_url")) or "", "entries": S.get("form_entries", {}), "mail": S.get("contact_email", ""),
         "genres": [{"key": g["key"], "label": g["label"]} for g in S["genres"]],
         "updated": json.loads(st.read_text("utf-8"))["date"] if st.exists() else ""},
-        "index": index, "faces": faces, "news": news[:200], "years": chronicle(arts, today), "artists": [{**detail(a), **life[a["id"]]} for a in arts]}, ensure_ascii=False), "utf-8")
+        "index": index, "faces": faces, "news": news[:200], "years": chronicle(arts, today), "artists": [{**detail(a, pages), **life[a["id"]]} for a in arts]}, ensure_ascii=False), "utf-8")
     print(f"{len(arts)}組 → {ORIGIN}{BASE}")
 
 

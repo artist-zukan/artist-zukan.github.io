@@ -350,7 +350,7 @@ export function Artist({ data: a }) {
       </div></section>}
       {a.units?.length > 0 && <section><h2>ほかの活動</h2><div className="stack">{a.units.map((u) => (
         <div key={u.n} className="card voice"><p><b>{u.n}</b></p>{u.d && <p>{u.d}</p>}
-          <div className="wraps">{u.l.map((l) => <Out key={l.u} href={l.u} className="chip">{l.l}</Out>)}</div></div>))}</div></section>}
+          <div className="wraps">{u.p && <Link to={`artist/${u.p}/`} className="chip">{u.n}のページへ</Link>}{u.l.map((l) => <Out key={l.u} href={l.u} className="chip">{l.l}</Out>)}</div></div>))}</div></section>}
       {(e.spotify || e.youtube || e.instagram) && <section><h2>まずは聴いてみる</h2>
         <div className="embeds">
           {e.spotify && <iframe title="Spotifyプレーヤー" loading="lazy" height="352" src={`https://open.spotify.com/embed/artist/${e.spotify}`} allow="encrypted-media; fullscreen" />}

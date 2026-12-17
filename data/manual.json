@@ -185,6 +185,13 @@
   ],
   "works": [
    "君がいない世界"
+  ],
+  "units": [
+   {
+    "name": "HARUKA",
+    "page": "HARUKA",
+    "about": "ボーカルのHARUKAさんの、ソロでの作品とリンク。"
+   }
   ]
  },
  {
@@ -496,6 +503,32 @@
    "https://x.com/mahina_uta",
    "https://www.instagram.com/mahina___official/",
    "https://www.youtube.com/channel/UCgqpoTmQ6MwARMrsm5JFRnA"
+  ]
+ },
+ {
+  "name": "HARUKA",
+  "kana": "はるか",
+  "pref": "北海道",
+  "apple_albums": [
+   1482873089
+  ],
+  "links": [
+   "https://x.com/chou_ru_chou",
+   "https://www.instagram.com/haru_no_1997/"
+  ],
+  "units": [
+   {
+    "name": "ハルノ雨",
+    "page": "ハルノ雨",
+    "about": "HARUKAさんがボーカルをつとめる、2021年に始まった音楽プロジェクト。"
+   },
+   {
+    "name": "Softly",
+    "about": "HARUKAさんがギターとコーラスを担当した、苫小牧で結成の2人組。2017年末で活動休止。",
+    "links": [
+     "https://ja.wikipedia.org/wiki/Softly_(%E9%9F%B3%E6%A5%BD%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97)"
+    ]
+   }
   ]
  }
 ]

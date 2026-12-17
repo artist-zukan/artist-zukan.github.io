@@ -232,6 +232,8 @@ def add_works(rel, works):
 def unit_works(rel, units, old):
     """バンドなど、本人の別の名義で出した作品を、名義の名前（by）を付けて足す。取れなければ前の分を残す。"""
     for u in units:
+        if not u.get("albums"):
+            continue        # 名義のほうにページがあるときは、リンクだけ
         got = merge_releases([], {}, attempt(picked_albums, u["albums"], default=[])) or [r for r in old if r.get("by") == u["name"]]
         rel = rel + [{**r, "by": u["name"]} for r in got]
     return sorted(rel, key=lambda r: (r["date"], r["title"]), reverse=True)
@@ -367,7 +369,7 @@ def add_albums(a, xs):
 def fill_apple(artists, deadline, limit=60):
     """Apple Musicのページが分からない人を、名前と作品名2つ以上の一致で探し、足りない作品を補う。"""
     old = (dt.date.fromisoformat(TODAY) - dt.timedelta(days=60)).isoformat()
-    todo = [a for a in artists if a["releases"] and not a.get("apple_ids") and a.get("apple_tried", "") < old
+    todo = [a for a in artists if a["releases"] and not a.get("apple_ids") and not a.get("apple_albums") and a.get("apple_tried", "") < old
             and not any(l["type"] == "apple" for l in a["links"])][:limit]
     found = new = 0
     for a in todo:

@@ -43,7 +43,7 @@ jobs:
     timeout-minutes: 75
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.second.outputs.page_url || steps.first.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -79,8 +79,16 @@ jobs:
       - uses: actions/upload-pages-artifact@v5
         with:
           path: dist
+      # 直前に上げたファイルがGitHub側でまだ見えず、公開に失敗することがある。少し待ち、だめならもう一度
+      - run: sleep 15
       - uses: actions/deploy-pages@v5
-        id: deploy
+        id: first
+        continue-on-error: true
+      - if: steps.first.outcome == 'failure'
+        run: sleep 90
+      - uses: actions/deploy-pages@v5
+        id: second
+        if: steps.first.outcome == 'failure'
       - name: 収集に失敗した日は知らせる
         if: steps.collect.outcome == 'failure'
         run: exit 1
