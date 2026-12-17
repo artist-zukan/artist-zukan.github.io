@@ -145,9 +145,9 @@ def live(a, lives, picked, today):
     x = lives.get(str(a["id"])) or lives.get(a["name"], {})
     ev = sorted((e for e in x.get("events", []) if e["date"] >= today.isoformat()), key=lambda e: e["date"])
     out = {"ev": [{"d": e["date"], "t": e["title"], "v": " ".join(filter(None, [e.get("pref"), e.get("venue")])), "u": safe_url(e.get("url")) or ""} for e in ev],
-           "style": x.get("style", ""), "page": safe_url(x.get("page") or a.get("live_page")) or "", "c": x.get("checked", "")}
+           "st": [{"a": s["app"], "w": s.get("when", ""), "u": safe_url(s.get("url")) or ""} for s in x.get("streams") or a.get("streams", [])], "style": x.get("style", ""), "page": safe_url(x.get("page") or a.get("live_page")) or "", "c": x.get("checked", "")}
     recent = any(r["date"] >= f"{today.year - 3}" for r in a["releases"]) or norm(a["name"]) in picked
-    return out if out["ev"] or out["style"] or out["page"] else {"find": 1} if recent and not a.get("passed") and not a.get("ended") else None
+    return out if out["ev"] or out["st"] or out["style"] or out["page"] else {"find": 1} if recent and not a.get("passed") and not a.get("ended") else None
 
 
 def words(w):

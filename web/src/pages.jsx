@@ -85,6 +85,7 @@ function Live({ a }) {
   return (
     <section><h2>ライブ</h2><div className="stack">
       {l.style && <div className="card voice"><p><b>いまの活動</b><br />{l.style}</p></div>}
+      {l.st?.map((x) => <Out key={x.u + x.w} href={x.u || undefined} className="card row"><Icon name="video" /><span className="grow"><b>{x.a}で配信</b><small>{x.w || '時間は本人の告知で確かめてください'}</small></span>{x.u && <Icon name="next" />}</Out>)}
       {l.ev?.length > 0 && <ul className="list">{l.ev.map((g) => <Gig key={g.d + g.t} g={g} />)}</ul>}
       {l.page && <Out href={l.page} className="btn wide"><Icon name="clock" />{/^https:\/\/x\.com\//.test(l.page) ? '最新の告知を本人のXで見る' : '公式のライブ予定を見る'}</Out>}
       <button type="button" className="btn wide" onClick={() => setSheet(true)}><Icon name="ticket" />チケットをさがす</button>
@@ -349,7 +350,7 @@ export function Request() {
     const q = new URLSearchParams(location.search), id = q.get('id')
     if (/^\d+$/.test(id ?? '')) setF((x) => ({ ...x, kind: KINDS[1], name: q.get('name') ?? '', kana: q.get('kana') ?? '', page: `${site.origin}${site.base}artist/${id}/` }))
   }, [site])
-  const [shop, setShop] = useState(''), [gig, setGig] = useState('')
+  const [shop, setShop] = useState(''), [gig, setGig] = useState(''), [cast, setCast] = useState({ u: '', w: '' })
   const put = (k) => (e) => setF({ ...f, [k]: e.target.value })
   const edit = (k, v) => setLinks((ls) => ls.map((l) => (l.k === k ? { ...l, v } : l)))
   const add = (vs = ['']) => { setLinks((ls) => [...ls, ...vs.map((v) => ({ k: keys.current++, v }))]); setTimeout(() => last.current?.focus(), 0) }
@@ -359,10 +360,10 @@ export function Request() {
     e.preventDefault()
     setLinks((ls) => { const free = [...vs], out = ls.map((l) => ((l.k === k || (!l.v && ls.indexOf(l) > ls.findIndex((x) => x.k === k))) && free.length ? { ...l, v: free.shift() } : l)); return [...out, ...free.map((v) => ({ k: keys.current++, v }))] })
   }
-  const stop = f.kind === KINDS[2], urls = links.map((l) => toUrl(l.v)), bad = [...urls, toUrl(shop), toUrl(gig)].includes(null)
+  const stop = f.kind === KINDS[2], urls = links.map((l) => toUrl(l.v)), bad = [...urls, toUrl(shop), toUrl(gig), toUrl(cast.u)].includes(null)
   const lack = !f.name.trim() || !f.kana.trim() ? 'アーティスト名とよみがなを入れてください。' : f.kind === KINDS[0] && !urls.some(Boolean) ? 'リンクを1つ以上入れてください。'
     : f.kind !== KINDS[0] && !f.page.trim() ? '掲載ページのURLを入れてください。' : bad && !stop ? '赤い欄のURLを確かめてください。' : ''
-  const href = formUrl(site, { ...f, page: f.kind === KINDS[0] ? '' : f.page, link: stop ? '' : [...new Set(urls.filter(Boolean)), toUrl(shop) && `グッズ ${toUrl(shop)}`, toUrl(gig) && `ライブ ${toUrl(gig)}`].filter(Boolean).join('\n') })
+  const href = formUrl(site, { ...f, page: f.kind === KINDS[0] ? '' : f.page, link: stop ? '' : [...new Set(urls.filter(Boolean)), toUrl(shop) && `グッズ ${toUrl(shop)}`, toUrl(gig) && `ライブ ${toUrl(gig)}`, toUrl(cast.u) && `配信 ${toUrl(cast.u)} ${cast.w.trim()}`.trim()].filter(Boolean).join('\n') })
   return (
     <main className="page prose">
       <form className="ask" onSubmit={(e) => e.preventDefault()}>
@@ -379,7 +380,9 @@ export function Request() {
                 {links.length > 1 && <button type="button" className="round" aria-label={`リンク${i + 1}の欄を消す`} onClick={() => setLinks(links.filter((x) => x.k !== l.k))}><Icon name="close" /></button>}</li>))}</ul>
             <button type="button" className="btn wide" onClick={() => add()}><Icon name="plus" />リンクの欄を足す</button></fieldset>
           <label>グッズ・通販のページ<small>BASE、STORES、SUZURI、BOOTHなど。なければ空のままで</small><input type="url" inputMode="url" autoCapitalize="none" aria-invalid={toUrl(shop) === null} placeholder="https://" value={shop} onChange={(e) => setShop(e.target.value)} /></label>
-          <label>ライブの予定・チケットのページ<small>なければ空のままで</small><input type="url" inputMode="url" autoCapitalize="none" aria-invalid={toUrl(gig) === null} placeholder="https://" value={gig} onChange={(e) => setGig(e.target.value)} /></label></>}
+          <label>ライブの予定・チケットのページ<small>なければ空のままで</small><input type="url" inputMode="url" autoCapitalize="none" aria-invalid={toUrl(gig) === null} placeholder="https://" value={gig} onChange={(e) => setGig(e.target.value)} /></label>
+          <label>配信アプリのページ<small>SHOWROOM、17LIVE、Pococha、ツイキャス、TikTokなど。なければ空のままで</small><input type="url" inputMode="url" autoCapitalize="none" aria-invalid={toUrl(cast.u) === null} placeholder="https://" value={cast.u} onChange={(e) => setCast({ ...cast, u: e.target.value })} /></label>
+          {cast.u && <label>いつ配信していますか<input value={cast.w} maxLength={60} placeholder="例：毎週水曜 21時ごろ" onChange={(e) => setCast({ ...cast, w: e.target.value })} /></label>}</>}
         <div><p className="note">次に開くGoogleフォームに、ここまでの内容が入っています。連絡先と公開への同意を入れて、送信してください。まだ送信されていません。</p>
           {lack ? <button type="button" className="btn main big wide" disabled>{lack}</button> : <Out className="btn main big wide" href={href}>続きを入力する</Out>}</div>
       </form>
@@ -464,28 +467,39 @@ export function Favorites({ hydrating }) {
   )
 }
 
-// 長いと本文を捨ててしまうメールアプリがあるので、欄は短く少なくしておく
-const MAIL = `名前：
-よみがな：
+// 上はふつうの問い合わせ、下はフォームと同じ項目。長すぎると本文を捨てるメールアプリがあるので、言葉は短くする（変換後2000字まで）
+const MAIL = `■お問い合わせ
+名前：
 連絡先：
-あなたは（本人・スタッフ・保護者）：
-
-問い合わせ内容：
+内容：
 
 
+■掲載の依頼（必要な方だけ）
+依頼（載せる・直す・やめる）：
+アーティスト名：
+よみがな：
+出身の都道府県：
 リンク：
 
-
+グッズ・通販：
+ライブの予定：
+配信アプリと時間：
+歌い始めたきっかけ：
+最初に聴いてほしい曲と理由：
+ステージを降りると：
+クレジット：
+掲載ページのURL：
+申し込む方（本人・スタッフ・保護者）：
 公開への同意（はい・いいえ）：
 `
 /** メールでの依頼。書く欄が入った状態でメールアプリを開く。開かない端末のために、書式のコピーも用意する。 */
 function MailForm({ to }) {
   const [done, setDone] = useState(false)
   return <>
-    <p>フォームが使いにくい場合は、メールでもお送りください。ボタンを押すと、書く欄が入った状態でメールが開きます。</p>
-    <p className="lead"><a className="btn" href={`mailto:${to}?subject=${encodeURIComponent('アーティスト図鑑への依頼')}&body=${encodeURIComponent(MAIL.replace(/\n/g, '\r\n'))}`}><Icon name="chat" />メールで依頼する</a>
+    <p>お問い合わせや、フォームが使いにくい場合は、メールでもお送りください。ボタンを押すと、書く欄が入った状態でメールが開きます。</p>
+    <p className="lead"><a className="btn" href={`mailto:${to}?subject=${encodeURIComponent('アーティスト図鑑へのお問い合わせ')}&body=${encodeURIComponent(MAIL.replace(/\n/g, '\r\n'))}`}><Icon name="chat" />メールを書く</a>
       <button type="button" className="btn" onClick={() => navigator.clipboard?.writeText(MAIL).then(() => setDone(true), () => {})}>{done ? 'コピーしました' : '書く欄をコピー'}</button></p>
-    <p className="note">宛先：{to}<br />本文が空のまま開いたときは、「書く欄をコピー」を押して、本文に貼り付けてください。問い合わせ内容には、載せたい・直したい・やめたいのどれかと、クレジットなど載せたいことを自由に書いてください。連絡先は公開しません。</p></>
+    <p className="note">宛先：{to}<br />本文が空のまま開いたときは、「書く欄をコピー」を押して、本文に貼り付けてください。ふつうのお問い合わせは上の「お問い合わせ」だけでかまいません。掲載の依頼は、下の欄も書いてください。リンクは1行に1つ、クレジットは「作品名／役割／名前」の形で、スペシャルサンクスもどうぞ。連絡先と「申し込む方」は公開しません。</p></>
 }
 
 export function About() {
@@ -499,8 +513,8 @@ export function About() {
       <section><h2>情報の集め方</h2><p><Out href="https://www.wikidata.org/">Wikidata</Out>と<Out href="https://musicbrainz.org/">MusicBrainz</Out>という公開データベースと、Apple Musicの公開検索から自動で集めています。クレジットとバンドのメンバーは、おもにMusicBrainzによるものです。載せる人は、日本語版Wikipediaの紹介文などをもとに自動で選んでいます。誤りや抜けが含まれることがあります。画像は保存せず、Spotifyなどの各サービスが公開しているものを表示しています。</p></section>
       <section id="request"><h2>掲載・修正・削除の依頼</h2>
         <p>アーティストご本人や事務所の方は、フォームから無料で依頼できます。内容を確認してから反映するので、数日かかることがあります。連絡先は公開しません。</p>
-        <p><b>載せられるもの</b></p><ul><li>公式サイト、SNS、YouTube、サブスク</li><li>グッズや通販のページ（BASE、STORES、SUZURI、BOOTH、自分のサイトの通販など）</li><li>ライブの予定ページや、チケットのページ</li><li>歌い始めたきっかけなど、ご本人の言葉</li><li>作品のクレジット（編曲、演奏、ジャケットのデザイン、写真、スペシャルサンクスなど。メールでお送りください。載せる方の了承をとってからお願いします）</li></ul>
-        <p>どれも、フォームの「リンク」の欄に1行に1つずつ書いてください。通販は「グッズ https://…」、ライブは「ライブ https://…」のように、頭にひとこと付けると、正しい場所に載ります。</p>
+        <p><b>載せられるもの</b></p><ul><li>公式サイト、SNS、YouTube、サブスク</li><li>グッズや通販のページ（BASE、STORES、SUZURI、BOOTH、自分のサイトの通販など）</li><li>ライブの予定ページや、チケットのページ</li><li>配信アプリのページと、いつ配信しているか（SHOWROOM、17LIVE、Pococha、ツイキャス、TikTokなど）</li><li>歌い始めたきっかけなど、ご本人の言葉</li><li>作品のクレジット（編曲、演奏、ジャケットのデザイン、写真、スペシャルサンクスなど。メールでお送りください。載せる方の了承をとってからお願いします）</li></ul>
+        <p>どれも、フォームの「リンク」の欄に1行に1つずつ書いてください。通販は「グッズ https://…」、ライブは「ライブ https://…」、配信アプリは「配信 https://… 毎週水曜21時ごろ」のように書くと、正しい場所に載ります。</p>
         <p className="lead"><Apply>掲載・修正・削除のフォームを開く</Apply></p>
         {site.mail && <MailForm to={site.mail} />}</section>
       <section><h2>お願い</h2>

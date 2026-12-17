@@ -701,10 +701,15 @@ def parse_row(row):
     """見出しは前方一致で読む（フォーム側で補足を書き足しても動くように）。"""
     col = lambda k: next(((v or "").strip() for h, v in row.items() if h and h.strip().startswith(k)), "")
     links = []
-    gig = ""
+    gig, streams = "", []
     for line in col("リンク").splitlines():        # 「グッズ https://…」「ライブ https://…」の頭のひとことで、置き場所を決める
         for head, u in re.findall(r"([^\s:：]*)[\s:：]*(https?://[^\s<>\"'）)、,]+)", line):
-            if re.search("ライブ|チケット|公演", head):
+            if "配信" in head and safe_url(u):       # 「配信 https://… 毎週水曜21時ごろ」
+                kind = classify(u)
+                app = LABEL[kind[0]] if kind else "ライブ配信"
+                streams.append({"app": app, "url": u, "when": re.sub(r"\s+", " ", line.split(u, 1)[1]).strip(" 　、:：")[:60]})
+                add_link(links, u)
+            elif re.search("ライブ|チケット|公演", head):
                 gig = gig or safe_url(u) or ""
             elif re.search("グッズ|物販|通販|ショップ", head) and safe_url(u) and len([x for x in links if x["type"] == "shop"]) < 2:
                 links.append({"type": "shop", "url": u})        # 独自ドメインの通販もあるので、書かれたとおりに扱う
@@ -713,7 +718,7 @@ def parse_row(row):
     pref = re.search(r"北海道|東京都|京都府|大阪府|[一-龠]{2,3}県", col("出身"))
     page = re.search(r"/artist/(\d+)", col("掲載ページ"))
     return {"name": col("アーティスト名").split("\n")[0][:80], "kana": to_hira(col("よみがな").split("\n")[0])[:80],
-            "pref": pref.group(0) if pref else "", "submitted_links": links, "live_page": gig,
+            "pref": pref.group(0) if pref else "", "submitted_links": links, "live_page": gig, "streams": streams,
             "voice": [[q, col(k)[:600]] for k, q in VOICE.items() if col(k)]}, col("依頼"), int(page.group(1)) if page else None
 
 
@@ -747,7 +752,7 @@ def form_submissions(artists, next_id):
                 if page_id and not same_artist(artists, s, page_id):
                     print("  ! 修正依頼の対象ページが見つかりません")
                     continue
-                n += apply_submission(artists, s, next_id + n, page_id, extra={k: s[k] for k in ("voice", "live_page") if s[k]})
+                n += apply_submission(artists, s, next_id + n, page_id, extra={k: s[k] for k in ("voice", "live_page", "streams") if s[k]})
             else:
                 continue
         except Exception as e:

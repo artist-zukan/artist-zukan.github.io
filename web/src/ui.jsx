@@ -21,7 +21,7 @@ export const Icon = ({ name, size = 20, fill }) => (
     strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d={P[name]} /></svg>
 )
 export const ICON = { official: 'globe', shop: 'bag', blog: 'book', note: 'book', ameblo: 'book', fanclub: 'heart', x: 'chat', threads: 'chat',
-  facebook: 'chat', instagram: 'camera', tiktok: 'note', youtube: 'video', niconico: 'video', twitch: 'video', wikipedia: 'book' }
+  facebook: 'chat', instagram: 'camera', tiktok: 'note', youtube: 'video', niconico: 'video', twitch: 'video', showroom: 'video', '17live': 'video', pococha: 'video', twitcasting: 'video', whowatch: 'video', mixch: 'video', bigo: 'video', iriam: 'video', standfm: 'note', spoon: 'note', wikipedia: 'book' }
 
 export function Link({ to, children, onOpen, ...rest }) {
   const { go } = useContext(Nav)

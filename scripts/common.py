@@ -29,6 +29,16 @@ PLATFORMS = [
     ("youtube", "YouTube", "動画", r"(^|\.)youtube\.com$"),
     ("niconico", "ニコニコ", "動画", r"(^|\.)nicovideo\.jp$"),
     ("twitch", "Twitch", "動画", r"(^|\.)twitch\.tv$"),
+    ("showroom", "SHOWROOM", "ライブ配信", r"(^|\.)showroom-live\.com$"),
+    ("17live", "17LIVE", "ライブ配信", r"(^|\.)17\.live$"),
+    ("pococha", "Pococha", "ライブ配信", r"(^|\.)pococha\.com$"),
+    ("twitcasting", "ツイキャス", "ライブ配信", r"(^|\.)twitcasting\.tv$"),
+    ("whowatch", "ふわっち", "ライブ配信", r"(^|\.)whowatch\.tv$"),
+    ("mixch", "ミクチャ", "ライブ配信", r"(^|\.)mixch\.tv$"),
+    ("bigo", "BIGO LIVE", "ライブ配信", r"(^|\.)bigo\.tv$"),
+    ("iriam", "IRIAM", "ライブ配信", r"(^|\.)iriam\.(com|app)$"),
+    ("standfm", "stand.fm", "ライブ配信", r"(^|\.)stand\.fm$"),
+    ("spoon", "Spoon", "ライブ配信", r"(^|\.)spooncast\.net$"),
     ("spotify", "Spotify", "サブスク", r"^open\.spotify\.com$"),
     ("apple", "Apple Music", "サブスク", r"^(music|itunes)\.apple\.com$"),
     ("ytmusic", "YouTube Music", "サブスク", r"^music\.youtube\.com$"),
@@ -47,7 +57,7 @@ PLATFORMS = [
 LABEL = {k: l for k, l, _, _ in PLATFORMS}
 GROUP = {k: g for k, _, g, _ in PLATFORMS}
 ORDER = {k: i for i, (k, *_ ) in enumerate(PLATFORMS)}
-GROUP_ORDER = ["公式", "物販", "SNS", "動画", "サブスク", "資料"]
+GROUP_ORDER = ["公式", "物販", "SNS", "動画", "ライブ配信", "サブスク", "資料"]
 
 
 def shown(links):
