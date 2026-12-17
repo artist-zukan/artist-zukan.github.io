@@ -10,13 +10,9 @@ for i in range(0,len(ks),20):
     for t,x in (K.attempt(K.wikipedia_intros,ks[i:i+20],default={})).items():
         if t in T:
             y=re.sub(r"[（(][^（()）]*[）)]","",re.sub(r"[（(][^（()）]*[）)]","",x)); f=re.split(r"。|\n",y.strip())[0].split('は、',1)[-1]
-            print('W',T[t]['id'],T[t]['name'],'|',f[:110].replace('\n',' '))
-for n in ['柳まい','やなわらばー','Anly','Foi','ゆりっぺ','小山卓治']:
-    r=K.attempt(K.get,'https://www.wikidata.org/w/api.php',{'action':'wbsearchentities','search':n,'language':'ja','format':'json','limit':5},default={})
-    print('D',n,[(x['id'],x.get('label'),x.get('description')) for x in r.get('search',[])])
-    r=K.attempt(K.get,'https://musicbrainz.org/ws/2/artist',{'query':f'artist:"{n}"','fmt':'json','limit':5},default={})
-    print('M',n,[(x['id'],x['name'],x.get('disambiguation'),x.get('country'),x.get('score')) for x in r.get('artists',[])])
-    r=K.attempt(K.get,'https://itunes.apple.com/search',{'term':n,'entity':'album','attribute':'artistTerm','country':'jp','lang':'ja_jp','limit':60},default={})
-    h={}
-    for x in r.get('results',[]): h.setdefault((x['artistName'],x.get('artistId')),[]).append(x['releaseDate'][:4]+' '+x['collectionName'])
-    print('I',n,{f'{k}':v[:5] for k,v in list(h.items())[:8]})
+            print('W',T[t]['id'],T[t]['name'],'|',f[:130].replace('\n',' '))
+q=[a['qid'] for a in A if a.get('qid')]; n={a.get('qid'):a for a in A}
+for i in range(0,len(q),50):
+    r=K.attempt(K.get,'https://www.wikidata.org/w/api.php',{'action':'wbgetentities','ids':'|'.join(q[i:i+50]),'props':'sitelinks','format':'json'},default={})
+    for k,e in r.get('entities',{}).items():
+        if k in n: print('F',n[k]['id'],n[k]['name'],len(e.get('sitelinks',{})))
