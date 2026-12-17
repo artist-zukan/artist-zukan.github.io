@@ -869,7 +869,7 @@ def main():
     attempt(fill_apple, artists, deadline)
     attempt(fill_tracks, artists, deadline)
     attempt(mark_passed, artists)
-    attempt(fill_credits, artists, deadline)
+    attempt(fill_credits, artists, deadline, 60 if o.new else 5)      # 手で足したときの更新は早く終わらせる
     fill_icons(artists, deadline)
     write_checklist(load_artists())
     skip_path.write_text(json.dumps(sorted(skipped)), "utf-8")
