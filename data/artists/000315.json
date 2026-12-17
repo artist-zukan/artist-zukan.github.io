@@ -1,0 +1,87 @@
+{
+ "id": 315,
+ "name": "峯田和伸",
+ "kana": "みねた かずのぶ",
+ "roma": "Kazunobu Mineta",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "山形県",
+ "qid": "Q11476094",
+ "mbid": "a2f77a1a-79f3-4216-b80b-19c152e4bf54",
+ "added": "2026-12-17",
+ "releases": [
+  {
+   "title": "ちえのわ",
+   "kind": "Single",
+   "date": "2018-02-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1345816929"
+    }
+   ]
+  },
+  {
+   "title": "ピース オブ ケイク ―愛を叫ぼう―",
+   "kind": "Single",
+   "date": "2015-09-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3z53PajNt9WA68SUU7XfrB"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1537457651"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SRCL08882B00Z/"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024c31050ce6da61f585f00639",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.hatsukoi.biz/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/gingnangboyz_mv"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/mine_minet/"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/5557aMYf4K6C6BCVpHsjll"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B3%AF%E7%94%B0%E5%92%8C%E4%BC%B8"
+  }
+ ],
+ "updated": "2026-12-17",
+ "apple_tried": "2026-12-17",
+ "tracks": {
+  "1345816929": [
+   "ちえのわ feat.峯田和伸",
+   "Samurai Dreamers(Sao Paulo mix) feat.TAKUMA(10-FEET)+EMICIDA",
+   "Rain Again~縦書きの雨~ Live at DRUM LOGOS (from 2017 TOUR「涙後体前」)",
+   "ちえのわ (Instrumental)"
+  ],
+  "1537457651": [
+   "ピース オブ ケイク―愛を叫ぼう― (feat. Kazunobu Mineta)",
+   "U can love me",
+   "LIFE IS A SONG"
+  ]
+ },
+ "album_names": {
+  "1345816929": "ちえのわ feat.峯田和伸",
+  "1537457651": "ピース オブ ケイク―愛を叫ぼう (feat. Kazunobu Mineta)"
+ }
+}

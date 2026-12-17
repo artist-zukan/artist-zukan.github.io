@@ -2,11 +2,11 @@
  "id": 60,
  "name": "大森靖子",
  "kana": "おおもり せいこ",
- "roma": "Oomori Seiko",
+ "roma": "Seiko Ōmori",
  "genres": [
   "ssw"
  ],
- "pref": null,
+ "pref": "愛媛県",
  "qid": "Q16264863",
  "mbid": "bcb49893-f5e0-48e4-b6fb-f4ef74b5463d",
  "added": "2026-12-16",
@@ -806,11 +806,15 @@
    "links": []
   }
  ],
- "icon": "https://image-cdn-ak.spotifycdn.com/image/ab6761610000517472813f52c532960ca8a9eb2d",
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab6761610000517472813f52c532960ca8a9eb2d",
  "links": [
   {
    "type": "official",
-   "url": "https://oomoriseiko.info/"
+   "url": "http://oomoriseiko.info/"
+  },
+  {
+   "type": "official",
+   "url": "https://seiko-gkn.com/"
   },
   {
    "type": "blog",
@@ -818,11 +822,11 @@
   },
   {
    "type": "x",
-   "url": "https://x.com/oomoriseiko"
+   "url": "https://x.com/oomoriseiko14"
   },
   {
    "type": "x",
-   "url": "https://x.com/oomoriseiko24"
+   "url": "https://x.com/oomoriseiko"
   },
   {
    "type": "instagram",
@@ -859,9 +863,13 @@
   {
    "type": "deezer",
    "url": "https://www.deezer.com/artist/9754358"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A3%AE%E9%9D%96%E5%AD%90"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "deezer_tried": "2026-12-16",
  "deezer_id": 9754358,
  "jp_titles": {

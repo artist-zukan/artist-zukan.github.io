@@ -1,0 +1,42 @@
+{
+ "id": 321,
+ "name": "Fukase",
+ "kana": null,
+ "roma": "Fukase",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "東京都",
+ "qid": "Q81783394",
+ "mbid": "020acfd6-1091-47f9-8602-ae08445a425e",
+ "added": "2026-12-17",
+ "releases": [
+  {
+   "title": "Take Your Way",
+   "kind": "Single",
+   "date": "2013-06-05",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "x",
+   "url": "https://x.com/fromsekaowa"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/fukase/"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/endoftheworld_sekainoowari_f/"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/Fukase"
+  }
+ ],
+ "updated": "2026-12-17",
+ "apple_tried": "2026-12-17",
+ "deezer_tried": "2026-12-17"
+}

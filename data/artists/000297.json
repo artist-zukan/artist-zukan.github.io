@@ -1,0 +1,676 @@
+{
+ "id": 297,
+ "name": "たむらぱん",
+ "kana": "たむらぱん",
+ "roma": "Tamurapan",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "岐阜県",
+ "qid": "Q2618812",
+ "mbid": "fa5c3661-ac62-417c-a60e-0e8408737776",
+ "added": "2026-12-17",
+ "releases": [
+  {
+   "title": "Music from Inuusagi",
+   "kind": "EP",
+   "date": "2026-10-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/music-from-inuusagi-ep/6820448165"
+    }
+   ]
+  },
+  {
+   "title": "「うさぎのマシュー」オリジナルサウンドトラック",
+   "kind": "Album",
+   "date": "2018-10-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%86%E3%81%95%E3%81%8E%E3%81%AE%E3%83%9E%E3%82%B7%E3%83%A5%E3%83%BC-%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%8A%E3%83%AB%E3%82%B5%E3%82%A6%E3%83%B3%E3%83%89%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF/1438700429"
+    }
+   ]
+  },
+  {
+   "title": "tamuLAPIN",
+   "kind": "Album",
+   "date": "2014-03-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tamulapin/838616008"
+    }
+   ]
+  },
+  {
+   "title": "Love and Pain",
+   "kind": "Album",
+   "date": "2013-12-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-and-pain/768690350"
+    }
+   ]
+  },
+  {
+   "title": "ココ",
+   "kind": "Single",
+   "date": "2013-10-23",
+   "links": []
+  },
+  {
+   "title": "TVアニメ「京騒戯画」 オープニングテーマ ココ",
+   "kind": "Single",
+   "date": "2013-10-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tv%E3%82%A2%E3%83%8B%E3%83%A1-%E4%BA%AC%E9%A8%92%E6%88%AF%E7%94%BB-%E3%82%AA%E3%83%BC%E3%83%97%E3%83%8B%E3%83%B3%E3%82%B0%E3%83%86%E3%83%BC%E3%83%9E-%E3%82%B3%E3%82%B3-single/721522251"
+    }
+   ]
+  },
+  {
+   "title": "TV Anime “Kyousougiga” Opening Theme Song - Koko",
+   "kind": "Single",
+   "date": "2013-10-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tv-anime-kyousougiga-opening-theme-song-koko-single/1852675088"
+    }
+   ]
+  },
+  {
+   "title": "Wordwide",
+   "kind": "Album",
+   "date": "2012-10-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/wordwide/569419883"
+    }
+   ]
+  },
+  {
+   "title": "でもない feat.Shing02",
+   "kind": "Single",
+   "date": "2012-09-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%A7%E3%82%82%E3%81%AA%E3%81%84-feat-shing02-single/557125602"
+    }
+   ]
+  },
+  {
+   "title": "New World",
+   "kind": "Single",
+   "date": "2012-05-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/new-world-single/525951448"
+    }
+   ]
+  },
+  {
+   "title": "ママモコモたいそう ~ほめてほめてのうた",
+   "kind": "Single",
+   "date": "2012-04-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%9E%E3%83%9E%E3%83%A2%E3%82%B3%E3%83%A2%E3%81%9F%E3%81%84%E3%81%9D%E3%81%86-%E3%81%BB%E3%82%81%E3%81%A6%E3%81%BB%E3%82%81%E3%81%A6%E3%81%AE%E3%81%86%E3%81%9F-single/541557702"
+    }
+   ]
+  },
+  {
+   "title": "mitaina",
+   "kind": "Album",
+   "date": "2012-01-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mitaina/491256534"
+    }
+   ]
+  },
+  {
+   "title": "フォーカス",
+   "kind": "Single",
+   "date": "2011-11-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%95%E3%82%A9%E3%83%BC%E3%82%AB%E3%82%B9-single/474120959"
+    }
+   ]
+  },
+  {
+   "title": "Shimpai",
+   "kind": "EP",
+   "date": "2011-06-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shimpai-ep/444362291"
+    }
+   ]
+  },
+  {
+   "title": "ナクナイ",
+   "kind": "Album",
+   "date": "2010-12-15",
+   "links": []
+  },
+  {
+   "title": "Nakunai",
+   "kind": "Album",
+   "date": "2010-12-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nakunai/407184783"
+    }
+   ]
+  },
+  {
+   "title": "Laugh",
+   "kind": "Single",
+   "date": "2010-10-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/laugh-single/396822550"
+    }
+   ]
+  },
+  {
+   "title": "SOS",
+   "kind": "Single",
+   "date": "2010-07-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sos-single/381227200"
+    }
+   ]
+  },
+  {
+   "title": "Bamboo / Mountain",
+   "kind": "Single",
+   "date": "2010-02-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bamboo-mountain-single/351998407"
+    }
+   ]
+  },
+  {
+   "title": "ノウニウノウン",
+   "kind": "Album",
+   "date": "2009-06-03",
+   "links": []
+  },
+  {
+   "title": "Nouniunoun",
+   "kind": "Album",
+   "date": "2009-06-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nouniunoun/317280475"
+    }
+   ]
+  },
+  {
+   "title": "Charinko / Choudo Ii Toko Ni Itai",
+   "kind": "EP",
+   "date": "2009-03-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/charinko-choudo-ii-toko-ni-itai-ep/307221376"
+    }
+   ]
+  },
+  {
+   "title": "Zero",
+   "kind": "EP",
+   "date": "2008-11-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/zero-ep/295064644"
+    }
+   ]
+  },
+  {
+   "title": "Halation",
+   "kind": "Single",
+   "date": "2008-07-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/halation-single/285192291"
+    }
+   ]
+  },
+  {
+   "title": "ブタベスト",
+   "kind": "Album",
+   "date": "2008-04-23",
+   "links": []
+  },
+  {
+   "title": "Butabest",
+   "kind": "Album",
+   "date": "2008-04-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/butabest/278239013"
+    }
+   ]
+  },
+  {
+   "title": "ハリウッド",
+   "kind": "Single",
+   "date": "2008-03-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%8F%E3%83%AA%E3%82%A6%E3%83%83%E3%83%89-single/275747425"
+    }
+   ]
+  },
+  {
+   "title": "へぶん",
+   "kind": "Single",
+   "date": "2008-02-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%B8%E3%81%B6%E3%82%93-single/273477286"
+    }
+   ]
+  },
+  {
+   "title": "ぶっ飛ばすぞ",
+   "kind": "Single",
+   "date": "2008-01-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%B6%E3%81%A3%E9%A3%9B%E3%81%B0%E3%81%99%E3%81%9E-single/270875489"
+    }
+   ]
+  },
+  {
+   "title": "回転木馬",
+   "kind": "Single",
+   "date": "2007-12-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%9B%9E%E8%BB%A2%E6%9C%A8%E9%A6%AC-single/268999893"
+    }
+   ]
+  },
+  {
+   "title": "ライ・クア・バード",
+   "kind": "Single",
+   "date": "2007-12-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%A9%E3%82%A4-%E3%82%AF%E3%82%A2-%E3%83%90%E3%83%BC%E3%83%89-single/268999247"
+    }
+   ]
+  },
+  {
+   "title": "アミリオン",
+   "kind": "Single",
+   "date": "2007-11-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A2%E3%83%9F%E3%83%AA%E3%82%AA%E3%83%B3-single/267277325"
+    }
+   ]
+  },
+  {
+   "title": "お前ぶただな〜送らぬ手紙〜",
+   "kind": "Single",
+   "date": "2007-11-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%8A%E5%89%8D%E3%81%B6%E3%81%9F%E3%81%A0%E3%81%AA-%E9%80%81%E3%82%89%E3%81%AC%E6%89%8B%E7%B4%99-single/267277292"
+    }
+   ]
+  },
+  {
+   "title": "責めないデイ",
+   "kind": "Single",
+   "date": "2007-10-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%B2%AC%E3%82%81%E3%81%AA%E3%81%84%E3%83%87%E3%82%A4-single/265421565"
+    }
+   ]
+  },
+  {
+   "title": "ヘイヨーメイヨー",
+   "kind": "Single",
+   "date": "2007-10-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%98%E3%82%A4%E3%83%A8%E3%83%BC%E3%83%A1%E3%82%A4%E3%83%A8%E3%83%BC-single/265421496"
+    }
+   ]
+  },
+  {
+   "title": "人のいろは",
+   "kind": "Album",
+   "date": "2005-01-12",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c8fb61530da667026af3cc21",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.tamurapan.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/tamurapan_ayumi"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/_tamurapan_/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCnv-9xbNOq9OM-4rv4YqO1A"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/4glFSP3vcACOq6NzNzd7Ov"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/265421498"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/66884572"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%81%9F%E3%82%80%E3%82%89%E3%81%B1%E3%82%93"
+  }
+ ],
+ "updated": "2026-12-17",
+ "tracks": {
+  "6820448165": [
+   "かなしすぎる",
+   "When you see the konbini",
+   "つぶやき",
+   "MATSURI",
+   "青い日"
+  ],
+  "1438700429": [
+   "いつものなの",
+   "いつものなの(ぴあの)",
+   "ゆかいなの",
+   "しょっくなの",
+   "はらはらなの",
+   "ふみだすの",
+   "いざなうの",
+   "いざなうの(ぴあの)",
+   "にげるの",
+   "おどるの"
+  ],
+  "838616008": [
+   "ココ",
+   "new world",
+   "おしごと",
+   "直球",
+   "ファイト",
+   "フォーカス",
+   "マウンテン",
+   "SOS",
+   "ジェットコースター",
+   "ちょうどいいとこにいたい",
+   "ハレーション",
+   "責めないデイ",
+   "ぶっ飛ばすぞ",
+   "love and pain",
+   "第2ステージ",
+   "でんわ",
+   "ぼくの",
+   "しんぱい",
+   "白い息",
+   "バンブー",
+   "ラフ",
+   "ズンダ",
+   "ゼロ",
+   "ちゃりんこ",
+   "キースとモモ",
+   "回転木馬"
+  ],
+  "768690350": [
+   "love and pain",
+   "くそったれ",
+   "music video life",
+   "第2ステージ",
+   "手が目が",
+   "ココ (album ver.)",
+   "近くの愛情",
+   "only lonely road",
+   "こんなにたくさん",
+   "やってくる"
+  ],
+  "721522251": [
+   "ココ",
+   "自分を"
+  ],
+  "1852675088": [
+   "ココ",
+   "自分を"
+  ],
+  "569419883": [
+   "new world",
+   "おしごと",
+   "でんわ",
+   "ぼくの",
+   "はだし",
+   "ST",
+   "ふれる",
+   "直球",
+   "ヘニョリータ",
+   "ポーズ",
+   "知らない",
+   "でもない (feat. Shing02)"
+  ],
+  "557125602": [
+   "でもない feat.Shing02"
+  ],
+  "525951448": [
+   "new world",
+   "ヘニョリータ",
+   "とうまわりゃんせ"
+  ],
+  "541557702": [
+   "ママモコモたいそう ~ほめてほめてのうた"
+  ],
+  "491256534": [
+   "ハイガール",
+   "ファイト",
+   "フォーカス",
+   "しんぱい",
+   "白い息",
+   "イェイ",
+   "ノック",
+   "かるかる",
+   "ショータイム",
+   "やっぱり今日も空はあって",
+   "そのたびバースデー",
+   "歩いてる動いてる"
+  ],
+  "474120959": [
+   "フォーカス"
+  ],
+  "444362291": [
+   "しんぱい",
+   "WARAW"
+  ],
+  "407184783": [
+   "バンブー",
+   "スポンジ",
+   "フレフレ",
+   "ラフ",
+   "きづく",
+   "ごめん",
+   "ズンダ",
+   "マウンテン",
+   "SOS",
+   "あいそう",
+   "ストーリーテラー",
+   "とんだって"
+  ],
+  "396822550": [
+   "ラフ",
+   "ズンダ",
+   "伝心棒"
+  ],
+  "381227200": [
+   "SOS",
+   "ストーリーテラー",
+   "マイホームタウン"
+  ],
+  "351998407": [
+   "バンブー",
+   "マウンテン",
+   "パラダイス"
+  ],
+  "317280475": [
+   "ジェットコースター",
+   "ちょうどいいとこにいたい",
+   "ゼロ",
+   "ちゃりんこ",
+   "十人十色",
+   "ハレーション",
+   "テレパシー",
+   "ごいん",
+   "大丈夫",
+   "チョップ",
+   "恋は四角",
+   "ライ・クア・バード",
+   "スクランブル街道"
+  ],
+  "307221376": [
+   "ちゃりんこ",
+   "ちょうどいいとこにいたい",
+   "tea",
+   "イエローパワー"
+  ],
+  "295064644": [
+   "ゼロ",
+   "テレパシー",
+   "いいよ",
+   "まやかしの街"
+  ],
+  "285192291": [
+   "ハレーション",
+   "きみとぼく",
+   "グランパ"
+  ],
+  "278239013": [
+   "責めないデイ",
+   "ぶっ飛ばすぞ",
+   "へぶん",
+   "アミリオン",
+   "どんだけ待つのよ",
+   "ノバディノウズ",
+   "フロウハロウ",
+   "ハリウッド",
+   "キースとモモ",
+   "ヘイヨーメイヨー",
+   "お前ぶただな 〜送らぬ手紙〜",
+   "散り際の味",
+   "回転木馬"
+  ],
+  "275747425": [
+   "ハリウッド"
+  ],
+  "273477286": [
+   "へぶん"
+  ],
+  "270875489": [
+   "ぶっ飛ばすぞ"
+  ],
+  "268999893": [
+   "回転木馬"
+  ],
+  "268999247": [
+   "ライ・クア・バード"
+  ],
+  "267277325": [
+   "アミリオン"
+  ],
+  "267277292": [
+   "お前ぶただな~送らぬ手紙~"
+  ],
+  "265421565": [
+   "責めないデイ"
+  ],
+  "265421496": [
+   "ヘイヨーメイヨー"
+  ]
+ },
+ "album_names": {
+  "6820448165": "イヌウサギ 劇中音楽",
+  "1438700429": "「うさぎのマシュー」オリジナルサウンドトラック",
+  "838616008": "",
+  "768690350": "",
+  "721522251": "TVアニメ「京騒戯画」 オープニングテーマ ココ",
+  "1852675088": "TVアニメ「京騒戯画」 オープニングテーマ ココ",
+  "569419883": "",
+  "557125602": "でもない feat.Shing02",
+  "525951448": "",
+  "541557702": "ママモコモたいそう ~ほめてほめてのうた",
+  "491256534": "",
+  "474120959": "フォーカス",
+  "444362291": "しんぱい",
+  "407184783": "ナクナイ",
+  "396822550": "ラフ",
+  "381227200": "",
+  "351998407": "バンブー / マウンテン",
+  "317280475": "ノウニウノウン",
+  "307221376": "ちゃりんこ / ちょうどいいとこにいたい",
+  "295064644": "ゼロ",
+  "285192291": "ハレーション",
+  "278239013": "ブタベスト",
+  "275747425": "ハリウッド",
+  "273477286": "へぶん",
+  "270875489": "ぶっ飛ばすぞ",
+  "268999893": "回転木馬",
+  "268999247": "ライ・クア・バード",
+  "267277325": "アミリオン",
+  "267277292": "お前ぶただな~送らぬ手紙~",
+  "265421565": "責めないデイ",
+  "265421496": "ヘイヨーメイヨー"
+ },
+ "deezer_tried": "2026-12-17",
+ "deezer_id": 66884572,
+ "jp_titles": {}
+}

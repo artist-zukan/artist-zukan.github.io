@@ -1,0 +1,183 @@
+{
+ "id": 302,
+ "name": "宝達奈巳",
+ "kana": null,
+ "roma": "Hōtatsu Nami",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q110388978",
+ "mbid": "f1d407bf-3df0-4235-8b56-cfafe4deaebf",
+ "added": "2026-12-17",
+ "releases": [
+  {
+   "title": "The Quest for Sacred Flame",
+   "kind": "Album",
+   "date": "2023-01-20",
+   "links": [
+    {
+     "type": "bandcamp",
+     "url": "https://aurora-argentea.bandcamp.com/album/the-quest-for-sacred-flame"
+    }
+   ]
+  },
+  {
+   "title": "The Mystical Cabinet; stay forever in this dream and verba mystica",
+   "kind": "Album",
+   "date": "2022-06-06",
+   "links": [
+    {
+     "type": "bandcamp",
+     "url": "https://aurora-argentea.bandcamp.com/album/the-mystical-cabinet-stay-forever-in-this-dream-and-verba-mystica"
+    }
+   ]
+  },
+  {
+   "title": "萬葉の響き",
+   "kind": "Single",
+   "date": "2020-10-17",
+   "links": [
+    {
+     "type": "bandcamp",
+     "url": "https://aurora-argentea.bandcamp.com/track/-"
+    }
+   ]
+  },
+  {
+   "title": "Dicimus; Fiat lux.",
+   "kind": "EP",
+   "date": "2020-05-01",
+   "links": [
+    {
+     "type": "bandcamp",
+     "url": "https://aurora-argentea.bandcamp.com/album/dicimus-fiat-lux"
+    }
+   ]
+  },
+  {
+   "title": "Nami Hotatsu Archive 2.",
+   "kind": "Album",
+   "date": "2020-04-23",
+   "links": [
+    {
+     "type": "bandcamp",
+     "url": "https://aurora-argentea.bandcamp.com/album/nami-hotatsu-archive-2"
+    }
+   ]
+  },
+  {
+   "title": "stay forever in this dream",
+   "kind": "EP",
+   "date": "2020-04-12",
+   "links": [
+    {
+     "type": "bandcamp",
+     "url": "https://aurora-argentea.bandcamp.com/album/stay-forever-in-this-dream"
+    }
+   ]
+  },
+  {
+   "title": "16 years later",
+   "kind": "Album",
+   "date": "2009",
+   "links": [
+    {
+     "type": "bandcamp",
+     "url": "https://aurora-argentea.bandcamp.com/album/16-years-later"
+    }
+   ]
+  },
+  {
+   "title": "Ring of Life",
+   "kind": "Album",
+   "date": "2008",
+   "links": []
+  },
+  {
+   "title": "The 20th Century Rare Tracks",
+   "kind": "Album",
+   "date": "2004",
+   "links": []
+  },
+  {
+   "title": "White Space",
+   "kind": "Album",
+   "date": "1999-09-30",
+   "links": [
+    {
+     "type": "bandcamp",
+     "url": "https://aurora-argentea.bandcamp.com/album/white-space"
+    }
+   ]
+  },
+  {
+   "title": "天の庭",
+   "kind": "Album",
+   "date": "1999-06-28",
+   "links": [
+    {
+     "type": "bandcamp",
+     "url": "https://aurora-argentea.bandcamp.com/album/astro-garden"
+    }
+   ]
+  },
+  {
+   "title": "Stranger Than Movie",
+   "kind": "Album",
+   "date": "1997-01-21",
+   "links": []
+  },
+  {
+   "title": "月の夢",
+   "kind": "EP",
+   "date": "1995-09-08",
+   "links": []
+  },
+  {
+   "title": "宝達奈巳",
+   "kind": "Album",
+   "date": "1994-10-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6uZSAzXDz6SiDjrIoc4JZd"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1775555477"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/395032197"
+    }
+   ]
+  },
+  {
+   "title": "たからたち",
+   "kind": "Album",
+   "date": "1993",
+   "links": [
+    {
+     "type": "bandcamp",
+     "url": "https://aurora-argentea.bandcamp.com/album/nami-hotatsu-archive-1"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024cb8ca985ae47b10eaf90358",
+ "links": [
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/0aALsrjkCNgrrEH4trMprc"
+  }
+ ],
+ "updated": "2026-12-17",
+ "apple_tried": "2026-12-17",
+ "tracks": {
+  "1775555477": []
+ },
+ "album_names": {
+  "1775555477": ""
+ }
+}

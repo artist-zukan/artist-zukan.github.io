@@ -1,0 +1,1345 @@
+{
+ "id": 298,
+ "name": "星野源",
+ "kana": null,
+ "roma": "Hoshino Gen",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q11286857",
+ "mbid": "2c6c53ea-09d4-4d98-b174-c9aa83d4fecf",
+ "added": "2026-12-17",
+ "releases": [
+  {
+   "title": "Suki",
+   "kind": "Single",
+   "date": "2026-07-29",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=qf4kjBYR3O0"
+    },
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1XGmtAQOLQn5QMsz6o7ixt"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/6794274432"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0HBBWCDBB"
+    }
+   ]
+  },
+  {
+   "title": "Dead End",
+   "kind": "Single",
+   "date": "2025-11-14",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3uNW0d4Jw5gXbS0hbG5NbD"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dead-end-single/1851939756"
+    }
+   ]
+  },
+  {
+   "title": "Gen",
+   "kind": "Album",
+   "date": "2025-05-14",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1s9TxbeBWAbz939OHhl3ch"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1809314701"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0F6CWN2Y8"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2005350073/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-66033/"
+    }
+   ]
+  },
+  {
+   "title": "Star",
+   "kind": "Single",
+   "date": "2025-04-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5bReI9LCs6ELse9U1B4lbf"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0F5HMCZ5X"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1027538132/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VE3WT-11674/"
+    }
+   ]
+  },
+  {
+   "title": "Eureka",
+   "kind": "Single",
+   "date": "2025-01-28",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3MEn72g7bS4CB7zd4ficcI"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1791903692"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0DTP7GG9N"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2005139166/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VE3WT-11501/"
+    }
+   ]
+  },
+  {
+   "title": "光の跡／生命体",
+   "kind": "Single",
+   "date": "2023-12-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1qd76WUID0SKeblbTivCHb"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1720676163"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_keXSzsRcOO67XAHwJvShM77lqB5qVcBv4"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0CPSV5FF5"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/653cb6a021d41f855f30"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2003955823/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-37718/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/523516922"
+    }
+   ]
+  },
+  {
+   "title": "Why / Life",
+   "kind": "EP",
+   "date": "2023-12-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/why-life-ep/1720676163"
+    }
+   ]
+  },
+  {
+   "title": "LIGHTHOUSE",
+   "kind": "EP",
+   "date": "2023-09-08",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6I0HWqhpZOXuY6jwfmWJ4r"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lighthouse-ep/1705802760"
+    }
+   ]
+  },
+  {
+   "title": "生命体",
+   "kind": "Single",
+   "date": "2023-08-14",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0MwMa5UfavcI35Mc8F9afr"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1701386093"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_ljI1NvAQ6A0MJoWEa1HmYJ1mC_bqs3TLs"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0CDWQCD3X"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/950a7681972ae4540379"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A1028754535/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VE3WT-10580/"
+    }
+   ]
+  },
+  {
+   "title": "Life",
+   "kind": "Single",
+   "date": "2023-08-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/life-single/1701386093"
+    }
+   ]
+  },
+  {
+   "title": "異世界混合大舞踏会",
+   "kind": "Single",
+   "date": "2022-07-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/48aHoa0UvjChDUllkQZoaX"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1634706922"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0B6N5Z36Z"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/album/mb000000000283ab9f"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/cdab4218fdb5ff9a1f91"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2002967174/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VE3WA-19785/"
+    }
+   ]
+  },
+  {
+   "title": "I Wanna Be Your Ghost (feat. Ghosts)",
+   "kind": "Single",
+   "date": "2022-07-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-wanna-be-your-ghost-feat-ghosts-single/1634706922"
+    }
+   ]
+  },
+  {
+   "title": "Comedy (feat. DJ Jazzy Jeff & Kaidi Tatham)",
+   "kind": "Single",
+   "date": "2022-06-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/comedy-feat-dj-jazzy-jeff-kaidi-tatham-single/1631494912"
+    }
+   ]
+  },
+  {
+   "title": "喜劇",
+   "kind": "Single",
+   "date": "2022-06-26",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2g9XXfCHYDpSgaSdkM04uZ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1631494912"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1015189851/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VE3WA-19817/"
+    }
+   ]
+  },
+  {
+   "title": "喜劇",
+   "kind": "Single",
+   "date": "2022-04-08",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0W9ENhe5arttYknqbp67DB"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1617909668"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B09X7M6ZM3"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/album/mb000000000269f16b"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VE3WA-19681/"
+    }
+   ]
+  },
+  {
+   "title": "Comedy",
+   "kind": "Single",
+   "date": "2022-04-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/comedy-single/1617909668"
+    }
+   ]
+  },
+  {
+   "title": "Cube",
+   "kind": "Single",
+   "date": "2021-10-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1Btb0X4mIlkg8pF7LrdSHh"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cube-single/1589718454"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VE3WA-19398/"
+    }
+   ]
+  },
+  {
+   "title": "不思議 / 創造",
+   "kind": "Single",
+   "date": "2021-06-23",
+   "links": []
+  },
+  {
+   "title": "FUSHIGI / CREATE",
+   "kind": "EP",
+   "date": "2021-06-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fushigi-create-ep/1571023074"
+    }
+   ]
+  },
+  {
+   "title": "不思議",
+   "kind": "Single",
+   "date": "2021-04-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0DgaDZNp5WTWVpCS8jYI5M"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1564408392"
+    }
+   ]
+  },
+  {
+   "title": "FUSHIGI",
+   "kind": "Single",
+   "date": "2021-04-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fushigi-single/1564408392"
+    }
+   ]
+  },
+  {
+   "title": "創造",
+   "kind": "Single",
+   "date": "2021-02-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1552839283"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B08W9MTPTW"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb0000000001ff0e7d"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/229f9eedcd8e01d85405"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1010631135/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VE3WA-19017/"
+    }
+   ]
+  },
+  {
+   "title": "Create",
+   "kind": "Single",
+   "date": "2021-02-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/create-single/1552839283"
+    }
+   ]
+  },
+  {
+   "title": "Halfway",
+   "kind": "Single",
+   "date": "2020-06-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/halfway-single/1518742254"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/401440397"
+    }
+   ]
+  },
+  {
+   "title": "うちで踊ろう (Potluck Mix)",
+   "kind": "Single",
+   "date": "2020-06-12",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6ejVkiEEjNaZpabv8Qf1vg"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/401440147"
+    }
+   ]
+  },
+  {
+   "title": "Dancing On The Inside (Potluck Mix)",
+   "kind": "Single",
+   "date": "2020-05-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dancing-on-the-inside-potluck-mix-single/1517356569"
+    }
+   ]
+  },
+  {
+   "title": "Dancing On The Inside",
+   "kind": "Single",
+   "date": "2020-04-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dancing-on-the-inside-single/1510896282"
+    }
+   ]
+  },
+  {
+   "title": "うちで踊ろう",
+   "kind": "Single",
+   "date": "2020",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/60PYMQM636ADRqoXLSHX6I"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1510896282"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_mZ9g3Xfj3LhUCypaDReI7W453KctYMvqw"
+    }
+   ]
+  },
+  {
+   "title": "Same Thing",
+   "kind": "EP",
+   "date": "2019-10-14",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/playlist?list=OLAK5uy_mQJ5y8bcR4FoVG_WnRNOrdso_E2UBal2Q&src=Linkfire&lId=62b6f24e-5f57-438d-b54c-5a7f6f0871f1&cId=d3d58fd7-4c47-11e6-9fd0-066c3e7a8751"
+    },
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2op3b4cWvxjWI3TlD9M8a3"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1481422862"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/launch?target=album&item=mb0000000001a36bae&cc=JP&v=1"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/c41e7034a127f2747736?lf=dafbbd3d66c6ae11aaa6303bb4f832d3"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2001595232/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VEAWA-36856/"
+    }
+   ]
+  },
+  {
+   "title": "POP VIRUS",
+   "kind": "Album",
+   "date": "2018-12-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2GP1RmB0LvvuXOwOmrtG86"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1444990715"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/401872067"
+    }
+   ]
+  },
+  {
+   "title": "アイデア",
+   "kind": "Single",
+   "date": "2018-08-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/us/album/id1417065821"
+    }
+   ]
+  },
+  {
+   "title": "Idea",
+   "kind": "Single",
+   "date": "2018-08-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/idea-single/1417065821"
+    }
+   ]
+  },
+  {
+   "title": "Doraemon",
+   "kind": "EP",
+   "date": "2018-02-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/doraemon-ep/1348205543"
+    }
+   ]
+  },
+  {
+   "title": "ドラえもん",
+   "kind": "Single",
+   "date": "2018-02-18",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/playlist?list=OLAK5uy_kcuTIOXaC59zQbiOx3zQSctXCEpUcvbZ8"
+    },
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5VGCJPjawUCJhP4PG2IKtp"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/cn/album/id1348205543"
+    }
+   ]
+  },
+  {
+   "title": "Family Song",
+   "kind": "Single",
+   "date": "2017-08-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6xgolNn3qUk3c2fvkBKuwN"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1264565974"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/399901307"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/350302758"
+    }
+   ]
+  },
+  {
+   "title": "恋",
+   "kind": "Single",
+   "date": "2016-10-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0DfuNg7whkEABLFek6IF27"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1156375337"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_kkSepLrqOZCAGPhDL0tc5md3YvqZLWQ0Q"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-37189/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/399901107"
+    }
+   ]
+  },
+  {
+   "title": "Koi",
+   "kind": "EP",
+   "date": "2016-10-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/koi-ep/1156375337"
+    }
+   ]
+  },
+  {
+   "title": "YELLOW DANCER",
+   "kind": "Album",
+   "date": "2015-12-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1vtIqjn25qHypqyoI21q8d"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yellow-dancer/1062215238"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-64439/"
+    }
+   ]
+  },
+  {
+   "title": "フィルム",
+   "kind": "Single",
+   "date": "2015-06-23",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-36683/"
+    }
+   ]
+  },
+  {
+   "title": "SUN",
+   "kind": "Single",
+   "date": "2015-05-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4CkAmxvvfAYrXr3tM8Zpqz"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1003258316"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2000553883/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-37059/"
+    }
+   ]
+  },
+  {
+   "title": "Crazy Crazy/桜の森",
+   "kind": "Single",
+   "date": "2014-06-11",
+   "links": []
+  },
+  {
+   "title": "Crazy Crazy/Sakura no Mori",
+   "kind": "EP",
+   "date": "2014-06-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1003257412"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/399245287"
+    }
+   ]
+  },
+  {
+   "title": "地獄でなぜ悪い",
+   "kind": "Single",
+   "date": "2013-10-02",
+   "links": []
+  },
+  {
+   "title": "Why Don't You Play In Hell?",
+   "kind": "Single",
+   "date": "2013-10-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/why-dont-you-play-in-hell-single/1003254365"
+    }
+   ]
+  },
+  {
+   "title": "ギャグ",
+   "kind": "Single",
+   "date": "2013-05-08",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1a9T29gq7pbsfocWOzBdZL"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1003252879"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/399246047"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/350302560"
+    }
+   ]
+  },
+  {
+   "title": "Gag",
+   "kind": "Single",
+   "date": "2013-05-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/gag-single/1003252879"
+    }
+   ]
+  },
+  {
+   "title": "Stranger",
+   "kind": "Album",
+   "date": "2013-05-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/stranger/1003257298"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/399246027"
+    }
+   ]
+  },
+  {
+   "title": "知らない",
+   "kind": "Single",
+   "date": "2012-11-28",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7If9aHpKreoOyoovjGgyUV"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1003242348"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/399246007"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/350302533"
+    }
+   ]
+  },
+  {
+   "title": "Shiranai",
+   "kind": "EP",
+   "date": "2012-11-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shiranai-ep/1003242348"
+    }
+   ]
+  },
+  {
+   "title": "夢の外へ",
+   "kind": "Single",
+   "date": "2012-07-04",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/16Qv1FdwQb59zNHBNG94lb"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1003284745"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/399245197"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/350302527"
+    }
+   ]
+  },
+  {
+   "title": "Yume no Sotohe",
+   "kind": "EP",
+   "date": "2012-07-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yume-no-sotohe-ep/1003284745"
+    }
+   ]
+  },
+  {
+   "title": "Film",
+   "kind": "EP",
+   "date": "2012-02-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/film-ep/1003241411"
+    }
+   ]
+  },
+  {
+   "title": "エピソード",
+   "kind": "Album",
+   "date": "2011-09-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1003282140"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-63781/"
+    }
+   ]
+  },
+  {
+   "title": "Episode",
+   "kind": "Album",
+   "date": "2011-09-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/episode/1003282140"
+    }
+   ]
+  },
+  {
+   "title": "くだらないの中に",
+   "kind": "Single",
+   "date": "2011-03-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3gKc0ptobVG23WhfLyynMP"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1003273770"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/399245597"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/350302499"
+    }
+   ]
+  },
+  {
+   "title": "Kudaranai no Nakani",
+   "kind": "EP",
+   "date": "2011-03-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kudaranai-no-nakani-ep/1003273770"
+    }
+   ]
+  },
+  {
+   "title": "ばかのうた",
+   "kind": "Album",
+   "date": "2010-06-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0Q8mx1yHMWGG69vXrpiDrX"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1003267461"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/399245657"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/350302481"
+    }
+   ]
+  },
+  {
+   "title": "Baka no Uta",
+   "kind": "Album",
+   "date": "2010-06-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/baka-no-uta/1003267461"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174a8f478bba7af946e0754a207",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://www.hoshinogen.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/gen_senden"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/iamgenhoshino/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/genhoshino.official"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCPKlrgZXnnb89nSeITvTdGA"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/1S2S00lgLYLGHWA44qGEUs"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/269598403"
+  },
+  {
+   "type": "ytmusic",
+   "url": "https://music.youtube.com/channel/UCUrcaHP1Qrlrxoxg9z1jlmg"
+  },
+  {
+   "type": "amazon",
+   "url": "https://music.amazon.co.jp/artists/B00IIHYOV8"
+  },
+  {
+   "type": "line",
+   "url": "https://music.line.me/artist/mi00000000012c9044"
+  },
+  {
+   "type": "awa",
+   "url": "https://s.awa.fm/artist/a4be9fbd19be05916a01"
+  },
+  {
+   "type": "recochoku",
+   "url": "https://recochoku.jp/artist/2000036008/"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/21291/"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/4800610"
+  },
+  {
+   "type": "tidal",
+   "url": "https://tidal.com/artist/4938397"
+  }
+ ],
+ "updated": "2026-12-17",
+ "tracks": {
+  "6794274432": [
+   "好き"
+  ],
+  "1851939756": [
+   "いきどまり"
+  ],
+  "1809314701": [
+   "創造",
+   "Mad Hope (feat. Louis Cole, Sam Gendel, Sam Wilkes)",
+   "Star",
+   "Glitch",
+   "喜劇",
+   "2 (feat. Lee Youngji)",
+   "Melody",
+   "不思議",
+   "Memories (feat. UMI, Camilo)",
+   "暗闇",
+   "Why",
+   "生命体",
+   "Eden (feat. Cordae, DJ Jazzy Jeff)",
+   "Sayonara",
+   "異世界混合大舞踏会",
+   "Eureka"
+  ],
+  "1791903692": [
+   "Eureka"
+  ],
+  "1720676163": [
+   "光の跡",
+   "生命体",
+   "おともだち",
+   "Beyond the Sequence"
+  ],
+  "1705802760": [
+   "灯台 (Live Session)",
+   "解答者 (Live Session)",
+   "仲間はずれ (Live Session)",
+   "Orange (feat. MC. waka)",
+   "しかたなく踊る (Live Session)",
+   "Mad Hope - Short (feat. Louis Cole, Sam Gendel)"
+  ],
+  "1701386093": [
+   "生命体"
+  ],
+  "1634706922": [
+   "異世界混合大舞踏会 (feat. おばけ)"
+  ],
+  "1631494912": [
+   "喜劇 (feat. DJ Jazzy Jeff & Kaidi Tatham)"
+  ],
+  "1617909668": [
+   "喜劇"
+  ],
+  "1589718454": [
+   "Cube"
+  ],
+  "1571023074": [
+   "不思議",
+   "創造",
+   "うちで踊ろう (大晦日)",
+   "そしたら"
+  ],
+  "1564408392": [
+   "不思議"
+  ],
+  "1552839283": [
+   "創造"
+  ],
+  "1518742254": [
+   "折り合い"
+  ],
+  "1517356569": [],
+  "1510896282": [],
+  "1481422862": [
+   "Same Thing (feat. Superorganism)",
+   "さらしもの (feat. PUNPEE)",
+   "Ain't Nobody Know",
+   "私"
+  ],
+  "1444990715": [
+   "Pop Virus",
+   "恋",
+   "Get a Feel",
+   "肌",
+   "Pair Dancer",
+   "Present",
+   "Dead Leaf",
+   "KIDS",
+   "Continues",
+   "サピエンス",
+   "アイデア",
+   "Family Song",
+   "Nothing",
+   "Hello Song"
+  ],
+  "1417065821": [
+   "アイデア"
+  ],
+  "1348205543": [
+   "ドラえもん",
+   "ここにいないあなたへ",
+   "The Shower",
+   "ドラえもんのうた(House ver.)"
+  ],
+  "1264565974": [
+   "Family Song",
+   "肌",
+   "プリン",
+   "KIDS (House ver.)"
+  ],
+  "1156375337": [
+   "恋",
+   "Drinking Dance",
+   "Continues",
+   "雨音(House ver.)"
+  ],
+  "1062215238": [
+   "時よ",
+   "Week End",
+   "SUN",
+   "ミスユー",
+   "Soul",
+   "口づけ",
+   "地獄でなぜ悪い",
+   "Nerd Strut (Instrumental)",
+   "桜の森",
+   "Crazy Crazy",
+   "Snow Men",
+   "Down Town",
+   "夜",
+   "Friend Ship"
+  ],
+  "1003258316": [
+   "SUN",
+   "Moon Sick",
+   "いち に さん",
+   "マッドメン(House ver.)"
+  ],
+  "1003257412": [
+   "Crazy Crazy",
+   "桜の森",
+   "Night Troop",
+   "海を掬う(House ver.)"
+  ],
+  "1003254365": [
+   "地獄でなぜ悪い",
+   "地獄でなぜ悪い(Karaoke)"
+  ],
+  "1003252879": [
+   "ギャグ",
+   "ダスト"
+  ],
+  "1003257298": [
+   "化物",
+   "ワークソング",
+   "夢の外へ",
+   "フィルム",
+   "ツアー",
+   "スカート",
+   "生まれ変わり",
+   "パロディ",
+   "季節",
+   "レコードノイズ",
+   "知らない",
+   "ある車掌",
+   "Stranger"
+  ],
+  "1003242348": [
+   "知らない",
+   "ダンサー",
+   "季節",
+   "おもかげ(House ver.)"
+  ],
+  "1003284745": [
+   "夢の外へ",
+   "パロディ",
+   "彼方",
+   "電波塔(House ver.)"
+  ],
+  "1003241411": [
+   "フィルム",
+   "もしも",
+   "乱視",
+   "次は何に産まれましょうか(House ver.)",
+   "落下(House ver.)"
+  ],
+  "1003282140": [
+   "エピソード",
+   "湯気",
+   "変わらないまま",
+   "くだらないの中に",
+   "布団",
+   "バイト",
+   "営業",
+   "ステップ",
+   "未来",
+   "喧嘩",
+   "ストーブ",
+   "日常",
+   "予想"
+  ],
+  "1003273770": [
+   "くだらないの中に",
+   "歌を歌うときは",
+   "湯気",
+   "ブランコ(House ver.)",
+   "くせのうた(House ver.)"
+  ],
+  "1003267461": [
+   "ばらばら",
+   "グー",
+   "キッチン",
+   "茶碗",
+   "デイジーお味噌汁(Instrumental)",
+   "夜中唄",
+   "老夫婦",
+   "くせのうた",
+   "兄妹",
+   "子供",
+   "さようならのうみ(Instrumental)",
+   "穴を掘る",
+   "ただいま",
+   "ひらめき",
+   "ばかのうた"
+  ]
+ },
+ "album_names": {
+  "6794274432": "好き",
+  "1851939756": "いきどまり",
+  "1809314701": "",
+  "1791903692": "",
+  "1720676163": "光の跡/生命体",
+  "1705802760": "",
+  "1701386093": "生命体",
+  "1634706922": "異世界混合大舞踏会 (feat. おばけ)",
+  "1631494912": "喜劇 (feat. DJ Jazzy Jeff & Kaidi Tatham)",
+  "1617909668": "喜劇",
+  "1589718454": "",
+  "1571023074": "不思議/創造",
+  "1564408392": "不思議",
+  "1552839283": "創造",
+  "1518742254": "折り合い",
+  "1517356569": "",
+  "1510896282": "",
+  "1481422862": "",
+  "1444990715": "",
+  "1417065821": "アイデア",
+  "1348205543": "ドラえもん",
+  "1264565974": "",
+  "1156375337": "恋",
+  "1062215238": "",
+  "1003258316": "",
+  "1003257412": "Crazy Crazy/桜の森",
+  "1003254365": "地獄でなぜ悪い",
+  "1003252879": "ギャグ",
+  "1003257298": "",
+  "1003242348": "知らない",
+  "1003284745": "夢の外へ",
+  "1003241411": "フィルム",
+  "1003282140": "エピソード",
+  "1003273770": "くだらないの中に",
+  "1003267461": "ばかのうた"
+ },
+ "deezer_tried": "2026-12-17",
+ "deezer_id": 4800610,
+ "jp_titles": {}
+}

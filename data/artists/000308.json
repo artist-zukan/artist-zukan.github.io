@@ -1,0 +1,79 @@
+{
+ "id": 308,
+ "name": "山口一郎",
+ "kana": "やまぐち いちろう",
+ "roma": "Ichiro Yamaguchi",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "北海道",
+ "qid": "Q20643617",
+ "mbid": "5c6c0b41-67f3-4866-ba27-04fd0b4a1265",
+ "added": "2026-12-17",
+ "releases": [
+  {
+   "title": "Reflects",
+   "kind": "EP",
+   "date": "2016-01-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2LFjv7iO9iO7x4pt4uWl08"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1072680165"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/401929947"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/352067019"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029deb7d00b8821cbb793d5cb5",
+ "links": [
+  {
+   "type": "x",
+   "url": "https://x.com/SAKANAICHIRO"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/ichiroyamaguchi/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/ichiro.yamaguchi.52"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCGQ4RBrN9wZJ1j6oOJ2KTFw"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/3SYiXZonmIfQUQvHVrdjxI"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/432031262"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%8F%A3%E4%B8%80%E9%83%8E_%28%E6%AD%8C%E6%89%8B%29"
+  }
+ ],
+ "updated": "2026-12-17",
+ "tracks": {
+  "1072680165": [
+   "REFLECTS",
+   "REFLECTS Live Rec 2015"
+  ]
+ },
+ "album_names": {
+  "1072680165": ""
+ }
+}

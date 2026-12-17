@@ -1,0 +1,74 @@
+{
+ "id": 307,
+ "name": "亜矢",
+ "kana": "あや",
+ "roma": "Aya",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "北海道",
+ "qid": "Q1079896",
+ "mbid": "5e5a882a-8c3e-4f67-a125-4b457b02e258",
+ "added": "2026-12-17",
+ "releases": [
+  {
+   "title": "BAGHDAD SKY",
+   "kind": "Album",
+   "date": "2004-06-09",
+   "links": []
+  },
+  {
+   "title": "Aya Bitch Project",
+   "kind": "Single",
+   "date": "2003-10-14",
+   "links": []
+  },
+  {
+   "title": "禁じられた歌",
+   "kind": "Album",
+   "date": "2003-03-26",
+   "links": []
+  },
+  {
+   "title": "戦場の華",
+   "kind": "Album",
+   "date": "2002-04-24",
+   "links": []
+  },
+  {
+   "title": "選択の朝",
+   "kind": "Single",
+   "date": "2002-03-20",
+   "links": []
+  },
+  {
+   "title": "crazy mermaid",
+   "kind": "Single",
+   "date": "2001-07-25",
+   "links": []
+  },
+  {
+   "title": "Hands",
+   "kind": "Single",
+   "date": "2001-04-25",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.sonymusic.co.jp/Music/Arch/ARI/Aya/index.html"
+  },
+  {
+   "type": "official",
+   "url": "http://www.bmgrock.com/aya/"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E4%BA%9C%E7%9F%A2"
+  }
+ ],
+ "updated": "2026-12-17",
+ "apple_tried": "2026-12-17",
+ "deezer_tried": "2026-12-17"
+}

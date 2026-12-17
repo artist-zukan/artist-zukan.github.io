@@ -1,8 +1,8 @@
 {
  "id": 52,
  "name": "宇多田ヒカル",
- "kana": "ひっきー",
- "roma": "Utada Hikaru",
+ "kana": "うただ ヒカル",
+ "roma": "Hikaru Utada",
  "genres": [
   "ssw"
  ],
@@ -2077,15 +2077,15 @@
    "links": []
   }
  ],
- "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67726900008f741f04c493c3b11616e1fe6f26",
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67726900008f741f04c493c3b11616e1fe6f26",
  "links": [
   {
    "type": "official",
-   "url": "https://www.universal-music.co.jp/utada-hikaru/"
+   "url": "https://www.utadahikaru.jp/"
   },
   {
    "type": "official",
-   "url": "https://www.utadahikaru.jp/"
+   "url": "https://www.universal-music.co.jp/utada-hikaru/"
   },
   {
    "type": "x",
@@ -2138,9 +2138,13 @@
   {
    "type": "soundcloud",
    "url": "https://soundcloud.com/hikaruutada"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E5%A4%9A%E7%94%B0%E3%83%92%E3%82%AB%E3%83%AB"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "deezer_tried": "2026-12-16",
  "deezer_id": 211217,
  "jp_titles": {},

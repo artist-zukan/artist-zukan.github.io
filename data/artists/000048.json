@@ -917,7 +917,7 @@
  "links": [
   {
    "type": "official",
-   "url": "http://uru-official.com/"
+   "url": "http://uru-official.com"
   },
   {
    "type": "official",
@@ -930,6 +930,10 @@
   {
    "type": "x",
    "url": "https://x.com/uru_super"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/uru_official.id/"
   },
   {
    "type": "facebook",
@@ -958,9 +962,13 @@
   {
    "type": "tidal",
    "url": "https://tidal.com/artist/4930125"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/Uru"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "tracks": {
   "6819946795": [
    "それなのに"

@@ -1,0 +1,393 @@
+{
+ "id": 316,
+ "name": "松下洸平",
+ "kana": "まつした こうへい",
+ "roma": "Kōhei Matsushita",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "東京都",
+ "qid": "Q11528970",
+ "mbid": "74cb7b75-20e8-4939-b266-a0b8a97983e2",
+ "added": "2026-12-17",
+ "releases": [
+  {
+   "title": "PRECIOUS",
+   "kind": "Single",
+   "date": "2026-11-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/precious-single/6833561422"
+    }
+   ]
+  },
+  {
+   "title": "Journey",
+   "kind": "Single",
+   "date": "2026-07-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/journey-single/6788756749"
+    }
+   ]
+  },
+  {
+   "title": "Can I Tell You I Love You?",
+   "kind": "Single",
+   "date": "2024-10-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/can-i-tell-you-i-love-you-single/1769620408"
+    }
+   ]
+  },
+  {
+   "title": "Kouhei Matsushita Live Tour 2024 ~R&ME~",
+   "kind": "Album",
+   "date": "2024-06-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kouhei-matsushita-live-tour-2024-r-me/1751211308"
+    }
+   ]
+  },
+  {
+   "title": "R&ME",
+   "kind": "Album",
+   "date": "2023-12-13",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1d5Knm4BUcPigqlS98ocn3"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1718205625"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/517835412"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/333532180"
+    }
+   ]
+  },
+  {
+   "title": "Kimi o Omou",
+   "kind": "Single",
+   "date": "2023-11-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kimi-o-omou-single/1714200951"
+    }
+   ]
+  },
+  {
+   "title": "Nonfiction",
+   "kind": "EP",
+   "date": "2023-07-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nonfiction-ep/1695530154"
+    }
+   ]
+  },
+  {
+   "title": "Sayonaranomukoni",
+   "kind": "Single",
+   "date": "2023-06-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sayonaranomukoni-single/1691040392"
+    }
+   ]
+  },
+  {
+   "title": "POINT TO POINT",
+   "kind": "Album",
+   "date": "2022-11-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/25UrAqK67r2Srd60sU6I8B"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1653332706"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/401659397"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/355905248"
+    }
+   ]
+  },
+  {
+   "title": "Music Wonder",
+   "kind": "Single",
+   "date": "2022-11-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/music-wonder-single/1650931233"
+    }
+   ]
+  },
+  {
+   "title": "Taion",
+   "kind": "Single",
+   "date": "2022-10-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/taion-single/1648073175"
+    }
+   ]
+  },
+  {
+   "title": "恋だろ",
+   "kind": "Single",
+   "date": "2022-10-07",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=3RwWxpepu7c"
+    },
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2NZLjwqYgpYsaSCTVX5Q81"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1646019470"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/358362457"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/249477918"
+    }
+   ]
+  },
+  {
+   "title": "Way You Are",
+   "kind": "Single",
+   "date": "2022-08-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/way-you-are-single/1637371461"
+    }
+   ]
+  },
+  {
+   "title": "Kiss",
+   "kind": "Single",
+   "date": "2022-03-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kiss-single/1610960863"
+    }
+   ]
+  },
+  {
+   "title": "Anata",
+   "kind": "EP",
+   "date": "2021-12-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/anata-ep/1598830464"
+    }
+   ]
+  },
+  {
+   "title": "Tsuyogari",
+   "kind": "Single",
+   "date": "2021-07-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tsuyogari-single/1580060513"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051745d88c40637cd37e68430d545",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.kouheiweb.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/kouhei_staff_"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/kouheimatsushita_official/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCMvWWHM4vEZdTbXwRhlTJGQ"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/7awpVoD0w1oBBCDeGckNd1"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1574778874"
+  },
+  {
+   "type": "ytmusic",
+   "url": "https://music.youtube.com/channel/UCLwAI2doy7x86rOxDl4U88w"
+  },
+  {
+   "type": "amazon",
+   "url": "https://music.amazon.co.jp/artists/B097GZMW2C"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/137730642"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E4%B8%8B%E6%B4%B8%E5%B9%B3"
+  }
+ ],
+ "updated": "2026-12-17",
+ "tracks": {
+  "6833561422": [
+   "PRECIOUS"
+  ],
+  "6788756749": [
+   "Journey"
+  ],
+  "1769620408": [
+   "愛してるって言ってみてもいいかな"
+  ],
+  "1751211308": [
+   "All Day Long (Live at 東京ガーデンシアター 2024.03.14)",
+   "Magical Hour (Live at 東京ガーデンシアター 2024.03.14)",
+   "MUSIC WONDER (Live at 東京ガーデンシアター 2024.03.14)",
+   "This is my love (Live at 東京ガーデンシアター 2024.03.14)",
+   "You&Me (Live at 東京ガーデンシアター 2024.03.14)",
+   "リズム (Live at 東京ガーデンシアター 2024.03.14)",
+   "BET (Live at 東京ガーデンシアター 2024.03.14)",
+   "FLY&FLOW (Live at 東京ガーデンシアター 2024.03.14)",
+   "Way You Are (Live at 東京ガーデンシアター 2024.03.14)",
+   "KISS (Live at 東京ガーデンシアター 2024.03.14)",
+   "漂流 (Live at 東京ガーデンシアター 2024.03.14)",
+   "Wake (Live at 東京ガーデンシアター 2024.03.14)",
+   "FLYFLY (Live at 東京ガーデンシアター 2024.03.14)",
+   "君を想う (Live at 東京ガーデンシアター 2024.03.14)",
+   "たんぽぽ (Live at 東京ガーデンシアター 2024.03.14)",
+   "STEP! (Live at 東京ガーデンシアター 2024.03.14)",
+   "ノンフィクション (Live at 東京ガーデンシアター 2024.03.14)"
+  ],
+  "1718205625": [
+   "君を想う",
+   "ノンフィクション",
+   "Wake",
+   "All Day Long",
+   "You&Me",
+   "漂流",
+   "FLYFLY",
+   "This is my love",
+   "Magical Hour",
+   "たんぽぽ"
+  ],
+  "1714200951": [
+   "君を想う"
+  ],
+  "1695530154": [
+   "ノンフィクション",
+   "さよならの向こうに",
+   "ノンフィクション (Instrumental)",
+   "さよならの向こうに (Instrumental)",
+   "KISS (Sam Ock Remix)"
+  ],
+  "1691040392": [
+   "さよならの向こうに"
+  ],
+  "1653332706": [
+   "Way You Are",
+   "Color of love",
+   "BET",
+   "リズム",
+   "つよがり",
+   "あなた",
+   "KISS",
+   "エンドレス",
+   "ハロー",
+   "体温",
+   "MUSIC WONDER"
+  ],
+  "1650931233": [
+   "MUSIC WONDER"
+  ],
+  "1648073175": [
+   "体温"
+  ],
+  "1646019470": [
+   "恋だろ"
+  ],
+  "1637371461": [
+   "Way You Are",
+   "Only you",
+   "FLY&FLOW (Acoustic ver.)"
+  ],
+  "1610960863": [
+   "KISS"
+  ],
+  "1598830464": [
+   "あなた",
+   "FLY&FLOW",
+   "One",
+   "彼方",
+   "旅路"
+  ],
+  "1580060513": [
+   "つよがり",
+   "STEP!",
+   "みんなが見てる空"
+  ]
+ },
+ "album_names": {
+  "6833561422": "",
+  "6788756749": "",
+  "1769620408": "愛してるって言ってみてもいいかな",
+  "1751211308": "",
+  "1718205625": "",
+  "1714200951": "君を想う",
+  "1695530154": "ノンフィクション",
+  "1691040392": "さよならの向こうに",
+  "1653332706": "",
+  "1650931233": "",
+  "1648073175": "体温",
+  "1646019470": "恋だろ",
+  "1637371461": "",
+  "1610960863": "",
+  "1598830464": "あなた",
+  "1580060513": "つよがり"
+ },
+ "deezer_tried": "2026-12-17",
+ "deezer_id": 137730642,
+ "jp_titles": {}
+}

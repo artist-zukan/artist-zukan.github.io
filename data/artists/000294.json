@@ -1,0 +1,147 @@
+{
+ "id": 294,
+ "name": "原みどり",
+ "kana": "はらみどり",
+ "roma": "Hara Midori",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q11326778",
+ "mbid": "a4ac46e6-1672-4083-9211-db6b4233326b",
+ "added": "2026-12-17",
+ "releases": [
+  {
+   "title": "だから だから だから/傷ついたMEMORY",
+   "kind": "Single",
+   "date": "2012-04-04",
+   "links": []
+  },
+  {
+   "title": "夜明け",
+   "kind": "Album",
+   "date": "2011-11-16",
+   "links": []
+  },
+  {
+   "title": "ジュニジュニパピプペソング ジュニ体操のテーマ",
+   "kind": "Single",
+   "date": "2008-09-26",
+   "links": []
+  },
+  {
+   "title": "ワースト・トゥエルヴ・イン・ヘヴン",
+   "kind": "Album",
+   "date": "1996-06-21",
+   "links": []
+  },
+  {
+   "title": "アマロ・ジャバロと言えた日",
+   "kind": "Album",
+   "date": "1989-10-01",
+   "links": []
+  },
+  {
+   "title": "The Day I Say \"Aamer Jabar\"",
+   "kind": "Album",
+   "date": "1989-10-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-day-i-say-aamer-jabar/1540690201"
+    }
+   ]
+  },
+  {
+   "title": "KO・KO・RO・NOTE",
+   "kind": "Album",
+   "date": "1988-03-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ko-ko-ro-note/1540689256"
+    }
+   ]
+  },
+  {
+   "title": "too young",
+   "kind": "Single",
+   "date": "1988-02-21",
+   "links": []
+  },
+  {
+   "title": "MiDo",
+   "kind": "Album",
+   "date": "1987-06-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mido/1540685758"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02846c45555dce0a0d24baded2",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://haramidori.com/"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/6hdSsPzTntmiF45rgHpFRD"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1539130223"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/1134675"
+  }
+ ],
+ "updated": "2026-12-17",
+ "tracks": {
+  "1540690201": [
+   "アマロ・ジャバロ",
+   "償いの日々",
+   "上を向いて歩こう",
+   "ダイヤモンドを曇らせて",
+   "砂のホテル",
+   "地上に墜ちたプシュケ",
+   "とても素敵な輝き",
+   "STAY",
+   "蝉"
+  ],
+  "1540689256": [
+   "ぱじゃまのままでSTEP!",
+   "宇宙空間遊泳",
+   "神無月の想ひ",
+   "KO・KO・RO の柔軟体操",
+   "痛み",
+   "too young",
+   "色のない Movie",
+   "四次元空間旅行",
+   "強く抱きしめていても SA・YO・NA・RA"
+  ],
+  "1540685758": [
+   "TA・RA・N・TE・RAたいむすりっぷ!",
+   "すべてが冬の色",
+   "月曜日の憂欝",
+   "御乱心春色変化",
+   "うつろふ時間(とき)の中で",
+   "おもちゃの○△□",
+   "気持ち半分魔女気分",
+   "GOOD NIGHT",
+   "好きといふ気持ち"
+  ]
+ },
+ "album_names": {
+  "1540690201": "アマロ・ジャバロと言えた日",
+  "1540689256": "",
+  "1540685758": ""
+ },
+ "deezer_tried": "2026-12-17",
+ "deezer_id": 1134675,
+ "jp_titles": {}
+}
