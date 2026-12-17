@@ -3,7 +3,7 @@
   "tagline": "日本のシンガーソングライターの公式リンクと作品を、1か所で。",
   "custom_domain": "",
   "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSe7lhYnNANDp7BDmtcOOtleNUm4u_NbrIfHqa8I4tIFM8TPhA/viewform",
-  "approved_csv": "",
+  "approved_csv": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTtrFFXltRODVYP9VKxM1s6adBvvsNgXT5q3KbOrgriF-efOXKEt7A8HFsADYWnCumajBRM9ggMOeF3/pub?gid=466219693&single=true&output=csv",
   "new_per_day": 30,
   "refresh_per_day": 15,
   "max_minutes": 40,
