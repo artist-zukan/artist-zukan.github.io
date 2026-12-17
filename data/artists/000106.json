@@ -266,8 +266,16 @@
    "url": "https://x.com/niiyama_shiori"
   },
   {
+   "type": "instagram",
+   "url": "https://www.instagram.com/niiyamashioriofficial/"
+  },
+  {
    "type": "youtube",
    "url": "https://www.youtube.com/channel/UC8-TpuwaJF7s_9MeOlVhUVA"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/23btfvRX7EGR4IjQZxWCQb"
   },
   {
    "type": "apple",
@@ -667,5 +675,20 @@
   "中島みゆき": "75312493-4d98-498e-8d75-62f88ceaf55c",
   "藤井一彦": "a429d542-f932-4be2-9f88-5bc312a9a652"
  },
- "credits_tried": "2026-12-17"
+ "credits_tried": "2026-12-17",
+ "submitted_links": [
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/23btfvRX7EGR4IjQZxWCQb"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/niiyamashioriofficial/"
+  }
+ ],
+ "fixed": {
+  "name": "新山詩織",
+  "kana": "にいやま しおり"
+ },
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174ccd5e00469284b0db8344066"
 }

@@ -132,5 +132,102 @@
   "98309976": ""
  },
  "passed": true,
- "deezer_tried": "2026-12-17"
+ "deezer_tried": "2026-12-17",
+ "bands": [
+  {
+   "name": "Stẽlla Mirus",
+   "mbid": "a05e408c-cade-45e7-9761-daf5d7aaf796",
+   "member": true,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {},
+  "songs": {
+   "silentwindtvversion": {
+    "編曲": [
+     "服部克久"
+    ],
+    "作曲": [
+     "服部克久"
+    ],
+    "作詞": [
+     "北川恵子"
+    ]
+   },
+   "disintegrationsymphonysecondmovement": {
+    "編曲": [
+     "羽越実有"
+    ],
+    "作曲": [
+     "高瀬一矢"
+    ],
+    "作詞": [
+     "Ben"
+    ]
+   },
+   "beginning": {
+    "編曲": [
+     "井上鑑"
+    ]
+   },
+   "silentwindoriginalkaraoke": {
+    "編曲": [
+     "服部克久"
+    ],
+    "作曲": [
+     "服部克久"
+    ],
+    "作詞": [
+     "北川恵子"
+    ]
+   },
+   "silentwindkhrheavyindustrialmix": {
+    "編曲": [
+     "服部克久"
+    ],
+    "作曲": [
+     "服部克久"
+    ],
+    "作詞": [
+     "北川恵子"
+    ]
+   },
+   "silentwind": {
+    "編曲": [
+     "服部克久"
+    ],
+    "作曲": [
+     "服部克久"
+    ],
+    "作詞": [
+     "北川恵子"
+    ]
+   },
+   "最後のvacation": {
+    "編曲": [
+     "新川博"
+    ],
+    "作曲": [
+     "小路隆"
+    ],
+    "作詞": [
+     "平塚文子",
+     "小路隆"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "服部克久": "b1fa0709-3ad9-4420-b779-2a51d66f4741",
+  "北川恵子": "058b97cf-5cb1-40e9-abec-f3f395ee47f1",
+  "羽越実有": "4591bbf0-e33d-4596-a6ba-04cd9d8b3f60",
+  "高瀬一矢": "f2bf0892-cc07-444e-bfd8-c3190ae1abf7",
+  "Ben": "94c5fde5-55a6-430d-ba7d-6d71eeb41aa2",
+  "井上鑑": "16fdaffd-81af-4a9d-a6d6-a8938d4d4ebe",
+  "新川博": "e560494a-faa4-4507-a51d-5c86dfe99e75",
+  "小路隆": "5bf747c3-2f4f-4765-8021-fbad407123ef",
+  "平塚文子": "fe04ebed-c3a1-41e0-a9cd-68f4d4c95f76"
+ },
+ "credits_tried": "2026-12-17"
 }
