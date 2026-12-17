@@ -160,6 +160,22 @@ def wikidata_entity(qid):
     return ent if ent and "missing" not in ent else None
 
 
+SINGS = {"Q177220", "Q488205", "Q639669", "Q753110", "Q36834", "Q215380", "Q5741069", "Q2088357", "Q9212979", "Q55960555", "Q2643890"}
+
+
+def wiki_qid(title):
+    """日本語版Wikipediaの記事名から、歌手・音楽家・バンドの項目を見つける。同じ名前の別の職業の人は使わない。"""
+    r = get("https://www.wikidata.org/w/api.php", {"action": "wbgetentities", "sites": "jawiki", "titles": title, "format": "json",
+            "props": "claims|descriptions", "languages": "ja"}) or {}
+    for q, e in r.get("entities", {}).items():
+        if not q.startswith("Q") or "missing" in e:
+            continue
+        kinds = {v["id"] for p in ("P106", "P31") for v in claims(e, p) if isinstance(v, dict) and "id" in v}
+        text = (e.get("descriptions", {}).get("ja") or {}).get("value", "")
+        if kinds & SINGS or re.search("歌手|シンガー|ミュージシャン|音楽|バンド", text):
+            return q
+
+
 def prefecture(qid):
     rows = sparql("SELECT ?l WHERE { wd:%s wdt:P19/wdt:P131* ?p. { ?p wdt:P31 wd:Q50337 } UNION "
                   "{ VALUES ?p { wd:Q1490 } } ?p rdfs:label ?l. FILTER(LANG(?l)='ja') } LIMIT 1" % qid)
@@ -785,7 +801,12 @@ def manual_entries(artists, next_id):
         if mark in done:
             continue
         s = {"name": e["name"], "kana": e.get("kana"), "pref": e.get("pref"), "submitted_links": []}
-        for u in e["links"]:
+        if e.get("wiki") and not e.get("qid"):
+            e["qid"] = attempt(wiki_qid, e["wiki"])
+            if not e["qid"] and not e.get("links"):
+                print(f"  ! 歌手の記事が見つからない: {e['wiki']}")
+                continue
+        for u in e.get("links", []):
             add_link(s["submitted_links"], u, "official")
         s["submitted_links"] += [{"type": "shop", "url": u} for u in e.get("shops", []) if safe_url(u)]
         page_id = e.get("id") or next((x["id"] for x in artists if e.get("qid") and x.get("qid") == e["qid"]), None)

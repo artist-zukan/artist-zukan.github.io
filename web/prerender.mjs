@@ -37,11 +37,11 @@ const home = { decs, total: index.length, faces, gigs, tags, prefs: Object.entri
   news: news.filter((r, i) => news.findIndex((x) => x.i === r.i) === i).slice(0, 6) }
 write('index.json', JSON.stringify(index)); write('news.json', JSON.stringify({ months, items: news })); write('home.json', JSON.stringify(home))
 page('index.html', '', { page: 'home' }, home, site.tagline)
-page('new/index.html', 'new/', { page: 'new' }, { months, items: news }, '日本のシンガーソングライターが最近リリースした新曲・アルバムを、日付順に。')
+page('new/index.html', 'new/', { page: 'new' }, { months, items: news }, '日本のシンガーソングライターを中心に、歌う人たちが最近リリースした新曲・アルバムを、日付順に。')
 for (const m of months) {
   const data = { months, month: m, items: monthly[m] }, name = `${+m.slice(0, 4)}年${+m.slice(5)}月`
   write(`new/${m}/data.json`, JSON.stringify(data))
-  page(`new/${m}/index.html`, `new/${m}/`, { page: 'new', month: m }, data, `${name}にリリースされた、日本のシンガーソングライターの新曲・アルバム。`)
+  page(`new/${m}/index.html`, `new/${m}/`, { page: 'new', month: m }, data, `${name}にリリースされた、日本のシンガーソングライターや歌手の新曲・アルバム。`)
 }
 // 入口には、年代ごとに違う人の歌を3曲ずつ
 const hub = years.map((d) => {

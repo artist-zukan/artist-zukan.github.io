@@ -553,5 +553,54 @@
    "声優",
    "ちびまる子ちゃん"
   ]
+ },
+ "くろさわかな": {
+  "name": "くろさわかな",
+  "note": "",
+  "articles": [],
+  "tags": [
+   "ピアノ"
+  ],
+  "roles": [
+   "鳥取県公認インフルエンサー"
+  ]
+ },
+ "古川愛理": {
+  "name": "古川愛理",
+  "note": "",
+  "articles": [
+   {
+    "media": "muevo media",
+    "year": 2021,
+    "about": "大学時代に路上ライブと出会い、ギターを始めるまで",
+    "url": "https://media.muevo.jp/articles/7942"
+   }
+  ],
+  "tags": [
+   "路上ライブ",
+   "ギター"
+  ]
+ },
+ "はたなかみどり": {
+  "name": "はたなかみどり",
+  "note": "",
+  "articles": [
+   {
+    "media": "U-29",
+    "year": 2021,
+    "about": "子どものころの夢を、会社に入らず働いたあとにかなえた話",
+    "url": "https://u-29.com/2021/12/26/midori-hatanaka/"
+   },
+   {
+    "media": "cococolor",
+    "year": "",
+    "about": "音楽フェスの主催と、車で暮らしながらの路上ツアー",
+    "url": "https://cococolor-earth.com/interview-midori-hatanaka/"
+   }
+  ],
+  "tags": [
+   "ピアノ",
+   "路上ライブ"
+  ]
  }
 }

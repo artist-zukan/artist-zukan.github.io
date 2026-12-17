@@ -1,6 +1,6 @@
 {
   "site_name": "アーティスト図鑑",
-  "tagline": "日本のシンガーソングライターの公式リンクと作品を、1か所で。",
+  "tagline": "日本のシンガーソングライターを中心に、歌う人たちの公式リンクと作品を、1か所で。",
   "custom_domain": "",
   "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSe7lhYnNANDp7BDmtcOOtleNUm4u_NbrIfHqa8I4tIFM8TPhA/viewform",
   "approved_csv": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTtrFFXltRODVYP9VKxM1s6adBvvsNgXT5q3KbOrgriF-efOXKEt7A8HFsADYWnCumajBRM9ggMOeF3/pub?gid=466219693&single=true&output=csv",
@@ -14,6 +14,11 @@
       "intro_word": "シンガーソングライター",
       "wikidata_where": "?item wdt:P106 wd:Q488205; wdt:P27 wd:Q17.",
       "musicbrainz_query": "tag:\"singer-songwriter\" AND country:JP"
+    },
+    {
+      "key": "singer",
+      "label": "シンガー",
+      "auto": false
     },
     {
       "key": "band",

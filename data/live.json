@@ -215,5 +215,29 @@
     "url": "https://charaweb.net/"
    }
   ]
+ },
+ "菜摘美": {
+  "name": "菜摘美",
+  "style": "",
+  "events": [
+   {
+    "date": "2027-01-23",
+    "title": "菜摘美 New EP Release ワンマンライブ（昼）",
+    "url": "https://x.com/natsumitunes"
+   }
+  ]
+ },
+ "小玉しのぶ": {
+  "name": "小玉しのぶ",
+  "page": "https://www.shinobukodama.com/live",
+  "style": "",
+  "streams": [
+   {
+    "app": "ツイキャス",
+    "when": "毎週月曜 23時ごろ",
+    "url": "https://twitcasting.tv/shinobukodama"
+   }
+  ],
+  "events": []
  }
 }
