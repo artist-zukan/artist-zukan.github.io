@@ -791,17 +791,6 @@
    ]
   },
   {
-   "title": "GIRL TO LOVE",
-   "kind": "Album",
-   "date": "1988-06-25",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/girl-to-love/1444128518"
-    }
-   ]
-  },
-  {
    "title": "Over You",
    "kind": "Single",
    "date": "1988-01-01",
@@ -813,6 +802,17 @@
    ]
   },
   {
+   "title": "GIRL TO LOVE",
+   "kind": "Album",
+   "date": "1988-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/girl-to-love/1444128518"
+    }
+   ]
+  },
+  {
    "title": "Daijoubu I'm All Right",
    "kind": "Single",
    "date": "1988-01-01",
@@ -820,17 +820,6 @@
     {
      "type": "apple",
      "url": "https://music.apple.com/jp/album/daijoubu-im-all-right-single/1445293413"
-    }
-   ]
-  },
-  {
-   "title": "NO‐NO‐YESMAN",
-   "kind": "Album",
-   "date": "1987-10-25",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/no-no-yesman/1444145013"
     }
    ]
   },
@@ -848,6 +837,17 @@
     {
      "type": "apple",
      "url": "https://music.apple.com/jp/album/televi-no-nakani/1444121773"
+    }
+   ]
+  },
+  {
+   "title": "NO‐NO‐YESMAN",
+   "kind": "Album",
+   "date": "1987-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/no-no-yesman/1444145013"
     }
    ]
   },
@@ -889,7 +889,7 @@
    "url": "https://ja.wikipedia.org/wiki/KAN"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "icon_tried": "2026-12-16",
  "deezer_id": 51869092,
  "icon": "https://cdn-images.dzcdn.net/images/artist/56ce7b38bc68f645c01e99ffb1cc6a73/250x250-000000-80-0-0.jpg",

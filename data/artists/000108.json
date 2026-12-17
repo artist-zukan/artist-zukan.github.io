@@ -2,7 +2,7 @@
  "id": 108,
  "name": "三上ちさこ",
  "kana": "みかみ ちさこ",
- "roma": "Mikami Chisako",
+ "roma": "Chisako Mikami",
  "genres": [
   "ssw"
  ],
@@ -91,12 +91,12 @@
      "url": "https://open.spotify.com/album/4wAe5OSDw1vn0XdxzNOpz8"
     },
     {
-     "type": "mora",
-     "url": "https://mora.jp/package/43000074/TCJPR0000693062/"
-    },
-    {
      "type": "apple",
      "url": "https://music.apple.com/jp/album/emergence/1534275359"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000693062/"
     }
    ]
   },
@@ -233,9 +233,13 @@
   {
    "type": "deezer",
    "url": "https://www.deezer.com/artist/53962302"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E4%B8%8A%E3%81%A1%E3%81%95%E3%81%93"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "deezer_id": 53962302,
  "icon": "https://cdn-images.dzcdn.net/images/artist/2e3b41c4a5c2888f8ecd44dcaf6ccb4e/250x250-000000-80-0-0.jpg",
  "deezer_tried": "2026-12-16",

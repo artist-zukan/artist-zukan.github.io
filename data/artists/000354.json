@@ -1,0 +1,334 @@
+{
+ "id": 354,
+ "added": "2026-12-17",
+ "genres": [
+  "band"
+ ],
+ "works": [
+  "ときどき光る",
+  "Lily yarn",
+  "生活賛歌",
+  "近況報告"
+ ],
+ "submitted_links": [
+  {
+   "type": "official",
+   "url": "http://www.nombrari.jp/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/nombrari_info"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/nombrari_jp/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCTdhOqd5N-Vsh7Fd8wP4x_A"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@nombrari"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%8E%E3%83%B3%E3%83%96%E3%83%A9%E3%83%AA"
+  }
+ ],
+ "fixed": {
+  "name": "ノンブラリ",
+  "kana": "のんぶらり",
+  "pref": "東京都"
+ },
+ "name": "ノンブラリ",
+ "kana": "のんぶらり",
+ "pref": "東京都",
+ "apple_ids": [
+  1045012392
+ ],
+ "releases": [
+  {
+   "title": "ときどき光る",
+   "kind": "Album",
+   "date": "2026-03-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%A8%E3%81%8D%E3%81%A9%E3%81%8D%E5%85%89%E3%82%8B/1878538679"
+    }
+   ]
+  },
+  {
+   "title": "近況報告",
+   "kind": "Single",
+   "date": "2026-01-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%BF%91%E6%B3%81%E5%A0%B1%E5%91%8A-single/1860907399"
+    }
+   ]
+  },
+  {
+   "title": "howl",
+   "kind": "Single",
+   "date": "2025-10-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/howl-single/1844065268"
+    }
+   ]
+  },
+  {
+   "title": "なにを見ても、どこに居ても",
+   "kind": "Single",
+   "date": "2023-02-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%AA%E3%81%AB%E3%82%92%E8%A6%8B%E3%81%A6%E3%82%82-%E3%81%A9%E3%81%93%E3%81%AB%E5%B1%85%E3%81%A6%E3%82%82-single/1666132193"
+    }
+   ]
+  },
+  {
+   "title": "SWEET SKIP",
+   "kind": "Single",
+   "date": "2021-11-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sweet-skip-single/1592102934"
+    }
+   ]
+  },
+  {
+   "title": "生活賛歌",
+   "kind": "EP",
+   "date": "2021-10-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%94%9F%E6%B4%BB%E8%B3%9B%E6%AD%8C-ep/1588365182"
+    }
+   ]
+  },
+  {
+   "title": "ミモザとコーヒー",
+   "kind": "Single",
+   "date": "2021-04-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%9F%E3%83%A2%E3%82%B6%E3%81%A8%E3%82%B3%E3%83%BC%E3%83%92%E3%83%BC-mimosa-and-coffee-single/1498896699"
+    }
+   ]
+  },
+  {
+   "title": "美しい日々",
+   "kind": "Single",
+   "date": "2019-06-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%BE%8E%E3%81%97%E3%81%84%E6%97%A5%E3%80%85-single/1475080565"
+    }
+   ]
+  },
+  {
+   "title": "凪",
+   "kind": "Single",
+   "date": "2019-05-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%87%AA-single/1475074154"
+    }
+   ]
+  },
+  {
+   "title": "SOUND TRACK",
+   "kind": "Album",
+   "date": "2017-06-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sound-track/1475065656"
+    }
+   ]
+  },
+  {
+   "title": "FANFARE",
+   "kind": "Single",
+   "date": "2016-06-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fanfare-single/1121026398"
+    }
+   ]
+  },
+  {
+   "title": "HOMETOWN",
+   "kind": "Album",
+   "date": "2015-10-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hometown/1045012390"
+    }
+   ]
+  },
+  {
+   "title": "Lily yarn",
+   "kind": "Album",
+   "date": "2013-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lily-yarn/1698971332"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.nombrari.jp/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/nombrari_info"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/nombrari_jp/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@nombrari"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCTdhOqd5N-Vsh7Fd8wP4x_A"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1045012392"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/90540782"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%8E%E3%83%B3%E3%83%96%E3%83%A9%E3%83%AA"
+  }
+ ],
+ "updated": "2026-12-17",
+ "tracks": {
+  "1878538679": [
+   "余熱",
+   "近況報告",
+   "howl",
+   "やさしさのせい",
+   "ghost love",
+   "MORPHER",
+   "ときどき光る"
+  ],
+  "1860907399": [
+   "近況報告"
+  ],
+  "1844065268": [
+   "howl"
+  ],
+  "1666132193": [
+   "なにを見ても、どこに居ても"
+  ],
+  "1592102934": [
+   "SWEET SKIP"
+  ],
+  "1588365182": [
+   "凪",
+   "美しい日々",
+   "ラストシーン",
+   "真昼の嵐",
+   "ミモザとコーヒー",
+   "ひかり"
+  ],
+  "1498896699": [
+   "ミモザとコーヒー"
+  ],
+  "1475080565": [
+   "美しい日々"
+  ],
+  "1475074154": [
+   "凪"
+  ],
+  "1475065656": [
+   "ネバーランド",
+   "結婚前夜",
+   "スローナイト",
+   "FANFARE",
+   "sound track",
+   "モノローグ",
+   "to you -SOUND TRACK ver-",
+   "六月の町",
+   "ながい日記"
+  ],
+  "1121026398": [
+   "FANFARE",
+   "to you",
+   "ながい日記"
+  ],
+  "1045012390": [
+   "ネリネが咲いて",
+   "遠くへ行こうよ",
+   "PORKER FACE",
+   "HOME",
+   "退屈が僕らを",
+   "Our Utopia",
+   "夜が足りない!",
+   "エンドロール"
+  ],
+  "1698971332": [
+   "シンフォニー",
+   "Dear Lily",
+   "誰とのにらめっこ",
+   "Twinkle",
+   "急ぐ鯨",
+   "ミルクと砂糖が溶けるころ",
+   "オー・シャンゼリゼ (Cover)",
+   "ストロボ",
+   "やくそくの手紙",
+   "あの子いま何してるんだろう"
+  ]
+ },
+ "album_names": {
+  "1878538679": "ときどき光る",
+  "1860907399": "近況報告",
+  "1844065268": "",
+  "1666132193": "なにを見ても、どこに居ても",
+  "1592102934": "",
+  "1588365182": "生活賛歌",
+  "1498896699": "ミモザとコーヒー",
+  "1475080565": "美しい日々",
+  "1475074154": "凪",
+  "1475065656": "",
+  "1121026398": "",
+  "1045012390": "",
+  "1698971332": ""
+ },
+ "deezer_tried": "2026-12-17",
+ "deezer_id": 90540782,
+ "jp_titles": {
+  "2026-03-25": "ときどき光る",
+  "2021-10-20": "生活賛歌",
+  "2026-01-14": "近況報告",
+  "2025-01-28": "なにを見ても、どこに居ても",
+  "2021-04-21": "ミモザとコーヒー",
+  "2019-06-30": "美しい日々"
+ },
+ "icon": "https://cdn-images.dzcdn.net/images/artist/e69cd485e83e25c5e038038b31b48309/250x250-000000-80-0-0.jpg"
+}

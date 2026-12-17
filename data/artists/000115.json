@@ -36,12 +36,12 @@
      "url": "https://open.spotify.com/album/07Ds7CcbKn7d0YLstBQpGX"
     },
     {
-     "type": "mora",
-     "url": "https://mora.jp/package/43000074/TCJPR0001195676/"
-    },
-    {
      "type": "apple",
      "url": "https://music.apple.com/jp/album/circulation/1754316771"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0001195676/"
     }
    ]
   },
@@ -178,7 +178,7 @@
    "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%B4%8E%E5%A5%88%E7%A9%82%E5%AD%90"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "apple_tried": "2026-12-17",
  "apple_ids": [
   274621941

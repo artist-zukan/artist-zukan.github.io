@@ -25,7 +25,7 @@
   {
    "title": "Seeker",
    "kind": "Album",
-   "date": "2023-02-15",
+   "date": "2023-01-20",
    "links": [
     {
      "type": "spotify",
@@ -234,36 +234,6 @@
    ]
   },
   {
-   "title": "話がある",
-   "kind": "Single",
-   "date": "2020-12-25",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/1543143885"
-    },
-    {
-     "type": "mora",
-     "url": "https://mora.jp/package/43000001/4547366490497/"
-    }
-   ]
-  },
-  {
-   "title": "ひとりよがり",
-   "kind": "Single",
-   "date": "2020-12-25",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/1543143700"
-    },
-    {
-     "type": "mora",
-     "url": "https://mora.jp/package/43000001/4547366490435/"
-    }
-   ]
-  },
-  {
    "title": "Asa Ni Nattara Sakujo Shimasu",
    "kind": "Single",
    "date": "2020-08-31",
@@ -316,6 +286,21 @@
    ]
   },
   {
+   "title": "話がある",
+   "kind": "Single",
+   "date": "2019-10-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1543143885"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366490497/"
+    }
+   ]
+  },
+  {
    "title": "Call me",
    "kind": "Single",
    "date": "2019-10-01",
@@ -323,6 +308,21 @@
     {
      "type": "apple",
      "url": "https://music.apple.com/jp/album/call-me-single/1537278704"
+    }
+   ]
+  },
+  {
+   "title": "ひとりよがり",
+   "kind": "Single",
+   "date": "2019-07-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1543143700"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366490435/"
     }
    ]
   },
@@ -451,7 +451,7 @@
   {
    "title": "キムチ〜笑顔の作り方〜",
    "kind": "Single",
-   "date": "2017-06-21",
+   "date": "2017-04-07",
    "links": [
     {
      "type": "apple",
@@ -464,7 +464,7 @@
    ]
   }
  ],
- "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174a6240e15856723a143da7df6",
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174a6240e15856723a143da7df6",
  "links": [
   {
    "type": "official",
@@ -499,7 +499,7 @@
    "url": "https://ja.wikipedia.org/wiki/%E8%B6%B3%E7%AB%8B%E4%BD%B3%E5%A5%88"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "apple_tried": "2026-12-17",
  "apple_ids": [
   1225811964

@@ -2,11 +2,11 @@
  "id": 123,
  "name": "吉井和哉",
  "kana": "よしい かずや",
- "roma": "Yoshii Kazuya",
+ "roma": "Kazuya Yoshii",
  "genres": [
   "ssw"
  ],
- "pref": null,
+ "pref": "東京都",
  "qid": "Q10314107",
  "mbid": "b06a9c15-99f5-4d20-898e-031806687ed9",
  "added": "2026-12-16",
@@ -467,7 +467,7 @@
    "links": []
   }
  ],
- "icon": "https://image-cdn-ak.spotifycdn.com/image/ab6761610000517452f05b57fa11683a72985176",
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab6761610000517452f05b57fa11683a72985176",
  "links": [
   {
    "type": "official",
@@ -508,9 +508,13 @@
   {
    "type": "deezer",
    "url": "https://www.deezer.com/artist/4898473"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%90%89%E4%BA%95%E5%92%8C%E5%93%89"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "deezer_tried": "2026-12-16",
  "deezer_id": 4898473,
  "jp_titles": {},

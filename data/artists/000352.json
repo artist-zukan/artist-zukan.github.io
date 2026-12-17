@@ -1,0 +1,161 @@
+{
+ "id": 352,
+ "added": "2026-12-17",
+ "genres": [
+  "band"
+ ],
+ "works": [
+  "フィクション",
+  "三工又干ノ",
+  "Zaien Lily 2012-2015 BEST"
+ ],
+ "submitted_links": [
+  {
+   "type": "official",
+   "url": "https://zaienlily.wixsite.com/zaien-lily"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/zaienlily"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/zaienlily/"
+  }
+ ],
+ "fixed": {
+  "name": "Zaien Lily",
+  "kana": "ざいあん りりー"
+ },
+ "name": "Zaien Lily",
+ "kana": "ざいあん りりー",
+ "apple_ids": [
+  667976483
+ ],
+ "releases": [
+  {
+   "title": "Zaien Lily 2012-2015 BEST",
+   "kind": "Album",
+   "date": "2020-06-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/zaien-lily-2012-2015-best/1516294858"
+    }
+   ]
+  },
+  {
+   "title": "深海人魚  暁",
+   "kind": "Single",
+   "date": "2015-11-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B7%B1%E6%B5%B7%E4%BA%BA%E9%AD%9A-%E6%9A%81-single/1056459350"
+    }
+   ]
+  },
+  {
+   "title": "四月のブルー / 幻",
+   "kind": "Single",
+   "date": "2015-10-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%9B%9B%E6%9C%88%E3%81%AE%E3%83%96%E3%83%AB%E3%83%BC-%E5%B9%BB-single/1048506547"
+    }
+   ]
+  },
+  {
+   "title": "失墜 スワロウスワロウ",
+   "kind": "Single",
+   "date": "2015-09-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%B1%E5%A2%9C-%E3%82%B9%E3%83%AF%E3%83%AD%E3%82%A6%E3%82%B9%E3%83%AF%E3%83%AD%E3%82%A6-single/1039733634"
+    }
+   ]
+  },
+  {
+   "title": "ずいのそこ",
+   "kind": "Album",
+   "date": "2015-05-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%9A%E3%81%84%E3%81%AE%E3%81%9D%E3%81%93/998244098"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "https://zaienlily.wixsite.com/zaien-lily"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/zaienlily"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/zaienlily/"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/667976483"
+  }
+ ],
+ "updated": "2026-12-17",
+ "tracks": {
+  "1516294858": [
+   "黄昏ルーザー",
+   "alive",
+   "ループする",
+   "誠",
+   "イマ、カケヌケル",
+   "ISO",
+   "フィクション",
+   "三工又干ノ",
+   "seimei",
+   "カンナ",
+   "うたかたの月夜に酔いしれど、",
+   "水面に浮かぶ",
+   "流転",
+   "ゴールデンタイム",
+   "底なしに",
+   "疾走れ",
+   "遠い日の光"
+  ],
+  "1056459350": [
+   "深海人魚",
+   "暁"
+  ],
+  "1048506547": [
+   "四月のブルー",
+   "幻"
+  ],
+  "1039733634": [
+   "失墜",
+   "スワロウスワロウ"
+  ],
+  "998244098": [
+   "うたかたの月夜に酔いしれど、",
+   "水面に浮かぶ",
+   "流転",
+   "ゴールデンタイム",
+   "底なしに",
+   "疾走れ",
+   "遠い日の光"
+  ]
+ },
+ "album_names": {
+  "1516294858": "",
+  "1056459350": "深海人魚  暁",
+  "1048506547": "四月のブルー / 幻",
+  "1039733634": "失墜 スワロウスワロウ",
+  "998244098": "ずいのそこ"
+ },
+ "deezer_tried": "2026-12-17"
+}
