@@ -281,6 +281,8 @@ def deezer_artist(a):
         jp = {y["release_date"]: strip(y["title"]) for y in albums
               if days.count(y.get("release_date")) == 1 and re.search(r"[ぁ-ヶ一-龠]", y.get("title", ""))}
         pic = safe_url(x.get("picture_medium")) or ""
+        if len(albums) >= 4 and same < len(albums) * 0.5:
+            pic = ""        # 同名の別人の作品が混ざったページは、写真も別人のことがある
         if "/artist//" in pic or not pic or not urlparse(pic).hostname.endswith((".dzcdn.net", ".deezer.com")):
             pic = ""
         return x["id"], pic, jp
@@ -477,7 +479,7 @@ def fill_icons(artists, deadline, limit=80):
     """画像が無い人と、日本語の作品名が分からない人を調べる。見つからなければ30日おいてからまた調べる。"""
     old = (dt.date.fromisoformat(TODAY) - dt.timedelta(days=30)).isoformat()
     roman = lambda a: (JA.search(a["name"]) or a.get("kana")) and any(is_romaji(r["title"]) for r in fold(json.loads(json.dumps(a["releases"]))))
-    todo = [a for a in artists if a.get("deezer_tried", "") < old and (not a.get("icon") or roman(a))][:limit]
+    todo = [a for a in artists if not a.get("skip_deezer") and a.get("deezer_tried", "") < old and (not a.get("icon") or roman(a))][:limit]
     found = 0
     for a in todo:
         if time.monotonic() > deadline:
@@ -595,6 +597,10 @@ def enrich(a):
     sid = next((spotify_id(l["url"]) for l in links if l["type"] == "spotify" and spotify_id(l["url"])), None)
     if sid:
         a["icon"] = attempt(spotify_icon, sid) or a.get("icon")
+    if a.get("skip_deezer"):        # 別人の写真が付いていた人
+        a.pop("deezer_id", None)
+        if "dzcdn" in (a.get("icon") or ""):
+            a["icon"] = None
     if a.get("deezer_id"):
         add_link(links, f"https://www.deezer.com/artist/{a['deezer_id']}")
     a["links"] = sorted(links, key=lambda l: ORDER[l["type"]])
@@ -780,7 +786,7 @@ def manual_entries(artists, next_id):
         page_id = e.get("id") or next((x["id"] for x in artists if e.get("qid") and x.get("qid") == e["qid"]), None)
         try:
             n += apply_submission(artists, s, next_id + n, page_id, e.get("qid"),
-                                  {k: e[k] for k in ("aka", "works", "apple_ids", "apple_albums", "extra_works", "genres", "units", "skip_works", "ended") if e.get(k)})
+                                  {k: e[k] for k in ("aka", "works", "apple_ids", "apple_albums", "extra_works", "genres", "units", "skip_works", "ended", "skip_deezer") if e.get(k)})
         except Exception as x:
             print(f"  ! 手動の追加: {type(x).__name__}: {x}")
             continue

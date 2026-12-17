@@ -1,6 +1,6 @@
 import { useContext, useEffect, useMemo, useRef, useState } from 'react'
 import { getIndex, indexNow } from './router.js'
-import { Avatar, Icon, ICON, Link, Nav, Out, Sheet, morph, toggleFav, useFavs } from './ui.jsx'
+import { Avatar, Icon, ICON, Link, Nav, Out, Photo, Sheet, morph, toggleFav, useFavs } from './ui.jsx'
 
 const ROWS = ['あ', 'か', 'さ', 'た', 'な', 'は', 'ま', 'や', 'ら', 'わ', '他']
 const hira = (s) => s.normalize('NFKC').toLowerCase().replace(/[ァ-ヶ]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 96)).replace(/[\s・,.'’-]/g, '')
@@ -73,10 +73,20 @@ function Listen({ title, query, links, album, onClose }) {
 
 const TICKETS = [['イープラス', 'https://eplus.jp/sf/search?keyword='], ['チケットぴあ', 'https://t.pia.jp/pia/search_all.do?kw='], ['ローチケ', 'https://l-tike.com/search/?keyword=']]
 const when = (d) => `${+d.slice(0, 4)}年${+d.slice(5, 7)}月${+d.slice(8)}日（${'日月火水木金土'[new Date(d + 'T00:00:00Z').getUTCDay()]}）`
-const Gig = ({ g, who }) => (
-  <li className="card gig"><div className="grow"><p className="mono">{when(g.d)}</p>{who && <p><Link to={`artist/${g.i}/`} onOpen={morph}><b>{g.n}</b></Link></p>}<h3>{g.t}</h3><small>{g.v || '会場は公式の案内で確かめてください'}</small></div>
-    {g.u && <Out href={g.u} className="btn small main" aria-label={`${g.t}のチケット・詳細`}>{who ? '詳細' : 'チケット・詳細'}</Out>}</li>
-)
+/** 1つの予定。会場の住所、地図、ライブハウスのサイトへ飛べる。 */
+function Gig({ g, who }) {
+  const [today, setToday] = useState(false)
+  useEffect(() => setToday(new Date(Date.now() + 9 * 36e5).toISOString().slice(0, 10) === g.d), [g.d])
+  return (
+    <li className="card gig"><p><span className="mono">{when(g.d)}</span>{today && <b className="now">きょう</b>}</p>
+      {who && <p><Link to={`artist/${g.i}/`} onOpen={morph}><b>{g.n}</b></Link></p>}<h3>{g.t}</h3>
+      {g.m && <p className="note">{g.m}</p>}
+      <p className="hall"><Icon name="pin" size={16} /><span>{g.v ? <><b>{[g.p, g.v].filter(Boolean).join(' ')}</b>{g.ad && <small>{g.ad}</small>}</> : '会場は公式の案内で確かめてください'}</span></p>
+      <div className="wraps">{g.u && <Out href={g.u} className="chip go">チケット・詳細</Out>}
+        {g.v && <Out href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent([g.v, g.ad || g.p].filter(Boolean).join(' '))}`} className="chip">地図</Out>}
+        {g.vu && <Out href={g.vu} className="chip">ライブハウスのサイト</Out>}</div></li>
+  )
+}
 
 /** ライブの予定、いまの活動の形、チケット探し。予定が登録されていない人は、探す入口だけ出す。 */
 function Live({ a }) {
@@ -392,7 +402,7 @@ export function Request() {
 
 export function Artist({ data: a }) {
   const { site } = useContext(Nav)
-  const [sheet, setSheet] = useState(null), [insta, setInsta] = useState(false), [every, setEvery] = useState(false), [ties, setTies] = useState(false)
+  const [sheet, setSheet] = useState(null), [insta, setInsta] = useState(false), [every, setEvery] = useState(false), [ties, setTies] = useState(false), [big, setBig] = useState(false)
   const fav = useFavs().includes(a.id)
   const subs = a.links.filter((l) => l.g === 'サブスク'), links = a.links.filter((l) => l.g !== 'サブスク')
   const twice = (t) => links.filter((l) => l.t === t).length > 1
@@ -404,7 +414,7 @@ export function Artist({ data: a }) {
   return (
     <main className="page">
       <section aria-label="プロフィール" className="profile">
-        <Avatar id={a.id} name={a.name} icon={a.icon} size="xl" style={{ viewTransitionName: 'hero' }} />
+        {a.icon ? <button type="button" className="zoom" aria-label={`${a.name}の画像を大きく見る`} onClick={() => setBig(true)}><Avatar id={a.id} name={a.name} icon={a.icon} size="xl" style={{ viewTransitionName: 'hero' }} /></button> : <Avatar id={a.id} name={a.name} icon={a.icon} size="xl" style={{ viewTransitionName: 'hero' }} />}
         {a.kana && <p className="yomi">{a.kana}</p>}
         <h1>{a.name}</h1>
         {a.aka.length > 0 && <p className="yomi aka">旧名義：{a.aka.join('、')}</p>}
@@ -447,6 +457,7 @@ export function Artist({ data: a }) {
         {rel.length < a.releases.length && <button type="button" className="btn wide" onClick={() => setEvery(true)}>残り{a.releases.length - rel.length}作品を見る</button>}
       </section>
       <p className="note">{a.updated.replaceAll('-', '/')} 確認　{site.entries?.link ? <a href={fix}>この情報を直す・消す</a> : <Out href={fix}>この情報を直す・消す</Out>}</p>
+      {big && <Photo src={a.icon} name={a.name} onClose={() => setBig(false)} />}
       {sheet && <Listen {...sheet} onClose={() => setSheet(null)} />}
     </main>
   )

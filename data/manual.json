@@ -628,7 +628,8 @@
    "約束の日"
   ],
   "links": [
-   "https://ja.wikipedia.org/wiki/I_WiSH"
+   "https://ja.wikipedia.org/wiki/I_WiSH",
+   "https://open.spotify.com/artist/4XdblOIqVvdJSX3e1zKRyZ"
   ],
   "extra_works": [
    {
@@ -663,7 +664,11 @@
     "page": "川嶋あい",
     "about": "ボーカルとピアノのaiさんの、ソロでの名前。"
    }
-  ]
+  ],
+  "skip_works": [
+   "Off Your Mind"
+  ],
+  "skip_deezer": true
  },
  {
   "name": "かなん",

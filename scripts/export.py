@@ -140,11 +140,26 @@ def units(a, pages, ties=None, mbids=None):
     return out
 
 
-def live(a, lives, picked, today):
+def place(lives):
+    """会場の住所と公式サイト。どれかの予定に書いてあれば、同じ会場のほかの予定にも使う。"""
+    out = {}
+    for x in lives.values():
+        for e in x.get("events", []):
+            v = out.setdefault(norm(e.get("venue")), {})
+            for k in ("address", "venue_url", "pref"):
+                if e.get(k):
+                    v.setdefault(k, e[k])
+    return out
+
+
+def live(a, lives, picked, today, halls):
     """ライブ: これからの予定（過ぎた分は自動で消える）、いまの活動の形、公式の予定ページ。data/live.json は手と週1回の検索で足す。"""
     x = lives.get(str(a["id"])) or lives.get(a["name"], {})
     ev = sorted((e for e in x.get("events", []) if e["date"] >= today.isoformat()), key=lambda e: e["date"])
-    out = {"ev": [{"d": e["date"], "t": e["title"], "v": " ".join(filter(None, [e.get("pref"), e.get("venue")])), "u": safe_url(e.get("url")) or ""} for e in ev],
+    out = {"ev": [{"d": e["date"], "t": e["title"], "v": e.get("venue", ""), "p": e.get("pref") or halls.get(norm(e.get("venue")), {}).get("pref", ""),
+                   "m": e.get("time", ""), "ad": e.get("address") or (halls.get(norm(e.get("venue")), {}).get("address", "") if e.get("venue") else ""),
+                   "vu": safe_url(e.get("venue_url") or (halls.get(norm(e.get("venue")), {}).get("venue_url") if e.get("venue") else "")) or "",
+                   "u": safe_url(e.get("url")) or ""} for e in ev],
            "st": [{"a": s["app"], "w": s.get("when", ""), "u": safe_url(s.get("url")) or ""} for s in x.get("streams") or a.get("streams", [])], "style": x.get("style", ""), "page": safe_url(x.get("page") or a.get("live_page")) or "", "c": x.get("checked", "")}
     recent = any(r["date"] >= f"{today.year - 3}" for r in a["releases"]) or norm(a["name"]) in picked
     return out if out["ev"] or out["st"] or out["style"] or out["page"] else {"find": 1} if recent and not a.get("passed") and not a.get("ended") else None
@@ -220,8 +235,9 @@ def main():
     m = DATA / "manual.json"
     picked = {norm(e.get("name")) for e in json.loads(m.read_text("utf-8"))} if m.exists() else set()
     lives = json.loads((DATA / "live.json").read_text("utf-8")) if (DATA / "live.json").exists() else {}
+    halls = place(lives)
     for a in arts:
-        if x := live(a, lives, picked, today):
+        if x := live(a, lives, picked, today, halls):
             life[a["id"]]["live"] = x
             if "路上" in x.get("style", "") and "路上ライブ" not in life[a["id"]]["tags"]:
                 life[a["id"]]["tags"] = [*life[a["id"]]["tags"], "路上ライブ"]      # キーワード検索でも見つかるように

@@ -9,7 +9,10 @@
     "title": "デビュー25周年記念ライブ",
     "pref": "東京",
     "venue": "SHIBUYA PLEASURE PLEASURE",
-    "url": "https://kumakianri.fanpla.jp/feature/6c743a9c80ad91e1c69a81763ba82ef7"
+    "url": "https://kumakianri.fanpla.jp/feature/6c743a9c80ad91e1c69a81763ba82ef7",
+    "time": "17:15開場 / 18:00開演",
+    "address": "東京都渋谷区道玄坂2-29-5 渋谷プライム6階",
+    "venue_url": "https://www.pleasure-pleasure.jp/"
    }
   ]
  },
@@ -32,14 +35,44 @@
   "checked": "2026-12-17",
   "events": [
    {
-    "date": "2026-12-27",
-    "title": "ブザライッ〜ガチンコライブ〜（出演）",
+    "date": "2026-12-19",
+    "title": "ゲンエキカオウ〜歌姫〜 Fan Concert「AFTERGLOW」（出演）",
+    "pref": "東京",
+    "venue": "日本橋三井ホール",
     "url": "https://mahina-official.bitfan.id/"
    },
    {
-    "date": "2026-12-31",
-    "title": "Buzzer Entertainment 年越しカウントダウンライブ（出演）",
+    "date": "2026-12-25",
+    "title": "やがみ × mahina 2man live 〜crescent〜",
+    "venue": "AFTERROOM",
     "url": "https://mahina-official.bitfan.id/"
+   },
+   {
+    "date": "2026-12-27",
+    "title": "ブザライッ〜ガチンコライブ〜（出演）",
+    "venue": "YOANI Live Station",
+    "time": "17:30開場 / 18:00開演",
+    "url": "https://mahina-official.bitfan.id/contents/474835"
+   },
+   {
+    "date": "2026-12-31",
+    "title": "Buzzer Entertainment 大忘年ガチライブ！（出演）",
+    "pref": "東京",
+    "venue": "duo MUSIC EXCHANGE",
+    "time": "18:00開演",
+    "url": "https://buzzer.bitfan.id/contents/471892",
+    "address": "東京都渋谷区道玄坂2-14-8 O-EASTビル1F",
+    "venue_url": "https://www.duomusicexchange.com/"
+   },
+   {
+    "date": "2026-12-31",
+    "title": "年越しカウントダウンライブ（出演）",
+    "pref": "東京",
+    "venue": "duo MUSIC EXCHANGE",
+    "time": "23:00開演",
+    "url": "https://buzzer.bitfan.id/",
+    "address": "東京都渋谷区道玄坂2-14-8 O-EASTビル1F",
+    "venue_url": "https://www.duomusicexchange.com/"
    }
   ]
  },
@@ -59,42 +92,54 @@
     "title": "15周年記念 47都道府県ツアー「My Wonderful Journey 2027」",
     "pref": "鹿児島",
     "venue": "Bar MOJO",
-    "url": "https://rihwa.net/news/5652/rihwa_mwjt2027_daiichidan/"
+    "url": "https://rihwa.net/news/5652/rihwa_mwjt2027_daiichidan/",
+    "time": "18:00開場 / 18:30開演"
    },
    {
     "date": "2027-01-10",
     "title": "15周年記念 47都道府県ツアー「My Wonderful Journey 2027」",
     "pref": "熊本",
     "venue": "tsukimi",
-    "url": "https://rihwa.net/news/5652/rihwa_mwjt2027_daiichidan/"
+    "url": "https://rihwa.net/news/5652/rihwa_mwjt2027_daiichidan/",
+    "time": "17:30開場 / 18:00開演",
+    "address": "熊本県熊本市中央区南千反畑町1-3 満月ビル2階"
    },
    {
     "date": "2027-01-11",
     "title": "15周年記念 47都道府県ツアー「My Wonderful Journey 2027」",
     "pref": "宮崎",
     "venue": "馬車屋×ポトリージョ",
-    "url": "https://rihwa.net/news/5652/rihwa_mwjt2027_daiichidan/"
+    "url": "https://rihwa.net/news/5652/rihwa_mwjt2027_daiichidan/",
+    "time": "14:30開場 / 15:00開演",
+    "address": "宮崎県宮崎市橘通西2-7-20"
    },
    {
     "date": "2027-01-23",
     "title": "15周年記念 47都道府県ツアー「My Wonderful Journey 2027」",
     "pref": "愛知",
     "venue": "sunset BLUE",
-    "url": "https://rihwa.net/news/5652/rihwa_mwjt2027_daiichidan/"
+    "url": "https://rihwa.net/news/5652/rihwa_mwjt2027_daiichidan/",
+    "time": "18:00開場 / 18:30開演",
+    "address": "愛知県名古屋市中区東桜2-18-24 サンマルコビルB1",
+    "venue_url": "http://sunset-blue.net/"
    },
    {
     "date": "2027-01-31",
     "title": "15周年記念 47都道府県ツアー「My Wonderful Journey 2027」",
     "pref": "神奈川",
     "venue": "溝の口 neonera",
-    "url": "https://rihwa.net/news/5652/rihwa_mwjt2027_daiichidan/"
+    "url": "https://rihwa.net/news/5652/rihwa_mwjt2027_daiichidan/",
+    "address": "神奈川県川崎市高津区久本1-16-21 フィオーレの森2階",
+    "venue_url": "https://www.musichall-neonera.com/"
    },
    {
     "date": "2027-02-06",
     "title": "15周年記念 47都道府県ツアー「My Wonderful Journey 2027」",
     "pref": "長野",
     "venue": "Give me little more",
-    "url": "https://rihwa.net/news/5652/rihwa_mwjt2027_daiichidan/"
+    "url": "https://rihwa.net/news/5652/rihwa_mwjt2027_daiichidan/",
+    "address": "長野県松本市中央3-11-7",
+    "venue_url": "http://givemelittlemore.blogspot.com/"
    }
   ]
  },

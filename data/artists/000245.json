@@ -583,7 +583,6 @@
   }
  ],
  "updated": "2026-12-17",
- "deezer_tried": "2026-12-16",
  "deezer_id": 58615622,
  "jp_titles": {
   "2013-05-22": "8 エイト",
@@ -591,7 +590,7 @@
   "2010-12-08": "赤いコート",
   "2010-06-23": "逆様ブリッジ"
  },
- "icon": "https://cdn-images.dzcdn.net/images/artist/624fa56919348c6d0843ebe6fe6d562c/250x250-000000-80-0-0.jpg",
+ "icon": null,
  "apple_tried": "2026-12-17",
  "apple_ids": [
   129649800

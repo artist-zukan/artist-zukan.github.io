@@ -1,4 +1,4 @@
-import { createContext, useContext, useEffect, useRef, useSyncExternalStore } from 'react'
+import { createContext, useContext, useEffect, useRef, useState, useSyncExternalStore } from 'react'
 import { BASE, load, parse } from './router.js'
 
 export const Nav = createContext({ go: () => {}, site: {} })
@@ -60,6 +60,19 @@ export function Sheet({ title, onClose, children }) {
           <button type="button" className="round" aria-label="閉じる" onClick={() => ref.current.close()}><Icon name="close" /></button></div>
         {children}
       </div>
+    </dialog>
+  )
+}
+
+// 画像を大きく見る。大きい版が無ければ、元の大きさのまま出す
+const large = (u) => u.replace('/250x250-', '/1000x1000-').replace('/image/ab67616100005174', '/image/ab6761610000e5eb').replace('/image/ab67616d00001e02', '/image/ab67616d0000b273')
+export function Photo({ src, name, onClose }) {
+  const ref = useRef(null), [u, setU] = useState(large(src))
+  useEffect(() => { const d = ref.current; d.showModal(); return () => d.close() }, [])
+  return (
+    <dialog ref={ref} className="photo" aria-label={`${name}の画像`} onClose={onClose} onClick={() => ref.current.close()}>
+      <img src={u} alt={name} referrerPolicy="no-referrer" onError={() => u !== src && setU(src)} />
+      <button type="button" className="round" aria-label="閉じる"><Icon name="close" /></button>
     </dialog>
   )
 }

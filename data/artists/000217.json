@@ -344,7 +344,6 @@
   }
  ],
  "updated": "2026-12-17",
- "deezer_tried": "2026-12-16",
  "deezer_id": 96331642,
  "jp_titles": {
   "2026-02-09": "ハラッド (Remastered 2010)",
@@ -367,7 +366,7 @@
   "1981-07-21": "うさぎの唄",
   "1981-04-12": "I Love You はひとりごと"
  },
- "icon": "https://cdn-images.dzcdn.net/images/artist/f6d8ccfbfe575cceaafa3b04ba097936/250x250-000000-80-0-0.jpg",
+ "icon": null,
  "apple_tried": "2026-12-17",
  "apple_ids": [
   415907571
