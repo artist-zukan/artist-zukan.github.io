@@ -60,7 +60,10 @@ with tempfile.TemporaryDirectory() as t:
     c.ARTISTS.mkdir(); (c.DATA / "blocklist.txt").write_text("")
     c.load_artists = lambda: [c.json.loads(p.read_text("utf-8")) for p in c.ARTISTS.glob("*.json")]
     sys.argv = ["collect.py", "--new", "5"]
-    c.main(); c.main()      # 2回目で重複しないこと
+    c.TODAY = "2030-01-01"; c.main()      # 3年以上新作が無い人は見送る
+    assert not c.load_artists()
+    (c.DATA / "skipped.json").unlink(); (c.DATA / "queue.json").unlink()
+    c.TODAY = "2025-06-01"; c.main(); c.main()      # 2回目で重複しないこと
     (a,) = c.load_artists()
     types = [l["type"] for l in a["links"]]
     assert types == ["official", "litlink", "x", "youtube", "spotify", "apple"], types
@@ -97,10 +100,12 @@ with tempfile.TemporaryDirectory() as t:
     assert c.jp_titles(z, [{"title": "Hajime no Ichimai", "date": "2023-01-01"}])[0]["title"] == "はじめの一枚"
     assert "新作の確認" and c.fresh_releases([h], c.time.monotonic() + 9) is None and len(h["releases"]) == 2, h["releases"]
     (c.DATA / "priority.txt").write_text("後の人\n", "utf-8")
-    (c.DATA / "queue.json").write_text(c.json.dumps({"updated": c.TODAY, "items": [{"qid": "Q8", "mbid": None, "genre": "ssw", "name": "先の人"}, {"qid": "Q9", "mbid": None, "genre": "ssw", "name": "後の人"}]}), "utf-8")
+    (c.DATA / "queue.json").write_text(c.json.dumps({"updated": c.TODAY, "items": [{"qid": "Q8", "mbid": None, "genre": "ssw", "n": 1, "name": "先の人"}, {"qid": "Q9", "mbid": None, "genre": "ssw", "n": 2, "name": "後の人"}]}), "utf-8")
     assert [x["qid"] for x in c.load_queue()] == ["Q9", "Q8"]
 assert [common.row_of(x) for x in ("みほん", "ヴィ", "Goto", "Éric", "椎名")] == ["ま", "あ", "か", "あ", "他"]
 assert common.classify("javascript:alert(1)", "official") is None
+assert c.is_genre("見本は、日本のシンガーソングライター、俳優。", "シンガーソングライター") and c.is_genre("見本は、日本の歌手、シンガーソングライター。", "シンガーソングライター")
+assert not c.is_genre("見本は、日本の俳優、シンガーソングライター。", "シンガーソングライター") and not c.is_genre("見本は、日本の実業家、元シンガーソングライター。", "シンガーソングライター")
 assert not c.is_genre("見本はアメリカ合衆国のシンガーソングライター。", "シンガーソングライター")
 for k, n, r, want in [("まつもと ひでと", "Hide", "Hide", 0), ("いしはら たかまさ", "MIYAVI", "Miyavi", 0), ("てらだ みつお", "つんく♂", "Tsunku", 0),
                       ("がくと", "GACKT", "GACKT", 1), ("くらもち ゆき", "YUKI", "Yuki Isoya", 0), ("ゆき", "YUKI", "Yuki Isoya", 1), ("よねづ けんし", "米津玄師", "Kenshi Yonezu", 1), ("しいな りんご", "椎名林檎", "Ringo Sheena", 1),

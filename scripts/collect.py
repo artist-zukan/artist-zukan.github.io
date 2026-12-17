@@ -59,7 +59,7 @@ def wikidata_candidates(genre):
     rows = sparql("SELECT ?item (SAMPLE(?m) AS ?mbid) (MAX(?s) AS ?n) (SAMPLE(?t) AS ?title) (SAMPLE(?d) AS ?desc) (SAMPLE(?l) AS ?name) WHERE { " +
                   genre["wikidata_where"] + " ?item wikibase:sitelinks ?s. OPTIONAL { ?item wdt:P434 ?m } "
                   "OPTIONAL { ?a schema:about ?item; schema:isPartOf <https://ja.wikipedia.org/>; schema:name ?t } "
-                  "OPTIONAL { ?item rdfs:label ?l FILTER(LANG(?l)='ja') } OPTIONAL { ?item schema:description ?d FILTER(LANG(?d)='ja') } } GROUP BY ?item ORDER BY DESC(?n)")
+                  "OPTIONAL { ?item rdfs:label ?l FILTER(LANG(?l)='ja') } OPTIONAL { ?item schema:description ?d FILTER(LANG(?d)='ja') } } GROUP BY ?item ORDER BY ?n")
     val = lambda r, k: r.get(k, {}).get("value")
     titles = [val(r, "title") for r in rows if val(r, "title")]
     intro = {}
@@ -67,7 +67,7 @@ def wikidata_candidates(genre):
         intro.update(attempt(wikipedia_intros, titles[i:i + 20], default={}))
     ok, ng = [], []
     for r in rows:
-        c = {"qid": val(r, "item").rsplit("/", 1)[1], "mbid": val(r, "mbid"), "genre": genre["key"], "name": val(r, "name") or ""}
+        c = {"qid": val(r, "item").rsplit("/", 1)[1], "mbid": val(r, "mbid"), "genre": genre["key"], "name": val(r, "name") or "", "n": int(val(r, "n") or 0)}
         text = intro.get(val(r, "title"))
         good = is_genre(text, genre["intro_word"]) if text else genre["intro_word"] in (val(r, "desc") or "")
         (ok if good else ng).append(c)
@@ -80,14 +80,20 @@ def wikipedia_intros(titles):
     return {p["title"]: p.get("extract", "") for p in (r or {}).get("query", {}).get("pages", [])}
 
 
+# 本業が音楽ではない人の肩書き。word より前にあれば、芸能活動が主とみて載せない
+CELEB = re.compile("俳優|女優|声優|アイドル|タレント|実業家|YouTuber|ユーチューバー|演歌|コメディアン|お笑い|芸人|モデル|司会|アナウンサー|政治家|スポーツ|レスラー")
+
+
 def is_genre(text, word):
-    """「〇〇は、日本のシンガーソングライター、俳優。」の肩書きの3番目までに word があるか。"""
+    """「〇〇は、日本のシンガーソングライター、俳優。」の肩書きの3番目までに word があり、芸能の肩書きが先に無いか。"""
     text = re.sub(r"[（(][^（()）]*[）)]", "", re.sub(r"[（(][^（()）]*[）)]", "", text))
     first = re.split(r"。|\n", text.strip())[0].replace("シンガー・ソングライター", "シンガーソングライター")
     roles = first.split("は、", 1)[-1]
     if "日本" not in roles and re.search(r"アメリカ|イギリス|韓国|中国|台湾|カナダ|フランス|ブラジル|オーストラリア", roles):
         return False
-    return any(word in x for x in re.split(r"[、，・／/]|および|兼", roles)[:3])
+    parts = re.split(r"[、，・／/]|および|兼", roles)[:3]
+    k = next((i for i, x in enumerate(parts) if word in x), None)
+    return k is not None and "元" + word not in parts[k] and not any(CELEB.search(x) for x in parts[:k])
 
 
 def musicbrainz_candidates(genre):
@@ -96,18 +102,23 @@ def musicbrainz_candidates(genre):
         r = get("https://musicbrainz.org/ws/2/artist",
                 {"query": genre["musicbrainz_query"], "fmt": "json", "limit": 100, "offset": off})
         got = (r or {}).get("artists", [])
-        out += [{"qid": None, "mbid": a["id"], "genre": genre["key"], "name": a.get("name", "")} for a in got]
+        out += [{"qid": None, "mbid": a["id"], "genre": genre["key"], "name": a.get("name", ""), "n": 0} for a in got]
         off += 100
         if not got or off >= r.get("count", 0):
             break
     return out
 
 
+def wished():
+    path = DATA / "priority.txt"
+    return {norm(l) for l in path.read_text("utf-8").splitlines() if l.strip() and l[0] != "#"} if path.exists() else set()
+
+
 def load_queue():
     path = DATA / "queue.json"
     q = json.loads(path.read_text("utf-8")) if path.exists() else {"updated": "", "items": []}
     age = (dt.date.fromisoformat(TODAY) - dt.date.fromisoformat(q["updated"])).days if q["updated"] else 999
-    if age >= 7 or not q["items"] or "name" not in q["items"][0]:
+    if age >= 7 or not q["items"] or "n" not in q["items"][0]:
         items, whole = [], True
         for g in CONFIG["genres"]:
             wd, ng = attempt(wikidata_candidates, g, default=([], []))
@@ -116,16 +127,14 @@ def load_queue():
             mb = [c for c in found or [] if c["mbid"] not in seen]
             whole = whole and bool(wd) and found is not None
             print(f"候補 {g['label']}: Wikidata {len(wd)} / 見送り {len(ng)} / MusicBrainzのみ {len(mb)}")
-            while wd or mb:          # 有名どころ3組につき、掘り下げ枠を1組まぜる
+            while wd or mb:          # 知名度の低い人から順に。Wikidataに無い人も4組に1組まぜる
                 items += wd[:3] + mb[:1]
                 wd, mb = wd[3:], mb[1:]
         if items:
             # 片方の取得に失敗した日は、翌日もう一度つくり直す
             q = {"updated": TODAY if whole else (dt.date.fromisoformat(TODAY) - dt.timedelta(days=6)).isoformat(), "items": items}
             path.write_text(json.dumps(q, ensure_ascii=False, separators=(",", ":")), "utf-8")
-    # data/priority.txt に名前がある人を先に載せる（候補の中にいる場合だけ）
-    path = DATA / "priority.txt"
-    first = {norm(l) for l in path.read_text("utf-8").splitlines() if l.strip() and l[0] != "#"} if path.exists() else set()
+    first = wished()      # 候補の中にいれば先に載せる
     return sorted(q["items"], key=lambda c: norm(c.get("name")) not in first)
 
 
@@ -727,7 +736,9 @@ def main():
         fails = 0
         dup = a and ((a.get("qid") in qids) or (a.get("mbid") in mbids) or {a.get("qid"), a.get("mbid")} & blocked)
         useful = a and ([l for l in shown(a["links"]) if l["type"] != "wikipedia"] or a["releases"])
-        if dup or not useful:
+        last = max([r["date"] for r in a["releases"] if r["date"]], default="") if a else ""
+        asleep = last and last < f"{int(TODAY[:4]) - 3}{TODAY[4:]}" and norm(c.get("name")) not in wished()      # 3年以上新作が無い人は見送る
+        if dup or not useful or asleep:
             skipped.add(key)
             continue
         save(a)

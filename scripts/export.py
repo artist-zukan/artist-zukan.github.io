@@ -1,5 +1,6 @@
 """data/ を、Reactの画面づくり（web/）が読む web/.data/site.json にまとめる。"""
 import datetime as dt
+import hashlib
 import os
 from urllib.parse import unquote
 from common import *
@@ -67,12 +68,23 @@ def main():
     since = (today - dt.timedelta(days=120)).isoformat()
     news = [{"i": a["id"], "n": a["name"], "v": safe_url(a.get("icon")) or "", "t": r["title"], "k": r["kind"], "d": r["date"], "l": slim(r["links"])}
             for a in arts for r in a["releases"] if len(r["date"]) == 10 and since <= r["date"] <= today.isoformat()]
-    # トップに出す「人となり」。日ごとに顔ぶれを入れ替える
-    faces = [{"i": a["id"], "n": a["name"], "v": safe_url(a.get("icon")) or "", "t": w["voice"][0][1][:60] if w["voice"] else w["note"][:60] or w["arts"][0]["t"],
-              "m": "本人の言葉" if w["voice"] else "編集部のひとこと" if w["note"] else "取材記事"}
-             for a in arts if any((w := life[a["id"]]).values())]
-    k = today.toordinal() * 4 % max(len(faces), 1)
-    faces = (faces[k:] + faces[:k])[:4]
+    # トップの「クローズアップ」。大きく取り上げられる機会が少なく、今も活動している人を日替わりで6人
+    q = DATA / "queue.json"
+    fame = {c["qid"]: c.get("n", 99) for c in json.loads(q.read_text("utf-8"))["items"] if c.get("qid")} if q.exists() else {}
+    m = DATA / "manual.json"
+    picked = {norm(e.get("name")) for e in json.loads(m.read_text("utf-8"))} if m.exists() else set()
+    active = (today - dt.timedelta(days=540)).isoformat()
+    faces = []
+    for a in arts:
+        w, new = life[a["id"]], next((r for r in sorted(a["releases"], key=lambda r: r["date"], reverse=True) if r["date"] <= today.isoformat()), None)
+        small = not a.get("qid") or fame.get(a["qid"], 99) <= 3 or norm(a["name"]) in picked
+        if small and (w["voice"] or w["note"] or (new and new["date"] >= active)):
+            text = w["voice"][0][1] if w["voice"] else w["note"] or (w["arts"][0]["t"] if w["arts"] else f"最新作「{new['title']}」 {int(new['date'][:4])}年" + (f"{int(new['date'][5:7])}月" if len(new["date"]) >= 7 else ""))
+            faces.append({"i": a["id"], "n": a["name"], "v": safe_url(a.get("icon")) or "", "t": text[:60]})
+    faces.sort(key=lambda x: hashlib.md5(str(x["i"]).encode()).hexdigest())      # 追加順に偏らないように混ぜる
+    print(f"クローズアップの候補 {len(faces)}人")
+    k = today.toordinal() * 6 % max(len(faces), 1)
+    faces = (faces[k:] + faces[:k])[:6]
     best = {}       # 同じ日の「夜鷹」と「夜鷹 - Yodaka」は、リンクの多いほうだけ残す
     for x in news:
         x["t"] = plain_title(x["t"])

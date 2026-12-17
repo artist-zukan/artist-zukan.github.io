@@ -123,14 +123,15 @@ export function Home({ data, hydrating }) {
         </div>
       </section>
       {!filtering && data.total > 0 && <>
+        {data.faces?.length > 0 && <section><div className="head"><h2>クローズアップ</h2><span className="count">日替わり</span></div>
+          <p className="note intro">自分の歌を作り、歌い続けている人たち。まだ知らない歌に出会えるかもしれません。</p>
+          <ul className="list">{data.faces.map((a) => (
+            <li key={a.i}><Link to={`artist/${a.i}/`} className="card row" onOpen={morph}><Avatar id={a.i} name={a.n} icon={a.v} size="m" />
+              <span className="grow"><b>{a.n}</b><small>{a.t}</small></span><Icon name="next" /></Link></li>))}</ul></section>}
         <section><h2>新しく追加された人</h2>
           <ul className="rail">{data.recent.map((a) => (
             <li key={a.i}><Link to={`artist/${a.i}/`} className="card tile" onOpen={morph}><Avatar id={a.i} name={a.n} icon={a.v} size="l" />
               <b>{a.n}</b><small>{[a.p, a.y.slice(0, 4)].filter(Boolean).join(' ・ ')}</small></Link></li>))}</ul></section>
-        {data.faces?.length > 0 && <section><div className="head"><h2>この人を知る</h2><span className="count">日替わり</span></div>
-          <ul className="list">{data.faces.map((a) => (
-            <li key={a.i}><Link to={`artist/${a.i}/`} className="card row" onOpen={morph}><Avatar id={a.i} name={a.n} icon={a.v} />
-              <span className="grow"><b>{a.n}</b><small>{a.t}</small></span><Icon name="next" /></Link></li>))}</ul></section>}
         {data.news.length > 0 && <section><div className="head"><h2>新作</h2><span className="count">最近リリースされた作品</span></div>
           <NewsList items={data.news} withDate /><Link to="new/" className="btn wide more">新作をもっと見る</Link></section>}
       </>}
@@ -261,6 +262,7 @@ export function About() {
   return (
     <main className="page prose">
       <p>{site.name}は、日本のアーティストの公式サイト、SNS、YouTube、サブスクのリンクと、リリース作品をまとめる非公式のサイトです。いまはシンガーソングライターを中心に、毎日少しずつ追加しています。</p>
+      <p>有名かどうかより、自分の歌を作り、歌い続けているかを大切にしています。大きく取り上げられる機会が少ない人ほど、出会える場所でありたいと考えています。</p>
       <section><h2>情報の集め方</h2><p><Out href="https://www.wikidata.org/">Wikidata</Out>と<Out href="https://musicbrainz.org/">MusicBrainz</Out>という公開データベースと、Apple Musicの公開検索から自動で集めています。載せる人は、日本語版Wikipediaの紹介文などをもとに自動で選んでいます。誤りや抜けが含まれることがあります。画像は保存せず、Spotifyなどの各サービスが公開しているものを表示しています。</p></section>
       <section id="request"><h2>掲載・修正・削除の依頼</h2><p>{site.form ? 'アーティストご本人や事務所の方は、フォームから無料で登録できます。内容を確認してから載せるので、反映まで数日かかることがあります。連絡先は公開しません。' : 'ご本人からの依頼を優先して対応します。送信にはGitHubのアカウント（無料）が必要です。送った内容は公開されるので、電話番号などは書かないでください。'}</p>
         <p className="lead"><Out className="btn main" href={issue('add')}>{site.form ? '登録・修正・削除のフォームを開く' : '掲載を依頼する'}</Out>{!site.form && <Out className="btn" href={issue('fix')}>修正・削除を依頼する</Out>}</p></section>
