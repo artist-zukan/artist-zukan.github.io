@@ -1,12 +1,12 @@
 {
  "id": 72,
- "name": "大沢誉志幸",
- "kana": null,
- "roma": "Ohsawa Yoshiyuki",
+ "name": "大澤誉志幸",
+ "kana": "おおさわ よしゆき",
+ "roma": "Yoshiyuki Ohsawa",
  "genres": [
   "ssw"
  ],
- "pref": null,
+ "pref": "東京都",
  "qid": "Q11437654",
  "mbid": "1e5a7213-c5b3-4471-bc47-4ee768ae2de1",
  "added": "2026-12-16",
@@ -384,7 +384,27 @@
  "links": [
   {
    "type": "official",
+   "url": "https://ohsawayoshiyuki.com/"
+  },
+  {
+   "type": "official",
    "url": "http://y-ohsawa.typepad.jp/sorte/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/pg9zhu"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/ohsawataridori"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/ohsawayoshiyuki/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/yoshiyuki.ohsawa"
   },
   {
    "type": "spotify",
@@ -397,9 +417,13 @@
   {
    "type": "deezer",
    "url": "https://www.deezer.com/artist/7580904"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%BE%A4%E8%AA%89%E5%BF%97%E5%B9%B8"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "tracks": {
   "1657381125": [
    "そして僕は途方に暮れる  2023 movie version"

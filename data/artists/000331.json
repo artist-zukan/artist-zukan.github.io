@@ -1,0 +1,242 @@
+{
+ "id": 331,
+ "name": "飯澤遥土",
+ "kana": null,
+ "roma": "Haruto Iizawa",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q140620058",
+ "mbid": "e59b5738-fb3b-483e-a991-ec75feb6ef7c",
+ "added": "2026-12-17",
+ "releases": [
+  {
+   "title": "ファッション",
+   "kind": "Single",
+   "date": "2026-11-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%95%E3%82%A1%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3-single/6824407179"
+    }
+   ]
+  },
+  {
+   "title": "血の薫り",
+   "kind": "Single",
+   "date": "2026-09-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%A1%80%E3%81%AE%E8%96%AB%E3%82%8A-single/6804933054"
+    }
+   ]
+  },
+  {
+   "title": "気象の標本",
+   "kind": "EP",
+   "date": "2026-07-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B0%97%E8%B1%A1%E3%81%AE%E6%A8%99%E6%9C%AC-ep/6824407881"
+    }
+   ]
+  },
+  {
+   "title": "魔法はいらない",
+   "kind": "Single",
+   "date": "2026-02-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3qajCb8aCSvgzuIdyArePU"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1874785707"
+    }
+   ]
+  },
+  {
+   "title": "花火",
+   "kind": "Single",
+   "date": "2025-08-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1CTftF4mRnVbTGF1Grvrx8"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1830397401"
+    }
+   ]
+  },
+  {
+   "title": "ギークの逆襲",
+   "kind": "Album",
+   "date": "2025-06-04",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/03ygV4bvSX6lpdSHSn5iHG"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1815198640"
+    }
+   ]
+  },
+  {
+   "title": "君の世界",
+   "kind": "Single",
+   "date": "2025-05-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/078rpfuRAzfXEi0mdywyZ7"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1808632221"
+    }
+   ]
+  },
+  {
+   "title": "地球に触れたい",
+   "kind": "Single",
+   "date": "2025-01-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%9C%B0%E7%90%83%E3%81%AB%E8%A7%A6%E3%82%8C%E3%81%9F%E3%81%84-single/1790168575"
+    }
+   ]
+  },
+  {
+   "title": "まわる世界",
+   "kind": "Single",
+   "date": "2024-11-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%BE%E3%82%8F%E3%82%8B%E4%B8%96%E7%95%8C-single/1779017546"
+    }
+   ]
+  },
+  {
+   "title": "Astonished",
+   "kind": "Single",
+   "date": "2024-07-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/astonished-single/1753634957"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174e51dff684c84731dbf8b4fb7",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://harutoiizawa.art/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/harutoiizawa"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/harutoiizawa/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@harutoiizawa"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCApurpwWlHNoWqJysEVw2zQ"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/0HlRccKQnUlSrjGUcOIzbz"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1751682208"
+  },
+  {
+   "type": "soundcloud",
+   "url": "https://soundcloud.com/harutoiizawa"
+  }
+ ],
+ "updated": "2026-12-17",
+ "tracks": {
+  "6824407179": [
+   "ファッション"
+  ],
+  "6804933054": [
+   "血の薫り"
+  ],
+  "6824407881": [
+   "虹",
+   "樹氷",
+   "雷",
+   "太陽柱",
+   "天気雨"
+  ],
+  "1874785707": [
+   "魔法はいらない"
+  ],
+  "1830397401": [
+   "花火"
+  ],
+  "1815198640": [
+   "アダムの系譜",
+   "君の世界",
+   "地球に触れたい",
+   "ピーナッツバターサンド",
+   "海と灯の粉",
+   "まわる世界",
+   "ロックの範疇",
+   "ケルプの檻",
+   "あく夢",
+   "一回転半",
+   "異常気象",
+   "ローラーチェーン",
+   "合金樹林 (feat. 暇野鈴)",
+   "火除地",
+   "春の鯨",
+   "ドリームランド",
+   "優しい銃口"
+  ],
+  "1808632221": [
+   "君の世界"
+  ],
+  "1790168575": [
+   "地球に触れたい"
+  ],
+  "1779017546": [
+   "まわる世界"
+  ],
+  "1753634957": [
+   "びっくりした",
+   "Frisbee Dog"
+  ]
+ },
+ "album_names": {
+  "6824407179": "ファッション",
+  "6804933054": "血の薫り",
+  "6824407881": "気象の標本",
+  "1874785707": "魔法はいらない",
+  "1830397401": "花火",
+  "1815198640": "ギークの逆襲",
+  "1808632221": "君の世界",
+  "1790168575": "地球に触れたい",
+  "1779017546": "まわる世界",
+  "1753634957": "びっくりした"
+ }
+}

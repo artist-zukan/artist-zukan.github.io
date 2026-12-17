@@ -1,0 +1,93 @@
+{
+ "id": 349,
+ "name": "しおり (シンガーソングライター)",
+ "kana": null,
+ "roma": "Shiori Kinjō",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q11268781",
+ "mbid": "81bb7155-792f-4797-a37c-7c59eae3a9c9",
+ "added": "2026-12-17",
+ "releases": [
+  {
+   "title": "はじまりの空",
+   "kind": "Single",
+   "date": "2026-02-11",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4LQ53nDArMkHAh7FG5H3Go"
+    }
+   ]
+  },
+  {
+   "title": "Hajimarino Sora",
+   "kind": "Single",
+   "date": "2026-02-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hajimarino-sora-single/1870010192"
+    }
+   ]
+  },
+  {
+   "title": "Katachiarumono",
+   "kind": "Single",
+   "date": "2025-03-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/katachiarumono-single/1801935106"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a4f3168eecd6d9a532ce662f",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://music-siori.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/siori_music"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/shiori_kinjo/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCez5SYrY_J29rzI-BXqilQA"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/4d9vHTEKCIRHh3l4Dyi9Vo"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1801891863"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E9%87%91%E5%9F%8E%E3%81%97%E3%81%8A%E3%82%8A"
+  }
+ ],
+ "updated": "2026-12-17",
+ "tracks": {
+  "1870010192": [
+   "はじまりの空"
+  ],
+  "1801935106": [
+   "カタチあるもの"
+  ]
+ },
+ "album_names": {
+  "1870010192": "はじまりの空",
+  "1801935106": "カタチあるもの"
+ },
+ "deezer_tried": "2026-12-17"
+}

@@ -1,0 +1,896 @@
+{
+ "id": 328,
+ "name": "Unnämed",
+ "kana": null,
+ "roma": "Unnämed",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q137888204",
+ "mbid": "bd90025e-707f-4d2f-a9e5-6423680747c4",
+ "added": "2026-12-17",
+ "releases": [
+  {
+   "title": "404: Find Me",
+   "kind": "Single",
+   "date": "2026-09-09",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1p284Ub0j2Bfj78btBHvcr"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/6808461452"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/1069874431"
+    }
+   ]
+  },
+  {
+   "title": "III",
+   "kind": "Single",
+   "date": "2026-04-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0wva9l9oKGnOrGNz53PslY"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1895480007"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/966849491"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/518081380"
+    }
+   ]
+  },
+  {
+   "title": "Stay in the Rain",
+   "kind": "EP",
+   "date": "2026-02-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/stay-in-the-rain-ep/1874879221"
+    }
+   ]
+  },
+  {
+   "title": "Iris Out (Cover)",
+   "kind": "Single",
+   "date": "2025-11-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/iris-out-cover-single/1874492588"
+    }
+   ]
+  },
+  {
+   "title": "Play (Cover)",
+   "kind": "Single",
+   "date": "2025-09-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/play-cover-single/1838951349"
+    }
+   ]
+  },
+  {
+   "title": "Crime and Punishment (Cover)",
+   "kind": "Single",
+   "date": "2025-06-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/crime-and-punishment-cover-single/1839163627"
+    }
+   ]
+  },
+  {
+   "title": "Monitoring (Cover)",
+   "kind": "Single",
+   "date": "2025-04-28",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5VXVLvYOweSssVpHbqLESt"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1828926580"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/794107131"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/450269257"
+    }
+   ]
+  },
+  {
+   "title": "Kokoronashi (Cover)",
+   "kind": "Single",
+   "date": "2025-03-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/30UQqF4jt4HjWpQghTQDKq"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1803087635"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/729741171"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/424913706"
+    }
+   ]
+  },
+  {
+   "title": "Yoidore Shirazu (Cover)",
+   "kind": "Single",
+   "date": "2025-01-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0V6aPFFGZdktpOOL4Mq2MO"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1791261826"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/699624991"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/412431294"
+    }
+   ]
+  },
+  {
+   "title": "Delusion:All (Cover)",
+   "kind": "Single",
+   "date": "2024-12-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2VJHVPp72lT4loaL8T1UUi"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1798022520"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/717319961"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/419744173"
+    }
+   ]
+  },
+  {
+   "title": "MoeChakkaFire (Cover)",
+   "kind": "Single",
+   "date": "2024-11-29",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=Vzng89pwPec"
+    },
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5HbfvyTR3iPi0LcWgd8Lvl"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1798022366"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/717325581"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/419743600"
+    }
+   ]
+  },
+  {
+   "title": "Unknown - Till the End... (Cover)",
+   "kind": "Single",
+   "date": "2024-10-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/unknown-till-the-end-cover-single/1846514381"
+    }
+   ]
+  },
+  {
+   "title": "Trails of Flame",
+   "kind": "EP",
+   "date": "2024-10-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7GXyPPpazx2xcMQMckHu6y"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1774923779"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/659066371"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/394409857"
+    }
+   ]
+  },
+  {
+   "title": "Villain (Cover)",
+   "kind": "Single",
+   "date": "2024-07-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/villain-cover-single/1764872672"
+    }
+   ]
+  },
+  {
+   "title": "Villain",
+   "kind": "Single",
+   "date": "2024-07-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0rZpTeUZsknNwXN53O7JqP"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1764872672"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/634309961"
+    }
+   ]
+  },
+  {
+   "title": "Shanti (Cover)",
+   "kind": "Single",
+   "date": "2024-04-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shanti-cover-single/1764871623"
+    }
+   ]
+  },
+  {
+   "title": "SHANTI",
+   "kind": "Single",
+   "date": "2024-04-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6xNibtrP9YMpmIVihswKQ2"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1764871623"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/634309171"
+    }
+   ]
+  },
+  {
+   "title": "Memories of Mine",
+   "kind": "Single",
+   "date": "2024-02-26",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2S9qzjSEyq52UpHH4hMCmS"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1736733456"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/562154152"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/352127960"
+    }
+   ]
+  },
+  {
+   "title": "Ch4nge (Cover)",
+   "kind": "Single",
+   "date": "2024-01-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ch4nge-cover-single/1728841000"
+    }
+   ]
+  },
+  {
+   "title": "CH4NGE",
+   "kind": "Single",
+   "date": "2024-01-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3ASKUth1j52zAdPHv9ietK"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1728841000"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/542848552"
+    }
+   ]
+  },
+  {
+   "title": "Fire (Cover)",
+   "kind": "Single",
+   "date": "2024-01-03",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5LAAqRqjlZPJXbDjzjCTiZ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1723818176"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/530099002"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/337880594"
+    }
+   ]
+  },
+  {
+   "title": "Show (Cover)",
+   "kind": "Single",
+   "date": "2023-11-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1GAGWAqpg1alDqzwWFgMLH"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1718875886"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/517783322"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/331805356"
+    }
+   ]
+  },
+  {
+   "title": "Queen of Hearts (Cover)",
+   "kind": "Single",
+   "date": "2023-11-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/queen-of-hearts-cover-single/1718859854"
+    }
+   ]
+  },
+  {
+   "title": "Queen of Hearts",
+   "kind": "Single",
+   "date": "2023-11-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2CH87aNu2HSnHOpjXB9sNU"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1718859854"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/517760212"
+    }
+   ]
+  },
+  {
+   "title": "God‐ish",
+   "kind": "Single",
+   "date": "2023-11-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0As5m15OSCviozQIGVWDIB"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1718858640"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/517755102"
+    }
+   ]
+  },
+  {
+   "title": "God-Ish (Cover)",
+   "kind": "Single",
+   "date": "2023-11-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/god-ish-cover-single/1718858640"
+    }
+   ]
+  },
+  {
+   "title": "Idol (Cover)",
+   "kind": "Single",
+   "date": "2023-09-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1iXhaXKdw64yJmGY046FCS"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1707748941"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/488902355"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/316780950"
+    }
+   ]
+  },
+  {
+   "title": "Flower",
+   "kind": "Single",
+   "date": "2023-08-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3PHFnvN1rb93wvYv4rOioa"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1701332960"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/473126605"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/309425398"
+    }
+   ]
+  },
+  {
+   "title": "Odo (feat. Dacapo) [Cover]",
+   "kind": "Single",
+   "date": "2023-07-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/odo-feat-dacapo-cover-single/1695878850"
+    }
+   ]
+  },
+  {
+   "title": "Odo",
+   "kind": "Single",
+   "date": "2023-07-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0SQ1pCdjzD16RcVoHDavU3"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1695878850"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/461062415"
+    }
+   ]
+  },
+  {
+   "title": "Erased",
+   "kind": "Single",
+   "date": "2023-06-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2unAZJHaYVdyvyiP0ejhqc"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1693740640"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/456163335"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/301125258"
+    }
+   ]
+  },
+  {
+   "title": "I'm Invincible (Cover)",
+   "kind": "Single",
+   "date": "2023-05-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4j2NBisjJPEDPgcGbarleo"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1695878480"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/461073475"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/303286206"
+    }
+   ]
+  },
+  {
+   "title": "Kick Back (Cover)",
+   "kind": "Single",
+   "date": "2023-04-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kick-back-cover-single/1681373831"
+    }
+   ]
+  },
+  {
+   "title": "KICK BACK",
+   "kind": "Single",
+   "date": "2023-04-09",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3SiUUzsjW8Tej5kKhG8uyt"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1681373831"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/427210397"
+    }
+   ]
+  },
+  {
+   "title": "Tot Musica (Cover)",
+   "kind": "Single",
+   "date": "2023-03-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6N8Ezwwhlfgos2DWaRtcOQ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1678693852"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/420915017"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/284449482"
+    }
+   ]
+  },
+  {
+   "title": "Shinunoga E-Wa (Cover)",
+   "kind": "Single",
+   "date": "2023-03-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4Mk00VnMWGZbzEABAPNkvd"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1675835913"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/414500537"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/280259173"
+    }
+   ]
+  },
+  {
+   "title": "Summer Song",
+   "kind": "Single",
+   "date": "2023-01-27",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=qRCDtZZfmHo"
+    },
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0CiTxHh4F3joqjPh5TI5wC"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1668091619"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/watch?v=tUdXdiiX93o"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb0000000002b994c8"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/track/d886737d540ce19a0937"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2003272060/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000990797/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/400860347"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174259524d2b5e8138a035509f2",
+ "links": [
+  {
+   "type": "x",
+   "url": "https://x.com/unnamednow00"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/u_san_des/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/@unnamednow00"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/2d7Ia22rwVMt18t95h7Fla"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1668041002"
+  },
+  {
+   "type": "ytmusic",
+   "url": "https://music.youtube.com/channel/UCHOl2FC_7Xa-PNyY1ce_BIQ"
+  },
+  {
+   "type": "line",
+   "url": "https://music.line.me/webapp/artist/mi000000001c2c2a9f"
+  },
+  {
+   "type": "awa",
+   "url": "https://s.awa.fm/artist/0e41e0946ea307691d13"
+  },
+  {
+   "type": "recochoku",
+   "url": "https://recochoku.jp/artist/2002331523/"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/1708306/"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/1632375"
+  },
+  {
+   "type": "tidal",
+   "url": "https://tidal.com/artist/36987022"
+  }
+ ],
+ "updated": "2026-12-17",
+ "tracks": {
+  "6808461452": [
+   "404: Find Me"
+  ],
+  "1895480007": [
+   "III (feat. Unnämed)"
+  ],
+  "1874879221": [
+   "Stay in the Rain",
+   "Stay in the Rain (Japanese ver.)",
+   "Stay in the Rain (Korean ver.)",
+   "Stay in the Rain (off vocal)"
+  ],
+  "1874492588": [
+   "IRIS OUT (Cover)"
+  ],
+  "1838951349": [
+   "Play (Cover)"
+  ],
+  "1839163627": [
+   "罪と罰 (Cover)"
+  ],
+  "1828926580": [
+   "モニタリング (Cover)"
+  ],
+  "1803087635": [
+   "心做し (Cover)"
+  ],
+  "1791261826": [
+   "酔いどれ知らず (Cover)"
+  ],
+  "1798022520": [
+   "Delusion:All (Cover)"
+  ],
+  "1798022366": [
+   "モエチャッカファイア (Cover)"
+  ],
+  "1846514381": [
+   "Unknown - Till The End... (Cover)"
+  ],
+  "1774923779": [
+   "Trails of Flame",
+   "Trails of Flame (without Inner Demon)",
+   "Trails of Flame (off vocal)",
+   "Trails of Flame (Acapella)"
+  ],
+  "1764872672": [
+   "ヴィラン (Cover)"
+  ],
+  "1764871623": [
+   "SHANTI (Cover)"
+  ],
+  "1736733456": [
+   "Memories of Mine"
+  ],
+  "1728841000": [
+   "CH4NGE (Cover)"
+  ],
+  "1723818176": [
+   "火炎 (Cover)"
+  ],
+  "1718875886": [
+   "唱 (Cover)"
+  ],
+  "1718859854": [
+   "クイーンオブハート (Cover)"
+  ],
+  "1718858640": [
+   "神っぽいな (Cover)"
+  ],
+  "1707748941": [
+   "アイドル (Cover)"
+  ],
+  "1701332960": [
+   "Flower"
+  ],
+  "1695878850": [
+   "踊 (feat. Dacapo) [Cover]"
+  ],
+  "1693740640": [
+   "Erased"
+  ],
+  "1695878480": [
+   "私は最強 (Cover)"
+  ],
+  "1681373831": [
+   "KICK BACK (Cover)"
+  ],
+  "1678693852": [
+   "Tot Musica (Cover)"
+  ],
+  "1675835913": [
+   "死ぬのがいいわ (Cover)"
+  ],
+  "1668091619": [
+   "Summer Song"
+  ]
+ },
+ "album_names": {
+  "6808461452": "",
+  "1895480007": "",
+  "1874879221": "",
+  "1874492588": "",
+  "1838951349": "",
+  "1839163627": "罪と罰 (Cover)",
+  "1828926580": "モニタリング (Cover)",
+  "1803087635": "心做し (Cover)",
+  "1791261826": "酔いどれ知らず (Cover)",
+  "1798022520": "",
+  "1798022366": "モエチャッカファイア (Cover)",
+  "1846514381": "",
+  "1774923779": "",
+  "1764872672": "ヴィラン (Cover)",
+  "1764871623": "",
+  "1736733456": "",
+  "1728841000": "",
+  "1723818176": "火炎 (Cover)",
+  "1718875886": "唱 (Cover)",
+  "1718859854": "クイーンオブハート (Cover)",
+  "1718858640": "神っぽいな (Cover)",
+  "1707748941": "アイドル (Cover)",
+  "1701332960": "",
+  "1695878850": "踊 (feat. Dacapo) [Cover]",
+  "1693740640": "",
+  "1695878480": "私は最強 (Cover)",
+  "1681373831": "",
+  "1678693852": "",
+  "1675835913": "死ぬのがいいわ (Cover)",
+  "1668091619": ""
+ }
+}

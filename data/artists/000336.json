@@ -1,0 +1,26 @@
+{
+ "id": 336,
+ "name": "LISAGO",
+ "kana": null,
+ "roma": "Lisago",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "愛知県",
+ "qid": "Q11229131",
+ "mbid": "25817347-3549-46a4-baf4-52c55d1f81e8",
+ "added": "2026-12-17",
+ "releases": [],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.lisago.com/"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/LISAGO"
+  }
+ ],
+ "updated": "2026-12-17",
+ "deezer_tried": "2026-12-17"
+}

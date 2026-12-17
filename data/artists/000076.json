@@ -1,12 +1,12 @@
 {
  "id": 76,
- "name": "友川かずき",
- "kana": null,
- "roma": "Tomokawa Kazuki",
+ "name": "友川カズキ",
+ "kana": "ともかわ かずき",
+ "roma": "Kazuki Tomokawa",
  "genres": [
   "ssw"
  ],
- "pref": null,
+ "pref": "秋田県",
  "qid": "Q360256",
  "mbid": "20fbdf88-0d01-48c5-add8-310a43c9eb3a",
  "added": "2026-12-16",
@@ -225,14 +225,22 @@
  "links": [
   {
    "type": "official",
+   "url": "https://tomokawakazuki.com/"
+  },
+  {
+   "type": "official",
    "url": "http://www.interq.or.jp/www-user/kurenai/"
   },
   {
    "type": "deezer",
    "url": "https://www.deezer.com/artist/69402302"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%8F%8B%E5%B7%9D%E3%82%AB%E3%82%BA%E3%82%AD"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "deezer_tried": "2026-12-16",
  "deezer_id": 69402302,
  "jp_titles": {

@@ -2,11 +2,11 @@
  "id": 64,
  "name": "吉川晃司",
  "kana": "きっかわ こうじ",
- "roma": "Kikkawa Kouji",
+ "roma": "Kōji Kikkawa",
  "genres": [
   "ssw"
  ],
- "pref": null,
+ "pref": "広島県",
  "qid": "Q1114137",
  "mbid": "c4c42ed5-eabb-440e-a2e0-2c0e193c7109",
  "added": "2026-12-16",
@@ -135,17 +135,28 @@
   {
    "title": "SAMURAI ROCK",
    "kind": "Album",
-   "date": "2013-04-17",
-   "links": []
+   "date": "2013-04-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/samurai-rock/627634617"
+    }
+   ]
   },
   {
    "title": "SAMURAI ROCK",
    "kind": "Single",
    "date": "2013-02-13",
+   "links": []
+  },
+  {
+   "title": "SAMURAI ROCK",
+   "kind": "EP",
+   "date": "2013-02-13",
    "links": [
     {
      "type": "apple",
-     "url": "https://music.apple.com/jp/album/samurai-rock/627634617"
+     "url": "https://music.apple.com/jp/album/samurai-rock-ep/597221450"
     }
    ]
   },
@@ -173,21 +184,21 @@
    ]
   },
   {
+   "title": "傷だらけのダイヤモンド",
+   "kind": "Single",
+   "date": "2009-05-20",
+   "links": []
+  },
+  {
    "title": "Double-edged sword",
    "kind": "Album",
-   "date": "2009-07-22",
+   "date": "2009-01-01",
    "links": [
     {
      "type": "apple",
      "url": "https://music.apple.com/jp/album/double-edged-sword/887400900"
     }
    ]
-  },
-  {
-   "title": "傷だらけのダイヤモンド",
-   "kind": "Single",
-   "date": "2009-05-20",
-   "links": []
   },
   {
    "title": "光と影",
@@ -795,7 +806,7 @@
   {
    "title": "LA VIE EN ROSE",
    "kind": "Album",
-   "date": "1984-10-05",
+   "date": "1984-09-10",
    "links": [
     {
      "type": "apple",
@@ -851,11 +862,11 @@
  "links": [
   {
    "type": "official",
-   "url": "http://k2m.jp/"
+   "url": "http://www.kikkawa.com/"
   },
   {
    "type": "official",
-   "url": "http://wmg.jp/kikkawa/"
+   "url": "http://k2m.jp/"
   },
   {
    "type": "x",
@@ -866,11 +877,19 @@
    "url": "https://www.facebook.com/kikkawakoji"
   },
   {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/1S6yZL1OIb51tEtbKg3iZ1"
+  },
+  {
    "type": "apple",
    "url": "https://music.apple.com/jp/artist/76051515"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%90%89%E5%B7%9D%E6%99%83%E5%8F%B8"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "deezer_tried": "2026-12-16",
  "apple_tried": "2026-12-17",
  "apple_ids": [
@@ -1487,6 +1506,12 @@
   "1809895549": [
    "モニカ",
    "真夜中のストレンジャー"
+  ],
+  "597221450": [
+   "SAMURAI ROCK",
+   "朝焼け",
+   "Samurai Rock (Instrumental)",
+   "朝焼け(Instrumental)"
   ]
  },
  "album_names": {
@@ -1547,6 +1572,8 @@
   "1809896650": "サヨナラは八月のララバイ",
   "1789477455": "パラシュートが落ちた夏 (2025 REMASTER VERSION)",
   "305316724": "パラシュートが落ちた夏",
-  "1809895549": "モニカ"
- }
+  "1809895549": "モニカ",
+  "597221450": ""
+ },
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174dfec954874803f8fa74c7b3f"
 }

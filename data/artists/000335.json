@@ -1,0 +1,817 @@
+{
+ "id": 335,
+ "name": "chay",
+ "kana": null,
+ "roma": "Chay",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "東京都",
+ "qid": "Q5967067",
+ "mbid": "ceee83e9-836d-47ed-9fe0-7e4cbc7923f3",
+ "added": "2026-12-17",
+ "releases": [
+  {
+   "title": "Answer",
+   "kind": "Single",
+   "date": "2026-11-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/answer-single/6828200292"
+    }
+   ]
+  },
+  {
+   "title": "Ember",
+   "kind": "Single",
+   "date": "2026-09-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ember-single/6815937249"
+    }
+   ]
+  },
+  {
+   "title": "Humming",
+   "kind": "Album",
+   "date": "2025-08-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/humming/1832897759"
+    }
+   ]
+  },
+  {
+   "title": "Anatanikoiwoshitemimashita (feat. J-POP CLASSIC CLUB TOKYO)",
+   "kind": "Single",
+   "date": "2025-02-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/anatanikoiwoshitemimashita-feat-j-pop-classic-club/1836848121"
+    }
+   ]
+  },
+  {
+   "title": "THE",
+   "kind": "Album",
+   "date": "2024-11-30",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5UPgQ3jZj2HmbOY2IoK7hM"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the/1836846438"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0001266177/"
+    }
+   ]
+  },
+  {
+   "title": "まやかし",
+   "kind": "Single",
+   "date": "2024-11-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3XYxPftR0xFXbUut3ZlfGj"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0001263799/"
+    }
+   ]
+  },
+  {
+   "title": "Mayakashi",
+   "kind": "Single",
+   "date": "2024-11-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mayakashi-single/1836751086"
+    }
+   ]
+  },
+  {
+   "title": "Uncontrolled",
+   "kind": "Single",
+   "date": "2024-07-30",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1omNTupHOcSXwrPt7V2lxq"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/uncontrolled-single/1836751085"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0001210702/"
+    }
+   ]
+  },
+  {
+   "title": "Beautiful Days",
+   "kind": "Single",
+   "date": "2023-05-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5fkHbg9lgflF9KH1WF8BLx"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1687667346"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/A10302B00087802883/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/440757697"
+    }
+   ]
+  },
+  {
+   "title": "Heart Box",
+   "kind": "Album",
+   "date": "2020-10-28",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/783W7a6GH1uTzYTtEjTEdk"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1529127687"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/190295157333/"
+    }
+   ]
+  },
+  {
+   "title": "Lavender",
+   "kind": "Album",
+   "date": "2019-11-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lavender/1482932516"
+    }
+   ]
+  },
+  {
+   "title": "Sabaku No Hana",
+   "kind": "Single",
+   "date": "2019-09-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sabaku-no-hana-single/1478134991"
+    }
+   ]
+  },
+  {
+   "title": "Wedding Bell (with Gentle Forest Jazz Band) [Full Version]",
+   "kind": "Single",
+   "date": "2019-07-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/wedding-bell-with-gentle-forest-jazz-band-full-version/1473596248"
+    }
+   ]
+  },
+  {
+   "title": "大切な色彩",
+   "kind": "Single",
+   "date": "2019-04-24",
+   "links": []
+  },
+  {
+   "title": "Taisetsu Na Iro",
+   "kind": "Single",
+   "date": "2019-04-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/taisetsu-na-iro-single/1455498024"
+    }
+   ]
+  },
+  {
+   "title": "あなたの知らない私たち",
+   "kind": "Single",
+   "date": "2018-12-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1441991660"
+    }
+   ]
+  },
+  {
+   "title": "Anata No Shiranai Watashitachi",
+   "kind": "Single",
+   "date": "2018-11-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/anata-no-shiranai-watashitachi-single/1441326550"
+    }
+   ]
+  },
+  {
+   "title": "Sannin No Uta",
+   "kind": "Single",
+   "date": "2018-07-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sannin-no-uta-single/1411925075"
+    }
+   ]
+  },
+  {
+   "title": "3人のうた",
+   "kind": "Single",
+   "date": "2018-07-27",
+   "links": [
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1007191399/"
+    }
+   ]
+  },
+  {
+   "title": "ずっと きっと 叶う",
+   "kind": "Single",
+   "date": "2018-06-29",
+   "links": [
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1007121765/"
+    }
+   ]
+  },
+  {
+   "title": "Zutto Kitto Kanau",
+   "kind": "Single",
+   "date": "2018-06-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/zutto-kitto-kanau-single/1397883866"
+    }
+   ]
+  },
+  {
+   "title": "あともう少し",
+   "kind": "Single",
+   "date": "2017-10-25",
+   "links": [
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1005921348/"
+    }
+   ]
+  },
+  {
+   "title": "Ato Mou Sukoshi",
+   "kind": "Single",
+   "date": "2017-10-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ato-mou-sukoshi-single/1295185012"
+    }
+   ]
+  },
+  {
+   "title": "chayTEA",
+   "kind": "Album",
+   "date": "2017-06-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/chaytea/1235133378"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/190295794569/"
+    }
+   ]
+  },
+  {
+   "title": "恋のはじまりはいつも突然に",
+   "kind": "Single",
+   "date": "2017-03-29",
+   "links": []
+  },
+  {
+   "title": "恋のはじまりはいつも突然に",
+   "kind": "Single",
+   "date": "2017-01-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1192373351"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/190295854294/"
+    }
+   ]
+  },
+  {
+   "title": "Koi No Hajimariwa Itsumo Totsuzenni",
+   "kind": "Single",
+   "date": "2017-01-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/koi-no-hajimariwa-itsumo-totsuzenni-single/1192373351"
+    }
+   ]
+  },
+  {
+   "title": "運命のアイラブユー",
+   "kind": "Single",
+   "date": "2016-11-30",
+   "links": []
+  },
+  {
+   "title": "Unmei No I Love You",
+   "kind": "EP",
+   "date": "2016-11-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/unmei-no-i-love-you-ep/1162178361"
+    }
+   ]
+  },
+  {
+   "title": "それでしあわせ",
+   "kind": "Single",
+   "date": "2016-05-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1102849213"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/190295958671/"
+    }
+   ]
+  },
+  {
+   "title": "好きで好きで好きすぎて",
+   "kind": "Single",
+   "date": "2015-10-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A5%BD%E3%81%8D%E3%81%A7%E5%A5%BD%E3%81%8D%E3%81%A7%E5%A5%BD%E3%81%8D%E3%81%99%E3%81%8E%E3%81%A6-ep/1041706628"
+    }
+   ]
+  },
+  {
+   "title": "笑顔のグラデーション",
+   "kind": "Single",
+   "date": "2015-08-05",
+   "links": [
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1001968271/"
+    }
+   ]
+  },
+  {
+   "title": "ハートクチュール",
+   "kind": "Album",
+   "date": "2015-04-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%8F%E3%83%BC%E3%83%88%E3%82%AF%E3%83%81%E3%83%A5%E3%83%BC%E3%83%AB/980846080"
+    }
+   ]
+  },
+  {
+   "title": "あなたに恋をしてみました",
+   "kind": "Single",
+   "date": "2015-02-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%81%AA%E3%81%9F%E3%81%AB%E6%81%8B%E3%82%92%E3%81%97%E3%81%A6%E3%81%BF%E3%81%BE%E3%81%97%E3%81%9F-ep/960138177"
+    }
+   ]
+  },
+  {
+   "title": "Again",
+   "kind": "Single",
+   "date": "2014-12-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id941498545"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1000995038/"
+    }
+   ]
+  },
+  {
+   "title": "Wishes",
+   "kind": "Single",
+   "date": "2014-11-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/wishes-ep/933069848"
+    }
+   ]
+  },
+  {
+   "title": "Summer Darling",
+   "kind": "Single",
+   "date": "2014-08-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/summer-darling-ep/902138488"
+    }
+   ]
+  },
+  {
+   "title": "Twinkle Days",
+   "kind": "Single",
+   "date": "2014-04-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/twinkle-days-single/844454707"
+    }
+   ]
+  },
+  {
+   "title": "I am",
+   "kind": "Single",
+   "date": "2014-01-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-am-single/797103797"
+    }
+   ]
+  },
+  {
+   "title": "You tell me",
+   "kind": "Single",
+   "date": "2013-03-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/you-tell-me-single/612440939"
+    }
+   ]
+  },
+  {
+   "title": "はじめての気持ち",
+   "kind": "Single",
+   "date": "2012-10-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE%E6%B0%97%E6%8C%81%E3%81%A1-single/568822897"
+    }
+   ]
+  },
+  {
+   "title": "makeup 80’s",
+   "kind": "Album",
+   "date": "2012-10-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/makeup-80s/587071796"
+    }
+   ]
+  },
+  {
+   "title": "高気圧ガール",
+   "kind": "Single",
+   "date": "2012-09-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%AB%98%E6%B0%97%E5%9C%A7%E3%82%AC%E3%83%BC%E3%83%AB-single/561726265"
+    }
+   ]
+  },
+  {
+   "title": "君たちキウイ・パパイア・マンゴーだね。",
+   "kind": "Single",
+   "date": "2012-06-27",
+   "links": [
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S21372013/"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab6761610000517476be652aa7612e5bfcd3e1b0",
+ "links": [
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/chay-blog/"
+  },
+  {
+   "type": "fanclub",
+   "url": "https://chay.bitfan.id/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/chaychay1023"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/chay1023_official/"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/74F5BixS3Q9eSs9AnG3xIz"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/847522029"
+  },
+  {
+   "type": "recochoku",
+   "url": "https://recochoku.jp/artist/2000101357/"
+  },
+  {
+   "type": "tidal",
+   "url": "https://tidal.com/artist/4147207"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/Chay"
+  }
+ ],
+ "updated": "2026-12-17",
+ "tracks": {
+  "6828200292": [
+   "Answer"
+  ],
+  "6815937249": [
+   "Ember"
+  ],
+  "1832897759": [
+   "Boyfriend -part II- (Cover)",
+   "Prisoner Of Love (Cover)",
+   "みんな空の下 (Cover)",
+   "愛をこめて花束を (Cover)",
+   "僕のこと (Cover)",
+   "This Love (Cover)",
+   "First Love (Cover)"
+  ],
+  "1836848121": [
+   "あなたに恋をしてみました (feat. 東京音楽大学 J"
+  ],
+  "1836846438": [
+   "Beyond",
+   "まやかし",
+   "LOOP",
+   "Beautiful Days",
+   "ねえ",
+   "Uncontrolled",
+   "いつもいつまでも"
+  ],
+  "1836751086": [
+   "まやかし"
+  ],
+  "1836751085": [
+   "Uncontrolled"
+  ],
+  "1687667346": [
+   "Beautiful Days"
+  ],
+  "1529127687": [
+   "Together",
+   "花束",
+   "With",
+   "恋のはじまりはいつも突然に",
+   "運命のアイラブユー",
+   "Kiss me",
+   "好きで好きで好きすぎて",
+   "はじめての気持ち",
+   "手紙",
+   "小さな手",
+   "Twinkle Days (2020 ver.)",
+   "恋はスペシャル",
+   "Summer Darling",
+   "あなたに恋をしてみました",
+   "永遠の針",
+   "それでしあわせ(Piano ver.)"
+  ],
+  "1482932516": [
+   "伝えたいこと",
+   "大切な色彩",
+   "私が私になるために",
+   "砂漠の花",
+   "Snowflake",
+   "ブーケの行方",
+   "To Shining Shining Days",
+   "ずっと きっと 叶う",
+   "My Fairy Tale",
+   "あなたの知らない私たち",
+   "Girl Friends",
+   "HIKARI",
+   "With",
+   "小さな手"
+  ],
+  "1478134991": [
+   "砂漠の花"
+  ],
+  "1473596248": [
+   "ウエディング・ベル (with Gentle Forest Jazz Band) [Full Version]"
+  ],
+  "1455498024": [
+   "大切な色彩",
+   "With",
+   "最後の春休み"
+  ],
+  "1441991660": [
+   "あなたの知らない私たち",
+   "あともう少し",
+   "Kiss me -Xmas version-"
+  ],
+  "1441326550": [
+   "あなたの知らない私たち"
+  ],
+  "1411925075": [
+   "3人のうた"
+  ],
+  "1397883866": [
+   "ずっと きっと 叶う"
+  ],
+  "1295185012": [
+   "あともう少し"
+  ],
+  "1235133378": [
+   "恋のはじまりはいつも突然に",
+   "真夏の惑星",
+   "それでしあわせ",
+   "12月の雨",
+   "Be OK!",
+   "恋はアバンチュール",
+   "運命のアイラブユー",
+   "好きで好きで好きすぎて",
+   "Kiss me",
+   "笑顔のグラデーション",
+   "Don't Let Me Down",
+   "You",
+   "結婚しようよ",
+   "あなたに恋をしてみました(Wedding ver.)"
+  ],
+  "1192373351": [
+   "恋のはじまりはいつも突然に"
+  ],
+  "1162178361": [
+   "運命のアイラブユー",
+   "12月の雨",
+   "私がいるよ",
+   "あなたに恋をしてみました(弾き語り)",
+   "運命のアイラブユー(カラオケ)"
+  ],
+  "1102849213": [
+   "それでしあわせ",
+   "ずるいひと",
+   "YOU GOTTA BE(弾き語り)"
+  ],
+  "1041706628": [
+   "好きで好きで好きすぎて",
+   "笑顔のグラデーション",
+   "Celebrate You",
+   "AS TEARS GO BY(Acoustic Ver.)"
+  ],
+  "980846080": [
+   "ハートクチュール",
+   "あなたに恋をしてみました",
+   "Twinkle Days",
+   "I am",
+   "はじめての気持ち",
+   "Singin' In The Rain",
+   "恋はスペシャル",
+   "Weekend!",
+   "Half Moon",
+   "Forever",
+   "Wishes",
+   "Summer Darling",
+   "nineteen"
+  ],
+  "960138177": [
+   "あなたに恋をしてみました",
+   "Again",
+   "Love is lonely",
+   "Let It Be"
+  ],
+  "941498545": [
+   "Again"
+  ],
+  "933069848": [
+   "Wishes",
+   "Winter! Winter! Magic",
+   "DREAM SNIPER",
+   "Wishes(Instrumental)"
+  ],
+  "902138488": [
+   "Summer Darling",
+   "Thank You My Friends",
+   "恋のとなりから",
+   "True Colors"
+  ],
+  "844454707": [
+   "Twinkle Days"
+  ],
+  "797103797": [
+   "I am",
+   "You tell me",
+   "Just on my way"
+  ],
+  "612440939": [
+   "You tell me"
+  ],
+  "568822897": [
+   "はじめての気持ち",
+   "高気圧ガール",
+   "はじめての気持ち(Backing Track)"
+  ],
+  "587071796": [
+   "Rock'n Rouge",
+   "キッスは目にして ぽお!",
+   "不思議なピーチパイ",
+   "う・ふ・ふ・ふ",
+   "高気圧ガール",
+   "君たちキウイ・パパイア・マンゴーだね。",
+   "WOMAN"
+  ],
+  "561726265": [
+   "高気圧ガール"
+  ]
+ },
+ "album_names": {
+  "6828200292": "",
+  "6815937249": "",
+  "1832897759": "",
+  "1836848121": "あなたに恋をしてみました (feat. 東京音楽大学 J",
+  "1836846438": "",
+  "1836751086": "まやかし",
+  "1836751085": "",
+  "1687667346": "",
+  "1529127687": "",
+  "1482932516": "",
+  "1478134991": "砂漠の花",
+  "1473596248": "ウエディング・ベル (with Gentle Forest Jazz Band) [Full Version]",
+  "1455498024": "大切な色彩",
+  "1441991660": "あなたの知らない私たち",
+  "1441326550": "あなたの知らない私たち",
+  "1411925075": "3人のうた",
+  "1397883866": "ずっと きっと 叶う",
+  "1295185012": "あともう少し",
+  "1235133378": "",
+  "1192373351": "恋のはじまりはいつも突然に",
+  "1162178361": "運命のアイラブユー",
+  "1102849213": "それでしあわせ",
+  "1041706628": "好きで好きで好きすぎて",
+  "980846080": "ハートクチュール",
+  "960138177": "あなたに恋をしてみました",
+  "941498545": "",
+  "933069848": "",
+  "902138488": "",
+  "844454707": "",
+  "797103797": "",
+  "612440939": "",
+  "568822897": "はじめての気持ち",
+  "587071796": "",
+  "561726265": "高気圧ガール"
+ }
+}

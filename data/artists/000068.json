@@ -2,11 +2,11 @@
  "id": 68,
  "name": "ナナヲアカリ",
  "kana": "ななを あかり",
- "roma": "Nanawo Akari",
+ "roma": "Akari Nanawo",
  "genres": [
   "ssw"
  ],
- "pref": null,
+ "pref": "大阪府",
  "qid": "Q30923155",
  "mbid": "6d280ceb-11c1-48c9-80d8-293ad442a991",
  "added": "2026-12-16",
@@ -1916,7 +1916,7 @@
    ]
   }
  ],
- "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174f629b32f981cd2d32ce030b1",
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174f629b32f981cd2d32ce030b1",
  "links": [
   {
    "type": "official",
@@ -1924,11 +1924,23 @@
   },
   {
    "type": "x",
+   "url": "https://x.com/nanawoakari"
+  },
+  {
+   "type": "x",
    "url": "https://x.com/77oakr"
   },
   {
    "type": "instagram",
+   "url": "https://www.instagram.com/nanawoakari/"
+  },
+  {
+   "type": "instagram",
    "url": "https://www.instagram.com/77oakr/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@77oakr"
   },
   {
    "type": "youtube",
@@ -1961,9 +1973,13 @@
   {
    "type": "deezer",
    "url": "https://www.deezer.com/artist/128010782"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%8A%E3%83%8A%E3%83%B2%E3%82%A2%E3%82%AB%E3%83%AA"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "deezer_tried": "2026-12-16",
  "deezer_id": 128010782,
  "jp_titles": {},

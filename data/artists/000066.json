@@ -93,17 +93,6 @@
    ]
   },
   {
-   "title": "メッセージ",
-   "kind": "Single",
-   "date": "2013-01-04",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8-single/485233729"
-    }
-   ]
-  },
-  {
    "title": "手と手",
    "kind": "Album",
    "date": "2012-01-25",
@@ -111,6 +100,17 @@
     {
      "type": "apple",
      "url": "https://music.apple.com/jp/album/%E6%89%8B%E3%81%A8%E6%89%8B/493169841"
+    }
+   ]
+  },
+  {
+   "title": "メッセージ",
+   "kind": "Single",
+   "date": "2012-01-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8-single/485233729"
     }
    ]
   },
@@ -353,7 +353,7 @@
    "url": "https://ja.wikipedia.org/wiki/%E6%A4%8D%E6%9D%91%E8%8A%B1%E8%8F%9C"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "icon_tried": "2026-12-16",
  "deezer_id": 4898332,
  "icon": "https://cdn-images.dzcdn.net/images/artist/ff444fed0104f7b2fb56da0c84304e0b/250x250-000000-80-0-0.jpg",
