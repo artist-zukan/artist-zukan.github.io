@@ -1,0 +1,327 @@
+{
+ "id": 434,
+ "added": "2026-12-18",
+ "genres": [
+  "ssw"
+ ],
+ "works": [
+  "マーガレット",
+  "しあわせの鐘",
+  "アネモネ",
+  "あじさい",
+  "ラブレター",
+  "A Singer Song Writer"
+ ],
+ "submitted_links": [
+  {
+   "type": "x",
+   "url": "https://x.com/6markStart"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/kana_kurosawa_/"
+  }
+ ],
+ "fixed": {
+  "name": "くろさわかな",
+  "kana": "くろさわ かな",
+  "pref": "神奈川県"
+ },
+ "name": "くろさわかな",
+ "kana": "くろさわ かな",
+ "pref": "神奈川県",
+ "apple_ids": [
+  1023215574
+ ],
+ "releases": [
+  {
+   "title": "A Singer Song Writer",
+   "kind": "Album",
+   "date": "2025-11-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/a-singer-song-writer/1850646197"
+    }
+   ]
+  },
+  {
+   "title": "Margaret",
+   "kind": "Single",
+   "date": "2024-09-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/margaret-single/1794466605"
+    }
+   ]
+  },
+  {
+   "title": "Siawasenokane",
+   "kind": "Single",
+   "date": "2024-04-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/siawasenokane-single/1743809012"
+    }
+   ]
+  },
+  {
+   "title": "Anemone",
+   "kind": "Single",
+   "date": "2023-08-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/anemone-single/6797256630"
+    }
+   ]
+  },
+  {
+   "title": "Ajisai",
+   "kind": "Single",
+   "date": "2023-08-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ajisai-single/6789812907"
+    }
+   ]
+  },
+  {
+   "title": "Love Letter",
+   "kind": "Single",
+   "date": "2023-03-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-letter-single/6781204771"
+    }
+   ]
+  },
+  {
+   "title": "Love Story/Thawing",
+   "kind": "Single",
+   "date": "2023-01-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-story-thawing-single/1668019397"
+    }
+   ]
+  },
+  {
+   "title": "Nagamihinageshi",
+   "kind": "Single",
+   "date": "2022-08-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nagamihinageshi-single/6781694723"
+    }
+   ]
+  },
+  {
+   "title": "Star",
+   "kind": "Single",
+   "date": "2021-08-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/star-single/6781694982"
+    }
+   ]
+  },
+  {
+   "title": "Dandelion",
+   "kind": "Single",
+   "date": "2021-08-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dandelion-single/6791820043"
+    }
+   ]
+  },
+  {
+   "title": "Butterfly",
+   "kind": "Single",
+   "date": "2021-08-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/butterfly-single/6790754000"
+    }
+   ]
+  },
+  {
+   "title": "Precious Summer Days",
+   "kind": "Single",
+   "date": "2021-05-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/precious-summer-days-single/1699368198"
+    }
+   ]
+  },
+  {
+   "title": "好きだなんて言えない人",
+   "kind": "Single",
+   "date": "2021-01-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A5%BD%E3%81%8D%E3%81%A0%E3%81%AA%E3%82%93%E3%81%A6%E8%A8%80%E3%81%88%E3%81%AA%E3%81%84%E4%BA%BA-single/1548092593"
+    }
+   ]
+  },
+  {
+   "title": "キンモクセイ 〜FLOWERⅡ〜",
+   "kind": "Single",
+   "date": "2021-01-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AD%E3%83%B3%E3%83%A2%E3%82%AF%E3%82%BB%E3%82%A4-flower-single/1547980413"
+    }
+   ]
+  },
+  {
+   "title": "Night Sky",
+   "kind": "Single",
+   "date": "2020-02-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/night-sky-single/6781246241"
+    }
+   ]
+  },
+  {
+   "title": "Himawari No Youni",
+   "kind": "Single",
+   "date": "2019-07-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/himawari-no-youni-single/6785228874"
+    }
+   ]
+  },
+  {
+   "title": "Soudane",
+   "kind": "Single",
+   "date": "2017-05-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/soudane-single/1687633265"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "x",
+   "url": "https://x.com/6markStart"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/kana_kurosawa_/"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1023215574"
+  }
+ ],
+ "updated": "2026-12-18",
+ "tracks": {
+  "1850646197": [
+   "ポーカーフェイス",
+   "キラリ～君の物語～",
+   "INABA no 白兎",
+   "カスミソウ",
+   "君とサクラと・・・",
+   "Door",
+   "好きということ",
+   "勿忘草",
+   "女の子にしてくれた",
+   "赤い薔薇の花言葉",
+   "魔法の光",
+   "Shan Shan ジントニック",
+   "ありがとうの花束"
+  ],
+  "1794466605": [
+   "マーガレット"
+  ],
+  "1743809012": [
+   "しあわせの鐘"
+  ],
+  "6797256630": [
+   "アネモネ"
+  ],
+  "6789812907": [
+   "あじさい"
+  ],
+  "6781204771": [
+   "ラブレター"
+  ],
+  "1668019397": [
+   "Love Story",
+   "Thawing"
+  ],
+  "6781694723": [
+   "ナガミヒナゲシ"
+  ],
+  "6781694982": [
+   "スター"
+  ],
+  "6791820043": [
+   "たんぽぽ"
+  ],
+  "6790754000": [
+   "蝶"
+  ],
+  "1699368198": [
+   "Precious Summer Days"
+  ],
+  "1548092593": [
+   "好きだなんて言えない人",
+   "クリスマスの出会い"
+  ],
+  "1547980413": [
+   "キンモクセイ 〜FLOWERⅡ〜"
+  ],
+  "6781246241": [
+   "夜空"
+  ],
+  "6785228874": [
+   "ひまわりのように"
+  ],
+  "1687633265": [
+   "そうだね"
+  ]
+ },
+ "album_names": {
+  "1850646197": "",
+  "1794466605": "マーガレット",
+  "1743809012": "しあわせの鐘",
+  "6797256630": "アネモネ",
+  "6789812907": "あじさい",
+  "6781204771": "ラブレター",
+  "1668019397": "",
+  "6781694723": "ナガミヒナゲシ",
+  "6781694982": "スター",
+  "6791820043": "たんぽぽ",
+  "6790754000": "蝶",
+  "1699368198": "",
+  "1548092593": "好きだなんて言えない人",
+  "1547980413": "キンモクセイ 〜FLOWERⅡ〜",
+  "6781246241": "夜空",
+  "6785228874": "ひまわりのように",
+  "1687633265": "そうだね"
+ },
+ "deezer_tried": "2026-12-18"
+}

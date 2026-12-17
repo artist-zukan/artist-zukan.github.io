@@ -1,0 +1,46 @@
+{
+ "id": 428,
+ "added": "2026-12-18",
+ "genres": [
+  "ssw"
+ ],
+ "qid": "Q11360247",
+ "submitted_links": [],
+ "fixed": {
+  "name": "上野まな"
+ },
+ "mbid": "791a774a-7fd6-4bdf-8099-809d060a7cf7",
+ "name": "上野まな",
+ "roma": "Mana Ueno",
+ "kana": "うえの まな",
+ "pref": "兵庫県",
+ "releases": [],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.manaueno.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/manaueno"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/managram18/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/uenomana.official"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCB6OYfLWPLRdV9rM_ckvGuw"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E9%87%8E%E3%81%BE%E3%81%AA"
+  }
+ ],
+ "updated": "2026-12-18",
+ "deezer_tried": "2026-12-18"
+}

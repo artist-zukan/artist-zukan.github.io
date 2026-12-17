@@ -1,0 +1,1365 @@
+{
+ "id": 422,
+ "added": "2026-12-18",
+ "genres": [
+  "band"
+ ],
+ "qid": "Q17218018",
+ "submitted_links": [],
+ "fixed": {
+  "name": "wacci"
+ },
+ "mbid": "d6c24e43-b65b-4544-af61-b9757b81617e",
+ "name": "wacci",
+ "roma": "Wacci",
+ "kana": "わっち",
+ "pref": null,
+ "releases": [
+  {
+   "title": "御節介",
+   "kind": "Single",
+   "date": "2026-11-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%BE%A1%E7%AF%80%E4%BB%8B-single/6832531121"
+    }
+   ]
+  },
+  {
+   "title": "天邪鬼",
+   "kind": "Single",
+   "date": "2026-11-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%A9%E9%82%AA%E9%AC%BC-single/6832531307"
+    }
+   ]
+  },
+  {
+   "title": "涙色のメダル",
+   "kind": "Single",
+   "date": "2026-08-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B6%99%E8%89%B2%E3%81%AE%E3%83%A1%E3%83%80%E3%83%AB-single/6796643400"
+    }
+   ]
+  },
+  {
+   "title": "人生最終日の僕よ",
+   "kind": "Single",
+   "date": "2026-05-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%BA%BA%E7%94%9F%E6%9C%80%E7%B5%82%E6%97%A5%E3%81%AE%E5%83%95%E3%82%88-single/1896399344"
+    }
+   ]
+  },
+  {
+   "title": "一粒",
+   "kind": "Single",
+   "date": "2025-10-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%B8%80%E7%B2%92-single/1846614874"
+    }
+   ]
+  },
+  {
+   "title": "彼女じゃなくなるのに",
+   "kind": "Single",
+   "date": "2025-09-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%BD%BC%E5%A5%B3%E3%81%98%E3%82%83%E3%81%AA%E3%81%8F%E3%81%AA%E3%82%8B%E3%81%AE%E3%81%AB-single/1837410514"
+    }
+   ]
+  },
+  {
+   "title": "少年",
+   "kind": "Single",
+   "date": "2025-04-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%B0%91%E5%B9%B4-single/1807928347"
+    }
+   ]
+  },
+  {
+   "title": "Dressing",
+   "kind": "Album",
+   "date": "2025-01-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1Aj1fhUfd4smerUMtqLOy5"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1790854101"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0DT7632GS"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2005133873/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/ESCL06052B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "どんな小さな",
+   "kind": "Single",
+   "date": "2024-10-12",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7tAoCh9OWDmQddSDVCWvxj"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1770715658"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0DHZPK4LX"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1025184467/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/ESXX02949B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "君を好きな理由",
+   "kind": "Single",
+   "date": "2024-08-14",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/18sUUdTmUOkGfNMnaMafSz"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1759297772"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0DB5HY5NM"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1024565280/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/ESXX02916B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/620202941"
+    }
+   ]
+  },
+  {
+   "title": "忘れたい",
+   "kind": "Single",
+   "date": "2024-07-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%BF%98%E3%82%8C%E3%81%9F%E3%81%84-single/1755514772"
+    }
+   ]
+  },
+  {
+   "title": "あなたの隣で",
+   "kind": "Single",
+   "date": "2024-06-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/20MotNuQBF8dhcOMHjaP0m"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1750639985"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0D69VH2NB"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1024252748/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/ESXX02895B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/597526012"
+    }
+   ]
+  },
+  {
+   "title": "そういう好き",
+   "kind": "Single",
+   "date": "2024-04-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2JVzO9ckRmdpfRWRN7Rkri"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1740764097"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0D1GQ78DF"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1023674642/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/ESXX02877B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/572152601"
+    }
+   ]
+  },
+  {
+   "title": "OKワード",
+   "kind": "Single",
+   "date": "2024-04-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0xM29z2TTvicsVd4KE4vsB"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1738428284"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0CZ9JBKS3"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1023456100/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/ESXX02867B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/566082221"
+    }
+   ]
+  },
+  {
+   "title": "wacci Live at 日本武道館 2021 〜YOUdience〜",
+   "kind": "Album",
+   "date": "2024-02-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1730894444"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/ESXX02841B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "愛は薬",
+   "kind": "Single",
+   "date": "2024-01-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2wfdLp7pe92E16ZwBHdFpP"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1721860958"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1021032306/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/ESXX02826B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/525043862"
+    }
+   ]
+  },
+  {
+   "title": "関白宣言",
+   "kind": "Single",
+   "date": "2023-10-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%96%A2%E7%99%BD%E5%AE%A3%E8%A8%80-single/1711435642"
+    }
+   ]
+  },
+  {
+   "title": "まぶたを閉じれば",
+   "kind": "Single",
+   "date": "2023-10-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%BE%E3%81%B6%E3%81%9F%E3%82%92%E9%96%89%E3%81%98%E3%82%8C%E3%81%B0-single/1708381668"
+    }
+   ]
+  },
+  {
+   "title": "リバイバル (feat. asmi)",
+   "kind": "Single",
+   "date": "2023-05-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%AA%E3%83%90%E3%82%A4%E3%83%90%E3%83%AB-feat-asmi-single/1687469313"
+    }
+   ]
+  },
+  {
+   "title": "ジグソーパズル",
+   "kind": "Single",
+   "date": "2023-04-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B8%E3%82%B0%E3%82%BD%E3%83%BC%E3%83%91%E3%82%BA%E3%83%AB-single/1682261399"
+    }
+   ]
+  },
+  {
+   "title": "suits me! suits you!",
+   "kind": "Album",
+   "date": "2022-11-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/suits-me-suits-you/1651436459"
+    }
+   ]
+  },
+  {
+   "title": "恋だろ (Instrumental)",
+   "kind": "Single",
+   "date": "2022-08-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%81%8B%E3%81%A0%E3%82%8D-instrumental-single/1636644887"
+    }
+   ]
+  },
+  {
+   "title": "恋だろ / 僕らの一歩",
+   "kind": "Single",
+   "date": "2022-06-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/01w8C4UPyzWEicJSIKu4AH"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1627205391"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/ESCL05675B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/323647317"
+    }
+   ]
+  },
+  {
+   "title": "恋だろ",
+   "kind": "Single",
+   "date": "2022-04-15",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=3RwWxpepu7c"
+    },
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2NZLjwqYgpYsaSCTVX5Q81"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1646019470"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/358362457"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/249477918"
+    }
+   ]
+  },
+  {
+   "title": "インク",
+   "kind": "Single",
+   "date": "2022-02-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A4%E3%83%B3%E3%82%AF-single/1606127672"
+    }
+   ]
+  },
+  {
+   "title": "トータス",
+   "kind": "Single",
+   "date": "2022-01-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%88%E3%83%BC%E3%82%BF%E3%82%B9-single/1599430438"
+    }
+   ]
+  },
+  {
+   "title": "風",
+   "kind": "Single",
+   "date": "2021-10-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%A2%A8-single/1590273225"
+    }
+   ]
+  },
+  {
+   "title": "東京24区",
+   "kind": "Single",
+   "date": "2021-10-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%9D%B1%E4%BA%AC24%E5%8C%BA-single/1590272823"
+    }
+   ]
+  },
+  {
+   "title": "あなたがいる",
+   "kind": "Single",
+   "date": "2021-05-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%81%AA%E3%81%9F%E3%81%8C%E3%81%84%E3%82%8B-single/1564697267"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000100/ESXX02485B00Z_96/"
+    }
+   ]
+  },
+  {
+   "title": "劇",
+   "kind": "Single",
+   "date": "2021-03-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%8A%87-single/1552816923"
+    }
+   ]
+  },
+  {
+   "title": "まばたき",
+   "kind": "Single",
+   "date": "2021-03-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%BE%E3%81%B0%E3%81%9F%E3%81%8D-single/1552816275"
+    }
+   ]
+  },
+  {
+   "title": "フレンズ",
+   "kind": "Single",
+   "date": "2020-03-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%95%E3%83%AC%E3%83%B3%E3%82%BA-single/1536276114"
+    }
+   ]
+  },
+  {
+   "title": "足りない",
+   "kind": "Single",
+   "date": "2020-02-12",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=YEp3PJx2u5M"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%B6%B3%E3%82%8A%E3%81%AA%E3%81%84-from-the-first-take-single/1536318942"
+    }
+   ]
+  },
+  {
+   "title": "別の人の彼女になったよ",
+   "kind": "Single",
+   "date": "2020-01-31",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=MK-5SOBPPtg"
+    }
+   ]
+  },
+  {
+   "title": "Empathy",
+   "kind": "Album",
+   "date": "2019-12-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/empathy/1538137058"
+    }
+   ]
+  },
+  {
+   "title": "Baton",
+   "kind": "Single",
+   "date": "2019-11-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/baton-single/1538153466"
+    }
+   ]
+  },
+  {
+   "title": "Buddy",
+   "kind": "Single",
+   "date": "2019-07-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/buddy-single/1536318347"
+    }
+   ]
+  },
+  {
+   "title": "結",
+   "kind": "Single",
+   "date": "2019-05-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1536318181"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/ESXX02063B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "群青リフレイン",
+   "kind": "Album",
+   "date": "2018-11-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%BE%A4%E9%9D%92%E3%83%AA%E3%83%95%E3%83%AC%E3%82%A4%E3%83%B3/1538134868"
+    }
+   ]
+  },
+  {
+   "title": "ワンセット",
+   "kind": "Single",
+   "date": "2018-10-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1437259453"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366381153/"
+    }
+   ]
+  },
+  {
+   "title": "最上級",
+   "kind": "Single",
+   "date": "2018-09-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%9C%80%E4%B8%8A%E7%B4%9A-single/1536317701"
+    }
+   ]
+  },
+  {
+   "title": "別の人の彼女になったよ",
+   "kind": "Single",
+   "date": "2018-08-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/65Wv5728kt7tBWbRZTmBC9"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1536318009"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/ESXX01913B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/151759542"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/144290739"
+    }
+   ]
+  },
+  {
+   "title": "空に笑えば",
+   "kind": "Single",
+   "date": "2018-07-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1404706021"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366369670/"
+    }
+   ]
+  },
+  {
+   "title": "wallflower",
+   "kind": "Single",
+   "date": "2018-04-11",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3g4INQWXLcuzan5ZPvbCWp"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1536317328"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/ESXX01837B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "感情百景",
+   "kind": "Album",
+   "date": "2017-08-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%84%9F%E6%83%85%E7%99%BE%E6%99%AF/1538132673"
+    }
+   ]
+  },
+  {
+   "title": "Ah!Oh!",
+   "kind": "Single",
+   "date": "2017-04-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6YhRRCEbZ5F3yWPKUfRNn8"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1536274546"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/ESCL04835B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "日常ドラマチック",
+   "kind": "Album",
+   "date": "2016-08-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%97%A5%E5%B8%B8%E3%83%89%E3%83%A9%E3%83%9E%E3%83%81%E3%83%83%E3%82%AF/1536273929"
+    }
+   ]
+  },
+  {
+   "title": "歩み",
+   "kind": "Single",
+   "date": "2016-07-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1136083426"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4988010077785/"
+    }
+   ]
+  },
+  {
+   "title": "大丈夫",
+   "kind": "EP",
+   "date": "2015-08-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%A7%E4%B8%88%E5%A4%AB-ep/1536312348"
+    }
+   ]
+  },
+  {
+   "title": "キラメキ",
+   "kind": "Single",
+   "date": "2014-10-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id922365627"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4988010064747/"
+    }
+   ]
+  },
+  {
+   "title": "リスタート",
+   "kind": "Single",
+   "date": "2014-09-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%AA%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88-single/1536271739"
+    }
+   ]
+  },
+  {
+   "title": "リスタ―ト",
+   "kind": "Single",
+   "date": "2014-07-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%AA%E3%82%B9%E3%82%BF-%E3%83%88-single/1536311353"
+    }
+   ]
+  },
+  {
+   "title": "東京",
+   "kind": "Single",
+   "date": "2014-01-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%9D%B1%E4%BA%AC-single/1536270944"
+    }
+   ]
+  },
+  {
+   "title": "同じ空の下",
+   "kind": "Single",
+   "date": "2014-01-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%90%8C%E3%81%98%E7%A9%BA%E3%81%AE%E4%B8%8B-single/1536310941"
+    }
+   ]
+  },
+  {
+   "title": "君とシチューを食べよう",
+   "kind": "Single",
+   "date": "2013-10-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%90%9B%E3%81%A8%E3%82%B7%E3%83%81%E3%83%A5%E3%83%BC%E3%82%92%E9%A3%9F%E3%81%B9%E3%82%88%E3%81%86-single/1536311117"
+    }
+   ]
+  },
+  {
+   "title": "夏休み/誰ニモマケズ",
+   "kind": "Single",
+   "date": "2013-07-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%8F%E4%BC%91%E3%81%BF-%E8%AA%B0%E3%83%8B%E3%83%A2%E3%83%9E%E3%82%B1%E3%82%BA-single/1536269771"
+    }
+   ]
+  },
+  {
+   "title": "誰ニモマケズ",
+   "kind": "Single",
+   "date": "2013-04-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%AA%B0%E3%83%8B%E3%83%A2%E3%83%9E%E3%82%B1%E3%82%BA-single/1536310325"
+    }
+   ]
+  },
+  {
+   "title": "まっぴら!",
+   "kind": "Single",
+   "date": "2013-04-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%BE%E3%81%A3%E3%81%B4%E3%82%89-single/1536310290"
+    }
+   ]
+  },
+  {
+   "title": "ウィークリー・ウィークデイ",
+   "kind": "EP",
+   "date": "2012-11-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A6%E3%82%A3%E3%83%BC%E3%82%AF%E3%83%AA%E3%83%BC-%E3%82%A6%E3%82%A3%E3%83%BC%E3%82%AF%E3%83%87%E3%82%A4-ep/1536268154"
+    }
+   ]
+  },
+  {
+   "title": "会いにいくよ(instrumental)",
+   "kind": "Single",
+   "date": "2012-05-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%BC%9A%E3%81%84%E3%81%AB%E3%81%84%E3%81%8F%E3%82%88-instrumental-single/1538453519"
+    }
+   ]
+  },
+  {
+   "title": "会いにいくよ",
+   "kind": "Single",
+   "date": "2012-05-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%BC%9A%E3%81%84%E3%81%AB%E3%81%84%E3%81%8F%E3%82%88-single/1536306564"
+    }
+   ]
+  },
+  {
+   "title": "泣き笑らいふ",
+   "kind": "EP",
+   "date": "2011-11-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id479155936"
+    }
+   ]
+  },
+  {
+   "title": "ありがとう",
+   "kind": "Album",
+   "date": "2010-04-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%82%8A%E3%81%8C%E3%81%A8%E3%81%86/389480572"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174c191a3b617f9898672ecb65f",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://wacci.jp/"
+  },
+  {
+   "type": "official",
+   "url": "https://www.sonymusic.co.jp/artist/wacci/"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/wacci/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/wacci_jp"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/wacci_official/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/wacci.jp"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCNMn4Nhl-E3iaSMab0Y_b4A"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/7jCHrVGjeHUYP2pHv8FOJ3"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/639857083"
+  },
+  {
+   "type": "amazon",
+   "url": "https://music.amazon.co.jp/artists/B004FY1722"
+  },
+  {
+   "type": "recochoku",
+   "url": "https://recochoku.jp/artist/2000090323/"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/141686/"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/1488555"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/Wacci"
+  }
+ ],
+ "updated": "2026-12-18",
+ "tracks": {
+  "6832531121": [
+   "御節介"
+  ],
+  "6832531307": [
+   "天邪鬼"
+  ],
+  "6796643400": [
+   "涙色のメダル"
+  ],
+  "1896399344": [
+   "人生最終日の僕よ"
+  ],
+  "1846614874": [
+   "一粒"
+  ],
+  "1837410514": [
+   "彼女じゃなくなるのに"
+  ],
+  "1807928347": [
+   "少年",
+   "Ears"
+  ],
+  "1790854101": [
+   "君を好きな理由",
+   "インカメラ",
+   "どんな小さな",
+   "愛は薬",
+   "そういう好き",
+   "忘れたい",
+   "バカ",
+   "まぶたを閉じれば",
+   "恋人卒業",
+   "ジグソーパズル",
+   "OKワード",
+   "正義と悪",
+   "リバイバル (feat. asmi)",
+   "春を背中に",
+   "あなたの隣で"
+  ],
+  "1770715658": [
+   "どんな小さな"
+  ],
+  "1759297772": [
+   "君を好きな理由"
+  ],
+  "1755514772": [
+   "忘れたい"
+  ],
+  "1750639985": [
+   "あなたの隣で"
+  ],
+  "1740764097": [
+   "そういう好き"
+  ],
+  "1738428284": [
+   "OKワード"
+  ],
+  "1730894444": [
+   "宝物 wacci Live at 日本武道館 2021 ~YOUdience~",
+   "最上級 wacci Live at 日本武道館 2021 ~YOUdience~",
+   "東京ドリーム wacci Live at 日本武道館 2021 ~YOUdience~",
+   "足りない wacci Live at 日本武道館 2021 ~YOUdience~",
+   "どうかしている wacci Live at 日本武道館 2021 ~YOUdience~",
+   "空に笑えば wacci Live at 日本武道館 2021 ~YOUdience~",
+   "風 wacci Live at 日本武道館 2021 ~YOUdience~",
+   "ありがとう wacci Live at 日本武道館 2021 ~YOUdience~",
+   "別の人の彼女になったよ wacci Live at 日本武道館 2021 ~YOUdience~",
+   "感情 wacci Live at 日本武道館 2021 ~YOUdience~",
+   "まばたき wacci Live at 日本武道館 2021 ~YOUdience~",
+   "ケラケラ wacci Live at 日本武道館 2021 ~YOUdience~",
+   "坂道 wacci Live at 日本武道館 2021 ~YOUdience~",
+   "フレンズ wacci Live at 日本武道館 2021 ~YOUdience~",
+   "今日の君へ wacci Live at 日本武道館 2021 ~YOUdience~",
+   "僕らの日々 wacci Live at 日本武道館 2021 ~YOUdience~",
+   "リスタート wacci Live at 日本武道館 2021 ~YOUdience~",
+   "あなたがいる wacci Live at 日本武道館 2021 ~YOUdience~",
+   "大丈夫 wacci Live at 日本武道館 2021 ~YOUdience~",
+   "ワンセット wacci Live at 日本武道館 2021 ~YOUdience~",
+   "東京 wacci Live at 日本武道館 2021 ~YOUdience~"
+  ],
+  "1721860958": [
+   "愛は薬"
+  ],
+  "1711435642": [
+   "関白宣言"
+  ],
+  "1708381668": [
+   "まぶたを閉じれば"
+  ],
+  "1687469313": [
+   "リバイバル (feat. asmi)"
+  ],
+  "1682261399": [
+   "ジグソーパズル"
+  ],
+  "1651436459": [
+   "風",
+   "恋だろ",
+   "運命じゃない人",
+   "まばたき",
+   "痛い",
+   "劇",
+   "夜を越えて",
+   "トータス",
+   "僕らの一歩",
+   "東京24区",
+   "インク",
+   "フレンズ",
+   "あなたがいる",
+   "suits you",
+   "恋だろ  With ensemble"
+  ],
+  "1636644887": [
+   "恋だろ (Instrumental)"
+  ],
+  "1627205391": [
+   "恋だろ",
+   "僕らの一歩",
+   "あの子"
+  ],
+  "1646019470": [
+   "恋だろ"
+  ],
+  "1606127672": [
+   "インク"
+  ],
+  "1599430438": [
+   "トータス"
+  ],
+  "1590273225": [
+   "風"
+  ],
+  "1590272823": [
+   "東京24区"
+  ],
+  "1564697267": [
+   "あなたがいる",
+   "ねがいごと",
+   "まばたき"
+  ],
+  "1552816923": [
+   "劇"
+  ],
+  "1552816275": [
+   "まばたき"
+  ],
+  "1536276114": [
+   "フレンズ",
+   "歌にするから",
+   "大丈夫"
+  ],
+  "1536318942": [
+   "足りない"
+  ],
+  "1538137058": [
+   "Baton",
+   "坂道",
+   "東京ドリーム",
+   "足りない",
+   "三日月",
+   "太陽みたいに",
+   "どうかしている",
+   "結",
+   "ピント",
+   "元カノの誕生日",
+   "ここにいる",
+   "今日の君へ",
+   "Buddy",
+   "別の人の彼女になったよ"
+  ],
+  "1538153466": [
+   "Baton",
+   "幸せ",
+   "別の人の彼女になったよ 〜Piano ver.〜"
+  ],
+  "1536318347": [
+   "Buddy"
+  ],
+  "1536318181": [
+   "結"
+  ],
+  "1538134868": [
+   "最上級",
+   "ワンセット",
+   "ヒーロー",
+   "別の人の彼女になったよ",
+   "空に笑えば",
+   "Have a good day",
+   "タフネス&サバイバー",
+   "月のむこう側",
+   "花束にして",
+   "wallflower",
+   "Answer",
+   "群青",
+   "ガッツポーズ"
+  ],
+  "1437259453": [],
+  "1536317701": [
+   "最上級"
+  ],
+  "1536318009": [
+   "別の人の彼女になったよ"
+  ],
+  "1404706021": [],
+  "1536317328": [
+   "wallflower"
+  ],
+  "1538132673": [
+   "僕らの日々",
+   "Ah!Oh!",
+   "感情",
+   "あいかわらず",
+   "ピアノ線",
+   "駅",
+   "ケラケラ",
+   "あいの唄",
+   "シンデレラ",
+   "恋の宛先",
+   "宝物",
+   "男友達",
+   "スマイル",
+   "サヨナラ",
+   "春風"
+  ],
+  "1536274546": [
+   "Ah!Oh!",
+   "泣きっ面",
+   "Ah!Oh!-instrumental-"
+  ],
+  "1536273929": [
+   "大丈夫",
+   "リスタート",
+   "キラメキ",
+   "東京〜Album Mix〜",
+   "君なんだよ",
+   "Weakly Weekday",
+   "夏休み",
+   "晴れるから",
+   "会いにいくよ",
+   "君とシチューを食べよう",
+   "羽田空港",
+   "君に不採用",
+   "まっぴら!",
+   "変身",
+   "歩み"
+  ],
+  "1136083426": [],
+  "1536312348": [
+   "大丈夫",
+   "便り",
+   "大丈夫 drama size",
+   "大丈夫 instrumental"
+  ],
+  "922365627": [],
+  "1536271739": [
+   "リスタート",
+   "さかな",
+   "二度目の出会い"
+  ],
+  "1536311353": [
+   "リスタート"
+  ],
+  "1536270944": [
+   "東京",
+   "同じ空の下",
+   "君とシチューを食べよう"
+  ],
+  "1536310941": [
+   "同じ空の下"
+  ],
+  "1536311117": [
+   "君とシチューを食べよう"
+  ],
+  "1536269771": [
+   "夏休み",
+   "誰ニモマケズ"
+  ],
+  "1536310325": [
+   "誰ニモマケズ"
+  ],
+  "1536310290": [
+   "まっぴら!"
+  ],
+  "1536268154": [
+   "褒められたくて",
+   "Weakly Weekday",
+   "会いにいくよ",
+   "ドア開いてるよ",
+   "羽田空港"
+  ],
+  "1538453519": [
+   "会いにいくよ(instrumental)"
+  ],
+  "1536306564": [
+   "会いにいくよ"
+  ],
+  "479155936": [],
+  "389480572": [
+   "ありがとう",
+   "familiarity",
+   "じゃあね",
+   "おつかれさん",
+   "チーム"
+  ]
+ },
+ "album_names": {
+  "6832531121": "御節介",
+  "6832531307": "天邪鬼",
+  "6796643400": "涙色のメダル",
+  "1896399344": "人生最終日の僕よ",
+  "1846614874": "一粒",
+  "1837410514": "彼女じゃなくなるのに",
+  "1807928347": "少年",
+  "1790854101": "",
+  "1770715658": "どんな小さな",
+  "1759297772": "君を好きな理由",
+  "1755514772": "忘れたい",
+  "1750639985": "あなたの隣で",
+  "1740764097": "そういう好き",
+  "1738428284": "OKワード",
+  "1730894444": "wacci Live at 日本武道館 2021 ~ YOUdience ~",
+  "1721860958": "愛は薬",
+  "1711435642": "関白宣言",
+  "1708381668": "まぶたを閉じれば",
+  "1687469313": "リバイバル (feat. asmi)",
+  "1682261399": "ジグソーパズル",
+  "1651436459": "",
+  "1636644887": "恋だろ (Instrumental)",
+  "1627205391": "恋だろ / 僕らの一歩",
+  "1646019470": "恋だろ",
+  "1606127672": "インク",
+  "1599430438": "トータス",
+  "1590273225": "風",
+  "1590272823": "東京24区",
+  "1564697267": "あなたがいる",
+  "1552816923": "劇",
+  "1552816275": "まばたき",
+  "1536276114": "フレンズ",
+  "1536318942": "足りない",
+  "1538137058": "",
+  "1538153466": "",
+  "1536318347": "",
+  "1536318181": "結",
+  "1538134868": "群青リフレイン",
+  "1437259453": "",
+  "1536317701": "最上級",
+  "1536318009": "別の人の彼女になったよ",
+  "1404706021": "",
+  "1536317328": "",
+  "1538132673": "感情百景",
+  "1536274546": "",
+  "1536273929": "日常ドラマチック",
+  "1136083426": "",
+  "1536312348": "大丈夫",
+  "922365627": "",
+  "1536271739": "リスタート",
+  "1536311353": "リスタ―ト",
+  "1536270944": "東京",
+  "1536310941": "同じ空の下",
+  "1536311117": "君とシチューを食べよう",
+  "1536269771": "夏休み/誰ニモマケズ",
+  "1536310325": "誰ニモマケズ",
+  "1536310290": "まっぴら!",
+  "1536268154": "ウィークリー・ウィークデイ",
+  "1538453519": "会いにいくよ(instrumental)",
+  "1536306564": "会いにいくよ",
+  "479155936": "",
+  "389480572": "ありがとう"
+ },
+ "deezer_tried": "2026-12-18",
+ "deezer_id": 1488555,
+ "jp_titles": {}
+}

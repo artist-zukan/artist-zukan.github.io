@@ -1,0 +1,295 @@
+{
+ "id": 450,
+ "added": "2026-12-18",
+ "genres": [
+  "ssw"
+ ],
+ "qid": "Q18817619",
+ "works": [
+  "It's My Life",
+  "ジャンキーに染まろう"
+ ],
+ "submitted_links": [
+  {
+   "type": "official",
+   "url": "https://sanohitomi.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/hitochangmin"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/hitomi.singing/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCEm8KDYGcAM2wpHgRpnBpGw"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/sanohitomi-musicchalleng/"
+  }
+ ],
+ "fixed": {
+  "name": "佐野仁美",
+  "kana": "さの ひとみ",
+  "pref": "兵庫県"
+ },
+ "mbid": "014545d4-aa94-46ab-bd22-1e5d66a546b3",
+ "name": "佐野仁美",
+ "roma": "Hitomi Sano",
+ "kana": "さの ひとみ",
+ "pref": "兵庫県",
+ "apple_ids": [
+  593176630
+ ],
+ "releases": [
+  {
+   "title": "Tokyo",
+   "kind": "Single",
+   "date": "2026-05-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tokyo-single/6772165706"
+    }
+   ]
+  },
+  {
+   "title": "Une Deux Trois",
+   "kind": "Single",
+   "date": "2025-03-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/une-deux-trois-single/1799553736"
+    }
+   ]
+  },
+  {
+   "title": "Radiant",
+   "kind": "Single",
+   "date": "2023-07-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/radiant-single/1698316196"
+    }
+   ]
+  },
+  {
+   "title": "Hey! Mr.Charlie",
+   "kind": "Single",
+   "date": "2023-04-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hey-mr-charlie-single/1680458979"
+    }
+   ]
+  },
+  {
+   "title": "NijiironoOka",
+   "kind": "Single",
+   "date": "2022-12-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nijiironooka-single/1658962626"
+    }
+   ]
+  },
+  {
+   "title": "君以外に代わりはきかないもので",
+   "kind": "Single",
+   "date": "2022-08-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%90%9B%E4%BB%A5%E5%A4%96%E3%81%AB%E4%BB%A3%E3%82%8F%E3%82%8A%E3%81%AF%E3%81%8D%E3%81%8B%E3%81%AA%E3%81%84%E3%82%82%E3%81%AE%E3%81%A7-single/1638675521"
+    }
+   ]
+  },
+  {
+   "title": "Blue",
+   "kind": "Single",
+   "date": "2022-05-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/blue-single/1625704708"
+    }
+   ]
+  },
+  {
+   "title": "Higher",
+   "kind": "Single",
+   "date": "2022-05-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/higher-single/1618882222"
+    }
+   ]
+  },
+  {
+   "title": "願い",
+   "kind": "Single",
+   "date": "2022-01-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%A1%98%E3%81%84-single/1602431227"
+    }
+   ]
+  },
+  {
+   "title": "ジャンキーに染まろう",
+   "kind": "Single",
+   "date": "2021-09-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B8%E3%83%A3%E3%83%B3%E3%82%AD%E3%83%BC%E3%81%AB%E6%9F%93%E3%81%BE%E3%82%8D%E3%81%86-single/1583935358"
+    }
+   ]
+  },
+  {
+   "title": "One (Live Music Video Ver.)",
+   "kind": "Single",
+   "date": "2021-06-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/one-live-music-video-ver-single/1569184093"
+    }
+   ]
+  },
+  {
+   "title": "トキメクココロ",
+   "kind": "Single",
+   "date": "2021-05-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%88%E3%82%AD%E3%83%A1%E3%82%AF%E3%82%B3%E3%82%B3%E3%83%AD-single/1563925709"
+    }
+   ]
+  },
+  {
+   "title": "Tiara Koala",
+   "kind": "Single",
+   "date": "2019-01-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tiara-koala-single/1450602560"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "https://sanohitomi.com/"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/sanohitomi-musicchalleng/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/hitochangmin"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/hitomi.singing/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/Hitochangmin"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCEm8KDYGcAM2wpHgRpnBpGw"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/593176630"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/4343148"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E9%87%8E%E4%BB%81%E7%BE%8E_%28%E3%82%B7%E3%83%B3%E3%82%AC%E3%83%BC%E3%82%BD%E3%83%B3%E3%82%B0%E3%83%A9%E3%82%A4%E3%82%BF%E3%83%BC%29"
+  }
+ ],
+ "updated": "2026-12-18",
+ "tracks": {
+  "6772165706": [
+   "東京"
+  ],
+  "1799553736": [
+   "アンドゥトロワ"
+  ],
+  "1698316196": [
+   "天然君成分",
+   "G",
+   "在りし日"
+  ],
+  "1680458979": [
+   "Hey! Mr.Charlie"
+  ],
+  "1658962626": [
+   "虹色の丘"
+  ],
+  "1638675521": [
+   "君以外に代わりはきかないもので"
+  ],
+  "1625704708": [
+   "Blue"
+  ],
+  "1618882222": [
+   "Higher"
+  ],
+  "1602431227": [
+   "願い"
+  ],
+  "1583935358": [
+   "ジャンキーに染まろう"
+  ],
+  "1569184093": [
+   "ONE (Live Music Video ver.)"
+  ],
+  "1563925709": [
+   "トキメクココロ",
+   "クラゲ",
+   "Special To Me"
+  ],
+  "1450602560": [
+   "Tiara Koala"
+  ]
+ },
+ "album_names": {
+  "6772165706": "東京",
+  "1799553736": "アンドゥトロワ",
+  "1698316196": "",
+  "1680458979": "",
+  "1658962626": "虹色の丘",
+  "1638675521": "君以外に代わりはきかないもので",
+  "1625704708": "",
+  "1618882222": "",
+  "1602431227": "願い",
+  "1583935358": "ジャンキーに染まろう",
+  "1569184093": "",
+  "1563925709": "トキメクココロ",
+  "1450602560": ""
+ },
+ "deezer_tried": "2026-12-18",
+ "deezer_id": 4343148,
+ "jp_titles": {},
+ "icon": "https://cdn-images.dzcdn.net/images/artist/f088ded8d319fdb3665f4b8b76dc9ee1/250x250-000000-80-0-0.jpg"
+}

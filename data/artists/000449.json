@@ -1,0 +1,345 @@
+{
+ "id": 449,
+ "added": "2026-12-18",
+ "genres": [
+  "ssw"
+ ],
+ "qid": "Q17226185",
+ "works": [
+  "失恋と二日酔いは似ている",
+  "カサネテク",
+  "女の袋とじ"
+ ],
+ "submitted_links": [
+  {
+   "type": "official",
+   "url": "https://nakamura-chihiro.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/chihiro0615"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/nanakanakamurachihiro/"
+  }
+ ],
+ "fixed": {
+  "name": "中村千尋",
+  "kana": "なかむら ちひろ",
+  "pref": "熊本県"
+ },
+ "mbid": "941644be-93dd-461c-9834-5129a2ed499b",
+ "name": "中村千尋",
+ "roma": "Nakamura Chihiro",
+ "kana": "なかむら ちひろ",
+ "pref": "熊本県",
+ "releases": [
+  {
+   "title": "失恋と二日酔いは似ている",
+   "kind": "EP",
+   "date": "2026-02-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%B1%E6%81%8B%E3%81%A8%E4%BA%8C%E6%97%A5%E9%85%94%E3%81%84%E3%81%AF%E4%BC%BC%E3%81%A6%E3%81%84%E3%82%8B-ep/1875814599"
+    }
+   ]
+  },
+  {
+   "title": "引き金はアイス",
+   "kind": "Single",
+   "date": "2026-01-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%BC%95%E3%81%8D%E9%87%91%E3%81%AF%E3%82%A2%E3%82%A4%E3%82%B9-single/1866840795"
+    }
+   ]
+  },
+  {
+   "title": "私が作りました",
+   "kind": "Album",
+   "date": "2023-11-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1yKspP9dviqRu5KzVUqBR4"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1714730581"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000033/PA00129749-0-1/"
+    }
+   ]
+  },
+  {
+   "title": "傷つく準備はできている",
+   "kind": "Album",
+   "date": "2021-04-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6I3PwdMNCpiU30Mq1QD8iY"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1562474912"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000773085/"
+    }
+   ]
+  },
+  {
+   "title": "スカートの中",
+   "kind": "Album",
+   "date": "2019-04-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7vFykElF2H7MWVlo0HNdtW"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1457288984"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000033/A71503/"
+    }
+   ]
+  },
+  {
+   "title": "女の袋とじ",
+   "kind": "Album",
+   "date": "2017-11-08",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5TCT5CQqT0gaZwzfX2qPJB"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1298430926"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000013/NCRO-1/"
+    }
+   ]
+  },
+  {
+   "title": "カサネテク(無敵の合コンテクニック!?/重ねドルチェCMソング)",
+   "kind": "Single",
+   "date": "2017-05-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AB%E3%82%B5%E3%83%8D%E3%83%86%E3%82%AF-%E7%84%A1%E6%95%B5%E3%81%AE%E5%90%88%E3%82%B3%E3%83%B3%E3%83%86%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF-%E9%87%8D%E3%81%AD%E3%83%89%E3%83%AB%E3%83%81%E3%82%A7cm%E3%82%BD%E3%83%B3%E3%82%B0-single/1232186283"
+    }
+   ]
+  },
+  {
+   "title": "カサネテク",
+   "kind": "Single",
+   "date": "2017-05-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2JPjc4nQ3nFfw905ekAP5z"
+    }
+   ]
+  },
+  {
+   "title": "○△□(まるさんかくしかく)",
+   "kind": "Album",
+   "date": "2016-08-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%BE%E3%82%8B%E3%81%95%E3%82%93%E3%81%8B%E3%81%8F%E3%81%97%E3%81%8B%E3%81%8F/1140423832"
+    }
+   ]
+  },
+  {
+   "title": "○△□",
+   "kind": "Album",
+   "date": "2016-08-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7i68t0ZXvzzCCBRzvOx83H"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1140423832"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000033/A48809/"
+    }
+   ]
+  },
+  {
+   "title": "雨、上がれば",
+   "kind": "EP",
+   "date": "2015-07-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%9B%A8-%E4%B8%8A%E3%81%8C%E3%82%8C%E3%81%B0-ep/1015855869"
+    }
+   ]
+  },
+  {
+   "title": "どーも 中村です。",
+   "kind": "Album",
+   "date": "2014-10-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%A9%E3%83%BC%E3%82%82%E4%B8%AD%E6%9D%91%E3%81%A7%E3%81%99/917174008"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051746ac11ad5aa086e1c102360f2",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://nakamura-chihiro.com/"
+  },
+  {
+   "type": "official",
+   "url": "https://nakamurachihiro.com/"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/tarariran0/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/chihiro0615"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/nanakanakamurachihiro/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/chihiro0615"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCzrJdYnseimhUgQ6sg9SKsQ"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/2cJm6Joc2W2bnWyuG7O1Ev"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/915675197"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E6%9D%91%E5%8D%83%E5%B0%8B"
+  }
+ ],
+ "updated": "2026-12-18",
+ "tracks": {
+  "1875814599": [
+   "口内炎になって君を苦しめたい",
+   "引き金はアイス",
+   "サンデー",
+   "古くなったシャツ",
+   "しるし",
+   "水平線まで"
+  ],
+  "1866840795": [
+   "引き金はアイス"
+  ],
+  "1714730581": [
+   "あたしを好きってセンスある!",
+   "生き物",
+   "シンガーソングライター",
+   "恋はいい",
+   "生活",
+   "大丈夫はあたしの呪文"
+  ],
+  "1562474912": [],
+  "1457288984": [
+   "もくじBOY",
+   "何でかわかんないけど好き",
+   "インスタントラブ",
+   "「来ちゃった♡」",
+   "代官山みんなオシャレ",
+   "新しいキスをして",
+   "恋愛サイコパス",
+   "下心スケルトン",
+   "吾輩は猫である",
+   "悔しくて泣け",
+   "悲しみは記念になる"
+  ],
+  "1298430926": [
+   "失恋の神さま",
+   "潮時チェッカー",
+   "A子さんとBくん",
+   "あたしにおっぱいがあったなら",
+   "カサネテク",
+   "あたしなんて"
+  ],
+  "1232186283": [
+   "カサネテク(無敵の合コンテクニック!?/重ねドルチェCMソング)"
+  ],
+  "1140423832": [
+   "あなたのパペット",
+   "涙の鍵",
+   "さとうくん",
+   "キラキラ号 (遠距離恋愛応援バージョン)",
+   "さよならハリネズミ",
+   "友達",
+   "ノーブラサンデー",
+   "ねぇ先生",
+   "ごはんとケーキ",
+   "証 (Remix ver.)",
+   "恋なんてクソッタレ",
+   "優しい嘘",
+   "たいむかぷせる"
+  ],
+  "1015855869": [
+   "涙の鍵",
+   "ファンファーレ",
+   "最終電車",
+   "ノーブラサンデー",
+   "グッバイ",
+   "ひとかけら"
+  ],
+  "917174008": [
+   "カレーライスのうた",
+   "友達",
+   "キラキラ号",
+   "もらいあくび",
+   "恋なんてクソッタレ",
+   "声",
+   "もしも"
+  ]
+ },
+ "album_names": {
+  "1875814599": "失恋と二日酔いは似ている",
+  "1866840795": "引き金はアイス",
+  "1714730581": "私が作りました",
+  "1562474912": "",
+  "1457288984": "スカートの中",
+  "1298430926": "女の袋とじ",
+  "1232186283": "カサネテク(無敵の合コンテクニック!?/重ねドルチェCMソング)",
+  "1140423832": "○△□(まるさんかくしかく)",
+  "1015855869": "雨、上がれば",
+  "917174008": "どーも中村です"
+ }
+}

@@ -1,0 +1,271 @@
+{
+ "id": 426,
+ "added": "2026-12-18",
+ "genres": [
+  "singer"
+ ],
+ "qid": "Q307779",
+ "submitted_links": [],
+ "fixed": {
+  "name": "bless4"
+ },
+ "mbid": "2c59c9a0-d6bd-4ed2-99a8-33bef5f37ed9",
+ "name": "bless4",
+ "roma": "bless4",
+ "kana": "ぶれすふぉー",
+ "pref": null,
+ "releases": [
+  {
+   "title": "your ears, our years",
+   "kind": "Album",
+   "date": "2021-03-24",
+   "links": []
+  },
+  {
+   "title": "SAYONARA",
+   "kind": "Single",
+   "date": "2017-03-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3zHApQYXz8OFlrEnIo9UrV"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2000872389/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000363746/"
+    }
+   ]
+  },
+  {
+   "title": "cross the line",
+   "kind": "Single",
+   "date": "2016-11-09",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5tc4brgGjNtAfPyL0oZ6Bm"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1168884773"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/398612497"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/350300805"
+    }
+   ]
+  },
+  {
+   "title": "Golden Life / OVERNIGHT REVOLUTION",
+   "kind": "Single",
+   "date": "2016-01-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1073053094"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A1003769118/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VTCL-35223_F/"
+    }
+   ]
+  },
+  {
+   "title": "动画《纳米核心》主题歌集",
+   "kind": "Album",
+   "date": "2015-07-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1518000032"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/154049482"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/144751640"
+    }
+   ]
+  },
+  {
+   "title": "Decennia",
+   "kind": "Album",
+   "date": "2015-03-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id975453754"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A1001882195/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VTCL-60386/"
+    }
+   ]
+  },
+  {
+   "title": "エクストラ・マジック・アワー",
+   "kind": "Single",
+   "date": "2014-10-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/444YZ6cmtQdzvfrTwnVYuG"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/926644812"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_kLcOjFV5-ujjWjI6bMryBaaZLaxpCV0so"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/2c566b3613575341be25"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VTCL-35194_F/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/398612077"
+    }
+   ]
+  },
+  {
+   "title": "君の神話 〜アクエリオン第二章",
+   "kind": "Single",
+   "date": "2012-02-15",
+   "links": []
+  },
+  {
+   "title": "夢つむぎ",
+   "kind": "Album",
+   "date": "2011-01-12",
+   "links": []
+  },
+  {
+   "title": "ALL 4 ONE",
+   "kind": "Album",
+   "date": "2005-02-02",
+   "links": []
+  },
+  {
+   "title": "ガジュマルの下で",
+   "kind": "Single",
+   "date": "2004-02-25",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0208bc2e7e1f24cb7c9291d9d4",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://bless4.jp/"
+  },
+  {
+   "type": "official",
+   "url": "http://bless4.net/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/bless4_akaa"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/bless4_akaa/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/bless4party"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCWfWfS0Bkb05Nym5yKI5ARA"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/72VTyaZA8rWPxy4AfKSsrt"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/1560210"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/Bless4"
+  }
+ ],
+ "updated": "2026-12-18",
+ "apple_tried": "2026-12-18",
+ "tracks": {
+  "1168884773": [
+   "cross the line",
+   "I Got This"
+  ],
+  "1073053094": [
+   "OVERNIGHT REVOLUTION",
+   "Golden Life",
+   "ドキドキするから"
+  ],
+  "1518000032": [
+   "Glimmer (feat. 祈Inory) [Chinese Ver.]",
+   "Exist (feat. 米雅) [Chinese Ver.]",
+   "Glimmer (feat. 森永真由美) [Japanese Ver.]",
+   "Exist (feat. 森永真由美) [Japanese Ver.]",
+   "Irreplaceable (feat. 夏铜子) [Chinese Ver.]",
+   "Irreplaceable (feat. Akino With Bless4) [English Ver.]",
+   "Glimmer (Instrumental)",
+   "Exist (feat. Haloweak & G.K) [Instrumental]",
+   "Irreplaceable (Instrumental)"
+  ],
+  "975453754": [
+   "パラドキシカルZOO (with bless4)",
+   "イヴの断片",
+   "君の神話~アクエリオン第二章 (with bless4)",
+   "月光シンフォニア",
+   "ZERO ゼロ",
+   "Genesis of LOVE~愛の起源 (with bless4)",
+   "エクストラ・マジック・アワー (with bless4)",
+   "Jet Coaster Ride (with bless4)",
+   "海色",
+   "The Ghost of You (with bless4)",
+   "雪のように (with bless4)",
+   "Let's Fly (with bless4)",
+   "EXTRA MAGIC HOUR [International Edition] [with bless4]"
+  ],
+  "926644812": [
+   "エクストラ・マジック・アワー",
+   "Jet Coaster Ride"
+  ]
+ },
+ "album_names": {
+  "1168884773": "",
+  "1073053094": "",
+  "1518000032": "动画《纳米核心》主题歌集 (feat. 祈Inory, 森永真由美, 米雅, G.k & Akino With Bless4)",
+  "975453754": "",
+  "926644812": "エクストラ・マジック・アワー"
+ },
+ "deezer_tried": "2026-12-18",
+ "deezer_id": 1560210,
+ "jp_titles": {}
+}

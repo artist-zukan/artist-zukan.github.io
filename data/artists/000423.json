@@ -1,0 +1,1109 @@
+{
+ "id": 423,
+ "added": "2026-12-18",
+ "genres": [
+  "singer"
+ ],
+ "qid": "Q17161536",
+ "submitted_links": [],
+ "fixed": {
+  "name": "寺嶋由芙"
+ },
+ "mbid": "cf247661-222c-4f05-ac5a-daf172470dd2",
+ "name": "寺嶋由芙",
+ "roma": "Yufu Terashima",
+ "kana": "てらしま ゆふ",
+ "pref": "千葉県",
+ "releases": [
+  {
+   "title": "ここでわたしが",
+   "kind": "Single",
+   "date": "2026-07-31",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5cFwvlYx1tyOCRp89oWGyo"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/6790326530"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/542664211"
+    }
+   ]
+  },
+  {
+   "title": "ご当地ゆるキャラおぼえ歌 (関西編)",
+   "kind": "Single",
+   "date": "2026-05-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%94%E5%BD%93%E5%9C%B0%E3%82%86%E3%82%8B%E3%82%AD%E3%83%A3%E3%83%A9%E3%81%8A%E3%81%BC%E3%81%88%E6%AD%8C-%E9%96%A2%E8%A5%BF%E7%B7%A8-single/1895709531"
+    }
+   ]
+  },
+  {
+   "title": "ご当地ゆるキャラおぼえ歌 (甲信越編)",
+   "kind": "Single",
+   "date": "2026-05-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%94%E5%BD%93%E5%9C%B0%E3%82%86%E3%82%8B%E3%82%AD%E3%83%A3%E3%83%A9%E3%81%8A%E3%81%BC%E3%81%88%E6%AD%8C-%E7%94%B2%E4%BF%A1%E8%B6%8A%E7%B7%A8-single/6764266130"
+    }
+   ]
+  },
+  {
+   "title": "ご当地ゆるキャラおぼえ歌 (東海編)",
+   "kind": "Single",
+   "date": "2026-05-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%94%E5%BD%93%E5%9C%B0%E3%82%86%E3%82%8B%E3%82%AD%E3%83%A3%E3%83%A9%E3%81%8A%E3%81%BC%E3%81%88%E6%AD%8C-%E6%9D%B1%E6%B5%B7%E7%B7%A8-single/1895709446"
+    }
+   ]
+  },
+  {
+   "title": "ご当地ゆるキャラおぼえ歌 (東北編)",
+   "kind": "Single",
+   "date": "2026-05-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%94%E5%BD%93%E5%9C%B0%E3%82%86%E3%82%8B%E3%82%AD%E3%83%A3%E3%83%A9%E3%81%8A%E3%81%BC%E3%81%88%E6%AD%8C-%E6%9D%B1%E5%8C%97%E7%B7%A8-single/1895709070"
+    }
+   ]
+  },
+  {
+   "title": "ご当地ゆるキャラおぼえ歌 (四国編)",
+   "kind": "Single",
+   "date": "2026-05-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%94%E5%BD%93%E5%9C%B0%E3%82%86%E3%82%8B%E3%82%AD%E3%83%A3%E3%83%A9%E3%81%8A%E3%81%BC%E3%81%88%E6%AD%8C-%E5%9B%9B%E5%9B%BD%E7%B7%A8-single/1895709885"
+    }
+   ]
+  },
+  {
+   "title": "ご当地ゆるキャラおぼえ歌 (南関東編)",
+   "kind": "Single",
+   "date": "2026-05-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%94%E5%BD%93%E5%9C%B0%E3%82%86%E3%82%8B%E3%82%AD%E3%83%A3%E3%83%A9%E3%81%8A%E3%81%BC%E3%81%88%E6%AD%8C-%E5%8D%97%E9%96%A2%E6%9D%B1%E7%B7%A8-single/1895709367"
+    }
+   ]
+  },
+  {
+   "title": "ご当地ゆるキャラおぼえ歌 (北陸編)",
+   "kind": "Single",
+   "date": "2026-05-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%94%E5%BD%93%E5%9C%B0%E3%82%86%E3%82%8B%E3%82%AD%E3%83%A3%E3%83%A9%E3%81%8A%E3%81%BC%E3%81%88%E6%AD%8C-%E5%8C%97%E9%99%B8%E7%B7%A8-single/1895709422"
+    }
+   ]
+  },
+  {
+   "title": "ご当地ゆるキャラおぼえ歌 (北関東編)",
+   "kind": "Single",
+   "date": "2026-05-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%94%E5%BD%93%E5%9C%B0%E3%82%86%E3%82%8B%E3%82%AD%E3%83%A3%E3%83%A9%E3%81%8A%E3%81%BC%E3%81%88%E6%AD%8C-%E5%8C%97%E9%96%A2%E6%9D%B1%E7%B7%A8-single/1895709028"
+    }
+   ]
+  },
+  {
+   "title": "ご当地ゆるキャラおぼえ歌 (北海道編)",
+   "kind": "Single",
+   "date": "2026-05-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%94%E5%BD%93%E5%9C%B0%E3%82%86%E3%82%8B%E3%82%AD%E3%83%A3%E3%83%A9%E3%81%8A%E3%81%BC%E3%81%88%E6%AD%8C-%E5%8C%97%E6%B5%B7%E9%81%93%E7%B7%A8-single/1895711089"
+    }
+   ]
+  },
+  {
+   "title": "ご当地ゆるキャラおぼえ歌 (九州・沖縄・海外編)",
+   "kind": "Single",
+   "date": "2026-05-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%94%E5%BD%93%E5%9C%B0%E3%82%86%E3%82%8B%E3%82%AD%E3%83%A3%E3%83%A9%E3%81%8A%E3%81%BC%E3%81%88%E6%AD%8C-%E4%B9%9D%E5%B7%9E-%E6%B2%96%E7%B8%84-%E6%B5%B7%E5%A4%96%E7%B7%A8-single/6764270916"
+    }
+   ]
+  },
+  {
+   "title": "ご当地ゆるキャラおぼえ歌 (中国地方編)",
+   "kind": "Single",
+   "date": "2026-05-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%94%E5%BD%93%E5%9C%B0%E3%82%86%E3%82%8B%E3%82%AD%E3%83%A3%E3%83%A9%E3%81%8A%E3%81%BC%E3%81%88%E6%AD%8C-%E4%B8%AD%E5%9B%BD%E5%9C%B0%E6%96%B9%E7%B7%A8-single/6764266800"
+    }
+   ]
+  },
+  {
+   "title": "ご当地ゆるキャラおぼえ歌 (with. ご当地ゆるキャラファミリー) [関西編]",
+   "kind": "Single",
+   "date": "2026-05-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%94%E5%BD%93%E5%9C%B0%E3%82%86%E3%82%8B%E3%82%AD%E3%83%A3%E3%83%A9%E3%81%8A%E3%81%BC%E3%81%88%E6%AD%8C-with-%E3%81%94%E5%BD%93%E5%9C%B0%E3%82%86%E3%82%8B%E3%82%AD%E3%83%A3%E3%83%A9%E3%83%95%E3%82%A1%E3%83%9F%E3%83%AA%E3%83%BC-%E9%96%A2%E8%A5%BF%E7%B7%A8-single/6773163347"
+    }
+   ]
+  },
+  {
+   "title": "ご当地ゆるキャラおぼえ歌 (with. ご当地ゆるキャラファミリー) [甲信越編]",
+   "kind": "Single",
+   "date": "2026-05-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%94%E5%BD%93%E5%9C%B0%E3%82%86%E3%82%8B%E3%82%AD%E3%83%A3%E3%83%A9%E3%81%8A%E3%81%BC%E3%81%88%E6%AD%8C-with-%E3%81%94%E5%BD%93%E5%9C%B0%E3%82%86%E3%82%8B%E3%82%AD%E3%83%A3%E3%83%A9%E3%83%95%E3%82%A1%E3%83%9F%E3%83%AA%E3%83%BC-%E7%94%B2%E4%BF%A1%E8%B6%8A%E7%B7%A8-single/6773188804"
+    }
+   ]
+  },
+  {
+   "title": "ご当地ゆるキャラおぼえ歌 (with. ご当地ゆるキャラファミリー) [東海編]",
+   "kind": "Single",
+   "date": "2026-05-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%94%E5%BD%93%E5%9C%B0%E3%82%86%E3%82%8B%E3%82%AD%E3%83%A3%E3%83%A9%E3%81%8A%E3%81%BC%E3%81%88%E6%AD%8C-with-%E3%81%94%E5%BD%93%E5%9C%B0%E3%82%86%E3%82%8B%E3%82%AD%E3%83%A3%E3%83%A9%E3%83%95%E3%82%A1%E3%83%9F%E3%83%AA%E3%83%BC-%E6%9D%B1%E6%B5%B7%E7%B7%A8-single/6773164059"
+    }
+   ]
+  },
+  {
+   "title": "ご当地ゆるキャラおぼえ歌 (with. ご当地ゆるキャラファミリー) [東北編]",
+   "kind": "Single",
+   "date": "2026-05-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%94%E5%BD%93%E5%9C%B0%E3%82%86%E3%82%8B%E3%82%AD%E3%83%A3%E3%83%A9%E3%81%8A%E3%81%BC%E3%81%88%E6%AD%8C-with-%E3%81%94%E5%BD%93%E5%9C%B0%E3%82%86%E3%82%8B%E3%82%AD%E3%83%A3%E3%83%A9%E3%83%95%E3%82%A1%E3%83%9F%E3%83%AA%E3%83%BC-%E6%9D%B1%E5%8C%97%E7%B7%A8-single/6772995437"
+    }
+   ]
+  },
+  {
+   "title": "ご当地ゆるキャラおぼえ歌 (with. ご当地ゆるキャラファミリー) [四国編]",
+   "kind": "Single",
+   "date": "2026-05-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%94%E5%BD%93%E5%9C%B0%E3%82%86%E3%82%8B%E3%82%AD%E3%83%A3%E3%83%A9%E3%81%8A%E3%81%BC%E3%81%88%E6%AD%8C-with-%E3%81%94%E5%BD%93%E5%9C%B0%E3%82%86%E3%82%8B%E3%82%AD%E3%83%A3%E3%83%A9%E3%83%95%E3%82%A1%E3%83%9F%E3%83%AA%E3%83%BC-%E5%9B%9B%E5%9B%BD%E7%B7%A8-single/6773163663"
+    }
+   ]
+  },
+  {
+   "title": "ご当地ゆるキャラおぼえ歌 (with. ご当地ゆるキャラファミリー) [南関東編]",
+   "kind": "Single",
+   "date": "2026-05-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%94%E5%BD%93%E5%9C%B0%E3%82%86%E3%82%8B%E3%82%AD%E3%83%A3%E3%83%A9%E3%81%8A%E3%81%BC%E3%81%88%E6%AD%8C-with-%E3%81%94%E5%BD%93%E5%9C%B0%E3%82%86%E3%82%8B%E3%82%AD%E3%83%A3%E3%83%A9%E3%83%95%E3%82%A1%E3%83%9F%E3%83%AA%E3%83%BC-%E5%8D%97%E9%96%A2%E6%9D%B1%E7%B7%A8-single/6773289645"
+    }
+   ]
+  },
+  {
+   "title": "ご当地ゆるキャラおぼえ歌 (with. ご当地ゆるキャラファミリー) [北陸編]",
+   "kind": "Single",
+   "date": "2026-05-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%94%E5%BD%93%E5%9C%B0%E3%82%86%E3%82%8B%E3%82%AD%E3%83%A3%E3%83%A9%E3%81%8A%E3%81%BC%E3%81%88%E6%AD%8C-with-%E3%81%94%E5%BD%93%E5%9C%B0%E3%82%86%E3%82%8B%E3%82%AD%E3%83%A3%E3%83%A9%E3%83%95%E3%82%A1%E3%83%9F%E3%83%AA%E3%83%BC-%E5%8C%97%E9%99%B8%E7%B7%A8-single/6773163010"
+    }
+   ]
+  },
+  {
+   "title": "ご当地ゆるキャラおぼえ歌 (with. ご当地ゆるキャラファミリー) [北関東編]",
+   "kind": "Single",
+   "date": "2026-05-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%94%E5%BD%93%E5%9C%B0%E3%82%86%E3%82%8B%E3%82%AD%E3%83%A3%E3%83%A9%E3%81%8A%E3%81%BC%E3%81%88%E6%AD%8C-with-%E3%81%94%E5%BD%93%E5%9C%B0%E3%82%86%E3%82%8B%E3%82%AD%E3%83%A3%E3%83%A9%E3%83%95%E3%82%A1%E3%83%9F%E3%83%AA%E3%83%BC-%E5%8C%97%E9%96%A2%E6%9D%B1%E7%B7%A8-single/6772995781"
+    }
+   ]
+  },
+  {
+   "title": "ご当地ゆるキャラおぼえ歌 (with. ご当地ゆるキャラファミリー) [北海道編]",
+   "kind": "Single",
+   "date": "2026-05-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%94%E5%BD%93%E5%9C%B0%E3%82%86%E3%82%8B%E3%82%AD%E3%83%A3%E3%83%A9%E3%81%8A%E3%81%BC%E3%81%88%E6%AD%8C-with-%E3%81%94%E5%BD%93%E5%9C%B0%E3%82%86%E3%82%8B%E3%82%AD%E3%83%A3%E3%83%A9%E3%83%95%E3%82%A1%E3%83%9F%E3%83%AA%E3%83%BC-%E5%8C%97%E6%B5%B7%E9%81%93%E7%B7%A8-single/6773161575"
+    }
+   ]
+  },
+  {
+   "title": "ご当地ゆるキャラおぼえ歌 (with. ご当地ゆるキャラファミリー) [九州・沖縄・海外編]",
+   "kind": "Single",
+   "date": "2026-05-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%94%E5%BD%93%E5%9C%B0%E3%82%86%E3%82%8B%E3%82%AD%E3%83%A3%E3%83%A9%E3%81%8A%E3%81%BC%E3%81%88%E6%AD%8C-with-%E3%81%94%E5%BD%93%E5%9C%B0%E3%82%86%E3%82%8B%E3%82%AD%E3%83%A3%E3%83%A9%E3%83%95%E3%82%A1%E3%83%9F%E3%83%AA%E3%83%BC-%E4%B9%9D%E5%B7%9E-%E6%B2%96%E7%B8%84-%E6%B5%B7%E5%A4%96%E7%B7%A8-single/6773164820"
+    }
+   ]
+  },
+  {
+   "title": "ご当地ゆるキャラおぼえ歌 (with. ご当地ゆるキャラファミリー) [中国地方編]",
+   "kind": "Single",
+   "date": "2026-05-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%94%E5%BD%93%E5%9C%B0%E3%82%86%E3%82%8B%E3%82%AD%E3%83%A3%E3%83%A9%E3%81%8A%E3%81%BC%E3%81%88%E6%AD%8C-with-%E3%81%94%E5%BD%93%E5%9C%B0%E3%82%86%E3%82%8B%E3%82%AD%E3%83%A3%E3%83%A9%E3%83%95%E3%82%A1%E3%83%9F%E3%83%AA%E3%83%BC-%E4%B8%AD%E5%9B%BD%E5%9C%B0%E6%96%B9%E7%B7%A8-single/6773164488"
+    }
+   ]
+  },
+  {
+   "title": "ご当地ゆるキャラおぼえ歌",
+   "kind": "Single",
+   "date": "2025-11-14",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/240EMvw6OhY4VeEw2q6MsB"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1850867538"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/850601692"
+    }
+   ]
+  },
+  {
+   "title": "Gotouchi Yuruchara Oboe Uta (with Gotouchi Yuruchara Family)",
+   "kind": "Album",
+   "date": "2025-11-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/gotouchi-yuruchara-oboe-uta-with-gotouchi-yuruchara/1850867538"
+    }
+   ]
+  },
+  {
+   "title": "Kamatan is Coming",
+   "kind": "Single",
+   "date": "2025-04-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kamatan-is-coming-single/1805772356"
+    }
+   ]
+  },
+  {
+   "title": "Honto no Kawauso",
+   "kind": "Single",
+   "date": "2025-04-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/honto-no-kawauso-single/1803548144"
+    }
+   ]
+  },
+  {
+   "title": "A Little Bit of Etranger Okazaki Travel Edition",
+   "kind": "Single",
+   "date": "2025-04-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/a-little-bit-of-etranger-okazaki-travel-edition-single/1803518705"
+    }
+   ]
+  },
+  {
+   "title": "Gata-chan",
+   "kind": "Single",
+   "date": "2025-03-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/gata-chan-single/1801919924"
+    }
+   ]
+  },
+  {
+   "title": "Onagawa cho no Seapal-chan",
+   "kind": "Single",
+   "date": "2025-03-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/onagawa-cho-no-seapal-chan-single/1798884481"
+    }
+   ]
+  },
+  {
+   "title": "Bad girls go everywhere",
+   "kind": "Single",
+   "date": "2025-03-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bad-girls-go-everywhere-single/1796981672"
+    }
+   ]
+  },
+  {
+   "title": "大宇宙の無限愛",
+   "kind": "Single",
+   "date": "2023-08-30",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7oayjf6F3z8fi85ixfCEov"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1700648520"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_m4YXfGWb6Tg-LujlyyfG_oJfZxTgai998"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0CDGZN8GS"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb0000000002fd709e"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/9b19b9f522088e188f84"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A1029039920/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000010/4988004171338/"
+    }
+   ]
+  },
+  {
+   "title": "渋谷で5時 (feat. 西寺郷太)",
+   "kind": "Single",
+   "date": "2022-12-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B8%8B%E8%B0%B7%E3%81%A75%E6%99%82-feat-%E8%A5%BF%E5%AF%BA%E9%83%B7%E5%A4%AA-single/1865067580"
+    }
+   ]
+  },
+  {
+   "title": "渋谷で5時",
+   "kind": "Single",
+   "date": "2022-12-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1656883346"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000010/4988004168741/"
+    }
+   ]
+  },
+  {
+   "title": "恋の後味",
+   "kind": "Single",
+   "date": "2022-12-14",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0n04mNWmzUUWZnfGNyC3oB"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1656880324"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000010/4988004168734/"
+    }
+   ]
+  },
+  {
+   "title": "ラブ*ソング",
+   "kind": "Single",
+   "date": "2022-03-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3RosfoveT5mTfBm8BwHCMz"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1612408802"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000010/4988004164255/"
+    }
+   ]
+  },
+  {
+   "title": "サバイバル・レディ",
+   "kind": "Album",
+   "date": "2021-06-30",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0rfX6U4DJCxvNwIE3sVB6Y"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1570762249"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000010/4988004161391/"
+    }
+   ]
+  },
+  {
+   "title": "仮縫いのドレス",
+   "kind": "Single",
+   "date": "2021-06-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%BB%AE%E7%B8%AB%E3%81%84%E3%81%AE%E3%83%89%E3%83%AC%E3%82%B9-single/1864887889"
+    }
+   ]
+  },
+  {
+   "title": "みんな迷子 / あたらしいわたし",
+   "kind": "Single",
+   "date": "2020-12-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%BF%E3%82%93%E3%81%AA%E8%BF%B7%E5%AD%90-%E3%81%82%E3%81%9F%E3%82%89%E3%81%97%E3%81%84%E3%82%8F%E3%81%9F%E3%81%97-single/1865067426"
+    }
+   ]
+  },
+  {
+   "title": "#ゆーふらいとII",
+   "kind": "EP",
+   "date": "2020-01-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%86%E3%83%BC%E3%81%B5%E3%82%89%E3%81%84%E3%81%A8ii-ep/1880377062"
+    }
+   ]
+  },
+  {
+   "title": "恋の大三角関係",
+   "kind": "Single",
+   "date": "2019-09-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%81%8B%E3%81%AE%E5%A4%A7%E4%B8%89%E8%A7%92%E9%96%A2%E4%BF%82-ep/1865066876"
+    }
+   ]
+  },
+  {
+   "title": "いい女をよろしく",
+   "kind": "Single",
+   "date": "2019-04-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%84%E3%81%84%E5%A5%B3%E3%82%92%E3%82%88%E3%82%8D%E3%81%97%E3%81%8F-single/1865263024"
+    }
+   ]
+  },
+  {
+   "title": "君にトロピタイナ",
+   "kind": "Single",
+   "date": "2018-10-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%90%9B%E3%81%AB%E3%83%88%E3%83%AD%E3%83%94%E3%82%BF%E3%82%A4%E3%83%8A-ep/1864968314"
+    }
+   ]
+  },
+  {
+   "title": "きみが散る",
+   "kind": "Album",
+   "date": "2018-04-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%8D%E3%81%BF%E3%81%8C%E6%95%A3%E3%82%8B/1864994448"
+    }
+   ]
+  },
+  {
+   "title": "背中のキッス",
+   "kind": "Single",
+   "date": "2018-02-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%83%8C%E4%B8%AD%E3%81%AE%E3%82%AD%E3%83%83%E3%82%B9-single/1864993885"
+    }
+   ]
+  },
+  {
+   "title": "知らない誰かに抱かれてもいい",
+   "kind": "Single",
+   "date": "2017-11-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%9F%A5%E3%82%89%E3%81%AA%E3%81%84%E8%AA%B0%E3%81%8B%E3%81%AB%E6%8A%B1%E3%81%8B%E3%82%8C%E3%81%A6%E3%82%82%E3%81%84%E3%81%84-ep/1865006193"
+    }
+   ]
+  },
+  {
+   "title": "わたしを旅行につれてって",
+   "kind": "Single",
+   "date": "2017-07-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%8F%E3%81%9F%E3%81%97%E3%82%92%E6%97%85%E8%A1%8C%E3%81%AB%E3%81%A4%E3%82%8C%E3%81%A6%E3%81%A3%E3%81%A6-ep/1864877509"
+    }
+   ]
+  },
+  {
+   "title": "天使のテレパシー",
+   "kind": "Single",
+   "date": "2017-03-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%A9%E4%BD%BF%E3%81%AE%E3%83%86%E3%83%AC%E3%83%91%E3%82%B7%E3%83%BC-ep/1864967047"
+    }
+   ]
+  },
+  {
+   "title": "わたしになる 配信アルバムVer.",
+   "kind": "EP",
+   "date": "2016-09-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%8F%E3%81%9F%E3%81%97%E3%81%AB%E3%81%AA%E3%82%8B-%E9%85%8D%E4%BF%A1%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0ver-ep/1864877329"
+    }
+   ]
+  },
+  {
+   "title": "わたしになる",
+   "kind": "Album",
+   "date": "2016-09-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1154384617"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000010/DPAC-B475/"
+    }
+   ]
+  },
+  {
+   "title": "いやはや ふぃ〜りんぐ",
+   "kind": "Single",
+   "date": "2015-11-11",
+   "links": []
+  },
+  {
+   "title": "Iyahaya Feeling",
+   "kind": "Single",
+   "date": "2015-11-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/iyahaya-feeling-single/1444400932"
+    }
+   ]
+  },
+  {
+   "title": "ふへへへへへへへ大作戦",
+   "kind": "Single",
+   "date": "2015-05-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1189307570"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602557366235/"
+    }
+   ]
+  },
+  {
+   "title": "Fuhehehehehehehedaisakusen",
+   "kind": "Album",
+   "date": "2015-05-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fuhehehehehehehedaisakusen/1442399756"
+    }
+   ]
+  },
+  {
+   "title": "好きがはじまる Ⅱ",
+   "kind": "EP",
+   "date": "2015-02-08",
+   "links": []
+  },
+  {
+   "title": "Sukigahajimaru II",
+   "kind": "Album",
+   "date": "2015-02-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sukigahajimaru-ii/1717758701"
+    }
+   ]
+  },
+  {
+   "title": "猫になりたい！",
+   "kind": "Single",
+   "date": "2014-12-17",
+   "links": []
+  },
+  {
+   "title": "Sukigahajimaru",
+   "kind": "EP",
+   "date": "2014-12-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sukigahajimaru-ep/1443328323"
+    }
+   ]
+  },
+  {
+   "title": "Nekoni Naritai",
+   "kind": "Single",
+   "date": "2014-12-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nekoni-naritai-single/1445311761"
+    }
+   ]
+  },
+  {
+   "title": "カンパニュラの憂鬱",
+   "kind": "Single",
+   "date": "2014-08-06",
+   "links": []
+  },
+  {
+   "title": "好きがはじまる",
+   "kind": "EP",
+   "date": "2014-08-01",
+   "links": []
+  },
+  {
+   "title": "Campanulanoyuuutu",
+   "kind": "Single",
+   "date": "2014-07-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/campanulanoyuuutu-single/1444855060"
+    }
+   ]
+  },
+  {
+   "title": "#You Fright",
+   "kind": "EP",
+   "date": "2014-04-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/you-fright-ep/1445131658"
+    }
+   ]
+  },
+  {
+   "title": "＃ゆーふらいと",
+   "kind": "Single",
+   "date": "2014-02-26",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "https://yufuterashima.com/"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/panda0708/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/yufu_0708"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/yufu_terashima/"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/853087767"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/176811887"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%AF%BA%E5%B6%8B%E7%94%B1%E8%8A%99"
+  }
+ ],
+ "updated": "2026-12-18",
+ "apple_tried": "2026-12-18",
+ "apple_ids": [
+  853087767
+ ],
+ "tracks": {
+  "6790326530": [
+   "ここでわたしが"
+  ],
+  "1895709531": [
+   "ご当地ゆるキャラおぼえ歌 (関西編)"
+  ],
+  "6764266130": [
+   "ご当地ゆるキャラおぼえ歌 (甲信越編)"
+  ],
+  "1895709446": [
+   "ご当地ゆるキャラおぼえ歌 (東海編)"
+  ],
+  "1895709070": [
+   "ご当地ゆるキャラおぼえ歌 (東北編)"
+  ],
+  "1895709885": [
+   "ご当地ゆるキャラおぼえ歌 (四国編)"
+  ],
+  "1895709367": [
+   "ご当地ゆるキャラおぼえ歌 (南関東編)"
+  ],
+  "1895709422": [
+   "ご当地ゆるキャラおぼえ歌 (北陸編)"
+  ],
+  "1895709028": [
+   "ご当地ゆるキャラおぼえ歌 (北関東編)"
+  ],
+  "1895711089": [
+   "ご当地ゆるキャラおぼえ歌 (北海道編)"
+  ],
+  "6764270916": [
+   "ご当地ゆるキャラおぼえ歌 (九州・沖縄・海外編)"
+  ],
+  "6764266800": [
+   "ご当地ゆるキャラおぼえ歌 (中国地方編)"
+  ],
+  "6773163347": [
+   "ご当地ゆるキャラおぼえ歌 (with. ご当地ゆるキャラファミリー) [関西編]"
+  ],
+  "6773188804": [
+   "ご当地ゆるキャラおぼえ歌 (with. ご当地ゆるキャラファミリー) [甲信越編]"
+  ],
+  "6773164059": [
+   "ご当地ゆるキャラおぼえ歌 (with. ご当地ゆるキャラファミリー) [東海編]"
+  ],
+  "6772995437": [
+   "ご当地ゆるキャラおぼえ歌 (with. ご当地ゆるキャラファミリー) [東北編]"
+  ],
+  "6773163663": [
+   "ご当地ゆるキャラおぼえ歌 (with. ご当地ゆるキャラファミリー) [四国編]"
+  ],
+  "6773289645": [
+   "ご当地ゆるキャラおぼえ歌 (with. ご当地ゆるキャラファミリー) [南関東編]"
+  ],
+  "6773163010": [
+   "ご当地ゆるキャラおぼえ歌 (with. ご当地ゆるキャラファミリー) [北陸編]"
+  ],
+  "6772995781": [
+   "ご当地ゆるキャラおぼえ歌 (with. ご当地ゆるキャラファミリー) [北関東編]"
+  ],
+  "6773161575": [
+   "ご当地ゆるキャラおぼえ歌 (with. ご当地ゆるキャラファミリー) [北海道編]"
+  ],
+  "6773164820": [
+   "ご当地ゆるキャラおぼえ歌 (with. ご当地ゆるキャラファミリー) [九州・沖縄・海外編]"
+  ],
+  "6773164488": [
+   "ご当地ゆるキャラおぼえ歌 (with. ご当地ゆるキャラファミリー) [中国地方編]"
+  ],
+  "1850867538": [
+   "ご当地ゆるキャラおぼえ歌 (with ご当地ゆるキャラファミリー)"
+  ],
+  "1805772356": [
+   "かまたんが来る♪"
+  ],
+  "1803548144": [
+   "ホントのカワウソ"
+  ],
+  "1803518705": [
+   "ちょっとだけエトランゼ 岡崎たび編"
+  ],
+  "1801919924": [
+   "ガタちゃん"
+  ],
+  "1798884481": [
+   "女川町のシーパルちゃん",
+   "女川町のシーパルちゃん (カラオケ)"
+  ],
+  "1796981672": [
+   "Bad girls go everywhere",
+   "Bad girls go everywhere (カラオケ)"
+  ],
+  "1700648520": [],
+  "1865067580": [
+   "渋谷で5時 (feat. 西寺郷太)",
+   "渋谷で5時 -Off Vocal- (feat. 西寺郷太)"
+  ],
+  "1656883346": [],
+  "1656880324": [],
+  "1612408802": [],
+  "1570762249": [],
+  "1864887889": [
+   "仮縫いのドレス"
+  ],
+  "1865067426": [
+   "みんな迷子",
+   "あたらしいわたし"
+  ],
+  "1880377062": [
+   "#ゆーふらいとII",
+   "ぜんぜん(2020ver.)",
+   "ブラザー"
+  ],
+  "1865066876": [
+   "恋の大三角関係",
+   "君も好きだったんだね、夏"
+  ],
+  "1865263024": [
+   "いい女をよろしく",
+   "Last Cinderella"
+  ],
+  "1864968314": [
+   "君にトロピタイナ",
+   "彼氏ができたの",
+   "君にトロピタイナ (Off Vocal)",
+   "彼氏ができたの (Off Vocal)"
+  ],
+  "1864994448": [
+   "きみが散る",
+   "知らない誰かに抱かれてもいい(Album mix)",
+   "君より大人",
+   "結婚願望が止まらない",
+   "天使のテレパシー",
+   "背中のキッス",
+   "終点、ワ・タ・シ。",
+   "夏'n ON",
+   "たぶん...",
+   "わたしを旅行につれてって",
+   "好きがはじける",
+   "みどりの黒髪",
+   "コンプレックスにさよなら",
+   "世界で一番かわいい君へ"
+  ],
+  "1864993885": [
+   "背中のキッス"
+  ],
+  "1865006193": [
+   "知らない誰かに抱かれてもいい",
+   "世界で一番かわいい君へ",
+   "好きがはじける"
+  ],
+  "1864877509": [
+   "わたしを旅行につれてって",
+   "夏'n ON",
+   "夏色のナンシー"
+  ],
+  "1864967047": [
+   "天使のテレパシー",
+   "終点、ワ・タ・シ。",
+   "みどりの黒髪"
+  ],
+  "1864877329": [
+   "わたしになる",
+   "オブラート・オブ・ラブ",
+   "ゆるキャラ舞踏会",
+   "101回目のファーストキス",
+   "まだまだ",
+   "#ゆーふらいと(re"
+  ],
+  "1154384617": [],
+  "1444400932": [
+   "いやはや ふぃ~りんぐ",
+   "ぼくらの日曜日"
+  ],
+  "1189307570": [],
+  "1442399756": [
+   "ふへへへへへへへ大作戦",
+   "YOU MAY DREAM",
+   "ふへへへへへへへ大作戦 (Off Vocal)",
+   "YOU MAY DREAM (Off Vocal)",
+   "好きがはじまる (LIVE音源 from 2015.02.08「#Yufu Flight」@渋谷WWW)",
+   "恋人だったの (LIVE音源 from 2015.02.08「#Yufu Flight」@渋谷WWW)",
+   "初恋のシルエット (LIVE音源 from 2015.02.08「#Yufu Flight」@渋谷WWW)",
+   "楓 (LIVE音源 from 2015.02.08「#Yufu Flight」@渋谷WWW)",
+   "好きがこぼれる (LIVE音源 from 2015.02.08「#Yufu Flight」@渋谷WWW)",
+   "ぜんぜん (LIVE音源 from 2015.02.08「#Yufu Flight」@渋谷WWW)"
+  ],
+  "1717758701": [
+   "ジュリエットのパラドックス",
+   "恋人だったの",
+   "お願いバッカス",
+   "好きがこぼれる",
+   "初恋のシルエット",
+   "楓",
+   "猫になりたい! (Remix Ver.)"
+  ],
+  "1443328323": [
+   "好きがはじまる",
+   "ゆる恋",
+   "contrast",
+   "ヒロインになりたい",
+   "#ゆーふらいと (Remix Ver.)"
+  ],
+  "1445311761": [
+   "猫になりたい!",
+   "ライク・ア・ヴァージン",
+   "ねらいうち"
+  ],
+  "1444855060": [
+   "カンパニュラの憂鬱",
+   "だいすき",
+   "80デニールの恋"
+  ],
+  "1445131658": [
+   "#ゆーふらいと",
+   "ぜんぜん",
+   "#ゆーふらいと (Off Vocal)",
+   "ぜんぜん (Off Vocal)"
+  ]
+ },
+ "album_names": {
+  "6790326530": "ここでわたしが",
+  "1895709531": "ご当地ゆるキャラおぼえ歌 (関西編)",
+  "6764266130": "ご当地ゆるキャラおぼえ歌 (甲信越編)",
+  "1895709446": "ご当地ゆるキャラおぼえ歌 (東海編)",
+  "1895709070": "ご当地ゆるキャラおぼえ歌 (東北編)",
+  "1895709885": "ご当地ゆるキャラおぼえ歌 (四国編)",
+  "1895709367": "ご当地ゆるキャラおぼえ歌 (南関東編)",
+  "1895709422": "ご当地ゆるキャラおぼえ歌 (北陸編)",
+  "1895709028": "ご当地ゆるキャラおぼえ歌 (北関東編)",
+  "1895711089": "ご当地ゆるキャラおぼえ歌 (北海道編)",
+  "6764270916": "ご当地ゆるキャラおぼえ歌 (九州・沖縄・海外編)",
+  "6764266800": "ご当地ゆるキャラおぼえ歌 (中国地方編)",
+  "6773163347": "ご当地ゆるキャラおぼえ歌 (with. ご当地ゆるキャラファミリー) [関西編]",
+  "6773188804": "ご当地ゆるキャラおぼえ歌 (with. ご当地ゆるキャラファミリー) [甲信越編]",
+  "6773164059": "ご当地ゆるキャラおぼえ歌 (with. ご当地ゆるキャラファミリー) [東海編]",
+  "6772995437": "ご当地ゆるキャラおぼえ歌 (with. ご当地ゆるキャラファミリー) [東北編]",
+  "6773163663": "ご当地ゆるキャラおぼえ歌 (with. ご当地ゆるキャラファミ リー) [四国編]",
+  "6773289645": "ご当地ゆるキャラおぼえ歌 (with. ご当地ゆるキャラファミリー) [南関東編]",
+  "6773163010": "ご当地ゆるキャラおぼえ歌 (with. ご当地ゆるキャラファミリー) [北陸編]",
+  "6772995781": "ご当地ゆるキャラおぼえ歌 (with. ご当地ゆるキャラファミリー) [北関東編]",
+  "6773161575": "ご当地ゆるキャラおぼえ歌 (with. ご当地ゆるキャラファミリー) [北海道編]",
+  "6773164820": "ご当地ゆるキャラおぼえ歌 (with. ご当地ゆるキャラファミリー) [九州・沖縄・海外編]",
+  "6773164488": "ご当地ゆるキャラおぼえ歌 (with. ご当地ゆるキャラファミリー) [中国地方編]",
+  "1850867538": "ご当地ゆるキャラおぼえ歌 (with ご当地ゆるキャラファミリー)",
+  "1805772356": "かまたんが来る♪",
+  "1803548144": "ホントのカワウソ",
+  "1803518705": "ちょっとだけエトランゼ 岡崎たび編",
+  "1801919924": "ガタちゃん",
+  "1798884481": "女川町のシーパルちゃん",
+  "1796981672": "",
+  "1700648520": "",
+  "1865067580": "渋谷で5時 (feat. 西寺郷太)",
+  "1656883346": "",
+  "1656880324": "",
+  "1612408802": "",
+  "1570762249": "",
+  "1864887889": "仮縫いのドレス",
+  "1865067426": "みんな迷子 / あたらしいわたし",
+  "1880377062": "#ゆーふらいとII",
+  "1865066876": "恋の大三角関係",
+  "1865263024": "いい女をよろしく",
+  "1864968314": "君にトロピタイナ",
+  "1864994448": "きみが散る",
+  "1864993885": "背中のキッス",
+  "1865006193": "知らない誰かに抱かれてもいい",
+  "1864877509": "わたしを旅行につれてって",
+  "1864967047": "天使のテレパシー",
+  "1864877329": "わたしになる 配信アルバムVer.",
+  "1154384617": "",
+  "1444400932": "いやはや ふぃ~りんぐ",
+  "1189307570": "",
+  "1442399756": "ふへへへへへへへ大作戦",
+  "1717758701": "好きがはじまるII",
+  "1443328323": "好きがはじまる",
+  "1445311761": "猫になりたい!",
+  "1444855060": "カンパニュラの憂鬱",
+  "1445131658": "#ゆーふらいと"
+ },
+ "deezer_tried": "2026-12-18",
+ "deezer_id": 176811887,
+ "jp_titles": {
+  "2021-06-30": "サバイバル・レディ",
+  "2016-09-21": "わたしになる 配信アルバムVer.",
+  "2022-03-16": "ラブ＊ソング",
+  "2020-02-26": "#ゆーふらいとII",
+  "2019-09-18": "恋の大三角関係",
+  "2018-10-17": "君にトロピタイナ",
+  "2023-08-30": "大宇宙の無限愛",
+  "2022-02-23": "ラブ*ソング",
+  "2021-06-03": "仮縫いのドレス",
+  "2020-12-16": "みんな迷子 / あたらしいわたし",
+  "2020-01-08": "#ゆーふらいとⅡ",
+  "2019-04-17": "いい女をよろしく",
+  "2018-02-14": "背中のキッス",
+  "2017-11-08": "知らない誰かに抱かれてもいい",
+  "2017-07-12": "わたしを旅行につれてって",
+  "2017-03-22": "天使のテレパシー"
+ },
+ "icon": ""
+}

@@ -1,0 +1,74 @@
+{
+ "id": 424,
+ "added": "2026-12-18",
+ "genres": [
+  "singer"
+ ],
+ "qid": "Q11336343",
+ "submitted_links": [],
+ "fixed": {
+  "name": "プー・ルイ"
+ },
+ "mbid": "e3e41a35-d7e0-4eec-ba13-2c306792e701",
+ "name": "プー・ルイ",
+ "roma": "Pour Lui",
+ "kana": "ぷーるい",
+ "pref": "埼玉県",
+ "releases": [
+  {
+   "title": "みんなのプー・ルイII",
+   "kind": "Album",
+   "date": "2020-03-11",
+   "links": []
+  },
+  {
+   "title": "エレガントの怪物",
+   "kind": "Single",
+   "date": "2010-12-15",
+   "links": []
+  },
+  {
+   "title": "みんなのプー・ルイ",
+   "kind": "Album",
+   "date": "2010-06-23",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://pour-lui.syncl.jp"
+  },
+  {
+   "type": "official",
+   "url": "https://minnanopourlui2.amebaownd.com/"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/pour-lui/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/pour_lui"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/pour_lui0820/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@pour_lui"
+  },
+  {
+   "type": "soundcloud",
+   "url": "https://soundcloud.com/pour-lui"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%BC%E3%83%BB%E3%83%AB%E3%82%A4"
+  }
+ ],
+ "updated": "2026-12-18",
+ "apple_tried": "2026-12-18",
+ "deezer_tried": "2026-12-18"
+}

@@ -1,0 +1,203 @@
+{
+ "id": 430,
+ "added": "2026-12-18",
+ "genres": [
+  "ssw"
+ ],
+ "works": [
+  "素直になれない人のうた"
+ ],
+ "extra_works": [
+  {
+   "title": "素直になれない人のうた",
+   "kind": "Single",
+   "date": "2020-02-27"
+  }
+ ],
+ "submitted_links": [
+  {
+   "type": "x",
+   "url": "https://x.com/MidoriHatanaka"
+  },
+  {
+   "type": "official",
+   "url": "https://life-is-art.mystrikingly.com/"
+  },
+  {
+   "type": "note",
+   "url": "https://note.com/midorinoiro"
+  },
+  {
+   "type": "shop",
+   "url": "https://lifeisart.base.shop/"
+  }
+ ],
+ "fixed": {
+  "name": "はたなかみどり"
+ },
+ "name": "はたなかみどり",
+ "kana": "はたなかみどり",
+ "apple_ids": [
+  1551608949
+ ],
+ "releases": [
+  {
+   "title": "Miracle Days",
+   "kind": "Single",
+   "date": "2026-10-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/miracle-days-single/6820384039"
+    }
+   ]
+  },
+  {
+   "title": "アスノヒハレル",
+   "kind": "Single",
+   "date": "2023-11-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A2%E3%82%B9%E3%83%8E%E3%83%92%E3%83%8F%E3%83%AC%E3%83%AB-single/1714223045"
+    }
+   ]
+  },
+  {
+   "title": "無形のブーケ",
+   "kind": "EP",
+   "date": "2023-04-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%84%A1%E5%BD%A2%E3%81%AE%E3%83%96%E3%83%BC%E3%82%B1-ep/1678657766"
+    }
+   ]
+  },
+  {
+   "title": "アイのうた",
+   "kind": "EP",
+   "date": "2022-04-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A2%E3%82%A4%E3%81%AE%E3%81%86%E3%81%9F-ep/1617624658"
+    }
+   ]
+  },
+  {
+   "title": "Twenties",
+   "kind": "EP",
+   "date": "2021-10-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/twenties-ep/1587856769"
+    }
+   ]
+  },
+  {
+   "title": "ひとつ 〜ICHI FESテーマソング〜",
+   "kind": "Single",
+   "date": "2021-08-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%B2%E3%81%A8%E3%81%A4-ichi-fes%E3%83%86%E3%83%BC%E3%83%9E%E3%82%BD%E3%83%B3%E3%82%B0-single/1576511598"
+    }
+   ]
+  },
+  {
+   "title": "素直になれない人のうた",
+   "kind": "Single",
+   "date": "2020-02-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%B4%A0%E7%9B%B4%E3%81%AB%E3%81%AA%E3%82%8C%E3%81%AA%E3%81%84%E4%BA%BA%E3%81%AE%E3%81%86%E3%81%9F-single/1551608585"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "https://life-is-art.mystrikingly.com/"
+  },
+  {
+   "type": "note",
+   "url": "https://note.com/midorinoiro"
+  },
+  {
+   "type": "shop",
+   "url": "https://lifeisart.base.shop/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/MidoriHatanaka"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1551608949"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/121977212"
+  }
+ ],
+ "updated": "2026-12-18",
+ "tracks": {
+  "6820384039": [
+   "Miracle Days"
+  ],
+  "1714223045": [
+   "アスノヒハレル"
+  ],
+  "1678657766": [
+   "Happy Happy Birthday",
+   "見返すからね",
+   "1000km先のラブソング",
+   "アイのうた",
+   "mourning",
+   "希望なんてなくても"
+  ],
+  "1617624658": [
+   "アイのうた",
+   "Parallel",
+   "アイのうた (Instrumental)",
+   "Parallel (Instrumental)"
+  ],
+  "1587856769": [
+   "素直になれない人のうた",
+   "足りない",
+   "おばあちゃんになっても",
+   "たねの話",
+   "ひとつ-ICHI FESテーマソング-"
+  ],
+  "1576511598": [
+   "ひとつ 〜ICHI FESテーマソング〜"
+  ],
+  "1551608585": [
+   "素直になれない人のうた"
+  ]
+ },
+ "album_names": {
+  "6820384039": "",
+  "1714223045": "アスノヒハレル",
+  "1678657766": "無形のブーケ",
+  "1617624658": "アイのうた",
+  "1587856769": "",
+  "1576511598": "ひとつ 〜ICHI FESテーマソング〜",
+  "1551608585": "素直になれない人のうた"
+ },
+ "deezer_tried": "2026-12-18",
+ "deezer_id": 121977212,
+ "jp_titles": {
+  "2023-04-12": "無形のブーケ",
+  "2022-04-23": "アイのうた",
+  "2023-11-10": "アスノヒハレル",
+  "2021-08-04": "ひとつ 〜ICHI FESテーマソング〜",
+  "2021-02-28": "素直になれない人のうた"
+ },
+ "icon": ""
+}

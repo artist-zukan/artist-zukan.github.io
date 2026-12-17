@@ -15,7 +15,12 @@
    "title": "Botanical Note",
    "kind": "Album",
    "date": "2025-09-01",
-   "links": []
+   "links": [
+    {
+     "type": "shop",
+     "url": "https://pureheart-label.stores.jp/items/669c91065015b20fd5a889ac"
+    }
+   ]
   },
   {
    "title": "ZEGAPAIN STA \"Kimi e Mukau Hikari 2024\" / \"Kimi to.\"",
@@ -546,7 +551,7 @@
    "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%B1%85%E6%98%AD%E4%B9%83"
   }
  ],
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "deezer_tried": "2026-12-16",
  "deezer_id": 4866375,
  "jp_titles": {},

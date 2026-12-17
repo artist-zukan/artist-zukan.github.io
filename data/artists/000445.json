@@ -1,0 +1,50 @@
+{
+ "id": 445,
+ "added": "2026-12-18",
+ "genres": [
+  "band"
+ ],
+ "submitted_links": [
+  {
+   "type": "official",
+   "url": "https://ineeds-official.themedia.jp/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/IneedS_band"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/ineeds_band/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@ineeds_band"
+  }
+ ],
+ "fixed": {
+  "name": "IneedS"
+ },
+ "name": "IneedS",
+ "releases": [],
+ "links": [
+  {
+   "type": "official",
+   "url": "https://ineeds-official.themedia.jp/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/IneedS_band"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/ineeds_band/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@ineeds_band"
+  }
+ ],
+ "updated": "2026-12-18",
+ "deezer_tried": "2026-12-18"
+}

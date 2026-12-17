@@ -1,0 +1,48 @@
+{
+ "id": 436,
+ "added": "2026-12-18",
+ "genres": [
+  "band"
+ ],
+ "units": [
+  {
+   "name": "岸川まき",
+   "about": "ボーカルとシンセサイザー。",
+   "links": [
+    "https://x.com/penny_toitoitoi",
+    "https://www.instagram.com/penny_toitoitoi/"
+   ]
+  }
+ ],
+ "submitted_links": [
+  {
+   "type": "official",
+   "url": "http://toitoitoi.info/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/toitoitoi_jp"
+  }
+ ],
+ "fixed": {
+  "name": "toitoitoi",
+  "kana": "といといとい",
+  "pref": "千葉県"
+ },
+ "name": "toitoitoi",
+ "kana": "といといとい",
+ "pref": "千葉県",
+ "releases": [],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://toitoitoi.info/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/toitoitoi_jp"
+  }
+ ],
+ "updated": "2026-12-18",
+ "deezer_tried": "2026-12-18"
+}

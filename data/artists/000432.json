@@ -1,0 +1,286 @@
+{
+ "id": 432,
+ "added": "2026-12-18",
+ "genres": [
+  "ssw"
+ ],
+ "works": [
+  "Courage",
+  "CLASH"
+ ],
+ "submitted_links": [
+  {
+   "type": "official",
+   "url": "https://www.shinobukodama.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/shinobukodama"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/shinobu_kodama/"
+  },
+  {
+   "type": "shop",
+   "url": "https://shinobukodam.buyshop.jp/"
+  }
+ ],
+ "fixed": {
+  "name": "小玉しのぶ",
+  "kana": "こだま しのぶ",
+  "pref": "大阪府"
+ },
+ "name": "小玉しのぶ",
+ "kana": "こだま しのぶ",
+ "pref": "大阪府",
+ "apple_ids": [
+  782950817
+ ],
+ "releases": [
+  {
+   "title": "Sitto (Sitto)",
+   "kind": "Single",
+   "date": "2024-09-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sitto-sitto-single/1766075096"
+    }
+   ]
+  },
+  {
+   "title": "Courage",
+   "kind": "Album",
+   "date": "2024-05-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/courage/1811287766"
+    }
+   ]
+  },
+  {
+   "title": "Pmdd",
+   "kind": "Single",
+   "date": "2023-12-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/pmdd-single/1719294557"
+    }
+   ]
+  },
+  {
+   "title": "Shiawasenokatachi",
+   "kind": "Single",
+   "date": "2023-01-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shiawasenokatachi-single/1662830108"
+    }
+   ]
+  },
+  {
+   "title": "アイタイキモチ",
+   "kind": "Single",
+   "date": "2021-05-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A2%E3%82%A4%E3%82%BF%E3%82%A4%E3%82%AD%E3%83%A2%E3%83%81-single/1565355770"
+    }
+   ]
+  },
+  {
+   "title": "Hello",
+   "kind": "Single",
+   "date": "2019-05-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hello-single/1460555840"
+    }
+   ]
+  },
+  {
+   "title": "透明イノチ",
+   "kind": "Single",
+   "date": "2018-10-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%80%8F%E6%98%8E%E3%82%A4%E3%83%8E%E3%83%81-single/1439870340"
+    }
+   ]
+  },
+  {
+   "title": "Telepathy Tour Live Final 2017 Shibuya Take Off 7",
+   "kind": "Album",
+   "date": "2018-07-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/telepathy-tour-live-final-2017-shibuya-take-off-7/1415526860"
+    }
+   ]
+  },
+  {
+   "title": "Telepathy",
+   "kind": "EP",
+   "date": "2017-05-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/telepathy-ep/1239665625"
+    }
+   ]
+  },
+  {
+   "title": "MARBLE",
+   "kind": "Album",
+   "date": "2016-04-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/marble/1107412533"
+    }
+   ]
+  },
+  {
+   "title": "CLASH",
+   "kind": "EP",
+   "date": "2014-02-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/clash-ep/782950752"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "https://www.shinobukodama.com/"
+  },
+  {
+   "type": "shop",
+   "url": "https://shinobukodam.buyshop.jp/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/shinobukodama"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/shinobu_kodama/"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/782950817"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/15159245"
+  }
+ ],
+ "updated": "2026-12-18",
+ "tracks": {
+  "1766075096": [
+   "sitto (sitto)"
+  ],
+  "1811287766": [
+   "Hello",
+   "アイタイキモチ",
+   "PMDD",
+   "Shell",
+   "ヒカリツナグ",
+   "ときめき",
+   "P",
+   "幸せのカタチ",
+   "透明イノチ",
+   "アナタは夢、ワタシは夢…",
+   "TRY"
+  ],
+  "1719294557": [
+   "PMDD"
+  ],
+  "1662830108": [
+   "幸せのカタチ"
+  ],
+  "1565355770": [
+   "アイタイキモチ"
+  ],
+  "1460555840": [
+   "Hello"
+  ],
+  "1439870340": [
+   "透明イノチ"
+  ],
+  "1415526860": [
+   "Fantastic City (2017 Live Ver.)",
+   "Lady (2017 Live Ver.)",
+   "Spiral (2017 Live Ver.)",
+   "Hey (2017 Live Ver.)",
+   "恋の定義 (2017 Live Ver.)",
+   "Heartache (2017 Live Ver.)",
+   "星降ル夜二 (2017 Live Ver.)",
+   "青い空と少年 (2017 Live Ver.)",
+   "キオク (2017 Live Ver.)",
+   "アコガレスター (2017 Live Ver.)",
+   "Simple (2017 Live Ver.)",
+   "境界線 (2017 Live Ver.)",
+   "美しき花 (2017 Live Ver.)",
+   "友へ (2017 Live Ver.)",
+   "Say (2017 Live Ver.)",
+   "ジダイ (2017 Live Ver.)",
+   "ダイヤ (2017 Live Ver.)",
+   "存在価値 (2017 Live Ver.)"
+  ],
+  "1239665625": [
+   "Fantastic City",
+   "恋の定義",
+   "友へ",
+   "Simple",
+   "星降ル夜二",
+   "アコガレスター"
+  ],
+  "1107412533": [
+   "Lady",
+   "Spiral",
+   "青い空と少年",
+   "ダイヤ",
+   "真夜中の月",
+   "Heartache",
+   "妄想トラベル",
+   "夢の中に"
+  ],
+  "782950752": [
+   "Hey",
+   "ジダイ",
+   "Say",
+   "美しき花",
+   "境界線",
+   "yourmore"
+  ]
+ },
+ "album_names": {
+  "1766075096": "",
+  "1811287766": "",
+  "1719294557": "",
+  "1662830108": "幸せのカタチ",
+  "1565355770": "アイタイキモチ",
+  "1460555840": "",
+  "1439870340": "透明イノチ",
+  "1415526860": "",
+  "1239665625": "",
+  "1107412533": "",
+  "782950752": ""
+ },
+ "deezer_tried": "2026-12-18",
+ "deezer_id": 15159245,
+ "jp_titles": {},
+ "icon": ""
+}

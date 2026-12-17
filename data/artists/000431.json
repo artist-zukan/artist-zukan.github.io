@@ -1,0 +1,151 @@
+{
+ "id": 431,
+ "added": "2026-12-18",
+ "genres": [
+  "ssw"
+ ],
+ "works": [
+  "星のメロディ",
+  "Nothing to lose",
+  "Love Myself",
+  "Perfect moment",
+  "Journey -旅-"
+ ],
+ "submitted_links": [
+  {
+   "type": "x",
+   "url": "https://x.com/natsumitunes"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/natsumitunes/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/@natsumitunes"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/natsumitunes"
+  }
+ ],
+ "fixed": {
+  "name": "菜摘美",
+  "kana": "なつみ"
+ },
+ "name": "菜摘美",
+ "kana": "なつみ",
+ "apple_ids": [
+  1551921656
+ ],
+ "releases": [
+  {
+   "title": "Love Myself",
+   "kind": "Single",
+   "date": "2025-11-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-myself-single/1880025641"
+    }
+   ]
+  },
+  {
+   "title": "Perfect Moment",
+   "kind": "Single",
+   "date": "2025-10-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/perfect-moment-single/1880007912"
+    }
+   ]
+  },
+  {
+   "title": "Nothing to Lose",
+   "kind": "Album",
+   "date": "2024-12-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nothing-to-lose/1786739556"
+    }
+   ]
+  },
+  {
+   "title": "Overcome",
+   "kind": "Album",
+   "date": "2022-12-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/overcome/1661278846"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "x",
+   "url": "https://x.com/natsumitunes"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/natsumitunes/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/natsumitunes"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/@natsumitunes"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1551921656"
+  }
+ ],
+ "updated": "2026-12-18",
+ "tracks": {
+  "1880025641": [
+   "輝く世界",
+   "Persona",
+   "Love Myself"
+  ],
+  "1880007912": [
+   "Perfect moment",
+   "心の奥",
+   "Let’s Move On"
+  ],
+  "1786739556": [
+   "Liberty",
+   "そうや大丈夫",
+   "虹色",
+   "Flying in the sky",
+   "Nothing to lose",
+   "天空",
+   "End of the tragedy (Live at KIWA TENNOZ, 2023)",
+   "言葉を超えて (Live at KIWA TENNOZ, 2023)"
+  ],
+  "1661278846": [
+   "クリスマスのうた",
+   "水音",
+   "ice moon",
+   "The other side of sorrow",
+   "入江",
+   "雪どけ",
+   "僕らはずっと",
+   "星のメロディ",
+   "輝く世界 (オルゴール)",
+   "星のメロディ (オルゴール)"
+  ]
+ },
+ "album_names": {
+  "1880025641": "",
+  "1880007912": "",
+  "1786739556": "",
+  "1661278846": ""
+ },
+ "deezer_tried": "2026-12-18"
+}

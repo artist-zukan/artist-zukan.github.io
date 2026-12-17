@@ -1,0 +1,949 @@
+{
+ "id": 418,
+ "added": "2026-12-18",
+ "genres": [
+  "ssw"
+ ],
+ "qid": "Q118140305",
+ "submitted_links": [],
+ "fixed": {
+  "name": "大比良瑞希"
+ },
+ "mbid": "40e0546a-9359-4d1f-b085-bebbbc8ac46c",
+ "name": "大比良瑞希",
+ "roma": "Mizuki Ohira",
+ "kana": "おおひら みずき",
+ "pref": null,
+ "releases": [
+  {
+   "title": "Yureru Ashita (Swaying Tomorrow)",
+   "kind": "Single",
+   "date": "2026-12-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yureru-ashita-swaying-tomorrow-single/6839062012"
+    }
+   ]
+  },
+  {
+   "title": "Uruwashii Hajimari",
+   "kind": "Single",
+   "date": "2026-10-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/uruwashii-hajimari-single/6811756940"
+    }
+   ]
+  },
+  {
+   "title": "After All, All Mine -Deluxe Edition-",
+   "kind": "Album",
+   "date": "2025-12-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/after-all-all-mine-deluxe-edition/1856121125"
+    }
+   ]
+  },
+  {
+   "title": "After All, All Mine",
+   "kind": "Album",
+   "date": "2025-02-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3NhTGqHMAitIT9G4uhfc65"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0001259618/"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/after-all-all-mine/1793041603"
+    }
+   ]
+  },
+  {
+   "title": "How Are You Feeling?",
+   "kind": "Single",
+   "date": "2024-11-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/how-are-you-feeling-single/1777164428"
+    }
+   ]
+  },
+  {
+   "title": "HOWLING LOVE",
+   "kind": "Album",
+   "date": "2023-09-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2hQLQlWbSVI4LGJZw7hGbN"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1705881096"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_kHd3NYsSVmk0JGl9c8x6YFh4kl2l36Uq0"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/0d43e99366a503691d13"
+    }
+   ]
+  },
+  {
+   "title": "理想の沼 (feat. CHICO CARLITO)",
+   "kind": "Single",
+   "date": "2023-09-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%90%86%E6%83%B3%E3%81%AE%E6%B2%BC-feat-chico-carlito-single/1703626130"
+    }
+   ]
+  },
+  {
+   "title": "理想の沼",
+   "kind": "Single",
+   "date": "2023-09-13",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/25EI00beApS5hOlLPxU91k"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1703626130"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.com/albums/B0CG7MMXJ6"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1019741082/"
+    }
+   ]
+  },
+  {
+   "title": "I WANNA 罠?",
+   "kind": "Single",
+   "date": "2023-08-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5cUdH3PrCI4qwIw7oyyoAp"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1696883764"
+    }
+   ]
+  },
+  {
+   "title": "いとしさ",
+   "kind": "Single",
+   "date": "2023-07-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4qGnhoSSXAoNITqTqlnyHd"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1692142311"
+    }
+   ]
+  },
+  {
+   "title": "Jam",
+   "kind": "Single",
+   "date": "2023-04-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/jam-single/1680507982"
+    }
+   ]
+  },
+  {
+   "title": "LOVEBIRDS",
+   "kind": "Single",
+   "date": "2023-02-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/62btGm0Kjc8bIvyT71euDJ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1668769160"
+    }
+   ]
+  },
+  {
+   "title": "Little Woman",
+   "kind": "Album",
+   "date": "2022-03-30",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4MOwIbt4OSBrLRGw4Bmhu6"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1613347156"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/301293967"
+    }
+   ]
+  },
+  {
+   "title": "ダージリン (Bousi Studio Remix)",
+   "kind": "Single",
+   "date": "2022-02-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%80%E3%83%BC%E3%82%B8%E3%83%AA%E3%83%B3-bousi-studio-remix-single/1605572300"
+    }
+   ]
+  },
+  {
+   "title": "How many",
+   "kind": "Single",
+   "date": "2021-10-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/how-many-single/1586753211"
+    }
+   ]
+  },
+  {
+   "title": "ヴィーナス (Cover)",
+   "kind": "Single",
+   "date": "2021-06-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%B4%E3%82%A3%E3%83%BC%E3%83%8A%E3%82%B9-cover-single/1572762120"
+    }
+   ]
+  },
+  {
+   "title": "HOLIDAY (feat. Michael Kaneko)",
+   "kind": "Single",
+   "date": "2021-06-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/holiday-feat-michael-kaneko-single/1567216044"
+    }
+   ]
+  },
+  {
+   "title": "ダージリン",
+   "kind": "Single",
+   "date": "2021-03-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%80%E3%83%BC%E3%82%B8%E3%83%AA%E3%83%B3-single/1552614295"
+    }
+   ]
+  },
+  {
+   "title": "遠回り",
+   "kind": "Single",
+   "date": "2021-02-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%81%A0%E5%9B%9E%E3%82%8A-single/1548079726"
+    }
+   ]
+  },
+  {
+   "title": "IN ANY WAY",
+   "kind": "Album",
+   "date": "2020-06-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/in-any-way/1515239510"
+    }
+   ]
+  },
+  {
+   "title": "甘い涙",
+   "kind": "Single",
+   "date": "2020-04-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%94%98%E3%81%84%E6%B6%99-single/1509238988"
+    }
+   ]
+  },
+  {
+   "title": "ムーンライト (feat. 七尾旅人)",
+   "kind": "Single",
+   "date": "2020-03-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%A0%E3%83%BC%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%88-feat-%E4%B8%83%E5%B0%BE%E6%97%85%E4%BA%BA-single/1502965345"
+    }
+   ]
+  },
+  {
+   "title": "Eternal My Room",
+   "kind": "Single",
+   "date": "2019-12-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/eternal-my-room-single/1491462580"
+    }
+   ]
+  },
+  {
+   "title": "無重力",
+   "kind": "Single",
+   "date": "2019-10-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%84%A1%E9%87%8D%E5%8A%9B-single/1484334294"
+    }
+   ]
+  },
+  {
+   "title": "いかれたBABY",
+   "kind": "Single",
+   "date": "2018-11-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%84%E3%81%8B%E3%82%8C%E3%81%9Fbaby-single/1535627666"
+    }
+   ]
+  },
+  {
+   "title": "unify",
+   "kind": "EP",
+   "date": "2018-09-05",
+   "links": []
+  },
+  {
+   "title": "Real Love (Kai Takahashi Remix)",
+   "kind": "Single",
+   "date": "2018-05-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/real-love-kai-takahashi-remix-single/1383592946"
+    }
+   ]
+  },
+  {
+   "title": "見えない糸 (STUTS remix)",
+   "kind": "Single",
+   "date": "2018-03-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%A6%8B%E3%81%88%E3%81%AA%E3%81%84%E7%B3%B8-stuts-remix-single/1357511068"
+    }
+   ]
+  },
+  {
+   "title": "アロエの花 (tofubeats remix)",
+   "kind": "Single",
+   "date": "2018-02-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A2%E3%83%AD%E3%82%A8%E3%81%AE%E8%8A%B1-tofubeats-remix-single/1348802048"
+    }
+   ]
+  },
+  {
+   "title": "見えない糸 ~Never Be The Lonely One~",
+   "kind": "Single",
+   "date": "2017-10-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%A6%8B%E3%81%88%E3%81%AA%E3%81%84%E7%B3%B8-never-be-the-lonely-one-single/1297835264"
+    }
+   ]
+  },
+  {
+   "title": "アロエの花",
+   "kind": "Single",
+   "date": "2017-09-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A2%E3%83%AD%E3%82%A8%E3%81%AE%E8%8A%B1-single/1280278342"
+    }
+   ]
+  },
+  {
+   "title": "Real Love",
+   "kind": "Single",
+   "date": "2017-08-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/real-love-single/1270101773"
+    }
+   ]
+  },
+  {
+   "title": "TRUE ROMANCE",
+   "kind": "Album",
+   "date": "2016-07-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7zcKjuLUT5iRpD9GiUVznN"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000314058/"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/true-romance-single/1652015118"
+    }
+   ]
+  },
+  {
+   "title": "目覚めのラブソング",
+   "kind": "Single",
+   "date": "2016-05-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%9B%AE%E8%A6%9A%E3%82%81%E3%81%AE%E3%83%A9%E3%83%96%E3%82%BD%E3%83%B3%E3%82%B0-single/1111506341"
+    }
+   ]
+  },
+  {
+   "title": "LIP NOISE",
+   "kind": "EP",
+   "date": "2015-03-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lip-noise-ep/969906358"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://ohiramizuki.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/mimimizukin"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/mizuki_ohira/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/ohiramizukidesu"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCYj1vfjF9bDTwuHHiz_sUNw"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/969906359"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/467086/"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/14161011"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%AF%94%E8%89%AF%E7%91%9E%E5%B8%8C"
+  }
+ ],
+ "updated": "2026-12-18",
+ "apple_tried": "2026-12-18",
+ "apple_ids": [
+  969906359
+ ],
+ "tracks": {
+  "6839062012": [
+   "揺れる明日"
+  ],
+  "6811756940": [
+   "うるわしいはじまり"
+  ],
+  "1856121125": [
+   "YAWARAKAI HOME",
+   "ねねねねね、",
+   "No No No",
+   "So It's Not Too Late",
+   "CURVE",
+   "Tell Me Why",
+   "How are you feeling?",
+   "あいこが続いたみたいな",
+   "夜を縫って",
+   "YAWARAKAI HOME (Strings Refrain by Asano Mekaru)",
+   "ねねねねね、 (Kan Sano Remix)",
+   "So It’s Not Too Late (Yusuke Saint Laurent Remix)",
+   "No No No (Daisuke Kazaoka Remix)",
+   "How are you feeling? (1Co.INR Remix)",
+   "Tell Me Why (34423 Remix)",
+   "Setting Up",
+   "ねねねねね、 (Acoustic Demo ver.)",
+   "CURVE (Acoustic Demo ver.)",
+   "So It’s Not Too Late (Acoustic Demo ver.)",
+   "あいこが続いたみたいな (Acoustic Demo ver.)"
+  ],
+  "1793041603": [
+   "YAWARAKAI HOME",
+   "ねねねねね、",
+   "No No No",
+   "So It's Not Too Late",
+   "CURVE",
+   "Tell Me Why",
+   "How are you feeling?",
+   "あいこが続いたみたいな",
+   "夜を縫って"
+  ],
+  "1777164428": [
+   "How are you feeling?"
+  ],
+  "1705881096": [
+   "1000 Lovesongs I Don’t Like",
+   "理想の沼 (feat. CHICO CARLITO)",
+   "I WANNA 罠?",
+   "いとしさ",
+   "LOVEBIRDS",
+   "TRUE ROMANCE",
+   "Jam",
+   "まあるい心",
+   "BYE BYE & HELLO",
+   "HOWLING LOVE (Room Ver.)"
+  ],
+  "1703626130": [
+   "理想の沼 (feat. CHICO CARLITO)"
+  ],
+  "1696883764": [
+   "I WANNA 罠?"
+  ],
+  "1692142311": [
+   "いとしさ"
+  ],
+  "1680507982": [
+   "Jam"
+  ],
+  "1668769160": [
+   "LOVEBIRDS"
+  ],
+  "1613347156": [
+   "33歳のエンディングノート",
+   "遠回り",
+   "ダージリン",
+   "HOLIDAY (feat. Michael Kaneko)",
+   "How many",
+   "NIGHT LINE",
+   "見えないブルー",
+   "見えないブルー (SUGAR HILLS REMIX)",
+   "ダージリン (Bousi Studio Remix アルバム・ヴァージョン)"
+  ],
+  "1605572300": [
+   "ダージリン (Bousi Studio Remix)"
+  ],
+  "1586753211": [
+   "How many"
+  ],
+  "1572762120": [
+   "ヴィーナス (Cover)"
+  ],
+  "1567216044": [
+   "HOLIDAY (feat. Michael Kaneko)"
+  ],
+  "1552614295": [
+   "ダージリン"
+  ],
+  "1548079726": [
+   "遠回り"
+  ],
+  "1515239510": [
+   "Eternal My Room",
+   "甘い涙",
+   "無重力",
+   "SAIHATE",
+   "RESCUE",
+   "In a small lake",
+   "ムーンライト (feat. 七尾旅人)",
+   "いかれたBABY",
+   "ミントアイス",
+   "からまる (feat. 大比良瑞希)",
+   "Somewhere",
+   "Real Love (熊井吾郎Remix)"
+  ],
+  "1509238988": [
+   "甘い涙"
+  ],
+  "1502965345": [
+   "ムーンライト (feat. 七尾旅人)"
+  ],
+  "1491462580": [
+   "Eternal My Room"
+  ],
+  "1484334294": [
+   "無重力"
+  ],
+  "1535627666": [
+   "いかれたBABY"
+  ],
+  "1383592946": [
+   "Real Love (Kai Takahashi remix)"
+  ],
+  "1357511068": [
+   "見えない糸 (STUTS remix)"
+  ],
+  "1348802048": [
+   "アロエの花 (tofubeats remix)"
+  ],
+  "1297835264": [
+   "見えない糸 ~Never Be The Lonely One~"
+  ],
+  "1280278342": [
+   "アロエの花"
+  ],
+  "1270101773": [
+   "Real Love"
+  ],
+  "1652015118": [
+   "TRUE ROMANCE"
+  ],
+  "1111506341": [
+   "目覚めのラブソング"
+  ],
+  "969906358": [
+   "Sunday Monday",
+   "Love Love Love",
+   "Back Mirror",
+   "Love Love Love (Remix by SFLATno.5)",
+   "Back Mirror (Lost Weekend Ver.)"
+  ]
+ },
+ "album_names": {
+  "6839062012": "揺れる明日",
+  "6811756940": "うるわしいはじまり",
+  "1856121125": "",
+  "1793041603": "",
+  "1777164428": "",
+  "1705881096": "",
+  "1703626130": "理想の沼 (feat. CHICO CARLITO)",
+  "1696883764": "I WANNA 罠?",
+  "1692142311": "いとしさ",
+  "1680507982": "",
+  "1668769160": "",
+  "1613347156": "",
+  "1605572300": "ダージリン (Bousi Studio Remix)",
+  "1586753211": "",
+  "1572762120": "ヴィーナス (Cover)",
+  "1567216044": "",
+  "1552614295": "ダージリン",
+  "1548079726": "遠回り",
+  "1515239510": "",
+  "1509238988": "甘い涙",
+  "1502965345": "ムーンライト (feat. 七尾旅人)",
+  "1491462580": "",
+  "1484334294": "無重力",
+  "1535627666": "いかれたBABY",
+  "1383592946": "",
+  "1357511068": "見えない糸 (STUTS remix)",
+  "1348802048": "アロエの花 (tofubeats remix)",
+  "1297835264": "見えない糸 ~Never Be The Lonely One~",
+  "1280278342": "アロエの花",
+  "1270101773": "",
+  "1652015118": "",
+  "1111506341": "目覚めのラブソング",
+  "969906358": ""
+ },
+ "bands": [],
+ "credits": {
+  "works": {
+   "いとしさ": {
+    "マスタリング": [
+     "木村健太郎"
+    ]
+   }
+  },
+  "songs": {
+   "いとしさ": {
+    "編曲": [
+     "butaji",
+     "大比良瑞希"
+    ],
+    "ミックス": [
+     "奥田泰次"
+    ],
+    "プロデュース": [
+     "butaji"
+    ],
+    "録音": [
+     "塚田耕司"
+    ],
+    "作曲": [
+     "butaji"
+    ],
+    "作詞": [
+     "butaji"
+    ]
+   },
+   "holiday": {
+    "編曲": [
+     "Michael Kaneko"
+    ],
+    "作曲": [
+     "Michael Kaneko",
+     "大比良瑞希"
+    ],
+    "作詞": [
+     "大比良瑞希",
+     "田中秀典"
+    ]
+   },
+   "遠回り": {
+    "編曲": [
+     "Shin Sakiura"
+    ],
+    "作曲": [
+     "大比良瑞希"
+    ],
+    "作詞": [
+     "大比良瑞希",
+     "田中秀典"
+    ]
+   },
+   "33歳のエンディングノート": {
+    "編曲": [
+     "小島裕規"
+    ],
+    "作曲": [
+     "小島裕規",
+     "大比良瑞希"
+    ],
+    "作詞": [
+     "大比良瑞希",
+     "田中秀典"
+    ]
+   },
+   "からまる": {
+    "作曲": [
+     "KERENMI"
+    ],
+    "作詞": [
+     "田中秀典"
+    ]
+   },
+   "trueromance": {
+    "編曲": [
+     "中村泰輔",
+     "大比良瑞希"
+    ],
+    "作曲": [
+     "中村泰輔"
+    ],
+    "作詞": [
+     "micca"
+    ]
+   },
+   "iwanna罠": {
+    "編曲": [
+     "小川翔",
+     "大比良瑞希"
+    ],
+    "プロデュース": [
+     "小川翔"
+    ],
+    "作曲": [
+     "小川翔",
+     "大比良瑞希"
+    ],
+    "作詞": [
+     "大比良瑞希"
+    ]
+   },
+   "理想の沼": {
+    "編曲": [
+     "CHICO CARLITO",
+     "中村泰輔",
+     "大比良瑞希"
+    ],
+    "ミックス": [
+     "染野拓"
+    ],
+    "録音": [
+     "染野拓"
+    ],
+    "作曲": [
+     "中村泰輔",
+     "大比良瑞希"
+    ],
+    "作詞": [
+     "CHICO CARLITO",
+     "大比良瑞希"
+    ]
+   },
+   "lovebirds": {
+    "編曲": [
+     "中村泰輔",
+     "大比良瑞希"
+    ],
+    "作曲": [
+     "中村泰輔"
+    ],
+    "作詞": [
+     "micca"
+    ]
+   },
+   "見えないブルーsugarhillsremix": {
+    "編曲": [
+     "伊藤修平"
+    ],
+    "作曲": [
+     "大比良瑞希"
+    ],
+    "作詞": [
+     "根津まなみ"
+    ]
+   },
+   "ダージリンbousistudioremixアルバムヴァージョン": {
+    "編曲": [
+     "野村帽子"
+    ],
+    "作曲": [
+     "野村帽子",
+     "大比良瑞希",
+     "ZIN"
+    ],
+    "作詞": [
+     "大比良瑞希",
+     "田中秀典"
+    ]
+   },
+   "nightline": {
+    "編曲": [
+     "me-mai"
+    ],
+    "作曲": [
+     "大比良瑞希"
+    ],
+    "作詞": [
+     "大比良瑞希",
+     "田中秀典"
+    ]
+   },
+   "ダージリンアルバムヴァージョン": {
+    "編曲": [
+     "野村帽子"
+    ],
+    "作曲": [
+     "野村帽子",
+     "大比良瑞希",
+     "ZIN"
+    ],
+    "作詞": [
+     "大比良瑞希",
+     "田中秀典"
+    ]
+   },
+   "見えないブルー": {
+    "編曲": [
+     "伊藤修平"
+    ],
+    "作曲": [
+     "大比良瑞希"
+    ],
+    "作詞": [
+     "根津まなみ"
+    ]
+   },
+   "howmany": {
+    "編曲": [
+     "井上惇志"
+    ],
+    "作曲": [
+     "井上惇志",
+     "大比良瑞希"
+    ],
+    "作詞": [
+     "根津まなみ"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "木村健太郎": "5ce46fc9-f742-44dc-9632-e3a23a9db0bf",
+  "butaji": "682afb1f-e6c9-4d9f-b820-9ba7a593f018",
+  "大比良瑞希": "40e0546a-9359-4d1f-b085-bebbbc8ac46c",
+  "奥田泰次": "f03d8284-20d4-435d-87cf-58be61438b37",
+  "塚田耕司": "8c79024d-0bf6-4f8e-92b4-8205ccec5e5c",
+  "Michael Kaneko": "1b13f9d4-1cd6-4221-b4d1-864c179d97ed",
+  "田中秀典": "66961e30-ef67-4ea3-b652-566f2a93fa02",
+  "Shin Sakiura": "a0ac8a93-61b3-4242-b937-d937cc4fce2d",
+  "小島裕規": "8e8786a3-c0ed-48ff-aca7-dda62b307db8",
+  "KERENMI": "2000ac77-5baa-4d6c-a5f7-2332ae668d45",
+  "中村泰輔": "6d3a645f-bae4-4593-bfe0-99777d9bd60b",
+  "micca": "8bfb8cf4-8870-4200-ba78-83990e6a11bb",
+  "小川翔": "2a25b031-2e35-40cd-84cc-3abd0c79a416",
+  "CHICO CARLITO": "503b0813-6e52-457f-ab11-e0360e4d70a9",
+  "染野拓": "33984221-8aad-4c1b-a359-dbeba0d47c60",
+  "伊藤修平": "a2233dbf-78b0-4e75-8323-4fcbb3111386",
+  "根津まなみ": "0e9df10c-691e-40ab-ab98-01fc4a44dee7",
+  "野村帽子": "2a24c232-0e2b-43eb-930e-62a4e62790d1",
+  "ZIN": "84c4b589-df6c-4f54-9f52-67948cafb343",
+  "me-mai": "b7b61aba-84d4-4295-889a-c6baf7069a61",
+  "井上惇志": "8f3a90d2-29da-43a4-9cff-327a3ab7470c"
+ },
+ "credits_tried": "2026-12-18",
+ "deezer_tried": "2026-12-18",
+ "deezer_id": 14161011,
+ "jp_titles": {
+  "2023-09-13": "理想の沼 (feat. CHICO CARLITO)",
+  "2023-08-02": "I WANNA 罠?",
+  "2023-07-05": "いとしさ",
+  "2022-02-09": "ダージリン (Bousi Studio Remix)",
+  "2021-03-03": "ダージリン",
+  "2021-02-03": "遠回り",
+  "2020-04-29": "甘い涙",
+  "2020-03-25": "ムーンライト (feat. 七尾旅人)",
+  "2019-10-25": "無重力"
+ },
+ "icon": "https://cdn-images.dzcdn.net/images/artist/f0e68150817f1d105b29f81fe3aa1122/250x250-000000-80-0-0.jpg"
+}

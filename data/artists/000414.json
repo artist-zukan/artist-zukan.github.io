@@ -1,0 +1,610 @@
+{
+ "id": 414,
+ "added": "2026-12-18",
+ "genres": [
+  "ssw"
+ ],
+ "qid": "Q24866382",
+ "submitted_links": [],
+ "fixed": {
+  "name": "Leola"
+ },
+ "mbid": "957f9d6d-2e8a-42f2-8b5c-3446f76e34fb",
+ "name": "Leola",
+ "roma": "Leola",
+ "kana": "レオラ",
+ "pref": null,
+ "releases": [
+  {
+   "title": "Under the Sunset",
+   "kind": "Single",
+   "date": "2025-08-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/under-the-sunset-single/1827218565"
+    }
+   ]
+  },
+  {
+   "title": "Chamomile",
+   "kind": "Album",
+   "date": "2025-03-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/chamomile-ep/1798861427"
+    }
+   ]
+  },
+  {
+   "title": "RED",
+   "kind": "Single",
+   "date": "2025-02-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/red-single/1793487566"
+    }
+   ]
+  },
+  {
+   "title": "夏のせい",
+   "kind": "Single",
+   "date": "2024-08-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0PooFRnHyGMGIMyqfOIP5c"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1760081792"
+    }
+   ]
+  },
+  {
+   "title": "雨予報",
+   "kind": "Single",
+   "date": "2024-04-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2a9423z8EdHQ5IVBe9KD2w"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1739554361"
+    }
+   ]
+  },
+  {
+   "title": "ただいま feat. EXILE NESMITH",
+   "kind": "Single",
+   "date": "2023-12-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%9F%E3%81%A0%E3%81%84%E3%81%BE-feat-exile-nesmith-single/1719580333"
+    }
+   ]
+  },
+  {
+   "title": "GIFT",
+   "kind": "Single",
+   "date": "2022-03-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/gift-single/1612013673"
+    }
+   ]
+  },
+  {
+   "title": "Shiroi Page No Nakani / Asaga Kuruyouni",
+   "kind": "Single",
+   "date": "2020-11-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shiroi-page-no-nakani-asaga-kuruyouni-single/1536633075"
+    }
+   ]
+  },
+  {
+   "title": "Naimononedari / Lucky Me",
+   "kind": "Single",
+   "date": "2020-09-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/naimononedari-lucky-me-single/1530842459"
+    }
+   ]
+  },
+  {
+   "title": "ふたり (feat. JAY'ED)",
+   "kind": "Single",
+   "date": "2020-07-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%B5%E3%81%9F%E3%82%8A-feat-jayed-single/1535634532"
+    }
+   ]
+  },
+  {
+   "title": "ふたり",
+   "kind": "Single",
+   "date": "2020-07-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%B5%E3%81%9F%E3%82%8A-feat-jayed-single/1520322473?uo=4"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366462975/"
+    }
+   ]
+  },
+  {
+   "title": "海風",
+   "kind": "Single",
+   "date": "2019-10-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B5%B7%E9%A2%A8-single/1535631378"
+    }
+   ]
+  },
+  {
+   "title": "Things change but not all",
+   "kind": "Album",
+   "date": "2019-08-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/things-change-but-not-all/1538108901"
+    }
+   ]
+  },
+  {
+   "title": "WINTER SESSION 2018/12/23",
+   "kind": "Single",
+   "date": "2019-07-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/winter-session-2018-12-23-single/1535630209"
+    }
+   ]
+  },
+  {
+   "title": "Alright!",
+   "kind": "Single",
+   "date": "2019-06-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/alright-single/1535630058"
+    }
+   ]
+  },
+  {
+   "title": "After the Rain (feat. FUKI)",
+   "kind": "Single",
+   "date": "2019-05-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/after-the-rain-feat-fuki-single/1535629719"
+    }
+   ]
+  },
+  {
+   "title": "After the Rain",
+   "kind": "Single",
+   "date": "2019-05-31",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7unAK7NnYnn88np1kQlUgu"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000100/AIXX01556B00Z_48/"
+    }
+   ]
+  },
+  {
+   "title": "STAY BEAUTIFUL",
+   "kind": "Single",
+   "date": "2019-04-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/stay-beautiful-single/1535628910"
+    }
+   ]
+  },
+  {
+   "title": "キミが好きで、、、",
+   "kind": "Single",
+   "date": "2018-12-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AD%E3%83%9F%E3%81%8C%E5%A5%BD%E3%81%8D%E3%81%A7-single/1535627639"
+    }
+   ]
+  },
+  {
+   "title": "Kissing",
+   "kind": "Single",
+   "date": "2018-09-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kissing-single/1535626711"
+    }
+   ]
+  },
+  {
+   "title": "Love, Life & Laughter",
+   "kind": "EP",
+   "date": "2018-08-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-life-laughter/1538106479"
+    }
+   ]
+  },
+  {
+   "title": "Sunshine & Happiness",
+   "kind": "Single",
+   "date": "2018-06-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sunshine-happiness-single/1535625653"
+    }
+   ]
+  },
+  {
+   "title": "Puzzle",
+   "kind": "Single",
+   "date": "2018-02-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1338999412"
+    }
+   ]
+  },
+  {
+   "title": "Hello! My Name Is Leola.",
+   "kind": "Album",
+   "date": "2017-07-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hello-my-name-is-leola/1538105159"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366320596/"
+    }
+   ]
+  },
+  {
+   "title": "コイセヨワタシ。 / Mr.Right",
+   "kind": "Single",
+   "date": "2017-06-28",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1YNds92f8iU1z8zBgtNJIC"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1538101195"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366316933/"
+    }
+   ]
+  },
+  {
+   "title": "PREMIUM STUDIO SESSION on 23/11/2016",
+   "kind": "EP",
+   "date": "2017-06-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/premium-studio-session-on-23-11-2016-ep/1535623560"
+    }
+   ]
+  },
+  {
+   "title": "Let it fly 〜X’mas version〜/I & I",
+   "kind": "Single",
+   "date": "2016-12-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/let-it-fly-xmas-version-i-i-single/1535622896"
+    }
+   ]
+  },
+  {
+   "title": "I & I",
+   "kind": "Single",
+   "date": "2016-11-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1173406617"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366287363/"
+    }
+   ]
+  },
+  {
+   "title": "I & I アニメサイズ",
+   "kind": "Single",
+   "date": "2016-10-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-i-%E3%82%A2%E3%83%8B%E3%83%A1%E3%82%B5%E3%82%A4%E3%82%BA-single/1535622820"
+    }
+   ]
+  },
+  {
+   "title": "Let it Fly",
+   "kind": "Single",
+   "date": "2016-08-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/let-it-fly-ep/1538099943"
+    }
+   ]
+  },
+  {
+   "title": "Rainbow",
+   "kind": "Single",
+   "date": "2016-04-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1103561270"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174ffff9449cb67e02f352228f5",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.leolalala.com/"
+  },
+  {
+   "type": "blog",
+   "url": "http://leola-official.tumblr.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/Leola_official"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/leola_official/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@leolaofficial"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/837141059708140"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/5WpHAEOowRK9peCx0CIdMy"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/495566455"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/1592513"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/Leola"
+  }
+ ],
+ "updated": "2026-12-18",
+ "tracks": {
+  "1827218565": [
+   "Under The Sunset",
+   "Under The Sunset (Instrumental)"
+  ],
+  "1798861427": [
+   "Chamomile",
+   "夏のせい",
+   "My Other Side",
+   "雨予報",
+   "RED",
+   "ただいま feat. EXILE NESMITH"
+  ],
+  "1793487566": [
+   "RED"
+  ],
+  "1760081792": [
+   "夏のせい"
+  ],
+  "1739554361": [
+   "雨予報"
+  ],
+  "1719580333": [
+   "ただいま feat. EXILE NESMITH"
+  ],
+  "1612013673": [
+   "GIFT"
+  ],
+  "1536633075": [
+   "白いページの中に",
+   "朝が来るように"
+  ],
+  "1530842459": [
+   "ないものねだり",
+   "Lucky Me"
+  ],
+  "1535634532": [
+   "ふたり (feat. JAY'ED)"
+  ],
+  "1520322473": [],
+  "1535631378": [
+   "海風"
+  ],
+  "1538108901": [
+   "Intro",
+   "Alright!",
+   "Sunshine & Happiness",
+   "After the Rain (feat. FUKI)",
+   "SUNNY DAY",
+   "RIDE ON TIME 2019 STUDIO SESSION",
+   "Magic Clap (Album ver.)",
+   "Puzzle",
+   "キミが好きで、、、",
+   "Kissing",
+   "STAY BEAUTIFUL",
+   "ヒカリ",
+   "Commentary by Leola"
+  ],
+  "1535630209": [
+   "Let it fly -LINE LIVE WINTER SESSION-",
+   "キミが好きで、、、",
+   "Just a Love song -LINE LIVE WINTER SESSION-"
+  ],
+  "1535630058": [
+   "Alright!"
+  ],
+  "1535629719": [
+   "After the Rain (feat. FUKI)"
+  ],
+  "1535628910": [
+   "STAY BEAUTIFUL"
+  ],
+  "1535627639": [
+   "キミが好きで、、、"
+  ],
+  "1535626711": [
+   "Kissing"
+  ],
+  "1538106479": [
+   "Magic Clap",
+   "RIDE ON TIME",
+   "Sunshine & Happiness",
+   "Just a Love song",
+   "Beautiful day",
+   "Let it fly remixed by Kai Takahashi from LUCKY TAPES",
+   "Commentary by Leola"
+  ],
+  "1535625653": [
+   "Sunshine & Happiness"
+  ],
+  "1338999412": [],
+  "1538105159": [
+   "Sunshine+Voice",
+   "Summer time",
+   "Let it fly",
+   "コイセヨワタシ。",
+   "Your melody...",
+   "It's a \"New Day\"",
+   "Rainbow",
+   "Mr.Right",
+   "I believe",
+   "I & I",
+   "The way",
+   "Hello, My name is..."
+  ],
+  "1538101195": [
+   "コイセヨワタシ。",
+   "Mr.Right",
+   "PREMIUM STUDIO SESSION on 23/11/2016",
+   "コイセヨワタシ。instrumental",
+   "Mr.Right instrumental"
+  ],
+  "1535623560": [
+   "Summer time(LINE LIVE PREMIUM STUDIO SESSION)",
+   "Rainbow(LINE LIVE PREMIUM STUDIO SESSION)",
+   "I believe(LINE LIVE PREMIUM STUDIO SESSION)",
+   "It's a \"New Day\"(LINE LIVE PREMIUM STUDIO SESSION)",
+   "Let it fly(LINE LIVE PREMIUM STUDIO SESSION)",
+   "I & I(LINE LIVE PREMIUM STUDIO SESSION)"
+  ],
+  "1535622896": [
+   "Let it fly 〜X’mas version〜",
+   "I & I",
+   "Let it fly"
+  ],
+  "1173406617": [],
+  "1535622820": [
+   "I & I アニメサイズ"
+  ],
+  "1538099943": [
+   "Let it fly",
+   "I believe",
+   "It's a \"New Day\"",
+   "Let it fly instrumental (Instrumental)",
+   "I believe instrumental (Instrumental)",
+   "It's a \"New Day\" instrumental (Instrumental)"
+  ],
+  "1103561270": []
+ },
+ "album_names": {
+  "1827218565": "",
+  "1798861427": "",
+  "1793487566": "",
+  "1760081792": "夏のせい",
+  "1739554361": "雨予報",
+  "1719580333": "ただいま feat. EXILE NESMITH",
+  "1612013673": "",
+  "1536633075": "白いページの中に / 朝が来るように",
+  "1530842459": "ないものねだり / Lucky Me",
+  "1535634532": "ふたり (feat. JAY'ED)",
+  "1520322473": "",
+  "1535631378": "海風",
+  "1538108901": "",
+  "1535630209": "",
+  "1535630058": "",
+  "1535629719": "",
+  "1535628910": "",
+  "1535627639": "キミが好きで、、、",
+  "1535626711": "",
+  "1538106479": "",
+  "1535625653": "",
+  "1338999412": "",
+  "1538105159": "",
+  "1538101195": "コイセヨワタシ。 / Mr.Right",
+  "1535623560": "",
+  "1535622896": "",
+  "1173406617": "",
+  "1535622820": "I & I アニメサイズ",
+  "1538099943": "",
+  "1103561270": ""
+ },
+ "deezer_tried": "2026-12-18",
+ "deezer_id": 1592513,
+ "jp_titles": {}
+}

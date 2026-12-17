@@ -1,0 +1,1697 @@
+{
+ "id": 421,
+ "added": "2026-12-18",
+ "genres": [
+  "band"
+ ],
+ "qid": "Q1366445",
+ "submitted_links": [],
+ "fixed": {
+  "name": "スピッツ"
+ },
+ "mbid": "0550993e-ddec-468e-b05f-da81bf6f7694",
+ "name": "スピッツ",
+ "roma": "Spitz",
+ "kana": "すぴっつ",
+ "pref": null,
+ "releases": [
+  {
+   "title": "kettle",
+   "kind": "Album",
+   "date": "2026-11-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6NWKcj82F5EDqqxNh4J68Z"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/6826973471"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00881061790020/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/1149636321"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/580179719"
+    }
+   ]
+  },
+  {
+   "title": "キツネノボタン",
+   "kind": "Single",
+   "date": "2026-11-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5ZWZs7v1E6ivypdPz6QMuK"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00881061790792/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/1130558701"
+    }
+   ]
+  },
+  {
+   "title": "Unknown Thread",
+   "kind": "Single",
+   "date": "2026-08-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4VC9eBVetDJVqwfdGxGb35"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/6793888333"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/1042682322"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/548034831"
+    }
+   ]
+  },
+  {
+   "title": "CYCLE HIT PLAYLIST 2025→1991 Spitz Debut 35th Limited-time Edition",
+   "kind": "Album",
+   "date": "2026-03-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cycle-hit-playlist-2025-1991-spitz-debut-35th-limited/1886812544"
+    }
+   ]
+  },
+  {
+   "title": "灯を護る",
+   "kind": "Single",
+   "date": "2025-10-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1841799444"
+    }
+   ]
+  },
+  {
+   "title": "Protect the Light",
+   "kind": "Single",
+   "date": "2025-10-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/protect-the-light-single/1841799444"
+    }
+   ]
+  },
+  {
+   "title": "Yasashii Spitz A Secret Session In Obihiro",
+   "kind": "Album",
+   "date": "2024-06-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yasashii-spitz-a-secret-session-in-obihiro/1750477923"
+    }
+   ]
+  },
+  {
+   "title": "ひみつスタジオ",
+   "kind": "Album",
+   "date": "2023-05-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5u95y591xPiCFY3UI5gHqY"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1683240533"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/439652967"
+    }
+   ]
+  },
+  {
+   "title": "Himitsu Studio",
+   "kind": "Album",
+   "date": "2023-05-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/himitsu-studio/1683240533"
+    }
+   ]
+  },
+  {
+   "title": "美しい鰭",
+   "kind": "Single",
+   "date": "2023-04-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1680093743"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/425868177"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/287341399"
+    }
+   ]
+  },
+  {
+   "title": "Beautiful Fin",
+   "kind": "Single",
+   "date": "2023-04-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/beautiful-fin-single/1680093743"
+    }
+   ]
+  },
+  {
+   "title": "大好物",
+   "kind": "Single",
+   "date": "2021-11-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1591132589"
+    }
+   ]
+  },
+  {
+   "title": "Daikoubutsu",
+   "kind": "Single",
+   "date": "2021-11-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/daikoubutsu-single/1591132589"
+    }
+   ]
+  },
+  {
+   "title": "Kachoufuugetsuplus",
+   "kind": "Album",
+   "date": "2021-09-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kachoufuugetsuplus/1585118599"
+    }
+   ]
+  },
+  {
+   "title": "紫の夜を越えて",
+   "kind": "Single",
+   "date": "2021-03-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1557601781"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602435765839/"
+    }
+   ]
+  },
+  {
+   "title": "Murasakinoyoruwokoete",
+   "kind": "Single",
+   "date": "2021-03-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/murasakinoyoruwokoete-single/1557601781"
+    }
+   ]
+  },
+  {
+   "title": "猫ちぐら",
+   "kind": "Single",
+   "date": "2020-06-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1518186559"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602507313807/"
+    }
+   ]
+  },
+  {
+   "title": "Nekochigura",
+   "kind": "Single",
+   "date": "2020-06-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nekochigura-single/1518186559"
+    }
+   ]
+  },
+  {
+   "title": "見っけ",
+   "kind": "Album",
+   "date": "2019-10-09",
+   "links": []
+  },
+  {
+   "title": "Mikke",
+   "kind": "Album",
+   "date": "2019-10-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mikke/1481480802"
+    }
+   ]
+  },
+  {
+   "title": "優しいあの子",
+   "kind": "Single",
+   "date": "2019-06-19",
+   "links": []
+  },
+  {
+   "title": "Yasashii Anoko",
+   "kind": "Single",
+   "date": "2019-06-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yasashii-anoko-single/1466912192"
+    }
+   ]
+  },
+  {
+   "title": "CYCLE HIT 2006-2017 Spitz Complete Single Collection",
+   "kind": "Album",
+   "date": "2017-07-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cycle-hit-2006-2017-spitz-complete-single-collection/1440880515"
+    }
+   ]
+  },
+  {
+   "title": "CYCLE HIT 1991-2017 Spitz Complete Single Collection -30th Anniversary BOX-",
+   "kind": "Album",
+   "date": "2017-07-05",
+   "links": []
+  },
+  {
+   "title": "醒めない",
+   "kind": "Album",
+   "date": "2016-07-27",
+   "links": []
+  },
+  {
+   "title": "Samenai",
+   "kind": "Album",
+   "date": "2016-07-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/samenai/1440793037"
+    }
+   ]
+  },
+  {
+   "title": "Minato",
+   "kind": "Single",
+   "date": "2016-04-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/minato-single/1445031062"
+    }
+   ]
+  },
+  {
+   "title": "みなと",
+   "kind": "Single",
+   "date": "2016-04-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1102597060"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00600406698001/"
+    }
+   ]
+  },
+  {
+   "title": "THE GREAT JAMBOREE 2014 “FESTIVARENA” 日本武道館",
+   "kind": "Album",
+   "date": "2016-01-01",
+   "links": []
+  },
+  {
+   "title": "Yukikaze",
+   "kind": "Single",
+   "date": "2015-04-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yukikaze-single/985835017"
+    }
+   ]
+  },
+  {
+   "title": "愛のことば",
+   "kind": "Single",
+   "date": "2014-07-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4RglB2mO1caFF9dAoHphdf"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1444897723"
+    }
+   ]
+  },
+  {
+   "title": "Ai No Kotoba (2014 Mix)",
+   "kind": "Single",
+   "date": "2014-07-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ai-no-kotoba-2014-mix-single/1444897723"
+    }
+   ]
+  },
+  {
+   "title": "小さな生き物",
+   "kind": "Album",
+   "date": "2013-09-11",
+   "links": []
+  },
+  {
+   "title": "Chiisanaikimono",
+   "kind": "Album",
+   "date": "2013-09-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/chiisanaikimono/1440793012"
+    }
+   ]
+  },
+  {
+   "title": "さらさら / 僕はきっと旅に出る",
+   "kind": "Single",
+   "date": "2013-05-15",
+   "links": []
+  },
+  {
+   "title": "Sarasara / Bokuhakittotabinideru",
+   "kind": "Single",
+   "date": "2013-05-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sarasara-bokuhakittotabinideru-single/1444894186"
+    }
+   ]
+  },
+  {
+   "title": "おるたな",
+   "kind": "Album",
+   "date": "2012-02-01",
+   "links": []
+  },
+  {
+   "title": "Orutana",
+   "kind": "Album",
+   "date": "2012-02-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/orutana/1440765607"
+    }
+   ]
+  },
+  {
+   "title": "とげまる20102011",
+   "kind": "Album",
+   "date": "2011-12-21",
+   "links": []
+  },
+  {
+   "title": "とげまる",
+   "kind": "Album",
+   "date": "2010-10-27",
+   "links": []
+  },
+  {
+   "title": "Togemaru",
+   "kind": "Album",
+   "date": "2010-10-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/togemaru/1440657092"
+    }
+   ]
+  },
+  {
+   "title": "シロクマ / ビギナー",
+   "kind": "Single",
+   "date": "2010-09-29",
+   "links": []
+  },
+  {
+   "title": "Shirokuma / Beginner",
+   "kind": "Single",
+   "date": "2010-09-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shirokuma-beginner-single/1482234143"
+    }
+   ]
+  },
+  {
+   "title": "つぐみ",
+   "kind": "Single",
+   "date": "2010-06-23",
+   "links": []
+  },
+  {
+   "title": "Tsugumi",
+   "kind": "Single",
+   "date": "2010-06-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tsugumi-single/1482234272"
+    }
+   ]
+  },
+  {
+   "title": "JAMBOREE TOUR 2009 〜さざなみOTRカスタム at さいたまスーパーアリーナ〜",
+   "kind": "Album",
+   "date": "2009-11-04",
+   "links": []
+  },
+  {
+   "title": "君は太陽",
+   "kind": "Single",
+   "date": "2009-08-26",
+   "links": []
+  },
+  {
+   "title": "Kimi Wa Taiyou",
+   "kind": "Single",
+   "date": "2009-08-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kimi-wa-taiyou-single/1444266850"
+    }
+   ]
+  },
+  {
+   "title": "若葉",
+   "kind": "Single",
+   "date": "2008-11-05",
+   "links": []
+  },
+  {
+   "title": "Wakaba",
+   "kind": "Single",
+   "date": "2008-11-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/wakaba-single/1445040952"
+    }
+   ]
+  },
+  {
+   "title": "さざなみCD",
+   "kind": "Album",
+   "date": "2007-10-10",
+   "links": []
+  },
+  {
+   "title": "Sazanami Cd",
+   "kind": "Album",
+   "date": "2007-10-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sazanami-cd/1440661194"
+    }
+   ]
+  },
+  {
+   "title": "群青",
+   "kind": "Single",
+   "date": "2007-08-01",
+   "links": []
+  },
+  {
+   "title": "Gunjyou (Ultramarine)",
+   "kind": "Single",
+   "date": "2007-08-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/gunjyou-ultramarine-single/1445041335"
+    }
+   ]
+  },
+  {
+   "title": "ルキンフォー",
+   "kind": "Single",
+   "date": "2007-04-18",
+   "links": []
+  },
+  {
+   "title": "Lookin' For",
+   "kind": "Single",
+   "date": "2007-04-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lookin-for-single/1445050966"
+    }
+   ]
+  },
+  {
+   "title": "魔法のコトバ",
+   "kind": "Single",
+   "date": "2006-07-12",
+   "links": []
+  },
+  {
+   "title": "Mahouno Kotoba",
+   "kind": "Single",
+   "date": "2006-07-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mahouno-kotoba-single/1445041117"
+    }
+   ]
+  },
+  {
+   "title": "CYCLE HIT 1997-2005 Spitz Complete Single Collection",
+   "kind": "Album",
+   "date": "2006-03-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6GIlUDPdLxPLpPfVJvIwgJ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1440893414"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/440334177"
+    }
+   ]
+  },
+  {
+   "title": "CYCLE HIT 1991-1997 Spitz Complete Single Collection",
+   "kind": "Album",
+   "date": "2006-03-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cycle-hit-1991-1997-spitz-complete-single-collection/1440863443"
+    }
+   ]
+  },
+  {
+   "title": "春の歌 / テクテク",
+   "kind": "Single",
+   "date": "2005-04-20",
+   "links": []
+  },
+  {
+   "title": "スーベニア",
+   "kind": "Album",
+   "date": "2005-01-12",
+   "links": []
+  },
+  {
+   "title": "Souvenir",
+   "kind": "Album",
+   "date": "2005-01-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/souvenir/1440738536"
+    }
+   ]
+  },
+  {
+   "title": "正夢",
+   "kind": "Single",
+   "date": "2004-11-10",
+   "links": []
+  },
+  {
+   "title": "色色衣",
+   "kind": "Album",
+   "date": "2004-03-17",
+   "links": []
+  },
+  {
+   "title": "スターゲイザー",
+   "kind": "Single",
+   "date": "2004-01-21",
+   "links": []
+  },
+  {
+   "title": "Iroirogoromo",
+   "kind": "Album",
+   "date": "2004-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/iroirogoromo/1440784802"
+    }
+   ]
+  },
+  {
+   "title": "三日月ロック",
+   "kind": "Album",
+   "date": "2002-09-11",
+   "links": []
+  },
+  {
+   "title": "Mikaduki Rock",
+   "kind": "Album",
+   "date": "2002-09-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mikaduki-rock/1440618806"
+    }
+   ]
+  },
+  {
+   "title": "水色の街",
+   "kind": "Single",
+   "date": "2002-08-07",
+   "links": []
+  },
+  {
+   "title": "ハネモノ",
+   "kind": "Single",
+   "date": "2002-08-07",
+   "links": []
+  },
+  {
+   "title": "さわって・変わって",
+   "kind": "Single",
+   "date": "2001-12-12",
+   "links": []
+  },
+  {
+   "title": "夢追い虫",
+   "kind": "Single",
+   "date": "2001-10-11",
+   "links": []
+  },
+  {
+   "title": "遥か",
+   "kind": "Single",
+   "date": "2001-05-16",
+   "links": []
+  },
+  {
+   "title": "ハヤブサ",
+   "kind": "Album",
+   "date": "2000-07-26",
+   "links": []
+  },
+  {
+   "title": "Hayabusa",
+   "kind": "Album",
+   "date": "2000-07-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hayabusa/1440655458"
+    }
+   ]
+  },
+  {
+   "title": "メモリーズ/放浪カモメはどこまでも",
+   "kind": "Single",
+   "date": "2000-06-21",
+   "links": []
+  },
+  {
+   "title": "Memories / Hourou Kamomewa Dokomademo",
+   "kind": "Single",
+   "date": "2000-06-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/memories-hourou-kamomewa-dokomademo-single/1445149701"
+    }
+   ]
+  },
+  {
+   "title": "ホタル",
+   "kind": "Single",
+   "date": "2000-04-26",
+   "links": []
+  },
+  {
+   "title": "RECYCLE Greatest Hits of SPITZ",
+   "kind": "Album",
+   "date": "1999-12-15",
+   "links": []
+  },
+  {
+   "title": "流れ星",
+   "kind": "Single",
+   "date": "1999-04-28",
+   "links": []
+  },
+  {
+   "title": "花鳥風月",
+   "kind": "Album",
+   "date": "1999-03-25",
+   "links": []
+  },
+  {
+   "title": "99ep",
+   "kind": "EP",
+   "date": "1999-01-01",
+   "links": []
+  },
+  {
+   "title": "楓/スピカ",
+   "kind": "Single",
+   "date": "1998-07-07",
+   "links": []
+  },
+  {
+   "title": "フェイクファー",
+   "kind": "Album",
+   "date": "1998-03-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5ZBM9scaALwFaVODbGmPMc"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1440649306"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/440310497"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/178268842"
+    }
+   ]
+  },
+  {
+   "title": "Fake Fur",
+   "kind": "Album",
+   "date": "1998-03-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fake-fur/1440649306"
+    }
+   ]
+  },
+  {
+   "title": "冷たい頬/謝々!",
+   "kind": "Single",
+   "date": "1998-03-18",
+   "links": []
+  },
+  {
+   "title": "運命の人",
+   "kind": "Single",
+   "date": "1997-11-27",
+   "links": []
+  },
+  {
+   "title": "夢じゃない",
+   "kind": "Single",
+   "date": "1997-04-23",
+   "links": []
+  },
+  {
+   "title": "スカーレット",
+   "kind": "Single",
+   "date": "1997-01-29",
+   "links": []
+  },
+  {
+   "title": "旅人",
+   "kind": "Single",
+   "date": "1996-11-25",
+   "links": []
+  },
+  {
+   "title": "インディゴ地平線",
+   "kind": "Album",
+   "date": "1996-10-23",
+   "links": []
+  },
+  {
+   "title": "Indigo Chiheisen",
+   "kind": "Album",
+   "date": "1996-10-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/indigo-chiheisen/1440746376"
+    }
+   ]
+  },
+  {
+   "title": "渚",
+   "kind": "Single",
+   "date": "1996-09-09",
+   "links": []
+  },
+  {
+   "title": "チェリー",
+   "kind": "Single",
+   "date": "1996-04-10",
+   "links": []
+  },
+  {
+   "title": "ハチミツ",
+   "kind": "Album",
+   "date": "1995-09-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4mz1WjnsW88FxFfvtrfIAd"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1440745865"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/440315397"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/178268786"
+    }
+   ]
+  },
+  {
+   "title": "Hachimitsu",
+   "kind": "Album",
+   "date": "1995-09-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hachimitsu/1440745865"
+    }
+   ]
+  },
+  {
+   "title": "涙がキラリ☆",
+   "kind": "Single",
+   "date": "1995-07-07",
+   "links": []
+  },
+  {
+   "title": "ロビンソン",
+   "kind": "Single",
+   "date": "1995-04-05",
+   "links": []
+  },
+  {
+   "title": "スパイダー",
+   "kind": "Single",
+   "date": "1994-10-26",
+   "links": []
+  },
+  {
+   "title": "空の飛び方",
+   "kind": "Album",
+   "date": "1994-09-21",
+   "links": []
+  },
+  {
+   "title": "Soranotobikata",
+   "kind": "Album",
+   "date": "1994-09-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/soranotobikata/1440778533"
+    }
+   ]
+  },
+  {
+   "title": "青い車",
+   "kind": "Single",
+   "date": "1994-07-20",
+   "links": []
+  },
+  {
+   "title": "空も飛べるはず",
+   "kind": "Single",
+   "date": "1994-04-25",
+   "links": []
+  },
+  {
+   "title": "君が思い出になる前に",
+   "kind": "Single",
+   "date": "1993-10-25",
+   "links": []
+  },
+  {
+   "title": "Crispy!",
+   "kind": "Album",
+   "date": "1993-09-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/crispy/1443132154"
+    }
+   ]
+  },
+  {
+   "title": "裸のままで",
+   "kind": "Single",
+   "date": "1993-07-25",
+   "links": []
+  },
+  {
+   "title": "日なたの窓に憧れて",
+   "kind": "Single",
+   "date": "1992-11-26",
+   "links": []
+  },
+  {
+   "title": "惑星のかけら",
+   "kind": "Album",
+   "date": "1992-09-26",
+   "links": []
+  },
+  {
+   "title": "Hoshinokakera",
+   "kind": "Album",
+   "date": "1992-09-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hoshinokakera/1442812434"
+    }
+   ]
+  },
+  {
+   "title": "惑星のかけら",
+   "kind": "Single",
+   "date": "1992-08-26",
+   "links": []
+  },
+  {
+   "title": "オーロラになれなかった人のために",
+   "kind": "EP",
+   "date": "1992-04-25",
+   "links": []
+  },
+  {
+   "title": "Auroraninarenakattahitonotameni",
+   "kind": "EP",
+   "date": "1992-04-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/auroraninarenakattahitonotameni-ep/1443136777"
+    }
+   ]
+  },
+  {
+   "title": "名前をつけてやる",
+   "kind": "Album",
+   "date": "1991-11-25",
+   "links": []
+  },
+  {
+   "title": "Namaewotsuketeyaru",
+   "kind": "Album",
+   "date": "1991-11-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/namaewotsuketeyaru/1440647452"
+    }
+   ]
+  },
+  {
+   "title": "魔女旅に出る",
+   "kind": "Single",
+   "date": "1991-10-25",
+   "links": []
+  },
+  {
+   "title": "夏の魔物",
+   "kind": "Single",
+   "date": "1991-06-25",
+   "links": []
+  },
+  {
+   "title": "ヒバリのこころ",
+   "kind": "Single",
+   "date": "1991-03-25",
+   "links": []
+  },
+  {
+   "title": "スピッツ",
+   "kind": "Album",
+   "date": "1991-03-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1443091248"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/440315837"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/178268734"
+    }
+   ]
+  },
+  {
+   "title": "Spitz",
+   "kind": "Album",
+   "date": "1991-03-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/spitz/1443091248"
+    }
+   ]
+  },
+  {
+   "title": "ヒバリのこころ",
+   "kind": "EP",
+   "date": "1990-03-21",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174fded2c310e4f9076225aa75a",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://spitz-web.com"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/spitzmobile"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/spitz__1987/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCEAOVoVVtVBhcn7vLIQIkDA"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/5kjGRHClVacSyllOUqU1S0"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/74456960"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/10657/"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/1083008"
+  },
+  {
+   "type": "tidal",
+   "url": "https://tidal.com/artist/29082892"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%94%E3%83%83%E3%83%84_%28%E3%83%90%E3%83%B3%E3%83%89%29"
+  }
+ ],
+ "updated": "2026-12-18",
+ "tracks": {
+  "6826973471": [
+   "ちっちゃな無敵",
+   "サプール",
+   "見知らぬ糸",
+   "夢でも会おうね",
+   "変なトモダチ",
+   "カラフル",
+   "破る歌",
+   "逸脱希望サバイバー",
+   "キツネノボタン",
+   "パンゲア",
+   "灯を護る",
+   "kettle",
+   "萌黄色"
+  ],
+  "6793888333": [
+   "見知らぬ糸"
+  ],
+  "1886812544": [],
+  "1841799444": [
+   "灯を護る"
+  ],
+  "1750477923": [
+   "つぐみ (a secret session in Obihiro)",
+   "冷たい頬 (a secret session in Obihiro)",
+   "ハヤテ (a secret session in Obihiro)",
+   "今 (a secret session in Obihiro)",
+   "Holiday (a secret session in Obihiro)",
+   "空も飛べるはず (a secret session in Obihiro)",
+   "漣 (a secret session in Obihiro)",
+   "優しいあの子 (a secret session in Obihiro)",
+   "夕焼け (a secret session in Obihiro)",
+   "雪風 (a secret session in Obihiro)",
+   "大好物 (a secret session in Obihiro)",
+   "未来コオロギ (a secret session in Obihiro)",
+   "ガーベラ (a secret session in Obihiro)",
+   "名前をつけてやる (a secret session in Obihiro)",
+   "運命の人 (a secret session in Obihiro)"
+  ],
+  "1683240533": [
+   "i-O(修理のうた)",
+   "跳べ",
+   "大好物",
+   "美しい鰭",
+   "さびしくなかった",
+   "オバケのロックバンド",
+   "手鞠",
+   "未来未来",
+   "紫の夜を越えて",
+   "Sandie",
+   "ときめきpart1",
+   "讃歌",
+   "めぐりめぐって"
+  ],
+  "1680093743": [
+   "美しい鰭",
+   "祈りはきっと",
+   "アケホノ"
+  ],
+  "1591132589": [
+   "大好物"
+  ],
+  "1585118599": [
+   "流れ星",
+   "愛のしるし",
+   "スピカ",
+   "旅人",
+   "俺のすべて",
+   "猫になりたい",
+   "心の底から",
+   "マーメイド",
+   "コスモス",
+   "野生のチューリップ",
+   "鳥になって",
+   "ヒバリのこころ (インディーズ Version)",
+   "トゲトゲの木",
+   "353号線のうた",
+   "恋のうた (インディーズ Version)",
+   "おっぱい",
+   "死にもの狂いのカゲロウを見ていた"
+  ],
+  "1557601781": [
+   "紫の夜を越えて"
+  ],
+  "1518186559": [
+   "猫ちぐら"
+  ],
+  "1481480802": [
+   "見っけ",
+   "優しいあの子",
+   "ありがとさん",
+   "ラジオデイズ",
+   "花と虫",
+   "ブービー",
+   "快速",
+   "YM71D",
+   "はぐれ狼",
+   "まがった僕のしっぽ",
+   "初夏の日",
+   "ヤマブキ"
+  ],
+  "1466912192": [
+   "優しいあの子",
+   "悪役"
+  ],
+  "1440880515": [
+   "魔法のコトバ",
+   "ルキンフォー",
+   "群青",
+   "若葉",
+   "君は太陽",
+   "つぐみ",
+   "シロクマ",
+   "タイム・トラベル",
+   "さらさら",
+   "愛のことば",
+   "雪風",
+   "みなと",
+   "ヘビーメロウ",
+   "歌ウサギ",
+   "1987→"
+  ],
+  "1440793037": [
+   "醒めない",
+   "みなと",
+   "子グマ!子グマ!",
+   "コメット",
+   "ナサケモノ",
+   "グリーン",
+   "SJ",
+   "ハチの針",
+   "モニャモニャ",
+   "ガラクタ",
+   "ヒビスクス",
+   "ブチ",
+   "雪風",
+   "こんにちは"
+  ],
+  "1445031062": [
+   "みなと",
+   "ガラクタ"
+  ],
+  "1102597060": [],
+  "985835017": [
+   "雪風"
+  ],
+  "1444897723": [
+   "愛のことば"
+  ],
+  "1440793012": [
+   "未来コオロギ",
+   "小さな生き物",
+   "りありてぃ",
+   "ランプ",
+   "オパビニア",
+   "さらさら",
+   "野生のポルカ",
+   "scat",
+   "エンドロールには早すぎる",
+   "遠吠えシャッフル",
+   "スワン",
+   "潮騒ちゃん",
+   "僕はきっと旅に出る"
+  ],
+  "1444894186": [
+   "さらさら",
+   "僕はきっと旅に出る"
+  ],
+  "1440765607": [
+   "リコリス",
+   "さすらい",
+   "ラクガキ王国",
+   "14番目の月 (おるたな Mix)",
+   "三日月ロック その3",
+   "タイム・トラベル",
+   "夕焼け",
+   "まもるさん",
+   "初恋に捧ぐ",
+   "テクテク",
+   "シャララ",
+   "12月の雨の日",
+   "さよなら大好きな人",
+   "オケラ"
+  ],
+  "1440657092": [
+   "ビギナー",
+   "探検隊",
+   "シロクマ",
+   "恋する凡人",
+   "つぐみ",
+   "新月",
+   "花の写真",
+   "幻のドラゴン",
+   "TRABANT",
+   "聞かせてよ",
+   "えにし",
+   "若葉",
+   "どんどどん",
+   "君は太陽"
+  ],
+  "1482234143": [
+   "シロクマ",
+   "ビギナー"
+  ],
+  "1482234272": [
+   "つぐみ",
+   "花の写真"
+  ],
+  "1444266850": [
+   "君は太陽",
+   "オケラ"
+  ],
+  "1445040952": [
+   "若葉",
+   "まもるさん"
+  ],
+  "1440661194": [
+   "僕のギター",
+   "桃",
+   "群青",
+   "Na・de・Na・deボーイ",
+   "ルキンフォー",
+   "不思議",
+   "点と点",
+   "P",
+   "魔法のコトバ",
+   "トビウオ",
+   "ネズミの進化",
+   "漣",
+   "砂漠の花"
+  ],
+  "1445041335": [
+   "群青",
+   "夕焼け"
+  ],
+  "1445050966": [
+   "ルキンフォー",
+   "ラクガキ王国"
+  ],
+  "1445041117": [
+   "魔法のコトバ",
+   "シャララ"
+  ],
+  "1440893414": [
+   "夢じゃない",
+   "運命の人",
+   "冷たい頬",
+   "楓",
+   "流れ星",
+   "ホタル",
+   "メモリーズ",
+   "遥か",
+   "夢追い虫",
+   "さわって・変わって",
+   "ハネモノ",
+   "水色の街",
+   "スターゲイザー",
+   "正夢",
+   "春の歌"
+  ],
+  "1440863443": [
+   "ヒバリのこころ",
+   "夏の魔物",
+   "魔女旅に出る",
+   "惑星のかけら",
+   "日なたの窓に憧れて",
+   "裸のままで",
+   "君が思い出になる前に",
+   "空も飛べるはず",
+   "青い車",
+   "スパイダー",
+   "ロビンソン",
+   "涙がキラリ☆",
+   "チェリー",
+   "渚",
+   "スカーレット"
+  ],
+  "1440738536": [
+   "春の歌",
+   "ありふれた人生",
+   "甘ったれクリーチャー",
+   "優しくなりたいな",
+   "ナンプラー日和",
+   "正夢",
+   "ほのほ",
+   "ワタリ",
+   "恋のはじまり",
+   "自転車",
+   "テイタム・オニール",
+   "会いに行くよ",
+   "みそか"
+  ],
+  "1440784802": [
+   "スターゲイザー",
+   "ハイファイ・ローファイ",
+   "稲穂",
+   "魚",
+   "ムーンライト",
+   "メモリーズ",
+   "青春生き残りゲーム",
+   "SUGINAMI MELODY",
+   "船乗り",
+   "春夏ロケット",
+   "孫悟空",
+   "大宮サンセット",
+   "夢追い虫",
+   "僕はジェット"
+  ],
+  "1440618806": [
+   "夜を駆ける",
+   "水色の街",
+   "さわって・変わって",
+   "ミカンズのテーマ",
+   "ババロア",
+   "ローテク・ロマンティカ",
+   "ハネモノ",
+   "海を見に行こう",
+   "エスカルゴ",
+   "遥か (album mix)",
+   "ガーベラ",
+   "旅の途中",
+   "けもの道"
+  ],
+  "1440655458": [
+   "今",
+   "放浪カモメはどこまでも (album mix)",
+   "いろは",
+   "さらばユニヴァース",
+   "甘い手",
+   "HOLIDAY",
+   "8823",
+   "宇宙虫",
+   "ハートが帰らない",
+   "ホタル",
+   "メモリーズ・カスタム",
+   "俺の赤い星",
+   "ジュテーム?",
+   "アカネ"
+  ],
+  "1445149701": [
+   "メモリーズ",
+   "放浪カモメはどこまでも"
+  ],
+  "1440649306": [
+   "エトランゼ",
+   "センチメンタル",
+   "冷たい頬",
+   "運命の人 (Album Version)",
+   "仲良し",
+   "楓",
+   "スーパーノヴァ",
+   "ただ春を待つ",
+   "謝々!",
+   "ウィリー",
+   "スカーレット (Album Version)",
+   "フェイクファー"
+  ],
+  "1440746376": [
+   "花泥棒",
+   "初恋クレイジー",
+   "インディゴ地平線",
+   "渚",
+   "ハヤテ",
+   "ナナへの気持ち",
+   "虹を越えて",
+   "バニーガール",
+   "ほうき星",
+   "マフラーマン",
+   "夕陽が笑う、君も笑う",
+   "チェリー"
+  ],
+  "1440745865": [
+   "ハチミツ",
+   "涙がキラリ☆",
+   "歩き出せ、クローバー",
+   "ルナルナ",
+   "愛のことば",
+   "トンガリ ’95",
+   "あじさい通り",
+   "ロビンソン",
+   "Y",
+   "グラスホッパー",
+   "君と暮らせたら"
+  ],
+  "1440778533": [
+   "たまご",
+   "スパイダー",
+   "空も飛べるはず(Album Version)",
+   "迷子の兵隊",
+   "恋は夕暮れ",
+   "不死身のビーナス",
+   "ラズベリー",
+   "ヘチマの花",
+   "ベビーフェイス",
+   "青い車",
+   "サンシャイン"
+  ],
+  "1443132154": [
+   "クリスピー",
+   "夏が終わる",
+   "裸のままで",
+   "君が思い出になる前に",
+   "ドルフィン・ラヴ",
+   "夢じゃない",
+   "君だけを",
+   "タイムトラベラー",
+   "多摩川",
+   "黒い翼"
+  ],
+  "1442812434": [
+   "惑星のかけら",
+   "ハニーハニー",
+   "僕の天使マリ",
+   "オーバードライブ",
+   "アパート",
+   "シュラフ",
+   "白い炎",
+   "波のり",
+   "日なたの窓に憧れて",
+   "ローランダー、空へ",
+   "リコシェ号"
+  ],
+  "1443136777": [
+   "魔法",
+   "田舎の生活",
+   "ナイフ",
+   "海ねこ",
+   "涙"
+  ],
+  "1440647452": [
+   "ウサギのバイク",
+   "日曜日",
+   "名前をつけてやる",
+   "鈴虫を飼う",
+   "ミーコとギター",
+   "プール",
+   "胸に咲いた黄色い花",
+   "待ちあわせ",
+   "あわ",
+   "恋のうた",
+   "魔女旅に出る"
+  ],
+  "1443091248": [
+   "ニノウデの世界",
+   "海とピンク",
+   "ビー玉",
+   "五千光年の夢",
+   "月に帰る",
+   "テレビ",
+   "タンポポ",
+   "死神の岬へ",
+   "トンビ飛べなかった",
+   "夏の魔物",
+   "うめぼし",
+   "ヒバリのこころ"
+  ]
+ },
+ "album_names": {
+  "6826973471": "",
+  "6793888333": "見知らぬ糸",
+  "1886812544": "",
+  "1841799444": "灯を護る",
+  "1750477923": "劇場版 優しいスピッツ a secret session in Obihiro",
+  "1683240533": "ひみつスタジオ",
+  "1680093743": "美しい鰭",
+  "1591132589": "大好物",
+  "1585118599": "花鳥風月+",
+  "1557601781": "紫の夜を越えて",
+  "1518186559": "猫ちぐら",
+  "1481480802": "見っけ",
+  "1466912192": "優しいあの子",
+  "1440880515": "",
+  "1440793037": "醒めない",
+  "1445031062": "みなと",
+  "1102597060": "",
+  "985835017": "雪風",
+  "1444897723": "愛のことば",
+  "1440793012": "小さな生き物",
+  "1444894186": "さらさら/僕はきっと旅に出る",
+  "1440765607": "おるたな",
+  "1440657092": "とげまる",
+  "1482234143": "シロクマ/ビギナー",
+  "1482234272": "つぐみ",
+  "1444266850": "君は太陽",
+  "1445040952": "若葉",
+  "1440661194": "さざなみCD",
+  "1445041335": "群青",
+  "1445050966": "ルキンフォー",
+  "1445041117": "魔法のコトバ",
+  "1440893414": "",
+  "1440863443": "",
+  "1440738536": "スーベニア",
+  "1440784802": "色色衣",
+  "1440618806": "三日月ロック",
+  "1440655458": "ハヤブサ",
+  "1445149701": "メモリーズ/放浪カモメはどこまでも",
+  "1440649306": "フェイクファー",
+  "1440746376": "インディゴ地平線",
+  "1440745865": "ハチミツ",
+  "1440778533": "空の飛び方",
+  "1443132154": "",
+  "1442812434": "惑星のかけら",
+  "1443136777": "オーロラになれなかった人のために",
+  "1440647452": "名前をつけてやる",
+  "1443091248": "スピッツ"
+ },
+ "deezer_tried": "2026-12-18",
+ "deezer_id": 1083008,
+ "jp_titles": {}
+}

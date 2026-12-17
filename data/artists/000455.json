@@ -1,0 +1,336 @@
+{
+ "id": 455,
+ "added": "2026-12-18",
+ "genres": [
+  "ssw"
+ ],
+ "works": [
+  "lonely...",
+  "Promise",
+  "Rainy",
+  "ワスレナグサ"
+ ],
+ "submitted_links": [
+  {
+   "type": "official",
+   "url": "https://yume-official.jp/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/singer_YuMe"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/yume_sing/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@singer_yume"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UC989FPs0Bq_NvIosqYMvJyg"
+  }
+ ],
+ "fixed": {
+  "name": "YuMe",
+  "kana": "ゆめ",
+  "pref": "大阪府"
+ },
+ "name": "YuMe",
+ "kana": "ゆめ",
+ "pref": "大阪府",
+ "apple_ids": [
+  1568931064
+ ],
+ "releases": [
+  {
+   "title": "The Space You Left",
+   "kind": "Single",
+   "date": "2026-11-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-space-you-left-single/6837832863"
+    }
+   ]
+  },
+  {
+   "title": "Osmanthus",
+   "kind": "Single",
+   "date": "2026-09-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/osmanthus-single/6812635914"
+    }
+   ]
+  },
+  {
+   "title": "What U Wanna Do",
+   "kind": "Single",
+   "date": "2026-01-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/what-u-wanna-do-single/1868026748"
+    }
+   ]
+  },
+  {
+   "title": "Wedding Bell",
+   "kind": "Single",
+   "date": "2025-12-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/wedding-bell-single/1863383475"
+    }
+   ]
+  },
+  {
+   "title": "Night Flower",
+   "kind": "Single",
+   "date": "2025-08-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/night-flower-single/1834849981"
+    }
+   ]
+  },
+  {
+   "title": "Complex",
+   "kind": "Single",
+   "date": "2025-04-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/complex-single/1807444622"
+    }
+   ]
+  },
+  {
+   "title": "Lonely... (Sped Up)",
+   "kind": "Single",
+   "date": "2024-12-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lonely-sped-up-single/1784901366"
+    }
+   ]
+  },
+  {
+   "title": "Fake Love",
+   "kind": "Single",
+   "date": "2024-08-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fake-love-single/1761543339"
+    }
+   ]
+  },
+  {
+   "title": "Full Bright",
+   "kind": "Single",
+   "date": "2024-04-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/full-bright-single/1739054023"
+    }
+   ]
+  },
+  {
+   "title": "Light Snow",
+   "kind": "Single",
+   "date": "2024-03-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/light-snow-single/1735115988"
+    }
+   ]
+  },
+  {
+   "title": "Promise",
+   "kind": "Album",
+   "date": "2023-09-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/promise/1705269139"
+    }
+   ]
+  },
+  {
+   "title": "To the Sky (Vo Remix)",
+   "kind": "Single",
+   "date": "2023-06-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/to-the-sky-vo-remix-single/1690110643"
+    }
+   ]
+  },
+  {
+   "title": "Look At Us Now! (feat. Blue Rosez)",
+   "kind": "Single",
+   "date": "2022-06-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/look-at-us-now-feat-blue-rosez-single/1630345569"
+    }
+   ]
+  },
+  {
+   "title": "Wimpy Dreamer",
+   "kind": "Album",
+   "date": "2020-03-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/wimpy-dreamer/1664329170"
+    }
+   ]
+  },
+  {
+   "title": "Rainy",
+   "kind": "Single",
+   "date": "2020-03-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rainy-single/1569376020"
+    }
+   ]
+  },
+  {
+   "title": "Lonely...",
+   "kind": "Single",
+   "date": "2020-03-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lonely-single/1570407857"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "https://yume-official.jp/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/singer_YuMe"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/yume_sing/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@singer_yume"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UC989FPs0Bq_NvIosqYMvJyg"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1568931064"
+  }
+ ],
+ "updated": "2026-12-18",
+ "tracks": {
+  "6837832863": [
+   "空白"
+  ],
+  "6812635914": [
+   "キンモクセイ"
+  ],
+  "1868026748": [
+   "what U wanna do"
+  ],
+  "1863383475": [
+   "Wedding Bell"
+  ],
+  "1834849981": [
+   "夜花"
+  ],
+  "1807444622": [
+   "COMPLEX"
+  ],
+  "1784901366": [
+   "lonely... (Sped Up)"
+  ],
+  "1761543339": [
+   "Fake love"
+  ],
+  "1739054023": [
+   "FULL BRIGHT"
+  ],
+  "1735115988": [
+   "アワユキ"
+  ],
+  "1705269139": [
+   "走れ、夢",
+   "D・O・W",
+   "もう一度",
+   "君なんて",
+   "薄桃色",
+   "Rainy (Piano ballade)",
+   "Summer Time",
+   "相棒",
+   "ワスレナグサ",
+   "Promise"
+  ],
+  "1690110643": [
+   "君のいる空へ (Vo Remix)"
+  ],
+  "1630345569": [
+   "Look At Us Now! (feat. Blue rosez)"
+  ],
+  "1664329170": [
+   "TOP",
+   "fightsong",
+   "My boy",
+   "オモイビト",
+   "君のいる空へ",
+   "Have a nice day!",
+   "未完成Story",
+   "弱虫Dreamer"
+  ],
+  "1569376020": [
+   "Rainy"
+  ],
+  "1570407857": [
+   "lonely..."
+  ]
+ },
+ "album_names": {
+  "6837832863": "空白",
+  "6812635914": "キンモクセイ",
+  "1868026748": "",
+  "1863383475": "",
+  "1834849981": "夜花",
+  "1807444622": "",
+  "1784901366": "",
+  "1761543339": "",
+  "1739054023": "",
+  "1735115988": "アワユキ",
+  "1705269139": "",
+  "1690110643": "君のいる空へ (Vo Remix)",
+  "1630345569": "",
+  "1664329170": "弱虫Dreamer",
+  "1569376020": "",
+  "1570407857": ""
+ },
+ "deezer_tried": "2026-12-18"
+}

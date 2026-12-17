@@ -1,0 +1,415 @@
+{
+ "id": 429,
+ "added": "2026-12-18",
+ "genres": [
+  "ssw"
+ ],
+ "qid": "Q529432",
+ "submitted_links": [],
+ "fixed": {
+  "name": "浅川マキ"
+ },
+ "mbid": "2d16719b-d1c2-4b0e-a7cf-8d10567aa4aa",
+ "passed": true,
+ "name": "浅川マキ",
+ "roma": "Maki Asakawa",
+ "kana": "あさかわ マキ",
+ "pref": "石川県",
+ "releases": [
+  {
+   "title": "Maki Asakawa",
+   "kind": "Album",
+   "date": "2015-09",
+   "links": []
+  },
+  {
+   "title": "Single Collection",
+   "kind": "Album",
+   "date": "2011-06-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1S7Y45EMuSAnNrRLeekWjr"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/720499031"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/53618352"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/200427640"
+    }
+   ]
+  },
+  {
+   "title": "浅川マキライヴ 夜",
+   "kind": "Album",
+   "date": "2011-01-19",
+   "links": []
+  },
+  {
+   "title": "Long Good-bye",
+   "kind": "Album",
+   "date": "2010-10-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/long-good-bye/720577490"
+    }
+   ]
+  },
+  {
+   "title": "DARKNESS IV",
+   "kind": "Album",
+   "date": "2007-02-13",
+   "links": []
+  },
+  {
+   "title": "闇のなかに置き去りにして-BLACKにGOOD LUCK-",
+   "kind": "Album",
+   "date": "1998-11-26",
+   "links": []
+  },
+  {
+   "title": "DARKNESS III",
+   "kind": "Album",
+   "date": "1997-11-19",
+   "links": []
+  },
+  {
+   "title": "DARKNESS II",
+   "kind": "Album",
+   "date": "1996-12-21",
+   "links": []
+  },
+  {
+   "title": "こんな風に過ぎて行くのなら",
+   "kind": "Album",
+   "date": "1996-06-26",
+   "links": []
+  },
+  {
+   "title": "DARKNESS I",
+   "kind": "Album",
+   "date": "1995-08-30",
+   "links": []
+  },
+  {
+   "title": "黒い空間",
+   "kind": "Album",
+   "date": "1994-12-21",
+   "links": []
+  },
+  {
+   "title": "BLACK-ブラックにグッドラック",
+   "kind": "Album",
+   "date": "1991-02-20",
+   "links": []
+  },
+  {
+   "title": "Stranger's Touch",
+   "kind": "Album",
+   "date": "1989-12-13",
+   "links": []
+  },
+  {
+   "title": "夜のカーニバル",
+   "kind": "Album",
+   "date": "1989-04-26",
+   "links": []
+  },
+  {
+   "title": "Nothing at all to lose",
+   "kind": "Album",
+   "date": "1988-12-02",
+   "links": []
+  },
+  {
+   "title": "幻の女たち",
+   "kind": "Album",
+   "date": "1988-05-25",
+   "links": []
+  },
+  {
+   "title": "UNDERGROUND",
+   "kind": "Album",
+   "date": "1987-12-25",
+   "links": []
+  },
+  {
+   "title": "こぼれる黄金の砂",
+   "kind": "Album",
+   "date": "1987-02-25",
+   "links": []
+  },
+  {
+   "title": "アメリカの夜",
+   "kind": "Album",
+   "date": "1986-03-01",
+   "links": []
+  },
+  {
+   "title": "SOME YEARS PARST",
+   "kind": "Album",
+   "date": "1985-02-21",
+   "links": []
+  },
+  {
+   "title": "幻の男たち",
+   "kind": "Album",
+   "date": "1983-12-01",
+   "links": []
+  },
+  {
+   "title": "WHO’S KNOCKING ON MY DOOR",
+   "kind": "Album",
+   "date": "1983-08-01",
+   "links": []
+  },
+  {
+   "title": "CAT NAP",
+   "kind": "Album",
+   "date": "1982-10-21",
+   "links": []
+  },
+  {
+   "title": "My Man",
+   "kind": "Album",
+   "date": "1982-02-21",
+   "links": []
+  },
+  {
+   "title": "ONE",
+   "kind": "Album",
+   "date": "1980-04-05",
+   "links": []
+  },
+  {
+   "title": "寂しい日々",
+   "kind": "Album",
+   "date": "1978-12-01",
+   "links": []
+  },
+  {
+   "title": "流れを渡る",
+   "kind": "Album",
+   "date": "1977-03-05",
+   "links": []
+  },
+  {
+   "title": "灯ともし頃",
+   "kind": "Album",
+   "date": "1976-03-05",
+   "links": []
+  },
+  {
+   "title": "MAKI VI",
+   "kind": "Album",
+   "date": "1974-12-20",
+   "links": []
+  },
+  {
+   "title": "裏窓",
+   "kind": "Album",
+   "date": "1973-11-05",
+   "links": []
+  },
+  {
+   "title": "Maki Live",
+   "kind": "Album",
+   "date": "1972-03-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/maki-live/1443116680"
+    }
+   ]
+  },
+  {
+   "title": "LIVE",
+   "kind": "Album",
+   "date": "1972-03-05",
+   "links": []
+  },
+  {
+   "title": "ブルー・スピリット・ブルース",
+   "kind": "Album",
+   "date": "1972",
+   "links": []
+  },
+  {
+   "title": "MAKI II",
+   "kind": "Album",
+   "date": "1971",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/maki-ii/1443281425"
+    }
+   ]
+  },
+  {
+   "title": "浅川マキの世界",
+   "kind": "Album",
+   "date": "1970-09-05",
+   "links": []
+  },
+  {
+   "title": "Asakawa Maki No Sekai",
+   "kind": "Album",
+   "date": "1970-09-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/asakawa-maki-no-sekai/1443465175"
+    }
+   ]
+  },
+  {
+   "title": "東京挽歌 / アーメン・ジロー",
+   "kind": "Single",
+   "date": "1967-04-05",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "https://www.universal-music.co.jp/asakawa-maki/"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/391660263"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/4897574"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E6%B5%85%E5%B7%9D%E3%83%9E%E3%82%AD"
+  }
+ ],
+ "updated": "2026-12-18",
+ "apple_tried": "2026-12-18",
+ "apple_ids": [
+  391660263
+ ],
+ "tracks": {
+  "720499031": [
+   "夜が明けたら",
+   "かもめ",
+   "ちっちゃな時から",
+   "ふしあわせという名の猫",
+   "港の彼岸花",
+   "赤い橋",
+   "少年",
+   "めくら花",
+   "こんな風に過ぎて行くのなら",
+   "さかみち",
+   "裏窓",
+   "翔べないカラス",
+   "夕凪のとき",
+   "それはスポット・ライトではない",
+   "マイ・マン",
+   "ちょっと長い関係のブルース",
+   "こころ隠して",
+   "むかし",
+   "コントロール",
+   "時代に合わせて呼吸をする積りはない",
+   "見えないカメラ",
+   "アメリカの夜"
+  ],
+  "720577490": [
+   "夜が明けたら (Album Version)",
+   "ちっちゃな時から (1971 Live at 紀伊國屋ホール)",
+   "赤い橋 (1971 Live at 紀伊國屋ホール) (Edit Version)",
+   "放し飼い",
+   "あなたなしで (1976 Live at アケタの店)",
+   "ガソリン・アレイ (1971 Live at 紀伊國屋ホール) (Edit Version)",
+   "それはスポットライトではない (1977 Live at 京都大学)",
+   "かもめ",
+   "裏窓 (1973 Live at 明大前キッド・アイラック・アート・ホール)",
+   "淋しさには名前がない (1968 Live at 蠍座)",
+   "少年 (1971 Live at 紀伊國屋ホール) (Edit Version)",
+   "にぎわい (1971 Live at 紀伊國屋ホール)",
+   "セント・ジェームス病院 (1973 Live at 神田共立講堂)",
+   "こころ隠して",
+   "こんな風に過ぎて行くのなら (Remake)",
+   "マイ・マン",
+   "Too Much Mystery",
+   "コントロール",
+   "めくら花",
+   "ふしあわせという名の猫",
+   "ナイロン・カバーリング",
+   "If I'm On the Late Side",
+   "大砂塵",
+   "ブルー・スピリット・ブルース",
+   "ちょっと長い関係のブルース",
+   "Possession Obsession",
+   "アメリカの夜",
+   "朝日樓(朝日のあたる家) (1971 Live at 紀伊國屋ホール)",
+   "あの娘がくれたブルース",
+   "暗い日曜日",
+   "ジン・ハウス・ブルース",
+   "Interlude"
+  ],
+  "1443116680": [
+   "別れ (Live)",
+   "赤い橋 (Live)",
+   "にぎわい (Live)",
+   "ちっちゃな時から (Live)",
+   "朝日樓(朝日のあたる家) [Live]",
+   "かもめ (Live)",
+   "少年 (Live)",
+   "死春記 (Live)",
+   "ピアニストを撃て (Live)",
+   "オールド・レインコート (Live)",
+   "ガソリン・アレイ (Live)",
+   "さかみち (Live)"
+  ],
+  "1443281425": [
+   "少年 (Single Version)",
+   "眠るのがこわい",
+   "ジン ハウス ブルース",
+   "花いちもんめ",
+   "ゴビンダ",
+   "少年 (II)",
+   "めくら花",
+   "雪の海",
+   "港の彼岸花",
+   "あたしが娼婦になったなら",
+   "ゴー ダウン モーゼ",
+   "朝日のあたる家 (Live At 新宿花園神社 / 1971 / Edit Version)"
+  ],
+  "1443465175": [
+   "夜が明けたら",
+   "ふしあわせという名の猫",
+   "淋しさには名前がない",
+   "ちっちゃな時から",
+   "前科者のクリスマス",
+   "赤い橋 (Single Version)",
+   "かもめ",
+   "時には母のない子のように (Live)",
+   "雪が降る (Live)",
+   "愛さないの愛せないの (Live)",
+   "十三日の金曜日のブルース (Live)",
+   "山河ありき (Live)"
+  ]
+ },
+ "album_names": {
+  "720499031": "シングル・コレクション",
+  "720577490": "",
+  "1443116680": "",
+  "1443281425": "",
+  "1443465175": "浅川マキの世界"
+ },
+ "deezer_tried": "2026-12-18",
+ "deezer_id": 4897574,
+ "jp_titles": {},
+ "icon": "https://cdn-images.dzcdn.net/images/artist/86bbc1f0152d47b727830ca6f94376f5/250x250-000000-80-0-0.jpg"
+}

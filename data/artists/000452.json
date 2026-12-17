@@ -1,0 +1,151 @@
+{
+ "id": 452,
+ "added": "2026-12-18",
+ "genres": [
+  "ssw"
+ ],
+ "works": [
+  "Go for the win!",
+  "バースデーは角打ちで",
+  "お酒を飲んだら乗りません"
+ ],
+ "submitted_links": [
+  {
+   "type": "official",
+   "url": "https://kaedekakuchi.wixsite.com/kaede-aoyama"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/yumaru0601/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UClvFsFcH0EJFdHCVYYVUaTg"
+  }
+ ],
+ "fixed": {
+  "name": "青山楓",
+  "kana": "あおやま かえで"
+ },
+ "name": "青山楓",
+ "kana": "あおやま かえで",
+ "apple_ids": [
+  1456252535
+ ],
+ "releases": [
+  {
+   "title": "お酒を飲んだら乗りません",
+   "kind": "Single",
+   "date": "2021-11-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%8A%E9%85%92%E3%82%92%E9%A3%B2%E3%82%93%E3%81%A0%E3%82%89%E4%B9%97%E3%82%8A%E3%81%BE%E3%81%9B%E3%82%93-single/1593360035"
+    }
+   ]
+  },
+  {
+   "title": "SAKEマジック",
+   "kind": "Single",
+   "date": "2021-11-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sake%E3%83%9E%E3%82%B8%E3%83%83%E3%82%AF-single/1593364118"
+    }
+   ]
+  },
+  {
+   "title": "美熱フラメンコ",
+   "kind": "Single",
+   "date": "2021-07-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%BE%8E%E7%86%B1%E3%83%95%E3%83%A9%E3%83%A1%E3%83%B3%E3%82%B3-single/1575352361"
+    }
+   ]
+  },
+  {
+   "title": "バースデーは角打ちで",
+   "kind": "Single",
+   "date": "2021-07-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%90%E3%83%BC%E3%82%B9%E3%83%87%E3%83%BC%E3%81%AF%E8%A7%92%E6%89%93%E3%81%A1%E3%81%A7-single/1575352187"
+    }
+   ]
+  },
+  {
+   "title": "日本酒で乾杯",
+   "kind": "Single",
+   "date": "2021-03-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%97%A5%E6%9C%AC%E9%85%92%E3%81%A7%E4%B9%BE%E6%9D%AF-single/1559866128"
+    }
+   ]
+  },
+  {
+   "title": "恋する乙女",
+   "kind": "Single",
+   "date": "2021-03-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%81%8B%E3%81%99%E3%82%8B%E4%B9%99%E5%A5%B3-single/1559862209"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "https://kaedekakuchi.wixsite.com/kaede-aoyama"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/yumaru0601/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UClvFsFcH0EJFdHCVYYVUaTg"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1456252535"
+  }
+ ],
+ "updated": "2026-12-18",
+ "tracks": {
+  "1593360035": [
+   "お酒を飲んだら乗りません"
+  ],
+  "1593364118": [
+   "SAKEマジック"
+  ],
+  "1575352361": [
+   "美熱フラメンコ"
+  ],
+  "1575352187": [
+   "バースデーは角打ちで"
+  ],
+  "1559866128": [
+   "日本酒で乾杯"
+  ],
+  "1559862209": [
+   "恋する乙女"
+  ]
+ },
+ "album_names": {
+  "1593360035": "お酒を飲んだら乗りません",
+  "1593364118": "SAKEマジック",
+  "1575352361": "美熱フラメンコ",
+  "1575352187": "バースデーは角打ちで",
+  "1559866128": "日本酒で乾杯",
+  "1559862209": "恋する乙女"
+ },
+ "deezer_tried": "2026-12-18"
+}

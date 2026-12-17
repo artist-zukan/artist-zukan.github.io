@@ -1,0 +1,2168 @@
+{
+ "id": 416,
+ "added": "2026-12-18",
+ "genres": [
+  "singer"
+ ],
+ "qid": "Q15944569",
+ "submitted_links": [],
+ "fixed": {
+  "name": "大原櫻子"
+ },
+ "mbid": "14a8cbc2-8d5c-48fb-8299-6ffe6058a41c",
+ "name": "大原櫻子",
+ "roma": "Sakurako Ōhara",
+ "kana": "おおはら さくらこ",
+ "pref": "東京都",
+ "releases": [
+  {
+   "title": "Kataomoida",
+   "kind": "Single",
+   "date": "2026-09-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kataomoida-single/6811710725"
+    }
+   ]
+  },
+  {
+   "title": "Marude Cider!",
+   "kind": "Single",
+   "date": "2026-07-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/marude-cider-single/6785400584"
+    }
+   ]
+  },
+  {
+   "title": "裸になって",
+   "kind": "Single",
+   "date": "2026-01-28",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/59Gbr4ki3hv7nwCvcRXpl5"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/897133892"
+    }
+   ]
+  },
+  {
+   "title": "Hadaka ni Natte",
+   "kind": "Single",
+   "date": "2026-01-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hadaka-ni-natte-single/1867704192"
+    }
+   ]
+  },
+  {
+   "title": "Traveling",
+   "kind": "Album",
+   "date": "2025-06-11",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1EcKcRfmYQNr06Wq19fi4D"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1816634469"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/763695341"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/438822493"
+    }
+   ]
+  },
+  {
+   "title": "Namae",
+   "kind": "Single",
+   "date": "2025-04-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/namae-single/1806982683"
+    }
+   ]
+  },
+  {
+   "title": "10th Anniversary Tour 2024 \"Hi! 10Shon!\" ~Live at Zepp Haneda (TOKYO) on September 29th, 2024~",
+   "kind": "Album",
+   "date": "2025-03-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/10th-anniversary-tour-2024-hi-10shon-live-at-zepp-haneda/1797721854"
+    }
+   ]
+  },
+  {
+   "title": "Sakura",
+   "kind": "Single",
+   "date": "2025-02-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sakura-single/1793709601"
+    }
+   ]
+  },
+  {
+   "title": "Collection",
+   "kind": "Single",
+   "date": "2024-11-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3v1OSWlp0Zp16gKv5fCI4r"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/collection-single/1775350505"
+    }
+   ]
+  },
+  {
+   "title": "Anniversary (All Time Single Best 2014-2024)",
+   "kind": "Album",
+   "date": "2024-08-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/anniversary-all-time-single-best-2014-2024/1760715843"
+    }
+   ]
+  },
+  {
+   "title": "Anniversary",
+   "kind": "Album",
+   "date": "2024-08-21",
+   "links": []
+  },
+  {
+   "title": "スポットライト",
+   "kind": "EP",
+   "date": "2023-08-30",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1ZkTpuLO7zPSo53ht4Ia2W"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1701927488"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-65871/"
+    }
+   ]
+  },
+  {
+   "title": "Spotlight",
+   "kind": "EP",
+   "date": "2023-08-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/spotlight-ep/1701927488"
+    }
+   ]
+  },
+  {
+   "title": "寂しいの色",
+   "kind": "Single",
+   "date": "2023-07-26",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0hvlFcxw9ACCbRjzHu9FB8"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VE3WT-10503/"
+    }
+   ]
+  },
+  {
+   "title": "Sabishii no Iro",
+   "kind": "Single",
+   "date": "2023-07-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sabishii-no-iro-single/1696539791"
+    }
+   ]
+  },
+  {
+   "title": "JUMP",
+   "kind": "Single",
+   "date": "2023-06-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1692139133"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VE3WT-10451/"
+    }
+   ]
+  },
+  {
+   "title": "FANFARE",
+   "kind": "Album",
+   "date": "2022-12-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4P1ewtb7KfNGRo1OP2wrXs"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1655310939"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-65756/"
+    }
+   ]
+  },
+  {
+   "title": "初恋",
+   "kind": "Single",
+   "date": "2022-11-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1649900259"
+    }
+   ]
+  },
+  {
+   "title": "Hatsukoi",
+   "kind": "Single",
+   "date": "2022-11-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hatsukoi-single/1649900259"
+    }
+   ]
+  },
+  {
+   "title": "愛のせい",
+   "kind": "Single",
+   "date": "2022-10-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1646915859"
+    }
+   ]
+  },
+  {
+   "title": "Ai no sei",
+   "kind": "Single",
+   "date": "2022-10-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ai-no-sei-single/1646915859"
+    }
+   ]
+  },
+  {
+   "title": "Door",
+   "kind": "Single",
+   "date": "2022-09-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1643469116"
+    }
+   ]
+  },
+  {
+   "title": "それだけでいい",
+   "kind": "Single",
+   "date": "2022-05-11",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4PzoEV1VvUPyaRzSIu4FtD"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1620817465"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-37632/"
+    }
+   ]
+  },
+  {
+   "title": "Soredakedeii",
+   "kind": "Single",
+   "date": "2022-05-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/soredakedeii-single/1620817465"
+    }
+   ]
+  },
+  {
+   "title": "ポッピンラブ! / Greatest Gift",
+   "kind": "Single",
+   "date": "2021-11-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2RJmrHhDtJLSaPF5Vn7Q1X"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1594505472"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-37614/"
+    }
+   ]
+  },
+  {
+   "title": "Popping Love! / Greatest Gift",
+   "kind": "Single",
+   "date": "2021-11-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/popping-love-greatest-gift-single/1594505472"
+    }
+   ]
+  },
+  {
+   "title": "Popping Love!",
+   "kind": "Single",
+   "date": "2021-11-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/popping-love-single/1591853399"
+    }
+   ]
+  },
+  {
+   "title": "l（エル）",
+   "kind": "Album",
+   "date": "2021-03-03",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2uRLw0GF2B7zyVNYFk1gKK"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1550540787"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-65479/"
+    }
+   ]
+  },
+  {
+   "title": "l",
+   "kind": "Album",
+   "date": "2021-03-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/l/1550540787"
+    }
+   ]
+  },
+  {
+   "title": "透ケルトン",
+   "kind": "Single",
+   "date": "2020-11-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4EgKpZ9AWbKMJzBsFkG7KS"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1539361073"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VE3WA-18859/"
+    }
+   ]
+  },
+  {
+   "title": "Skeleton",
+   "kind": "Single",
+   "date": "2020-11-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/skeleton-single/1539361073"
+    }
+   ]
+  },
+  {
+   "title": "#やっぱもっと",
+   "kind": "Single",
+   "date": "2020-09-30",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7rr0k03ZtY7KGYB5R5zTT5"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1531657732"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-37563/"
+    }
+   ]
+  },
+  {
+   "title": "#Yappamotto",
+   "kind": "Single",
+   "date": "2020-09-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yappamotto-single/1531657732"
+    }
+   ]
+  },
+  {
+   "title": "花光る",
+   "kind": "Single",
+   "date": "2020-03-09",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4xVGlXyngpKluusFcyfVfu"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1499292369"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VE3WA-18662/"
+    }
+   ]
+  },
+  {
+   "title": "Hanahikaru",
+   "kind": "Single",
+   "date": "2020-03-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hanahikaru-single/1499292369"
+    }
+   ]
+  },
+  {
+   "title": "Passion",
+   "kind": "Album",
+   "date": "2020-02-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/passion/1493743963"
+    }
+   ]
+  },
+  {
+   "title": "Shine On Me",
+   "kind": "Single",
+   "date": "2019-12-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shine-on-me-ep/1488409906"
+    }
+   ]
+  },
+  {
+   "title": "I am I",
+   "kind": "Single",
+   "date": "2019-07-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-am-i-single/1469855478"
+    }
+   ]
+  },
+  {
+   "title": "Cam On! ~5th Anniversary Best~",
+   "kind": "Album",
+   "date": "2019-03-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cam-on-5th-anniversary-best/1453369370"
+    }
+   ]
+  },
+  {
+   "title": "Close to you",
+   "kind": "Single",
+   "date": "2018-09-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1434267246"
+    }
+   ]
+  },
+  {
+   "title": "Saaboukenda",
+   "kind": "Single",
+   "date": "2018-09-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/saaboukenda-single/1425825294"
+    }
+   ]
+  },
+  {
+   "title": "ツキアカリ",
+   "kind": "Single",
+   "date": "2018-08-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1425744306"
+    }
+   ]
+  },
+  {
+   "title": "Tsukiakari",
+   "kind": "Single",
+   "date": "2018-08-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tsukiakari-single/1425744306"
+    }
+   ]
+  },
+  {
+   "title": "Enjoy",
+   "kind": "Album",
+   "date": "2018-06-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/enjoy/1394400166"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-65026_F/"
+    }
+   ]
+  },
+  {
+   "title": "泣きたいくらい",
+   "kind": "Single",
+   "date": "2018-04-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1370230655"
+    }
+   ]
+  },
+  {
+   "title": "Nakitaikurai",
+   "kind": "Single",
+   "date": "2018-03-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nakitaikurai-single/1358216224"
+    }
+   ]
+  },
+  {
+   "title": "さよなら",
+   "kind": "Single",
+   "date": "2017-11-22",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-37344_F/"
+    }
+   ]
+  },
+  {
+   "title": "Sayonara",
+   "kind": "EP",
+   "date": "2017-11-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sayonara-ep/1310459918"
+    }
+   ]
+  },
+  {
+   "title": "恋のはじまり",
+   "kind": "Single",
+   "date": "2017-09-27",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VE5HD-27512_F/"
+    }
+   ]
+  },
+  {
+   "title": "マイ フェイバリット ジュエル",
+   "kind": "Single",
+   "date": "2017-08-09",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-37312/"
+    }
+   ]
+  },
+  {
+   "title": "My Favorite Jewel",
+   "kind": "EP",
+   "date": "2017-08-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/my-favorite-jewel-ep/1262361000"
+    }
+   ]
+  },
+  {
+   "title": "ひらり",
+   "kind": "Single",
+   "date": "2017-03-08",
+   "links": []
+  },
+  {
+   "title": "Hirari",
+   "kind": "Album",
+   "date": "2017-03-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hirari/1208701396"
+    }
+   ]
+  },
+  {
+   "title": "V",
+   "kind": "Album",
+   "date": "2016-06-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album//id1120057799?uo=4"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A1004458652/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-64595_F/"
+    }
+   ]
+  },
+  {
+   "title": "大好き",
+   "kind": "Single",
+   "date": "2016-06-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1114454658"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A1004374513/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-37166/"
+    }
+   ]
+  },
+  {
+   "title": "Daisuki",
+   "kind": "EP",
+   "date": "2016-06-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/daisuki-ep/1114454658"
+    }
+   ]
+  },
+  {
+   "title": "キミを忘れないよ",
+   "kind": "Single",
+   "date": "2015-11-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1051172789"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-37123_F/"
+    }
+   ]
+  },
+  {
+   "title": "Kimi O Wasurenai Yo",
+   "kind": "EP",
+   "date": "2015-11-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kimi-o-wasurenai-yo-ep/1051172789"
+    }
+   ]
+  },
+  {
+   "title": "真夏の太陽",
+   "kind": "Single",
+   "date": "2015-07-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1016389157"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A1002468847/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-37117/"
+    }
+   ]
+  },
+  {
+   "title": "Manatsu No Taiyo",
+   "kind": "EP",
+   "date": "2015-07-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/manatsu-no-taiyo-ep/1016389157"
+    }
+   ]
+  },
+  {
+   "title": "HAPPY",
+   "kind": "Album",
+   "date": "2015-03-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id971658750"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A1001882147/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-64342_F/"
+    }
+   ]
+  },
+  {
+   "title": "瞳",
+   "kind": "Single",
+   "date": "2015-01-07",
+   "links": []
+  },
+  {
+   "title": "Hitomi",
+   "kind": "Single",
+   "date": "2015-01-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hitomi-single/948510350"
+    }
+   ]
+  },
+  {
+   "title": "サンキュー。",
+   "kind": "Single",
+   "date": "2014-11-26",
+   "links": []
+  },
+  {
+   "title": "Thank You",
+   "kind": "Single",
+   "date": "2014-11-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/thank-you-single/938567085"
+    }
+   ]
+  },
+  {
+   "title": "忘れられぬミュージック",
+   "kind": "Single",
+   "date": "2014-07-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id891539858"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A1000616119/"
+    }
+   ]
+  },
+  {
+   "title": "頑張ったっていいんじゃない",
+   "kind": "Single",
+   "date": "2014-06-25",
+   "links": []
+  },
+  {
+   "title": "Ganbattatte Iinjanai",
+   "kind": "Single",
+   "date": "2014-06-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ganbattatte-iinjanai-single/887333603"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174cfbe86faf9b77be8e2a8ea54",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://oharasakurako.net/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/sakurako_staff"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/staff_sakurako"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/sakurako_ohara/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@official_sakurako"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/sakurako.official"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCDQ_uFOMKcwkPPxVA1HTkHA"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/5TS11vZTUaDP4maTjFCcBU"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/886712025"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/991962/"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/50802682"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%8E%9F%E6%AB%BB%E5%AD%90"
+  }
+ ],
+ "updated": "2026-12-18",
+ "tracks": {
+  "6811710725": [
+   "片想いだ"
+  ],
+  "6785400584": [
+   "まるでサイダー!"
+  ],
+  "1867704192": [
+   "裸になって"
+  ],
+  "1816634469": [
+   "ベイビートラベラー",
+   "Speechless Love",
+   "Collection",
+   "Deep Blue",
+   "櫻",
+   "Sound of Music",
+   "Hero",
+   "Fighter",
+   "I am you",
+   "伸ばしかけ",
+   "名前",
+   "風の冒険者"
+  ],
+  "1806982683": [
+   "名前"
+  ],
+  "1797721854": [
+   "おどるポンポコリン (Live at Zepp Haneda (TOKYO) on September 29th, 2024)",
+   "Over The Rainbow (Live at Zepp Haneda (TOKYO) on September 29th, 2024)",
+   "真夏の太陽 (Live at Zepp Haneda (TOKYO) on September 29th, 2024)",
+   "踊ろう (Live at Zepp Haneda (TOKYO) on September 29th, 2024)",
+   "瞳 (Live at Zepp Haneda (TOKYO) on September 29th, 2024)",
+   "愛のせい (Live at Zepp Haneda (TOKYO) on September 29th, 2024)",
+   "花まつり (Live at Zepp Haneda (TOKYO) on September 29th, 2024)",
+   "サヨナラの準備は、もうできていた (Live at Zepp Haneda (TOKYO) on September 29th, 2024)",
+   "ちっぽけな愛のうた (Live at Zepp Haneda (TOKYO) on September 29th, 2024)",
+   "大好き～頑張ったっていいんじゃない～Hello My Fave～READY GO! (Live at Zepp Haneda (TOKYO) on September 29th, 2024)",
+   "サンキュー。 (Live at Zepp Haneda (TOKYO) on September 29th, 2024)",
+   "Anniversary (Live at Zepp Haneda (TOKYO) on September 29th, 2024)",
+   "明日も (Live at Zepp Haneda (TOKYO) on September 29th, 2024)",
+   "Close to you (Live at Zepp Haneda (TOKYO) on September 29th, 2024)"
+  ],
+  "1793709601": [
+   "櫻"
+  ],
+  "1775350505": [
+   "Collection"
+  ],
+  "1760715843": [
+   "明日も(2024 Mastering)",
+   "ちっぽけな愛のうた(2024 Mastering)",
+   "頑張ったっていいんじゃない(2024 Mastering)",
+   "サンキュー。(2024 Mastering)",
+   "Happy Days(2024 Mastering)",
+   "瞳(2024 Mastering)",
+   "真夏の太陽(2024 Mastering)",
+   "キミを忘れないよ(2024 Mastering)",
+   "おどるポンポコリン(2024 Mastering)",
+   "大好き(2024 Mastering)",
+   "踊ろう(2024 Mastering)",
+   "ひらり(2024 Mastering)",
+   "マイ フェイバリット ジュエル(2024 Mastering)",
+   "さよなら(2024 Mastering)",
+   "泣きたいくらい(2024 Mastering)",
+   "Close to you(2024 Mastering)",
+   "さあ冒険だ(2024 Mastering)",
+   "ツキアカリ(2024 Mastering)",
+   "I am I(2024 Mastering)",
+   "Shine On Me(2024 Mastering)",
+   "花光る(2024 Mastering)",
+   "#やっぱもっと(2024 Mastering)",
+   "STARTLINE(2024 Mastering)",
+   "透ケルトン(2024 Mastering)",
+   "ポッピンラブ!(2024 Mastering)",
+   "Greatest Gift(2024 Mastering)",
+   "それだけでいい(2024 Mastering)",
+   "Door(2024 Mastering)",
+   "愛のせい(2024 Mastering)",
+   "初恋(2024 Mastering)",
+   "JUMP(2024 Mastering)",
+   "寂しいの色(2024 Mastering)",
+   "サヨナラの準備は、もうできていた",
+   "Anniversary"
+  ],
+  "1701927488": [
+   "寂しいの色",
+   "Hello My Fave",
+   "どうして",
+   "JUMP",
+   "星の日",
+   "bitter sweet cinema"
+  ],
+  "1696539791": [
+   "寂しいの色"
+  ],
+  "1692139133": [
+   "JUMP"
+  ],
+  "1655310939": [
+   "Fanfare",
+   "笑顔の種",
+   "ポッピンラブ!",
+   "Greatest Gift",
+   "愛のせい (FANFARE ver.)",
+   "寄り道",
+   "ふわふわ",
+   "それだけでいい",
+   "Door",
+   "初恋 (FANFARE ver.)"
+  ],
+  "1649900259": [
+   "初恋"
+  ],
+  "1646915859": [
+   "愛のせい"
+  ],
+  "1643469116": [
+   "Door"
+  ],
+  "1620817465": [
+   "それだけでいい",
+   "笑顔の種"
+  ],
+  "1594505472": [
+   "ポッピンラブ!",
+   "Greatest Gift"
+  ],
+  "1591853399": [
+   "ポッピンラブ!"
+  ],
+  "1550540787": [
+   "STARTLINE",
+   "Carnival!",
+   "Long Distance",
+   "Love Letter",
+   "miss you tonight",
+   "#やっぱもっと",
+   "チューリップ",
+   "同級生",
+   "だってこのままじゃ",
+   "透ケルトン",
+   "抱きしめる日まで"
+  ],
+  "1539361073": [
+   "透ケルトン"
+  ],
+  "1531657732": [
+   "#やっぱもっと",
+   "Long Distance",
+   "Wake Up"
+  ],
+  "1499292369": [
+   "花光る"
+  ],
+  "1493743963": [
+   "Amazing!",
+   "I am I",
+   "Special Lovers",
+   "未完成のストーリー",
+   "きらきらきら",
+   "コントラスト",
+   "Grape",
+   "Shine On Me",
+   "REALITY SHOW",
+   "By Your Side",
+   "Sing Sing Sing",
+   "電話出て"
+  ],
+  "1488409906": [
+   "Shine On Me",
+   "Let Me Go",
+   "Shine On Me (Instrumental)",
+   "Let Me Go (Instrumental)"
+  ],
+  "1469855478": [
+   "I am I",
+   "未完成のストーリー",
+   "泣きたいくらい"
+  ],
+  "1453369370": [
+   "サンキュー。",
+   "青い季節",
+   "のり巻きおにぎり",
+   "マイ フェイバリット ジュエル",
+   "キミを忘れないよ",
+   "サイン",
+   "明日も",
+   "真夏の太陽",
+   "Happy Days",
+   "大好き",
+   "ひらり",
+   "さよなら",
+   "Joy & Joy",
+   "踊ろう",
+   "Jet Set Music!~Enjoy ver.~",
+   "READY GO!",
+   "いとしのギーモ",
+   "瞳",
+   "頑張ったっていいんじゃない",
+   "Over The Rainbow",
+   "遠くまで",
+   "泣きたいくらい",
+   "ちっぽけな愛のうた",
+   "明日も(Reprise version)",
+   "卒業(Reprise version)",
+   "ちっぽけな愛のうた(Reprise version)"
+  ],
+  "1434267246": [
+   "Close to you",
+   "青い季節 (5th TOUR 2018 Version)"
+  ],
+  "1425825294": [
+   "さあ冒険だ"
+  ],
+  "1425744306": [
+   "ツキアカリ",
+   "Joy & Joy (5th TOUR 2018 Version)"
+  ],
+  "1394400166": [
+   "one",
+   "泣きたいくらい",
+   "ツキアカリ",
+   "energy",
+   "ひらり",
+   "夏のおいしいところだけ",
+   "マイ フェイバリット ジュエル",
+   "Jet Set Music!~Enjoy ver.~",
+   "甘えてしまうんだよ",
+   "さよなら",
+   "いとしのギーモ",
+   "Close to you",
+   "青い季節",
+   "Joy & Joy"
+  ],
+  "1370230655": [
+   "泣きたいくらい",
+   "遠くまで",
+   "みんな空の下(Sound Inn \"S\" Ver.)",
+   "泣きたいくらい(Instrumental)",
+   "遠くまで(Instrumental)"
+  ],
+  "1358216224": [
+   "泣きたいくらい"
+  ],
+  "1310459918": [
+   "さよなら",
+   "everyday",
+   "Paper Plane",
+   "さよなら(Instrumental)",
+   "everyday(Instrumental)",
+   "Paper Plane(Instrumental)"
+  ],
+  "1262361000": [
+   "マイ フェイバリット ジュエル",
+   "Jet Set Music!",
+   "ALIVE",
+   "マイ フェイバリット ジュエル(Instrumental)",
+   "Jet Set Music!(Instrumental)",
+   "ALIVE(Instrumental)"
+  ],
+  "1208701396": [
+   "ひらり",
+   "青い季節",
+   "Coming Soon!!!",
+   "Realize",
+   "ひらり(instrumental)",
+   "青い季節(instrumental)",
+   "Coming Soon!!!(instrumental)",
+   "Realize(instrumental)"
+  ],
+  "1120057799": [
+   "踊ろう",
+   "大好き",
+   "キミを忘れないよ",
+   "勇気と微笑み",
+   "メロディー",
+   "真夏の太陽",
+   "こころ",
+   "サイン",
+   "トレモロレイン",
+   "Dear My Dream",
+   "君になりたい",
+   "September",
+   "Scope"
+  ],
+  "1114454658": [
+   "大好き",
+   "トレモロレイン",
+   "ステップ",
+   "大好き(instrumental)",
+   "トレモロレイン(instrumental)",
+   "ステップ(instrumental)"
+  ],
+  "1051172789": [
+   "キミを忘れないよ",
+   "Dear My Dream",
+   "Special day",
+   "キミを忘れないよ(instrumental)",
+   "Dear My Dream(instrumental)",
+   "Special day(instrumental)"
+  ],
+  "1016389157": [
+   "真夏の太陽",
+   "Glorious morning",
+   "My Way",
+   "真夏の太陽(instrumental)",
+   "Glorious morning(instrumental)",
+   "My Way(instrumental)"
+  ],
+  "971658750": [
+   "Over The Rainbow",
+   "サンキュー。",
+   "瞳",
+   "無敵のガールフレンド",
+   "明日も",
+   "頑張ったっていいんじゃない",
+   "Happy Days",
+   "のり巻きおにぎり",
+   "READY GO!",
+   "ただ君のことが好きです",
+   "ちっぽけな愛のうた",
+   "ワンダフル・ワールド"
+  ],
+  "948510350": [
+   "瞳",
+   "瞳(Acoustic Piano ver.)",
+   "瞳(Instrumental)"
+  ],
+  "938567085": [
+   "サンキュー。",
+   "オレンジのハッピーハロウィン",
+   "頑張ったっていいんじゃない(Acoustic Live ver.) with 制服女子歌い隊"
+  ],
+  "891539858": [
+   "忘れられぬミュージック"
+  ],
+  "887333603": [
+   "頑張ったっていいんじゃない",
+   "タイミング",
+   "明日も (Acoustic Live ver.)"
+  ]
+ },
+ "album_names": {
+  "6811710725": "片想いだ",
+  "6785400584": "まるでサイダー!",
+  "1867704192": "裸になって",
+  "1816634469": "",
+  "1806982683": "名前",
+  "1797721854": "10th Anniversary Tour 2024 “ハイッ!10ション!”～Live at Zepp Haneda (TOKYO) on September 29th, 2024～",
+  "1793709601": "櫻",
+  "1775350505": "",
+  "1760715843": "Anniversary(オールタイムシングルベスト 2014-2024)",
+  "1701927488": "スポットライト",
+  "1696539791": "寂しいの色",
+  "1692139133": "",
+  "1655310939": "",
+  "1649900259": "初恋",
+  "1646915859": "愛のせい",
+  "1643469116": "",
+  "1620817465": "それだけでいい",
+  "1594505472": "ポッピンラブ!/Greatest Gift",
+  "1591853399": "ポッピンラブ!",
+  "1550540787": "",
+  "1539361073": "透ケルトン",
+  "1531657732": "#やっぱもっと",
+  "1499292369": "花光る",
+  "1493743963": "",
+  "1488409906": "",
+  "1469855478": "",
+  "1453369370": "",
+  "1434267246": "",
+  "1425825294": "さあ冒険だ",
+  "1425744306": "ツキアカリ",
+  "1394400166": "",
+  "1370230655": "泣きたいくらい",
+  "1358216224": "泣きたいくらい",
+  "1310459918": "さよなら",
+  "1262361000": "マイ フェイバリット ジュエル",
+  "1208701396": "ひらり",
+  "1120057799": "",
+  "1114454658": "大好き",
+  "1051172789": "キミを忘れないよ",
+  "1016389157": "真夏の太陽",
+  "971658750": "",
+  "948510350": "瞳",
+  "938567085": "サンキュー。",
+  "891539858": "忘れられぬミュージック",
+  "887333603": "頑張ったっていいんじゃない"
+ },
+ "bands": [
+  {
+   "name": "Sugar & The Radio Fire",
+   "mbid": "273c4ed0-4fd3-4e23-b234-cfa1fd63591a",
+   "member": true,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {},
+  "songs": {
+   "shineonmeinstrumental": {
+    "作曲": [
+     "丸谷マナブ"
+    ],
+    "作詞": [
+     "いしわたり淳治",
+     "丸谷マナブ"
+    ]
+   },
+   "carnival": {
+    "作曲": [
+     "仁張陽介"
+    ],
+    "作詞": [
+     "仁張陽介"
+    ]
+   },
+   "bittersweetcinema": {
+    "作曲": [
+     "河田総一郎",
+     "佐々木望"
+    ],
+    "作詞": [
+     "河田総一郎"
+    ]
+   },
+   "comingsooninstrumental": {
+    "作曲": [
+     "田中俊亮"
+    ],
+    "作詞": [
+     "六ツ見純代",
+     "田中俊亮"
+    ]
+   },
+   "やっぱもっと": {
+    "作曲": [
+     "丸谷マナブ"
+    ],
+    "作詞": [
+     "一青窈"
+    ]
+   },
+   "amazing": {
+    "作曲": [
+     "Karl-Oskar Gummesson",
+     "丸谷マナブ",
+     "Hide Nakamura",
+     "Pontus Petersson"
+    ],
+    "作詞": [
+     "岡嶋かな多"
+    ]
+   },
+   "realizeinstrumental": {
+    "作曲": [
+     "安岡洋一郎"
+    ],
+    "作詞": [
+     "坂井竜二"
+    ]
+   },
+   "specialdayinstrumental": {
+    "作曲": [
+     "星村麻衣"
+    ],
+    "作詞": [
+     "星村麻衣",
+     "亀田誠治",
+     "大原櫻子"
+    ]
+   },
+   "realize": {
+    "作曲": [
+     "安岡洋一郎"
+    ],
+    "作詞": [
+     "坂井竜二"
+    ]
+   },
+   "realityshow": {
+    "作曲": [
+     "佐々木章"
+    ],
+    "作詞": [
+     "藤林聖子"
+    ]
+   },
+   "anniversary": {
+    "プロデュース": [
+     "亀田誠治"
+    ]
+   },
+   "longdistance": {
+    "作曲": [
+     "福田貴史",
+     "Claire Rodrigues"
+    ],
+    "作詞": [
+     "脇阪真由"
+    ]
+   },
+   "shineonme": {
+    "作曲": [
+     "丸谷マナブ"
+    ],
+    "作詞": [
+     "いしわたり淳治",
+     "丸谷マナブ"
+    ]
+   },
+   "startline": {
+    "作曲": [
+     "丸谷マナブ"
+    ],
+    "作詞": [
+     "いしわたり淳治"
+    ]
+   },
+   "hellomyfave": {
+    "作曲": [
+     "鈴木裕明"
+    ],
+    "作詞": [
+     "MEG.ME"
+    ]
+   },
+   "closetoyou": {
+    "作曲": [
+     "多保孝一"
+    ],
+    "作詞": [
+     "Sally#Cinnamon"
+    ]
+   },
+   "やっぱもっとalbumversion": {
+    "作曲": [
+     "丸谷マナブ"
+    ],
+    "作詞": [
+     "一青窈"
+    ]
+   },
+   "specialday": {
+    "作曲": [
+     "星村麻衣"
+    ],
+    "作詞": [
+     "星村麻衣",
+     "亀田誠治",
+     "大原櫻子"
+    ]
+   },
+   "iami": {
+    "作曲": [
+     "丸谷マナブ"
+    ],
+    "作詞": [
+     "高橋久美子"
+    ]
+   },
+   "dearmydreammusicvideo": {
+    "作曲": [
+     "亀田誠治"
+    ],
+    "作詞": [
+     "亀田誠治",
+     "大原櫻子"
+    ]
+   },
+   "mywayinstrumental": {
+    "作曲": [
+     "亀田誠治"
+    ],
+    "作詞": [
+     "亀田誠治"
+    ]
+   },
+   "dearmydream": {
+    "作曲": [
+     "亀田誠治"
+    ],
+    "作詞": [
+     "亀田誠治",
+     "大原櫻子"
+    ]
+   },
+   "gloriousmorningmusicvideo": {
+    "作曲": [
+     "亀田誠治"
+    ],
+    "作詞": [
+     "亀田誠治"
+    ]
+   },
+   "jump": {
+    "作曲": [
+     "渡辺拓也"
+    ],
+    "作詞": [
+     "高橋久美子"
+    ]
+   },
+   "everyday": {
+    "作曲": [
+     "小名川高弘"
+    ],
+    "作詞": [
+     "小名川高弘",
+     "大原櫻子"
+    ]
+   },
+   "gloriousmorning": {
+    "作曲": [
+     "亀田誠治"
+    ],
+    "作詞": [
+     "亀田誠治"
+    ]
+   },
+   "gloriousmorninginstrumental": {
+    "作曲": [
+     "亀田誠治"
+    ],
+    "作詞": [
+     "亀田誠治"
+    ]
+   },
+   "loveletter": {
+    "作曲": [
+     "AAAMYYY",
+     "Shin Sakiura"
+    ],
+    "作詞": [
+     "AAAMYYY"
+    ]
+   },
+   "comingsoon": {
+    "作曲": [
+     "田中俊亮"
+    ],
+    "作詞": [
+     "六ツ見純代",
+     "田中俊亮"
+    ]
+   },
+   "everydayinstrumental": {
+    "作曲": [
+     "小名川高弘"
+    ],
+    "作詞": [
+     "小名川高弘",
+     "大原櫻子"
+    ]
+   },
+   "paperplaneinstrumental": {
+    "作曲": [
+     "mixakissa"
+    ],
+    "作詞": [
+     "leonn"
+    ]
+   },
+   "dearmydreaminstrumental": {
+    "作曲": [
+     "亀田誠治"
+    ],
+    "作詞": [
+     "亀田誠治",
+     "大原櫻子"
+    ]
+   },
+   "myway": {
+    "作曲": [
+     "亀田誠治"
+    ],
+    "作詞": [
+     "亀田誠治"
+    ]
+   },
+   "paperplane": {
+    "作曲": [
+     "mixakissa"
+    ],
+    "作詞": [
+     "leonn"
+    ]
+   },
+   "missyoutonight": {
+    "作曲": [
+     "河原レオ"
+    ],
+    "作詞": [
+     "角田崇徳"
+    ]
+   },
+   "さあ冒険だ": {
+    "作曲": [
+     "石井竜也"
+    ],
+    "作詞": [
+     "森高千里",
+     "S.Itoi"
+    ]
+   },
+   "トレモロレインmusicvideo": {
+    "作曲": [
+     "安岡洋一郎"
+    ],
+    "作詞": [
+     "六ツ見純代"
+    ]
+   },
+   "オレンジのハッピーハロウィンinstrumental": {
+    "作曲": [
+     "亀田誠治"
+    ],
+    "作詞": [
+     "亀田誠治"
+    ]
+   },
+   "キミを忘れないよ": {
+    "作曲": [
+     "亀田誠治"
+    ],
+    "作詞": [
+     "さくらももこ"
+    ]
+   },
+   "チューリップduo": {
+    "作曲": [
+     "大原櫻子"
+    ],
+    "作詞": [
+     "大原櫻子"
+    ]
+   },
+   "同級生": {
+    "作曲": [
+     "山本加津彦"
+    ],
+    "作詞": [
+     "山本加津彦"
+    ]
+   },
+   "トレモロレイン": {
+    "作曲": [
+     "安岡洋一郎"
+    ],
+    "作詞": [
+     "六ツ見純代"
+    ]
+   },
+   "キミを忘れないよmusicvideo": {
+    "作曲": [
+     "亀田誠治"
+    ],
+    "作詞": [
+     "さくらももこ"
+    ]
+   },
+   "忘れられぬミュージック": {
+    "作曲": [
+     "松任谷由実"
+    ],
+    "作詞": [
+     "松任谷由実",
+     "桜井和寿",
+     "寺岡呼人",
+     "ゆず"
+    ]
+   },
+   "チューリップ": {
+    "作曲": [
+     "大原櫻子"
+    ],
+    "作詞": [
+     "大原櫻子"
+    ]
+   },
+   "サヨナラの準備はもうできていた": {
+    "プロデュース": [
+     "亀田誠治"
+    ]
+   },
+   "大好きmusicvideo": {
+    "作曲": [
+     "亀田誠治"
+    ],
+    "作詞": [
+     "亀田誠治",
+     "大原櫻子"
+    ]
+   },
+   "さよならmusicvideo": {
+    "作曲": [
+     "水野良樹"
+    ],
+    "作詞": [
+     "水野良樹"
+    ]
+   },
+   "ひらりmusicvideo": {
+    "作曲": [
+     "亀田誠治"
+    ],
+    "作詞": [
+     "亀田誠治"
+    ]
+   },
+   "サンキューinstrumental": {
+    "作曲": [
+     "亀田誠治"
+    ],
+    "作詞": [
+     "亀田誠治"
+    ]
+   },
+   "オレンジのハッピーハロウィン": {
+    "作曲": [
+     "亀田誠治"
+    ],
+    "作詞": [
+     "亀田誠治"
+    ]
+   },
+   "抱きしめる日まで": {
+    "作曲": [
+     "小倉しんこう"
+    ],
+    "作詞": [
+     "大原櫻子"
+    ]
+   },
+   "トレモロレインinstrumental": {
+    "作曲": [
+     "安岡洋一郎"
+    ],
+    "作詞": [
+     "六ツ見純代"
+    ]
+   },
+   "大好きinstrumental": {
+    "作曲": [
+     "亀田誠治"
+    ],
+    "作詞": [
+     "亀田誠治",
+     "大原櫻子"
+    ]
+   },
+   "ステップ": {
+    "作曲": [
+     "亀田誠治"
+    ],
+    "作詞": [
+     "亀田誠治"
+    ]
+   },
+   "タイミングinstrumental": {
+    "作曲": [
+     "亀田誠治"
+    ],
+    "作詞": [
+     "亀田誠治"
+    ]
+   },
+   "だってこのままじゃ": {
+    "作曲": [
+     "小林壱誓"
+    ],
+    "作詞": [
+     "長屋晴子"
+    ]
+   },
+   "大好き": {
+    "作曲": [
+     "亀田誠治"
+    ],
+    "作詞": [
+     "亀田誠治",
+     "大原櫻子"
+    ]
+   },
+   "キミを忘れないよinstrumental": {
+    "作曲": [
+     "亀田誠治"
+    ],
+    "作詞": [
+     "さくらももこ"
+    ]
+   },
+   "サンキューmusicvideo": {
+    "作曲": [
+     "亀田誠治"
+    ],
+    "作詞": [
+     "亀田誠治"
+    ]
+   },
+   "さよならinstrumental": {
+    "作曲": [
+     "水野良樹"
+    ],
+    "作詞": [
+     "水野良樹"
+    ]
+   },
+   "さよなら": {
+    "作曲": [
+     "水野良樹"
+    ],
+    "作詞": [
+     "水野良樹"
+    ]
+   },
+   "ツキアカリ": {
+    "作曲": [
+     "安岡洋一郎"
+    ],
+    "作詞": [
+     "いであやか",
+     "坂井竜二"
+    ]
+   },
+   "明日もacousticlivever": {
+    "作曲": [
+     "亀田誠治"
+    ],
+    "作詞": [
+     "亀田誠治"
+    ]
+   },
+   "タイミング": {
+    "作曲": [
+     "亀田誠治",
+     "小西貴雄",
+     "中西圭三"
+    ],
+    "作詞": [
+     "亀田誠治",
+     "ブラック・ビスケッツ",
+     "森浩美"
+    ]
+   },
+   "ひらり": {
+    "作曲": [
+     "亀田誠治"
+    ],
+    "作詞": [
+     "亀田誠治"
+    ]
+   },
+   "どうして": {
+    "作曲": [
+     "中村僚"
+    ],
+    "作詞": [
+     "中村僚"
+    ]
+   },
+   "ステップinstrumental": {
+    "作曲": [
+     "亀田誠治"
+    ],
+    "作詞": [
+     "亀田誠治"
+    ]
+   },
+   "サンキュー": {
+    "作曲": [
+     "亀田誠治"
+    ],
+    "作詞": [
+     "亀田誠治"
+    ]
+   },
+   "ひらりinstrumental": {
+    "作曲": [
+     "亀田誠治"
+    ],
+    "作詞": [
+     "亀田誠治"
+    ]
+   },
+   "寂しいの色": {
+    "作曲": [
+     "多田慎也"
+    ],
+    "作詞": [
+     "多田慎也"
+    ]
+   },
+   "真夏の太陽": {
+    "作曲": [
+     "亀田誠治"
+    ],
+    "作詞": [
+     "亀田誠治"
+    ]
+   },
+   "無敵のガールフレンドmusicvideo": {
+    "作曲": [
+     "安岡洋一郎"
+    ],
+    "作詞": [
+     "亀田誠治"
+    ]
+   },
+   "透ケルトン": {
+    "作曲": [
+     "長屋晴子"
+    ],
+    "作詞": [
+     "長屋晴子"
+    ]
+   },
+   "瞳musicvideo": {
+    "作曲": [
+     "亀田誠治"
+    ],
+    "作詞": [
+     "亀田誠治",
+     "大原櫻子"
+    ]
+   },
+   "頑張ったっていいんじゃない": {
+    "作曲": [
+     "亀田誠治"
+    ],
+    "作詞": [
+     "亀田誠治"
+    ]
+   },
+   "青い季節musicvideo": {
+    "作曲": [
+     "小名川高弘"
+    ],
+    "作詞": [
+     "いしわたり淳治"
+    ]
+   },
+   "青い季節": {
+    "作曲": [
+     "小名川高弘"
+    ],
+    "作詞": [
+     "いしわたり淳治"
+    ]
+   },
+   "泣きたいくらいinstrumental": {
+    "作曲": [
+     "小名川高弘"
+    ],
+    "作詞": [
+     "小名川高弘",
+     "大原櫻子"
+    ]
+   },
+   "青い季節instrumental": {
+    "作曲": [
+     "小名川高弘"
+    ],
+    "作詞": [
+     "いしわたり淳治"
+    ]
+   },
+   "泣きたいくらい": {
+    "作曲": [
+     "小名川高弘"
+    ],
+    "作詞": [
+     "小名川高弘",
+     "大原櫻子"
+    ]
+   },
+   "瞳acousticpianover": {
+    "作曲": [
+     "亀田誠治"
+    ],
+    "作詞": [
+     "亀田誠治",
+     "大原櫻子"
+    ]
+   },
+   "真夏の太陽instrumental": {
+    "作曲": [
+     "亀田誠治"
+    ],
+    "作詞": [
+     "亀田誠治"
+    ]
+   },
+   "頑張ったっていいんじゃないinstrumental": {
+    "作曲": [
+     "亀田誠治"
+    ],
+    "作詞": [
+     "亀田誠治"
+    ]
+   },
+   "風になる": {
+    "作曲": [
+     "野見祐二",
+     "つじあやの"
+    ],
+    "作詞": [
+     "つじあやの"
+    ]
+   },
+   "星の日": {
+    "作曲": [
+     "トミタカズキ"
+    ],
+    "作詞": [
+     "蒼山幸子"
+    ]
+   },
+   "瞳": {
+    "作曲": [
+     "亀田誠治"
+    ],
+    "作詞": [
+     "亀田誠治",
+     "大原櫻子"
+    ]
+   },
+   "瞳instrumental": {
+    "作曲": [
+     "亀田誠治"
+    ],
+    "作詞": [
+     "亀田誠治",
+     "大原櫻子"
+    ]
+   },
+   "頑張ったっていいんじゃないacousticlivever": {
+    "作曲": [
+     "亀田誠治"
+    ],
+    "作詞": [
+     "亀田誠治"
+    ]
+   },
+   "頑張ったっていいんじゃないmusicvideo": {
+    "作曲": [
+     "亀田誠治"
+    ],
+    "作詞": [
+     "亀田誠治"
+    ]
+   },
+   "真夏の太陽musicvideo": {
+    "作曲": [
+     "亀田誠治"
+    ],
+    "作詞": [
+     "亀田誠治"
+    ]
+   },
+   "無敵のガールフレンド": {
+    "作曲": [
+     "安岡洋一郎"
+    ],
+    "作詞": [
+     "亀田誠治"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "丸谷マナブ": "03a320e2-c514-4480-8f67-5168b22f6c00",
+  "いしわたり淳治": "33f9baf5-00be-450c-b93a-de2b36d66abd",
+  "仁張陽介": "ab9e6d74-6fde-46b0-82e1-ff217051bd02",
+  "河田総一郎": "02605e8a-2529-4c72-90eb-58a58cf88854",
+  "佐々木望": "b53cc110-a8e0-4f56-9d35-622e8854c1cb",
+  "田中俊亮": "fd461337-7dc9-4849-b262-825640e5278d",
+  "六ツ見純代": "7684f7b1-df30-44bc-9174-c4751a05aca3",
+  "一青窈": "a9d5acd5-ea36-4dab-b91f-63cb505f19f6",
+  "Karl-Oskar Gummesson": "8624642b-47c4-4989-9b85-807e820cefd8",
+  "Hide Nakamura": "2a05b8cd-437f-4e97-9d7f-75dcf0456eb6",
+  "Pontus Petersson": "784af451-7201-4472-8499-a8ccfeff4940",
+  "岡嶋かな多": "13d7f55c-3f19-4a49-99d2-1172793635b7",
+  "安岡洋一郎": "85099723-2177-4efc-a5e0-fa77c3efde46",
+  "坂井竜二": "d7065005-28c8-4f9f-bd1e-5d4360c75695",
+  "星村麻衣": "70f70cf1-9162-4505-b3af-024d559a4184",
+  "亀田誠治": "5b08d9ea-9b5a-4c8b-99fa-6515c25d0c76",
+  "大原櫻子": "14a8cbc2-8d5c-48fb-8299-6ffe6058a41c",
+  "佐々木章": "df7e6b9f-b347-46bc-9dfe-31fa55b26ae0",
+  "藤林聖子": "89cf1d6b-2999-4a37-af06-70ea0039fadd",
+  "福田貴史": "03861788-5750-4246-a281-93db3988d094",
+  "Claire Rodrigues": "6106f07e-b822-4340-bf8a-dc9f69089e34",
+  "脇阪真由": "055580f7-b0d4-4548-acd8-8a6040d94334",
+  "鈴木裕明": "65239149-bb6d-43ea-a85f-8f99a6038927",
+  "MEG.ME": "ba9d5cf6-3cd9-4411-8715-97d7c965747e",
+  "多保孝一": "776dfa1c-487b-48a7-b927-3b6c58924f78",
+  "Sally#Cinnamon": "aa6c5fc6-cd4b-4905-98b5-57cfbf407222",
+  "高橋久美子": "d6e4063c-5bd6-4bbf-9ada-75701a6d2443",
+  "渡辺拓也": "94a11c9b-1476-4afd-a9fd-498275a823ff",
+  "小名川高弘": "c12dd8b9-2435-4139-b4c3-14a368d8989d",
+  "AAAMYYY": "0ee4273c-fdec-4c0a-8e3f-077eeb58431c",
+  "Shin Sakiura": "a0ac8a93-61b3-4242-b937-d937cc4fce2d",
+  "mixakissa": "71172ca6-b0ca-45eb-807e-ba8775211fd0",
+  "leonn": "dca3bb17-ae16-4d47-9130-8e5c91b72e2e",
+  "河原レオ": "94a9dead-9cf5-41ca-bea6-d99c2ad12b25",
+  "角田崇徳": "cdce4785-f9c8-439c-8943-ab5c6421f3c2",
+  "石井竜也": "cdf5ed89-05c0-4316-abe1-4389aebc51c1",
+  "森高千里": "853c102b-b4d6-415c-86e0-002d93f0dba8",
+  "S.Itoi": "4438a6b9-5ca4-4783-bf74-ccfb55ee792a",
+  "さくらももこ": "57afda43-6446-42ea-97b5-f10669213817",
+  "山本加津彦": "9b0601a1-036c-4d42-bc86-54f0d8190256",
+  "松任谷由実": "0d27f48b-c8d7-464b-85e5-5a2b823436c9",
+  "桜井和寿": "d25157cc-4d7b-4c03-b7ae-d175bfc0e777",
+  "寺岡呼人": "d7f86540-18d7-42be-b20d-5cf0ac24a335",
+  "ゆず": "d796574f-db13-41d2-9dd7-82a55c5bd71f",
+  "水野良樹": "778ebe69-8f62-4b62-b164-4532e243ec46",
+  "小倉しんこう": "a76d90f7-02c6-4a7d-8cbe-ff3458a593a4",
+  "小林壱誓": "0e06fed6-6211-4bc9-a6c5-b7f43da49afd",
+  "長屋晴子": "1b469a67-e69c-4f17-86fc-d21e6531dcf2",
+  "いであやか": "438573d6-4bd4-457c-b828-a74958c9d473",
+  "小西貴雄": "a7ccbcc2-513a-4ef4-bef3-c5dcc97a6259",
+  "中西圭三": "470285ec-def6-42e8-9818-1dcdc1a7ad1f",
+  "ブラック・ビスケッツ": "6bf9c60a-b576-4070-bf42-abaa21f51dba",
+  "森浩美": "7707acda-516c-4c3f-9eaa-871644514269",
+  "中村僚": "15c193e7-2a6b-49d9-b07b-549cfdede071",
+  "多田慎也": "17bf6f2f-2378-4417-a262-ed85ace538cb",
+  "野見祐二": "b0927e5d-1caf-4f71-860b-4f58c5198b38",
+  "つじあやの": "e92192d3-93c0-466f-9107-037a7fc19338",
+  "トミタカズキ": "167a7158-2e43-4d09-9bce-cec7394e05af",
+  "蒼山幸子": "1eaa325b-8f5c-4305-94fd-a734c2d8a31b"
+ },
+ "credits_tried": "2026-12-18",
+ "deezer_tried": "2026-12-18",
+ "deezer_id": 50802682,
+ "jp_titles": {
+  "2015-01-07": "瞳"
+ }
+}
