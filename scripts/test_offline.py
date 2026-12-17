@@ -16,6 +16,8 @@ MB = {"name": "見本 うた子", "relations": [
 def fake(url, params=None, headers=None):
     p = params or {}
     if "sparql" in url:
+        if "P570" in p["query"]:
+            return {"results": {"bindings": [{"i": {"value": "http://www.wikidata.org/entity/Q1"}}]}}
         if "P131" in p["query"]:
             return {"results": {"bindings": [{"l": {"value": "長野県"}}]}}
         e = lambda q, t: {"item": {"value": "http://www.wikidata.org/entity/" + q}, "title": {"value": t}}
@@ -28,7 +30,13 @@ def fake(url, params=None, headers=None):
     if url.endswith("/ws/2/artist"):
         return {"count": 0, "artists": []}
     if "/ws/2/artist/" in url:
-        return MB
+        return {"relations": [{"type": "member of band", "direction": "backward", "ended": True, "artist": {"name": "見本バンド", "id": "mb-b"}}]} if p.get("inc") == "artist-rels" else MB
+    if url.endswith("/recording"):
+        who = lambda n: {"name": n, "id": "id-" + n}
+        return {"recording-count": 1, "recordings": [{"title": "夜明けの歌", "relations": [{"type": "arranger", "artist": who("編曲 太郎")},
+            {"type": "performance", "work": {"relations": [{"type": "lyricist", "artist": who("見本 うた子")}, {"type": "composer", "artist": who("見本 うた子")}]}}]}]}
+    if url.endswith("/release") and "artist-rels" in p["inc"]:
+        return {"release-count": 1, "releases": [{"title": "夜明けの歌", "relations": [{"type": "photography", "artist": {"name": "写真 花子", "id": "id-p"}}]}]}
     if url.endswith("release-group"):
         return {"release-group-count": 1, "release-groups": [{"id": "g1", "title": "夜明けの歌", "primary-type": "Single", "first-release-date": "2021-04-01"}]}
     if url.endswith("/release"):
@@ -68,6 +76,10 @@ with tempfile.TemporaryDirectory() as t:
     assert "litlink" not in [l["type"] for l in common.shown(a["links"])]
     assert "lit.link/mihon — 未登録: Instagram" in (c.DATA / "check.md").read_text("utf-8")
     assert a["tracks"]["987654321"] == ["夜明けの歌", "ユメの列車"] and a["album_names"]["987654321"] == "夜明けの歌", a.get("tracks")
+    assert a["passed"] and a["bands"] == [{"name": "見本バンド", "mbid": "mb-b", "member": True, "ended": True}], a.get("bands")
+    import export as x
+    assert x.credits(a, a["releases"][1], {"1": {"夜明けの歌": {"スペシャルサンクス": "駅前のみなさん"}}}) == {
+        "c": [["編曲", ["編曲 太郎"]], ["写真", ["写真 花子"]], ["スペシャルサンクス", ["駅前のみなさん"]]], "sc": [[["作詞・作曲", ["見本 うた子"]], ["編曲", ["編曲 太郎"]]], []]}, x.credits(a, a["releases"][1], {})
     assert a["pref"] == "長野県" and a["icon"].endswith("abc")
     assert [(r["title"], r["date"], [l["type"] for l in r["links"]]) for r in a["releases"]] == [
         ("はじめの一枚", "2023-01-01", ["apple"]), ("夜明けの歌", "2021-04-01", ["linkcore", "apple"])], a["releases"]

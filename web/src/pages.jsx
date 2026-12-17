@@ -11,8 +11,8 @@ const hay = (a) => (a.h ??= [a.n, a.k, a.a, a.r, a.r.split(' ').reverse().join('
 const talk = (a) => (a.j ??= hira(a.s ?? ''))
 const key = (a) => (a.o ??= hira(a.k || a.r || a.n))
 const kana = (a, b) => ROWS.indexOf(a.w) - ROWS.indexOf(b.w) || key(a).localeCompare(key(b), 'ja')
-const SORTS = { new: (a, b) => b.d.localeCompare(a.d) || b.i - a.i, rel: (a, b) => b.y.localeCompare(a.y) || kana(a, b), kana }
-const BLANK = { q: '', row: '', pref: '', genre: '', sort: 'new' }
+const SORTS = { new: (a, b) => b.d.localeCompare(a.d) || (b.u ?? 0) - (a.u ?? 0) || b.i - a.i, rel: (a, b) => b.y.localeCompare(a.y) || kana(a, b), kana }
+const BLANK = { q: '', row: '', pref: '', genre: '', now: '', sort: 'new' }
 const fromURL = () => {
   const p = new URLSearchParams(location.search), f = { ...BLANK }
   for (const k in f) if (p.get(k)) f[k] = p.get(k)
@@ -51,6 +51,9 @@ function useIndex() {
   return [all ?? null, failed]
 }
 
+/** 作品や曲に関わった人。名前を押すと、その人が関わったほかの作品のある人を探せる。 */
+const Credits = ({ c }) => c?.length > 0 && <dl className="credit">{c.map(([k, names]) => <div key={k}><dt>{k}</dt><dd>{names.map((n, i) => (
+  <span key={n}>{i > 0 && '、'}{n.length <= 30 ? <Link to={`?q=${encodeURIComponent(n)}`}>{n}</Link> : n}</span>))}</dd></div>)}</dl>
 const KIND = { Album: 'アルバム', EP: 'EP', Single: 'シングル' }
 const SEARCH = [['spotify', 'Spotify', 'https://open.spotify.com/search/'], ['apple', 'Apple Music', 'https://music.apple.com/jp/search?term='],
   ['ytmusic', 'YouTube Music', 'https://music.youtube.com/search?q='], ['amazon', 'Amazon Music', 'https://music.amazon.co.jp/search/'],
@@ -199,11 +202,11 @@ export function Home({ data, hydrating }) {
   const more = () => { history.replaceState({ ...history.state, show: show + 40 }, ''); setShow(show + 40) }
   const [gigs, setGigs] = useState(false)
   const latin = /^[A-Z]$/.test(f.row)
-  const filtering = !!(f.q || f.row || f.pref || f.genre)
+  const filtering = !!(f.q || f.row || f.pref || f.genre || f.now)
   const list = useMemo(() => {
     if (!all) return null
     const q = hira(f.q)
-    return all.filter((a) => (!f.row || inRow(a, f.row)) && (!f.pref || a.p === f.pref) && (!f.genre || a.g.includes(f.genre)) && (!q || hay(a).includes(q) || talk(a).includes(q)))
+    return all.filter((a) => (!f.row || inRow(a, f.row)) && (!f.pref || a.p === f.pref) && (!f.genre || a.g.includes(f.genre)) && (!f.now || a.u) && (!q || hay(a).includes(q) || talk(a).includes(q)))
       .sort((a, b) => (q ? hay(b).includes(q) - hay(a).includes(q) : 0) || SORTS[f.sort](a, b))
   }, [all, f])
   const rows = list ?? (filtering || f.sort !== 'new' ? [] : data.list)
@@ -231,6 +234,8 @@ export function Home({ data, hydrating }) {
             <option value="">ジャンル：すべて</option>{site.genres.map((g) => <option key={g.key} value={g.key}>{g.label}</option>)}</select>}
           <select aria-label="出身地" value={f.pref} onChange={(e) => set({ pref: e.target.value })}>
             <option value="">出身地：全国</option>{data.prefs.map(([p, n]) => <option key={p} value={p}>{p}（{n}）</option>)}</select>
+          <select aria-label="活動" value={f.now} onChange={(e) => set({ now: e.target.value })}>
+            <option value="">活動：すべて</option><option value="1">いま活動中</option></select>
           <select aria-label="並び順" value={f.sort} onChange={(e) => set({ sort: e.target.value })}>
             <option value="new">並び：新着順</option><option value="rel">並び：最新作順</option><option value="kana">並び：五十音順</option></select>
         </div>
@@ -258,7 +263,7 @@ export function Home({ data, hydrating }) {
       </>}
       <section aria-label="アーティスト一覧">
         <div className="head"><h2>{filtering ? '見つかった人' : 'アーティスト一覧'} <span className="count" aria-live="polite">{total}組</span></h2><ViewSwitch tiles={tiles} onChange={setTiles} /></div>
-        {tiles ? <ul className="cubes">{rows.slice(0, shown).map((a) => <Tile key={a.i} a={a} />)}</ul> : <ul className="list">{rows.slice(0, show).map((a) => <Row key={a.i} a={a} hit={f.q && talk(a).includes(hira(f.q)) ? a.t?.join('・') || 'この人の記事や言葉に一致' : a.t?.join('・')} />)}</ul>}
+        {tiles ? <ul className="cubes">{rows.slice(0, shown).map((a) => <Tile key={a.i} a={a} />)}</ul> : <ul className="list">{rows.slice(0, show).map((a) => <Row key={a.i} a={a} hit={f.q && talk(a).includes(hira(f.q)) ? a.t?.join('・') || 'この人の記事・言葉・クレジットに一致' : a.t?.join('・')} />)}</ul>}
         {!list && !rows.length && data.total > 0 && <p className="note">{failed ? '一覧を読み込めませんでした。通信を確認して、ページを開き直してください。' : '読み込んでいます…'}</p>}
         {list && !list.length && (filtering
           ? <Empty icon="search" title="見つかりませんでした" text="ひらがなやローマ字に変えるか、名前の一部だけで探してみてください。">
@@ -406,9 +411,10 @@ export function Artist({ data: a }) {
         {a.note && <div className="card voice"><p>{a.note}</p><p className="note">編集部のひとこと</p></div>}
         {a.arts?.map((x) => <Out key={x.u} href={x.u} className="card row"><Icon name="book" /><span className="grow"><b>{x.t}</b><small>{[x.m, x.y && `${x.y}年`].filter(Boolean).join(' ・ ')}</small></span><Icon name="next" /></Out>)}
       </div></section>}
-      {a.units?.length > 0 && <section><h2>ほかの活動</h2><div className="stack">{a.units.map((u) => (
-        <div key={u.n} className="card voice"><p><b>{u.n}</b></p>{u.d && <p>{u.d}</p>}
-          <div className="wraps">{u.p && <Link to={`artist/${u.p}/`} className="chip">{u.n}のページへ</Link>}{u.l.map((l) => <Out key={l.u} href={l.u} className="chip">{l.l}</Out>)}</div></div>))}</div></section>}
+      {a.units?.length > 0 && <section><h2>つながり</h2><div className="stack">{a.units.map((u) => (u.p && !u.l.length
+        ? <Link key={u.n} to={`artist/${u.p}/`} className="card row" onOpen={morph}><Avatar id={u.p} name={u.n} icon="" size="s" /><span className="grow"><b>{u.n}</b><small>{u.d}</small></span><Icon name="next" /></Link>
+        : <div key={u.n} className="card voice"><p><b>{u.n}</b></p>{u.d && <p>{u.d}</p>}
+          <div className="wraps">{u.p && <Link to={`artist/${u.p}/`} className="chip" onOpen={morph}>{u.n}のページへ</Link>}{u.l.map((l) => <Out key={l.u} href={l.u} className="chip">{l.l}</Out>)}</div></div>))}</div></section>}
       {(e.spotify || e.youtube || e.instagram) && <section><h2>まずは聴いてみる</h2>
         <div className="embeds">
           {e.spotify && <iframe title="Spotifyプレーヤー" loading="lazy" height="352" src={`https://open.spotify.com/embed/artist/${e.spotify}`} allow="encrypted-media; fullscreen" />}
@@ -420,8 +426,9 @@ export function Artist({ data: a }) {
         {a.releases.length ? <ul className="list">{rel.map((r, i) => (
           <li key={i} className="card"><div className="work"><div className="grow"><p><span className="mono">{r.y || '年不明'}</span><small>{KIND[r.k] ?? r.k}</small>{r.b && <small>{r.b} 名義</small>}</p><h3>{r.t}</h3></div>
             <button type="button" className={'btn small' + (r.l.length ? ' main' : '')} aria-label={`${r.t}をサブスクで聴く`} onClick={() => setSheet({ title: r.t, query: `${r.b ?? a.name} ${r.t}`, links: r.l })}>{r.l.length ? 'サブスク' : '探す'}</button></div>
+            <Credits c={r.c} />
             {r.s && <details className="songs"><summary>収録曲 {r.s.length}曲<Icon name="next" size={16} /></summary><ol>{r.s.map((t, n) => (
-              <li key={n}><button type="button" aria-label={`${t}を聴く`} onClick={() => setSheet({ title: t, query: `${r.b ?? a.name} ${t}`, links: [], album: r })}><span className="mono">{n + 1}</span><span className="grow">{t}</span></button></li>))}</ol></details>}</li>))}</ul>
+              <li key={n}><button type="button" aria-label={`${t}を聴く`} onClick={() => setSheet({ title: t, query: `${r.b ?? a.name} ${t}`, links: [], album: r })}><span className="mono">{n + 1}</span><span className="grow">{t}</span></button><Credits c={r.sc?.[n]} /></li>))}</ol></details>}</li>))}</ul>
           : <p className="note">リリース情報はまだ集まっていません。</p>}
         {rel.length < a.releases.length && <button type="button" className="btn wide" onClick={() => setEvery(true)}>残り{a.releases.length - rel.length}作品を見る</button>}
       </section>
@@ -452,10 +459,12 @@ export function About() {
     <main className="page prose">
       <p>{site.name}は、日本のアーティストの公式サイト、SNS、YouTube、サブスクのリンクと、リリース作品をまとめる非公式のサイトです。いまはシンガーソングライターを中心に、毎日少しずつ追加しています。</p>
       <p>有名かどうかより、自分の歌を作り、歌い続けているかを大切にしています。大きく取り上げられる機会が少ない人ほど、出会える場所でありたいと考えています。</p>
-      <section><h2>情報の集め方</h2><p><Out href="https://www.wikidata.org/">Wikidata</Out>と<Out href="https://musicbrainz.org/">MusicBrainz</Out>という公開データベースと、Apple Musicの公開検索から自動で集めています。載せる人は、日本語版Wikipediaの紹介文などをもとに自動で選んでいます。誤りや抜けが含まれることがあります。画像は保存せず、Spotifyなどの各サービスが公開しているものを表示しています。</p></section>
+      <p>長く歌ってきた方も、亡くなった方も載せています。音楽は、対等に生き続けるものだからです。そのうえで、今歌っている人やこれからの人が埋もれないように、トップではそうした人を先に紹介します。</p>
+      <p>作品には、作詞・作曲・編曲、録音、ジャケットのデザインや写真など、関わった方のクレジットも、分かる範囲で載せていきます。</p>
+      <section><h2>情報の集め方</h2><p><Out href="https://www.wikidata.org/">Wikidata</Out>と<Out href="https://musicbrainz.org/">MusicBrainz</Out>という公開データベースと、Apple Musicの公開検索から自動で集めています。クレジットとバンドのメンバーは、おもにMusicBrainzによるものです。載せる人は、日本語版Wikipediaの紹介文などをもとに自動で選んでいます。誤りや抜けが含まれることがあります。画像は保存せず、Spotifyなどの各サービスが公開しているものを表示しています。</p></section>
       <section id="request"><h2>掲載・修正・削除の依頼</h2>
         <p>アーティストご本人や事務所の方は、フォームから無料で依頼できます。内容を確認してから反映するので、数日かかることがあります。連絡先は公開しません。</p>
-        <p><b>載せられるもの</b></p><ul><li>公式サイト、SNS、YouTube、サブスク</li><li>グッズや通販のページ（BASE、STORES、SUZURI、BOOTH、自分のサイトの通販など）</li><li>ライブの予定ページや、チケットのページ</li><li>歌い始めたきっかけなど、ご本人の言葉</li></ul>
+        <p><b>載せられるもの</b></p><ul><li>公式サイト、SNS、YouTube、サブスク</li><li>グッズや通販のページ（BASE、STORES、SUZURI、BOOTH、自分のサイトの通販など）</li><li>ライブの予定ページや、チケットのページ</li><li>歌い始めたきっかけなど、ご本人の言葉</li><li>作品のクレジット（編曲、演奏、ジャケットのデザイン、写真、スペシャルサンクスなど。メールでお送りください。載せる方の了承をとってからお願いします）</li></ul>
         <p>どれも、フォームの「リンク」の欄に1行に1つずつ書いてください。通販は「グッズ https://…」、ライブは「ライブ https://…」のように、頭にひとこと付けると、正しい場所に載ります。</p>
         <p className="lead"><Apply>掲載・修正・削除のフォームを開く</Apply></p>
         {site.mail && <p>フォームが使いにくい場合は、メールでもお送りください。<br /><a href={`mailto:${site.mail}?subject=${encodeURIComponent('アーティスト図鑑について')}`}>{site.mail}</a></p>}</section>

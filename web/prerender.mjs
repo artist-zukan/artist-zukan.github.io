@@ -24,12 +24,12 @@ const page = (file, path, route, data, desc, { ld, noindex } = {}) => {
 
 const by = (f) => [...index].sort(f), prefs = {}
 index.forEach((a) => { if (a.p) prefs[a.p] = (prefs[a.p] || 0) + 1 })
-const newest = by((a, b) => b.d.localeCompare(a.d) || b.i - a.i)
+const newest = by((a, b) => b.d.localeCompare(a.d) || (b.u ?? 0) - (a.u ?? 0) || b.i - a.i)
 const tagCount = {}
 for (const a of index) for (const t of a.t ?? []) { const k = t.replace(/^元/, ''); tagCount[k] = (tagCount[k] ?? 0) + 1 }
 const tags = Object.entries(tagCount).sort((a, b) => b[1] - a[1]).slice(0, 12).map(([t]) => t)
 const decs = years.map((d) => d.dec)
-const home = { decs, total: index.length, faces, gigs, tags, prefs: Object.entries(prefs).sort((a, b) => b[1] - a[1]), recent: newest.slice(0, 10), list: newest.slice(0, 40),
+const home = { decs, total: index.length, faces, gigs, tags, prefs: Object.entries(prefs).sort((a, b) => b[1] - a[1]), recent: [...newest.filter((a) => a.u), ...newest.filter((a) => !a.u)].slice(0, 10), list: newest.slice(0, 40),
   news: news.filter((r, i) => news.findIndex((x) => x.i === r.i) === i).slice(0, 6) }
 write('index.json', JSON.stringify(index)); write('news.json', JSON.stringify(news)); write('home.json', JSON.stringify(home))
 page('index.html', '', { page: 'home' }, home, site.tagline)

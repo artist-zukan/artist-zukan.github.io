@@ -601,5 +601,68 @@
     "about": "ギターのHARUKAさんの、ソロでの作品とリンク。"
    }
   ]
+ },
+ {
+  "id": 33,
+  "name": "川嶋あい",
+  "links": [
+   "https://kawashimaai.com/"
+  ],
+  "units": [
+   {
+    "name": "I WiSH",
+    "page": "I WiSH",
+    "about": "川嶋あいさんが「ai」の名前でボーカルをつとめる2人組。2003年に「明日への扉」でデビュー。2023年に活動を再開。"
+   }
+  ]
+ },
+ {
+  "name": "I WiSH",
+  "kana": "あいうぃっしゅ",
+  "genres": [
+   "band"
+  ],
+  "works": [
+   "明日への扉",
+   "ふたつ星",
+   "約束の日"
+  ],
+  "links": [
+   "https://ja.wikipedia.org/wiki/I_WiSH"
+  ],
+  "extra_works": [
+   {
+    "title": "明日への扉",
+    "kind": "Single",
+    "date": "2003-02-14"
+   },
+   {
+    "title": "ふたつ星",
+    "kind": "Single",
+    "date": "2003-08-27"
+   },
+   {
+    "title": "約束の日",
+    "kind": "Single",
+    "date": "2004-05-19"
+   },
+   {
+    "title": "キミと僕",
+    "kind": "Single",
+    "date": "2004-08-18"
+   },
+   {
+    "title": "Precious days",
+    "kind": "Single",
+    "date": "2005-02-09"
+   }
+  ],
+  "units": [
+   {
+    "name": "川嶋あい",
+    "page": "川嶋あい",
+    "about": "ボーカルとピアノのaiさんの、ソロでの名前。"
+   }
+  ]
  }
 ]

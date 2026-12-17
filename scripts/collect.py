@@ -398,6 +398,81 @@ def fill_apple(artists, deadline, limit=60):
         print(f"Apple Musicのページ探し: {len(todo)}人中 {found}人、追加 {new}作品")
 
 
+# 作品や曲に関わった人の役割（MusicBrainzの関係の種類 → 表示名）。並びは表示の順
+ROLES = {"lyricist": "作詞", "composer": "作曲", "writer": "作詞・作曲", "arranger": "編曲", "instrument arranger": "編曲", "vocal arranger": "コーラス編曲",
+         "producer": "プロデュース", "recording": "録音", "engineer": "エンジニア", "mix": "ミックス", "mastering": "マスタリング",
+         "art direction": "アートディレクション", "design": "デザイン", "graphic design": "デザイン", "design/illustration": "デザイン・イラスト",
+         "artwork": "アートワーク", "illustration": "イラスト", "photography": "写真", "liner notes": "ライナーノーツ"}
+
+
+def roles_of(relations, who):
+    out = {}
+    for x in relations or []:
+        p = x.get("artist")
+        if p and x.get("type") in ROLES and p.get("name") and p["name"] not in ("[unknown]", "[no artist]"):
+            names = out.setdefault(ROLES[x["type"]], [])
+            if p["name"] not in names:
+                names.append(p["name"]); who[p["name"]] = p["id"]
+    return out
+
+
+def merge_roles(a, b):
+    for k, names in b.items():
+        a[k] = list(dict.fromkeys([*a.get(k, []), *names]))
+    return a
+
+
+def mb_pages(kind, mbid, inc, pages=3):
+    for n in range(pages):
+        r = get(f"https://musicbrainz.org/ws/2/{kind}", {"artist": mbid, "inc": inc, "limit": 100, "offset": n * 100, "fmt": "json"})
+        yield from (r or {}).get(kind + "s", [])
+        if not r or (n + 1) * 100 >= r.get(kind + "-count", 0):
+            return
+
+
+def fill_credits(artists, deadline, limit=60):
+    """作詞・作曲・編曲やジャケットのデザイン・写真のクレジットと、参加しているバンドを、MusicBrainzから少しずつ集める。"""
+    old = (dt.date.fromisoformat(TODAY) - dt.timedelta(days=90)).isoformat()
+    todo = sorted((a for a in artists if a.get("mbid") and a.get("credits_tried", "") < old), key=lambda a: (a.get("credits_tried", ""), -int((a["releases"] or [{"date": "0"}])[0]["date"][:4] or 0)))[:limit]
+    done = 0
+    for a in todo:
+        if time.monotonic() > deadline:
+            break
+        try:
+            who, works, songs = {}, {}, {}
+            for r in mb_pages("release", a["mbid"], "artist-rels+release-groups", 2):
+                if c := roles_of(r.get("relations"), who):
+                    for t in {norm(r.get("title")), norm((r.get("release-group") or {}).get("title"))} - {""}:
+                        merge_roles(works.setdefault(t, {}), c)
+            for r in mb_pages("recording", a["mbid"], "artist-rels+work-rels+work-level-rels", 3):
+                c = roles_of(r.get("relations"), who)
+                for x in r.get("relations", []):
+                    merge_roles(c, roles_of((x.get("work") or {}).get("relations"), who))
+                if c and norm(r.get("title")):
+                    merge_roles(songs.setdefault(norm(r["title"]), {}), c)
+            me = get(f"https://musicbrainz.org/ws/2/artist/{a['mbid']}", {"inc": "artist-rels", "fmt": "json"}) or {}
+            a["bands"] = [{"name": x["artist"]["name"], "mbid": x["artist"]["id"], "member": x.get("direction") == "backward", "ended": bool(x.get("ended"))}
+                          for x in me.get("relations", []) if x.get("type") == "member of band" and x.get("artist")]
+        except Exception as e:
+            print(f"  ! クレジット {a['name']}: {type(e).__name__}: {e}")
+            continue
+        a["credits"], a["credit_ids"], a["credits_tried"] = {"works": works, "songs": songs}, who, TODAY
+        save(a); done += bool(works or songs)
+    if todo:
+        print(f"クレジット: {len(todo)}人を調べ、{done}人で見つかる")
+
+
+def mark_passed(artists):
+    """亡くなった方に印を付ける（チケット探しの案内を出さず、トップでは今歌っている人を先に出すため）。"""
+    ids = {a["qid"]: a for a in artists if a.get("qid") and "passed" not in a}
+    for k in range(0, len(ids), 300):
+        part = list(ids)[k:k + 300]
+        hit = {r["i"]["value"].rsplit("/", 1)[1] for r in sparql("SELECT DISTINCT ?i WHERE { VALUES ?i { %s } ?i wdt:P570 ?d }" % " ".join("wd:" + q for q in part))}
+        for q in hit:
+            ids[q]["passed"] = True
+            save(ids[q])
+
+
 def fill_icons(artists, deadline, limit=80):
     """画像が無い人と、日本語の作品名が分からない人を調べる。見つからなければ30日おいてからまた調べる。"""
     old = (dt.date.fromisoformat(TODAY) - dt.timedelta(days=30)).isoformat()
@@ -738,11 +813,20 @@ def main():
     qids, mbids = {a.get("qid") for a in artists} - {None}, {a.get("mbid") for a in artists} - {None}
     skip_path = DATA / "skipped.json"     # リンクも作品も無かった候補。毎日調べ直さない
     skipped = set(json.loads(skip_path.read_text("utf-8"))) if skip_path.exists() else set()
+    # 大御所や亡くなった方も載せるが、今の人が埋もれないよう、1日の追加の3分の1まで。あふれた人は later に控え、翌日以降に先に載せる
+    later_path, first = DATA / "later.json", wished()
+    later = json.loads(later_path.read_text("utf-8")) if later_path.exists() else []
+    recent, past, quota = f"{int(TODAY[:4]) - 3}{TODAY[4:]}", 0, (o.new + 2) // 3
+    queue = load_queue()
+    waiting = [c for c in queue if (c["qid"] or c["mbid"]) in later and norm(c.get("name")) not in first][:quota]
+    head = [c for c in queue if norm(c.get("name")) in first]
     added = fails = 0
-    for c in load_queue():
-        if added >= o.new or fails >= 5 or time.monotonic() > deadline:
+    for c in head + waiting + queue:
+        if added >= o.new or fails >= 5 or time.monotonic() > deadline - CONFIG["max_minutes"] * 24:
             break
         key = c["qid"] or c["mbid"]
+        if key in later and past >= quota and norm(c.get("name")) not in first:
+            continue
         if {c["qid"], c["mbid"]} & (blocked | skipped) or c["qid"] in qids or c["mbid"] in mbids:
             continue
         a = {"id": nid, "name": None, "kana": None, "roma": None, "genres": [c["genre"]],
@@ -760,6 +844,13 @@ def main():
         if dup or not useful or unknown:
             skipped.add(key)
             continue
+        veteran = a.get("passed") or max((r["date"] for r in a["releases"]), default="") < recent
+        if veteran and norm(c.get("name")) not in first:
+            if past >= quota:
+                later.append(key)
+                continue
+            past += 1
+        later = [k for k in later if k != key]
         save(a)
         artists.append(a)
         qids.add(a.get("qid")); mbids.add(a.get("mbid"))
@@ -776,9 +867,12 @@ def main():
     attempt(fresh_releases, artists, deadline)
     attempt(fill_apple, artists, deadline)
     attempt(fill_tracks, artists, deadline)
+    attempt(mark_passed, artists)
+    attempt(fill_credits, artists, deadline)
     fill_icons(artists, deadline)
     write_checklist(load_artists())
     skip_path.write_text(json.dumps(sorted(skipped)), "utf-8")
+    later_path.write_text(json.dumps(list(dict.fromkeys(later))), "utf-8")
     print(f"完了: 追加 {added} / 更新 {refreshed} / 合計 {len(artists)} / 通信エラー {len(errors)}")
     if added == refreshed == 0 and errors:
         sys.exit("1件も取得できませんでした: " + ", ".join(sorted(set(errors))))      # 日付を進めないので、次の枠でやり直す
