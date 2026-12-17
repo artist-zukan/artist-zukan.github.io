@@ -225,7 +225,7 @@ def main():
               "v": safe_url(a.get("icon")) or "", "y": max([r["date"] for r in a["releases"]], default=""), "d": a["added"], **({"u": 1} if now(a) else {}),
               **({"s": x} if (x := " ".join([words(life[a["id"]]), *(u["name"] for u in a.get("units", [])), staff(a)]).strip()) else {}), **({"t": t} if (t := life[a["id"]]["tags"]) else {})}
              for a in arts]
-    since = (today - dt.timedelta(days=120)).isoformat()
+    since = f"{today.year - 3}-01-01"       # 新作ページは月ごとにさかのぼれる。入口には最近4か月を出す
     news = [{"i": a["id"], "n": a["name"], "v": safe_url(a.get("icon")) or "", "t": r["title"], "k": r["kind"], "d": r["date"], "l": slim(r["links"])}
             for a in arts for r in a["releases"] if len(r["date"]) == 10 and since <= r["date"] <= today.isoformat()]
     # トップの「クローズアップ」。大きく取り上げられる機会が少なく、今も活動している人を日替わりで6人
@@ -258,7 +258,7 @@ def main():
     out.write_text(json.dumps({"site": {"name": S["site_name"], "tagline": S["tagline"], "origin": ORIGIN, "base": BASE, "repo": REPO, "form": safe_url(S.get("form_url")) or "", "entries": S.get("form_entries", {}), "mail": S.get("contact_email", ""),
         "genres": [{"key": g["key"], "label": g["label"]} for g in S["genres"]],
         "updated": json.loads(st.read_text("utf-8"))["date"] if st.exists() else ""},
-        "index": index, "faces": faces, "gigs": gigs[:60], "news": news[:200], "years": chronicle(arts, today), "artists": [{**detail(a, pages, {i: [names_of[i], *t] for i, t in ties[a["id"]].items()}, mbids, hand), **life[a["id"]]} for a in arts]}, ensure_ascii=False), "utf-8")
+        "index": index, "faces": faces, "gigs": gigs[:60], "news": news, "lately": (today - dt.timedelta(days=120)).isoformat(), "years": chronicle(arts, today), "artists": [{**detail(a, pages, {i: [names_of[i], *t] for i, t in ties[a["id"]].items()}, mbids, hand), **life[a["id"]]} for a in arts]}, ensure_ascii=False), "utf-8")
     print(f"{len(arts)}組 → {ORIGIN}{BASE}")
 
 

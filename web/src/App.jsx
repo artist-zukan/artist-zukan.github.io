@@ -6,7 +6,7 @@ import { About, Artist, Favorites, Home, Missing, News, Request, Years } from '.
 
 const PAGES = { home: Home, artist: Artist, new: News, years: Years, favorites: Favorites, about: About, request: Request, 404: Missing }
 const TABS = [['home', '', 'search', 'さがす'], ['years', 'years/', 'clock', '年表'], ['new', 'new/', 'note', '新作'], ['favorites', 'favorites/', 'heart', 'お気に入り'], ['about', 'about/', 'info', 'このサイト']]
-const HEAD = { years: ['音楽年表', 'あの年の歌から、人をさがす'], new: ['新作', 'ここ4か月にリリースされた作品'], favorites: ['お気に入り', '気になる人をすぐ開く'], about: ['このサイトについて', ''], request: ['掲載の申し込み', '無料です。直す・やめる依頼もこちらから'], 404: ['アーティスト図鑑', ''] }
+const HEAD = { years: ['音楽年表', 'あの年の歌から、人をさがす'], new: ['新作', '月を選ぶと、前の作品へさかのぼれます'], favorites: ['お気に入り', '気になる人をすぐ開く'], about: ['このサイトについて', ''], request: ['掲載の申し込み', '無料です。直す・やめる依頼もこちらから'], 404: ['アーティスト図鑑', ''] }
 
 export default function App({ first }) {
   const { site } = first

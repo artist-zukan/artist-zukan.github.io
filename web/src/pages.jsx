@@ -113,15 +113,26 @@ function NewsList({ items, withDate }) {
 }
 
 export function News({ data }) {
-  const [show, setShow] = useState(60)
-  const days = []
-  for (const r of data.slice(0, show)) (days.at(-1)?.[0] === r.d ? days.at(-1) : days[days.push([r.d, []]) - 1])[1].push(r)
+  const [show, setShow] = useState(60), { items, months, month } = data
+  useEffect(() => setShow(60), [month])
+  const days = [], years = [...new Set(months.map((m) => m.slice(0, 4)))], y = month?.slice(0, 4) ?? years[0]
+  for (const r of items.slice(0, show)) (days.at(-1)?.[0] === r.d ? days.at(-1) : days[days.push([r.d, []]) - 1])[1].push(r)
+  const k = months.indexOf(month), older = months[month ? k + 1 : 4]
+  const label = (m) => `${+m.slice(0, 4)}年${+m.slice(5)}月`
   return (
-    <main className="page"><section>
-      {data.length ? days.map(([d, items]) => <div key={d}><h2 className="day">{d.slice(0, 4)}年{day(d)}</h2><NewsList items={items} /></div>)
-        : <Empty icon="note" title="新作はまだありません" text="見つかりしだい、ここに並びます。" />}
-      {data.length > show && <button type="button" className="btn wide more" onClick={() => setShow(show + 60)}>もっと見る</button>}
-      <p className="note more">Apple Musicなどの配信日をもとに、毎日更新しています。再配信や別バージョンが含まれることがあります。</p></section></main>
+    <main className="page">
+      <nav aria-label="月を選ぶ" className="filters">
+        <div className="chips"><Link to="new/" className="chip" aria-current={month ? undefined : 'page'}>最近4か月</Link>{years.map((x) => (
+          <Link key={x} to={`new/${months.find((m) => m.startsWith(x))}/`} className="chip" aria-current={month && x === y ? 'page' : undefined}>{x}年</Link>))}</div>
+        <div className="chips">{months.filter((m) => m.startsWith(y)).map((m) => (
+          <Link key={m} to={`new/${m}/`} className="chip" aria-current={m === month ? 'page' : undefined}>{+m.slice(5)}月</Link>))}</div></nav>
+      <section>
+        {month && <div className="head"><h2>{label(month)}の作品</h2><span className="count">{items.length}作品</span></div>}
+        {items.length ? days.map(([d, rs]) => <div key={d}><h2 className="day">{d.slice(0, 4)}年{day(d)}</h2><NewsList items={rs} /></div>)
+          : <Empty icon="note" title="新作はまだありません" text="見つかりしだい、ここに並びます。" />}
+        {items.length > show ? <button type="button" className="btn wide more" onClick={() => setShow(show + 60)}>もっと見る（残り{items.length - show}作品）</button>
+          : older ? <Link to={`new/${older}/`} className="btn wide more">{label(older)}の作品へ</Link> : <Link to="years/" className="btn wide more">もっと前は、音楽年表へ</Link>}
+        <p className="note more">Apple Musicなどの配信日をもとに、毎日更新しています。再配信や別バージョンが含まれることがあります。</p></section></main>
   )
 }
 
@@ -215,7 +226,7 @@ export function Home({ data, hydrating }) {
   return (
     <main className="page">
       <form role="search" className="searchbar" onSubmit={(e) => { e.preventDefault(); document.activeElement?.blur() }}>
-        <input type="search" aria-label="名前やキーワードで検索" placeholder="名前やキーワード（例：看護師）" autoComplete="off" enterKeyHint="search"
+        <input type="search" aria-label="名前やキーワードで検索" placeholder="名前やキーワード（例：路上ライブ）" autoComplete="off" enterKeyHint="search"
           value={f.q} onChange={(e) => set({ q: e.target.value })} />
         <button type="submit" className="round main" aria-label="検索する"><Icon name="search" /></button>
       </form>
@@ -453,6 +464,35 @@ export function Favorites({ hydrating }) {
   )
 }
 
+const MAIL = `アーティスト図鑑への依頼です。「：」のあとに書いてください。★は必ずお願いします。
+
+★依頼の内容（新しく載せる／直す／やめる）：
+★アーティスト名：
+★よみがな（ひらがな）：
+出身の都道府県（公開してよい方だけ）：
+
+リンク（1行に1つ。通販は「グッズ」、ライブは「ライブ」を頭に付ける）：
+
+
+歌い始めたきっかけ：
+最初に聴いてほしい1曲と、その理由：
+ステージを降りると、どんな人？：
+クレジット（作品名／役割／名前。スペシャルサンクスも）：
+
+掲載ページのURL（直す方・やめる方）：
+★申し込む方（本人／事務所・スタッフ／保護者）：
+★本人の了承があり、公開に同意します（はい／いいえ）：
+`
+/** メールでの依頼。書く欄が入った状態でメールアプリを開く。開かない端末のために、書式のコピーも用意する。 */
+function MailForm({ to }) {
+  const [done, setDone] = useState(false)
+  return <>
+    <p>フォームが使いにくい場合は、メールでもお送りください。ボタンを押すと、書く欄が入った状態でメールが開きます。</p>
+    <p className="lead"><a className="btn" href={`mailto:${to}?subject=${encodeURIComponent('【アーティスト図鑑】掲載・修正・削除の依頼')}&body=${encodeURIComponent(MAIL.replace(/\n/g, '\r\n'))}`}><Icon name="chat" />メールで依頼する</a>
+      <button type="button" className="btn" onClick={() => navigator.clipboard?.writeText(MAIL).then(() => setDone(true), () => {})}>{done ? 'コピーしました' : '書く欄をコピー'}</button></p>
+    <p className="note">宛先：{to}<br />メールアドレスと「申し込む方」は公開しません。</p></>
+}
+
 export function About() {
   const { site } = useContext(Nav)
   return (
@@ -467,7 +507,7 @@ export function About() {
         <p><b>載せられるもの</b></p><ul><li>公式サイト、SNS、YouTube、サブスク</li><li>グッズや通販のページ（BASE、STORES、SUZURI、BOOTH、自分のサイトの通販など）</li><li>ライブの予定ページや、チケットのページ</li><li>歌い始めたきっかけなど、ご本人の言葉</li><li>作品のクレジット（編曲、演奏、ジャケットのデザイン、写真、スペシャルサンクスなど。メールでお送りください。載せる方の了承をとってからお願いします）</li></ul>
         <p>どれも、フォームの「リンク」の欄に1行に1つずつ書いてください。通販は「グッズ https://…」、ライブは「ライブ https://…」のように、頭にひとこと付けると、正しい場所に載ります。</p>
         <p className="lead"><Apply>掲載・修正・削除のフォームを開く</Apply></p>
-        {site.mail && <p>フォームが使いにくい場合は、メールでもお送りください。<br /><a href={`mailto:${site.mail}?subject=${encodeURIComponent('アーティスト図鑑について')}`}>{site.mail}</a></p>}</section>
+        {site.mail && <MailForm to={site.mail} />}</section>
       <section><h2>お願い</h2>
         <p>このサイトは、アーティストを応援するためのものです。気持ちよく使っていただくために、次のような内容は送らないでください。</p>
         <ul><li>誹謗中傷、嫌がらせ、脅し</li><li>なりすましや、うその情報</li><li>本人が公開していない個人情報</li><li>宣伝や営業など、サイトに関係のないもの</li></ul>

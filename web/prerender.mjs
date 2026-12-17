@@ -3,7 +3,7 @@ import { cpSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { dirname } from 'node:path'
 import { render, titleOf } from './.server/server.js'
 
-const { site, index, news, faces, gigs, years, artists } = JSON.parse(readFileSync('.data/site.json', 'utf8'))
+const { site, index, news: released, lately, faces, gigs, years, artists } = JSON.parse(readFileSync('.data/site.json', 'utf8'))
 const OUT = '../dist/', ROOT = site.origin + site.base
 rmSync(OUT, { recursive: true, force: true })
 cpSync('.client', OUT, { recursive: true })
@@ -22,6 +22,10 @@ const page = (file, path, route, data, desc, { ld, noindex } = {}) => {
     .replace('<!--data-->', () => `<script type="application/json" id="first">${js(first)}</script>`))
 }
 
+// 新作。入口は最近4か月、その前は月ごとに1ページ
+const news = released.filter((r) => r.d >= lately).slice(0, 300), monthly = {}
+for (const r of released) (monthly[r.d.slice(0, 7)] ??= []).push(r)
+const months = Object.keys(monthly).sort().reverse()
 const by = (f) => [...index].sort(f), prefs = {}
 index.forEach((a) => { if (a.p) prefs[a.p] = (prefs[a.p] || 0) + 1 })
 const newest = by((a, b) => b.d.localeCompare(a.d) || (b.u ?? 0) - (a.u ?? 0) || b.i - a.i)
@@ -31,9 +35,14 @@ const tags = Object.entries(tagCount).sort((a, b) => b[1] - a[1]).slice(0, 12).m
 const decs = years.map((d) => d.dec)
 const home = { decs, total: index.length, faces, gigs, tags, prefs: Object.entries(prefs).sort((a, b) => b[1] - a[1]), recent: [...newest.filter((a) => a.u), ...newest.filter((a) => !a.u)].slice(0, 10), list: newest.slice(0, 40),
   news: news.filter((r, i) => news.findIndex((x) => x.i === r.i) === i).slice(0, 6) }
-write('index.json', JSON.stringify(index)); write('news.json', JSON.stringify(news)); write('home.json', JSON.stringify(home))
+write('index.json', JSON.stringify(index)); write('news.json', JSON.stringify({ months, items: news })); write('home.json', JSON.stringify(home))
 page('index.html', '', { page: 'home' }, home, site.tagline)
-page('new/index.html', 'new/', { page: 'new' }, news, '日本のシンガーソングライターが最近リリースした新曲・アルバムを、日付順に。')
+page('new/index.html', 'new/', { page: 'new' }, { months, items: news }, '日本のシンガーソングライターが最近リリースした新曲・アルバムを、日付順に。')
+for (const m of months) {
+  const data = { months, month: m, items: monthly[m] }, name = `${+m.slice(0, 4)}年${+m.slice(5)}月`
+  write(`new/${m}/data.json`, JSON.stringify(data))
+  page(`new/${m}/index.html`, `new/${m}/`, { page: 'new', month: m }, data, `${name}にリリースされた、日本のシンガーソングライターの新曲・アルバム。`)
+}
 // 入口には、年代ごとに違う人の歌を3曲ずつ
 const hub = years.map((d) => {
   const songs = [], seen = new Set()
@@ -60,4 +69,4 @@ for (const a of artists) {
 write('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
   ['', 'years/', ...decs.map((d) => `years/${d}/`), 'new/', 'about/', ...artists.map((a) => `artist/${a.id}/`)].map((u) => `<url><loc>${ROOT}${u}</loc></url>`).join('') + '</urlset>')
 write('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${ROOT}sitemap.xml\n`)
-console.log(`${artists.length + years.length + 5}ページを書き出しました`)
+console.log(`${artists.length + years.length + months.length + 5}ページを書き出しました`)
