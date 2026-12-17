@@ -37,8 +37,13 @@ def songs(a, r):
 def about(a, people):
     """人となり: 本人の言葉（申請フォーム）、編集部のひとこと、取材記事（題名は載せず、自前の紹介文とリンクだけ）。"""
     p = people.get(str(a["id"]), {})
-    return {"voice": a.get("voice", []), "note": p.get("note", ""),
+    return {"voice": a.get("voice", []), "note": p.get("note", ""), "tags": p.get("tags", []),
             "arts": [{"t": x["about"], "m": x["media"], "y": str(x.get("year") or ""), "u": x["url"]} for x in p.get("articles", []) if safe_url(x["url"])]}
+
+
+def words(w):
+    """検索で当てる言葉: キーワード、記事の紹介文、本人の回答、編集部のひとこと。"""
+    return " ".join([*w["tags"], *(x["t"] for x in w["arts"]), *(t for _, t in w["voice"]), w["note"]]).strip()
 
 
 def detail(a):
@@ -62,7 +67,8 @@ def main():
     life = {a["id"]: about(a, people) for a in arts}
     index = [{"i": a["id"], "n": a["name"], "k": a.get("kana") or "", "r": a.get("roma") or "", "a": " ".join(a.get("aka", [])),
               "w": row_of(a.get("kana"), a["name"], a.get("roma")), "p": a.get("pref") or "", "g": a["genres"],
-              "v": safe_url(a.get("icon")) or "", "y": max([r["date"] for r in a["releases"]], default=""), "d": a["added"]}
+              "v": safe_url(a.get("icon")) or "", "y": max([r["date"] for r in a["releases"]], default=""), "d": a["added"],
+              **({"s": x} if (x := words(life[a["id"]])) else {}), **({"t": t} if (t := life[a["id"]]["tags"]) else {})}
              for a in arts]
     today = dt.datetime.now(dt.timezone(dt.timedelta(hours=9))).date()
     since = (today - dt.timedelta(days=120)).isoformat()
@@ -96,7 +102,7 @@ def main():
     st = DATA / "status.json"
     out = ROOT / "web" / ".data" / "site.json"
     out.parent.mkdir(exist_ok=True)
-    out.write_text(json.dumps({"site": {"name": S["site_name"], "tagline": S["tagline"], "origin": ORIGIN, "base": BASE, "repo": REPO, "form": safe_url(S.get("form_url")) or "", "entries": S.get("form_entries", {}),
+    out.write_text(json.dumps({"site": {"name": S["site_name"], "tagline": S["tagline"], "origin": ORIGIN, "base": BASE, "repo": REPO, "form": safe_url(S.get("form_url")) or "", "entries": S.get("form_entries", {}), "mail": S.get("contact_email", ""),
         "genres": [{"key": g["key"], "label": g["label"]} for g in S["genres"]],
         "updated": json.loads(st.read_text("utf-8"))["date"] if st.exists() else ""},
         "index": index, "faces": faces, "news": news[:200], "artists": [{**detail(a), **life[a["id"]]} for a in arts]}, ensure_ascii=False), "utf-8")

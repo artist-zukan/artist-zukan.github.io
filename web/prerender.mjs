@@ -25,7 +25,10 @@ const page = (file, path, route, data, desc, { ld, noindex } = {}) => {
 const by = (f) => [...index].sort(f), prefs = {}
 index.forEach((a) => { if (a.p) prefs[a.p] = (prefs[a.p] || 0) + 1 })
 const newest = by((a, b) => b.d.localeCompare(a.d) || b.i - a.i)
-const home = { total: index.length, faces, prefs: Object.entries(prefs).sort((a, b) => b[1] - a[1]), recent: newest.slice(0, 10), list: newest.slice(0, 40),
+const tagCount = {}
+for (const a of index) for (const t of a.t ?? []) { const k = t.replace(/^元/, ''); tagCount[k] = (tagCount[k] ?? 0) + 1 }
+const tags = Object.entries(tagCount).sort((a, b) => b[1] - a[1]).slice(0, 12).map(([t]) => t)
+const home = { total: index.length, faces, tags, prefs: Object.entries(prefs).sort((a, b) => b[1] - a[1]), recent: newest.slice(0, 10), list: newest.slice(0, 40),
   news: news.filter((r, i) => news.findIndex((x) => x.i === r.i) === i).slice(0, 6) }
 write('index.json', JSON.stringify(index)); write('news.json', JSON.stringify(news)); write('home.json', JSON.stringify(home))
 page('index.html', '', { page: 'home' }, home, site.tagline)
@@ -36,7 +39,7 @@ page('404.html', '404.html', { page: '404' }, null, 'ページが見つかりま
 for (const a of artists) {
   write(`artist/${a.id}/data.json`, JSON.stringify(a))
   page(`artist/${a.id}/index.html`, `artist/${a.id}/`, { page: 'artist', id: String(a.id) }, a,
-    `${a.name}の公式サイト、SNS、YouTube、サブスクへのリンク${a.links.length}件と、リリース作品${a.releases.length}件のまとめ。`,
+    `${a.name}${a.tags?.length ? `（${a.tags.join('、')}）` : ''}の公式サイト、SNS、YouTube、サブスクへのリンク${a.links.length}件と、リリース作品${a.releases.length}件のまとめ。`,
     { ld: { '@context': 'https://schema.org', '@type': 'MusicGroup', name: a.name, url: `${ROOT}artist/${a.id}/`, sameAs: a.links.map((l) => l.u) } })
 }
 write('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +

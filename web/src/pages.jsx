@@ -5,6 +5,7 @@ import { Avatar, Icon, ICON, Link, Nav, Out, Sheet, morph, toggleFav, useFavs } 
 const ROWS = ['あ', 'か', 'さ', 'た', 'な', 'は', 'ま', 'や', 'ら', 'わ', '他']
 const hira = (s) => s.normalize('NFKC').toLowerCase().replace(/[ァ-ヶ]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 96)).replace(/[\s・,.'’-]/g, '')
 const hay = (a) => (a.h ??= [a.n, a.k, a.a, a.r, a.r.split(' ').reverse().join(' ')].map(hira).join('|'))
+const talk = (a) => (a.j ??= hira(a.s ?? ''))
 const key = (a) => (a.o ??= hira(a.k || a.r || a.n))
 const kana = (a, b) => ROWS.indexOf(a.w) - ROWS.indexOf(b.w) || key(a).localeCompare(key(b), 'ja')
 const SORTS = { new: (a, b) => b.d.localeCompare(a.d) || b.i - a.i, rel: (a, b) => b.y.localeCompare(a.y) || kana(a, b), kana }
@@ -17,10 +18,10 @@ const fromURL = () => {
 }
 const sub = (a) => [a.p, a.y && `最新作 ${a.y.slice(0, 4)}年`].filter(Boolean).join(' ・ ')
 
-const Row = ({ a }) => (
+const Row = ({ a, hit }) => (
   <li><Link to={`artist/${a.i}/`} className="card row" onOpen={morph}>
     <Avatar id={a.i} name={a.n} icon={a.v} />
-    <span className="grow"><b>{a.n}</b><small>{sub(a)}</small></span><Icon name="next" />
+    <span className="grow"><b>{a.n}</b><small>{sub(a)}</small>{hit && <small className="hit">{hit}</small>}</span><Icon name="next" />
   </Link></li>
 )
 const Empty = ({ icon, title, text, children }) => (
@@ -96,14 +97,15 @@ export function Home({ data, hydrating }) {
   const list = useMemo(() => {
     if (!all) return null
     const q = hira(f.q)
-    return all.filter((a) => (!f.row || a.w === f.row) && (!f.pref || a.p === f.pref) && (!f.genre || a.g.includes(f.genre)) && (!q || hay(a).includes(q))).sort(SORTS[f.sort])
+    return all.filter((a) => (!f.row || a.w === f.row) && (!f.pref || a.p === f.pref) && (!f.genre || a.g.includes(f.genre)) && (!q || hay(a).includes(q) || talk(a).includes(q)))
+      .sort((a, b) => (q ? hay(b).includes(q) - hay(a).includes(q) : 0) || SORTS[f.sort](a, b))
   }, [all, f])
   const rows = list ?? (filtering || f.sort !== 'new' ? [] : data.list)
   const total = list ? list.length : data.total
   return (
     <main className="page">
       <form role="search" className="searchbar" onSubmit={(e) => { e.preventDefault(); document.activeElement?.blur() }}>
-        <input type="search" aria-label="名前・よみ・ローマ字で検索" placeholder="名前・よみ・ローマ字で検索" autoComplete="off" enterKeyHint="search"
+        <input type="search" aria-label="名前やキーワードで検索" placeholder="名前やキーワード（例：看護師）" autoComplete="off" enterKeyHint="search"
           value={f.q} onChange={(e) => set({ q: e.target.value })} />
         <button type="submit" className="round main" aria-label="検索する"><Icon name="search" /></button>
       </form>
@@ -122,6 +124,8 @@ export function Home({ data, hydrating }) {
             <option value="new">並び：新着順</option><option value="rel">並び：最新作順</option><option value="kana">並び：五十音順</option></select>
         </div>
       </section>
+      {data.tags?.length > 0 && <section aria-label="キーワード" className="kw"><h2>キーワードでさがす</h2>
+        <div className="chips">{data.tags.map((t) => <button key={t} type="button" className="chip" aria-pressed={f.q === t} onClick={() => set({ ...BLANK, sort: f.sort, q: f.q === t ? '' : t })}>{t}</button>)}</div></section>}
       {!filtering && data.total > 0 && <>
         {data.faces?.length > 0 && <section><div className="head"><h2>クローズアップ</h2><span className="count">日替わり</span></div>
           <p className="note intro">自分の歌を作り、歌い続けている人たち。まだ知らない歌に出会えるかもしれません。</p>
@@ -138,7 +142,7 @@ export function Home({ data, hydrating }) {
       </>}
       <section aria-label="アーティスト一覧">
         <div className="head"><h2>{filtering ? '見つかった人' : 'アーティスト一覧'}</h2><span className="count" aria-live="polite">{total}組</span></div>
-        <ul className="list">{rows.slice(0, show).map((a) => <Row key={a.i} a={a} />)}</ul>
+        <ul className="list">{rows.slice(0, show).map((a) => <Row key={a.i} a={a} hit={f.q && talk(a).includes(hira(f.q)) ? a.t?.join('・') || 'この人の記事や言葉に一致' : a.t?.join('・')} />)}</ul>
         {!list && !rows.length && data.total > 0 && <p className="note">{failed ? '一覧を読み込めませんでした。通信を確認して、ページを開き直してください。' : '読み込んでいます…'}</p>}
         {list && !list.length && (filtering
           ? <Empty icon="search" title="見つかりませんでした" text="ひらがなやローマ字に変えるか、名前の一部だけで探してみてください。">
@@ -208,7 +212,7 @@ export function Artist({ data: a }) {
         {a.kana && <p className="yomi">{a.kana}</p>}
         <h1>{a.name}</h1>
         {a.aka.length > 0 && <p className="yomi aka">旧名義：{a.aka.join('、')}</p>}
-        <p className="tags">{a.pref && <span><Icon name="pin" size={15} />{a.pref}出身</span>}{a.genres.map((g) => <span key={g}>{g}</span>)}</p>
+        <p className="kw">{a.pref && <span><Icon name="pin" size={15} />{a.pref}出身</span>}{a.genres.map((g) => <span key={g}>{g}</span>)}</p>
       </section>
       <section aria-label="公式リンクとサブスク" className="actions">
         <div className="lead">
@@ -218,7 +222,8 @@ export function Artist({ data: a }) {
         <ul className="linkgrid">{links.map((l) => (
           <li key={l.u}><Out href={l.u} className="card linkbtn"><Icon name={ICON[l.t] ?? 'globe'} /><span><b>{l.l}</b>{(twice(l.t) || l.s[0] === '@') && <small>{l.s}</small>}</span></Out></li>))}</ul>
       </section>
-      {(a.voice?.length > 0 || a.note || a.arts?.length > 0) && <section><h2>この人を知る</h2><div className="stack">
+      {(a.voice?.length > 0 || a.note || a.arts?.length > 0 || a.tags?.length > 0) && <section><h2>この人を知る</h2><div className="stack">
+        {a.tags?.length > 0 && <div className="wraps">{a.tags.map((t) => <Link key={t} to={`?q=${encodeURIComponent(t)}`} className="chip">{t}</Link>)}</div>}
         {a.voice?.length > 0 && <dl className="card voice">{a.voice.map(([q, t]) => <div key={q}><dt>{q}</dt><dd>{t}</dd></div>)}<p className="note">本人の回答</p></dl>}
         {a.note && <div className="card voice"><p>{a.note}</p><p className="note">編集部のひとこと</p></div>}
         {a.arts?.map((x) => <Out key={x.u} href={x.u} className="card row"><Icon name="book" /><span className="grow"><b>{x.t}</b><small>{[x.m, x.y && `${x.y}年`].filter(Boolean).join(' ・ ')}</small></span><Icon name="next" /></Out>)}
@@ -259,14 +264,20 @@ export function Favorites() {
 }
 
 export function About() {
-  const { site } = useContext(Nav), issue = (t) => site.form || `https://github.com/${site.repo}/issues/new?template=${t}.yml`
+  const { site } = useContext(Nav)
   return (
     <main className="page prose">
       <p>{site.name}は、日本のアーティストの公式サイト、SNS、YouTube、サブスクのリンクと、リリース作品をまとめる非公式のサイトです。いまはシンガーソングライターを中心に、毎日少しずつ追加しています。</p>
       <p>有名かどうかより、自分の歌を作り、歌い続けているかを大切にしています。大きく取り上げられる機会が少ない人ほど、出会える場所でありたいと考えています。</p>
       <section><h2>情報の集め方</h2><p><Out href="https://www.wikidata.org/">Wikidata</Out>と<Out href="https://musicbrainz.org/">MusicBrainz</Out>という公開データベースと、Apple Musicの公開検索から自動で集めています。載せる人は、日本語版Wikipediaの紹介文などをもとに自動で選んでいます。誤りや抜けが含まれることがあります。画像は保存せず、Spotifyなどの各サービスが公開しているものを表示しています。</p></section>
-      <section id="request"><h2>掲載・修正・削除の依頼</h2><p>{site.form ? 'アーティストご本人や事務所の方は、フォームから無料で登録できます。内容を確認してから載せるので、反映まで数日かかることがあります。連絡先は公開しません。' : 'ご本人からの依頼を優先して対応します。送信にはGitHubのアカウント（無料）が必要です。送った内容は公開されるので、電話番号などは書かないでください。'}</p>
-        <p className="lead"><Out className="btn main" href={issue('add')}>{site.form ? '掲載・修正・削除のフォームを開く' : '掲載を依頼する'}</Out>{!site.form && <Out className="btn" href={issue('fix')}>修正・削除を依頼する</Out>}</p></section>
+      <section id="request"><h2>掲載・修正・削除の依頼</h2>
+        <p>アーティストご本人や事務所の方は、フォームから無料で依頼できます。内容を確認してから反映するので、数日かかることがあります。連絡先は公開しません。</p>
+        <p className="lead"><Out className="btn main" href={site.form || `https://github.com/${site.repo}/issues/new/choose`}>掲載・修正・削除のフォームを開く</Out></p>
+        {site.mail && <p>フォームが使いにくい場合は、メールでもお送りください。<br /><a href={`mailto:${site.mail}?subject=${encodeURIComponent('アーティスト図鑑について')}`}>{site.mail}</a></p>}</section>
+      <section><h2>お願い</h2>
+        <p>このサイトは、アーティストを応援するためのものです。気持ちよく使っていただくために、次のような内容は送らないでください。</p>
+        <ul><li>誹謗中傷、嫌がらせ、脅し</li><li>なりすましや、うその情報</li><li>本人が公開していない個人情報</li><li>宣伝や営業など、サイトに関係のないもの</li></ul>
+        <p>当てはまるものには返信せず、掲載もしません。悪質な場合は、記録を残したうえで、サービスの運営会社や警察などに通報・相談することがあります。</p></section>
     </main>
   )
 }
