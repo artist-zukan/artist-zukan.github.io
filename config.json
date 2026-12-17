@@ -19,6 +19,11 @@
       "key": "band",
       "label": "バンド",
       "auto": false
+    },
+    {
+      "key": "folk",
+      "label": "民謡・和楽器",
+      "auto": false
     }
   ],
   "form_entries": {

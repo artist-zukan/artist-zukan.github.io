@@ -48,5 +48,61 @@
   "page": "https://ameblo.jp/arisarun-white-flower/",
   "checked": "2026-12-17",
   "events": []
+ },
+ "Rihwa": {
+  "name": "Rihwa",
+  "page": "https://rihwa.net/live/",
+  "checked": "2026-12-17",
+  "events": [
+   {
+    "date": "2027-01-09",
+    "title": "15周年記念 47都道府県ツアー「My Wonderful Journey 2027」",
+    "pref": "鹿児島",
+    "venue": "Bar MOJO",
+    "url": "https://rihwa.net/news/5652/rihwa_mwjt2027_daiichidan/"
+   },
+   {
+    "date": "2027-01-10",
+    "title": "15周年記念 47都道府県ツアー「My Wonderful Journey 2027」",
+    "pref": "熊本",
+    "venue": "tsukimi",
+    "url": "https://rihwa.net/news/5652/rihwa_mwjt2027_daiichidan/"
+   },
+   {
+    "date": "2027-01-11",
+    "title": "15周年記念 47都道府県ツアー「My Wonderful Journey 2027」",
+    "pref": "宮崎",
+    "venue": "馬車屋×ポトリージョ",
+    "url": "https://rihwa.net/news/5652/rihwa_mwjt2027_daiichidan/"
+   },
+   {
+    "date": "2027-01-23",
+    "title": "15周年記念 47都道府県ツアー「My Wonderful Journey 2027」",
+    "pref": "愛知",
+    "venue": "sunset BLUE",
+    "url": "https://rihwa.net/news/5652/rihwa_mwjt2027_daiichidan/"
+   },
+   {
+    "date": "2027-01-31",
+    "title": "15周年記念 47都道府県ツアー「My Wonderful Journey 2027」",
+    "pref": "神奈川",
+    "venue": "溝の口 neonera",
+    "url": "https://rihwa.net/news/5652/rihwa_mwjt2027_daiichidan/"
+   },
+   {
+    "date": "2027-02-06",
+    "title": "15周年記念 47都道府県ツアー「My Wonderful Journey 2027」",
+    "pref": "長野",
+    "venue": "Give me little more",
+    "url": "https://rihwa.net/news/5652/rihwa_mwjt2027_daiichidan/"
+   }
+  ]
+ },
+ "かなん": {
+  "name": "かなん",
+  "page": "https://x.com/kanan229_",
+  "style": "ピアノの弾き語りをSNSで届けながら、路上ライブでも歌っています。2026年は新宿や日本橋で歌いました。",
+  "checked": "2026-12-17",
+  "events": []
  }
 }

@@ -771,6 +771,7 @@ def manual_entries(artists, next_id):
         s = {"name": e["name"], "kana": e.get("kana"), "pref": e.get("pref"), "submitted_links": []}
         for u in e["links"]:
             add_link(s["submitted_links"], u, "official")
+        s["submitted_links"] += [{"type": "shop", "url": u} for u in e.get("shops", []) if safe_url(u)]
         page_id = e.get("id") or next((x["id"] for x in artists if e.get("qid") and x.get("qid") == e["qid"]), None)
         try:
             n += apply_submission(artists, s, next_id + n, page_id, e.get("qid"),

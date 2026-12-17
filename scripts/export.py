@@ -36,7 +36,7 @@ def songs(a, r):
 
 def about(a, people):
     """人となり: 本人の言葉（申請フォーム）、編集部のひとこと、取材記事（題名は載せず、自前の紹介文とリンクだけ）。"""
-    p = people.get(str(a["id"]), {})
+    p = people.get(str(a["id"])) or people.get(a["name"], {})
     return {"voice": a.get("voice", []), "note": p.get("note", ""), "tags": p.get("tags", []),
             "arts": [{"t": x["about"], "m": x["media"], "y": str(x.get("year") or ""), "u": x["url"]} for x in p.get("articles", []) if safe_url(x["url"])]}
 
@@ -71,7 +71,7 @@ def credits(a, r, hand):
     """作品のクレジット（c）と、収録曲ごとのクレジット（sc）。data/credits.json に手で書いた分があれば足す。"""
     got = a.get("credits", {})
     work, song = got.get("works", {}), got.get("songs", {})
-    mine = {norm(k): v for k, v in hand.get(str(a["id"]), {}).items() if k != "name"}
+    mine = {norm(k): v for k, v in (hand.get(str(a["id"])) or hand.get(a["name"], {})).items() if k != "name"}
     ts, t = songs(a, r), norm(r["title"])
     per = [in_order(join_roles(song.get(norm(x)), mine.get(norm(x)) if norm(x) != t else None)) for x in ts]
     c = join_roles(work.get(t), mine.get(t))
@@ -142,7 +142,7 @@ def units(a, pages, ties=None, mbids=None):
 
 def live(a, lives, picked, today):
     """ライブ: これからの予定（過ぎた分は自動で消える）、いまの活動の形、公式の予定ページ。data/live.json は手と週1回の検索で足す。"""
-    x = lives.get(str(a["id"]), {})
+    x = lives.get(str(a["id"])) or lives.get(a["name"], {})
     ev = sorted((e for e in x.get("events", []) if e["date"] >= today.isoformat()), key=lambda e: e["date"])
     out = {"ev": [{"d": e["date"], "t": e["title"], "v": " ".join(filter(None, [e.get("pref"), e.get("venue")])), "u": safe_url(e.get("url")) or ""} for e in ev],
            "style": x.get("style", ""), "page": safe_url(x.get("page") or a.get("live_page")) or "", "c": x.get("checked", "")}

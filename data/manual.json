@@ -664,5 +664,115 @@
     "about": "ボーカルとピアノのaiさんの、ソロでの名前。"
    }
   ]
+ },
+ {
+  "name": "かなん",
+  "kana": "かなん",
+  "links": [
+   "https://x.com/kanan229_",
+   "https://www.instagram.com/kanan229_/",
+   "https://www.tiktok.com/@kanan229_",
+   "https://www.youtube.com/@kanan229"
+  ]
+ },
+ {
+  "name": "Rihwa",
+  "kana": "りふぁ",
+  "pref": "北海道",
+  "works": [
+   "春風",
+   "Last Love",
+   "The Legacy EP"
+  ],
+  "links": [
+   "https://rihwa.net/",
+   "https://x.com/Rihwa_Park",
+   "https://www.instagram.com/rihwa_official/",
+   "https://www.tiktok.com/@rihwa_official",
+   "https://www.youtube.com/channel/UCQNs8YLDKVW1rLgWGEkrxiw",
+   "https://rihwa.bitfan.id/",
+   "https://ja.wikipedia.org/wiki/Rihwa"
+  ]
+ },
+ {
+  "name": "世持桜",
+  "kana": "よもち さくら",
+  "pref": "沖縄県",
+  "genres": [
+   "folk"
+  ],
+  "works": [
+   "三線の音"
+  ],
+  "extra_works": [
+   {
+    "title": "三線の音",
+    "kind": "Single",
+    "date": "2019"
+   }
+  ],
+  "links": [
+   "http://yomochi.net/",
+   "https://x.com/skr_y2",
+   "https://www.instagram.com/sakurayomochi/",
+   "https://ja.wikipedia.org/wiki/%E4%B8%96%E6%8C%81%E6%A1%9C"
+  ]
+ },
+ {
+  "name": "里咲りさ",
+  "kana": "さとさき りさ",
+  "works": [
+   "シティガール",
+   "花火",
+   "Stay Home"
+  ],
+  "links": [
+   "https://flowentertainment.tokyo/satosakirisa",
+   "https://x.com/risamusic925",
+   "https://www.instagram.com/risasatosaki/",
+   "https://www.tiktok.com/@satosakirisa",
+   "https://note.com/satosakirisa",
+   "https://ja.wikipedia.org/wiki/%E9%87%8C%E5%92%B2%E3%82%8A%E3%81%95"
+  ]
+ },
+ {
+  "name": "澤田一咲",
+  "kana": "さわだ いっさ",
+  "genres": [
+   "folk"
+  ],
+  "links": [
+   "https://www.instagram.com/issa6.6v/"
+  ]
+ },
+ {
+  "name": "岡田淳",
+  "kana": "おかだ じゅん",
+  "pref": "和歌山県",
+  "works": [
+   "アネモネ",
+   "眠れる森"
+  ],
+  "extra_works": [
+   {
+    "title": "アネモネ",
+    "kind": "Album",
+    "date": "2005-09-10"
+   },
+   {
+    "title": "眠れる森",
+    "kind": "Album",
+    "date": "2009-04-26"
+   }
+  ],
+  "links": [
+   "https://x.com/okada_jun",
+   "https://www.instagram.com/junokada78/",
+   "https://www.youtube.com/channel/UCiA5xnCwf5HEN50s8LvCWdw",
+   "http://blog.okadajun.com/"
+  ],
+  "shops": [
+   "https://www.zipangu-label.com/product/25"
+  ]
  }
 ]
