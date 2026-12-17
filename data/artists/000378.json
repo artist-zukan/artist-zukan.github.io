@@ -1,0 +1,78 @@
+{
+ "id": 378,
+ "name": "HI-D",
+ "kana": null,
+ "roma": "HI-D",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "東京都",
+ "qid": "Q11222542",
+ "mbid": "c3a89a41-d22d-44ca-b3c2-5bb20e117c8b",
+ "added": "2026-12-17",
+ "releases": [
+  {
+   "title": "fragrance",
+   "kind": "Album",
+   "date": "2007-10-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/66lvKLKkz3jpDQDzuQFhlA"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1445887468"
+    }
+   ]
+  },
+  {
+   "title": "WORD OF MAJESTY",
+   "kind": "Album",
+   "date": "2003",
+   "links": []
+  },
+  {
+   "title": "Angler Fish",
+   "kind": "EP",
+   "date": "2002-05-22",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.hi-d.jp/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/HIDspcalling"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/HI-D"
+  }
+ ],
+ "updated": "2026-12-17",
+ "apple_tried": "2026-12-17",
+ "tracks": {
+  "1445887468": [
+   "Mamacita",
+   "Throw Your KISS",
+   "モノローグ",
+   "Melody Maker",
+   "騒がしい太陽",
+   "Where’re you?",
+   "A・O・GE",
+   "Can’t Go Back",
+   "COMING HOME",
+   "Neva Giva(Dream on Dreamer pt.2) feaool M.B",
+   "愛こそすべて’07 feat.BUTCHER",
+   "KOTOBUKI"
+  ]
+ },
+ "album_names": {
+  "1445887468": ""
+ },
+ "deezer_tried": "2026-12-17"
+}

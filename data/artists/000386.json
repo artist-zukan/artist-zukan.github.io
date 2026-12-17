@@ -1,0 +1,200 @@
+{
+ "id": 386,
+ "name": "Ikuo",
+ "kana": null,
+ "roma": "Ikuo",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "島根県",
+ "qid": "Q10301010",
+ "mbid": "6b243d9f-7f03-4617-be06-641f124f5e82",
+ "added": "2026-12-17",
+ "releases": [
+  {
+   "title": "SLAPPIN' DAZE",
+   "kind": "Album",
+   "date": "2026-07-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/slappin-daze/6791465134"
+    }
+   ]
+  },
+  {
+   "title": "Breaking into the light",
+   "kind": "Single",
+   "date": "2026-07-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/breaking-into-the-light-single/6781695753"
+    }
+   ]
+  },
+  {
+   "title": "Easy come,easy core!!",
+   "kind": "Album",
+   "date": "2019-07-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/easy-come-easy-core/1725119076"
+    }
+   ]
+  },
+  {
+   "title": "R.E.D. ZONE",
+   "kind": "Album",
+   "date": "2014-02-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/r-e-d-zone/1725113240"
+    }
+   ]
+  },
+  {
+   "title": "Believer",
+   "kind": "Single",
+   "date": "2006-06-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/believer-single/520527395"
+    }
+   ]
+  },
+  {
+   "title": "LONG WAY(アニメ「テニスの王子様」)",
+   "kind": "Album",
+   "date": "2003-05-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/long-way-%E3%82%A2%E3%83%8B%E3%83%A1-%E3%83%86%E3%83%8B%E3%82%B9%E3%81%AE%E7%8E%8B%E5%AD%90%E6%A7%98/565891948"
+    }
+   ]
+  },
+  {
+   "title": "LONG WAY",
+   "kind": "Single",
+   "date": "2003-05-21",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://ikuo190.com/"
+  },
+  {
+   "type": "official",
+   "url": "http://ikuo190.com/top.html"
+  },
+  {
+   "type": "blog",
+   "url": "http://blog.livedoor.jp/ikuo_190/"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/grooving-myself/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/IKUObass190"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/ikuobass/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UC6fpeeWqGcckLTmhR9XqqPw"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/353186588"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/4121786"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/Ikuo"
+  }
+ ],
+ "updated": "2026-12-17",
+ "apple_tried": "2026-12-17",
+ "apple_ids": [
+  353186588
+ ],
+ "tracks": {
+  "6791465134": [
+   "This is...",
+   "Breaking into the Light",
+   "Stand Again",
+   "Chase the Future",
+   "TO・RI・KO",
+   "SLAPPIN' turn it up!",
+   "One Day",
+   "スクロールパレード",
+   "最大公約数じゃ熱くなれない",
+   "BUBBLE",
+   "Touch the Sky"
+  ],
+  "6781695753": [
+   "Breaking into the Light"
+  ],
+  "1725119076": [
+   "EBM",
+   "Fly",
+   "Jumping out",
+   "Pride in motion",
+   "Confession",
+   "Arch of the rainbow",
+   "ヒラリ",
+   "僕らの約束",
+   "Hands Up!",
+   "Make you free feat. まらしぃ",
+   "Road to tomorrow",
+   "My Sharona"
+  ],
+  "1725113240": [
+   "N.S.R",
+   "RED ZONE",
+   "What's up?",
+   "PIT INN GROOVE",
+   "OVERLAP",
+   "THUNDERBIRD",
+   "Break Out the World",
+   "その光へ",
+   "UNI-ZONE",
+   "LONG WAY",
+   "V系っぽくない曲",
+   "prestissimo"
+  ],
+  "520527395": [
+   "Believer",
+   "Believer (Original Karaoke)"
+  ],
+  "565891948": [
+   "LONG WAY",
+   "Brand new day"
+  ]
+ },
+ "album_names": {
+  "6791465134": "",
+  "6781695753": "",
+  "1725119076": "",
+  "1725113240": "",
+  "520527395": "",
+  "565891948": "LONG WAY(アニメ「テニスの王子様」)"
+ },
+ "deezer_tried": "2026-12-17",
+ "deezer_id": 4121786,
+ "jp_titles": {},
+ "icon": "https://cdn-images.dzcdn.net/images/artist/a52ca13135099df17f4b7ef91d8c41b0/250x250-000000-80-0-0.jpg"
+}

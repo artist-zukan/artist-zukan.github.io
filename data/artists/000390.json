@@ -1,0 +1,70 @@
+{
+ "id": 390,
+ "name": "vIO",
+ "kana": null,
+ "roma": "VIO",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q11252659",
+ "mbid": "04c97be6-68b7-46ee-a581-f95f0e0d86c1",
+ "added": "2026-12-17",
+ "releases": [
+  {
+   "title": "blue fields",
+   "kind": "Single",
+   "date": "2013-03-20",
+   "links": []
+  },
+  {
+   "title": "風色コンパス",
+   "kind": "Single",
+   "date": "2012-02-22",
+   "links": []
+  },
+  {
+   "title": "アシアトカーニバル",
+   "kind": "Album",
+   "date": "2011-08-10",
+   "links": []
+  },
+  {
+   "title": "Raspberry Eyes",
+   "kind": "Single",
+   "date": "2011-02-16",
+   "links": []
+  },
+  {
+   "title": "a・u・to・ro",
+   "kind": "Single",
+   "date": "2009-06-10",
+   "links": []
+  },
+  {
+   "title": "Hello mine-君のいた明日-",
+   "kind": "Single",
+   "date": "2008-06-25",
+   "links": []
+  },
+  {
+   "title": "Call me \"Flower\"",
+   "kind": "Album",
+   "date": "2008-01-23",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.violalala.com/"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/VIO"
+  }
+ ],
+ "updated": "2026-12-17",
+ "apple_tried": "2026-12-17",
+ "deezer_tried": "2026-12-17"
+}

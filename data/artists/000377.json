@@ -1,0 +1,493 @@
+{
+ "id": 377,
+ "name": "HARCO",
+ "kana": null,
+ "roma": "Harco",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "神奈川県",
+ "qid": "Q11222238",
+ "mbid": "ad9a6487-9cc0-4e8a-a893-edfe76b1f7c4",
+ "added": "2026-12-17",
+ "releases": [
+  {
+   "title": "きょうの選択 (Eテレ 0655/2355)",
+   "kind": "Single",
+   "date": "2026-09-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/todays-choice-etele-0655-2355-single/6806895130"
+    }
+   ]
+  },
+  {
+   "title": "BOOKENDS -BEST OF HARCO 2- [2007-2017]",
+   "kind": "Album",
+   "date": "2018-04-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bookends-best-of-harco-2-2007-2017/1374777266"
+    }
+   ]
+  },
+  {
+   "title": "E/NH/WL (Remastered)",
+   "kind": "Album",
+   "date": "2017-09-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/e-nh-wl-remastered/1608878445"
+    }
+   ]
+  },
+  {
+   "title": "あらたな方角へ",
+   "kind": "Album",
+   "date": "2017-06-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%82%89%E3%81%9F%E3%81%AA%E6%96%B9%E8%A7%92%E3%81%B8/1242647328"
+    }
+   ]
+  },
+  {
+   "title": "南三陸ミシン工房のうた",
+   "kind": "Album",
+   "date": "2016-03-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%8D%97%E4%B8%89%E9%99%B8%E3%83%9F%E3%82%B7%E3%83%B3%E5%B7%A5%E6%88%BF%E3%81%AE%E3%81%86%E3%81%9F/1624431139"
+    }
+   ]
+  },
+  {
+   "title": "Portable Tunes 2 -for kids&family- Tiny",
+   "kind": "Album",
+   "date": "2015-06-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/portable-tunes-2-for-kids-family-tiny/1003660721"
+    }
+   ]
+  },
+  {
+   "title": "ゴマサバと夕顔と空心菜",
+   "kind": "Album",
+   "date": "2015-04-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B4%E3%83%9E%E3%82%B5%E3%83%90%E3%81%A8%E5%A4%95%E9%A1%94%E3%81%A8%E7%A9%BA%E5%BF%83%E8%8F%9C/983190244"
+    }
+   ]
+  },
+  {
+   "title": "しまじろうと いこうよ",
+   "kind": "Single",
+   "date": "2013-04-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%97%E3%81%BE%E3%81%98%E3%82%8D%E3%81%86%E3%81%A8-%E3%81%84%E3%81%93%E3%81%86%E3%82%88-single/1536892418"
+    }
+   ]
+  },
+  {
+   "title": "Haru-Fes. Triangle",
+   "kind": "Album",
+   "date": "2012-04-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/haru-fes-triangle/514589773"
+    }
+   ]
+  },
+  {
+   "title": "Lamp & Stool",
+   "kind": "Album",
+   "date": "2010-08-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lamp-stool/384557417"
+    }
+   ]
+  },
+  {
+   "title": "Two Tone / ハミングライフ",
+   "kind": "Single",
+   "date": "2010-08-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/two-tone-%E3%83%8F%E3%83%9F%E3%83%B3%E3%82%B0%E3%83%A9%E3%82%A4%E3%83%95-single/383597727"
+    }
+   ]
+  },
+  {
+   "title": "PIANO PIECES (Remastered 2022)",
+   "kind": "Album",
+   "date": "2010-07-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/piano-pieces-remastered-2022/1629600949"
+    }
+   ]
+  },
+  {
+   "title": "Tobiuo Piano",
+   "kind": "Album",
+   "date": "2009-06-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tobiuo-piano/319400439"
+    }
+   ]
+  },
+  {
+   "title": "響き合うぼくらの呼び声",
+   "kind": "Single",
+   "date": "2007-12-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%9F%BF%E3%81%8D%E5%90%88%E3%81%86%E3%81%BC%E3%81%8F%E3%82%89%E3%81%AE%E5%91%BC%E3%81%B3%E5%A3%B0-single/268920612"
+    }
+   ]
+  },
+  {
+   "title": "Kicoeru?",
+   "kind": "Album",
+   "date": "2007-12-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kicoeru/268504967"
+    }
+   ]
+  },
+  {
+   "title": "世界でいちばん頑張ってる君に",
+   "kind": "Single",
+   "date": "2005-11-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%B8%96%E7%95%8C%E3%81%A7%E3%81%84%E3%81%A1%E3%81%B0%E3%82%93%E9%A0%91%E5%BC%B5%E3%81%A3%E3%81%A6%E3%82%8B%E5%90%9B%E3%81%AB-ep/1597887196"
+    }
+   ]
+  },
+  {
+   "title": "winter sports rainbow",
+   "kind": "EP",
+   "date": "2002-11-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/winter-sports-rainbow-ep/1448989000"
+    }
+   ]
+  },
+  {
+   "title": "HARCO",
+   "kind": "Album",
+   "date": "2002-04-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/harco/1445644694"
+    }
+   ]
+  },
+  {
+   "title": "スローモーション",
+   "kind": "Single",
+   "date": "1999-12-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B9%E3%83%AD%E3%83%BC%E3%83%A2%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3-single/1614357187"
+    }
+   ]
+  },
+  {
+   "title": "江ノ島ラプソディ",
+   "kind": "Single",
+   "date": "1999-03-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B1%9F%E3%83%8E%E5%B3%B6%E3%83%A9%E3%83%97%E3%82%BD%E3%83%87%E3%82%A3-single/1614353950"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.harcolate.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/ysnraok"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/ysnraok/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/yoshinoriaokimusic"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/79310706"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/1325676"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E9%9D%92%E6%9C%A8%E6%85%B6%E5%89%87"
+  }
+ ],
+ "updated": "2026-12-17",
+ "apple_tried": "2026-12-17",
+ "apple_ids": [
+  79310706
+ ],
+ "tracks": {
+  "6806895130": [
+   "きょうの選択 (Eテレ 0655/2355)"
+  ],
+  "1374777266": [
+   "カメラは嘘をつかない",
+   "Lamp & Stool",
+   "春のセオリー",
+   "電話をかけたら",
+   "親子のシルエット",
+   "口笛は春の雨",
+   "Monday Mornings",
+   "きょうの選択",
+   "風力発電の街",
+   "ゴマサバと夕顔と空心菜",
+   "ウェイクアップ!パパ!",
+   "文房具の音",
+   "BLUE×4",
+   "Two Tone",
+   "夏のヒーロー",
+   "南三陸ミシン工房のうた",
+   "ペンを置いたって",
+   "First Flight"
+  ],
+  "1608878445": [
+   "お引越し (Remastered 2017)",
+   "カーブミラー (Remastered 2017)",
+   "天気雨 (Remastered 2017)",
+   "月面 (Remastered 2017)",
+   "嘘つき (Remastered 2017)",
+   "メニュー (Remastered 2017)",
+   "Night Hike (Remastered 2017)",
+   "国境のジェントルマン (Remastered 2017)",
+   "ナズナの茶漬け (Remastered 2017)",
+   "宇宙旅行 (Remastered 2017)",
+   "ぼくたちの音楽 (Remastered 2017)",
+   "春、間近 (Remastered 2017)",
+   "君の髪にふれたい (Remastered 2017)",
+   "ジャングルクルーズ (Remastered 2017)",
+   "サプリメント (Remastered 2017)",
+   "椿 (Remastered 2017)",
+   "雲のリフト (Remastered 2017)",
+   "愛を誓おう (Remastered 2017)"
+  ],
+  "1242647328": [
+   "Monday Mornings",
+   "東京テレポート",
+   "春のセオリー",
+   "北斗七星",
+   "TOKIO -平野航&HARCO REMIX-",
+   "期待の星",
+   "Let Me Out",
+   "親子のシルエット",
+   "秋めく時間たち",
+   "ロングウェイホーム",
+   "あらたな方角へ"
+  ],
+  "1624431139": [
+   "南三陸ミシン工房のうた",
+   "世界でいちばん頑張ってる君に(弾き語り)",
+   "歌津の森",
+   "さんさんきらきら",
+   "丘陵叙景",
+   "志津川にて -2013-",
+   "風光る頃に君を想う",
+   "竣工式 -2015-"
+  ],
+  "1003660721": [
+   "ウェイクアップ!パパ!",
+   "山口さんちのツトム君",
+   "フニクリフニクラ",
+   "シロクマは、いったりきたり",
+   "ごりら",
+   "文房具の音",
+   "JAMBALAYA",
+   "Twittin' Roll",
+   "ママパパ応援歌",
+   "オクトパス・クラップ",
+   "ナズナの茶漬け",
+   "ウェイクアップ!パパ!(カラオケ)"
+  ],
+  "983190244": [
+   "ゴマサバと夕顔と空心菜",
+   "カメラは嘘をつかない",
+   "口笛は春の雨",
+   "つめたく冷して",
+   "TIP KHAO",
+   "電話をかけたら",
+   "Snow on the Pasta",
+   "星に耳を澄ませば",
+   "南極大陸",
+   "I don't like",
+   "閉店時間"
+  ],
+  "1536892418": [
+   "しまじろうと いこうよ"
+  ],
+  "514589773": [
+   "BLUE× 4",
+   "Lonesome Trip",
+   "Cookie"
+  ],
+  "384557417": [
+   "Lamp&Stool",
+   "Two Tone",
+   "暮らしのアイデア",
+   "Twittin' Roll",
+   "Lucky Stone",
+   "いつも心にハンドブックを",
+   "夜の海とアンクレット",
+   "ハミングライフ",
+   "思いの丈",
+   "怒れる太陽",
+   "No Gravity",
+   "Be nice to me"
+  ],
+  "383597727": [
+   "Two Tone",
+   "ハミングライフ"
+  ],
+  "1629600949": [
+   "眼鏡を選ぶ (Remastered 2022)",
+   "落ち葉踏み (Remastered 2022)",
+   "ちいさな黄色い木箱 (Remastered 2022)",
+   "片口の酒 (Remastered 2022)",
+   "糸底のかけら (Remastered 2022)",
+   "トンネルの先の光 (Remastered 2022)",
+   "空論家の言葉 (Remastered 2022)",
+   "猫が邪魔をする (Remastered 2022)",
+   "飛行機のモビール (Remastered 2022)"
+  ],
+  "319400439": [
+   "ペンを置いたって",
+   "tobiuo",
+   "燕魚の群れ (Instrumental)",
+   "ピアニストの恋ごころ",
+   "月面",
+   "夜の旅人",
+   "Green Apple",
+   "東京ライフ",
+   "風力発電の街",
+   "江ノ島ラプソディ",
+   "敬虔なアリョーシャ (Instrumental)",
+   "やさしくなれずに"
+  ],
+  "268920612": [
+   "響き合うぼくらの呼び声"
+  ],
+  "268504967": [
+   "ホームタウン",
+   "地平線の向こう",
+   "響き合うぼくらの呼び声",
+   "バルコニーファーマー",
+   "文房具の音",
+   "きこえる",
+   "神様の両手",
+   "夏のヒーロー",
+   "水中バギー",
+   "MY JOURNEY"
+  ],
+  "1597887196": [
+   "世界でいちばん頑張ってる君に",
+   "ソングバード",
+   "Dental Dance",
+   "世界でいちばん頑張ってる君に (Without Vocal)"
+  ],
+  "1448989000": [
+   "winter sports rainbow",
+   "snow man",
+   "short film",
+   "winter sports rainbow(without vocal)"
+  ],
+  "1445644694": [
+   "愛されたいから",
+   "記憶全集",
+   "彗星",
+   "そして会いに行く",
+   "数秒、数分、数時間",
+   "シリーズ最終回",
+   "人",
+   "猫型サミット",
+   "逆光",
+   "高原ビール"
+  ],
+  "1614357187": [
+   "スローモーション",
+   "ワークショップ",
+   "スローモーション (10 Cents Remix)"
+  ],
+  "1614353950": [
+   "江ノ島ラプソディ",
+   "アパート",
+   "メトロフリークス"
+  ]
+ },
+ "album_names": {
+  "6806895130": "きょうの選択 (Eテレ 0655/2355)",
+  "1374777266": "",
+  "1608878445": "",
+  "1242647328": "あらたな方角へ",
+  "1624431139": "南三陸ミシン工房のうた",
+  "1003660721": "",
+  "983190244": "ゴマサバと夕顔と空心菜",
+  "1536892418": "しまじろうと いこうよ",
+  "514589773": "ハルフェス・トライアングル",
+  "384557417": "",
+  "383597727": "Two Tone / ハミングライフ",
+  "1629600949": "",
+  "319400439": "",
+  "268920612": "響き合うぼくらの呼び声",
+  "268504967": "",
+  "1597887196": "世界でいちばん頑張ってる君に",
+  "1448989000": "",
+  "1445644694": "",
+  "1614357187": "スローモーション",
+  "1614353950": "江ノ島ラプソディ"
+ },
+ "deezer_tried": "2026-12-17",
+ "deezer_id": 1325676,
+ "jp_titles": {
+  "2026-09-16": "きょうの選択 (Eテレ 0655/2355)"
+ },
+ "icon": "https://cdn-images.dzcdn.net/images/artist/802cc25157e6cfcd609ee5476d39926c/250x250-000000-80-0-0.jpg"
+}

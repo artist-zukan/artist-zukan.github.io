@@ -1,0 +1,720 @@
+{
+ "id": 380,
+ "name": "KATSUMI",
+ "kana": null,
+ "roma": "Katsumi",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "茨城県",
+ "qid": "Q11227565",
+ "mbid": "87ffc2a9-8a9d-46e4-b83f-c30a43b81e05",
+ "added": "2026-12-17",
+ "releases": [
+  {
+   "title": "water.",
+   "kind": "Album",
+   "date": "2024-06-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/water/1746950156"
+    }
+   ]
+  },
+  {
+   "title": "I AM",
+   "kind": "EP",
+   "date": "2020-10-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-am-ep/1666493290"
+    }
+   ]
+  },
+  {
+   "title": "CHANCE in The Seeds of Love",
+   "kind": "Album",
+   "date": "2008-11-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/chance-in-the-seeds-of-love/1657600554"
+    }
+   ]
+  },
+  {
+   "title": "Seeds of Love ([Re:Master] 2019)",
+   "kind": "Album",
+   "date": "2008-03-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/seeds-of-love-re-master-2019/1657610912"
+    }
+   ]
+  },
+  {
+   "title": "TOGETHER",
+   "kind": "Single",
+   "date": "2001-04-21",
+   "links": []
+  },
+  {
+   "title": "Best Selection",
+   "kind": "Album",
+   "date": "2000-10-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/best-selection/1804637363"
+    }
+   ]
+  },
+  {
+   "title": "オメガの扉~HELLO,VIFAM~",
+   "kind": "Single",
+   "date": "1998-04-25",
+   "links": []
+  },
+  {
+   "title": "KATSUMI THE BEST 199～1996",
+   "kind": "Album",
+   "date": "1997-02-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/katsumi-the-best-199-1996/1804634078"
+    }
+   ]
+  },
+  {
+   "title": "奇蹟のゲーム",
+   "kind": "Album",
+   "date": "1996-03-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A5%87%E8%B9%9F%E3%81%AE%E3%82%B2%E3%83%BC%E3%83%A0/1804626141"
+    }
+   ]
+  },
+  {
+   "title": "DREAMIN'〜Brand-New mix〜",
+   "kind": "Single",
+   "date": "1996-02-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dreamin-brand-new-mix-single/1804620162"
+    }
+   ]
+  },
+  {
+   "title": "Higher Love～kimitobokuganozondamono～",
+   "kind": "Single",
+   "date": "1995-11-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/higher-love-kimitobokuganozondamono-single/1804625681"
+    }
+   ]
+  },
+  {
+   "title": "BRIGHT DAYS",
+   "kind": "Album",
+   "date": "1995-02-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bright-days/1804637754"
+    }
+   ]
+  },
+  {
+   "title": "Atarashiikaze",
+   "kind": "Single",
+   "date": "1995-01-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/atarashiikaze-single/1804643238"
+    }
+   ]
+  },
+  {
+   "title": "Nanimoiwazuni",
+   "kind": "Single",
+   "date": "1994-10-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nanimoiwazuni-single/1804637214"
+    }
+   ]
+  },
+  {
+   "title": "情熱",
+   "kind": "Single",
+   "date": "1994-07-27",
+   "links": []
+  },
+  {
+   "title": "Jonetsu",
+   "kind": "Single",
+   "date": "1994-07-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/jonetsu-single/1804631887"
+    }
+   ]
+  },
+  {
+   "title": "Mounidotomodorenai",
+   "kind": "Single",
+   "date": "1994-05-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mounidotomodorenai-single/1801588978"
+    }
+   ]
+  },
+  {
+   "title": "SUPER BALANCE",
+   "kind": "Album",
+   "date": "1994-01-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/super-balance/1804633266"
+    }
+   ]
+  },
+  {
+   "title": "Egaogaiine",
+   "kind": "Single",
+   "date": "1993-12-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/egaogaiine-single/1801580946"
+    }
+   ]
+  },
+  {
+   "title": "Kimiwohanasanai",
+   "kind": "Single",
+   "date": "1993-10-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kimiwohanasanai-single/1801580534"
+    }
+   ]
+  },
+  {
+   "title": "Kiminomotoe",
+   "kind": "Single",
+   "date": "1993-04-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kiminomotoe-single/1801579495"
+    }
+   ]
+  },
+  {
+   "title": "Kimitodeaetakonobasho",
+   "kind": "Single",
+   "date": "1993-02-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kimitodeaetakonobasho-single/1801577469"
+    }
+   ]
+  },
+  {
+   "title": "FORCE",
+   "kind": "Album",
+   "date": "1993-01-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/force/1804618031"
+    }
+   ]
+  },
+  {
+   "title": "The Force",
+   "kind": "Single",
+   "date": "1992-10-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-force-single/1801589894"
+    }
+   ]
+  },
+  {
+   "title": "LINKAGE",
+   "kind": "Album",
+   "date": "1992-09-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/linkage/1804619217"
+    }
+   ]
+  },
+  {
+   "title": "ROSE IS A ROSE",
+   "kind": "Album",
+   "date": "1991-12-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rose-is-a-rose/1804601788"
+    }
+   ]
+  },
+  {
+   "title": "Come On",
+   "kind": "Single",
+   "date": "1991-10-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/come-on-single/1801580931"
+    }
+   ]
+  },
+  {
+   "title": "It’s my JAL",
+   "kind": "Single",
+   "date": "1991-06-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/its-my-jal-single/1801570522"
+    }
+   ]
+  },
+  {
+   "title": "Just time Girl",
+   "kind": "Single",
+   "date": "1991-04-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/just-time-girl-single/1801464393"
+    }
+   ]
+  },
+  {
+   "title": "ONE",
+   "kind": "Album",
+   "date": "1991-02-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/one/1804600359"
+    }
+   ]
+  },
+  {
+   "title": "YES dakishimete",
+   "kind": "Single",
+   "date": "1990-11-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yes-dakishimete-single/1801485098"
+    }
+   ]
+  },
+  {
+   "title": "Kikennamegami",
+   "kind": "Single",
+   "date": "1990-07-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kikennamegami-single/1801485920"
+    }
+   ]
+  },
+  {
+   "title": "SHINING IN THE NIGHT",
+   "kind": "Single",
+   "date": "1990-04-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shining-in-the-night-single/1801485330"
+    }
+   ]
+  },
+  {
+   "title": "SHINING",
+   "kind": "Album",
+   "date": "1990-04-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shining/1804619411"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.bright-days.com/"
+  },
+  {
+   "type": "official",
+   "url": "https://www.katsumi-music.com/"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/katsumi-official/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/katsumi_one"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/katsumi_unfading/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/KATSUMI.official"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1485423258"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/358483"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/KATSUMI"
+  }
+ ],
+ "updated": "2026-12-17",
+ "apple_tried": "2026-12-17",
+ "apple_ids": [
+  1485423258
+ ],
+ "tracks": {
+  "1746950156": [
+   "Infinity",
+   "in Feb.",
+   "一番星",
+   "ESCAPE",
+   "鍵のないドア",
+   "刹那の夜が呼んでいる",
+   "微振動",
+   "優しい雨が降るときに",
+   "Marbles",
+   "Fly like an Angel"
+  ],
+  "1666493290": [
+   "a life",
+   "君の涙の中で",
+   "ほんとはね",
+   "たくさんのHappiness"
+  ],
+  "1657600554": [
+   "こころよ",
+   "恋文",
+   "君が好きさ",
+   "True Love in Christmas",
+   "言葉のない海",
+   "あふれる愛を",
+   "Feelin' Blue"
+  ],
+  "1657610912": [
+   "願い (2019 Remaster)",
+   "恋心 (2019 Remaster)",
+   "陽だまりの坂道 (2019 Remaster)",
+   "光のエール (2019 Remaster)",
+   "Seeds of Love (2019 Remaster)",
+   "Happy Birthday to You (2019 Remaster)",
+   "夏のゆくえ (2019 Remaster)",
+   "雨はいつも (2019 Remaster)",
+   "別れの言葉 (2019 Remaster)",
+   "花をください (2019 Remaster)",
+   "ありがとう。 (2019 Remaster)",
+   "Two Hearts will be Together",
+   "Perfect Love",
+   "明日も晴れる",
+   "花、ひらく。"
+  ],
+  "1804637363": [
+   "ONE(We are ONE)",
+   "The Force -Energy Mix-",
+   "Rose is a Rose",
+   "YES, 抱きしめて",
+   "僕達のコレクション",
+   "Just time Girl",
+   "君と出会えたこの場所",
+   "FREEDOM",
+   "FOR YOU",
+   "笑顔がいいね",
+   "BREAK OUT ～輝ける日々へ～",
+   "明日に架ける夢",
+   "POWER(Balance of Power)",
+   "ICE on FIRE",
+   "危険な女神"
+  ],
+  "1804634078": [
+   "SHINING IN THE NIGHT",
+   "危険な女神",
+   "YES, 抱きしめて",
+   "Just time Girl",
+   "It's my JAL",
+   "Come On",
+   "君のもとへ",
+   "君を離さない",
+   "笑顔がいいね",
+   "もう二度と戻れない",
+   "情熱",
+   "何も言わずに",
+   "新しい風",
+   "Higher Love～君と僕が望んだもの～",
+   "DREAMIN'(Brand-New Mix)"
+  ],
+  "1804626141": [
+   "奇蹟のゲーム",
+   "Winter Song",
+   "Never Say Goodbye",
+   "You're my Love",
+   "Running Out",
+   "Higher Love～君と僕が望んだもの～",
+   "君のすべて",
+   "My Arms",
+   "心のままに",
+   "Mind Game",
+   "DREAMIN'(cowboy Mix)"
+  ],
+  "1804620162": [
+   "DREAMIN'(Brand-New Mix)",
+   "DREAMIN'(cowboy Mix)",
+   "DREAMIN'(Brand-New Mix karaoke)"
+  ],
+  "1804625681": [
+   "Higher Love～君と僕が望んだもの～",
+   "Winter Song",
+   "Higher Love～君と僕が望んだもの～(Karaoke)"
+  ],
+  "1804637754": [
+   "BREAK OUT ～輝ける日々へ～",
+   "WINGS OF HOPE",
+   "新しい風",
+   "FACE to FACE",
+   "僕にできる愛",
+   "何も言わずに",
+   "情熱",
+   "Romantino",
+   "BLOWING",
+   "いつかどこかで",
+   "IN THIS WORLD"
+  ],
+  "1804643238": [
+   "新しい風",
+   "HERE WE GO",
+   "新しい風(カラオケ)"
+  ],
+  "1804637214": [
+   "何も言わずに",
+   "BLOWING",
+   "何も言わずに(カラオケ)"
+  ],
+  "1804631887": [
+   "情熱",
+   "誰よりも愛してる～いま君がすばらしい",
+   "情熱(KARAOKE)"
+  ],
+  "1801588978": [
+   "もう二度と戻れない",
+   "Power(Balance of Power)"
+  ],
+  "1804633266": [
+   "POWER(Balance of Power)",
+   "僕達のコレクション",
+   "君を離さない",
+   "DREAMIN'",
+   "笑顔がいいね",
+   "彷徨",
+   "SATURDAY NIGHT HEROES",
+   "You are Special",
+   "君のもとへ",
+   "LIFE OF THE STRONGEST MAN",
+   "ICE on FIRE"
+  ],
+  "1801580946": [
+   "笑顔がいいね",
+   "SATURDAY NIGHT HEROES",
+   "笑顔がいいね(カラオケ)"
+  ],
+  "1801580534": [
+   "君を離さない",
+   "Try～君がいるから～(Version of '93)",
+   "君を離さない(カラオケ)"
+  ],
+  "1801579495": [
+   "君のもとへ",
+   "EVERY TIME YOU WALK",
+   "君のもとへ(カラオケ)"
+  ],
+  "1801577469": [
+   "君と出会えたこの場所",
+   "瞳を閉じて",
+   "君と出会えたこの場所(カラオケ)"
+  ],
+  "1804618031": [
+   "明日に架ける夢",
+   "Real Time Of The World",
+   "君と出会えたこの場所",
+   "瞳を閉じて",
+   "EVERY TIME YOU WALK",
+   "I don't know why・・・?",
+   "Paradiseの子供達",
+   "LIFE GAME",
+   "楽しかった時を忘れないで",
+   "The Force -Energy Mix-"
+  ],
+  "1801589894": [
+   "The Force",
+   "Find Your Way"
+  ],
+  "1804619217": [
+   "Just time girl Re-Mix",
+   "Find your way",
+   "Nobody Knows",
+   "Future Man Re-Mix",
+   "危険な女神 Re",
+   "YES, 抱きしめて",
+   "Tonight Spend Together Re-Mix",
+   "Shining in the Night Re-Mix",
+   "Loving You",
+   "It's my JAL Re-Mix",
+   "Crossing Love",
+   "Try-君がいるから",
+   "ONE (We are ONE) Re-Mix",
+   "For You Re-Mix"
+  ],
+  "1804601788": [
+   "Rose is a Rose",
+   "Future Man",
+   "FREEDOM",
+   "In Your Eyes",
+   "It's my JAL",
+   "明日なき愛 ～Still looking for that day～",
+   "Come On (Continental Mix)",
+   "ダブル・フェイス",
+   "Come Over Here",
+   "Just time Girl",
+   "Fly Over Me ～Conclusion～"
+  ],
+  "1801580931": [
+   "Come On",
+   "明日なき愛～Still looking for that day～"
+  ],
+  "1801570522": [
+   "It's my JAL",
+   "It's my dream",
+   "It's my JAL instrumentAI Version"
+  ],
+  "1801464393": [
+   "Just time Girl",
+   "Crossing Love"
+  ],
+  "1804600359": [
+   "ONE(We are ONE)",
+   "YES, 抱きしめて",
+   "Loving You",
+   "Nobody Knows",
+   "FOR YOU",
+   "With Me",
+   "Party Girl",
+   "OVER & OVER",
+   "MORE -She wants real \"LOVE\"-",
+   "Sing Together Now",
+   "Sayonara",
+   "ONE (We used to be)"
+  ],
+  "1801485098": [
+   "YES,抱きしめて",
+   "With Me"
+  ],
+  "1801485920": [
+   "危険な女神",
+   "Tonight Spend Together"
+  ],
+  "1801485330": [
+   "SHINING IN THE NIGHT",
+   "ふたつの夢"
+  ],
+  "1804619411": [
+   "危険な女神",
+   "TOMORROW",
+   "安心という名の欲望",
+   "Tonight Spend Together",
+   "WE CAN LOVE YOU",
+   "SHINING IN THE NIGHT",
+   "Rainy day, Say I love you",
+   "マスク",
+   "Get the POINT",
+   "ふたつの夢"
+  ]
+ },
+ "album_names": {
+  "1746950156": "",
+  "1666493290": "",
+  "1657600554": "",
+  "1657610912": "",
+  "1804637363": "",
+  "1804634078": "",
+  "1804626141": "奇蹟のゲーム",
+  "1804620162": "",
+  "1804625681": "Higher Love～君と僕が望んだもの～",
+  "1804637754": "",
+  "1804643238": "新しい風",
+  "1804637214": "何も言わずに",
+  "1804631887": "情熱",
+  "1801588978": "もう二度と戻れない",
+  "1804633266": "",
+  "1801580946": "笑顔がいいね",
+  "1801580534": "君を離さない",
+  "1801579495": "君のもとへ",
+  "1801577469": "君と出会えたこの場所",
+  "1804618031": "",
+  "1801589894": "",
+  "1804619217": "",
+  "1804601788": "",
+  "1801580931": "",
+  "1801570522": "",
+  "1801464393": "",
+  "1804600359": "",
+  "1801485098": "YES,抱きしめて",
+  "1801485920": "危険な女神",
+  "1801485330": "",
+  "1804619411": ""
+ },
+ "deezer_tried": "2026-12-17",
+ "deezer_id": 358483,
+ "jp_titles": {
+  "1996-03-22": "奇蹟のゲーム"
+ },
+ "icon": "https://cdn-images.dzcdn.net/images/artist/7fe326d0d1f36b685868195da9f76bb2/250x250-000000-80-0-0.jpg"
+}

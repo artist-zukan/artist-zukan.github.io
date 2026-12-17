@@ -1,0 +1,393 @@
+{
+ "id": 369,
+ "name": "財津和夫",
+ "kana": "ざいつ かずお",
+ "roma": "Kazuo Zaitsu",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "福岡県",
+ "qid": "Q11634620",
+ "mbid": "d2fcc4b3-66b3-4764-aca3-03dcf9f9b7c6",
+ "added": "2026-12-17",
+ "releases": [
+  {
+   "title": "Rainbows",
+   "kind": "Album",
+   "date": "2010-01-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rainbows/348061911"
+    }
+   ]
+  },
+  {
+   "title": "One Word",
+   "kind": "Album",
+   "date": "2010-01-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/one-word/348059354"
+    }
+   ]
+  },
+  {
+   "title": "Futari Ga Nagameta Mado No Muko",
+   "kind": "Album",
+   "date": "2009-11-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/futari-ga-nagameta-mado-no-muko/336891662"
+    }
+   ]
+  },
+  {
+   "title": "ふたりが眺めた窓の向こう",
+   "kind": "Album",
+   "date": "2009-10-28",
+   "links": []
+  },
+  {
+   "title": "Uchu Jin",
+   "kind": "Album",
+   "date": "2005-08-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/uchu-jin/1672904246"
+    }
+   ]
+  },
+  {
+   "title": "I need you and YOU",
+   "kind": "Album",
+   "date": "2005-08-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-need-you-and-you/1672904404"
+    }
+   ]
+  },
+  {
+   "title": "サボテンの花～grown up～",
+   "kind": "Album",
+   "date": "2004-09-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B5%E3%83%9C%E3%83%86%E3%83%B3%E3%81%AE%E8%8A%B1-grown-up/348065373"
+    }
+   ]
+  },
+  {
+   "title": "PRIVATE MOON",
+   "kind": "Album",
+   "date": "1999-10-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/private-moon/348060386"
+    }
+   ]
+  },
+  {
+   "title": "ひまわりの家",
+   "kind": "Single",
+   "date": "1997-04-23",
+   "links": []
+  },
+  {
+   "title": "ZAITSU KAZUO BEST SABOTENNOHANA HITOTSUYANENOSHITA YORI",
+   "kind": "Album",
+   "date": "1997-04-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/zaitsu-kazuo-best-sabotennohana-hitotsuyanenoshita-yori/1804642575"
+    }
+   ]
+  },
+  {
+   "title": "サボテンの花",
+   "kind": "Single",
+   "date": "1996-05-22",
+   "links": []
+  },
+  {
+   "title": "MINI BEST from TV",
+   "kind": "EP",
+   "date": "1993-06-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mini-best-from-tv-ep/1804625644"
+    }
+   ]
+  },
+  {
+   "title": "ラブ・ストーリーを君に オリジナル・サウンドトラック",
+   "kind": "Album",
+   "date": "1988-02-21",
+   "links": []
+  },
+  {
+   "title": "City Swimmer",
+   "kind": "Album",
+   "date": "1987-01-01",
+   "links": []
+  },
+  {
+   "title": "今だから",
+   "kind": "Single",
+   "date": "1985-06-01",
+   "links": []
+  },
+  {
+   "title": "Solo-Concert Live  The Round About Way",
+   "kind": "Album",
+   "date": "1980-12-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/solo-concert-live-the-round-about-way/1672906615"
+    }
+   ]
+  },
+  {
+   "title": "Ichimai no E",
+   "kind": "Single",
+   "date": "1980-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ichimai-no-e-single/1672905015"
+    }
+   ]
+  },
+  {
+   "title": "Wake Up",
+   "kind": "Single",
+   "date": "1979-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/wake-up-single/1672905025"
+    }
+   ]
+  },
+  {
+   "title": "Futari Dake no Yoru",
+   "kind": "Single",
+   "date": "1978-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/futari-dake-no-yoru-single/1672904792"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab6761610000517466d33ba92eab24cf3c6de1db",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.zaitsukazuo.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/zephyr_club"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/6BcIYPy8YuukxAZjFpBKcB"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/76118761"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/4600386"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E8%B2%A1%E6%B4%A5%E5%92%8C%E5%A4%AB"
+  }
+ ],
+ "updated": "2026-12-17",
+ "apple_tried": "2026-12-17",
+ "apple_ids": [
+  76118761
+ ],
+ "tracks": {
+  "348061911": [
+   "虹の雫",
+   "虹色の心~あるいは母の掌~",
+   "金色の草原",
+   "in the rain",
+   "遠い約束",
+   "青春の季節",
+   "あなたをみている",
+   "止まった時計",
+   "あの日見た虹",
+   "エピローグ"
+  ],
+  "348059354": [
+   "ONE WORD",
+   "闘う男",
+   "ぼくは君のゴミじゃない",
+   "君もいつかはシルバーシート",
+   "My Dear",
+   "ふたりだから",
+   "Straight Way",
+   "ちょうど",
+   "夜明けの街角",
+   "ユア・ベスト・フレンド",
+   "「ストーヴ」"
+  ],
+  "336891662": [
+   "愛の力",
+   "幸せは始まっていたのに",
+   "こもれび",
+   "風のみえる部屋",
+   "クイズ",
+   "今 君を抱くから",
+   "窓の中のふたり",
+   "不器用な男",
+   "手紙にかえて",
+   "愛していたい",
+   "バイバイロマンス",
+   "昨日からのメッセージ",
+   "世界一好き"
+  ],
+  "1672904246": [
+   "Something in the sky",
+   "根雪",
+   "二人だけの夜",
+   "土砂降りの日",
+   "酒の唄",
+   "Blue Train",
+   "もし、それが……",
+   "虚心未遂",
+   "悪魔の子守唄",
+   "光の輪"
+  ],
+  "1672904404": [
+   "逃避行",
+   "まるで子供のように",
+   "不思議なときめき",
+   "My Sleazy babe",
+   "恋と愛の間",
+   "君のせいじゃない",
+   "Wake Up",
+   "I need you and YOU",
+   "あなたはだれ"
+  ],
+  "348065373": [
+   "Wake Up",
+   "娘が嫁ぐ朝",
+   "君でなければ",
+   "生きるといふこと",
+   "恋人への手紙",
+   "サボテンの花",
+   "バイバイもうさよならさ",
+   "届かぬ夢",
+   "切手のないおくりもの",
+   "会いたい",
+   "心の旅",
+   "恋と愛の間",
+   "サボテンの花(ライヴ)",
+   "青春の影"
+  ],
+  "348060386": [
+   "プロローグ",
+   "PRIVATE MOON",
+   "夢の鍵",
+   "見えないパラダイス",
+   "ここまでおいで",
+   "バラ色のドア",
+   "あなたをください",
+   "あなたの知らないこと",
+   "どこまでも追いかけて",
+   "この世の端でも {端=はし}",
+   "GOAL"
+  ],
+  "1804642575": [
+   "サボテンの花〈ひとつ屋根の下より〉",
+   "ぼくがつくった愛のうた ～いとしのEmily～",
+   "銀の指環",
+   "一人の部屋",
+   "WELCOME TO MY HOUSE",
+   "ミス・ベスト・ワン",
+   "急行の停まる街",
+   "誰が許すの君のわがままを",
+   "1962で抱きしめたい",
+   "メルティング",
+   "本当の言葉",
+   "Weekday love woman",
+   "バタートーストかじって",
+   "Everlasting",
+   "約束の海",
+   "心の旅",
+   "魔法の黄色い靴",
+   "サボテンの花"
+  ],
+  "1804625644": [
+   "サボテンの花〈ひとつ屋根の下より〉",
+   "ミス・ベスト・ワン",
+   "本当の言葉",
+   "誰が許すの君のわがままを",
+   "銀の指環",
+   "君の部屋のソファ"
+  ],
+  "1672906615": [
+   "MC (Live at PARCO劇場 1980.9.22-26)",
+   "悪魔の子守唄 (Live at PARCO劇場 1980.9.22-26)",
+   "My Sleazy babe (Live at PARCO劇場 1980.9.22-26)",
+   "ぼくが愛した犬どんパ (Live at PARCO劇場 1980.9.22-26)",
+   "まるで子供のように (Live at PARCO劇場 1980.9.22-26)",
+   "一枚の絵 (Live at PARCO劇場 1980.9.22-26)",
+   "そして,またあなたへ (Live at PARCO劇場 1980.9.22-26)",
+   "ともだちのあなただから (Live at PARCO劇場 1980.9.22-26)",
+   "私から年老いたあなた方へ (Live at PARCO劇場 1980.9.22-26)",
+   "たしかな愛 (Live at PARCO劇場 1980.9.22-26)",
+   "Yesterday (Live at PARCO劇場 1980.9.22-26)",
+   "スカイラインのテーマ (Live at PARCO劇場 1980.9.22-26)",
+   "青春の影 (Live at PARCO劇場 1980.9.22-26)"
+  ],
+  "1672905015": [
+   "一枚の絵",
+   "そして また あなたへ"
+  ],
+  "1672905025": [
+   "Wake Up",
+   "ル・デクラン"
+  ],
+  "1672904792": [
+   "二人だけの夜",
+   "悪魔の子守唄"
+  ]
+ },
+ "album_names": {
+  "348061911": "",
+  "348059354": "",
+  "336891662": "ふたりが眺めた窓の向こう",
+  "1672904246": "宇宙塵",
+  "1672904404": "",
+  "348065373": "サボテンの花 ~ grown up",
+  "348060386": "",
+  "1804642575": "財津和夫ベスト/サボテンの花<\"ひとつ屋根の下\"より>",
+  "1804625644": "",
+  "1672906615": "",
+  "1672905015": "一枚の絵",
+  "1672905025": "",
+  "1672904792": "二人だけの夜"
+ },
+ "deezer_tried": "2026-12-17",
+ "deezer_id": 4600386,
+ "jp_titles": {}
+}

@@ -1,0 +1,54 @@
+{
+ "id": 389,
+ "name": "SAYUKI",
+ "kana": null,
+ "roma": "Sayuki",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q11242561",
+ "mbid": "5a32e23a-ba29-4fd6-bae2-916cec2e6c27",
+ "added": "2026-12-17",
+ "releases": [
+  {
+   "title": "Bounce With Me",
+   "kind": "Album",
+   "date": "2000-10-18",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://sayuki.voce-music.com/"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/sayuki0103/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/SAYUKIsvoice"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/sayukisvoice/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/SAYUKI-126329207314"
+  },
+  {
+   "type": "soundcloud",
+   "url": "https://soundcloud.com/sayuki-svoice"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/SAYUKI"
+  }
+ ],
+ "updated": "2026-12-17",
+ "apple_tried": "2026-12-17",
+ "deezer_tried": "2026-12-17"
+}

@@ -1,0 +1,142 @@
+{
+ "id": 379,
+ "name": "hàl",
+ "kana": "うえさか はるこ",
+ "roma": "Hal",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "秋田県",
+ "qid": "Q11222994",
+ "mbid": "ddbb6239-c8a0-49a1-93de-f6cf9e2346ad",
+ "added": "2026-12-17",
+ "releases": [
+  {
+   "title": "ブルー",
+   "kind": "Album",
+   "date": "2001-03-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2ZGLSgGnKNyLz53Mx6m05h"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/333420281"
+    }
+   ]
+  },
+  {
+   "title": "低温火傷",
+   "kind": "Album",
+   "date": "2000-05-24",
+   "links": []
+  },
+  {
+   "title": "二十歳のころ",
+   "kind": "Album",
+   "date": "1999-05-21",
+   "links": []
+  },
+  {
+   "title": "優しい光",
+   "kind": "Single",
+   "date": "1999-04-21",
+   "links": []
+  },
+  {
+   "title": "ラブレター",
+   "kind": "Album",
+   "date": "1998-03-21",
+   "links": []
+  },
+  {
+   "title": "all kinds of crayon",
+   "kind": "Album",
+   "date": "1997-10-22",
+   "links": []
+  },
+  {
+   "title": "way of my attitude",
+   "kind": "Album",
+   "date": "1997-03-21",
+   "links": []
+  },
+  {
+   "title": "CUTE",
+   "kind": "EP",
+   "date": "1997-01-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2e0PxmDJdHFY1LofgPbpvi"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/333473598"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/400637397"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/351880579"
+    }
+   ]
+  },
+  {
+   "title": "another side of life",
+   "kind": "EP",
+   "date": "1996-11-21",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.hallystar.com/"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/hallystar/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/hal_hallystar"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/H%C3%A0l"
+  }
+ ],
+ "updated": "2026-12-17",
+ "apple_tried": "2026-12-17",
+ "tracks": {
+  "333420281": [
+   "海の音",
+   "カフェレーサー",
+   "人魚",
+   "モノクローム",
+   "6階の少女",
+   "放課後バラード",
+   "sweet cigarette",
+   "厭世観",
+   "キモチノユクエ",
+   "花が散るころ",
+   "オートバイ",
+   "空の声"
+  ],
+  "333473598": [
+   "CUTE",
+   "CUTE ~UMEA kottbullar ver~",
+   "CUTE (オリジナル・カラオケ)",
+   "CUTE ~UMEA kottbullar ver~ (オリジナル・カラオケ)"
+  ]
+ },
+ "album_names": {
+  "333420281": "ブルー",
+  "333473598": ""
+ },
+ "deezer_tried": "2026-12-17"
+}

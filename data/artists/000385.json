@@ -1,0 +1,54 @@
+{
+ "id": 385,
+ "name": "Kenjiro",
+ "kana": null,
+ "roma": "Kenjiro",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "大阪府",
+ "qid": "Q11228453",
+ "mbid": "98fe2cfb-1492-4a76-9a78-9755ef08a4c4",
+ "added": "2026-12-17",
+ "releases": [
+  {
+   "title": "や・ば・い",
+   "kind": "Single",
+   "date": "1995-01-23",
+   "links": []
+  },
+  {
+   "title": "Electric Boy",
+   "kind": "Single",
+   "date": "1994-08-15",
+   "links": []
+  },
+  {
+   "title": "Happy Birthday",
+   "kind": "Single",
+   "date": "1994-04-26",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "x",
+   "url": "https://x.com/kenjiro_pf"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/ks_park/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/KENJIRO.LOVE"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/Kenjiro"
+  }
+ ],
+ "updated": "2026-12-17",
+ "apple_tried": "2026-12-17",
+ "deezer_tried": "2026-12-17"
+}

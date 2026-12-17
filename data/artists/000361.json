@@ -1,0 +1,553 @@
+{
+ "id": 361,
+ "name": "丸山圭子",
+ "kana": "まるやま けいこ",
+ "roma": "Keiko Maruyama",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "埼玉県",
+ "qid": "Q11368183",
+ "mbid": "b3b3524e-944f-4bd7-8985-5ee4b7104f72",
+ "added": "2026-12-17",
+ "releases": [
+  {
+   "title": "Saishokukenbi",
+   "kind": "Album",
+   "date": "2025-10-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/saishokukenbi/1847848067"
+    }
+   ]
+  },
+  {
+   "title": "On Your Side - Piano Love Songs",
+   "kind": "Album",
+   "date": "2022-09-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/on-your-side-piano-love-songs/1646399287"
+    }
+   ]
+  },
+  {
+   "title": "More Ai+1 (2021 Remaster)",
+   "kind": "Album",
+   "date": "2021-10-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/more-ai-1-2021-remaster/1588850813"
+    }
+   ]
+  },
+  {
+   "title": "Retro Modern Izanai",
+   "kind": "Album",
+   "date": "2018-02-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/retro-modern-izanai/1341520804"
+    }
+   ]
+  },
+  {
+   "title": "Katawara No Ai",
+   "kind": "Album",
+   "date": "2015-10-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/katawara-no-ai/1046410068"
+    }
+   ]
+  },
+  {
+   "title": "Light Mellow 丸山圭子",
+   "kind": "Album",
+   "date": "2014-08-27",
+   "links": []
+  },
+  {
+   "title": "夢で逢えたら",
+   "kind": "Single",
+   "date": "2014-01-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%A2%E3%81%A7%E9%80%A2%E3%81%88%E3%81%9F%E3%82%89-single/797169958"
+    }
+   ]
+  },
+  {
+   "title": "ダンスはうまく踊れない",
+   "kind": "Single",
+   "date": "2014-01-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%80%E3%83%B3%E3%82%B9%E3%81%AF%E3%81%86%E3%81%BE%E3%81%8F%E8%B8%8A%E3%82%8C%E3%81%AA%E3%81%84-single/797198223"
+    }
+   ]
+  },
+  {
+   "title": "どうぞこのまま",
+   "kind": "Single",
+   "date": "2014-01-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%A9%E3%81%86%E3%81%9E%E3%81%93%E3%81%AE%E3%81%BE%E3%81%BE-single/797352615"
+    }
+   ]
+  },
+  {
+   "title": "あの日にかえりたい",
+   "kind": "Single",
+   "date": "2014-01-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%81%AE%E6%97%A5%E3%81%AB%E3%81%8B%E3%81%88%E3%82%8A%E3%81%9F%E3%81%84-single/797128949"
+    }
+   ]
+  },
+  {
+   "title": "Mr.サマータイム",
+   "kind": "Single",
+   "date": "2014-01-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mr-%E3%82%B5%E3%83%9E%E3%83%BC%E3%82%BF%E3%82%A4%E3%83%A0-single/797217861"
+    }
+   ]
+  },
+  {
+   "title": "COVERS BEST〜Now&Then〜",
+   "kind": "Album",
+   "date": "2014-01-29",
+   "links": []
+  },
+  {
+   "title": "花紋様 73-74",
+   "kind": "Album",
+   "date": "2012-06-20",
+   "links": []
+  },
+  {
+   "title": "春しぐれ",
+   "kind": "Album",
+   "date": "2012-02-22",
+   "links": []
+  },
+  {
+   "title": "KEIKO〜丸山圭子ベスト・アルバム",
+   "kind": "Album",
+   "date": "2012-02-22",
+   "links": []
+  },
+  {
+   "title": "パーフェクト・ベスト",
+   "kind": "Album",
+   "date": "2011-12-07",
+   "links": []
+  },
+  {
+   "title": "インサイド・マイ・ラブ",
+   "kind": "Album",
+   "date": "2009-02-18",
+   "links": []
+  },
+  {
+   "title": "Inside My Love",
+   "kind": "Album",
+   "date": "2009-02-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/inside-my-love/304470339"
+    }
+   ]
+  },
+  {
+   "title": "All For Your Love〜丸山圭子ライブセレクション1976-2006",
+   "kind": "Album",
+   "date": "2006-08-28",
+   "links": []
+  },
+  {
+   "title": "ただひとりのあなたへ",
+   "kind": "Album",
+   "date": "2001-05-23",
+   "links": []
+  },
+  {
+   "title": "ベスト撰集",
+   "kind": "Album",
+   "date": "2001-02-21",
+   "links": []
+  },
+  {
+   "title": "丸山圭子",
+   "kind": "Album",
+   "date": "1999-11-26",
+   "links": []
+  },
+  {
+   "title": "ベストアルバム",
+   "kind": "Album",
+   "date": "1999-04-21",
+   "links": []
+  },
+  {
+   "title": "黄昏めもりい",
+   "kind": "Album",
+   "date": "1994-02-05",
+   "links": []
+  },
+  {
+   "title": "裸足で誘って",
+   "kind": "Album",
+   "date": "1994-02-05",
+   "links": []
+  },
+  {
+   "title": "XANTHIPPE",
+   "kind": "Album",
+   "date": "1983-07-05",
+   "links": []
+  },
+  {
+   "title": "MISS LONELY",
+   "kind": "Album",
+   "date": "1980-10-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/miss-lonely/1571022913"
+    }
+   ]
+  },
+  {
+   "title": "KEIKO～丸山圭子ベスト・アルバム",
+   "kind": "Album",
+   "date": "1978-11-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/keiko-keiko-maruyama-best-album/1655092517"
+    }
+   ]
+  },
+  {
+   "title": "裸足で誘って",
+   "kind": "Album",
+   "date": "1978-06-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hadashi-de-sasotte/1655093211"
+    }
+   ]
+  },
+  {
+   "title": "MY POINT OF VIEW",
+   "kind": "Album",
+   "date": "1977-12-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/my-point-of-view/1655087728"
+    }
+   ]
+  },
+  {
+   "title": "春しぐれ",
+   "kind": "Album",
+   "date": "1977-03-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/haru-shigure/1655087393"
+    }
+   ]
+  },
+  {
+   "title": "黄昏めもりい",
+   "kind": "Album",
+   "date": "1976-03-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tasogare-memory/1655086395"
+    }
+   ]
+  },
+  {
+   "title": "そっと私は",
+   "kind": "Album",
+   "date": "1972-11-25",
+   "links": []
+  },
+  {
+   "title": "Sotto Watashiwa",
+   "kind": "Album",
+   "date": "1972-11-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sotto-watashiwa/1699822593"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024d07fa1cc98b568622d64995",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.keikomaruyama.net/"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/k-douzo"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/keiko.maruyama3"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/4EsSNrxF7kdKRsq5bH0esd"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/204557857"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/4896383"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E4%B8%B8%E5%B1%B1%E5%9C%AD%E5%AD%90"
+  }
+ ],
+ "updated": "2026-12-17",
+ "tracks": {
+  "1847848067": [
+   "月影",
+   "海とピアノと珈琲と",
+   "風花",
+   "浅き夢見し",
+   "Starting Over",
+   "旅立ち",
+   "惑い",
+   "Soul Mate",
+   "どうぞこのまま2025",
+   "五線譜を舞う恋"
+  ],
+  "1646399287": [
+   "Still You... Still Me...",
+   "Stay Gold",
+   "泣いてしまう",
+   "AKIKO",
+   "どうぞこのまま",
+   "青春のレクイエム",
+   "月が笑う",
+   "On Your Side"
+  ],
+  "1588850813": [
+   "夕なぎ(2021 REMASTER)",
+   "WOMAN IN LOVE(私は女) (2021 REMASTER)",
+   "泡沫(2021 REMASTER)",
+   "呟き(2021 REMASTER)",
+   "MEDITATION(2021 REMASTER)",
+   "MY LOVE(2021 REMASTER)",
+   "高いビルの窓から(2021 REMASTER)",
+   "LIKE A BLUES(2021 REMASTER)",
+   "AS TIME GOES BY(2021 REMASTER)",
+   "MORE(2021 REMASTER)",
+   "愛はメッセージ(2021 REMASTER)"
+  ],
+  "1341520804": [
+   "暑すぎる夜",
+   "恋に落ちた夜",
+   "葡萄ロマン",
+   "You're the one",
+   "ついていくよ",
+   "艶歌",
+   "飛べない孔雀",
+   "あなたは背中で応える",
+   "心を揺らす人",
+   "どうぞこのまま"
+  ],
+  "1046410068": [
+   "どうぞこのまま",
+   "慕情",
+   "Sometime Somewhere〜いつかどこかで〜",
+   "足跡",
+   "Run",
+   "One True Thing",
+   "Dear My Friend",
+   "小さな証",
+   "口づけからはじめて",
+   "傍らの愛",
+   "Save our children"
+  ],
+  "797169958": [
+   "夢で逢えたら"
+  ],
+  "797198223": [
+   "ダンスはうまく踊れない"
+  ],
+  "797352615": [
+   "どうぞこのまま"
+  ],
+  "797128949": [
+   "あの日にかえりたい"
+  ],
+  "797217861": [
+   "Mr.サマータイム"
+  ],
+  "304470339": [
+   "EPHEMERE / 儚さ",
+   "雲の彼方へ",
+   "時の隙間",
+   "嘘つきブギ",
+   "夏に目覚めて",
+   "雨上がり (セルフカバー)",
+   "夜が明けたら",
+   "最後の恋",
+   "どうぞこのまま (セルフカバー)",
+   "Inside My Love",
+   "綻び"
+  ],
+  "1571022913": [
+   "VARIETY",
+   "揺れてふ・た・り",
+   "憧れのボードビリアン",
+   "MISS LONELY",
+   "夢言",
+   "ロックンロールを歌わせて",
+   "悪魔チックな女",
+   "暮らしの1ページ",
+   "TALKING",
+   "心の扉開いて"
+  ],
+  "1655092517": [
+   "どうぞこのまま",
+   "スカイラウンジ",
+   "あなたにつつまれて",
+   "最終電車",
+   "ひとり寝のララバイ",
+   "紙吹雪",
+   "恋めぐり",
+   "ふたりの砂時計",
+   "SWITCH-OFF",
+   "風見鶏",
+   "この街へおいでよ",
+   "SEA-SIDE HOTEL"
+  ],
+  "1655093211": [
+   "言葉遊び",
+   "TABACCO SMOKIN'",
+   "背中あわせ",
+   "SWITCH-OFF",
+   "海風物語",
+   "WHISKY BON BON",
+   "裸足で誘って",
+   "季節のかほり",
+   "恋めぐり",
+   "月夜のHIGHWAY"
+  ],
+  "1655087728": [
+   "HONEY DATE",
+   "ふたりの砂時計",
+   "TIKI TIKI MY LOVE!",
+   "旅立つ朝に",
+   "風見鶏",
+   "20才の私",
+   "IN MY DREAMS",
+   "台所ブギ",
+   "悲しいはずなんだよ",
+   "AKIKO",
+   "SEA-SIDE HOTEL",
+   "ふたりの砂時計(Alternate Version)"
+  ],
+  "1655087393": [
+   "この街へおいでよ",
+   "来る秋に",
+   "あなたにつつまれて",
+   "我がまま",
+   "紙吹雪",
+   "演奏旅行",
+   "春らんまん",
+   "最終電車",
+   "雨の舗道",
+   "黄昏ハイウェイ",
+   "おやすみなさい",
+   "あなたにつつまれて(Alternate Version)",
+   "雨の舗道(Alternate Version)"
+  ],
+  "1655086395": [
+   "街風便り",
+   "スカイラウンジ",
+   "どうぞこのまま",
+   "RHAPSODY IN BLUE",
+   "夕暮れさびしがり",
+   "夕焼け人形",
+   "ひとり寝のララバイ",
+   "私の風来坊",
+   "ひまわり",
+   "Bye-bye"
+  ],
+  "1699822593": [
+   "きっと明日が",
+   "ある朝めざめて",
+   "かげぼうし",
+   "あなた",
+   "白い朝",
+   "心の中の",
+   "片想い",
+   "しまふくろうの森",
+   "予感",
+   "目ざまし時計",
+   "日曜日",
+   "お願い",
+   "昨日あなたと"
+  ]
+ },
+ "album_names": {
+  "1847848067": "彩色兼美",
+  "1646399287": "",
+  "1588850813": "MORE 愛+1(2021 REMASTER)",
+  "1341520804": "レトロモダン~誘い",
+  "1046410068": "傍らの愛",
+  "797169958": "夢で逢えたら",
+  "797198223": "ダンスはうまく踊れない",
+  "797352615": "どうぞこのまま",
+  "797128949": "あの日にかえりたい",
+  "797217861": "Mr.サマータイム",
+  "304470339": "",
+  "1571022913": "",
+  "1655092517": "KEIKO～丸山圭子ベスト・アルバム",
+  "1655093211": "裸足で誘って",
+  "1655087728": "",
+  "1655087393": "春しぐれ",
+  "1655086395": "黄昏めもりい",
+  "1699822593": "そっと私は"
+ },
+ "deezer_tried": "2026-12-17",
+ "deezer_id": 4896383,
+ "jp_titles": {
+  "1978-11-05": "KEIKO～丸山圭子ベスト・アルバム",
+  "1978-06-21": "裸足で誘って",
+  "1977-03-05": "春しぐれ",
+  "1976-03-05": "黄昏めもりい"
+ }
+}

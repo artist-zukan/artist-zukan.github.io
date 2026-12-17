@@ -1,0 +1,128 @@
+{
+ "id": 376,
+ "name": "ak",
+ "kana": null,
+ "roma": "ak",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "広島県",
+ "qid": "Q11190104",
+ "mbid": "86abfb56-4040-41de-81ab-304140cb72c3",
+ "added": "2026-12-17",
+ "releases": [
+  {
+   "title": "AK TRILOGY",
+   "kind": "Album",
+   "date": "2002-09-26",
+   "links": []
+  },
+  {
+   "title": "LOVE",
+   "kind": "Album",
+   "date": "2001-08-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6cOrnnnXE10umPGsieafPM"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1471256116"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/103356802"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/112964004"
+    }
+   ]
+  },
+  {
+   "title": "Mermaid Kiss",
+   "kind": "Album",
+   "date": "1995-07-26",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4cn6g6ZvTNsL6zM6qUngvN"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1618417619"
+    }
+   ]
+  },
+  {
+   "title": "太陽の下で",
+   "kind": "Album",
+   "date": "1994-06-25",
+   "links": []
+  },
+  {
+   "title": "MOI",
+   "kind": "Album",
+   "date": "1986-05-25",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.universal-music.co.jp/ak/"
+  },
+  {
+   "type": "official",
+   "url": "http://www.aknyc.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/AK_akemiK"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/AKakemikakihara"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/Ak_%28%E3%82%B7%E3%83%B3%E3%82%AC%E3%83%BC%E3%82%BD%E3%83%B3%E3%82%B0%E3%83%A9%E3%82%A4%E3%82%BF%E3%83%BC%29"
+  }
+ ],
+ "updated": "2026-12-17",
+ "apple_tried": "2026-12-17",
+ "tracks": {
+  "1471256116": [
+   "love",
+   "instinct",
+   "say that you love me",
+   "@my best",
+   "that's enough",
+   "tryin'to get over you",
+   "memory",
+   "every day & night",
+   "summer",
+   "soul"
+  ],
+  "1618417619": [
+   "LOVE'S HOLIDAY",
+   "海辺",
+   "SWEET SWEET DREAMS",
+   "あなたと未来の夏へ",
+   "ANGEL",
+   "SO IN LOVE",
+   "YOU'RE THE No.1",
+   "星空へつづくハイウェイ",
+   "LIGHTS OF MY LOVE",
+   "友達のままで",
+   "SEPTEMBER TOKYO TOWER",
+   "MERMAID KISS"
+  ]
+ },
+ "album_names": {
+  "1471256116": "",
+  "1618417619": ""
+ },
+ "deezer_tried": "2026-12-17"
+}

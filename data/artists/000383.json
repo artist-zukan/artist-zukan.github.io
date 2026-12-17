@@ -1,0 +1,252 @@
+{
+ "id": 383,
+ "name": "IWAO",
+ "kana": null,
+ "roma": "Iwao",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "山形県",
+ "qid": "Q11224452",
+ "mbid": "986721ff-1ce9-4dd8-9504-ad57e79d9399",
+ "added": "2026-12-17",
+ "releases": [
+  {
+   "title": "Hawaiian Christmas",
+   "kind": "Album",
+   "date": "2019-11-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hawaiian-christmas/1488444648"
+    }
+   ]
+  },
+  {
+   "title": "ハワイアンリラクシングミュージック~風と波、海辺の散歩~",
+   "kind": "Album",
+   "date": "2019-07-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%8F%E3%83%AF%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%AA%E3%83%A9%E3%82%AF%E3%82%B7%E3%83%B3%E3%82%B0%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%83%83%E3%82%AF-%E9%A2%A8%E3%81%A8%E6%B3%A2-%E6%B5%B7%E8%BE%BA%E3%81%AE%E6%95%A3%E6%AD%A9/1469005114"
+    }
+   ]
+  },
+  {
+   "title": "ハワイアン・リラクシング・ミュージック~楽園の風と波を感じて~",
+   "kind": "Album",
+   "date": "2018-07-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%8F%E3%83%AF%E3%82%A4%E3%82%A2%E3%83%B3-%E3%83%AA%E3%83%A9%E3%82%AF%E3%82%B7%E3%83%B3%E3%82%B0-%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%83%83%E3%82%AF-%E6%A5%BD%E5%9C%92%E3%81%AE%E9%A2%A8%E3%81%A8%E6%B3%A2%E3%82%92%E6%84%9F%E3%81%98%E3%81%A6/1400585857"
+    }
+   ]
+  },
+  {
+   "title": "山口岩男 ”Many Rivers To Cross” Live at 下北沢440, 2017",
+   "kind": "Album",
+   "date": "2018-04-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%B1%B1%E5%8F%A3%E5%B2%A9%E7%94%B7-many-rivers-to-cross-live-at-%E4%B8%8B%E5%8C%97%E6%B2%A2440-2017/1385584150"
+    }
+   ]
+  },
+  {
+   "title": "“Slow Music” Iwao’s Hawaiian Collection1",
+   "kind": "Album",
+   "date": "2016-04-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/slow-music-iwaos-hawaiian-collection1/1103912964"
+    }
+   ]
+  },
+  {
+   "title": "Pacific Touch",
+   "kind": "Album",
+   "date": "2016-03-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/pacific-touch/1442695275"
+    }
+   ]
+  },
+  {
+   "title": "Slow Tide",
+   "kind": "Album",
+   "date": "2015-04-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/slow-tide/1442663178"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0246cc39604c17f39ff569c36e",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://iwao-breeze.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/Iwao_RockNight"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/iwao.yamaguchi"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCQ4Kxb10umxBgJDni4tSvAg"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/00xE9E32eSlF6750frrkAu"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/599726665"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/IWAO"
+  }
+ ],
+ "updated": "2026-12-17",
+ "tracks": {
+  "1488444648": [
+   "恋人たちのクリスマス(カヴァー)",
+   "White Christmas (カヴァー)",
+   "荒野の果てに(カヴァー)",
+   "赤鼻のトナカイ(カヴァー)",
+   "ジングルベル(カヴァー)",
+   "もろびとこぞりて(カヴァー)",
+   "きよしこの夜(カヴァー)"
+  ],
+  "1469005114": [
+   "ハアヘオ〈PRIDE〉",
+   "カイマナヒラ",
+   "ハワイの結婚の歌",
+   "ブルー・ハワイ",
+   "真珠貝の歌",
+   "カ・ノホナ・ピリ・カイ〈涙そうそう〉",
+   "カ・アナ・アレ〈ハナミズキ〉",
+   "フキラウ・ソング",
+   "クウ・レイ・アヴァプヒ",
+   "ハワイ",
+   "サノエ",
+   "クウ・プア・イ・パオアカラニ",
+   "プア・アネラ〈天使の花〉",
+   "マノアの虹",
+   "ワイコロア・サンセット",
+   "アロハ・オエ",
+   "魔法の島の瞑想~ヒーリング・ミュージック"
+  ],
+  "1400585857": [
+   "ブルー・ハワイ",
+   "珊瑚礁の彼方",
+   "ハワイアン・ウェディング・ソング",
+   "小さな竹の橋",
+   "アイ・リメンバー・ユー",
+   "ラブリー・フラ・ハンズ",
+   "カ・アナ・アレ〈ハナミズキ〉",
+   "ワイキキ",
+   "プア・リリレフア",
+   "アロハ・ノオ・カラカウア",
+   "ハナレイ・ムーン",
+   "カ・ノホナ・ピリ・カイ〈涙そうそう〉",
+   "アロハ・オエ",
+   "ハワイに降る、優しい雨のワルツ",
+   "ノースショア・ドライブ",
+   "マイ・カイルア・ビーチ",
+   "古代ハワイからのメッセージ~ハワイの波音とヨガ・ヒーリング・ミュージック"
+  ],
+  "1385584150": [
+   "真夜中のリバーサイド (Live ver.2017)",
+   "長距離電話の向こうの街 (Live ver.2017)",
+   "雨のフォトグラフ (Live ver.2017)",
+   "STREET WISE (Live ver.2017)",
+   "SUBWAY (Live ver.2017)",
+   "雨のせいさ (Live ver.2017)",
+   "最後のSTATION (Live ver.2017)",
+   "GRADUATION DAY (Live ver.2017)",
+   "トーク ~カラオケで負けた話~ (Live ver.2017)",
+   "I BELIEVE... (Live ver.2017)",
+   "FROZEN NIGHT (Live ver.2017)",
+   "GET HIGH BOOGIE (Live ver.2017)",
+   "今夜、パーキングエリアで (Live ver.2017)",
+   "開戦前夜 (Live ver.2017)",
+   "ウクレレクリスマス (Live ver.2017)",
+   "渡るべき多くの河 (Live ver.2017)"
+  ],
+  "1103912964": [
+   "Introduction",
+   "クウレイ・アヴァプヒ",
+   "アカカ・フォールズ",
+   "ブルー・ハワイ",
+   "珊瑚礁の彼方",
+   "パオアカラニの花",
+   "涙そうそう",
+   "レイ・ピカケ",
+   "クウイポ・イカヘエ・プエ・オネ",
+   "ワイキキ",
+   "サーフ・スター",
+   "ハワイ・アロハ",
+   "赤いスイートピー"
+  ],
+  "1442695275": [
+   "ハワイからの風",
+   "サンデー・オン・ザ・ビーチ",
+   "ウクレレ日和",
+   "クウイホ・オナオナ",
+   "浜辺の歌",
+   "峠の向こう",
+   "アディオス・アミ―ゴ",
+   "スマイル",
+   "シンプリー・ブルー",
+   "サンセット・ジャム",
+   "風の便り",
+   "ブルー・スカイ",
+   "引き潮 (Live)",
+   "珊瑚礁の彼方 (Live)",
+   "枯葉 (Live)",
+   "星に願いを",
+   "ブルー・ハワイ (Live)",
+   "ハワイ (Live)"
+  ],
+  "1442663178": [
+   "Colors Of The Sunrise",
+   "Ocean Blue",
+   "The Sea Of Tears",
+   "てぃんさぐぬ花",
+   "Kelama",
+   "I Will Be With You",
+   "Ke Aloha Mau Loa",
+   "Slow Tide",
+   "Stormy Waves",
+   "So Fine",
+   "Surfer Girl",
+   "Ebb Tide",
+   "Life Is Not Bad",
+   "Kona Sunset",
+   "Summer Of 1983"
+  ]
+ },
+ "album_names": {
+  "1488444648": "",
+  "1469005114": "ハワイアンリラクシングミュージック~風と波、海辺の散歩~",
+  "1400585857": "ハワイアン・リラクシング・ミュージック~楽園の風と波を感じて~",
+  "1385584150": "山口岩男 ”Many Rivers To Cross” Live at 下北沢440, 2017",
+  "1103912964": "",
+  "1442695275": "",
+  "1442663178": ""
+ }
+}

@@ -1,12 +1,12 @@
 {
  "id": 170,
  "name": "麗美",
- "kana": "ほりかわ れいみ",
- "roma": "REIMY",
+ "kana": "れいみ",
+ "roma": "Reimy",
  "genres": [
   "ssw"
  ],
- "pref": null,
+ "pref": "沖縄県",
  "qid": "Q5359546",
  "mbid": "9236d70c-c276-48c4-85a7-7ee30913bd02",
  "added": "2026-12-16",
@@ -68,7 +68,7 @@
   {
    "title": "On Time",
    "kind": "Album",
-   "date": "1989-10-21",
+   "date": "1989-05-30",
    "links": [
     {
      "type": "apple",
@@ -167,9 +167,13 @@
   {
    "type": "deezer",
    "url": "https://www.deezer.com/artist/51557862"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E9%BA%97%E7%BE%8E"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "deezer_id": 51557862,
  "icon": "https://cdn-images.dzcdn.net/images/artist/a4d0ea5b3ba29eb83196263232bf7608/250x250-000000-80-0-0.jpg",
  "deezer_tried": "2026-12-16",

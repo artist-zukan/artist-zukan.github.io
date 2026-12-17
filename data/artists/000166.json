@@ -2,11 +2,11 @@
  "id": 166,
  "name": "馬渡松子",
  "kana": "まわたり まつこ",
- "roma": "Mawatari Matsuko",
+ "roma": "Matsuko Mawatari",
  "genres": [
   "ssw"
  ],
- "pref": null,
+ "pref": "宮崎県",
  "qid": "Q3273184",
  "mbid": "255d0a52-ed64-4568-a67e-1b7ff6ab98d0",
  "added": "2026-12-16",
@@ -281,8 +281,12 @@
    ]
   }
  ],
- "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02668afd5e8abde91f295382e7",
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02668afd5e8abde91f295382e7",
  "links": [
+  {
+   "type": "official",
+   "url": "https://pitapat.biz/index.html"
+  },
   {
    "type": "official",
    "url": "http://www.opensaloon.net/"
@@ -290,6 +294,10 @@
   {
    "type": "x",
    "url": "https://x.com/mawatarimatsuko"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/mawatarimatsuko/"
   },
   {
    "type": "facebook",
@@ -310,9 +318,13 @@
   {
    "type": "deezer",
    "url": "https://www.deezer.com/artist/1708344"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E9%A6%AC%E6%B8%A1%E6%9D%BE%E5%AD%90"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "apple_tried": "2026-12-17",
  "apple_ids": [
   131858457

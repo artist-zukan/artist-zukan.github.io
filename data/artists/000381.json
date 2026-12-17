@@ -1,0 +1,277 @@
+{
+ "id": 381,
+ "name": "bice",
+ "kana": "びーちぇ",
+ "roma": "Bice",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "埼玉県",
+ "qid": "Q11192347",
+ "mbid": "f760c0d7-c0a8-4a91-802a-55d97d39f248",
+ "added": "2026-12-17",
+ "releases": [
+  {
+   "title": "かなえられない恋のために",
+   "kind": "Album",
+   "date": "2008-07-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%8B%E3%81%AA%E3%81%88%E3%82%89%E3%82%8C%E3%81%AA%E3%81%84%E6%81%8B%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AB/285242812"
+    }
+   ]
+  },
+  {
+   "title": "The Full Effect",
+   "kind": "Album",
+   "date": "2006-10-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-full-effect/200816255"
+    }
+   ]
+  },
+  {
+   "title": "まほらば~Heartful days Soundtrack",
+   "kind": "Album",
+   "date": "2005-11-05",
+   "links": []
+  },
+  {
+   "title": "Kimi wa petto",
+   "kind": "Album",
+   "date": "2003-06-04",
+   "links": []
+  },
+  {
+   "title": "Let Love Be Your Destiny",
+   "kind": "Album",
+   "date": "2002-04-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/let-love-be-your-destiny/1860174457"
+    }
+   ]
+  },
+  {
+   "title": "Rest in Peace & Fly Away",
+   "kind": "Single",
+   "date": "2002-04-10",
+   "links": []
+  },
+  {
+   "title": "Cloudy Sky",
+   "kind": "Single",
+   "date": "2002-02-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cloudy-sky-single/1860173912"
+    }
+   ]
+  },
+  {
+   "title": "ネクター",
+   "kind": "Album",
+   "date": "2001-07-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%8D%E3%82%AF%E3%82%BF%E3%83%BC/1860173345"
+    }
+   ]
+  },
+  {
+   "title": "Nectar",
+   "kind": "Album",
+   "date": "2001-07-04",
+   "links": []
+  },
+  {
+   "title": "フジテレビ系ドラマ「ムコ殿」オリジナル・サウンドトラック",
+   "kind": "Album",
+   "date": "2001-06-06",
+   "links": []
+  },
+  {
+   "title": "アン・アップル・ア・デイ",
+   "kind": "Single",
+   "date": "2001-05-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A2%E3%83%B3-%E3%82%A2%E3%83%83%E3%83%97%E3%83%AB-%E3%82%A2-%E3%83%87%E3%82%A4-single/1860173317"
+    }
+   ]
+  },
+  {
+   "title": "An apple a day",
+   "kind": "Single",
+   "date": "2001-05-09",
+   "links": []
+  },
+  {
+   "title": "ツイオク",
+   "kind": "Single",
+   "date": "2000-06-28",
+   "links": []
+  },
+  {
+   "title": "Covers",
+   "kind": "Album",
+   "date": "2000-06-28",
+   "links": []
+  },
+  {
+   "title": "スニーカー",
+   "kind": "Single",
+   "date": "1998-12-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B9%E3%83%8B%E3%83%BC%E3%82%AB%E3%83%BC-single/1652469158"
+    }
+   ]
+  },
+  {
+   "title": "bice",
+   "kind": "Single",
+   "date": "1998-07-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bice-ep/1652467628"
+    }
+   ]
+  },
+  {
+   "title": "Spotty Syrup",
+   "kind": "Album",
+   "date": "1998-04-30",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://bice.jp"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1505607831"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/412109"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/Bice"
+  }
+ ],
+ "updated": "2026-12-17",
+ "apple_tried": "2026-12-17",
+ "apple_ids": [
+  1505607831
+ ],
+ "tracks": {
+  "285242812": [
+   "レッドバルーン",
+   "lily on the hill",
+   "100年後にはふたりはいない",
+   "in lovers time",
+   "停戦しましょう",
+   "スプラッシュ",
+   "ordinary days",
+   "太陽が生まれ変わる頃",
+   "heaven",
+   "ただ恋しくて会いたいなんてね",
+   "cine love"
+  ],
+  "200816255": [
+   "Intro",
+   "The One and Only",
+   "Get 'em Up Off Me",
+   "Uh Oh",
+   "Still Bice",
+   "Just an Average Day",
+   "Keep Your Balance",
+   "Marijuana",
+   "Moment",
+   "Yo Mama",
+   "Transition",
+   "Nostalgia",
+   "Penatrators",
+   "Padre",
+   "Feed Tha %@*!#",
+   "Basketball",
+   "Dream",
+   "Feelin' Me",
+   "Penatration",
+   "Life"
+  ],
+  "1860174457": [
+   "Talk Talk",
+   "The Girl In The Letters",
+   "Cloudy Sky",
+   "blossom diary",
+   "Linsey de Butterfly",
+   "Slow dive",
+   "Walking in the rain",
+   "ハムラビラヴ",
+   "私とポールの事",
+   "悲しき鳥",
+   "包んであげる"
+  ],
+  "1860173912": [
+   "Cloudy Sky",
+   "Slow dive",
+   "私とポールの事"
+  ],
+  "1860173345": [
+   "K garden",
+   "An apple a day",
+   "Young and so Innocent",
+   "コスモス",
+   "嵐が丘",
+   "とまどい (Interlude)",
+   "Green Cherry",
+   "Deep",
+   "She",
+   "I Wanna Take You Home"
+  ],
+  "1860173317": [
+   "An apple a day",
+   "光の中へ",
+   "I Wanna Take You Home (SUGIURUMN HOUSE MISSION MIX)"
+  ],
+  "1652469158": [
+   "スニーカー",
+   "Missing Words",
+   "Time After Time"
+  ],
+  "1652467628": [
+   "あくび",
+   "Still Life",
+   "Lazy Trip",
+   "Behind Summer"
+  ]
+ },
+ "album_names": {
+  "285242812": "かなえられない恋のために",
+  "200816255": "",
+  "1860174457": "",
+  "1860173912": "",
+  "1860173345": "ネクター",
+  "1860173317": "アン・アップル・ア・デイ",
+  "1652469158": "スニーカー",
+  "1652467628": ""
+ },
+ "deezer_tried": "2026-12-17",
+ "deezer_id": 412109,
+ "jp_titles": {},
+ "icon": "https://cdn-images.dzcdn.net/images/artist/0a51b51deefbc7b4c87b5530ead53db3/250x250-000000-80-0-0.jpg"
+}

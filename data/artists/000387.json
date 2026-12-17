@@ -1,0 +1,54 @@
+{
+ "id": 387,
+ "name": "あえか",
+ "kana": "あえか",
+ "roma": "AEKA",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "埼玉県",
+ "qid": "Q11256764",
+ "mbid": "0e8e4bd8-9d9c-4fcb-8032-d62b8ba60569",
+ "added": "2026-12-17",
+ "releases": [
+  {
+   "title": "時の祈り",
+   "kind": "Album",
+   "date": "2013-09-18",
+   "links": []
+  },
+  {
+   "title": "光と影",
+   "kind": "Album",
+   "date": "2012-06-08",
+   "links": []
+  },
+  {
+   "title": "太陽の生まれる場所",
+   "kind": "Album",
+   "date": "2009-09-04",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.aeka-web.com"
+  },
+  {
+   "type": "official",
+   "url": "http://angel.ap.teacup.com/aekadiary/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/AEKA0220"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%81%82%E3%81%88%E3%81%8B"
+  }
+ ],
+ "updated": "2026-12-17",
+ "apple_tried": "2026-12-17",
+ "deezer_tried": "2026-12-17"
+}
