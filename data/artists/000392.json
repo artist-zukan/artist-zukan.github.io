@@ -16,9 +16,7 @@
   {
    "name": "Softly",
    "about": "HARUKAさんがギターとコーラスを担当した、苫小牧で結成の2人組。2017年末で活動休止。",
-   "links": [
-    "https://ja.wikipedia.org/wiki/Softly_(%E9%9F%B3%E6%A5%BD%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97)"
-   ]
+   "page": "Softly"
   }
  ],
  "submitted_links": [
@@ -29,6 +27,14 @@
   {
    "type": "instagram",
    "url": "https://www.instagram.com/haru_no_1997/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCIADGKEt0qMLQ41C9D-MykQ"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/1997haruka"
   }
  ],
  "fixed": {
@@ -54,12 +60,20 @@
  ],
  "links": [
   {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/1997haruka"
+  },
+  {
    "type": "x",
    "url": "https://x.com/chou_ru_chou"
   },
   {
    "type": "instagram",
    "url": "https://www.instagram.com/haru_no_1997/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCIADGKEt0qMLQ41C9D-MykQ"
   }
  ],
  "updated": "2026-12-17",

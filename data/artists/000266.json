@@ -1,12 +1,12 @@
 {
  "id": 266,
  "name": "向井太一",
- "kana": null,
+ "kana": "むかい たいち",
  "roma": "Mukai Taichi",
  "genres": [
   "ssw"
  ],
- "pref": null,
+ "pref": "福岡県",
  "qid": "Q27917963",
  "mbid": "859a8473-b72b-4d12-a637-aadb8efd1b26",
  "added": "2026-12-16",
@@ -700,11 +700,19 @@
   },
   {
    "type": "x",
-   "url": "https://x.com/taichi313"
+   "url": "https://x.com/TAICHI313"
   },
   {
    "type": "instagram",
    "url": "https://www.instagram.com/taichi313/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/765649653492990"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCSEforkEJxExxOaUng-d59Q"
   },
   {
    "type": "spotify",
@@ -725,9 +733,13 @@
   {
    "type": "soundcloud",
    "url": "https://soundcloud.com/taichi-mukai"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/TAIL_%28%E6%AD%8C%E6%89%8B%29"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "deezer_tried": "2026-12-16",
  "deezer_id": 13678539,
  "jp_titles": {},

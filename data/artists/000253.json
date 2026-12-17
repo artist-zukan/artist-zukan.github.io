@@ -113,17 +113,6 @@
    ]
   },
   {
-   "title": "DEEPER",
-   "kind": "Album",
-   "date": "2023-12-20",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/deeper/1719035265"
-    }
-   ]
-  },
-  {
    "title": "LOST MESSAGE",
    "kind": "Album",
    "date": "2022-09-07",
@@ -222,17 +211,6 @@
    ]
   },
   {
-   "title": "石弐 〜Best of Best〜",
-   "kind": "Album",
-   "date": "2015-03-25",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/%E7%9F%B3%E5%BC%90-best-of-best/1537540902"
-    }
-   ]
-  },
-  {
    "title": "SHINE",
    "kind": "Album",
    "date": "2014-09-03",
@@ -246,7 +224,7 @@
   {
    "title": "WHITE CANVAS",
    "kind": "Album",
-   "date": "2013-09-04",
+   "date": "2013-01-01",
    "links": [
     {
      "type": "apple",
@@ -268,7 +246,7 @@
   {
    "title": "HEARTS VOICES",
    "kind": "Album",
-   "date": "2012-06-20",
+   "date": "2012-06-13",
    "links": [
     {
      "type": "apple",
@@ -383,17 +361,6 @@
    ]
   },
   {
-   "title": "AIRAの大地",
-   "kind": "Single",
-   "date": "2008-10-22",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/aira%E3%81%AE%E5%A4%A7%E5%9C%B0-single/1537519647"
-    }
-   ]
-  },
-  {
    "title": "魔法の鍵 ～The Dream Goes On ～",
    "kind": "Single",
    "date": "2008-04-15",
@@ -413,11 +380,22 @@
   {
    "title": "旅の途中で",
    "kind": "Single",
-   "date": "2008-03-12",
+   "date": "2008-01-01",
    "links": [
     {
      "type": "apple",
      "url": "https://music.apple.com/jp/album/%E6%97%85%E3%81%AE%E9%80%94%E4%B8%AD%E3%81%A7-single/1537519630"
+    }
+   ]
+  },
+  {
+   "title": "AIRAの大地",
+   "kind": "Single",
+   "date": "2008-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/aira%E3%81%AE%E5%A4%A7%E5%9C%B0-single/1537519647"
     }
    ]
   },
@@ -447,7 +425,7 @@
   {
    "title": "君に戻ろう／雲",
    "kind": "Single",
-   "date": "2007-04-04",
+   "date": "2007-01-01",
    "links": [
     {
      "type": "apple",
@@ -490,24 +468,13 @@
    "links": []
   },
   {
-   "title": "石〜Best of Best〜",
+   "title": "石弐 〜Best of Best〜",
    "kind": "Album",
-   "date": "2005-10-12",
+   "date": "2005-10-17",
    "links": [
     {
      "type": "apple",
-     "url": "https://music.apple.com/jp/album/%E7%9F%B3-best-of-best/1537384865"
-    }
-   ]
-  },
-  {
-   "title": "愛の力",
-   "kind": "Single",
-   "date": "2005-06-22",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/%E6%84%9B%E3%81%AE%E5%8A%9B-single/1537518353"
+     "url": "https://music.apple.com/jp/album/%E7%9F%B3%E5%BC%90-best-of-best/1537540902"
     }
    ]
   },
@@ -523,9 +490,20 @@
    ]
   },
   {
+   "title": "愛の力",
+   "kind": "Single",
+   "date": "2005-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%84%9B%E3%81%AE%E5%8A%9B-single/1537518353"
+    }
+   ]
+  },
+  {
    "title": "心の言葉",
    "kind": "Single",
-   "date": "2005-02-23",
+   "date": "2005-01-01",
    "links": [
     {
      "type": "apple",
@@ -534,20 +512,20 @@
    ]
   },
   {
-   "title": "NYLON KING",
-   "kind": "Album",
-   "date": "2004-07-07",
+   "title": "未来〜まだ見ぬ時代よ〜",
+   "kind": "Single",
+   "date": "2004-01-01",
    "links": [
     {
      "type": "apple",
-     "url": "https://music.apple.com/jp/album/nylon-king/1538304224"
+     "url": "https://music.apple.com/jp/album/%E6%9C%AA%E6%9D%A5-%E3%81%BE%E3%81%A0%E8%A6%8B%E3%81%AC%E6%99%82%E4%BB%A3%E3%82%88-ep/1537386127"
     }
    ]
   },
   {
    "title": "君はランバダンバンバ",
    "kind": "Single",
-   "date": "2004-05-19",
+   "date": "2004-01-01",
    "links": [
     {
      "type": "apple",
@@ -556,13 +534,13 @@
    ]
   },
   {
-   "title": "未来〜まだ見ぬ時代よ〜",
-   "kind": "Single",
-   "date": "2004-02-25",
+   "title": "NYLON KING",
+   "kind": "Album",
+   "date": "2004-01-01",
    "links": [
     {
      "type": "apple",
-     "url": "https://music.apple.com/jp/album/%E6%9C%AA%E6%9D%A5-%E3%81%BE%E3%81%A0%E8%A6%8B%E3%81%AC%E6%99%82%E4%BB%A3%E3%82%88-ep/1537386127"
+     "url": "https://music.apple.com/jp/album/nylon-king/1538304224"
     }
    ]
   },
@@ -612,20 +590,9 @@
    ]
   },
   {
-   "title": "RIVER / みずいろの雨",
-   "kind": "Single",
-   "date": "2003-03-26",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/river-%E3%81%BF%E3%81%9A%E3%81%84%E3%82%8D%E3%81%AE%E9%9B%A8-single/1537385655"
-    }
-   ]
-  },
-  {
    "title": "夢の迷い道で / シルエット・ロマンス",
    "kind": "Single",
-   "date": "2003-02-26",
+   "date": "2003-01-01",
    "links": [
     {
      "type": "apple",
@@ -634,42 +601,20 @@
    ]
   },
   {
-   "title": "君をつれて",
+   "title": "RIVER / みずいろの雨",
    "kind": "Single",
-   "date": "2002-09-26",
+   "date": "2003-01-01",
    "links": [
     {
      "type": "apple",
-     "url": "https://music.apple.com/jp/album/%E5%90%9B%E3%82%92%E3%81%A4%E3%82%8C%E3%81%A6-single/1537379439"
-    }
-   ]
-  },
-  {
-   "title": "THEATER",
-   "kind": "Album",
-   "date": "2002-09-19",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/theater/1537378912"
-    }
-   ]
-  },
-  {
-   "title": "コ・ウ・カ・イ",
-   "kind": "Single",
-   "date": "2002-09-04",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/%E3%82%B3-%E3%82%A6-%E3%82%AB-%E3%82%A4-single/1538303664"
+     "url": "https://music.apple.com/jp/album/river-%E3%81%BF%E3%81%9A%E3%81%84%E3%82%8D%E3%81%AE%E9%9B%A8-single/1537385655"
     }
    ]
   },
   {
    "title": "浪漫",
    "kind": "Album",
-   "date": "2002-03-27",
+   "date": "2002-01-01",
    "links": [
     {
      "type": "apple",
@@ -678,9 +623,31 @@
    ]
   },
   {
+   "title": "君をつれて",
+   "kind": "Single",
+   "date": "2002-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%90%9B%E3%82%92%E3%81%A4%E3%82%8C%E3%81%A6-single/1537379439"
+    }
+   ]
+  },
+  {
+   "title": "コ・ウ・カ・イ",
+   "kind": "Single",
+   "date": "2002-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B3-%E3%82%A6-%E3%82%AB-%E3%82%A4-single/1538303664"
+    }
+   ]
+  },
+  {
    "title": "あなたに",
    "kind": "Single",
-   "date": "2002-01-17",
+   "date": "2002-01-01",
    "links": [
     {
      "type": "apple",
@@ -689,9 +656,20 @@
    ]
   },
   {
+   "title": "THEATER",
+   "kind": "Album",
+   "date": "2002-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/theater/1537378912"
+    }
+   ]
+  },
+  {
    "title": "遠くへ…",
    "kind": "Single",
-   "date": "2001-10-11",
+   "date": "2001-01-01",
    "links": [
     {
      "type": "apple",
@@ -713,22 +691,11 @@
   {
    "title": "GOLDEN FISH & SILVER FOX",
    "kind": "Single",
-   "date": "2000-02-23",
+   "date": "2000-01-01",
    "links": [
     {
      "type": "apple",
      "url": "https://music.apple.com/jp/album/golden-fish-silver-fox-ep/1537516694"
-    }
-   ]
-  },
-  {
-   "title": "朝日につづく道",
-   "kind": "Single",
-   "date": "1999-07-23",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/%E6%9C%9D%E6%97%A5%E3%81%AB%E3%81%A4%E3%81%A5%E3%81%8F%E9%81%93-single/1537510509"
     }
    ]
   },
@@ -744,13 +711,24 @@
    ]
   },
   {
-   "title": "HI TENSION LOVE",
-   "kind": "Single",
-   "date": "1998-12-02",
+   "title": "DEEPER",
+   "kind": "Album",
+   "date": "1999-01-21",
    "links": [
     {
      "type": "apple",
-     "url": "https://music.apple.com/jp/album/hi-tension-love-single/1537510479"
+     "url": "https://music.apple.com/jp/album/deeper/1719035265"
+    }
+   ]
+  },
+  {
+   "title": "朝日につづく道",
+   "kind": "Single",
+   "date": "1999-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%9C%9D%E6%97%A5%E3%81%AB%E3%81%A4%E3%81%A5%E3%81%8F%E9%81%93-single/1537510509"
     }
    ]
   },
@@ -761,24 +739,24 @@
    "links": []
   },
   {
-   "title": "安心しろよ",
-   "kind": "Single",
-   "date": "1998-04-01",
+   "title": "石〜Best of Best〜",
+   "kind": "Album",
+   "date": "1998-01-01",
    "links": [
     {
      "type": "apple",
-     "url": "https://music.apple.com/jp/album/%E5%AE%89%E5%BF%83%E3%81%97%E3%82%8D%E3%82%88-single/1537510205"
+     "url": "https://music.apple.com/jp/album/%E7%9F%B3-best-of-best/1537384865"
     }
    ]
   },
   {
-   "title": "H",
-   "kind": "Album",
-   "date": "1998-03-21",
+   "title": "安心しろよ",
+   "kind": "Single",
+   "date": "1998-01-01",
    "links": [
     {
      "type": "apple",
-     "url": "https://music.apple.com/jp/album/h/1537348143"
+     "url": "https://music.apple.com/jp/album/%E5%AE%89%E5%BF%83%E3%81%97%E3%82%8D%E3%82%88-single/1537510205"
     }
    ]
   },
@@ -790,6 +768,28 @@
     {
      "type": "apple",
      "url": "https://music.apple.com/jp/album/%E3%83%AA%E3%82%BA%E3%83%A0-%E5%B8%B0%E3%82%8D%E3%81%86-you-are-my-place-feat-nora-single/1537510316"
+    }
+   ]
+  },
+  {
+   "title": "HI TENSION LOVE",
+   "kind": "Single",
+   "date": "1998-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hi-tension-love-single/1537510479"
+    }
+   ]
+  },
+  {
+   "title": "H",
+   "kind": "Album",
+   "date": "1998-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/h/1537348143"
     }
    ]
   },
@@ -841,7 +841,7 @@
    "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E4%BA%95%E7%AB%9C%E4%B9%9F"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "deezer_tried": "2026-12-16",
  "deezer_id": 4897565,
  "jp_titles": {},

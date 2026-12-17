@@ -2,11 +2,11 @@
  "id": 264,
  "name": "藤井尚之",
  "kana": "ふじい なおゆき",
- "roma": "Fujii Naoyuki",
+ "roma": "Naoyuki Fujii",
  "genres": [
   "ssw"
  ],
- "pref": null,
+ "pref": "福岡県",
  "qid": "Q11622763",
  "mbid": "523e98d2-ac8d-4d32-9c5a-2833ed0c71e3",
  "added": "2026-12-16",
@@ -183,17 +183,6 @@
    ]
   },
   {
-   "title": "BLOW SESSION",
-   "kind": "Album",
-   "date": "1989-02-28",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/blow-session/356996962"
-    }
-   ]
-  },
-  {
    "title": "クローム・メタリック / MEGA SAX MACHINE",
    "kind": "Single",
    "date": "1988-12-27",
@@ -209,6 +198,28 @@
    "kind": "Single",
    "date": "1988-12-27",
    "links": []
+  },
+  {
+   "title": "BLOW SESSION",
+   "kind": "Album",
+   "date": "1988-12-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/blow-session/356996962"
+    }
+   ]
+  },
+  {
+   "title": "NATURALLY",
+   "kind": "Single",
+   "date": "1988-04-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/naturally-single/357004092"
+    }
+   ]
   },
   {
    "title": "Manhatten",
@@ -234,13 +245,25 @@
    "links": [
     {
      "type": "apple",
-     "url": "https://music.apple.com/jp/album/naturally-single/357004092"
+     "url": "https://music.apple.com/jp/album/naturally/356995178"
     }
    ]
   }
  ],
  "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0284960e96c4f18056703cdc88",
  "links": [
+  {
+   "type": "official",
+   "url": "http://naoyukifujii.net/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/naoyukiofficial"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/naoyukifujiiofficial"
+  },
   {
    "type": "spotify",
    "url": "https://open.spotify.com/artist/0Z7JM0rEJJAKuuBQIJZr1E"
@@ -252,9 +275,13 @@
   {
    "type": "deezer",
    "url": "https://www.deezer.com/artist/11413344"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E8%97%A4%E4%BA%95%E5%B0%9A%E4%B9%8B"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "deezer_tried": "2026-12-16",
  "deezer_id": 11413344,
  "jp_titles": {},
@@ -452,6 +479,20 @@
   "357004092": [
    "NATURALLY",
    "BARINBASS (Sgヴァージョン)"
+  ],
+  "356995178": [
+   "NATURALLY",
+   "ガラスのレプリカーナ",
+   "ジェシーの夏",
+   "BARINBASS (LPヴァージョン)",
+   "白い蝶",
+   "荒野のウルフ",
+   "Cowboy",
+   "Rock Star",
+   "水晶のブリッジ",
+   "Dancing Rain",
+   "WALTZ",
+   "South of Border"
   ]
  },
  "album_names": {
@@ -473,6 +514,7 @@
   "356996962": "",
   "357004328": "クローム・メタリック / MEGA SAX MACHINE",
   "356994039": "",
-  "357004092": ""
+  "357004092": "",
+  "356995178": ""
  }
 }

@@ -1,0 +1,221 @@
+{
+ "id": 394,
+ "added": "2026-12-17",
+ "genres": [
+  "ssw"
+ ],
+ "apple_albums": [
+  1442835455,
+  1444172318,
+  976498318,
+  1034228995
+ ],
+ "extra_works": [
+  {
+   "title": "キミがいい",
+   "kind": "Single",
+   "date": "2016-02-03"
+  },
+  {
+   "title": "ふらわー",
+   "kind": "Single",
+   "date": "2015-02-25"
+  }
+ ],
+ "units": [
+  {
+   "name": "mahina",
+   "page": "mahina",
+   "about": "ボーカルのMUTSUKIさんが、2018年に始めたソロ。"
+  },
+  {
+   "name": "HARUKA",
+   "page": "HARUKA",
+   "about": "ギターのHARUKAさんの、ソロでの作品とリンク。"
+  }
+ ],
+ "ended": true,
+ "submitted_links": [
+  {
+   "type": "official",
+   "url": "https://softly1997.com/"
+  },
+  {
+   "type": "official",
+   "url": "https://www.universal-music.co.jp/softly/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/softly_com"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/softly1997/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/softly.mu.ha.music/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCejHD4YI-GP41nEJOVQeZDg"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/Softly_(%E9%9F%B3%E6%A5%BD%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97)"
+  }
+ ],
+ "fixed": {
+  "name": "Softly",
+  "kana": "そふとりー",
+  "pref": "北海道"
+ },
+ "name": "Softly",
+ "kana": "そふとりー",
+ "pref": "北海道",
+ "releases": [
+  {
+   "title": "Futarino Kyori",
+   "kind": "Album",
+   "date": "2017-06-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/futarino-kyori/1442835455"
+    }
+   ]
+  },
+  {
+   "title": "Ienakattakoto. Iitaikoto.",
+   "kind": "Album",
+   "date": "2016-09-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ienakattakoto-iitaikoto/1444172318"
+    }
+   ]
+  },
+  {
+   "title": "キミがいい",
+   "kind": "Single",
+   "date": "2016-02-03",
+   "links": []
+  },
+  {
+   "title": "Live Love Laugh",
+   "kind": "EP",
+   "date": "2015-09-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/live-love-laugh-ep/1034228995"
+    }
+   ]
+  },
+  {
+   "title": "Softly,はじまるよ。",
+   "kind": "Album",
+   "date": "2015-04-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/softly-%E3%81%AF%E3%81%98%E3%81%BE%E3%82%8B%E3%82%88/976498318"
+    }
+   ]
+  },
+  {
+   "title": "ふらわー",
+   "kind": "Single",
+   "date": "2015-02-25",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "https://softly1997.com/"
+  },
+  {
+   "type": "official",
+   "url": "https://www.universal-music.co.jp/softly/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/softly_com"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/softly1997/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/softly.mu.ha.music/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCejHD4YI-GP41nEJOVQeZDg"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/9219516"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/Softly_(%E9%9F%B3%E6%A5%BD%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97)"
+  }
+ ],
+ "updated": "2026-12-17",
+ "tracks": {
+  "1442835455": [
+   "スキナノカナ",
+   "ポケットの中",
+   "DRIVE",
+   "あなたは会えるけど全部ダメ",
+   "たとえばあなたと",
+   "もしも私がお母さんになったら",
+   "ロマンス",
+   "木綿のハンカチーフ",
+   "やさしくなりたい",
+   "フレンズ",
+   "恋におちたら"
+  ],
+  "1444172318": [
+   "恋心よあたしにきっと幸あれ",
+   "キミがいい",
+   "あなたのことを想って指先でなぞる文字は",
+   "花言葉",
+   "up to you",
+   "海の声",
+   "CRUSH",
+   "会えない日々が私を強くする"
+  ],
+  "1034228995": [
+   "Baby",
+   "Girl's Talk",
+   "それでも歩く道",
+   "ふたり",
+   "あなたの隣で",
+   "To"
+  ],
+  "976498318": [
+   "イントロ",
+   "Maybe ~どうでもいいの~",
+   "ア・イ・タ・イ",
+   "Like? Love! (70’s Classics Mix)",
+   "Fly",
+   "ふらわー",
+   "おれんじ"
+  ]
+ },
+ "album_names": {
+  "1442835455": "ふたりの距離",
+  "1444172318": "言えなかったこと。言いたいこと。",
+  "1034228995": "",
+  "976498318": "Softly,はじまるよ。"
+ },
+ "deezer_tried": "2026-12-17",
+ "deezer_id": 9219516,
+ "jp_titles": {},
+ "icon": "https://cdn-images.dzcdn.net/images/artist/8e0d4957d912d6143ec45782813ed6b9/250x250-000000-80-0-0.jpg"
+}

@@ -6,7 +6,7 @@
  "genres": [
   "ssw"
  ],
- "pref": null,
+ "pref": "東京都",
  "qid": "Q128839563",
  "mbid": "08989226-0b4a-489e-9227-870d057f381e",
  "added": "2026-12-16",
@@ -723,9 +723,13 @@
   {
    "type": "tidal",
    "url": "https://tidal.com/artist/45439801"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%86%A8%E5%B2%A1%E6%84%9B"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "deezer_tried": "2026-12-16",
  "deezer_id": 199334787,
  "jp_titles": {

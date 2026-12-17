@@ -1,12 +1,12 @@
 {
  "id": 255,
  "name": "鶴久政治",
- "kana": "まさはる",
- "roma": "Tsuruku Masaharu",
+ "kana": "つるく まさはる",
+ "roma": "Masaharu Tsuruku",
  "genres": [
   "ssw"
  ],
- "pref": null,
+ "pref": "福岡県",
  "qid": "Q11675898",
  "mbid": "6fc4fb5a-30e9-41f6-bd0c-0838b62b916d",
  "added": "2026-12-16",
@@ -201,6 +201,10 @@
  ],
  "links": [
   {
+   "type": "official",
+   "url": "http://www.bold7.jp/tsuruku/"
+  },
+  {
    "type": "ameblo",
    "url": "https://ameblo.jp/masaharu-tsuruku/"
   },
@@ -219,9 +223,13 @@
   {
    "type": "deezer",
    "url": "https://www.deezer.com/artist/14311153"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E9%B6%B4%E4%B9%85%E6%94%BF%E6%B2%BB"
   }
  ],
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "deezer_tried": "2026-12-16",
  "deezer_id": 14311153,
  "jp_titles": {},
