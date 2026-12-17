@@ -478,7 +478,7 @@ def enrich(a):
                 a["qid"] = u.rsplit("/", 1)[1]
             elif t not in ("wikidata", "wikipedia", "image", "lyrics", "other databases"):
                 add_link(links, u, {"official homepage": "official", "blog": "blog"}.get(t))
-    a["name"] = a.get("fixed", {}).get("name") or a.get("name")
+    a["name"] = a.get("fixed", {}).get("name") or re.sub(r"\s*[（(](シンガーソングライター|歌手|ミュージシャン|音楽家)[）)]$", "", a.get("name") or "") or None
     if not a.get("name"):
         return None
     if not a.get("kana") and re.fullmatch(r"[ぁ-ゖァ-ヶー・\s]+", a["name"]):
@@ -737,7 +737,7 @@ def main():
         dup = a and ((a.get("qid") in qids) or (a.get("mbid") in mbids) or {a.get("qid"), a.get("mbid")} & blocked)
         useful = a and ([l for l in shown(a["links"]) if l["type"] != "wikipedia"] or a["releases"])
         last = max([r["date"] for r in a["releases"] if r["date"]], default="") if a else ""
-        asleep = last and last < f"{int(TODAY[:4]) - 3}{TODAY[4:]}" and norm(c.get("name")) not in wished()      # 3年以上新作が無い人は見送る
+        asleep = last < f"{int(TODAY[:4]) - 3}{TODAY[4:]}" and norm(c.get("name")) not in wished()      # 3年以内の作品が確かめられない人は見送る
         if dup or not useful or asleep:
             skipped.add(key)
             continue
