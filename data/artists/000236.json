@@ -996,5 +996,562 @@
   "1548625730": "",
   "1515852052": "",
   "1491135295": ""
- }
+ },
+ "bands": [],
+ "credits": {
+  "works": {},
+  "songs": {
+   "between": {
+    "編曲": [
+     "NOA",
+     "SUNNY BOY"
+    ],
+    "ミックス": [
+     "구종필"
+    ],
+    "プロデュース": [
+     "SUNNY BOY"
+    ],
+    "録音": [
+     "阿部幸介"
+    ],
+    "作曲": [
+     "NOA",
+     "SUNNY BOY"
+    ],
+    "作詞": [
+     "常楽寺澪",
+     "NOA",
+     "SUNNY BOY"
+    ]
+   },
+   "lightsupkoreanver": {
+    "編曲": [
+     "MILLENNIUM",
+     "NOA"
+    ],
+    "作曲": [
+     "최성권",
+     "MILLENNIUM",
+     "NOA"
+    ],
+    "作詞": [
+     "최성권",
+     "MILLENNIUM",
+     "NOA"
+    ]
+   },
+   "fellinloveinnyc": {
+    "編曲": [
+     "NOA",
+     "SUNNY BOY"
+    ],
+    "ミックス": [
+     "NOA",
+     "SUNNY BOY"
+    ],
+    "プロデュース": [
+     "NOA",
+     "SUNNY BOY"
+    ],
+    "録音": [
+     "阿部幸介",
+     "NOA",
+     "SUNNY BOY"
+    ],
+    "作曲": [
+     "NOA",
+     "SUNNY BOY"
+    ],
+    "作詞": [
+     "NOA",
+     "SUNNY BOY"
+    ]
+   },
+   "lastletter": {
+    "編曲": [
+     "MILLENNIUM",
+     "NOA",
+     "SUNNY BOY"
+    ],
+    "ミックス": [
+     "SUNWOO"
+    ],
+    "プロデュース": [
+     "MILLENNIUM",
+     "NOA",
+     "SUNNY BOY"
+    ],
+    "録音": [
+     "阿部幸介"
+    ],
+    "作曲": [
+     "MILLENNIUM",
+     "NOA",
+     "SUNNY BOY"
+    ],
+    "作詞": [
+     "MILLENNIUM",
+     "NOA",
+     "SUNNY BOY"
+    ]
+   },
+   "breakaway": {
+    "編曲": [
+     "MONJOE"
+    ],
+    "ミックス": [
+     "熊本義典"
+    ],
+    "プロデュース": [
+     "MONJOE"
+    ],
+    "録音": [
+     "阿部幸介"
+    ],
+    "作曲": [
+     "MONJOE",
+     "SUNNY BOY"
+    ],
+    "作詞": [
+     "NOA",
+     "SUNNY BOY"
+    ]
+   },
+   "0002youi": {
+    "編曲": [
+     "NOA",
+     "SUNNY BOY"
+    ],
+    "ミックス": [
+     "NOA",
+     "SUNNY BOY"
+    ],
+    "プロデュース": [
+     "NOA",
+     "SUNNY BOY"
+    ],
+    "録音": [
+     "阿部幸介",
+     "NOA",
+     "SUNNY BOY"
+    ],
+    "作曲": [
+     "NOA",
+     "SUNNY BOY"
+    ],
+    "作詞": [
+     "NOA",
+     "SUNNY BOY"
+    ]
+   },
+   "alwaysandforever": {
+    "編曲": [
+     "NOA",
+     "SUNNY BOY"
+    ],
+    "ミックス": [
+     "熊本義典"
+    ],
+    "プロデュース": [
+     "NOA",
+     "SUNNY BOY"
+    ],
+    "録音": [
+     "阿部幸介",
+     "NOA",
+     "SUNNY BOY"
+    ],
+    "作曲": [
+     "NOA",
+     "Steven Rutherford",
+     "SUNNY BOY",
+     "Alan Benjamin Thomas"
+    ],
+    "作詞": [
+     "NOA",
+     "Steven Rutherford",
+     "SUNNY BOY",
+     "Alan Benjamin Thomas"
+    ]
+   },
+   "tooyoung": {
+    "作曲": [
+     "KSUKE",
+     "NOA"
+    ],
+    "作詞": [
+     "JAMIL",
+     "NOA"
+    ]
+   },
+   "naturaljapaneseversion": {
+    "ミックス": [
+     "Matt Huber"
+    ],
+    "プロデュース": [
+     "Carson Cody",
+     "Valley"
+    ],
+    "録音": [
+     "Michael Brandolino"
+    ],
+    "作詞・作曲": [
+     "Michael Brandolino",
+     "Alex DiMauro",
+     "Karah James",
+     "Joe Kirkland",
+     "Rob Laska",
+     "Agrin Rahmani"
+    ],
+    "作詞": [
+     "NOA"
+    ]
+   },
+   "redzone": {
+    "編曲": [
+     "NOA",
+     "SUNNY BOY"
+    ],
+    "ミックス": [
+     "Julian Le"
+    ],
+    "プロデュース": [
+     "NOA",
+     "SUNNY BOY"
+    ],
+    "録音": [
+     "阿部幸介"
+    ],
+    "作曲": [
+     "NOA",
+     "SUNNY BOY"
+    ],
+    "作詞": [
+     "D&H",
+     "NOA"
+    ]
+   },
+   "better": {
+    "作曲": [
+     "NOA",
+     "Ryosuke “Dr.R” Sakai"
+    ],
+    "作詞": [
+     "JAMIL",
+     "NOA",
+     "Ryosuke “Dr.R” Sakai"
+    ]
+   },
+   "letgo": {
+    "作曲": [
+     "源田爽馬",
+     "NOA",
+     "岡嶋かな多"
+    ],
+    "作詞": [
+     "NOA",
+     "岡嶋かな多"
+    ],
+    "編曲": [
+     "源田爽馬",
+     "NOA"
+    ],
+    "プロデュース": [
+     "NOA"
+    ]
+   },
+   "lightsup": {
+    "編曲": [
+     "MILLENNIUM",
+     "NOA"
+    ],
+    "作曲": [
+     "최성권",
+     "MILLENNIUM",
+     "NOA"
+    ],
+    "作詞": [
+     "최성권",
+     "MILLENNIUM",
+     "NOA"
+    ]
+   },
+   "colors": {
+    "編曲": [
+     "NOA",
+     "SUNNY BOY"
+    ],
+    "ミックス": [
+     "구종필"
+    ],
+    "プロデュース": [
+     "NOA",
+     "SUNNY BOY"
+    ],
+    "録音": [
+     "阿部幸介"
+    ],
+    "作曲": [
+     "NOA",
+     "SUNNY BOY"
+    ],
+    "作詞": [
+     "NOA",
+     "SUNNY BOY"
+    ]
+   },
+   "prime": {
+    "編曲": [
+     "NOA",
+     "SUNNY BOY"
+    ],
+    "ミックス": [
+     "大西慶明"
+    ],
+    "プロデュース": [
+     "NOA",
+     "SUNNY BOY"
+    ],
+    "録音": [
+     "阿部幸介"
+    ],
+    "作曲": [
+     "NOA",
+     "SUNNY BOY"
+    ],
+    "作詞": [
+     "NOA",
+     "SUNNY BOY"
+    ]
+   },
+   "ybomkoreanver": {
+    "編曲": [
+     "NOA",
+     "SUNNY BOY"
+    ],
+    "プロデュース": [
+     "NOA",
+     "SUNNY BOY"
+    ],
+    "作曲": [
+     "NOA",
+     "SUNNY BOY"
+    ],
+    "作詞": [
+     "Jiselle",
+     "常楽寺澪",
+     "NOA",
+     "SUNNY BOY"
+    ]
+   },
+   "imasara": {
+    "編曲": [
+     "Kosuke Crane",
+     "FOFU"
+    ],
+    "ミックス": [
+     "NOA",
+     "SUNNY BOY"
+    ],
+    "プロデュース": [
+     "Kosuke Crane",
+     "FOFU"
+    ],
+    "録音": [
+     "阿部幸介",
+     "YOSHI"
+    ],
+    "作曲": [
+     "Kosuke Crane",
+     "FOFU",
+     "LOAR",
+     "SUNNY BOY"
+    ],
+    "作詞": [
+     "FOFU",
+     "LOAR"
+    ]
+   },
+   "ybomyouvebeenonmymind": {
+    "プロデュース": [
+     "NOA",
+     "SUNNY BOY"
+    ],
+    "作曲": [
+     "常楽寺澪",
+     "NOA",
+     "SUNNY BOY"
+    ],
+    "作詞": [
+     "常楽寺澪",
+     "NOA",
+     "SUNNY BOY"
+    ],
+    "編曲": [
+     "NOA",
+     "SUNNY BOY"
+    ],
+    "ミックス": [
+     "NOA",
+     "SUNNY BOY"
+    ],
+    "録音": [
+     "阿部幸介",
+     "NOA",
+     "SUNNY BOY"
+    ]
+   },
+   "multiverse": {
+    "作曲": [
+     "NOA"
+    ],
+    "作詞": [
+     "JAMIL",
+     "NOA"
+    ]
+   },
+   "gimme": {
+    "編曲": [
+     "Steven Rutherford",
+     "Alan Benjamin Thomas"
+    ],
+    "ミックス": [
+     "joan"
+    ],
+    "プロデュース": [
+     "joan"
+    ],
+    "録音": [
+     "阿部幸介"
+    ],
+    "作曲": [
+     "Steven Rutherford",
+     "Alan Benjamin Thomas"
+    ],
+    "作詞": [
+     "Steven Rutherford",
+     "Alan Benjamin Thomas"
+    ]
+   },
+   "tobehonest": {
+    "作曲": [
+     "NOA",
+     "UTA"
+    ],
+    "作詞": [
+     "NOA",
+     "UTA"
+    ]
+   },
+   "burn": {
+    "編曲": [
+     "NOA",
+     "SUNNY BOY"
+    ],
+    "ミックス": [
+     "D.O.I."
+    ],
+    "プロデュース": [
+     "SUNNY BOY"
+    ],
+    "録音": [
+     "阿部幸介"
+    ],
+    "作曲": [
+     "NOA",
+     "SUNNY BOY"
+    ],
+    "作詞": [
+     "NOA",
+     "SUNNY BOY"
+    ]
+   },
+   "answer": {
+    "編曲": [
+     "NOA",
+     "SUNNY BOY"
+    ],
+    "ミックス": [
+     "熊本義典"
+    ],
+    "プロデュース": [
+     "NOA",
+     "SUNNY BOY"
+    ],
+    "録音": [
+     "阿部幸介",
+     "NOA",
+     "SUNNY BOY"
+    ],
+    "作曲": [
+     "NOA",
+     "SUNNY BOY"
+    ],
+    "作詞": [
+     "D&H",
+     "NOA"
+    ]
+   },
+   "christmaslights": {
+    "プロデュース": [
+     "NOA",
+     "SUNNY BOY"
+    ],
+    "作詞・作曲": [
+     "NOA",
+     "SUNNY BOY"
+    ]
+   },
+   "friends": {
+    "作曲": [
+     "NOA"
+    ],
+    "作詞": [
+     "JAMIL",
+     "NOA"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "NOA": "e6fa111a-7ae0-489f-b4d2-4a1bdd7f06a3",
+  "SUNNY BOY": "b54672ad-3d15-4770-8c41-5bff1cc160f9",
+  "구종필": "b02cb10f-20f7-45a9-9de6-bac74e65fcba",
+  "阿部幸介": "36169c9b-76d5-48f2-aabe-38a229415108",
+  "常楽寺澪": "c0d07099-caec-4810-a344-a82c117feb76",
+  "MILLENNIUM": "debba73b-8c82-42ab-88ae-e9bc6d0b5bf4",
+  "최성권": "b8b8257f-c513-4a4f-8087-9aa9ca9e50b0",
+  "SUNWOO": "5aa62e8a-a752-4fef-aa8f-e97df57c71c4",
+  "MONJOE": "d2ea484b-0c68-4d3a-a052-498e436ffce0",
+  "熊本義典": "5ceb218e-50c8-4f24-a609-82fefa62d213",
+  "Steven Rutherford": "37fb3122-1a09-4380-bae6-d0363fbf0623",
+  "Alan Benjamin Thomas": "693fdd48-5fd6-4c37-9b83-c4aed084a716",
+  "KSUKE": "25b56d06-8c6c-451e-93e7-25f85045a79e",
+  "JAMIL": "6a63ef76-881f-4ff0-991d-d5aa4decef18",
+  "Matt Huber": "f27de6aa-9d47-48e2-ae50-9dd378abe6b0",
+  "Carson Cody": "aca983e6-20be-4c9b-9d50-eac3f70baab8",
+  "Valley": "6e91d65a-ab21-49b7-b81d-11c53c65601a",
+  "Michael Brandolino": "eb32b624-1b24-4167-9bdf-f89222c3d4f8",
+  "Alex DiMauro": "577bbda3-cecf-4fbe-a3eb-4988d003fcd9",
+  "Karah James": "844a7209-9c1b-449a-8bfc-a782a5900361",
+  "Joe Kirkland": "75b33bdd-3117-47e4-9c78-c47ee1d8450a",
+  "Rob Laska": "20408a63-d88d-498c-8cfe-f033c0db786d",
+  "Agrin Rahmani": "5f4b8e0c-6036-454f-b4d9-440c3d1bfc52",
+  "Julian Le": "49a889c3-3df9-41eb-80c9-fce5956e2bc1",
+  "D&H": "a03bb4e2-848d-4327-8340-2760971d5292",
+  "Ryosuke “Dr.R” Sakai": "6f5985f7-78a5-4e96-8f0b-97e85a0340a1",
+  "源田爽馬": "03bd9575-8129-4bc7-947a-2806fd21217a",
+  "岡嶋かな多": "13d7f55c-3f19-4a49-99d2-1172793635b7",
+  "大西慶明": "cf839d99-a9a7-434f-bbf9-aada9eb9fefc",
+  "Jiselle": "2031edd6-e81b-45ec-9a3e-235f82774a61",
+  "Kosuke Crane": "cb60af29-9c6c-4900-875b-aee7be80fbbf",
+  "FOFU": "ae7d1917-af95-4f4c-845e-051bff014912",
+  "YOSHI": "eb3d838a-3028-4083-a6ec-4a63352ae374",
+  "LOAR": "a085a5b0-104b-403c-9fc0-8aab57e23603",
+  "joan": "4caad40f-2d6e-4631-b9cd-b0a514e014e7",
+  "UTA": "09844bcc-0b32-479f-84f9-9410e32153e7",
+  "D.O.I.": "07b11744-8c97-4bf7-ba79-a7d9dfcbd271"
+ },
+ "credits_tried": "2026-12-17"
 }

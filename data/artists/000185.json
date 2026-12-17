@@ -1423,5 +1423,2328 @@
   "76020422": "思い出は美しすぎて",
   "260513783": "幸せの時",
   "260513009": "雨の日のひとりごと"
- }
+ },
+ "bands": [
+  {
+   "name": "THE★THREE SOUL PIGREES",
+   "mbid": "2d3f11b6-8eee-4dcd-a4e9-3d623fd33b9c",
+   "member": false,
+   "ended": false
+  },
+  {
+   "name": "Try Angle",
+   "mbid": "15b1f53e-cc77-49f2-b340-267df5fbbb4d",
+   "member": false,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {
+   "stateofamber": {
+    "デザイン": [
+     "河原勝"
+    ],
+    "ライナーノーツ": [
+     "John Stanley"
+    ],
+    "マスタリング": [
+     "Michele Stone"
+    ],
+    "ミックス": [
+     "Dan Bates"
+    ],
+    "写真": [
+     "Haruki Hirota"
+    ],
+    "プロデュース": [
+     "島袋晃",
+     "John Stanley"
+    ],
+    "録音": [
+     "Dan Bates",
+     "Joe Primeau"
+    ]
+   }
+  },
+  "songs": {
+   "ijustwannamakeahitwitchoo": {
+    "作詞・作曲": [
+     "Frank Musker",
+     "Louis St. Louis"
+    ]
+   },
+   "loveinthekeyofj": {
+    "作曲": [
+     "John Stanley",
+     "八神純子"
+    ],
+    "作詞": [
+     "John Stanley",
+     "八神純子"
+    ]
+   },
+   "justcantgoon": {
+    "作詞・作曲": [
+     "Melvin “Wah Wah” Watson"
+    ]
+   },
+   "loveshot": {
+    "作詞・作曲": [
+     "John Stanley",
+     "八神純子"
+    ]
+   },
+   "dejavu": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "八神純子",
+     "山川啓介"
+    ],
+    "編曲": [
+     "瀬尾一三"
+    ]
+   },
+   "kissがいいの": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "KAZUKI"
+    ]
+   },
+   "herewego": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "KAZUKI",
+     "八神純子"
+    ],
+    "編曲": [
+     "是永巧一"
+    ]
+   },
+   "fullmoon": {
+    "編曲": [
+     "山下康介"
+    ],
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "山川啓介"
+    ]
+   },
+   "fascination": {
+    "作曲": [
+     "John Stanley",
+     "八神純子"
+    ],
+    "作詞": [
+     "John Stanley",
+     "八神純子"
+    ]
+   },
+   "20才のころ": {
+    "作曲": [
+     "かまやつひろし"
+    ],
+    "作詞": [
+     "なかにし礼",
+     "安井かずみ"
+    ]
+   },
+   "iwannabesmiling": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "KAZUKI",
+     "八神純子"
+    ]
+   },
+   "communicationオリジナルカラオケ": {
+    "編曲": [
+     "鷺巣詩郎"
+    ],
+    "作曲": [
+     "John Stanley"
+    ],
+    "作詞": [
+     "John Stanley"
+    ]
+   },
+   "ainosurvivor": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "John Stanley",
+     "八神純子"
+    ]
+   },
+   "lover": {
+    "作詞・作曲": [
+     "Michael Railton",
+     "John Stanley",
+     "八神純子"
+    ]
+   },
+   "lovelight": {
+    "作曲": [
+     "John Stanley",
+     "八神純子"
+    ],
+    "作詞": [
+     "John Stanley",
+     "八神純子"
+    ]
+   },
+   "anotherdayanotherme": {
+    "編曲": [
+     "瀬尾一三"
+    ],
+    "作曲": [
+     "瀬尾一三"
+    ],
+    "作詞": [
+     "川村ひさし"
+    ]
+   },
+   "hesmykind": {
+    "作詞・作曲": [
+     "Franne Golde",
+     "Peter Ivers"
+    ]
+   },
+   "brothersister": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "八神純子"
+    ]
+   },
+   "flyaway": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "八神純子",
+     "山川啓介"
+    ],
+    "編曲": [
+     "大村雅朗"
+    ]
+   },
+   "lonelygirl": {
+    "作曲": [
+     "瀬尾一三"
+    ],
+    "作詞": [
+     "八神純子"
+    ]
+   },
+   "fallingforyou": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "八神純子"
+    ]
+   },
+   "cowboysangels": {
+    "作曲": [
+     "George Michael"
+    ],
+    "作詞": [
+     "George Michael"
+    ]
+   },
+   "livinginbrazil": {
+    "作詞・作曲": [
+     "John Stanley",
+     "八神純子"
+    ]
+   },
+   "imawoman": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "阿里そのみ"
+    ],
+    "編曲": [
+     "矢島賢"
+    ]
+   },
+   "gooddaygoodtime": {
+    "編曲": [
+     "澤近泰輔"
+    ],
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "KAZUKI",
+     "八神純子"
+    ]
+   },
+   "epilogue": {
+    "作詞・作曲": [
+     "John Stanley",
+     "八神純子"
+    ]
+   },
+   "littleheaven": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "高柳恋"
+    ]
+   },
+   "dontwannabelonely": {
+    "作詞・作曲": [
+     "Bobby Levy",
+     "P.J. Levy",
+     "Michelle Wiley"
+    ]
+   },
+   "funcity": {
+    "作曲": [
+     "John Stanley"
+    ],
+    "作詞": [
+     "八神純子"
+    ]
+   },
+   "herecomestherainagain": {
+    "作詞・作曲": [
+     "Annie Lennox",
+     "Dave Stewart"
+    ]
+   },
+   "aintnosunshine": {
+    "作曲": [
+     "Bill Withers"
+    ],
+    "作詞": [
+     "Bill Withers"
+    ]
+   },
+   "crazylove": {
+    "作曲": [
+     "John Stanley",
+     "八神純子"
+    ],
+    "作詞": [
+     "John Stanley"
+    ]
+   },
+   "8月のエトランゼ": {
+    "作曲": [
+     "John Stanley",
+     "八神純子"
+    ],
+    "作詞": [
+     "John Stanley",
+     "八神純子"
+    ]
+   },
+   "foryou": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "阿里そのみ"
+    ]
+   },
+   "bgm": {
+    "編曲": [
+     "大村雅朗"
+    ],
+    "作曲": [
+     "城山清一"
+    ],
+    "作詞": [
+     "八神純子"
+    ]
+   },
+   "imagination": {
+    "編曲": [
+     "鷺巣詩郎"
+    ],
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "八神純子"
+    ]
+   },
+   "followme": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "山川啓介"
+    ]
+   },
+   "communication": {
+    "作曲": [
+     "John Stanley"
+    ],
+    "作詞": [
+     "John Stanley"
+    ],
+    "編曲": [
+     "鷺巣詩郎"
+    ]
+   },
+   "gethere": {
+    "作曲": [
+     "Brenda Russell"
+    ],
+    "作詞": [
+     "Brenda Russell"
+    ]
+   },
+   "lapioggia": {
+    "作曲": [
+     "Corrado Conti",
+     "Daniele Pace",
+     "Mario Panzeri"
+    ],
+    "作詞": [
+     "Gianni Argenio",
+     "Daniele Pace"
+    ]
+   },
+   "eurasian": {
+    "作曲": [
+     "John Stanley",
+     "八神純子"
+    ],
+    "作詞": [
+     "John Stanley",
+     "八神純子"
+    ]
+   },
+   "howdeepisyourlove愛はきらめきの中に": {
+    "編曲": [
+     "John Stanley"
+    ],
+    "作詞・作曲": [
+     "Barry Gibb",
+     "Maurice Gibb",
+     "Robin Gibb"
+    ]
+   },
+   "loveisgold": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "John Stanley",
+     "八神純子"
+    ]
+   },
+   "icanseeclearlynow": {
+    "作曲": [
+     "Johnny Nash"
+    ],
+    "作詞": [
+     "Johnny Nash"
+    ]
+   },
+   "communicationextendedclubmix": {
+    "編曲": [
+     "John Stanley"
+    ],
+    "作曲": [
+     "John Stanley"
+    ],
+    "作詞": [
+     "John Stanley"
+    ]
+   },
+   "anotherpage": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "八神純子"
+    ]
+   },
+   "godrestyemerrygentlemen": {
+    "作曲": [
+     "[traditional]"
+    ],
+    "作詞": [
+     "[traditional]"
+    ]
+   },
+   "broadwaykisses": {
+    "作詞・作曲": [
+     "Roger Bruno",
+     "Sandy Margolin",
+     "Ellen Schwartz"
+    ]
+   },
+   "hereiam": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "KAZUKI",
+     "八神純子"
+    ]
+   },
+   "corcovado": {
+    "作曲": [
+     "Antônio Carlos Jobim"
+    ],
+    "作詞": [
+     "Gene Lees"
+    ]
+   },
+   "1984西暦2000年に向けて": {
+    "編曲": [
+     "鷺巣詩郎"
+    ],
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "八神純子"
+    ]
+   },
+   "theylongtobeclosetoyou": {
+    "作曲": [
+     "Burt Bacharach"
+    ],
+    "作詞": [
+     "Hal David"
+    ]
+   },
+   "itsalwaysbeenyou": {
+    "作詞・作曲": [
+     "Dean Pitchford",
+     "Tom Snow"
+    ]
+   },
+   "jinglebells": {
+    "作曲": [
+     "James Lord Pierpont"
+    ],
+    "作詞": [
+     "James Lord Pierpont"
+    ]
+   },
+   "hotelroom私の時間": {
+    "作曲": [
+     "John Stanley",
+     "八神純子"
+    ],
+    "作詞": [
+     "John Stanley",
+     "八神純子"
+    ]
+   },
+   "jhonasburgジョハナスバーグ": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "八神純子"
+    ]
+   },
+   "623inst": {
+    "作曲": [
+     "後藤次利"
+    ]
+   },
+   "haveyourselfamerrylittlexmas": {
+    "作曲": [
+     "Hugh Martin"
+    ],
+    "作詞": [
+     "Ralph Blane"
+    ]
+   },
+   "interludeconcertodelajujo": {
+    "作曲": [
+     "John Stanley",
+     "八神純子"
+    ]
+   },
+   "armsofeden": {
+    "作詞・作曲": [
+     "John Stanley",
+     "八神純子"
+    ]
+   },
+   "lonelyheart": {
+    "作詞・作曲": [
+     "John Stanley",
+     "八神純子"
+    ]
+   },
+   "believing": {
+    "編曲": [
+     "大村雅朗"
+    ],
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "八神純子"
+    ]
+   },
+   "goldenlady": {
+    "作曲": [
+     "Stevie Wonder"
+    ]
+   },
+   "1年と10秒の交換vocalrerecording": {
+    "編曲": [
+     "澤近泰輔"
+    ],
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "KAZUKI"
+    ]
+   },
+   "ladyready": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "八神純子"
+    ]
+   },
+   "lullabyofbirdland": {
+    "編曲": [
+     "後藤次利"
+    ],
+    "作曲": [
+     "George Shearing"
+    ],
+    "作詞": [
+     "B. Y. Forster"
+    ]
+   },
+   "illwaitforyou": {
+    "作曲": [
+     "Michel Legrand"
+    ],
+    "作詞": [
+     "Jacques Demy"
+    ]
+   },
+   "1年と10秒の交換": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "KAZUKI"
+    ]
+   },
+   "jinglebellrock": {
+    "作詞・作曲": [
+     "Joe Beal",
+     "Jim Boothe"
+    ]
+   },
+   "funcityシングルver": {
+    "作曲": [
+     "John Stanley"
+    ],
+    "作詞": [
+     "八神純子"
+    ]
+   },
+   "gws": {
+    "作曲": [
+     "後藤次利"
+    ]
+   },
+   "bluebird": {
+    "作曲": [
+     "John Stanley",
+     "八神純子"
+    ],
+    "作詞": [
+     "John Stanley",
+     "八神純子"
+    ]
+   },
+   "justbreathe": {
+    "編曲": [
+     "竹中俊二"
+    ],
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "KAZUKI",
+     "八神純子"
+    ]
+   },
+   "cosmopolitan": {
+    "作詞・作曲": [
+     "John Stanley",
+     "八神純子"
+    ]
+   },
+   "1984": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "八神純子"
+    ]
+   },
+   "heykid": {
+    "作詞・作曲": [
+     "Roger Bruno",
+     "Franne Golde",
+     "Craig Krampf",
+     "Billy Steele"
+    ]
+   },
+   "dawn": {
+    "編曲": [
+     "青山徹",
+     "大村雅朗"
+    ],
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "山川啓介"
+    ]
+   },
+   "eleanorrigby": {
+    "作詞・作曲": [
+     "John Lennon",
+     "Paul McCartney"
+    ]
+   },
+   "burdenofproof": {
+    "作詞・作曲": [
+     "Michael Railton",
+     "John Stanley",
+     "八神純子"
+    ]
+   },
+   "caféaulait入れて": {
+    "編曲": [
+     "澤近泰輔"
+    ],
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "KAZUKI",
+     "八神純子"
+    ]
+   },
+   "manhattan": {
+    "作詞・作曲": [
+     "Louis St. Louis",
+     "Tony Walsh"
+    ]
+   },
+   "bemybestfriend": {
+    "作詞・作曲": [
+     "山川恵津子"
+    ]
+   },
+   "hotelroom私の時間orchestratrack": {
+    "作曲": [
+     "John Stanley",
+     "八神純子"
+    ],
+    "作詞": [
+     "John Stanley",
+     "八神純子"
+    ]
+   },
+   "andiloveyou": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "山川啓介"
+    ]
+   },
+   "ifyouever": {
+    "作曲": [
+     "Graham Ravel",
+     "Karina Hayes",
+     "John Stanley",
+     "八神純子"
+    ],
+    "作詞": [
+     "Graham Ravel",
+     "Karina Hayes",
+     "John Stanley",
+     "八神純子"
+    ]
+   },
+   "puestadersol": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "CHIKA",
+     "中嶋真佐美"
+    ]
+   },
+   "no": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "八神純子"
+    ]
+   },
+   "mrブルー私の地球": {
+    "編曲": [
+     "後藤次利",
+     "萩森英明",
+     "大村雅朗"
+    ],
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "山川啓介"
+    ]
+   },
+   "quietstorm": {
+    "作詞・作曲": [
+     "John Stanley",
+     "八神純子"
+    ]
+   },
+   "nevertoolate": {
+    "作曲": [
+     "John Stanley"
+    ],
+    "作詞": [
+     "John Stanley"
+    ]
+   },
+   "takeachance": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "KAZUKI",
+     "八神純子"
+    ]
+   },
+   "smoothoperator": {
+    "作曲": [
+     "Sade Adu",
+     "Raymond St. John"
+    ],
+    "作詞": [
+     "Sade Adu",
+     "Raymond St. John"
+    ]
+   },
+   "touchthesun太陽に向かう島": {
+    "作詞・作曲": [
+     "John Stanley",
+     "八神純子"
+    ]
+   },
+   "overture": {
+    "編曲": [
+     "山下康介"
+    ],
+    "作曲": [
+     "八神純子",
+     "田代修二"
+    ]
+   },
+   "slowdance": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "八神純子"
+    ]
+   },
+   "namida": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "八神純子"
+    ]
+   },
+   "reminiscing": {
+    "作曲": [
+     "Graeham Goble"
+    ],
+    "作詞": [
+     "Graeham Goble"
+    ]
+   },
+   "rainyafternoon": {
+    "編曲": [
+     "後藤次利"
+    ],
+    "作曲": [
+     "後藤次利"
+    ]
+   },
+   "throughthefire": {
+    "作詞・作曲": [
+     "David Walter Foster",
+     "Tom Keane",
+     "Cynthia Weil"
+    ]
+   },
+   "thereyouare": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "KAZUKI",
+     "八神純子"
+    ]
+   },
+   "mrメトロポリス": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "山川啓介"
+    ],
+    "編曲": [
+     "瀬尾一三"
+    ]
+   },
+   "mrブルー": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "山川啓介"
+    ]
+   },
+   "stairwaytoheaven": {
+    "編曲": [
+     "John Stanley",
+     "八神純子"
+    ],
+    "作詞・作曲": [
+     "Jimmy Page",
+     "Robert Plant"
+    ]
+   },
+   "passthesmile": {
+    "作曲": [
+     "澤近泰輔"
+    ],
+    "作詞": [
+     "澤近泰輔",
+     "宇海 -UUMI-"
+    ]
+   },
+   "telephonenumber": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "八神純子"
+    ]
+   },
+   "renaissance": {
+    "編曲": [
+     "John Stanley"
+    ],
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "八神純子"
+    ]
+   },
+   "mrブルー私の地球learntoflyliverecordedatzeppdivercity": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "山川啓介"
+    ]
+   },
+   "risingyagamigumiヤガ祭りthe4th2022": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "KAZUKI",
+     "八神純子"
+    ]
+   },
+   "puestadersolヴォーカルレス": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "CHIKA",
+     "中嶋真佐美"
+    ]
+   },
+   "teardrops": {
+    "編曲": [
+     "John Stanley"
+    ],
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "岩里祐穂"
+    ]
+   },
+   "summertime": {
+    "作曲": [
+     "George Gershwin",
+     "John Stanley",
+     "八神純子"
+    ],
+    "作詞": [
+     "John Stanley",
+     "八神純子"
+    ]
+   },
+   "paradise": {
+    "作曲": [
+     "John Stanley",
+     "八神純子"
+    ],
+    "作詞": [
+     "John Stanley",
+     "八神純子"
+    ]
+   },
+   "naturally": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "山川啓介"
+    ]
+   },
+   "takeachanceyagamigumiヤガ祭りthe4th2022": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "KAZUKI",
+     "八神純子"
+    ]
+   },
+   "savethebestforlast": {
+    "作詞・作曲": [
+     "Phil Galdston",
+     "Jon Lind",
+     "Wendy Waldman"
+    ]
+   },
+   "teardropsシングルバージョン": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "岩里祐穂"
+    ]
+   },
+   "nevergonnagiveyouup": {
+    "作詞・作曲": [
+     "Matt Aitken",
+     "Mike Stock",
+     "Pete Waterman"
+    ]
+   },
+   "sandinista": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "八神純子"
+    ]
+   },
+   "rising": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "KAZUKI",
+     "八神純子"
+    ]
+   },
+   "peoplewillbepeople": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "KAZUKI",
+     "八神純子"
+    ]
+   },
+   "mellowcafe": {
+    "作曲": [
+     "John Stanley",
+     "八神純子"
+    ],
+    "作詞": [
+     "浅見純",
+     "八神純子"
+    ]
+   },
+   "newbeat": {
+    "作曲": [
+     "John Stanley",
+     "八神純子"
+    ],
+    "作詞": [
+     "John Stanley",
+     "八神純子"
+    ]
+   },
+   "newbeatorchestratrack": {
+    "作曲": [
+     "John Stanley",
+     "八神純子"
+    ],
+    "作詞": [
+     "John Stanley",
+     "八神純子"
+    ]
+   },
+   "terraherewewillstaypremiumversion": {
+    "編曲": [
+     "澤近泰輔"
+    ],
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "KAZUKI"
+    ]
+   },
+   "summertimeorchestratrack": {
+    "作曲": [
+     "John Stanley",
+     "八神純子"
+    ],
+    "作詞": [
+     "John Stanley",
+     "八神純子"
+    ]
+   },
+   "prologue": {
+    "作詞・作曲": [
+     "John Stanley",
+     "八神純子"
+    ]
+   },
+   "prologuetryanglenewrecording": {
+    "編曲": [
+     "椿本匡賜"
+    ],
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "八神純子"
+    ]
+   },
+   "talkradio": {
+    "作詞・作曲": [
+     "John Stanley",
+     "八神純子"
+    ]
+   },
+   "missブルーメリア": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "八神純子"
+    ]
+   },
+   "missdj": {
+    "編曲": [
+     "矢島賢"
+    ],
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "八神純子"
+    ]
+   },
+   "soamazing": {
+    "作詞・作曲": [
+     "Michael Railton",
+     "John Stanley"
+    ]
+   },
+   "sos": {
+    "作曲": [
+     "John Stanley",
+     "八神純子"
+    ],
+    "作詞": [
+     "John Stanley",
+     "八神純子"
+    ]
+   },
+   "santaclausiscomintotown": {
+    "作曲": [
+     "J. Fred Coots"
+    ],
+    "作詞": [
+     "Haven Gillespie"
+    ]
+   },
+   "teardropsオリジナルカラオケ": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "岩里祐穂"
+    ]
+   },
+   "sgtpepperslonelyheartsclubband": {
+    "編曲": [
+     "John Stanley"
+    ],
+    "作詞・作曲": [
+     "John Lennon",
+     "Paul McCartney"
+    ]
+   },
+   "purplerain": {
+    "作曲": [
+     "Prince"
+    ],
+    "作詞": [
+     "Prince"
+    ]
+   },
+   "noreturn": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "阿里そのみ",
+     "八神純子"
+    ]
+   },
+   "reachingout": {
+    "編曲": [
+     "鷺巣詩郎"
+    ],
+    "作曲": [
+     "John Stanley"
+    ],
+    "作詞": [
+     "John Stanley"
+    ]
+   },
+   "time": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "八神純子"
+    ]
+   },
+   "touchyoutonight": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "三浦徳子"
+    ]
+   },
+   "terraherewewillstay": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "KAZUKI"
+    ]
+   },
+   "sympathy": {
+    "作曲": [
+     "John Stanley",
+     "八神純子"
+    ],
+    "作詞": [
+     "John Stanley",
+     "八神純子"
+    ]
+   },
+   "natureboythismasquerade": {
+    "作曲": [
+     "eden ahbez",
+     "Leon Russell"
+    ],
+    "作詞": [
+     "eden ahbez",
+     "Leon Russell"
+    ]
+   },
+   "thankyoufortheparty": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "八神純子"
+    ]
+   },
+   "takemetothesky": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "八神純子"
+    ]
+   },
+   "slowrock": {
+    "作曲": [
+     "John Stanley",
+     "八神純子"
+    ],
+    "作詞": [
+     "John Stanley",
+     "八神純子"
+    ]
+   },
+   "thechristmassong": {
+    "作曲": [
+     "Mel Tormé"
+    ],
+    "作詞": [
+     "Mel Tormé",
+     "Robert Wells"
+    ]
+   },
+   "silentnightholynight": {
+    "編曲": [
+     "Sir Malcolm Sargent"
+    ],
+    "作曲": [
+     "Franz Xaver Gruber"
+    ]
+   },
+   "newyorkstateofmind": {
+    "編曲": [
+     "後藤次利"
+    ],
+    "作曲": [
+     "Billy Joel"
+    ],
+    "作詞": [
+     "Billy Joel"
+    ]
+   },
+   "thefirstnoël": {
+    "編曲": [
+     "Davies Gilbert",
+     "Sir John Stainer"
+    ],
+    "作曲": [
+     "[traditional]"
+    ],
+    "作詞": [
+     "Davies Gilbert",
+     "[traditional]"
+    ]
+   },
+   "sleighride": {
+    "作曲": [
+     "Leroy Anderson"
+    ],
+    "作詞": [
+     "Mitchell Parish"
+    ]
+   },
+   "songfromthechildren": {
+    "作曲": [
+     "John Stanley",
+     "八神純子"
+    ],
+    "作詞": [
+     "John Stanley",
+     "八神純子"
+    ]
+   },
+   "somecoolplace": {
+    "作詞・作曲": [
+     "John Stanley",
+     "八神純子"
+    ]
+   },
+   "starchild": {
+    "作詞・作曲": [
+     "八神純子"
+    ]
+   },
+   "myuniverse": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "Emma Stanley",
+     "八神純子"
+    ]
+   },
+   "thereyouarevocalrerecording": {
+    "編曲": [
+     "十川知司"
+    ],
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "KAZUKI",
+     "八神純子"
+    ]
+   },
+   "staygoldsomecoolplacejapaneseversion": {
+    "作詞・作曲": [
+     "三浦徳子",
+     "八神純子"
+    ]
+   },
+   "slowrockorchestratrack": {
+    "作曲": [
+     "John Stanley",
+     "八神純子"
+    ],
+    "作詞": [
+     "John Stanley",
+     "八神純子"
+    ]
+   },
+   "theboyfromipanema": {
+    "作曲": [
+     "Antônio Carlos Jobim"
+    ],
+    "作詞": [
+     "Vinicius de Moraes"
+    ]
+   },
+   "theheart": {
+    "作詞・作曲": [
+     "Bobby Emmons",
+     "Chips Moman",
+     "Dan Penn"
+    ]
+   },
+   "seasonschange帰らざる季節": {
+    "作詞・作曲": [
+     "John Stanley",
+     "八神純子"
+    ]
+   },
+   "stateofamber": {
+    "作詞・作曲": [
+     "John Stanley",
+     "八神純子"
+    ]
+   },
+   "smile": {
+    "編曲": [
+     "後藤次利"
+    ]
+   },
+   "さよならの言葉": {
+    "編曲": [
+     "小野崎孝輔"
+    ],
+    "作曲": [
+     "小野香代子"
+    ],
+    "作詞": [
+     "小野香代子"
+    ]
+   },
+   "シークレットラブ": {
+    "編曲": [
+     "後藤次利"
+    ],
+    "作曲": [
+     "後藤次利"
+    ],
+    "作詞": [
+     "竜真知子",
+     "八神純子"
+    ]
+   },
+   "あなたを愛しすぎて": {
+    "編曲": [
+     "中村康就"
+    ],
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "松井五郎",
+     "八神純子"
+    ]
+   },
+   "たとえ叶わない夢でもこれでいい": {
+    "編曲": [
+     "John Stanley"
+    ],
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "岩里祐穂"
+    ]
+   },
+   "かれ木に花を咲かせましょうlive": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "KAZUKI"
+    ]
+   },
+   "トパーズ色の想い": {
+    "編曲": [
+     "John Stanley"
+    ],
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "八神純子"
+    ]
+   },
+   "あなたを愛しすぎてkaraoke": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "松井五郎",
+     "八神純子"
+    ]
+   },
+   "パープルタウンyououghtaknowbynow": {
+    "編曲": [
+     "Jack Conrad",
+     "David Walter Foster",
+     "Ray Kennedy",
+     "大村雅朗",
+     "山下康介",
+     "後藤次利"
+    ],
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "三浦徳子"
+    ]
+   },
+   "twentyfourseven": {
+    "編曲": [
+     "澁江夏奈"
+    ],
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "KAZUKI",
+     "八神純子"
+    ]
+   },
+   "パープルタウンyououghtaknowbynowyagamigumiヤガ祭りthe4th2022": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "三浦徳子"
+    ]
+   },
+   "ずっと見ていて": {
+    "編曲": [
+     "佐藤準"
+    ],
+    "録音": [
+     "沖津徹"
+    ],
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "KAZUKI"
+    ]
+   },
+   "ハートブレイクホテルで朝食を": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "八神純子"
+    ]
+   },
+   "ジェラス": {
+    "作曲": [
+     "山川恵津子"
+    ],
+    "作詞": [
+     "八神純子",
+     "山川恵津子"
+    ]
+   },
+   "weregonnamakeitafterall": {
+    "作詞・作曲": [
+     "Ellie Greenwich"
+    ]
+   },
+   "たとえ叶わない夢でもこれでいいオリジナルカラオケ": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "岩里祐穂"
+    ]
+   },
+   "ジョハナスバーグ": {
+    "編曲": [
+     "大村雅朗"
+    ],
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "八神純子"
+    ]
+   },
+   "twonotessamba": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "八神純子"
+    ]
+   },
+   "あなたは知らない": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "八神純子"
+    ]
+   },
+   "セーラーの旅立ち": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "八神純子"
+    ]
+   },
+   "チョコと私": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "KAZUKI",
+     "八神純子"
+    ]
+   },
+   "ナイスメモリーズ": {
+    "編曲": [
+     "原田真二"
+    ],
+    "作曲": [
+     "原田真二"
+    ],
+    "作詞": [
+     "原田真二"
+    ]
+   },
+   "なのにあなたが欲しくて": {
+    "作詞・作曲": [
+     "Michael Railton",
+     "八神純子"
+    ]
+   },
+   "truthhurts": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "八神純子"
+    ]
+   },
+   "カメレオン": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "八神純子"
+    ]
+   },
+   "あなたが好き": {
+    "編曲": [
+     "澤近泰輔"
+    ],
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "KAZUKI"
+    ]
+   },
+   "サマーインサマー想い出は素肌に焼いて": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "山川啓介"
+    ],
+    "編曲": [
+     "大村雅朗"
+    ]
+   },
+   "ネバーランドの男の子flypeterpan": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "川村ひさし"
+    ]
+   },
+   "どんな手段を使っても": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "八神純子"
+    ]
+   },
+   "たとえ叶わない夢でもこれでいいシングルバージョン": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "岩里祐穂"
+    ]
+   },
+   "コスモスの夜西暦2000年に向けてpartii": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "八神純子"
+    ]
+   },
+   "あしたの私へ": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "井上輝彦"
+    ]
+   },
+   "オペレーターoperatoriminlove": {
+    "作曲": [
+     "John Stanley"
+    ],
+    "作詞": [
+     "John Stanley"
+    ]
+   },
+   "ナオミの夢": {
+    "作曲": [
+     "דוד קריבושי"
+    ],
+    "作詞": [
+     "תרצה אתר"
+    ]
+   },
+   "キャプティペーションparti": {
+    "作曲": [
+     "Chrissy Shefts",
+     "John Stanley"
+    ],
+    "作詞": [
+     "Chrissy Shefts",
+     "八神純子"
+    ]
+   },
+   "wewishyouamerrychristmas": {
+    "作曲": [
+     "[traditional]"
+    ],
+    "作詞": [
+     "[traditional]"
+    ]
+   },
+   "さよなら夏の光": {
+    "作曲": [
+     "John Stanley",
+     "八神純子"
+    ],
+    "作詞": [
+     "John Stanley",
+     "八神純子"
+    ]
+   },
+   "キャプティペーションreprise": {
+    "作曲": [
+     "Chrissy Shefts",
+     "John Stanley"
+    ],
+    "作詞": [
+     "Chrissy Shefts",
+     "八神純子"
+    ]
+   },
+   "バースデイソング": {
+    "編曲": [
+     "戸塚修"
+    ],
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "八神純子"
+    ]
+   },
+   "オペレーター": {
+    "作曲": [
+     "John Stanley"
+    ],
+    "作詞": [
+     "John Stanley"
+    ]
+   },
+   "どんな手段使っても": {
+    "編曲": [
+     "矢島賢"
+    ],
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "八神純子"
+    ]
+   },
+   "かれ木に花を咲かせましょうオリジナルカラオケ": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "KAZUKI"
+    ]
+   },
+   "グッバイ美しい日々": {
+    "編曲": [
+     "瀬尾一三"
+    ],
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "八神純子"
+    ]
+   },
+   "zyohanasubargu": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "八神純子"
+    ]
+   },
+   "winterwonderland": {
+    "作曲": [
+     "Felix Bernard"
+    ],
+    "作詞": [
+     "Richard B. Smith"
+    ]
+   },
+   "オープニングみずいろの雨": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "三浦徳子"
+    ]
+   },
+   "うまくいかなくても": {
+    "作詞・作曲": [
+     "柴田容子"
+    ]
+   },
+   "youlltakethebestofme": {
+    "作詞・作曲": [
+     "Roger Greenaway",
+     "八神純子"
+    ]
+   },
+   "チーターオリジナルカラオケ": {
+    "編曲": [
+     "矢島賢"
+    ],
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "八神純子"
+    ]
+   },
+   "さくら証書karaoke": {
+    "作曲": [
+     "大江千里",
+     "八神純子"
+    ],
+    "作詞": [
+     "大江千里",
+     "八神純子"
+    ]
+   },
+   "サルビアの花": {
+    "作曲": [
+     "早川義夫"
+    ],
+    "作詞": [
+     "相沢靖子"
+    ]
+   },
+   "カシミヤのほほえみ": {
+    "編曲": [
+     "矢島賢"
+    ],
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "八神純子"
+    ]
+   },
+   "タイトロープシングルバージョン": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "岩里祐穂"
+    ]
+   },
+   "かれ木に花を咲かせましょう斉唱": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "KAZUKI"
+    ]
+   },
+   "ダイナマイトラブ": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "八神純子"
+    ]
+   },
+   "チーターcheater": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "八神純子"
+    ]
+   },
+   "セニョリータ": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "John Stanley",
+     "八神純子"
+    ]
+   },
+   "さくら証書singleversion": {
+    "編曲": [
+     "中村康就"
+    ],
+    "作曲": [
+     "大江千里",
+     "八神純子"
+    ],
+    "作詞": [
+     "大江千里",
+     "八神純子"
+    ]
+   },
+   "タイトロープオリジナルカラオケ": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "岩里祐穂"
+    ]
+   },
+   "youi": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "八神純子"
+    ]
+   },
+   "さくら証書": {
+    "作曲": [
+     "大江千里",
+     "八神純子"
+    ],
+    "作詞": [
+     "大江千里",
+     "八神純子"
+    ]
+   },
+   "サンディエゴサンセット": {
+    "編曲": [
+     "後藤次利",
+     "瀬尾一三"
+    ],
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "三浦徳子",
+     "八神純子"
+    ]
+   },
+   "その胸にもう一度": {
+    "作曲": [
+     "鳴海寛"
+    ],
+    "作詞": [
+     "八神純子"
+    ]
+   },
+   "workingwoman": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "八神純子"
+    ]
+   },
+   "チーター": {
+    "編曲": [
+     "矢島賢"
+    ],
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "八神純子"
+    ]
+   },
+   "パープルタウンyououghtknowbynow": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "三浦徳子"
+    ]
+   },
+   "そっと後から": {
+    "編曲": [
+     "後藤次利"
+    ],
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "八神純子"
+    ]
+   },
+   "タイトロープ": {
+    "編曲": [
+     "John Stanley"
+    ],
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "岩里祐穂"
+    ]
+   },
+   "チョコと私オリジナルカラオケ": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "KAZUKI",
+     "八神純子"
+    ]
+   },
+   "せいたかあわだち草": {
+    "編曲": [
+     "大村雅朗"
+    ],
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "八神純子"
+    ]
+   },
+   "くじらの唄": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "KAZUKI",
+     "八神純子"
+    ]
+   },
+   "かれ木に花を咲かせましょう": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "KAZUKI"
+    ]
+   },
+   "さよならの向う側": {
+    "編曲": [
+     "萩田光雄"
+    ],
+    "作曲": [
+     "宇崎竜童"
+    ],
+    "作詞": [
+     "阿木燿子"
+    ]
+   },
+   "チョコと私albumver": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "KAZUKI",
+     "八神純子"
+    ]
+   },
+   "ハリウッドを夢見て": {
+    "作曲": [
+     "John Stanley",
+     "八神純子"
+    ],
+    "作詞": [
+     "John Stanley",
+     "八神純子"
+    ]
+   },
+   "シルエット": {
+    "編曲": [
+     "後藤次利"
+    ],
+    "作曲": [
+     "後藤次利"
+    ],
+    "作詞": [
+     "三浦徳子",
+     "八神純子"
+    ]
+   },
+   "アダムとイブ": {
+    "編曲": [
+     "戸塚修"
+    ],
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "三浦徳子"
+    ]
+   },
+   "エンドレスサマーendlesssummer": {
+    "作曲": [
+     "八神純子"
+    ],
+    "作詞": [
+     "八神純子"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "河原勝": "6b83c5c2-b18c-4a59-b133-b64c8d59cc7b",
+  "John Stanley": "ab6de0b6-f32f-46ee-80aa-a632cd6f05eb",
+  "Michele Stone": "1c6e2e16-4f76-4978-9f2c-d4dc724fbb6c",
+  "Dan Bates": "0b2b5563-6115-43ab-9df7-21e6cf34ad1a",
+  "Haruki Hirota": "a7f861ef-c258-4412-a8eb-1a2b2df75f81",
+  "島袋晃": "eae2c250-c2db-4c36-8f89-77d0f7165570",
+  "Joe Primeau": "e63ee242-0de1-43e1-bee3-3b1eaff05018",
+  "Frank Musker": "9f1d519c-2c2e-4737-9da6-a34e54396b49",
+  "Louis St. Louis": "670f3946-cc8a-44fb-b1b8-4482f136e506",
+  "八神純子": "5e9d72b6-1c77-4234-ba3c-4f1879fcd600",
+  "Melvin “Wah Wah” Watson": "7c46ca01-007e-4cfd-88d6-af9b386db75e",
+  "山川啓介": "7448af97-c5ef-4dcb-94dd-2231e7dda5fc",
+  "KAZUKI": "d0dc843b-2891-4224-b45f-9cdc05e3429d",
+  "山下康介": "a709a5bd-700b-4b2a-8152-b5476e933369",
+  "かまやつひろし": "59f5ee0e-d4a5-4d0c-b7e0-b328e26e9b82",
+  "なかにし礼": "289f31b9-780d-4570-a2f1-c4e912592d47",
+  "安井かずみ": "7c54668e-2876-4d16-ae0e-286855deb9b8",
+  "鷺巣詩郎": "9b127d23-f877-4541-83cd-44f46393dfb7",
+  "Michael Railton": "f9202a98-90c4-4f6b-b981-9395bded2343",
+  "瀬尾一三": "b788a06f-b33e-439c-8b9e-90db8006438e",
+  "川村ひさし": "8bf31692-97b2-4b3c-8fcf-5a79e5d5e0c6",
+  "Franne Golde": "908970dd-d969-40fa-9453-de2cbb523242",
+  "Peter Ivers": "d4fe6ead-3be9-491c-825d-393c486cc617",
+  "George Michael": "ccb8f30e-4d71-40c4-8b1d-846dafe73e2c",
+  "阿里そのみ": "ae4e0e08-4496-440f-aae7-ef0b73efd007",
+  "澤近泰輔": "43eb5a71-f71f-4ccc-a5a9-c2a59adff931",
+  "高柳恋": "14cf61b0-4c09-4dc8-ad12-835375a89f7f",
+  "Bobby Levy": "e20eae28-2015-4959-9fb3-4837ed6e3b58",
+  "P.J. Levy": "10ca4974-0833-4f4e-9689-4807ca037a31",
+  "Michelle Wiley": "256c9774-dc17-4c35-b411-c2b7cd24d433",
+  "Annie Lennox": "3e30aebd-0557-4cfd-8fb9-3945afa5d72b",
+  "Dave Stewart": "183da50a-b033-408e-862b-cab1c2425cff",
+  "Bill Withers": "fd1a2d9d-9bb6-44de-83a3-41560658aba9",
+  "是永巧一": "ee23eb0f-21e4-42a5-b8b8-c13e41c99bf0",
+  "大村雅朗": "2f859eda-8609-4f7a-a8ab-3e83030c1087",
+  "城山清一": "b780908b-f41c-403c-baa7-f5049dcb513c",
+  "Brenda Russell": "47ab22b9-95cb-4920-aa54-7756113e69f7",
+  "Corrado Conti": "6913e88a-7a79-4d24-9ab7-43ea81a48d74",
+  "Daniele Pace": "622492be-5b4d-4043-91dd-cce55862ac6a",
+  "Mario Panzeri": "ed6e8c96-9a2b-4472-96f6-952d9c370b45",
+  "Gianni Argenio": "8dbd23a3-022d-45bf-a5bc-ad45632bf2ea",
+  "Barry Gibb": "b02e4ca5-312a-4d2e-b087-30db9d5ec579",
+  "Maurice Gibb": "00ef990b-098d-4bf6-897b-708e35638854",
+  "Robin Gibb": "71bcb5be-394c-4c04-bb38-35982e8a94d3",
+  "Johnny Nash": "0efaa6e3-3ef1-4481-bc01-aa3d5901dbdc",
+  "[traditional]": "9be7f096-97ec-4615-8957-8d40b5dcbc41",
+  "Roger Bruno": "270572a3-8da6-4bc7-916c-4e3521a3e85a",
+  "Sandy Margolin": "9516bd68-f3aa-44e1-a062-c82b6c082c1d",
+  "Ellen Schwartz": "2902de3f-068d-4dc6-8a40-c956cfa326a3",
+  "Antônio Carlos Jobim": "7a8dbe84-f4c0-4457-bfa3-edced1f8cde0",
+  "Gene Lees": "13dd9c7f-6d78-441c-9939-68b293fe9b2e",
+  "Burt Bacharach": "2882ffa3-dec9-4055-a842-a950728bcb02",
+  "Hal David": "41f5d2cd-672b-460e-8ab6-e29db2f1e088",
+  "Dean Pitchford": "bb65dc2d-9556-4f07-94fa-e75f49ecfaca",
+  "Tom Snow": "9b06c296-fd9b-47dc-81bb-1209f544e68d",
+  "James Lord Pierpont": "ff98b821-de0d-4a0e-9002-507bf323a97d",
+  "後藤次利": "42bdb2b0-dd66-423a-8f87-73bad9bbd29e",
+  "Hugh Martin": "46f29ffe-7479-4365-bfd0-fd8f2bb1c7bf",
+  "Ralph Blane": "23eb93f3-52b5-470a-aee1-11b76336ae41",
+  "Stevie Wonder": "1ee18fb3-18a6-4c7f-8ba0-bc41cdd0462e",
+  "George Shearing": "ef83af4c-4da9-47d1-b9bd-df9db18b28e9",
+  "B. Y. Forster": "7dc2579e-4619-4087-ac78-560575963ee1",
+  "Michel Legrand": "2c330f54-9245-488b-b678-dc8a236d06b3",
+  "Jacques Demy": "c28641ce-ca2d-4196-b449-574e08fac58c",
+  "Joe Beal": "9a6a4007-d50a-4bf6-9014-40808a498af3",
+  "Jim Boothe": "517db8b3-4167-4850-82e1-7c7688bc6a3d",
+  "竹中俊二": "0c203cb5-2510-4e51-a3de-fb1a7926600d",
+  "矢島賢": "84b640fe-53f7-4311-b612-df4edd25adec",
+  "Craig Krampf": "efb797c0-be15-4441-b69b-1641e5a3d663",
+  "Billy Steele": "4547a5e9-400d-4598-a2a1-aec5aed999ea",
+  "青山徹": "241e3b68-a122-4817-9071-6d545420aed6",
+  "John Lennon": "4d5447d7-c61c-4120-ba1b-d7f471d385b9",
+  "Paul McCartney": "ba550d0e-adac-4864-b88b-407cab5e76af",
+  "Tony Walsh": "9aae7aac-19e7-45c9-841e-c6f81d63627d",
+  "山川恵津子": "2ff5a788-544e-4c00-b21c-f1fc188e9b4a",
+  "Graham Ravel": "2144baef-ecab-4f61-81f3-a68c890fa7a3",
+  "Karina Hayes": "f3f18af7-de3a-491d-9017-1168025d8e72",
+  "CHIKA": "8ab33dcb-fa2c-436a-940e-2a54d08d83a2",
+  "中嶋真佐美": "b9d5460a-11b9-4eb5-96ca-3fc4edb3a187",
+  "Sade Adu": "3c6a1239-9858-4ec6-8bf2-208fd2659c68",
+  "Raymond St. John": "e69423a3-6cab-40b0-8437-f1268de691f7",
+  "Graeham Goble": "c45ebf38-d5a6-4295-a15d-62f8092b2f6d",
+  "David Walter Foster": "04456b86-d064-4643-a57f-df9ef42a46d9",
+  "Tom Keane": "cdf7ef58-eea3-43a9-a6ba-0a3aec84acb6",
+  "Cynthia Weil": "6e764569-be4e-46b5-8e21-bee0fdf0c6f8",
+  "Jimmy Page": "519774a4-3b18-4042-b8c0-927845a616c9",
+  "Robert Plant": "bd53f9a7-8be9-46b0-bf7d-1deea3cb57bc",
+  "宇海 -UUMI-": "3782b86e-777f-4de4-9125-5983f671128e",
+  "岩里祐穂": "4b13ad82-e526-4cae-9c36-9db2a70352a1",
+  "George Gershwin": "65744963-191a-44ef-a3c7-b693a808a158",
+  "萩森英明": "0858c338-8ee8-475a-890c-c5d52916e174",
+  "Phil Galdston": "da72234f-1a6a-4c07-a72c-35cb1008c363",
+  "Jon Lind": "c6ecb060-2a9f-43b4-a657-440150548c6d",
+  "Wendy Waldman": "8f5ddbbf-445c-40d6-b2de-f7127057de46",
+  "Matt Aitken": "bee69828-6833-449a-940c-05c3b633faa6",
+  "Mike Stock": "b4413e7c-3f49-4911-9844-d9d0379ccd49",
+  "Pete Waterman": "2c985f01-0479-4439-bb60-e9c7b177b29d",
+  "田代修二": "342eb17c-f6e5-4fb7-a867-46132ea81fd3",
+  "浅見純": "9c7e81c1-2823-4278-9526-623cc83b3071",
+  "椿本匡賜": "2f56d447-c690-489b-a05b-fbe90a882980",
+  "J. Fred Coots": "3bcb90e6-c8d9-463d-870a-3cc1e480a060",
+  "Haven Gillespie": "d0693759-d13d-4661-871d-0eb8500acecc",
+  "Prince": "070d193a-845c-479f-980e-bef15710653e",
+  "三浦徳子": "171b5b56-76c9-4aea-9bad-3e4d07c0da7f",
+  "eden ahbez": "24c890b3-b519-43f4-8e14-e6fcd6ddbf0b",
+  "Leon Russell": "d4cc0ed5-0f76-4188-9e14-2a23ca12188a",
+  "Mel Tormé": "4439c2fd-a754-4f6a-b3a6-791b47726156",
+  "Robert Wells": "5ca1bbb8-5438-4c40-9625-a4e79c261186",
+  "Sir Malcolm Sargent": "4275ddc1-8062-43ef-aa2f-b5242ecac017",
+  "Franz Xaver Gruber": "4122e107-a90c-4ff3-8223-51cf490c022c",
+  "Billy Joel": "64b94289-9474-4d43-8c93-918ccc1920d1",
+  "Davies Gilbert": "1be97b31-9ac8-4d0e-837a-b66dbf4f241f",
+  "Sir John Stainer": "476108c0-8a52-4cef-b319-d6054274635b",
+  "Leroy Anderson": "a50d7e6f-009d-413f-aabe-72d7b544aaa6",
+  "Mitchell Parish": "5123e60d-2ce4-45d1-8ad2-46c176108274",
+  "Emma Stanley": "770c5fe4-8ad6-470d-b8e7-2ed52f3a6456",
+  "十川知司": "822005c6-4cf8-4e52-bc1b-2d5b6af2ff3c",
+  "Vinicius de Moraes": "1c01cf84-07c7-408a-b5a8-7dae0b1312fc",
+  "Bobby Emmons": "4d42b1b5-3369-4d11-958a-3fe846b4e7d1",
+  "Chips Moman": "19fe57dc-9d1a-4598-b116-0b2be2003cce",
+  "Dan Penn": "cc54ec8d-ba66-4051-970d-6b3c24cd9e8b",
+  "小野崎孝輔": "1d7c3582-6085-4a4b-a794-48d378b4c462",
+  "小野香代子": "9e34f06f-9e50-4367-9f4a-bc409c8123b1",
+  "竜真知子": "f7de3ae6-8edc-4fa0-93a9-6b9c82e1dd56",
+  "中村康就": "e832f466-5449-4584-a529-4dac85b601d7",
+  "松井五郎": "b816d2f2-e72b-40eb-8a13-91cad4c3eb23",
+  "Jack Conrad": "ba2a81da-f446-42dc-b83d-9e5b835ed0a7",
+  "Ray Kennedy": "93fd7ea8-15fb-4a3b-96c9-e21d8dc0e89f",
+  "澁江夏奈": "7014629c-7bad-480d-a11f-ed757db53182",
+  "佐藤準": "285bc852-7cea-4069-8864-9e4f7979cb48",
+  "沖津徹": "866ba596-6156-43d3-9762-da32196138fb",
+  "Ellie Greenwich": "4c857e19-d9bb-460e-b3ec-2d1ea24c3247",
+  "原田真二": "e733e5f8-62bf-4dd8-9548-9f4b710020ea",
+  "井上輝彦": "99055493-0b52-4d4b-876d-cefb11f33bfe",
+  "דוד קריבושי": "36a6f00f-9759-4848-adb7-380de0151fb2",
+  "תרצה אתר": "be491a8f-ccb4-4210-ad07-c85199a23e78",
+  "Chrissy Shefts": "b69e1b5a-20a9-43b7-95ea-3e08c6c98517",
+  "戸塚修": "14a23f25-9554-46a2-98b5-b6efdfaada92",
+  "Felix Bernard": "2f6f210c-6103-4332-971b-cb3687d3cc28",
+  "Richard B. Smith": "094e4ef3-cdcf-4111-bb2e-7fe672c7ae81",
+  "柴田容子": "c77e2df6-4a2b-474e-8d63-a20b8d7bd995",
+  "Roger Greenaway": "9e0aeaf5-f2f0-4eaf-a257-b8d33b8987b0",
+  "大江千里": "63215327-a08b-4e6d-a9cb-264903e3f96b",
+  "早川義夫": "5127800d-966c-48ee-b2a1-65c1589aeb41",
+  "相沢靖子": "1ed2fbed-d8fe-45df-868b-04d976f3898d",
+  "鳴海寛": "a5d4e246-abbf-45d5-aeac-563b3a960ead",
+  "萩田光雄": "985a2a2c-338a-4047-adec-8bd1d9eb70cc",
+  "宇崎竜童": "1210287d-5e17-4f39-96a1-a89a33b24d46",
+  "阿木燿子": "b556d608-32df-4c0a-9985-349d6bf84774"
+ },
+ "credits_tried": "2026-12-17"
 }

@@ -322,5 +322,144 @@
   "1799282282": "",
   "250961079": "",
   "1733554676": ""
- }
+ },
+ "bands": [
+  {
+   "name": "SlideLab",
+   "mbid": "5f767ad5-ec26-47ae-8753-17b5a99550a6",
+   "member": false,
+   "ended": false
+  },
+  {
+   "name": "Tujiko Noriko Trio",
+   "mbid": "76b56e57-cb16-45a6-ac77-0882e61e1fdf",
+   "member": false,
+   "ended": false
+  },
+  {
+   "name": "TNTN",
+   "mbid": "3a89c082-b009-4ea6-ac29-534b709bc531",
+   "member": false,
+   "ended": false
+  },
+  {
+   "name": "CxBxT",
+   "mbid": "15208858-dd97-468b-82cc-063ee59fd191",
+   "member": false,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {
+   "fromtokyotonaiagara": {
+    "プロデュース": [
+     "恩田晃"
+    ],
+    "録音": [
+     "細海魚",
+     "鎌田岳彦",
+     "ZAK"
+    ]
+   },
+   "少女都市": {
+    "エンジニア": [
+     "Hironobu Sasaki"
+    ],
+    "マスタリング": [
+     "Marcus Schmickler"
+    ],
+    "アートワーク": [
+     "SlideLab"
+    ]
+   },
+   "shojotoshi": {
+    "エンジニア": [
+     "Hironobu Sasaki"
+    ],
+    "マスタリング": [
+     "Marcus Schmickler"
+    ]
+   },
+   "28": {
+    "編曲": [
+     "AOKI takamasa"
+    ],
+    "デザイン・イラスト": [
+     "Mehdi Hercberg"
+    ],
+    "マスタリング": [
+     "Mandy Parnell"
+    ],
+    "ミックス": [
+     "AOKI takamasa"
+    ]
+   },
+   "blurredinmymirror": {
+    "プロデュース": [
+     "Lawrence English"
+    ]
+   }
+  },
+  "songs": {
+   "kiminotameni": {
+    "ミックス": [
+     "ZAK"
+    ]
+   },
+   "naritamade": {
+    "ミックス": [
+     "恩田晃"
+    ]
+   },
+   "robothero": {
+    "ミックス": [
+     "ZAK"
+    ]
+   },
+   "tokyotower": {
+    "ミックス": [
+     "細海魚"
+    ]
+   },
+   "rockethanabi": {
+    "ミックス": [
+     "ZAK"
+    ]
+   },
+   "zipper": {
+    "ミックス": [
+     "ZAK"
+    ]
+   },
+   "mugenkyuukou": {
+    "ミックス": [
+     "細海魚"
+    ]
+   },
+   "コットンツリー": {
+    "作曲": [
+     "川端潤"
+    ],
+    "作詞": [
+     "木村威夫"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "恩田晃": "68987424-7c3e-458e-a79a-736a4883c9d5",
+  "細海魚": "949e38f6-9733-4c34-a84c-d4a365097338",
+  "鎌田岳彦": "f0cae2ca-09c8-467e-8a44-60d90a90f674",
+  "ZAK": "9613a8a2-638f-4595-8c34-7db8953709f7",
+  "Hironobu Sasaki": "52578eef-124f-4ccc-8b78-3859d5056763",
+  "Marcus Schmickler": "0629b862-cc45-4d4f-90ca-8e85c5908376",
+  "SlideLab": "5f767ad5-ec26-47ae-8753-17b5a99550a6",
+  "AOKI takamasa": "ce30feb8-6664-4262-8bf3-4e30f4730fc9",
+  "Mehdi Hercberg": "c40237aa-152a-4be9-a16f-2c2c5e82041c",
+  "Mandy Parnell": "79079372-4de9-4acb-8872-587cc7cc67e8",
+  "Lawrence English": "eadd64ca-a4f8-4c0c-8405-fa46a7be2380",
+  "川端潤": "5d162859-0c50-44ab-890c-c06f185295aa",
+  "木村威夫": "7d4bff2f-31dd-4705-98bc-0df89987658f"
+ },
+ "credits_tried": "2026-12-17"
 }

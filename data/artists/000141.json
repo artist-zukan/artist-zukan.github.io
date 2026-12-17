@@ -801,5 +801,586 @@
   "1537517511": "ひまわり",
   "1537522824": "",
   "1537396242": ""
- }
+ },
+ "bands": [
+  {
+   "name": "sweetbox",
+   "mbid": "6a987199-99f9-4531-960f-16e18002bd80",
+   "member": false,
+   "ended": true
+  },
+  {
+   "name": "RADIO MONKEES",
+   "mbid": "8adfbad6-6358-42aa-9cc2-a83afe87b0ea",
+   "member": false,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {},
+  "songs": {
+   "crynomore": {
+    "作曲": [
+     "福原美穂",
+     "山口寛雄"
+    ],
+    "作詞": [
+     "本山清治"
+    ]
+   },
+   "change": {
+    "編曲": [
+     "2 SOUL"
+    ],
+    "作曲": [
+     "2 SOUL",
+     "福原美穂"
+    ],
+    "作詞": [
+     "福原美穂"
+    ]
+   },
+   "lovewintersonginstrumental": {
+    "作曲": [
+     "福原美穂",
+     "安原兵衛"
+    ],
+    "作詞": [
+     "福原美穂"
+    ]
+   },
+   "letitout": {
+    "編曲": [
+     "安原兵衛"
+    ],
+    "作曲": [
+     "福原美穂",
+     "山口寛雄"
+    ],
+    "作詞": [
+     "福原美穂"
+    ]
+   },
+   "mysummerblue": {
+    "作曲": [
+     "AKIRA",
+     "福原美穂"
+    ]
+   },
+   "getup": {
+    "作曲": [
+     "Justin Gray",
+     "Pam Sheyne"
+    ],
+    "作詞・作曲": [
+     "福原美穂"
+    ]
+   },
+   "lovewintersong": {
+    "作曲": [
+     "福原美穂",
+     "安原兵衛"
+    ],
+    "作詞": [
+     "福原美穂"
+    ]
+   },
+   "musicclips優しい赤": {
+    "作曲": [
+     "川村結花"
+    ],
+    "作詞": [
+     "福原美穂"
+    ]
+   },
+   "losecontrol": {
+    "編曲": [
+     "2 SOUL"
+    ],
+    "作曲": [
+     "2 SOUL",
+     "福原美穂"
+    ],
+    "作詞": [
+     "福原美穂"
+    ]
+   },
+   "dreamoninstrumental": {
+    "作曲": [
+     "原田卓也",
+     "Erik Lidbom"
+    ],
+    "作詞": [
+     "福原美穂"
+    ]
+   },
+   "lovewintersongalbumversion": {
+    "編曲": [
+     "安原兵衛",
+     "大坪稔明"
+    ],
+    "コーラス編曲": [
+     "二宮英樹"
+    ],
+    "作曲": [
+     "福原美穂",
+     "安原兵衛"
+    ],
+    "作詞": [
+     "福原美穂"
+    ]
+   },
+   "becauseyoulovedme": {
+    "編曲": [
+     "シライシ紗トリ"
+    ],
+    "作曲": [
+     "Diane Warren"
+    ],
+    "作詞": [
+     "Diane Warren"
+    ]
+   },
+   "o2seijibasementmix": {
+    "作曲": [
+     "Joveek Murphy",
+     "SHIKATA",
+     "SKY BEATZ"
+    ],
+    "作詞": [
+     "mochA"
+    ]
+   },
+   "o2": {
+    "作曲": [
+     "Joveek Murphy",
+     "SHIKATA",
+     "SKY BEATZ"
+    ],
+    "作詞": [
+     "mochA"
+    ]
+   },
+   "musicclips雪の光": {
+    "作曲": [
+     "福原美穂",
+     "山口寛雄"
+    ],
+    "作詞": [
+     "福原美穂"
+    ]
+   },
+   "everybodyneedssomeone": {
+    "編曲": [
+     "Fraser T. Smith",
+     "Nina Woodford"
+    ],
+    "作曲": [
+     "Fraser T. Smith",
+     "Nina Woodford"
+    ],
+    "作詞": [
+     "福原美穂",
+     "mavie"
+    ]
+   },
+   "letitout鋼の錬金術師fullmetalalchemistedver": {
+    "編曲": [
+     "安原兵衛"
+    ],
+    "作曲": [
+     "福原美穂",
+     "山口寛雄"
+    ],
+    "作詞": [
+     "福原美穂"
+    ]
+   },
+   "letitoutinstrumental": {
+    "編曲": [
+     "安原兵衛"
+    ],
+    "作曲": [
+     "福原美穂",
+     "山口寛雄"
+    ],
+    "作詞": [
+     "福原美穂"
+    ]
+   },
+   "dreamonピアノ弾き語りver": {
+    "作曲": [
+     "原田卓也",
+     "Erik Lidbom"
+    ],
+    "作詞": [
+     "福原美穂"
+    ]
+   },
+   "anymore": {
+    "編曲": [
+     "2 SOUL"
+    ],
+    "作曲": [
+     "2 SOUL",
+     "福原美穂"
+    ],
+    "作詞": [
+     "福原美穂"
+    ]
+   },
+   "forget": {
+    "作詞・作曲": [
+     "福原美穂",
+     "Jimmy Harry"
+    ]
+   },
+   "ontopoftheworld": {
+    "作詞・作曲": [
+     "Simon Perry",
+     "Sandi Thom",
+     "David Thomas"
+    ]
+   },
+   "dreamonliverecordingacousticversionatnogizakastudio": {
+    "作曲": [
+     "原田卓也",
+     "Erik Lidbom"
+    ],
+    "作詞": [
+     "福原美穂"
+    ]
+   },
+   "babybaby": {
+    "作詞・作曲": [
+     "Jean Baptiste",
+     "Chaos",
+     "Laura Elizabeth Hughes",
+     "Patrick Mathews",
+     "Anthony Tidd"
+    ]
+   },
+   "crynomorealbumversion": {
+    "作曲": [
+     "福原美穂",
+     "山口寛雄"
+    ],
+    "作詞": [
+     "本山清治"
+    ]
+   },
+   "dreamon": {
+    "作曲": [
+     "原田卓也",
+     "Erik Lidbom"
+    ],
+    "作詞": [
+     "福原美穂"
+    ]
+   },
+   "lovewintersongmusicvideo": {
+    "作曲": [
+     "福原美穂",
+     "安原兵衛"
+    ],
+    "作詞": [
+     "福原美穂"
+    ]
+   },
+   "gettingthere": {
+    "編曲": [
+     "皆川真人"
+    ],
+    "作曲": [
+     "John DeNicola",
+     "Andrew Fromm",
+     "Patricia Maloney"
+    ],
+    "作詞": [
+     "福原美穂"
+    ]
+   },
+   "risinglikeaflame": {
+    "作詞・作曲": [
+     "Dee Adam",
+     "Amanda Adams",
+     "Alan Parsons",
+     "Eric Woolfson"
+    ]
+   },
+   "beyond": {
+    "作曲": [
+     "福原美穂",
+     "原田卓也",
+     "Mats Lie Skåre",
+     "SKY BEATZ"
+    ],
+    "作詞": [
+     "カミカオル"
+    ]
+   },
+   "icefire": {
+    "編曲": [
+     "Corinne Bailey Rae",
+     "皆川真人",
+     "Yoyo"
+    ],
+    "作詞・作曲": [
+     "Corinne Bailey Rae",
+     "Bowoya Olugbo",
+     "Yoyo"
+    ]
+   },
+   "beyondアニメversion": {
+    "作曲": [
+     "福原美穂",
+     "原田卓也",
+     "Mats Lie Skåre",
+     "SKY BEATZ"
+    ],
+    "作詞": [
+     "カミカオル"
+    ]
+   },
+   "letitoutalbumversion": {
+    "作曲": [
+     "福原美穂",
+     "山口寛雄"
+    ],
+    "作詞": [
+     "福原美穂"
+    ]
+   },
+   "regretsoflove": {
+    "作詞・作曲": [
+     "Jimmy Richard",
+     "Drew Ryan Scott",
+     "Damon Sharpe",
+     "Dapo Torimiro"
+    ]
+   },
+   "優しい赤livefromnewcomerpresentation07": {
+    "作曲": [
+     "川村結花"
+    ],
+    "作詞": [
+     "福原美穂"
+    ]
+   },
+   "雪の光": {
+    "編曲": [
+     "皆川真人"
+    ],
+    "作曲": [
+     "福原美穂",
+     "山口寛雄"
+    ],
+    "作詞": [
+     "福原美穂"
+    ]
+   },
+   "yougivemesomething": {
+    "作詞・作曲": [
+     "James Morrison",
+     "Eg White"
+    ]
+   },
+   "sotsugyou": {
+    "作曲": [
+     "福原美穂",
+     "KEN"
+    ],
+    "作詞": [
+     "福原美穂"
+    ]
+   },
+   "surelysomeday": {
+    "編曲": [
+     "皆川真人"
+    ],
+    "作曲": [
+     "西浦智仁"
+    ],
+    "作詞": [
+     "福原美穂"
+    ]
+   },
+   "ひまわり": {
+    "編曲": [
+     "皆川真人",
+     "四家卯大"
+    ],
+    "作曲": [
+     "福原美穂",
+     "山口寛雄"
+    ],
+    "作詞": [
+     "福原美穂"
+    ]
+   },
+   "素直": {
+    "作曲": [
+     "槇原敬之"
+    ],
+    "作詞": [
+     "槇原敬之"
+    ]
+   },
+   "touchlove": {
+    "作曲": [
+     "福原美穂",
+     "KEN"
+    ],
+    "作詞": [
+     "福原美穂"
+    ]
+   },
+   "絶え間なく": {
+    "作曲": [
+     "香那"
+    ],
+    "作詞": [
+     "香那"
+    ]
+   },
+   "ドリーマー": {
+    "編曲": [
+     "皆川真人"
+    ],
+    "作曲": [
+     "香那"
+    ],
+    "作詞": [
+     "香那"
+    ]
+   },
+   "伝えなくちゃ": {
+    "編曲": [
+     "UTA"
+    ],
+    "プロデュース": [
+     "AI",
+     "UTA"
+    ],
+    "作曲": [
+     "AI",
+     "Mhiro",
+     "UTA"
+    ],
+    "作詞": [
+     "AI",
+     "Mhiro"
+    ]
+   },
+   "優しい赤anotherversion": {
+    "作曲": [
+     "川村結花"
+    ],
+    "作詞": [
+     "福原美穂"
+    ]
+   },
+   "優しい赤": {
+    "編曲": [
+     "安原兵衛",
+     "四家卯大"
+    ],
+    "作曲": [
+     "川村結花"
+    ],
+    "作詞": [
+     "福原美穂"
+    ]
+   },
+   "yourstory": {
+    "作曲": [
+     "久石譲"
+    ],
+    "作詞": [
+     "胡麻本りさ"
+    ]
+   },
+   "優しい赤instrumental": {
+    "作曲": [
+     "川村結花"
+    ],
+    "作詞": [
+     "福原美穂"
+    ]
+   },
+   "ミルク2010": {
+    "作曲": [
+     "Ashley Ingram"
+    ],
+    "作詞": [
+     "Chara"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "福原美穂": "54d69c70-dc39-4efd-b303-23de50dc72e2",
+  "山口寛雄": "24fd71ed-309e-4e0b-8b5f-38d05e953ab4",
+  "本山清治": "bd48ba67-ff40-46a5-a6ed-b6342a444da6",
+  "2 SOUL": "2275d0e2-efbb-4dd9-95bb-76fecfc13ec1",
+  "安原兵衛": "14663c76-3c67-4b91-a22c-da40bcd2d2b8",
+  "AKIRA": "2d2ce806-2693-403e-85eb-cb98db602e89",
+  "Justin Gray": "11e6c98d-1d94-4587-8a88-34335f3c4b7d",
+  "Pam Sheyne": "68313905-e85b-4fe1-980b-70d9f6136177",
+  "川村結花": "10bb1428-ffff-4845-ad00-e2d8c3021a1f",
+  "原田卓也": "0141d4fa-4982-49d7-9cb3-bab9e491427d",
+  "Erik Lidbom": "478413dc-61c8-4cc4-b9ed-653bffa58441",
+  "大坪稔明": "3146f0dd-a2c4-4dd6-923d-ddc6f87135b2",
+  "二宮英樹": "a7c6600c-5949-48db-b590-08634be4ad80",
+  "シライシ紗トリ": "c1b5ca7a-d151-46a4-9d34-d3193787286f",
+  "Diane Warren": "68cff6ec-3751-4bd5-9254-f4a77fe7e08f",
+  "Joveek Murphy": "e071002a-1876-4b6e-9828-a77e8a6f3ee8",
+  "SHIKATA": "c949800f-beae-4513-9449-9a00efb65165",
+  "SKY BEATZ": "5beb38e7-b327-438d-90f7-c6c2b3216276",
+  "mochA": "71f9101a-c694-4fb2-90d1-60579f91f290",
+  "Fraser T. Smith": "c998d24c-decb-4022-a501-76f72c642411",
+  "Nina Woodford": "a0b64252-bbdb-40d5-98f1-68532a994c0a",
+  "mavie": "ead7efbf-e676-462e-8a73-e13a1f4277d1",
+  "Jimmy Harry": "1d1a86f3-c8f9-4fd4-8f57-1f21b4d99178",
+  "Simon Perry": "41472873-a81e-4c86-9b76-67dcf90d074b",
+  "Sandi Thom": "fcdeb957-b420-4249-a092-946b537a00ca",
+  "David Thomas": "b6459915-9b42-477a-aa17-fdcae9ff2d13",
+  "Jean Baptiste": "fc7ac183-74f9-417a-bfbb-8c5840d01fa7",
+  "Chaos": "6217c9bd-a0e6-4ee4-83aa-c7357867b0ff",
+  "Laura Elizabeth Hughes": "5ebfe40e-ce76-49c7-bfcd-cd2f859b1f33",
+  "Patrick Mathews": "7bb0f7e9-97e2-4826-abd2-9eeab1fb52b6",
+  "Anthony Tidd": "fb3e487a-2863-43b8-8e07-b018f4d363ee",
+  "皆川真人": "541d3a25-f29f-4ba8-a4cf-51e34fde0fcd",
+  "John DeNicola": "622f2c4f-f74f-466b-831f-91b2f50cd7a5",
+  "Andrew Fromm": "ddee003b-2b37-45c4-9896-cdb3ce149368",
+  "Patricia Maloney": "d1337cea-f1b2-40db-a7bc-eecc7179f826",
+  "Dee Adam": "d6bb5261-8b74-4d0b-bd50-4256b4d5019f",
+  "Amanda Adams": "3c96173e-c286-46ac-9e05-2ae43aa700c1",
+  "Alan Parsons": "9774cfd1-8862-42bd-919e-156c31f079b4",
+  "Eric Woolfson": "ec86bda4-d460-4b54-be6e-94ae45e0dfab",
+  "Mats Lie Skåre": "1e3e7692-b228-47a5-b0d5-30b0a991fd6b",
+  "カミカオル": "cfaf3a4a-b2cf-4de3-a6d4-b6be2ee57eab",
+  "Corinne Bailey Rae": "bc85c6f6-6b06-44c1-8754-ef32c1e6b824",
+  "Yoyo": "f9616b2e-bdf6-4209-8953-53156e7b245f",
+  "Bowoya Olugbo": "e1cb435a-dd76-426f-80e1-5dcf7ddc1613",
+  "Jimmy Richard": "2293ff0e-4150-40b4-8c1f-1dc90c5c1c41",
+  "Drew Ryan Scott": "0c2e4869-a985-413a-910c-676b1762577c",
+  "Damon Sharpe": "0ba9202b-0855-4935-9425-e2d9feab77ef",
+  "Dapo Torimiro": "2ce60396-e167-4c91-803a-aca86671775b",
+  "James Morrison": "88a8d8a9-7c9b-4f7b-8700-7f0f7a503688",
+  "Eg White": "56620768-362d-438d-b7e8-86eaa0383a93",
+  "KEN": "0942546c-6e64-4a92-ac78-06a2252361f8",
+  "西浦智仁": "47a321f0-ec9d-4050-96c1-cc9381178c66",
+  "四家卯大": "2b55fd89-1f9c-4c47-a52d-62ca4b09f1aa",
+  "槇原敬之": "18fba8c3-76b4-42b3-b630-931166d91e1b",
+  "香那": "ea82474f-3363-46eb-9dbd-8fe37cf0081b",
+  "UTA": "09844bcc-0b32-479f-84f9-9410e32153e7",
+  "AI": "15122bd0-ca47-4e33-8997-27255f5397ac",
+  "Mhiro": "e459fab9-0118-4184-92c1-7a6bab474356",
+  "久石譲": "44c64a30-1d58-49c5-b314-6e02fba49526",
+  "胡麻本りさ": "d1d5fd0c-033f-4e7a-a342-857e469e2cef",
+  "Ashley Ingram": "0393e163-1a50-4720-8bee-376b32ac6f48",
+  "Chara": "94812064-a7c2-49d2-b6b0-b9e76289bf87"
+ },
+ "credits_tried": "2026-12-17"
 }

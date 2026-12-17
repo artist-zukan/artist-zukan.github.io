@@ -1371,5 +1371,707 @@
   "1688482678": "",
   "1481765576": "",
   "1482118550": ""
- }
+ },
+ "bands": [],
+ "credits": {
+  "works": {
+   "menina": {
+    "アートディレクション": [
+     "Takeshige Iizuka"
+    ],
+    "エンジニア": [
+     "Antoine",
+     "Edilson",
+     "Guilherme",
+     "Paulo Junqueiro",
+     "Vanderley Loureiro",
+     "Jerry Napier",
+     "Rogério",
+     "Sérgio"
+    ],
+    "デザイン": [
+     "Fumi Murata"
+    ],
+    "写真": [
+     "Hideo Asada",
+     "Mitsuo Mori",
+     "José Luiz Pederneiras"
+    ],
+    "プロデュース": [
+     "João Augusto",
+     "小野リサ",
+     "吉田和雄"
+    ]
+   }
+  },
+  "songs": {
+   "alohaoe": {
+    "作曲": [
+     "Liliʻuokalani"
+    ]
+   },
+   "sittinonthedockofthebay": {
+    "作詞・作曲": [
+     "Steve Cropper",
+     "Otis Redding"
+    ]
+   },
+   "allofme": {
+    "作詞・作曲": [
+     "Gerald Marks",
+     "Seymour Simons"
+    ]
+   },
+   "angelseyes": {
+    "作曲": [
+     "小野リサ"
+    ],
+    "作詞": [
+     "MONDAY満ちる"
+    ],
+    "プロデュース": [
+     "Oscar Castro‐Neves",
+     "小野リサ"
+    ]
+   },
+   "alltheway": {
+    "プロデュース": [
+     "Eumir Deodato",
+     "小野リサ"
+    ]
+   },
+   "acrosstheuniverse": {
+    "プロデュース": [
+     "Toninho Horta",
+     "村田陽一",
+     "小野リサ"
+    ],
+    "作詞・作曲": [
+     "John Lennon",
+     "Paul McCartney"
+    ]
+   },
+   "baublesbanglesandbeads": {
+    "作詞・作曲": [
+     "George Forrest",
+     "Robert Wright"
+    ]
+   },
+   "beijopartido": {
+    "プロデュース": [
+     "Toninho Horta",
+     "村田陽一",
+     "小野リサ"
+    ],
+    "作曲": [
+     "Toninho Horta"
+    ]
+   },
+   "bluehawaii": {
+    "作曲": [
+     "Ralph Rainger"
+    ],
+    "作詞": [
+     "Leo Robin"
+    ]
+   },
+   "cestsibon": {
+    "作曲": [
+     "Henri Betti"
+    ],
+    "作詞": [
+     "André Hornez"
+    ]
+   },
+   "águasdemarço": {
+    "作曲": [
+     "Antônio Carlos Jobim"
+    ],
+    "作詞": [
+     "Antônio Carlos Jobim"
+    ]
+   },
+   "afternoonsinthailand": {
+    "プロデュース": [
+     "Toninho Horta",
+     "村田陽一",
+     "小野リサ"
+    ],
+    "作曲": [
+     "Toninho Horta"
+    ]
+   },
+   "amapola": {
+    "作曲": [
+     "José María Lacalle García"
+    ],
+    "作詞": [
+     "Albert Gamse"
+    ]
+   },
+   "cancela": {
+    "編曲": [
+     "Maurício Carrilho"
+    ],
+    "作曲": [
+     "小野リサ"
+    ],
+    "作詞": [
+     "Paulo César Pinheiro"
+    ]
+   },
+   "aycositalinda": {
+    "編曲": [
+     "Oscar Castro‐Neves"
+    ]
+   },
+   "borboleta": {
+    "編曲": [
+     "Oscar Castro‐Neves",
+     "Toninho Horta",
+     "Romero Lubambo"
+    ],
+    "プロデュース": [
+     "Oscar Castro‐Neves",
+     "Toninho Horta",
+     "Romero Lubambo"
+    ]
+   },
+   "astimegoesby": {
+    "プロデュース": [
+     "Oscar Castro‐Neves",
+     "小野リサ"
+    ],
+    "作曲": [
+     "Herman Hupfeld"
+    ],
+    "作詞": [
+     "Herman Hupfeld"
+    ]
+   },
+   "bewithme": {
+    "プロデュース": [
+     "Eumir Deodato",
+     "小野リサ"
+    ]
+   },
+   "avemaria": {
+    "作曲": [
+     "Franz Schubert"
+    ],
+    "作詞": [
+     "[anonymous]"
+    ]
+   },
+   "céucorderosaindiansummer": {
+    "編曲": [
+     "Oscar Castro‐Neves"
+    ]
+   },
+   "cógelebienelcompás": {
+    "編曲": [
+     "Oscar Castro‐Neves"
+    ]
+   },
+   "decomoumreinosedesencantou": {
+    "編曲": [
+     "Geraldo Vespar"
+    ],
+    "作曲": [
+     "Alberto Arantes",
+     "João Cortez"
+    ],
+    "作詞": [
+     "Jorge Telles"
+    ]
+   },
+   "dream": {
+    "プロデュース": [
+     "Oscar Castro‐Neves",
+     "小野リサ"
+    ],
+    "作曲": [
+     "Johnny Mercer"
+    ],
+    "作詞": [
+     "Johnny Mercer"
+    ]
+   },
+   "dansmonîle": {
+    "作曲": [
+     "Henri Salvador"
+    ],
+    "作詞": [
+     "Maurice Pon"
+    ]
+   },
+   "dizaela": {
+    "作曲": [
+     "小野リサ"
+    ],
+    "作詞": [
+     "Ana Terra"
+    ]
+   },
+   "dabada": {
+    "編曲": [
+     "中川俊郎",
+     "白井良明"
+    ],
+    "作曲": [
+     "八木正生"
+    ],
+    "作詞": [
+     "八木正生"
+    ]
+   },
+   "carnaval": {
+    "編曲": [
+     "Jota Moraes"
+    ],
+    "作曲": [
+     "Angela Suarez"
+    ],
+    "作詞": [
+     "Paulo César Pinheiro"
+    ]
+   },
+   "caravaninstrumental": {
+    "作曲": [
+     "Duke Ellington",
+     "Juan Tizol"
+    ],
+    "作詞": [
+     "Irving Mills"
+    ]
+   },
+   "desafinado": {
+    "作曲": [
+     "Antônio Carlos Jobim"
+    ],
+    "作詞": [
+     "Newton Mendonça"
+    ]
+   },
+   "elaécarioca": {
+    "作曲": [
+     "Antônio Carlos Jobim"
+    ],
+    "作詞": [
+     "Vinicius de Moraes"
+    ]
+   },
+   "chegadesaudade": {
+    "作曲": [
+     "Antônio Carlos Jobim"
+    ],
+    "作詞": [
+     "Vinicius de Moraes"
+    ]
+   },
+   "caravan": {
+    "作曲": [
+     "Duke Ellington",
+     "Juan Tizol"
+    ],
+    "作詞": [
+     "Irving Mills"
+    ]
+   },
+   "chattanoogachoochoo": {
+    "プロデュース": [
+     "Oscar Castro‐Neves",
+     "小野リサ"
+    ],
+    "作曲": [
+     "Harry Warren"
+    ],
+    "作詞": [
+     "Mack Gordon"
+    ]
+   },
+   "dernièrevalse": {
+    "作曲": [
+     "Les Reed"
+    ],
+    "作詞": [
+     "Barry Mason"
+    ]
+   },
+   "cléa": {
+    "編曲": [
+     "Jota Moraes"
+    ],
+    "作曲": [
+     "小野リサ"
+    ],
+    "作詞": [
+     "Hélio Celso Suarez"
+    ]
+   },
+   "depoisdonatal": {
+    "作詞・作曲": [
+     "João Donato",
+     "Lysias Enio",
+     "João Mello"
+    ]
+   },
+   "dahilsaiyo": {
+    "作曲": [
+     "Mike Velarde, Jr."
+    ]
+   },
+   "corcovado": {
+    "作曲": [
+     "Antônio Carlos Jobim"
+    ],
+    "作詞": [
+     "Antônio Carlos Jobim"
+    ]
+   },
+   "essência": {
+    "プロデュース": [
+     "Toninho Horta",
+     "村田陽一",
+     "小野リサ"
+    ],
+    "作曲": [
+     "小野リサ"
+    ],
+    "作詞": [
+     "Ana Terra"
+    ]
+   },
+   "cheektocheek": {
+    "作曲": [
+     "Irving Berlin"
+    ],
+    "作詞": [
+     "Irving Berlin"
+    ]
+   },
+   "carolingcaroling": {
+    "作曲": [
+     "Alfred S. Burt"
+    ],
+    "作詞": [
+     "Wihla Hutson"
+    ]
+   },
+   "dimdim": {
+    "作曲": [
+     "Antônio Carlos Jobim"
+    ],
+    "作詞": [
+     "Aloysio de Oliveira"
+    ]
+   },
+   "everybreathyoutake": {
+    "プロデュース": [
+     "Eumir Deodato",
+     "小野リサ"
+    ],
+    "作曲": [
+     "Sting"
+    ],
+    "作詞": [
+     "Sting"
+    ]
+   },
+   "letitsnowletitsnowletitsnow": {
+    "作曲": [
+     "Jule Styne"
+    ],
+    "作詞": [
+     "Sammy Cahn"
+    ]
+   },
+   "haveyourselfamerrylittlechristmas": {
+    "編曲": [
+     "Oscar Castro‐Neves",
+     "Toninho Horta",
+     "Romero Lubambo"
+    ],
+    "プロデュース": [
+     "Oscar Castro‐Neves",
+     "Toninho Horta",
+     "Romero Lubambo"
+    ]
+   },
+   "flordeyemanjá": {
+    "作曲": [
+     "小野リサ"
+    ],
+    "作詞": [
+     "小野リサ"
+    ]
+   },
+   "lavieenrose": {
+    "作曲": [
+     "Louis Guglielmi",
+     "Édith Piaf"
+    ],
+    "作詞": [
+     "Édith Piaf"
+    ]
+   },
+   "grumari": {
+    "編曲": [
+     "Geraldo Vespar"
+    ],
+    "作曲": [
+     "Alberto Arantes"
+    ],
+    "作詞": [
+     "Paulo César Pinheiro"
+    ]
+   },
+   "giブルース": {
+    "作詞・作曲": [
+     "Roy C. Bennett",
+     "Sid Tepper"
+    ]
+   },
+   "garotadeipanema": {
+    "作曲": [
+     "Antônio Carlos Jobim",
+     "Vinicius de Moraes"
+    ],
+    "作詞": [
+     "Vinicius de Moraes"
+    ]
+   },
+   "iwishyoulove": {
+    "プロデュース": [
+     "Eumir Deodato",
+     "小野リサ"
+    ],
+    "作曲": [
+     "Léo Chauliac",
+     "Charles Trenet"
+    ],
+    "作詞": [
+     "Charles Trenet"
+    ],
+    "作詞・作曲": [
+     "Albert Beach"
+    ]
+   },
+   "itdontmeanathing": {
+    "作曲": [
+     "Duke Ellington"
+    ],
+    "作詞": [
+     "Irving Mills"
+    ]
+   },
+   "inthemood": {
+    "プロデュース": [
+     "Oscar Castro‐Neves",
+     "小野リサ"
+    ],
+    "作曲": [
+     "Wingy Manone"
+    ],
+    "作詞": [
+     "Andy Razaf"
+    ]
+   },
+   "igotrhythm": {
+    "作曲": [
+     "George Gershwin"
+    ],
+    "作詞": [
+     "Ira Gershwin"
+    ]
+   },
+   "hellodolly": {
+    "作曲": [
+     "Jerry Herman"
+    ],
+    "作詞": [
+     "Jerry Herman"
+    ]
+   },
+   "flymetothemoon": {
+    "作曲": [
+     "Bart Howard"
+    ],
+    "作詞": [
+     "Bart Howard"
+    ]
+   },
+   "jinglebellrock": {
+    "作詞・作曲": [
+     "Joe Beal",
+     "Jim Boothe"
+    ]
+   },
+   "jambalaya": {
+    "作曲": [
+     "Hank Williams"
+    ]
+   },
+   "frenesí": {
+    "編曲": [
+     "Oscar Castro‐Neves"
+    ]
+   },
+   "imanoldcowhand": {
+    "作曲": [
+     "Johnny Mercer"
+    ],
+    "作詞": [
+     "Johnny Mercer"
+    ]
+   },
+   "lospatitos": {
+    "編曲": [
+     "Oscar Castro‐Neves"
+    ]
+   },
+   "feliznatal": {
+    "編曲": [
+     "Oscar Castro‐Neves",
+     "Toninho Horta",
+     "Romero Lubambo"
+    ],
+    "プロデュース": [
+     "Oscar Castro‐Neves",
+     "Toninho Horta",
+     "Romero Lubambo"
+    ]
+   },
+   "inthemoodedmund": {
+    "作曲": [
+     "Wingy Manone"
+    ],
+    "作詞": [
+     "Andy Razaf"
+    ]
+   },
+   "illbehomeforchristmas": {
+    "編曲": [
+     "Oscar Castro‐Neves",
+     "Toninho Horta",
+     "Romero Lubambo"
+    ],
+    "プロデュース": [
+     "Oscar Castro‐Neves",
+     "Toninho Horta",
+     "Romero Lubambo"
+    ]
+   },
+   "ileftmyheartinsanfrancisco": {
+    "プロデュース": [
+     "Eumir Deodato",
+     "小野リサ"
+    ],
+    "作曲": [
+     "George Cory"
+    ],
+    "作詞": [
+     "Douglass Cross"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "Takeshige Iizuka": "1e6437f0-d087-45ae-84e5-7c96289ed168",
+  "Antoine": "4b471a8d-ca7f-42b8-8cf4-20cd53b73fe5",
+  "Edilson": "dfc25fc2-0acb-4452-81e2-787a53e2b37c",
+  "Guilherme": "556f899a-098d-453c-9364-6a93ee69bf88",
+  "Paulo Junqueiro": "fd9bb9aa-ae0a-48e9-9898-d85004ffe9cd",
+  "Vanderley Loureiro": "3f2be661-314f-4532-93e5-694abc9b1815",
+  "Jerry Napier": "b77f75a5-487a-4991-8330-db18f99fea68",
+  "Rogério": "23b330d3-87b6-4042-8fa1-3bc1c8f87dba",
+  "Sérgio": "82ed1555-d3dc-4202-a405-6996656e52a2",
+  "Fumi Murata": "746d3cad-2880-4d0a-9053-712f16837092",
+  "Hideo Asada": "d32a55c5-e670-423d-b23e-5ba6227e8f2c",
+  "Mitsuo Mori": "b1085306-7f3d-46b2-a8d5-58a0c73ba816",
+  "José Luiz Pederneiras": "85898e00-e696-443a-807c-b0d0a1f2d3b0",
+  "João Augusto": "c8684348-4020-47cb-9f8b-41cf042cbc19",
+  "小野リサ": "c9cc87e1-5913-49ca-ac94-7055cf145d3f",
+  "吉田和雄": "c216b77a-7b72-46df-bce3-f33a1634c79e",
+  "Liliʻuokalani": "a8c2ed6a-cbcd-4435-bc17-b97234c74cad",
+  "Steve Cropper": "4387a8ed-8a80-453c-a863-73dc0b23900c",
+  "Otis Redding": "82b1f5fd-cd31-41a9-b5d4-7e33f0eb9751",
+  "Gerald Marks": "06c5698b-77fc-45d8-a320-c9795dadb95f",
+  "Seymour Simons": "28e227d2-0580-40a6-a8be-1985bb9bf21b",
+  "MONDAY満ちる": "08328961-d636-4696-8bfe-ecc4a00b8e75",
+  "Eumir Deodato": "4b6d948c-372d-44e0-ba09-a649cc0e5c76",
+  "Toninho Horta": "06ae0d83-fb18-4384-926f-60fe63d8260a",
+  "村田陽一": "7ebaafae-224b-4dbc-a58e-d7224f9ee123",
+  "John Lennon": "4d5447d7-c61c-4120-ba1b-d7f471d385b9",
+  "Paul McCartney": "ba550d0e-adac-4864-b88b-407cab5e76af",
+  "George Forrest": "07057467-9e48-469b-846c-5abf5246d2bb",
+  "Robert Wright": "e2f3fb9d-5ce0-4287-82b1-9124fd4cf50c",
+  "Ralph Rainger": "890022a1-6d43-4fd8-94a8-6565dc36a994",
+  "Leo Robin": "e8006a80-7c18-4b1c-a10f-14f95e6ce86d",
+  "Henri Betti": "19060fcc-c687-46cd-a825-ec028ac59666",
+  "André Hornez": "bb130d5f-6ebe-466d-9115-1a1e56858778",
+  "Antônio Carlos Jobim": "7a8dbe84-f4c0-4457-bfa3-edced1f8cde0",
+  "José María Lacalle García": "eb174068-bc5c-4255-b403-e0d9db80c964",
+  "Albert Gamse": "f258af8a-6881-4267-b383-715599a60a67",
+  "Oscar Castro‐Neves": "66370eca-c0a9-46e9-a289-8d5755de126b",
+  "Maurício Carrilho": "4ff1ead8-a753-46be-9a1b-bc1bff5c4130",
+  "Paulo César Pinheiro": "77fd1618-64d4-4341-88df-84232802a4d7",
+  "Romero Lubambo": "9fa64e45-9f39-4e5c-a860-a63b7fc60d02",
+  "Herman Hupfeld": "f33b01b1-a4d0-4017-b41e-8bb4241e7275",
+  "Franz Schubert": "f91e3a88-24ee-4563-8963-fab73d2765ed",
+  "[anonymous]": "f731ccc4-e22a-43af-a747-64213329e088",
+  "Geraldo Vespar": "f3a2cb2f-ccd6-4b17-ab28-782bfaad9d9f",
+  "Alberto Arantes": "0fae6b16-b3db-44f4-be6e-f669c95a1b3f",
+  "João Cortez": "8f9b6abe-49b7-4a04-a7dc-2a4f6c017297",
+  "Jorge Telles": "3a6960c0-a1bb-45e2-ab3f-c07b71370568",
+  "Johnny Mercer": "b342d50e-401c-4c77-b7e4-2b3e7beaf00a",
+  "Henri Salvador": "05812a7d-deff-4cd1-9087-08de9ff77581",
+  "Maurice Pon": "c541c2be-90a3-49cd-8e29-ca911ecd17d4",
+  "Ana Terra": "3a5e7ccb-1e63-46be-8bf9-179efd38f629",
+  "中川俊郎": "9bd9574e-20d2-4f8a-ab65-7aa6d97f5d39",
+  "白井良明": "b921653c-1002-42ed-b810-4f5aebc94035",
+  "八木正生": "521a90c8-f52e-41a6-9a97-bbbae436a4d4",
+  "Jota Moraes": "8cf078b5-dcdd-46eb-a2b1-bf76a85d0263",
+  "Angela Suarez": "dcbec5ea-ec08-42d4-9037-23416a74461e",
+  "Duke Ellington": "3af06bc4-68ad-4cae-bb7a-7eeeb45e411f",
+  "Juan Tizol": "c1955c20-c693-4bb6-99f8-604251d2f01e",
+  "Irving Mills": "2a2bf494-ac80-4ac9-901f-1ef2fece51ce",
+  "Newton Mendonça": "30a67440-bf0f-4460-999d-8c056c18ff0e",
+  "Vinicius de Moraes": "1c01cf84-07c7-408a-b5a8-7dae0b1312fc",
+  "Harry Warren": "7a9390eb-76ea-4d3a-a786-7fd09c8ae291",
+  "Mack Gordon": "5d323d50-963b-456a-b4af-464c9e9e2f81",
+  "Les Reed": "fa7966fd-9343-493f-9bff-20fadab2f299",
+  "Barry Mason": "b17273dd-03bb-4d49-a2e0-ad01e81d32f5",
+  "Hélio Celso Suarez": "42de4cc9-1cbf-4ee1-b19b-175328e9f5de",
+  "João Donato": "9006dc24-d048-496b-8a82-e52c291db66c",
+  "Lysias Enio": "c886f1e3-f157-49fa-a4ab-f9c5d2c80d7b",
+  "João Mello": "e903e025-be21-4f50-8a8c-9161f5df9b82",
+  "Mike Velarde, Jr.": "e3ce2de8-bfe7-462c-86de-8ecf194dcc18",
+  "Irving Berlin": "5e645519-a175-4fe0-9a9b-eb9dc9f506b5",
+  "Alfred S. Burt": "604b681f-a78d-4e43-b76c-a37fe975a4e8",
+  "Wihla Hutson": "ccbdf3ee-6bd3-4fef-96f1-bb36e084e84f",
+  "Aloysio de Oliveira": "77314804-e379-4046-8992-8e88bd63182b",
+  "Sting": "7944ed53-2a58-4035-9b93-140a71e41c34",
+  "Jule Styne": "1b3a1e49-2494-441c-9818-3fbbe73d09b4",
+  "Sammy Cahn": "5fd5aa4f-02b0-4747-ad4c-8a3b4f0f3f79",
+  "Louis Guglielmi": "1c836f07-5455-4fc3-afaf-3106a45ae458",
+  "Édith Piaf": "4f8ef4a3-40fa-46b5-8773-97686a8424f4",
+  "Roy C. Bennett": "686dbad9-25ce-41f0-8851-6ee9349cfe47",
+  "Sid Tepper": "b403b2f9-0131-45af-a567-ac47b085c523",
+  "Léo Chauliac": "0e9ee9b0-3e8d-4938-a2b2-5759204c4c83",
+  "Charles Trenet": "cf97f8c4-f287-4c0c-a07e-6ca2fdd8e8c2",
+  "Albert Beach": "2f4c75d6-6006-463e-8d76-d4c07ac8422f",
+  "Wingy Manone": "51f002d8-94b0-43a2-b289-b0a0374f06cb",
+  "Andy Razaf": "2d7bd2fd-c6c2-49be-9200-cb1a4cebdccc",
+  "George Gershwin": "65744963-191a-44ef-a3c7-b693a808a158",
+  "Ira Gershwin": "509086c2-9cc8-4e77-89e9-322e34240ffc",
+  "Jerry Herman": "dfbd1d7b-bd17-48a2-b1b6-b09d62b57832",
+  "Bart Howard": "1febab34-36bb-499c-a370-10080d3079f2",
+  "Joe Beal": "9a6a4007-d50a-4bf6-9014-40808a498af3",
+  "Jim Boothe": "517db8b3-4167-4850-82e1-7c7688bc6a3d",
+  "Hank Williams": "906bddec-bc73-49f8-ac1e-eaee691c6cf9",
+  "George Cory": "e858ffad-36c5-4fc0-859a-d41294102260",
+  "Douglass Cross": "a48b4135-04ba-4361-8237-9b05bf5378b6"
+ },
+ "credits_tried": "2026-12-17"
 }

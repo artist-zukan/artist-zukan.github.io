@@ -4049,5 +4049,394 @@
   "296326068": "",
   "296323496": "",
   "296287467": ""
- }
+ },
+ "bands": [
+  {
+   "name": "BAHO",
+   "mbid": "2eb27d10-13ec-4cdf-8582-fbb2504b5111",
+   "member": false,
+   "ended": false
+  },
+  {
+   "name": "Moo-Gie Maraidle",
+   "mbid": "96e46fec-97dd-44a1-befb-96790c4b15d5",
+   "member": false,
+   "ended": false
+  },
+  {
+   "name": "PINK CLOUD",
+   "mbid": "7407f09a-1107-4af5-95d6-65bdbf1a49ff",
+   "member": false,
+   "ended": false
+  },
+  {
+   "name": "PSYCHEDELIX",
+   "mbid": "5bdc814b-fc92-4571-9349-82022bd132c2",
+   "member": false,
+   "ended": false
+  },
+  {
+   "name": "Char, Bogert, & Appice",
+   "mbid": "a489c66a-aa05-4e12-8f64-1ea1b69c185f",
+   "member": false,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {},
+  "songs": {
+   "changetheworlddemoversion": {
+    "作詞・作曲": [
+     "Gordon Kennedy",
+     "Wayne Kirkpatrick",
+     "Tommy Sims"
+    ]
+   },
+   "changetheworld": {
+    "作詞・作曲": [
+     "Gordon Kennedy",
+     "Wayne Kirkpatrick",
+     "Tommy Sims"
+    ]
+   },
+   "fridaymorning": {
+    "ミックス": [
+     "Char",
+     "Shin Sugihara"
+    ],
+    "プロデュース": [
+     "Char"
+    ],
+    "録音": [
+     "Keisuke Hasegawa"
+    ],
+    "作曲": [
+     "Char"
+    ],
+    "作詞": [
+     "SUZANNE"
+    ]
+   },
+   "2918": {
+    "ミックス": [
+     "Char",
+     "Shin Sugihara"
+    ],
+    "プロデュース": [
+     "Char"
+    ],
+    "録音": [
+     "Shin Sugihara"
+    ],
+    "作曲": [
+     "Char"
+    ],
+    "作詞": [
+     "石井タツヤ"
+    ]
+   },
+   "feelthegroove": {
+    "ミックス": [
+     "Char",
+     "Shin Sugihara"
+    ],
+    "プロデュース": [
+     "Char"
+    ],
+    "録音": [
+     "Shin Sugihara"
+    ],
+    "作曲": [
+     "Char"
+    ],
+    "作詞": [
+     "Char"
+    ]
+   },
+   "dayswentby": {
+    "ミックス": [
+     "Char",
+     "Shin Sugihara"
+    ],
+    "プロデュース": [
+     "Char"
+    ],
+    "録音": [
+     "Shirō Kimura"
+    ],
+    "作曲": [
+     "Char"
+    ],
+    "作詞": [
+     "SUZANNE"
+    ]
+   },
+   "blackshoes": {
+    "ミックス": [
+     "Char",
+     "Shin Sugihara"
+    ],
+    "プロデュース": [
+     "Char"
+    ],
+    "録音": [
+     "Shirō Kimura"
+    ],
+    "作曲": [
+     "Char"
+    ],
+    "作詞": [
+     "Char"
+    ]
+   },
+   "lostscat": {
+    "ミックス": [
+     "Char",
+     "Shin Sugihara"
+    ],
+    "プロデュース": [
+     "Char"
+    ],
+    "録音": [
+     "Keisuke Hasegawa"
+    ],
+    "作曲": [
+     "Char"
+    ],
+    "作詞": [
+     "石井タツヤ"
+    ]
+   },
+   "allaroundme": {
+    "ミックス": [
+     "Char",
+     "Shin Sugihara"
+    ],
+    "プロデュース": [
+     "Char"
+    ],
+    "録音": [
+     "Keisuke Hasegawa"
+    ],
+    "作曲": [
+     "Char"
+    ],
+    "作詞": [
+     "SUZANNE"
+    ]
+   },
+   "breathestudiounplugged": {
+    "作曲": [
+     "Char"
+    ],
+    "作詞": [
+     "AI"
+    ]
+   },
+   "flashbackmemories": {
+    "ミックス": [
+     "Char",
+     "Shin Sugihara"
+    ],
+    "プロデュース": [
+     "Char"
+    ],
+    "録音": [
+     "Shin Sugihara"
+    ],
+    "作曲": [
+     "Char"
+    ],
+    "作詞": [
+     "Kanna S. McFaddin"
+    ]
+   },
+   "nogenerationgap": {
+    "作詞・作曲": [
+     "Char"
+    ]
+   },
+   "russiandrixi": {
+    "ミックス": [
+     "Char",
+     "Shin Sugihara"
+    ],
+    "プロデュース": [
+     "Char"
+    ],
+    "録音": [
+     "Shin Sugihara"
+    ],
+    "作曲": [
+     "Char"
+    ]
+   },
+   "shininyoushininday": {
+    "編曲": [
+     "Char"
+    ],
+    "作曲": [
+     "Char"
+    ],
+    "作詞": [
+     "Char"
+    ]
+   },
+   "xqzme": {
+    "ミックス": [
+     "Char",
+     "Shin Sugihara"
+    ],
+    "プロデュース": [
+     "Char"
+    ],
+    "録音": [
+     "Keisuke Hasegawa"
+    ],
+    "作曲": [
+     "Char"
+    ],
+    "作詞": [
+     "SUZANNE"
+    ]
+   },
+   "russiandrixiii": {
+    "ミックス": [
+     "Char",
+     "Shin Sugihara"
+    ],
+    "プロデュース": [
+     "Char"
+    ],
+    "録音": [
+     "Shin Sugihara"
+    ],
+    "作曲": [
+     "Char"
+    ]
+   },
+   "roomno7": {
+    "ミックス": [
+     "Char",
+     "Shin Sugihara"
+    ],
+    "プロデュース": [
+     "Char"
+    ],
+    "録音": [
+     "Shirō Kimura"
+    ],
+    "作曲": [
+     "Char"
+    ],
+    "作詞": [
+     "Char"
+    ]
+   },
+   "russiandrixii": {
+    "ミックス": [
+     "Char",
+     "Shin Sugihara"
+    ],
+    "プロデュース": [
+     "Char"
+    ],
+    "録音": [
+     "Shin Sugihara"
+    ],
+    "作曲": [
+     "Char"
+    ]
+   },
+   "闘牛士": {
+    "作曲": [
+     "Char"
+    ],
+    "作詞": [
+     "阿久悠"
+    ]
+   },
+   "時代遅れのrocknrollband": {
+    "編曲": [
+     "桑田佳祐"
+    ],
+    "エンジニア": [
+     "後藤哲",
+     "眞鍋広",
+     "山内亜竜"
+    ],
+    "ミックス": [
+     "谷田茂"
+    ],
+    "録音": [
+     "宮沢竣介",
+     "谷田茂"
+    ],
+    "作曲": [
+     "桑田佳祐"
+    ],
+    "作詞": [
+     "桑田佳祐"
+    ]
+   },
+   "気絶するほど悩ましい": {
+    "編曲": [
+     "佐藤準"
+    ],
+    "作曲": [
+     "梅垣達志"
+    ],
+    "作詞": [
+     "阿久悠"
+    ]
+   },
+   "闘牛士シングルヴァージョン": {
+    "作曲": [
+     "Char"
+    ],
+    "作詞": [
+     "阿久悠"
+    ]
+   },
+   "気絶するほど悩ましいシングルヴァージョン": {
+    "作曲": [
+     "梅垣達志"
+    ],
+    "作詞": [
+     "阿久悠"
+    ]
+   },
+   "逆光線": {
+    "作曲": [
+     "Char"
+    ],
+    "作詞": [
+     "阿久悠"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "Gordon Kennedy": "03807efb-e82c-4480-98f7-ca1e392cb81f",
+  "Wayne Kirkpatrick": "77912d77-eae4-4fc6-bf68-b1e709d77374",
+  "Tommy Sims": "919bc11f-4fdd-41fd-8570-11acbd4cc03f",
+  "Char": "4c2cae25-5b05-4fb0-886d-a88f57ee778a",
+  "Shin Sugihara": "ff3b835d-c07e-4337-a332-87708c662b6a",
+  "Keisuke Hasegawa": "9feeaec1-5a42-4fc9-a323-5b547a7a2312",
+  "SUZANNE": "14babf8b-4dc2-49eb-9dc0-4d953b33dbcd",
+  "石井タツヤ": "131dcd46-8a79-46f9-a5b7-e2aa2da2ff43",
+  "Shirō Kimura": "b8a2284e-890c-4086-9536-0a1b16953c99",
+  "AI": "15122bd0-ca47-4e33-8997-27255f5397ac",
+  "Kanna S. McFaddin": "5cf835f9-229c-43d9-a3a7-f76182c9bc9b",
+  "阿久悠": "83ff4414-969c-480d-9800-c77893b66d45",
+  "桑田佳祐": "361886fd-f49f-4cf5-82b7-3a41f9a1e322",
+  "後藤哲": "41994aff-06f6-4f2a-8457-b8dd0271731c",
+  "眞鍋広": "41487c87-00ab-4157-bd06-8164b6b541eb",
+  "山内亜竜": "220aad3d-e912-4865-a82f-91375f8f3b73",
+  "谷田茂": "e8d425f0-2c03-436a-bd1f-36ac91e1bde2",
+  "宮沢竣介": "dc002726-e638-43b4-a662-9918582ee7ed",
+  "佐藤準": "285bc852-7cea-4069-8864-9e4f7979cb48",
+  "梅垣達志": "a5187d18-64eb-44a2-9dd4-4f8ef39f06f5"
+ },
+ "credits_tried": "2026-12-17"
 }
