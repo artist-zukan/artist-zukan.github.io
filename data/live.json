@@ -290,5 +290,17 @@
     "venue_url": "https://chickenshack-mk.com/"
    }
   ]
+ },
+ "Aibry": {
+  "name": "Aibry",
+  "style": "路上ライブで47都道府県をまわりました。いまは東京を拠点に活動しています。",
+  "streams": [
+   {
+    "app": "TikTok LIVE",
+    "when": "",
+    "url": "https://www.tiktok.com/@aibry_singer/live"
+   }
+  ],
+  "events": []
  }
 }
