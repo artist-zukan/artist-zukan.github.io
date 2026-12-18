@@ -2072,5 +2072,48 @@
   "works": [
    "たらら"
   ]
+ },
+ {
+  "name": "カナダコウイチ",
+  "kana": "かなだ こういち",
+  "genres": [
+   "ssw"
+  ],
+  "aka": [
+   "Koichi Kanada"
+  ],
+  "links": [
+   "https://x.com/koichi_1216",
+   "https://www.instagram.com/koichi_1216/",
+   "https://www.youtube.com/c/niziiro_inco/",
+   "https://open.spotify.com/artist/0llLDLL9FihadFRyhz99t2",
+   "https://music.apple.com/jp/artist/1475054294",
+   "https://www.tunecore.co.jp/artists/koichi_k"
+  ],
+  "apple_ids": [
+   1475054294
+  ],
+  "works": [
+   "Beyond Imagination",
+   "証明",
+   "Passion"
+  ]
+ },
+ {
+  "name": "中田圭祐",
+  "kana": "なかだ けいすけ",
+  "genres": [
+   "ssw"
+  ],
+  "pref": "愛知県",
+  "links": [
+   "https://nakadakeisuke.jimdofree.com/",
+   "https://x.com/NakadaKeisuke",
+   "https://twitcasting.tv/nakadakeisuke"
+  ],
+  "works": [
+   "purple",
+   "みどりいろ"
+  ]
  }
 ]
