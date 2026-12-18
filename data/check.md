@@ -6,3 +6,4 @@
 - 梶有紀子（460）: https://linktr.ee/kajiyukiko1112 — 未登録: Spotify
 - 高橋あず美（462）: https://lit.link/azumitakahashi — 未登録: Spotify
 - 荒牧リョウ（464）: https://lit.link/xxRyoAramakixx — 未登録: 公式サイト、Spotify
+- こまり（491）: https://lit.link/komarirock — 未登録: 公式サイト、Apple Music

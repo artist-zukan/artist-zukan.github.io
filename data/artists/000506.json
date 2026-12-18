@@ -1,0 +1,624 @@
+{
+ "id": 506,
+ "name": "ましのみ",
+ "kana": "ましのみ",
+ "roma": "Mashinomi",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q24871760",
+ "mbid": "432d79e1-40e3-42ab-b480-75086139f51e",
+ "added": "2026-12-19",
+ "releases": [
+  {
+   "title": "Crying High",
+   "kind": "Album",
+   "date": "2024-05-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/crying-high/1745316700"
+    }
+   ]
+  },
+  {
+   "title": "毒とヘルシー (feat. Yohji Igarashi)",
+   "kind": "Single",
+   "date": "2024-04-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%AF%92%E3%81%A8%E3%83%98%E3%83%AB%E3%82%B7%E3%83%BC-feat-yohji-igarashi-single/1734375903"
+    }
+   ]
+  },
+  {
+   "title": "マキシマイザー (feat. Shin Sakiura)",
+   "kind": "Single",
+   "date": "2024-02-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%9E%E3%82%AD%E3%82%B7%E3%83%9E%E3%82%A4%E3%82%B6%E3%83%BC-feat-shin-sakiura-single/1728026537"
+    }
+   ]
+  },
+  {
+   "title": "マキシマイザー",
+   "kind": "Single",
+   "date": "2024-02-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6Dt9ApbwEWphTkoKpNcmVt"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1728026537"
+    }
+   ]
+  },
+  {
+   "title": "Heartbreak (feat. 80Kidz)",
+   "kind": "Single",
+   "date": "2023-11-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/heartbreak-feat-80kidz-single/1713291481"
+    }
+   ]
+  },
+  {
+   "title": "Heartbreak",
+   "kind": "Single",
+   "date": "2023-11-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5KAfm6Ju6CY76qYRtgkAQd"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1713291481"
+    }
+   ]
+  },
+  {
+   "title": "ELECTRONIC FREEEEE!!! (feat. Pasocom Music Club)",
+   "kind": "Single",
+   "date": "2023-08-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/electronic-freeeee-feat-pasocom-music-club-single/1701780394"
+    }
+   ]
+  },
+  {
+   "title": "ELECTRONIC FREEEEE!!!",
+   "kind": "Single",
+   "date": "2023-08-30",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0DN8JKzRWnA16f80Pk1nWr"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1701780394"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_mjfzKZUDfnpHfaXCZQJcpLAPl2ftGpxh4"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/22ceca936312dae69595"
+    }
+   ]
+  },
+  {
+   "title": "2018",
+   "kind": "Single",
+   "date": "2023-02-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/2018-single/1669226947"
+    }
+   ]
+  },
+  {
+   "title": "Fantasy? (feat. Maco Marets)",
+   "kind": "Single",
+   "date": "2022-12-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fantasy-feat-maco-marets-single/1658296527"
+    }
+   ]
+  },
+  {
+   "title": "Star Status (feat. Wez Atlas & 80kidz)",
+   "kind": "Single",
+   "date": "2022-09-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/star-status-feat-wez-atlas-80kidz-single/1641415272"
+    }
+   ]
+  },
+  {
+   "title": "Escape",
+   "kind": "Single",
+   "date": "2022-01-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/escape-single/1604501565"
+    }
+   ]
+  },
+  {
+   "title": "Masquerade",
+   "kind": "Single",
+   "date": "2021-09-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/masquerade-single/1582406597"
+    }
+   ]
+  },
+  {
+   "title": "midnight baby",
+   "kind": "Single",
+   "date": "2021-06-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/midnight-baby-single/1572406125"
+    }
+   ]
+  },
+  {
+   "title": "少年少女",
+   "kind": "Single",
+   "date": "2021-06-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%B0%91%E5%B9%B4%E5%B0%91%E5%A5%B3-single/1571463817"
+    }
+   ]
+  },
+  {
+   "title": "淡々とメロウ",
+   "kind": "Single",
+   "date": "2021-06-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B7%A1%E3%80%85%E3%81%A8%E3%83%A1%E3%83%AD%E3%82%A6-single/1570013898"
+    }
+   ]
+  },
+  {
+   "title": "Girls Party",
+   "kind": "Single",
+   "date": "2021-02-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/girls-party-single/1551067586"
+    }
+   ]
+  },
+  {
+   "title": "French Toast",
+   "kind": "Single",
+   "date": "2020-11-13",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7uLLZcSC4IeYITdgrJapKN"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1537520746"
+    }
+   ]
+  },
+  {
+   "title": "つらなって ODORIVA",
+   "kind": "Album",
+   "date": "2020-03-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%A4%E3%82%89%E3%81%AA%E3%81%A3%E3%81%A6odoriva-ep/1498907907"
+    }
+   ]
+  },
+  {
+   "title": "エスパーとスケルトン",
+   "kind": "Single",
+   "date": "2019-10-14",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7fwlN3TcuGJLTZa2YRlGys"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A8%E3%82%B9%E3%83%91%E3%83%BC%E3%81%A8%E3%82%B9%E3%82%B1%E3%83%AB%E3%83%88%E3%83%B3-single/1481314661"
+    }
+   ]
+  },
+  {
+   "title": "ぺっとぼとレセプション",
+   "kind": "Album",
+   "date": "2019-02-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%BA%E3%81%A3%E3%81%A8%E3%81%BC%E3%81%A8%E3%83%AC%E3%82%BB%E3%83%97%E3%82%B7%E3%83%A7%E3%83%B3/1451779484"
+    }
+   ]
+  },
+  {
+   "title": "フリーズドライplease",
+   "kind": "Single",
+   "date": "2019-01-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%95%E3%83%AA%E3%83%BC%E3%82%BA%E3%83%89%E3%83%A9%E3%82%A4please-single/1446545778"
+    }
+   ]
+  },
+  {
+   "title": "どうせ夏ならバテてみない?",
+   "kind": "Single",
+   "date": "2018-08-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%A9%E3%81%86%E3%81%9B%E5%A4%8F%E3%81%AA%E3%82%89%E3%83%90%E3%83%86%E3%81%A6%E3%81%BF%E3%81%AA%E3%81%84-ep/1407166895"
+    }
+   ]
+  },
+  {
+   "title": "ぺっとぼとリテラシー",
+   "kind": "Album",
+   "date": "2018-02-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%BA%E3%81%A3%E3%81%A8%E3%81%BC%E3%81%A8%E3%83%AA%E3%83%86%E3%83%A9%E3%82%B7%E3%83%BC/1339085599"
+    }
+   ]
+  },
+  {
+   "title": "ストイックにデトックス(TV version)",
+   "kind": "Single",
+   "date": "2018-01-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B9%E3%83%88%E3%82%A4%E3%83%83%E3%82%AF%E3%81%AB%E3%83%87%E3%83%88%E3%83%83%E3%82%AF%E3%82%B9-tv-version-single/1331904122"
+    }
+   ]
+  },
+  {
+   "title": "プチョヘンザしちゃだめ",
+   "kind": "Single",
+   "date": "2017-10-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%97%E3%83%81%E3%83%A7%E3%83%98%E3%83%B3%E3%82%B6%E3%81%97%E3%81%A1%E3%82%83%E3%81%A0%E3%82%81-single/1287008556"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab6761610000517450947f4a89af1da965a5b0d9",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://mashinomi.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/mashinomi55"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/mashinomi/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UC4drn7GQsZfU_55nmSfJ0tQ"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/38ekEKl28kPuKUoQqSFlKi"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1287008631"
+  },
+  {
+   "type": "soundcloud",
+   "url": "https://soundcloud.com/mashinomi"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%81%BE%E3%81%97%E3%81%AE%E3%81%BF"
+  }
+ ],
+ "updated": "2026-12-19",
+ "tracks": {
+  "1745316700": [
+   "ELECTRONIC FREEEEE!!! (feat. Pasocom Music Club)",
+   "マキシマイザー (feat. Shin Sakiura)",
+   "Fantasy? (feat. maco marets)",
+   "STAR STATUS (feat. Wez Atlas & 80Kidz)",
+   "Heartbreak (feat. 80Kidz)",
+   "キラーパープル (feat. yuigot)",
+   "毒とヘルシー (feat. Yohji Igarashi)"
+  ],
+  "1734375903": [
+   "毒とヘルシー (feat. Yohji Igarashi)"
+  ],
+  "1728026537": [
+   "マキシマイザー (feat. Shin Sakiura)"
+  ],
+  "1713291481": [
+   "Heartbreak (feat. 80Kidz)"
+  ],
+  "1701780394": [
+   "ELECTRONIC FREEEEE!!! (feat. Pasocom Music Club)"
+  ],
+  "1669226947": [
+   "2018"
+  ],
+  "1658296527": [
+   "Fantasy? (feat. maco marets)"
+  ],
+  "1641415272": [
+   "STAR STATUS (feat. Wez Atlas & 80KIDZ)"
+  ],
+  "1604501565": [
+   "escape"
+  ],
+  "1582406597": [
+   "masquerade"
+  ],
+  "1572406125": [
+   "midnight baby"
+  ],
+  "1571463817": [
+   "少年少女"
+  ],
+  "1570013898": [
+   "淡々とメロウ"
+  ],
+  "1551067586": [
+   "Girls Party"
+  ],
+  "1537520746": [
+   "French_Toast"
+  ],
+  "1498907907": [
+   "7",
+   "NOW LOADING",
+   "エスパーとスケルトン",
+   "薄っぺらじゃないキスをして",
+   "のみ込む"
+  ],
+  "1481314661": [
+   "エスパーとスケルトン"
+  ],
+  "1451779484": [
+   "フリーズドライplease",
+   "'s",
+   "タイムリー",
+   "美化されちゃって大変です",
+   "Q.E.D.",
+   "どうせ夏ならバテてみない?",
+   "錯覚",
+   "コピペライター",
+   "ターニングポイント",
+   "ゼログラビティのキス",
+   "凸凹",
+   "AKA=CHAN",
+   "夢ノート"
+  ],
+  "1446545778": [
+   "フリーズドライplease"
+  ],
+  "1407166895": [
+   "どうせ夏ならバテてみない?",
+   "海水掛け合いっこ",
+   "コレクションofコネクション",
+   "どうせ夏ならバテてみない? (Inst.)",
+   "海水掛け合いっこ (Inst.)"
+  ],
+  "1339085599": [
+   "プチョヘンザしちゃだめ",
+   "ナンセンスに逆戻り",
+   "名のないペンギン空を飛べ",
+   "エゴサーチで幸あれエブリデイ",
+   "やりくりゲーム",
+   "Hey Radio",
+   "灰かぶり姫",
+   "ミスター",
+   "ストイックにデトックス",
+   "リスクマネジメント失敗",
+   "チャイニーズ再履修"
+  ],
+  "1331904122": [
+   "ストイックにデトックス(TV version)"
+  ],
+  "1287008556": [
+   "プチョヘンザしちゃだめ"
+  ]
+ },
+ "album_names": {
+  "1745316700": "",
+  "1734375903": "毒とヘルシー (feat. Yohji Igarashi)",
+  "1728026537": "マキシマイザー (feat. Shin Sakiura)",
+  "1713291481": "",
+  "1701780394": "",
+  "1669226947": "",
+  "1658296527": "",
+  "1641415272": "",
+  "1604501565": "",
+  "1582406597": "",
+  "1572406125": "",
+  "1571463817": "少年少女",
+  "1570013898": "淡々とメロウ",
+  "1551067586": "",
+  "1537520746": "",
+  "1498907907": "つらなってODORIVA",
+  "1481314661": "エスパーとスケルトン",
+  "1451779484": "ぺっとぼとレセプション",
+  "1446545778": "フリーズドライplease",
+  "1407166895": "どうせ夏ならバテてみない?",
+  "1339085599": "ぺっとぼとリテラシー",
+  "1331904122": "ストイックにデトックス(TV version)",
+  "1287008556": "プチョヘンザしちゃだめ"
+ },
+ "bands": [
+  {
+   "name": "WOLVEs GROOVY",
+   "mbid": "03fa45c6-86d1-4c70-995d-6996c9f610cb",
+   "member": true,
+   "ended": false
+  },
+  {
+   "name": "WOLVEs GROOVY",
+   "mbid": "03fa45c6-86d1-4c70-995d-6996c9f610cb",
+   "member": true,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {
+   "マキシマイザー": {
+    "マスタリング": [
+     "佐藤慎太郎"
+    ]
+   },
+   "frenchtoast": {
+    "イラスト": [
+     "よしだのえる"
+    ]
+   },
+   "heartbreak": {
+    "マスタリング": [
+     "佐藤慎太郎"
+    ]
+   }
+  },
+  "songs": {
+   "frenchtoast": {
+    "編曲": [
+     "bassy",
+     "ましのみ"
+    ],
+    "作曲": [
+     "ましのみ"
+    ],
+    "作詞": [
+     "ましのみ"
+    ]
+   },
+   "マキシマイザー": {
+    "編曲": [
+     "Shin Sakiura"
+    ],
+    "ミックス": [
+     "佐藤慎太郎"
+    ],
+    "録音": [
+     "佐藤慎太郎"
+    ],
+    "作曲": [
+     "ましのみ",
+     "Shin Sakiura"
+    ],
+    "作詞": [
+     "ましのみ"
+    ]
+   },
+   "electronicfreeeee": {
+    "編曲": [
+     "パソコン音楽クラブ"
+    ],
+    "ミックス": [
+     "パソコン音楽クラブ"
+    ],
+    "録音": [
+     "佐藤慎太郎"
+    ],
+    "作曲": [
+     "ましのみ",
+     "パソコン音楽クラブ"
+    ],
+    "作詞": [
+     "ましのみ"
+    ]
+   },
+   "wondrlandmagic": {
+    "編曲": [
+     "ましのみ",
+     "竹内アンナ"
+    ],
+    "作曲": [
+     "ましのみ",
+     "竹内アンナ"
+    ],
+    "作詞": [
+     "ましのみ",
+     "竹内アンナ"
+    ]
+   },
+   "heartbreak": {
+    "編曲": [
+     "80KIDZ"
+    ],
+    "ミックス": [
+     "80KIDZ"
+    ],
+    "録音": [
+     "Ryuichi Segawa"
+    ],
+    "作曲": [
+     "80KIDZ",
+     "ましのみ"
+    ],
+    "作詞": [
+     "ましのみ"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "佐藤慎太郎": "314d249d-f127-43d4-ae5e-aef824bed596",
+  "よしだのえる": "7e1d4ac7-2d3b-4f1c-b881-a2ae30738a41",
+  "bassy": "c88d5e37-f5dd-494f-8821-240baea4fac2",
+  "ましのみ": "432d79e1-40e3-42ab-b480-75086139f51e",
+  "Shin Sakiura": "a0ac8a93-61b3-4242-b937-d937cc4fce2d",
+  "パソコン音楽クラブ": "c276ff24-4dde-42d3-a2f8-5a461cf028d5",
+  "竹内アンナ": "aad1f0a9-c14e-4be2-a326-ffff7fb7e260",
+  "80KIDZ": "1bec8a6a-4dbd-43de-9d9f-44049317e6c7",
+  "Ryuichi Segawa": "b5f3666f-a029-48ce-8313-5a0c1386164f"
+ },
+ "credits_tried": "2026-12-19"
+}

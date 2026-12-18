@@ -1,0 +1,37 @@
+{
+ "id": 497,
+ "name": "みなみらんぼう",
+ "kana": "みなみ らんぼう",
+ "roma": "Hiroyasu Minami",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q11279176",
+ "mbid": "4611d675-07c0-41a3-b69c-f7793cd610b7",
+ "added": "2026-12-19",
+ "releases": [
+  {
+   "title": "金魚鉢の中にアメリカが見えた",
+   "kind": "Single",
+   "date": "1978-01-21",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://rambow.jp/index.html"
+  },
+  {
+   "type": "official",
+   "url": "http://rambow.jp/"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%81%BF%E3%81%AA%E3%81%BF%E3%82%89%E3%82%93%E3%81%BC%E3%81%86"
+  }
+ ],
+ "updated": "2026-12-19",
+ "apple_tried": "2026-12-19"
+}

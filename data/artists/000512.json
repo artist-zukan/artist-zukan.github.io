@@ -1,0 +1,685 @@
+{
+ "id": 512,
+ "name": "今井優子",
+ "kana": "いまい ゆうこ",
+ "roma": "Yūko Imai",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "東京都",
+ "qid": "Q11376570",
+ "mbid": "c9512cc7-e391-46a4-b946-6c0154bb8bec",
+ "added": "2026-12-19",
+ "releases": [
+  {
+   "title": "Reminiscence",
+   "kind": "Album",
+   "date": "2025-04-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0XEqEnyOjO2NfVI9qC1BdR"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1802574381"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/732490811"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/426064157"
+    }
+   ]
+  },
+  {
+   "title": "恋のブギ・ウギ・トレイン",
+   "kind": "Single",
+   "date": "2025-03-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%81%8B%E3%81%AE%E3%83%96%E3%82%AE-%E3%82%A6%E3%82%AE-%E3%83%88%E3%83%AC%E3%82%A4%E3%83%B3-single/1800157959"
+    }
+   ]
+  },
+  {
+   "title": "Eternal Promise",
+   "kind": "Single",
+   "date": "2025-02-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/eternal-promise-single/1794724103"
+    }
+   ]
+  },
+  {
+   "title": "DISCLOSE + 4 (2023 Remaster)",
+   "kind": "Album",
+   "date": "2023-07-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/disclose-4-2023-remaster/1695828017"
+    }
+   ]
+  },
+  {
+   "title": "Spell of Love",
+   "kind": "Album",
+   "date": "2022-09-28",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4nsef5iJhBX00Il9xQabWm"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1645272339"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000014/BWPA-180/"
+    }
+   ]
+  },
+  {
+   "title": "It’s My Time To Shine",
+   "kind": "EP",
+   "date": "2018-07-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1408483649"
+    }
+   ]
+  },
+  {
+   "title": "SWEETEST VOICE Yuko Imai Best Album",
+   "kind": "Album",
+   "date": "2016-07-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sweetest-voice-yuko-imai-best-album/1560130727"
+    }
+   ]
+  },
+  {
+   "title": "SWEETEST VOICE",
+   "kind": "Album",
+   "date": "2016-07-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7qTOzVMoFUY6mgzwP8Gfdh"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1560130727"
+    }
+   ]
+  },
+  {
+   "title": "ボクが傍にいるから⋯",
+   "kind": "Single",
+   "date": "2012-07-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1573754103"
+    }
+   ]
+  },
+  {
+   "title": "Boku Ga Soba Ni Iru Kara…",
+   "kind": "EP",
+   "date": "2012-07-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/boku-ga-soba-ni-iru-kara-ep/1573754103"
+    }
+   ]
+  },
+  {
+   "title": "パーフェクト・ベスト",
+   "kind": "Album",
+   "date": "2011-12-07",
+   "links": []
+  },
+  {
+   "title": "I Wish…",
+   "kind": "Album",
+   "date": "2007-01-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/260958989"
+    }
+   ]
+  },
+  {
+   "title": "Living Color",
+   "kind": "Album",
+   "date": "1997-07-21",
+   "links": []
+  },
+  {
+   "title": "DISCLOSE",
+   "kind": "Album",
+   "date": "1994-03-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7Fhje7xwnM2vXjFbi2y3oC"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1695828017"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/461000885"
+    }
+   ]
+  },
+  {
+   "title": "SILKY TOUCH/LOVIN' YOU",
+   "kind": "Album",
+   "date": "1991-12-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/silky-touch-lovin-you/1695830448"
+    }
+   ]
+  },
+  {
+   "title": "Tenderly",
+   "kind": "Album",
+   "date": "1991-06-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5tpEdK9h9kzRiB9eMMArBt"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tenderly/1695830092"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000014/NOPA-4946/"
+    }
+   ]
+  },
+  {
+   "title": "DO AWAY",
+   "kind": "Album",
+   "date": "1990-04-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/60VYSGGSwjZGBuAFl7CbIu"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/do-away/1695829828"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000014/NOPA-4945/"
+    }
+   ]
+  },
+  {
+   "title": "殺したいほどTONIGHT",
+   "kind": "Album",
+   "date": "1989-07-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1ulViyGwvRmY2pMORgO5Bb"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1695829439"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000014/NOPA-4944/"
+    }
+   ]
+  },
+  {
+   "title": "Koroshitaihodo TONIGHT",
+   "kind": "Album",
+   "date": "1989-07-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/koroshitaihodo-tonight/1695829439"
+    }
+   ]
+  },
+  {
+   "title": "VOYAGEUR",
+   "kind": "Album",
+   "date": "1988-12-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4gjyg8P4XOPTPPnCS4ip6z"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1695829174"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000014/NOPA-4943/"
+    }
+   ]
+  },
+  {
+   "title": "Nijugoji no Crescent",
+   "kind": "Album",
+   "date": "1988-07-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nijugoji-no-crescent/1695832230"
+    }
+   ]
+  },
+  {
+   "title": "25時のクレセント",
+   "kind": "Album",
+   "date": "1988-07-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3EcjXVxk0ntpaQgHn9FE7Y"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1695832230"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000014/NOPA-4942/"
+    }
+   ]
+  },
+  {
+   "title": "DA・DA・DA DANCE WITH ME",
+   "kind": "Album",
+   "date": "1987-07-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/26urUzrlGp6h84twkSefJw"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1695828818"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000014/NOPA-4941/"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174a160d4d341b448a744952206",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.yuko-sound.jp/"
+  },
+  {
+   "type": "blog",
+   "url": "http://yukoimai-officialnews.blog.jp/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/yuko_imai"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/yukoimai007"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/4YMuXk2Q6sKh3ZBorVDwA6"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/122104469"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E4%BB%8A%E4%BA%95%E5%84%AA%E5%AD%90"
+  }
+ ],
+ "updated": "2026-12-19",
+ "tracks": {
+  "1802574381": [
+   "Eternal Promise",
+   "Morning Glory",
+   "SURPRISE OF SUMMER",
+   "赤と黒",
+   "気分はもうメンソール",
+   "みずいろの雨",
+   "恋のブギ・ウギ・トレイン",
+   "たそがれマイ・ラブ",
+   "OH NO, OH YES!"
+  ],
+  "1800157959": [
+   "恋のブギ・ウギ・トレイン"
+  ],
+  "1794724103": [
+   "Eternal Promise"
+  ],
+  "1695828017": [
+   "恋しくて",
+   "Happy Birthday To Me",
+   "Brunch Time",
+   "きれいになりたい",
+   "あなたが側にいるなら…",
+   "倦怠期ならLet's Take It Easy",
+   "最後の嘘",
+   "あなたとの快適な距離",
+   "靴を買いに行こう!",
+   "私らしく週末を過ごすなら",
+   "穏やかな夏の午後"
+  ],
+  "1645272339": [
+   "Spell of Love",
+   "Drive In Blue",
+   "Seawind～潮風の記憶～",
+   "La brisa",
+   "FANTASY",
+   "Blackcat Rendezvous",
+   "Heart Forcast～予感～",
+   "La brisa -reprise-",
+   "Gift From Heaven",
+   "It's My Time To Shine～yuko.I meets T-Groove and Yuma Hara Remix(Dance mix)",
+   "真夜中のドア～Stay with me～ T-Groove Exteded Remix～"
+  ],
+  "1408483649": [
+   "It's My Time To Shine",
+   "LOVE SQUALL",
+   "HE LOVES YOU",
+   "Dear Moment",
+   "Mistress",
+   "HE LOVES YOU (epilogue)"
+  ],
+  "1560130727": [
+   "真夜中のドア～Stay with me～",
+   "Capricious Boy",
+   "For Oneself",
+   "愛は彼方",
+   "Long Time No See",
+   "LOVIN'YOU",
+   "Trust Your Heart",
+   "I wish...",
+   "A WAY TO MYSELF",
+   "Unnatural Love～いけない恋～",
+   "AIRPORT",
+   "Jr.",
+   "Puzzle",
+   "ボクが傍にいるから…"
+  ],
+  "1573754103": [
+   "ボクが傍にいるから…",
+   "By Your Side",
+   "ボクが傍にいるから… (オルゴールVer.)",
+   "ボクが傍にいるから…(カラオケ)",
+   "By Your Side (Karaoke)"
+  ],
+  "260958989": [
+   "トラスト ユア ハート",
+   "フォー ワンセルフ",
+   "アイ ウィッシュ",
+   "Unnatural Love",
+   "パズル"
+  ],
+  "1695830448": [
+   "LOVIN'YOU",
+   "愛は彼方",
+   "Snow Train ～Back in town～",
+   "Christmas For You(REMIX)",
+   "CROSS MY HEART",
+   "ダイヤモンドは傷つかない",
+   "虹色のオーラ",
+   "NIGHT AND DAY",
+   "Capricious Boy",
+   "イパネマの少年(きみ)",
+   "Airport"
+  ],
+  "1695830092": [
+   "Tenderly(overture)",
+   "Capricious Boy",
+   "Good Timing",
+   "Doctor T",
+   "薔薇色の魚たち",
+   "あなたに逢うまでのソリチュード",
+   "CARIBBEAN DREAM",
+   "Another Girl In Me",
+   "Long Time No See",
+   "A WAY TO MYSELF"
+  ],
+  "1695829828": [
+   "End of the winter(overture)",
+   "愛は彼方",
+   "さよならを言わせて～Let Me Say Good Bye～",
+   "By the side of love",
+   "Airport",
+   "Snow Train ～Back in town～",
+   "Mistress",
+   "Eye Opener",
+   "Unchangeable Life",
+   "Phuket's tears",
+   "Airport(Reprise)"
+  ],
+  "1695829439": [
+   "MORNING(ある朝の風景)",
+   "YURIの帰国",
+   "SO LONG",
+   "殺したいほどTonight",
+   "惑わせて…",
+   "ダイヤモンドは傷つかない",
+   "ボードレールと眠る部屋",
+   "Secret Vacation",
+   "Plastic Dreamer",
+   "心の隅から"
+  ],
+  "1695829174": [
+   "ESCAPE",
+   "あなたのいた景色",
+   "HOTEL TWILIGHT",
+   "明るい雨に歩けば",
+   "Christmas For You",
+   "やわらかなあした",
+   "MELODIES",
+   "レールの音が消える頃",
+   "私らしさをあなたへ",
+   "JULIA"
+  ],
+  "1695832230": [
+   "心(ファッション)",
+   "TIME IN A BIRTHDAY",
+   "25時のクレセント",
+   "ANY GAME YOU LIKE",
+   "GRADUATION",
+   "虹色のオーラ",
+   "STRAY HEART",
+   "孤独のモーニング・デュー",
+   "想いはノーメイク",
+   "さよならもひめやかに"
+  ],
+  "1695828818": [
+   "哀しみのペイヴメント",
+   "JUMPING CHANCE",
+   "陽射しの中で",
+   "泡雪DANCING",
+   "ダンシング・ドリーム",
+   "FOR ME",
+   "シルエット・ダンサー",
+   "あの日はハロウィン",
+   "KAGUYAHIME",
+   "夜明けに抱いて"
+  ]
+ },
+ "album_names": {
+  "1802574381": "",
+  "1800157959": "恋のブギ・ウギ・トレイン",
+  "1794724103": "",
+  "1695828017": "",
+  "1645272339": "",
+  "1408483649": "",
+  "1560130727": "",
+  "1573754103": "ボクが傍にいるから・・・",
+  "260958989": "",
+  "1695830448": "",
+  "1695830092": "",
+  "1695829828": "",
+  "1695829439": "殺したいほどTONIGHT",
+  "1695829174": "",
+  "1695832230": "25時のクレセント",
+  "1695828818": ""
+ },
+ "bands": [],
+ "credits": {
+  "works": {},
+  "songs": {
+   "julia": {
+    "作曲": [
+     "中崎英也"
+    ],
+    "作詞": [
+     "三井浩昭"
+    ]
+   },
+   "christmasforyou": {
+    "作曲": [
+     "中崎英也"
+    ],
+    "作詞": [
+     "今井優子"
+    ]
+   },
+   "melodies": {
+    "作曲": [
+     "中崎英也"
+    ],
+    "作詞": [
+     "佐藤純子"
+    ]
+   },
+   "あなたのいた景色": {
+    "作曲": [
+     "中崎英也"
+    ],
+    "作詞": [
+     "佐藤純子"
+    ]
+   },
+   "hoteltwilight": {
+    "作曲": [
+     "中崎英也"
+    ],
+    "作詞": [
+     "麻生圭子"
+    ]
+   },
+   "escape": {
+    "作曲": [
+     "中崎英也"
+    ],
+    "作詞": [
+     "岩里祐穂"
+    ]
+   },
+   "moonlightmysteryドラスレ英雄伝説フィールドより": {
+    "編曲": [
+     "鳥山雄司"
+    ]
+   },
+   "dressdown": {
+    "編曲": [
+     "神谷樹"
+    ],
+    "作曲": [
+     "松本晃彦"
+    ],
+    "作詞": [
+     "秋元薫"
+    ]
+   },
+   "明るい雨に歩けば": {
+    "作曲": [
+     "中崎英也"
+    ],
+    "作詞": [
+     "麻生圭子"
+    ]
+   },
+   "レールの音が消える頃": {
+    "作曲": [
+     "中崎英也"
+    ],
+    "作詞": [
+     "麻生圭子"
+    ]
+   },
+   "やわらかなあした": {
+    "作曲": [
+     "中崎英也"
+    ],
+    "作詞": [
+     "佐藤純子"
+    ]
+   },
+   "私らしさをあなたへ": {
+    "作曲": [
+     "中崎英也"
+    ],
+    "作詞": [
+     "三井浩昭"
+    ]
+   },
+   "愛は彼方": {
+    "編曲": [
+     "角松敏生"
+    ],
+    "作曲": [
+     "吉田美奈子"
+    ],
+    "作詞": [
+     "吉田美奈子"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "中崎英也": "47159426-8c11-4c96-aaaf-5e9acbcf0986",
+  "三井浩昭": "73fb0397-deae-4cfa-8662-3cd878445c35",
+  "今井優子": "c9512cc7-e391-46a4-b946-6c0154bb8bec",
+  "佐藤純子": "fe60c74a-9763-4e61-9bed-d466cf7dc737",
+  "麻生圭子": "aa1ebc10-3572-4c57-b057-87f5b41a73b6",
+  "岩里祐穂": "4b13ad82-e526-4cae-9c36-9db2a70352a1",
+  "鳥山雄司": "58cc50d3-0c81-481e-9e83-dab4033bdc50",
+  "神谷樹": "c9d6e052-d7d8-4541-85b4-1ed3b5ea33df",
+  "松本晃彦": "34daaa61-25da-4ab5-bc3b-e20cea659f16",
+  "秋元薫": "03d91b09-c355-4a2a-9435-c0555d671f9d",
+  "角松敏生": "d074287e-1d8b-43f5-a2fd-58201a0b28ba",
+  "吉田美奈子": "4ee954e7-f20b-46e6-8e7a-972395673e2f"
+ },
+ "credits_tried": "2026-12-19"
+}

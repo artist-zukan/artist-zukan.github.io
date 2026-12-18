@@ -1,0 +1,159 @@
+{
+ "id": 495,
+ "added": "2026-12-19",
+ "genres": [
+  "ssw"
+ ],
+ "works": [
+  "purple",
+  "みどりいろ"
+ ],
+ "submitted_links": [
+  {
+   "type": "official",
+   "url": "https://nakadakeisuke.jimdofree.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/NakadaKeisuke"
+  },
+  {
+   "type": "twitcasting",
+   "url": "https://twitcasting.tv/nakadakeisuke"
+  }
+ ],
+ "fixed": {
+  "name": "中田圭祐",
+  "kana": "なかだ けいすけ",
+  "pref": "愛知県"
+ },
+ "name": "中田圭祐",
+ "kana": "なかだ けいすけ",
+ "pref": "愛知県",
+ "apple_ids": [
+  1183668772
+ ],
+ "releases": [
+  {
+   "title": "Hen'ai",
+   "kind": "Album",
+   "date": "2025-05-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/henai/1816394599"
+    }
+   ]
+  },
+  {
+   "title": "purple",
+   "kind": "Album",
+   "date": "2016-12-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/purple/1187589375"
+    }
+   ]
+  },
+  {
+   "title": "Thank you!!",
+   "kind": "EP",
+   "date": "2016-12-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/thank-you-ep/1183668770"
+    }
+   ]
+  },
+  {
+   "title": "Lovers",
+   "kind": "EP",
+   "date": "2016-12-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lovers-ep/1187584518"
+    }
+   ]
+  },
+  {
+   "title": "ホントのキモチ",
+   "kind": "EP",
+   "date": "2013-11-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%9B%E3%83%B3%E3%83%88%E3%81%AE%E3%82%AD%E3%83%A2%E3%83%81-ep/1440031634"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "https://nakadakeisuke.jimdofree.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/NakadaKeisuke"
+  },
+  {
+   "type": "twitcasting",
+   "url": "https://twitcasting.tv/nakadakeisuke"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1183668772"
+  }
+ ],
+ "updated": "2026-12-19",
+ "tracks": {
+  "1816394599": [
+   "ライヴのトリセツ",
+   "ヘンアイ",
+   "ご都合主義",
+   "バトン",
+   "わたし予報。",
+   "オヤシラズ",
+   "バースデーソング"
+  ],
+  "1187589375": [
+   "閃光",
+   "to you",
+   "stillness and motion",
+   "ごめんね",
+   "purple",
+   "ボサノババア",
+   "サイクルリサイタル"
+  ],
+  "1183668770": [
+   "雷鳴",
+   "ブラックサワー",
+   "Loop",
+   "酒力",
+   "じゃがいものキモチ"
+  ],
+  "1187584518": [
+   "闇",
+   "煌",
+   "独",
+   "愛",
+   "Lovers"
+  ],
+  "1440031634": [
+   "ホントのキモチ",
+   "オセロゲーム",
+   "キセキ",
+   "強がり"
+  ]
+ },
+ "album_names": {
+  "1816394599": "ヘンアイ",
+  "1187589375": "",
+  "1183668770": "",
+  "1187584518": "",
+  "1440031634": "ホントのキモチ"
+ }
+}

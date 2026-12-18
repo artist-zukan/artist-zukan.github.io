@@ -1,0 +1,73 @@
+{
+ "id": 504,
+ "name": "Unico",
+ "kana": null,
+ "roma": "Unico",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q11252247",
+ "mbid": "dcf0e88f-1348-4158-bd1c-5b9c423c709a",
+ "added": "2026-12-19",
+ "releases": [
+  {
+   "title": "宇宙の力",
+   "kind": "Single",
+   "date": "2018-01-11",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/732F9wU7Mjlq07p9b6fC6e"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000415022/"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "https://unicomusic.jimdofree.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/unicorone"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/unicomusic25"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/unicomusic32/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@unicomusic7"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/Unico-Rone-490776560940671"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCDHADLGbzx_wLW7_bPyHvYw"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/Unico"
+  }
+ ],
+ "updated": "2026-12-19",
+ "apple_tried": "2026-12-19",
+ "bands": [],
+ "credits": {
+  "works": {},
+  "songs": {}
+ },
+ "credit_ids": {},
+ "credits_tried": "2026-12-19"
+}

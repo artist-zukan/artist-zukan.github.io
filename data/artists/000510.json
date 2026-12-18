@@ -1,0 +1,1466 @@
+{
+ "id": 510,
+ "name": "NakamuraEmi",
+ "kana": null,
+ "roma": "NakamuraEmi",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q27150609",
+ "mbid": "1c73be5e-3439-413d-abeb-5b251d49d604",
+ "added": "2026-12-19",
+ "releases": [
+  {
+   "title": "PATCHWORK LIFE (Instrumental)",
+   "kind": "Album",
+   "date": "2026-10-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/patchwork-life-instrumental/6812628311"
+    }
+   ]
+  },
+  {
+   "title": "PATCHWORK LIFE",
+   "kind": "Album",
+   "date": "2026-10-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/patchwork-life/6803306300"
+    }
+   ]
+  },
+  {
+   "title": "Tonight Cruise",
+   "kind": "Single",
+   "date": "2026-07-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tonight-cruise-single/6781516305"
+    }
+   ]
+  },
+  {
+   "title": "UBU",
+   "kind": "Single",
+   "date": "2026-01-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ubu-single/1862661720"
+    }
+   ]
+  },
+  {
+   "title": "Daisy",
+   "kind": "Single",
+   "date": "2025-09-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/daisy-single/1833137247"
+    }
+   ]
+  },
+  {
+   "title": "MICHIKUSA",
+   "kind": "Single",
+   "date": "2025-01-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/michikusa-single/1786918169"
+    }
+   ]
+  },
+  {
+   "title": "KICKS (Instrumental)",
+   "kind": "Album",
+   "date": "2024-05-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kicks-instrumental/1746218741"
+    }
+   ]
+  },
+  {
+   "title": "KICKS",
+   "kind": "Album",
+   "date": "2024-05-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1741878759"
+    }
+   ]
+  },
+  {
+   "title": "晴るく",
+   "kind": "Single",
+   "date": "2024-03-08",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4Iyw7ua7k3iciFvTzf56RW"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1730871352"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_nihm8q5uhkH2L5KE3SHuWGYqQbVfemxWk"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0CVWXJV8W"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/60dd8b741fe238f51229"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A1033651324/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000013/COKM-44791/"
+    }
+   ]
+  },
+  {
+   "title": "Haruku",
+   "kind": "Single",
+   "date": "2024-03-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/haruku-single/1730871352"
+    }
+   ]
+  },
+  {
+   "title": "Hakuchumu",
+   "kind": "Single",
+   "date": "2023-11-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hakuchumu-single/1712832958"
+    }
+   ]
+  },
+  {
+   "title": "Kyukyokuno Kyujitsu",
+   "kind": "Single",
+   "date": "2023-07-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kyukyokuno-kyujitsu-single/1693328434"
+    }
+   ]
+  },
+  {
+   "title": "The Moon × 星なんて言わず",
+   "kind": "Single",
+   "date": "2022-09-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2aMZjasuLppWmJiFE7g8MN"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000013/COKM-44054/"
+    }
+   ]
+  },
+  {
+   "title": "The Moon x Hoshi Nante Iwazu",
+   "kind": "Single",
+   "date": "2022-09-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-moon-x-hoshi-nante-iwazu-single/1642263519"
+    }
+   ]
+  },
+  {
+   "title": "一目惚れ",
+   "kind": "Single",
+   "date": "2022-03-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/32ze7OlZZ4pdSSArFklEfa"
+    }
+   ]
+  },
+  {
+   "title": "Hitomebore",
+   "kind": "Single",
+   "date": "2022-03-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hitomebore-single/1611712962"
+    }
+   ]
+  },
+  {
+   "title": "Momi (Instrumental)",
+   "kind": "Album",
+   "date": "2021-12-30",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0txnVawQAnV4VTEbiCQ78c"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/momi-instrumental/1600206049"
+    }
+   ]
+  },
+  {
+   "title": "Momi",
+   "kind": "Album",
+   "date": "2021-07-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7n6oO3WPMPATGlYlsIJ0cH"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1575163372"
+    }
+   ]
+  },
+  {
+   "title": "drop by drop",
+   "kind": "Single",
+   "date": "2021-06-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5DBVgKMEVwcNhPfelwRJ2z"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1571220134"
+    }
+   ]
+  },
+  {
+   "title": "Ichinotsugiwa",
+   "kind": "Single",
+   "date": "2021-06-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ichinotsugiwa-single/1569768531"
+    }
+   ]
+  },
+  {
+   "title": "1の次は",
+   "kind": "Single",
+   "date": "2021-06-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0pI5sBwBvdZwGw7ZR08kie"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1569768531"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000013/COKM-43323_F/"
+    }
+   ]
+  },
+  {
+   "title": "投げキッス",
+   "kind": "Single",
+   "date": "2021-05-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5U3ilYb79hCoF8aRLVbxLR"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1565501513"
+    }
+   ]
+  },
+  {
+   "title": "Nage Kiss",
+   "kind": "Single",
+   "date": "2021-05-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nage-kiss-single/1565501513"
+    }
+   ]
+  },
+  {
+   "title": "私の仕事",
+   "kind": "Single",
+   "date": "2021-04-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1K44ZqUmTwNmjvXReT6sju"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1561701591"
+    }
+   ]
+  },
+  {
+   "title": "Watashino Shigoto",
+   "kind": "Single",
+   "date": "2021-04-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/watashino-shigoto-single/1561701591"
+    }
+   ]
+  },
+  {
+   "title": "NIPPONNO ONNAWO UTAU BEST2 (Instrumental)",
+   "kind": "Album",
+   "date": "2020-07-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6Ks470iU4ELOitw4Gl6bKj"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1521197366"
+    }
+   ]
+  },
+  {
+   "title": "NIPPONNO ONNAWO UTAU BEST2",
+   "kind": "Album",
+   "date": "2020-02-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1hcjp3YWKZ31TkWmSdyzkv"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/gb/album/id1493904825"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000013/COKM-42613_F/"
+    }
+   ]
+  },
+  {
+   "title": "東京タワー",
+   "kind": "Single",
+   "date": "2020-01-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6olsSgtKUXvTbSbTyV4ueO"
+    }
+   ]
+  },
+  {
+   "title": "“Nipponno Onnawo Utau, Vol. 6” Release Tour Live! (At Zepp DiverCity, Tokyo, 18/6/2019)",
+   "kind": "Album",
+   "date": "2019-12-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nipponno-onnawo-utau-vol-6-release-tour-live-at-zepp/1489693626"
+    }
+   ]
+  },
+  {
+   "title": "“NIPPONNO ONNAWO UTAU Vol. 6” RELEASE TOUR LIVE!",
+   "kind": "Album",
+   "date": "2019-12-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nipponno-onnawo-utau-vol-6-release-tour-live-at-zepp/1489693626"
+    }
+   ]
+  },
+  {
+   "title": "ちっとも知らなかった",
+   "kind": "Single",
+   "date": "2019-10-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7nPh70OjnL7Q03vpx0i43l"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/gb/album/id1482088376"
+    }
+   ]
+  },
+  {
+   "title": "Chittomo Shirana Katta",
+   "kind": "Single",
+   "date": "2019-10-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/chittomo-shirana-katta-single/1482088376"
+    }
+   ]
+  },
+  {
+   "title": "Bakemono (Another Edition)",
+   "kind": "EP",
+   "date": "2019-05-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bakemono-another-edition-ep/1461041287"
+    }
+   ]
+  },
+  {
+   "title": "ばけもの",
+   "kind": "Single",
+   "date": "2019-05-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0ytigcr4HCFzZjLExWGjkD"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1461041287"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000013/COKM-42423/"
+    }
+   ]
+  },
+  {
+   "title": "NIPPONNO ONNAWO UTAU Vol.6",
+   "kind": "Album",
+   "date": "2019-02-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6FWUqPX2odQ2kugVXpCHJU"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1449228294"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000013/COKM-42321_F/"
+    }
+   ]
+  },
+  {
+   "title": "NIPPONNO ONNAWO UTAU Vol. 6 (Instrumental)",
+   "kind": "Album",
+   "date": "2019-02-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1botrpJ2fKmGvqM7XhNByz"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1451572965"
+    }
+   ]
+  },
+  {
+   "title": "NIPPONNO ONNAWO UTAU Vol. 5 (Instrumental)",
+   "kind": "Album",
+   "date": "2019-02-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0mzk9fzTRlCf8wlF32YhhU"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1451572974"
+    }
+   ]
+  },
+  {
+   "title": "NIPPONNO ONNAWO UTAU Vol. 4 (Instrumental)",
+   "kind": "Album",
+   "date": "2019-02-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7eB9TZziaBb4XKmxFAQJ6w"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1451574063"
+    }
+   ]
+  },
+  {
+   "title": "NIPPONNO ONNAWO UTAU BEST (Instrumental)",
+   "kind": "Album",
+   "date": "2019-02-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5u5qysfByjKZzKneaNRyNS"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1451573148"
+    }
+   ]
+  },
+  {
+   "title": "相棒",
+   "kind": "Single",
+   "date": "2018-10-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6PWwklRLJAbkFB9cpzaasF"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1438614217"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A1010934724/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000013/COKM-42179_F/"
+    }
+   ]
+  },
+  {
+   "title": "Aibou",
+   "kind": "Single",
+   "date": "2018-10-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/aibou-single/1438614217"
+    }
+   ]
+  },
+  {
+   "title": "NIPPONNO ONNAWO UTAU Vol.5",
+   "kind": "Album",
+   "date": "2018-03-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5Y725JicFaLiAO99Wc1jo6"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/us/album/id1354030364"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000013/COKM-40271_F/"
+    }
+   ]
+  },
+  {
+   "title": "TVアニメ『笑ゥせぇるすまんNEW』主題歌シングル「Don't/ドーン!やられちゃった節」",
+   "kind": "Single",
+   "date": "2017-05-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6qAD3517FdDCHP3QySwIgw"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1234446070"
+    }
+   ]
+  },
+  {
+   "title": "TV Animation “The Laughing Salesman” Theme Songs “Don't / Dooooon! Yararechatta-bushi”",
+   "kind": "EP",
+   "date": "2017-05-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tv-animation-the-laughing-salesman-theme-songs-dont/1234446070"
+    }
+   ]
+  },
+  {
+   "title": "TVアニメ『笑ゥせぇるすまんNEW』主題歌「Don't (TV-size) / ドーン!やられちゃった節 (TV-size)」",
+   "kind": "Single",
+   "date": "2017-04-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tv%E3%82%A2%E3%83%8B%E3%83%A1-%E7%AC%91%E3%82%A5%E3%81%9B%E3%81%87%E3%82%8B%E3%81%99%E3%81%BE%E3%82%93new-%E4%B8%BB%E9%A1%8C%E6%AD%8C-dont-tv-size-%E3%83%89%E3%83%BC%E3%83%B3-%E3%82%84%E3%82%89%E3%82%8C%E3%81%A1%E3%82%83%E3%81%A3%E3%81%9F%E7%AF%80-tv/1219217090"
+    }
+   ]
+  },
+  {
+   "title": "NIPPONNO ONNAWO UTAU Vol.4",
+   "kind": "Album",
+   "date": "2017-03-08",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4ZqFacGVCSPqmEDUOWxGlw"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1196084322"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000013/COCP-39885/"
+    }
+   ]
+  },
+  {
+   "title": "メジャーデビュー (Studio Session)",
+   "kind": "Single",
+   "date": "2016-11-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%A1%E3%82%B8%E3%83%A3%E3%83%BC%E3%83%87%E3%83%93%E3%83%A5%E3%83%BC-studio-session-single/1176754944"
+    }
+   ]
+  },
+  {
+   "title": "NIPPONNO ONNAWO UTAU BEST RELEASE TOUR LIVE!（青盤）",
+   "kind": "Single",
+   "date": "2016-07-07",
+   "links": []
+  },
+  {
+   "title": "NIPPONNO ONNAWO UTAU BEST RELEASE TOUR LIVE!（赤盤）",
+   "kind": "Single",
+   "date": "2016-07-07",
+   "links": []
+  },
+  {
+   "title": "NIPPONNO ONNAWO UTAU BEST RELEASE TOUR LIVE!",
+   "kind": "Album",
+   "date": "2016-07-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nipponno-onnawo-utau-best-release-tour-live/1123911729"
+    }
+   ]
+  },
+  {
+   "title": "NIPPONNO ONNAWO UTAU BEST",
+   "kind": "Album",
+   "date": "2016-01-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3u2lBxSe8V1wik8tP4y03O"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1064840586"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000013/COCP-39398/"
+    }
+   ]
+  },
+  {
+   "title": "NIPPONNO ONNAWO UTAU Vol.3",
+   "kind": "EP",
+   "date": "2015-04-22",
+   "links": []
+  },
+  {
+   "title": "NIPPONNO ONNAWO UTAU Vol.2",
+   "kind": "EP",
+   "date": "2013-05-19",
+   "links": []
+  },
+  {
+   "title": "NIPPONNO ONNAWO UTAU Vol.1",
+   "kind": "EP",
+   "date": "2012-10-13",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174f7c5e4ba9a82e98bf6ba96bc",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.office-augusta.com/nakamuraemi/"
+  },
+  {
+   "type": "official",
+   "url": "http://columbia.jp/nakamuraemi/index.html"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/nakamura-emi/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/nakamura_emi"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/nou.emi/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@nakamuraemi_official"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/NakamuraEmi.1982"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UC3gH8nw-5frioxq4HK-XFRA"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/7eX8mTJPAukkgwgRvwrgFC"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1064840924"
+  },
+  {
+   "type": "ytmusic",
+   "url": "https://music.youtube.com/channel/UCEOGqk0O-cOJPmkx7c-dvKA"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/636562/"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/NakamuraEmi"
+  }
+ ],
+ "updated": "2026-12-19",
+ "tracks": {
+  "6812628311": [
+   "幕開け (Instrumental)",
+   "今夜cruise (Instrumental)",
+   "呼吸 (Instrumental)",
+   "PATCHWORK LIFE (Instrumental)",
+   "エステみてぇだな (Instrumental)",
+   "去年一番泣いた日 (Instrumental)",
+   "RIBBON (Instrumental)",
+   "MICHIKUSA (Instrumental)",
+   "デイジー (Instrumental)",
+   "UBU (Instrumental)"
+  ],
+  "6803306300": [
+   "幕開け",
+   "今夜cruise",
+   "呼吸",
+   "PATCHWORK LIFE",
+   "エステみてぇだな",
+   "去年一番泣いた日",
+   "RIBBON",
+   "MICHIKUSA",
+   "デイジー",
+   "UBU"
+  ],
+  "6781516305": [
+   "今夜cruise"
+  ],
+  "1862661720": [
+   "UBU"
+  ],
+  "1833137247": [
+   "デイジー"
+  ],
+  "1786918169": [
+   "MICHIKUSA"
+  ],
+  "1746218741": [
+   "火をつけろ (Instrumental)",
+   "梅田の夜 (Instrumental)",
+   "祭 (feat. Mummy",
+   "晴るく (Instrumental)",
+   "白昼夢 (Instrumental)",
+   "雪模様 (feat. さらさ & 伊澤一葉) [Instrumental]",
+   "一目惚れ (Instrumental)",
+   "Hello Hello (feat. XinU) [Instrumental]",
+   "究極の休日 (Instrumental)",
+   "一円なり (Instrumental)"
+  ],
+  "1741878759": [
+   "火をつけろ",
+   "梅田の夜",
+   "祭 (feat. Mummy",
+   "晴るく",
+   "白昼夢",
+   "雪模様 (feat. さらさ & 伊澤一葉)",
+   "一目惚れ",
+   "Hello Hello (feat. XinU)",
+   "究極の休日",
+   "一円なり"
+  ],
+  "1730871352": [
+   "晴るく",
+   "楓",
+   "晴るく (Instrumental)"
+  ],
+  "1712832958": [
+   "白昼夢",
+   "新時代",
+   "白昼夢 (Instrumental)"
+  ],
+  "1693328434": [
+   "究極の休日",
+   "WOW WAR TONIGHT 〜時には起こせよムーヴメント〜",
+   "究極の休日 (Instrumental)"
+  ],
+  "1642263519": [
+   "The Moon × 星なんて言わず"
+  ],
+  "1611712962": [
+   "一目惚れ"
+  ],
+  "1600206049": [
+   "drop by drop (Instrumental)",
+   "投げキッス (Instrumental)",
+   "畑 (Instrumental)",
+   "私の仕事 (Instrumental)",
+   "いただきます (Instrumental)",
+   "一服 (Instrumental)",
+   "1の次は (Instrumental)",
+   "ご飯はかために炊く (Instrumental)"
+  ],
+  "1575163372": [
+   "drop by drop",
+   "投げキッス",
+   "畑",
+   "私の仕事",
+   "いただきます",
+   "一服",
+   "1の次は",
+   "ご飯はかために炊く"
+  ],
+  "1571220134": [
+   "drop by drop"
+  ],
+  "1569768531": [
+   "1の次は"
+  ],
+  "1565501513": [
+   "投げキッス"
+  ],
+  "1561701591": [
+   "私の仕事"
+  ],
+  "1521197366": [
+   "BEST (Instrumental)",
+   "東京タワー (Instrumental)",
+   "ちっとも知らなかった (Instrumental)",
+   "ふふ (Instrumental)",
+   "ばけもの (Instrumental)",
+   "雨のように泣いてやれ (Instrumental)",
+   "甘っちょろい私が目に染みて (Instrumental)",
+   "相棒 (Instrumental)",
+   "Don't (Album mix) [Instrumental]",
+   "かかってこいよ (Instrumental)",
+   "N (Instrumental)",
+   "新聞 (Instrumental)",
+   "大人の言うことを聞け (Instrumental)",
+   "メジャーデビュー (Instrumental)",
+   "チクッ (Instrumental)"
+  ],
+  "1493904825": [
+   "BEST",
+   "東京タワー",
+   "ちっとも知らなかった",
+   "ふふ",
+   "ばけもの",
+   "雨のように泣いてやれ",
+   "甘っちょろい私が目に染みて",
+   "相棒",
+   "Don't",
+   "かかってこいよ",
+   "N",
+   "新聞",
+   "大人の言うことを聞け",
+   "メジャーデビュー",
+   "チクッ",
+   "ばけもの (DTTT MIX)"
+  ],
+  "1489693626": [
+   "Don't (At Zepp DiverCity, Tokyo, 18/6/2019)",
+   "大人の言うことを聞け (At Zepp DiverCity, Tokyo, 18/6/2019)",
+   "雨のように泣いてやれ (At Zepp DiverCity, Tokyo, 18/6/2019)",
+   "おむかい (At Zepp DiverCity, Tokyo, 18/6/2019)",
+   "いつかお母さんになれたら (At Zepp DiverCity, Tokyo, 18/6/2019)",
+   "めしあがれ (At Zepp DiverCity, Tokyo, 18/6/2019)",
+   "甘っちょろい私が目に染みて (At Zepp DiverCity, Tokyo, 18/6/2019)",
+   "痛ぇ (At Zepp DiverCity, Tokyo, 18/6/2019)",
+   "ばけもの (At Zepp DiverCity, Tokyo, 18/6/2019)",
+   "YAMABIKO (At Zepp DiverCity, Tokyo, 18/6/2019)"
+  ],
+  "1482088376": [
+   "ちっとも知らなかった"
+  ],
+  "1461041287": [
+   "ばけもの",
+   "雨のように泣いてやれ (LIVE)",
+   "使命 (LIVE)",
+   "甘っちょろい私が目に染みて (LIVE)"
+  ],
+  "1449228294": [
+   "バカか私は",
+   "雨のように泣いてやれ",
+   "女の友情",
+   "いつかお母さんになれたら",
+   "おむかい",
+   "痛ぇ",
+   "甘っちょろい私が目に染みて",
+   "相棒"
+  ],
+  "1451572965": [
+   "バカか私は (Instrumental)",
+   "雨のように泣いてやれ (Instrumental)",
+   "女の友情 (Instrumental)",
+   "いつかお母さんになれたら (Instrumental)",
+   "おむかい (Instrumental)",
+   "痛ぇ (Instrumental)",
+   "甘っちょろい私が目に染みて (Instrumental)",
+   "相棒 (Instrumental)"
+  ],
+  "1451572974": [
+   "Don't (Album mix) [Instrumental]",
+   "N (Instrumental)",
+   "かかってこいよ (Instrumental)",
+   "新聞 (Instrumental)",
+   "波を待つのさ (Instrumental)",
+   "星なんて言わず (Instrumental)",
+   "教室 (Instrumental)",
+   "モチベーション (Instrumental)"
+  ],
+  "1451574063": [
+   "Rebirth (Instrumental)",
+   "大人の言うことを聞け (Instrumental)",
+   "晴人 (Instrumental)",
+   "ボブ・ディラン (Instrumental)",
+   "ヒマワリが咲く予定 (Instrumental)",
+   "ハワイと日本 (Instrumental)",
+   "めしあがれ (Instrumental)",
+   "メジャーデビュー (Instrumental)"
+  ],
+  "1451573148": [
+   "YAMABIKO (Instrumental)",
+   "スケボーマン (Instrumental)",
+   "All My Time (Instrumental)",
+   "I (Instrumental)",
+   "台風18号 (Instrumental)",
+   "オネガイ (Instrumental)",
+   "女子達 (Instrumental)",
+   "プレゼント 〜繋ぐ〜 (Instrumental)",
+   "使命 (Instrumental)",
+   "七夕 (Instrumental)"
+  ],
+  "1438614217": [
+   "相棒",
+   "相棒 (Instrumental)"
+  ],
+  "1354030364": [],
+  "1234446070": [
+   "Don't",
+   "ドーン! やられちゃった節",
+   "Don't (Instrumental)",
+   "ドーン! やられちゃった節 (Instrumental)"
+  ],
+  "1219217090": [
+   "Don't (TV-size)",
+   "ドーン! やられちゃった節 (TV"
+  ],
+  "1196084322": [
+   "Rebirth",
+   "大人の言うことを聞け",
+   "晴人",
+   "ボブ・ディラン",
+   "ヒマワリが咲く予定",
+   "ハワイと日本",
+   "めしあがれ",
+   "メジャーデビュー"
+  ],
+  "1176754944": [],
+  "1123911729": [
+   "スケボーマン (LIVE)",
+   "チクッ (LIVE)",
+   "雪模様 (LIVE)",
+   "オネガイ (LIVE)",
+   "Lock & Stop & 不能 (LIVE)",
+   "使命 (LIVE)",
+   "YAMABIKO (LIVE)"
+  ],
+  "1064840586": [
+   "YAMABIKO",
+   "スケボーマン",
+   "All My Time",
+   "I",
+   "台風18号",
+   "オネガイ",
+   "女子達",
+   "プレゼント 〜繋ぐ〜",
+   "使命",
+   "七夕"
+  ]
+ },
+ "album_names": {
+  "6812628311": "",
+  "6803306300": "",
+  "6781516305": "今夜cruise",
+  "1862661720": "",
+  "1833137247": "デイジー",
+  "1786918169": "",
+  "1746218741": "",
+  "1741878759": "",
+  "1730871352": "晴るく",
+  "1712832958": "白昼夢",
+  "1693328434": "究極の休日",
+  "1642263519": "The Moon × 星なんて言わず",
+  "1611712962": "一目惚れ",
+  "1600206049": "",
+  "1575163372": "",
+  "1571220134": "",
+  "1569768531": "1の次は",
+  "1565501513": "投げキッス",
+  "1561701591": "私の仕事",
+  "1521197366": "",
+  "1493904825": "",
+  "1489693626": "",
+  "1482088376": "ちっとも知らなかった",
+  "1461041287": "ばけもの (Another Edition)",
+  "1449228294": "",
+  "1451572965": "",
+  "1451572974": "",
+  "1451574063": "",
+  "1451573148": "",
+  "1438614217": "相棒",
+  "1354030364": "",
+  "1234446070": "TVアニメ『笑ゥせぇるすまんNEW』主題歌シングル「Don't / ドーン! やられちゃった節」",
+  "1219217090": "TVアニメ『笑ゥせぇるすまんNEW』主題歌「Don't (TV-size) / ドーン!やられちゃった節 (TV-size)」",
+  "1196084322": "",
+  "1176754944": "",
+  "1123911729": "",
+  "1064840586": ""
+ },
+ "bands": [],
+ "credits": {
+  "works": {
+   "nipponnoonnawoutaubest": {
+    "編曲": [
+     "カワムラヒロシ"
+    ],
+    "作曲": [
+     "NakamuraEmi"
+    ],
+    "作詞": [
+     "NakamuraEmi"
+    ],
+    "録音": [
+     "兼重哲哉"
+    ]
+   },
+   "晴るく": {
+    "マスタリング": [
+     "木村健太郎"
+    ]
+   }
+  },
+  "songs": {
+   "i": {
+    "編曲": [
+     "カワムラヒロシ"
+    ],
+    "ミックス": [
+     "兼重哲哉"
+    ],
+    "録音": [
+     "兼重哲哉"
+    ],
+    "作曲": [
+     "NakamuraEmi"
+    ],
+    "作詞": [
+     "NakamuraEmi"
+    ]
+   },
+   "lockstop不能": {
+    "作曲": [
+     "NakamuraEmi"
+    ],
+    "作詞": [
+     "NakamuraEmi"
+    ]
+   },
+   "allmytimeinstrumental": {
+    "作曲": [
+     "NakamuraEmi"
+    ],
+    "作詞": [
+     "NakamuraEmi"
+    ]
+   },
+   "yamabikoinstrumental": {
+    "作曲": [
+     "NakamuraEmi"
+    ],
+    "作詞": [
+     "NakamuraEmi"
+    ]
+   },
+   "スケボーマン": {
+    "編曲": [
+     "カワムラヒロシ"
+    ],
+    "ミックス": [
+     "兼重哲哉"
+    ],
+    "録音": [
+     "兼重哲哉"
+    ],
+    "作曲": [
+     "NakamuraEmi"
+    ],
+    "作詞": [
+     "NakamuraEmi"
+    ]
+   },
+   "yamabiko": {
+    "作曲": [
+     "NakamuraEmi"
+    ],
+    "作詞": [
+     "NakamuraEmi"
+    ],
+    "編曲": [
+     "カワムラヒロシ"
+    ],
+    "ミックス": [
+     "兼重哲哉"
+    ],
+    "録音": [
+     "兼重哲哉"
+    ]
+   },
+   "プレゼント繋ぐinstrumental": {
+    "作曲": [
+     "NakamuraEmi"
+    ],
+    "作詞": [
+     "NakamuraEmi"
+    ]
+   },
+   "台風18号instrumental": {
+    "作曲": [
+     "NakamuraEmi"
+    ],
+    "作詞": [
+     "NakamuraEmi"
+    ]
+   },
+   "オネガイ": {
+    "編曲": [
+     "カワムラヒロシ"
+    ],
+    "ミックス": [
+     "兼重哲哉"
+    ],
+    "録音": [
+     "兼重哲哉"
+    ],
+    "作曲": [
+     "NakamuraEmi"
+    ],
+    "作詞": [
+     "NakamuraEmi"
+    ]
+   },
+   "ちっとも知らなかった": {
+    "作曲": [
+     "NakamuraEmi"
+    ],
+    "作詞": [
+     "NakamuraEmi"
+    ]
+   },
+   "スケボーマンinstrumental": {
+    "作曲": [
+     "NakamuraEmi"
+    ],
+    "作詞": [
+     "NakamuraEmi"
+    ]
+   },
+   "使命": {
+    "作曲": [
+     "NakamuraEmi"
+    ],
+    "作詞": [
+     "NakamuraEmi"
+    ],
+    "編曲": [
+     "カワムラヒロシ"
+    ],
+    "ミックス": [
+     "兼重哲哉"
+    ],
+    "録音": [
+     "兼重哲哉"
+    ]
+   },
+   "プレゼント繋ぐ": {
+    "編曲": [
+     "カワムラヒロシ"
+    ],
+    "ミックス": [
+     "兼重哲哉"
+    ],
+    "録音": [
+     "兼重哲哉"
+    ],
+    "作曲": [
+     "NakamuraEmi"
+    ],
+    "作詞": [
+     "NakamuraEmi"
+    ]
+   },
+   "allmytime": {
+    "編曲": [
+     "カワムラヒロシ"
+    ],
+    "ミックス": [
+     "兼重哲哉"
+    ],
+    "録音": [
+     "兼重哲哉"
+    ],
+    "作曲": [
+     "NakamuraEmi"
+    ],
+    "作詞": [
+     "NakamuraEmi"
+    ]
+   },
+   "ちっとも知らなかったinstrumental": {
+    "作曲": [
+     "NakamuraEmi"
+    ],
+    "作詞": [
+     "NakamuraEmi"
+    ]
+   },
+   "七夕": {
+    "編曲": [
+     "カワムラヒロシ"
+    ],
+    "ミックス": [
+     "兼重哲哉"
+    ],
+    "録音": [
+     "兼重哲哉"
+    ],
+    "作曲": [
+     "NakamuraEmi"
+    ],
+    "作詞": [
+     "NakamuraEmi"
+    ]
+   },
+   "オネガイinstrumental": {
+    "作曲": [
+     "NakamuraEmi"
+    ],
+    "作詞": [
+     "NakamuraEmi"
+    ]
+   },
+   "使命instrumental": {
+    "作曲": [
+     "NakamuraEmi"
+    ],
+    "作詞": [
+     "NakamuraEmi"
+    ]
+   },
+   "iinstrumental": {
+    "作曲": [
+     "NakamuraEmi"
+    ],
+    "作詞": [
+     "NakamuraEmi"
+    ]
+   },
+   "台風18号": {
+    "編曲": [
+     "カワムラヒロシ"
+    ],
+    "ミックス": [
+     "兼重哲哉"
+    ],
+    "録音": [
+     "兼重哲哉"
+    ],
+    "作曲": [
+     "NakamuraEmi"
+    ],
+    "作詞": [
+     "NakamuraEmi"
+    ]
+   },
+   "七夕instrumental": {
+    "作曲": [
+     "NakamuraEmi"
+    ],
+    "作詞": [
+     "NakamuraEmi"
+    ]
+   },
+   "晴るくinstrumental": {
+    "編曲": [
+     "カワムラヒロシ"
+    ],
+    "ミックス": [
+     "奥田泰次"
+    ],
+    "プロデュース": [
+     "カワムラヒロシ"
+    ],
+    "録音": [
+     "カワムラヒロシ"
+    ],
+    "作曲": [
+     "カワムラヒロシ",
+     "NakamuraEmi"
+    ],
+    "作詞": [
+     "カワムラヒロシ",
+     "NakamuraEmi"
+    ]
+   },
+   "女子達instrumental": {
+    "作曲": [
+     "NakamuraEmi"
+    ],
+    "作詞": [
+     "NakamuraEmi"
+    ]
+   },
+   "晴るく": {
+    "編曲": [
+     "カワムラヒロシ"
+    ],
+    "ミックス": [
+     "奥田泰次"
+    ],
+    "プロデュース": [
+     "カワムラヒロシ"
+    ],
+    "録音": [
+     "カワムラヒロシ"
+    ],
+    "作曲": [
+     "カワムラヒロシ",
+     "NakamuraEmi"
+    ],
+    "作詞": [
+     "カワムラヒロシ",
+     "NakamuraEmi"
+    ]
+   },
+   "楓": {
+    "編曲": [
+     "カワムラヒロシ"
+    ],
+    "ミックス": [
+     "奥田泰次"
+    ],
+    "プロデュース": [
+     "カワムラヒロシ"
+    ],
+    "録音": [
+     "カワムラヒロシ"
+    ],
+    "作曲": [
+     "草野正宗"
+    ],
+    "作詞": [
+     "草野正宗"
+    ]
+   },
+   "女子達": {
+    "編曲": [
+     "カワムラヒロシ"
+    ],
+    "ミックス": [
+     "兼重哲哉"
+    ],
+    "録音": [
+     "兼重哲哉"
+    ],
+    "作曲": [
+     "NakamuraEmi"
+    ],
+    "作詞": [
+     "NakamuraEmi"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "カワムラヒロシ": "eb0fb906-deae-469a-a1e7-4b25abe2eae3",
+  "NakamuraEmi": "1c73be5e-3439-413d-abeb-5b251d49d604",
+  "兼重哲哉": "24249f1a-a4fe-426e-9c0e-79dd4988c3d1",
+  "木村健太郎": "5ce46fc9-f742-44dc-9632-e3a23a9db0bf",
+  "奥田泰次": "f03d8284-20d4-435d-87cf-58be61438b37",
+  "草野正宗": "392cd0ce-cfa5-4375-a442-64305799aea7"
+ },
+ "credits_tried": "2026-12-19"
+}

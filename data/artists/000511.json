@@ -1,0 +1,366 @@
+{
+ "id": 511,
+ "name": "二名敦子",
+ "kana": "にいな あつこ",
+ "roma": "Atsuko Niina",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "大阪府",
+ "qid": "Q11371422",
+ "mbid": "9c93867c-e1f2-4e56-826d-de60f11118e6",
+ "added": "2026-12-19",
+ "releases": [
+  {
+   "title": "Light Mellow Deluxe 二名敦子",
+   "kind": "Album",
+   "date": "2025-12-24",
+   "links": []
+  },
+  {
+   "title": "Light Mellow Deluxe Atsuko Nina",
+   "kind": "Album",
+   "date": "2025-12-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/light-mellow-deluxe-atsuko-nina/1859528003"
+    }
+   ]
+  },
+  {
+   "title": "ゴールデン☆ベスト",
+   "kind": "Album",
+   "date": "2009-09-16",
+   "links": []
+  },
+  {
+   "title": "Golden Best Atsuko Nina",
+   "kind": "Album",
+   "date": "2009-09-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/golden-best-atsuko-nina/1494839138"
+    }
+   ]
+  },
+  {
+   "title": "Fluorescent Lamp",
+   "kind": "Album",
+   "date": "1987-10-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fluorescent-lamp/1494832126"
+    }
+   ]
+  },
+  {
+   "title": "him",
+   "kind": "Album",
+   "date": "1986-09-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/66ol3R2UboLiHwYUpflr2W"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1494832519"
+    }
+   ]
+  },
+  {
+   "title": "ナチュラリー",
+   "kind": "Album",
+   "date": "1985-11-21",
+   "links": []
+  },
+  {
+   "title": "Naturally",
+   "kind": "Album",
+   "date": "1985-11-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/naturally/1494837166"
+    }
+   ]
+  },
+  {
+   "title": "Windy Island",
+   "kind": "Album",
+   "date": "1985-03-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2TuKh0lPU1Y66aWlDsKWU5"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1494831700"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/400971877"
+    }
+   ]
+  },
+  {
+   "title": "Loco Island",
+   "kind": "Album",
+   "date": "1984-05-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/loco-island/1494831263"
+    }
+   ]
+  },
+  {
+   "title": "ロコ･アイランド",
+   "kind": "Album",
+   "date": "1984-05",
+   "links": []
+  },
+  {
+   "title": "Play Room〜戯れ",
+   "kind": "Album",
+   "date": "1983-02-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/play-room-%E6%88%AF%E3%82%8C/1821355484"
+    }
+   ]
+  },
+  {
+   "title": "City",
+   "kind": "Album",
+   "date": "1981-08-25",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026f3acc4d29833fd748d2d861",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://www.jvcmusic.co.jp/-/Artist/A000972.html"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/NinaAtsuko"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/6E3IfpRGFBLViCZZ5syIRj"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1356058449"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E4%BA%8C%E5%90%8D%E6%95%A6%E5%AD%90"
+  }
+ ],
+ "updated": "2026-12-19",
+ "tracks": {
+  "1859528003": [
+   "Hi-way 1",
+   "カラパナ・ブラック・サンド・ビーチ (1)",
+   "Soldier Fish (1)",
+   "曇りのち“Easy”",
+   "オレンジバスケット",
+   "展覧会の午後",
+   "トワイライト",
+   "プロポーズは聞かない",
+   "Icebox & Movie",
+   "ブギー・ボード",
+   "PH-8",
+   "アップルティーとピーナッツ",
+   "Wonderland 夕闇 City",
+   "堤防",
+   "ココナツシャンプー",
+   "ムーンライト ママ",
+   "風の街角",
+   "A side Opening～Popcorn",
+   "カラパナ・ブラック・サンド・ビーチ (2)",
+   "Soldier Fish (2)",
+   "ブルー・キュラソー",
+   "二人のWednesday",
+   "B side Opening～Atlanta June",
+   "Tonight My Love",
+   "ちょっと泣きたいWednesday",
+   "雨のScenic Point",
+   "月曜日の夜明けまでは"
+  ],
+  "1494839138": [
+   "カラパナ・ブラック・サンド・ビーチ",
+   "ブギー・ボード",
+   "渚のフェイム",
+   "Soldier Fish",
+   "雨のScenic Point",
+   "二人のWednesday",
+   "ココナツシャンプー",
+   "風の街角",
+   "ハートはオフショア",
+   "夏のシュプール",
+   "ムーンライト ママ",
+   "オレンジバスケット",
+   "One Way Love",
+   "展覧会の午後",
+   "夕暮れまで",
+   "ビーチサイド"
+  ],
+  "1494832126": [
+   "カヌーソング",
+   "堤防",
+   "展覧会の午後",
+   "illusion",
+   "夕暮れまで",
+   "ステージライト",
+   "アップルティーとピーナッツ",
+   "トンカチ",
+   "ビーチサイド",
+   "プロポーズは聞かない"
+  ],
+  "1494832519": [
+   "...him~Over Ture",
+   "ムーンライト ママ",
+   "Wonderland 夕闇 City",
+   "曇りのち“Easy”",
+   "オレンジバスケット",
+   "約束はソワレの向こう",
+   "One Way Love",
+   "秘境の恋",
+   "夜も泣いていた",
+   "Sunset Cruising",
+   "Ho Ho-YA"
+  ],
+  "1494837166": [
+   "ココナツシャンプー",
+   "永遠のバディ",
+   "風の街角",
+   "思い出に片想い",
+   "トワイライト",
+   "Hi-way 1",
+   "ハートはオフショア",
+   "LONELY Cafe",
+   "夏のシュプール",
+   "サヨナLA"
+  ],
+  "1494831700": [
+   "Tonight My Love",
+   "Soldier Fish",
+   "雨のScenic Point",
+   "PH-8",
+   "April Shadow",
+   "Icebox & Movie",
+   "The Islander",
+   "二人のWednesday",
+   "Ocean Wind",
+   "Atlanta June"
+  ],
+  "1494831263": [
+   "カラパナ・ブラック・サンド・ビーチ",
+   "エリア・コード808",
+   "ラハイナ・ミッド・サマー・クルージン",
+   "ブギー・ボード",
+   "ブルー・キュラソー",
+   "スピン・ドリフター",
+   "ちょっと泣きたいWednesday",
+   "渚のフェイム",
+   "ハワイアン・シャワー",
+   "コナ・サンセット",
+   "ホノルル・シティ・ライツ"
+  ],
+  "1821355484": [
+   "COMMUNICATION(ワン・ノート・サンバ)",
+   "マッチ売りの少女(ジャニー・ギター)",
+   "LAIR(キサス・キサス・キサス)",
+   "MR.ボージャングルス",
+   "明日に架ける橋",
+   "MAN OR BOY(イパネマの娘)",
+   "艶しい関係(ベサメ・ムーチョ)",
+   "LET ME KISS(ウエイブ)",
+   "戯び(おいしい水)",
+   "幻の手(幸福せの黄色いリボン)"
+  ]
+ },
+ "album_names": {
+  "1859528003": "Light Mellow Deluxe 二名敦子",
+  "1494839138": "ゴールデン☆ベスト 二名敦子",
+  "1494832126": "",
+  "1494832519": "",
+  "1494837166": "",
+  "1494831700": "",
+  "1494831263": "ロコ・アイランド",
+  "1821355484": "PLAY ROOM ～ 戯れ"
+ },
+ "bands": [],
+ "credits": {
+  "works": {},
+  "songs": {
+   "communicationワンノートサンバ": {
+    "編曲": [
+     "和泉宏隆"
+    ],
+    "作曲": [
+     "Antônio Carlos Jobim"
+    ],
+    "作詞": [
+     "Newton Mendonça"
+    ]
+   },
+   "カラパナブラックサンドビーチ": {
+    "編曲": [
+     "佐藤博"
+    ],
+    "作曲": [
+     "高中正義"
+    ],
+    "作詞": [
+     "三浦徳子"
+    ]
+   },
+   "hiway1": {
+    "作曲": [
+     "鳥山雄司"
+    ],
+    "作詞": [
+     "二名敦子"
+    ],
+    "編曲": [
+     "鳥山雄司"
+    ]
+   },
+   "wonderland夕闇city": {
+    "編曲": [
+     "佐藤準"
+    ],
+    "作曲": [
+     "杉真理"
+    ],
+    "作詞": [
+     "田口俊"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "和泉宏隆": "ce53241a-4383-44c6-9d79-ab2b812313b0",
+  "Antônio Carlos Jobim": "7a8dbe84-f4c0-4457-bfa3-edced1f8cde0",
+  "Newton Mendonça": "30a67440-bf0f-4460-999d-8c056c18ff0e",
+  "佐藤博": "9dd853aa-12ee-465b-8ff6-b604f89112fd",
+  "高中正義": "facf743e-1231-410d-bdf1-9ba11a6a4f3c",
+  "三浦徳子": "171b5b56-76c9-4aea-9bad-3e4d07c0da7f",
+  "鳥山雄司": "58cc50d3-0c81-481e-9e83-dab4033bdc50",
+  "二名敦子": "9c93867c-e1f2-4e56-826d-de60f11118e6",
+  "佐藤準": "285bc852-7cea-4069-8864-9e4f7979cb48",
+  "杉真理": "c9a5e176-dc8d-4a4b-b7c5-b60a468d07e7",
+  "田口俊": "8977fb98-3ddb-45eb-b4f9-25a966bacda5"
+ },
+ "credits_tried": "2026-12-19"
+}

@@ -1,0 +1,76 @@
+{
+ "id": 491,
+ "added": "2026-12-19",
+ "genres": [
+  "ssw"
+ ],
+ "works": [
+  "あの子のうた",
+  "優しさ定休日",
+  "ノンフィクション",
+  "グッバイブルー",
+  "春を待ちわびて"
+ ],
+ "submitted_links": [
+  {
+   "type": "x",
+   "url": "https://x.com/komari__rock"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/komari_rock/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/@komari_rock"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/7nAmbLVaxU44H8Zmkh9U5y"
+  },
+  {
+   "type": "eggs",
+   "url": "https://eggs.mu/artist/komari_rock"
+  },
+  {
+   "type": "litlink",
+   "url": "https://lit.link/komarirock"
+  }
+ ],
+ "fixed": {
+  "name": "こまり",
+  "kana": "こまり"
+ },
+ "name": "こまり",
+ "kana": "こまり",
+ "apple_ids": [],
+ "releases": [],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0264b1e71accefe8c65e40b5a2",
+ "links": [
+  {
+   "type": "litlink",
+   "url": "https://lit.link/komarirock"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/komari__rock"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/komari_rock/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/@komari_rock"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/7nAmbLVaxU44H8Zmkh9U5y"
+  },
+  {
+   "type": "eggs",
+   "url": "https://eggs.mu/artist/komari_rock"
+  }
+ ],
+ "updated": "2026-12-19"
+}

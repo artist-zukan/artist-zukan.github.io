@@ -1,0 +1,174 @@
+{
+ "id": 509,
+ "name": "Suzu",
+ "kana": null,
+ "roma": "Suzu",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q24902852",
+ "mbid": "48b1cd08-2e3b-4b1f-beec-0a8d27de6855",
+ "added": "2026-12-19",
+ "releases": [
+  {
+   "title": "ハッピーサイクル",
+   "kind": "Single",
+   "date": "2025-10-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3NCz9y94O51JYVhpb1fMsE"
+    }
+   ]
+  },
+  {
+   "title": "未来地図",
+   "kind": "Album",
+   "date": "2015-05-06",
+   "links": []
+  },
+  {
+   "title": "Miraichizu",
+   "kind": "Album",
+   "date": "2015-04-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/miraichizu/1443270717"
+    }
+   ]
+  },
+  {
+   "title": "Nijiirocolor",
+   "kind": "Single",
+   "date": "2015-03-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nijiirocolor-single/1444273941"
+    }
+   ]
+  },
+  {
+   "title": "LOVE TO YOU ‐by CUPS‐",
+   "kind": "Single",
+   "date": "2014-08-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-to-you-by-cups-ep/1445126423"
+    }
+   ]
+  },
+  {
+   "title": "You Can Do It!",
+   "kind": "EP",
+   "date": "2014-04-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/you-can-do-it-ep/1445127758"
+    }
+   ]
+  },
+  {
+   "title": "step by step",
+   "kind": "EP",
+   "date": "2014-01-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/step-by-step-ep/1443306079"
+    }
+   ]
+  }
+ ],
+ "icon": null,
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.suzu-music.net/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/Suzu_JAPAN"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/551792121540200"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/5k2d2e3W9kQ4sxX7hK65vr"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/738592661"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/Suzu"
+  }
+ ],
+ "updated": "2026-12-19",
+ "apple_tried": "2026-12-19",
+ "apple_ids": [
+  738592661
+ ],
+ "tracks": {
+  "1443270717": [
+   "虹色color",
+   "step by step",
+   "I fell in love",
+   "you can do it!",
+   "ひかりの方へ",
+   "未来地図",
+   "ねがい",
+   "WE GOT THAT SOMETHING",
+   "いちばん星☆",
+   "LOVE TO YOU -by CUPS-",
+   "your smile",
+   "Peaceful day (Acoustic Ver.)"
+  ],
+  "1444273941": [
+   "虹色color",
+   "The way I am"
+  ],
+  "1445126423": [
+   "LOVE TO YOU -by CUPS-",
+   "おかえり",
+   "ひかりの方へ",
+   "Summer Queen",
+   "LOVE TO YOU -by CUPS- (Instrumental)",
+   "おかえり (Instrumental)"
+  ],
+  "1445127758": [
+   "you can do it!",
+   "Wake Up",
+   "you can do it!-Instrumental-",
+   "Wake up-Instrumental-"
+  ],
+  "1443306079": [
+   "step by step",
+   "Open That Door",
+   "キミとボク",
+   "アクアマリン",
+   "別れみち"
+  ]
+ },
+ "album_names": {
+  "1443270717": "未来地図",
+  "1444273941": "虹色color",
+  "1445126423": "",
+  "1445127758": "",
+  "1443306079": ""
+ },
+ "bands": [],
+ "credits": {
+  "works": {},
+  "songs": {}
+ },
+ "credit_ids": {},
+ "credits_tried": "2026-12-19"
+}

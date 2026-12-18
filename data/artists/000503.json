@@ -1,0 +1,59 @@
+{
+ "id": 503,
+ "name": "カゲユトモミ",
+ "kana": "かげゆともみ",
+ "roma": "Tomomi Kageyu",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q11294020",
+ "mbid": "87230f5c-7cb5-4c01-8c39-6d141af24c76",
+ "added": "2026-12-19",
+ "releases": [
+  {
+   "title": "アイなる賛歌",
+   "kind": "Single",
+   "date": "2000-05-24",
+   "links": []
+  },
+  {
+   "title": "80階建てエレベーターの中",
+   "kind": "Single",
+   "date": "2000-04-01",
+   "links": []
+  },
+  {
+   "title": "こんなに醜いあたしの顔をみつめないで",
+   "kind": "Single",
+   "date": "2000-01-21",
+   "links": []
+  },
+  {
+   "title": "lemon&milk",
+   "kind": "Album",
+   "date": "1999-06-19",
+   "links": []
+  },
+  {
+   "title": "キセキ",
+   "kind": "Album",
+   "date": "1999-04-21",
+   "links": []
+  },
+  {
+   "title": "アイスる。",
+   "kind": "Album",
+   "date": "1998-11-25",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%82%B2%E3%83%A6%E3%83%88%E3%83%A2%E3%83%9F"
+  }
+ ],
+ "updated": "2026-12-19",
+ "apple_tried": "2026-12-19"
+}

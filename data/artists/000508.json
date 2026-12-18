@@ -1,0 +1,545 @@
+{
+ "id": 508,
+ "name": "中嶋ユキノ",
+ "kana": "なかじま ユキノ",
+ "roma": "Yukino Nakajima",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "東京都",
+ "qid": "Q11364667",
+ "mbid": "35a81646-3103-43fd-98d2-85be638c5241",
+ "added": "2026-12-19",
+ "releases": [
+  {
+   "title": "Traveling Heart",
+   "kind": "Album",
+   "date": "2026-09-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/traveling-heart/6801091520"
+    }
+   ]
+  },
+  {
+   "title": "そよ風のように",
+   "kind": "Single",
+   "date": "2025-04-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%9D%E3%82%88%E9%A2%A8%E3%81%AE%E3%82%88%E3%81%86%E3%81%AB-single/1803175524"
+    }
+   ]
+  },
+  {
+   "title": "Can't stop this feeling!",
+   "kind": "Single",
+   "date": "2025-03-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cant-stop-this-feeling-single/1798863878"
+    }
+   ]
+  },
+  {
+   "title": "カンガルーファイター",
+   "kind": "Single",
+   "date": "2024-03-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AB%E3%83%B3%E3%82%AC%E3%83%AB%E3%83%BC%E3%83%95%E3%82%A1%E3%82%A4%E3%82%BF%E3%83%BC-single/1733459898"
+    }
+   ]
+  },
+  {
+   "title": "いつかキミと海辺の町で",
+   "kind": "Single",
+   "date": "2023-11-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%84%E3%81%A4%E3%81%8B%E3%82%AD%E3%83%9F%E3%81%A8%E6%B5%B7%E8%BE%BA%E3%81%AE%E7%94%BA%E3%81%A7-single/1714750930"
+    }
+   ]
+  },
+  {
+   "title": "新しい空の下で",
+   "kind": "EP",
+   "date": "2023-03-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/78r8JR1mRur2DClTRFsxXD"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1675024727"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SECL02689B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "好きで好きで",
+   "kind": "Single",
+   "date": "2022-07-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A5%BD%E3%81%8D%E3%81%A7%E5%A5%BD%E3%81%8D%E3%81%A7-single/1632187074"
+    }
+   ]
+  },
+  {
+   "title": "ギターケースの中の僕",
+   "kind": "EP",
+   "date": "2021-12-08",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4pWz8GWPaxp8DtqJpjJi3n"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1597035928"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SECL02659B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/275078952"
+    }
+   ]
+  },
+  {
+   "title": "リスタートライン",
+   "kind": "Single",
+   "date": "2021-10-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%AA%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88%E3%83%A9%E3%82%A4%E3%83%B3-single/1590130524"
+    }
+   ]
+  },
+  {
+   "title": "夏のせい",
+   "kind": "Single",
+   "date": "2021-07-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%8F%E3%81%AE%E3%81%9B%E3%81%84-single/1572582799"
+    }
+   ]
+  },
+  {
+   "title": "Aco Uta",
+   "kind": "EP",
+   "date": "2020-11-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/aco-uta-ep/1537406417"
+    }
+   ]
+  },
+  {
+   "title": "だれかのはなし",
+   "kind": "Single",
+   "date": "2019-11-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%A0%E3%82%8C%E3%81%8B%E3%81%AE%E3%81%AF%E3%81%AA%E3%81%97-single/1537278951"
+    }
+   ]
+  },
+  {
+   "title": "Gradation in Love",
+   "kind": "Album",
+   "date": "2018-10-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4bFZ830KPXwWixWuHrMzNL"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1537257782"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/151844632"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/144563410"
+    }
+   ]
+  },
+  {
+   "title": "最後の恋",
+   "kind": "Single",
+   "date": "2018-09-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%9C%80%E5%BE%8C%E3%81%AE%E6%81%8B-single/1537276635"
+    }
+   ]
+  },
+  {
+   "title": "空色のゆめ",
+   "kind": "Album",
+   "date": "2017-08-09",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0XCGQcpoOtKeHT2RIUwh08"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1538259976"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/151830182"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/144591850"
+    }
+   ]
+  },
+  {
+   "title": "N.Y.",
+   "kind": "Album",
+   "date": "2016-08-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/n-y/1537255711"
+    }
+   ]
+  },
+  {
+   "title": "サヨナラが言える日まで",
+   "kind": "EP",
+   "date": "2012-03-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B5%E3%83%A8%E3%83%8A%E3%83%A9%E3%81%8C%E8%A8%80%E3%81%88%E3%82%8B%E6%97%A5%E3%81%BE%E3%81%A7-ep/509143789"
+    }
+   ]
+  },
+  {
+   "title": "Dear...",
+   "kind": "Album",
+   "date": "2012-03-21",
+   "links": []
+  },
+  {
+   "title": "桜ひとひら スペシャルエディション",
+   "kind": "EP",
+   "date": "2011-10-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%A1%9C%E3%81%B2%E3%81%A8%E3%81%B2%E3%82%89-%E3%82%B9%E3%83%9A%E3%82%B7%E3%83%A3%E3%83%AB%E3%82%A8%E3%83%87%E3%82%A3%E3%82%B7%E3%83%A7%E3%83%B3-ep/468870843"
+    }
+   ]
+  },
+  {
+   "title": "桜ひとひら",
+   "kind": "Single",
+   "date": "2011-03-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%A1%9C%E3%81%B2%E3%81%A8%E3%81%B2%E3%82%89-single/421996252"
+    }
+   ]
+  },
+  {
+   "title": "Aishiteru No Kotoba",
+   "kind": "EP",
+   "date": "2010-11-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/aishiteru-no-kotoba-ep/406937979"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051744fabcf64bcff8b8cd6b71aac",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.nakajimayukino.com"
+  },
+  {
+   "type": "blog",
+   "url": "http://blog.nakajima-yukino.com/"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/nakajima-yukino/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/NakajimaYukino"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/nakajima_yukino/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/NakajimaYukino.OfficialPage"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/5ieMKd7enW929uZdZgExkj"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/379021797"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%B6%8B%E3%83%A6%E3%82%AD%E3%83%8E"
+  }
+ ],
+ "updated": "2026-12-19",
+ "tracks": {
+  "6801091520": [
+   "こころトラベル",
+   "カンガルーファイター",
+   "Can't stop this feeling!",
+   "あとほんの少しだけ",
+   "夕日のひと滴",
+   "いつかキミと海辺の町で",
+   "洗い物担当くん",
+   "柊の詩",
+   "好きで好きで(2026 Version)",
+   "夏のせい(2026 Version)",
+   "消えないニキビ",
+   "終わりのない旅",
+   "そよ風のように"
+  ],
+  "1803175524": [
+   "そよ風のように"
+  ],
+  "1798863878": [
+   "Can't stop this feeling!"
+  ],
+  "1733459898": [
+   "カンガルーファイター"
+  ],
+  "1714750930": [
+   "いつかキミと海辺の町で"
+  ],
+  "1675024727": [
+   "はじまりの鐘",
+   "なんでなの!?",
+   "誰かにそっと",
+   "虹",
+   "All or Nothing",
+   "新しい空の下で"
+  ],
+  "1632187074": [
+   "好きで好きで"
+  ],
+  "1597035928": [
+   "ギターケースの中の僕",
+   "リスタートライン",
+   "時がたっても",
+   "ピアニシモ"
+  ],
+  "1590130524": [
+   "リスタートライン"
+  ],
+  "1572582799": [
+   "夏のせい"
+  ],
+  "1537406417": [
+   "そばにいるから",
+   "斜め45度",
+   "恋模様",
+   "願い文字",
+   "大丈夫は大丈夫じゃない",
+   "だれかのはなし"
+  ],
+  "1537278951": [
+   "だれかのはなし"
+  ],
+  "1537257782": [
+   "Magenta Skyline",
+   "もう二度と",
+   "冬になると",
+   "1分1秒",
+   "恋模様",
+   "最後の恋",
+   "大丈夫は大丈夫じゃない",
+   "僕はボク",
+   "キミに贈る歌",
+   "夢の中で Merry Christmas",
+   "お・ふくろうママの歌"
+  ],
+  "1537276635": [
+   "最後の恋"
+  ],
+  "1538259976": [
+   "Love and Dreams",
+   "HAPPINESS",
+   "伝わんないと意味がない",
+   "ビールとカーネーション",
+   "左手で書いたラブレター",
+   "STEP UP",
+   "桜ひとひら",
+   "キラキラ",
+   "願い文字",
+   "てがみ",
+   "夢のとびら",
+   "わたしのはなし"
+  ],
+  "1537255711": [
+   "September Dream",
+   "雨降りフラレ",
+   "斜め45度",
+   "そばにいるから",
+   "大好きって言えば良かった",
+   "朝がくれば",
+   "助手席",
+   "ALL FOR ONE",
+   "月灯り",
+   "夜はこれから (N.Y. Version)",
+   "時計の針",
+   "Starting Over",
+   "アイシテルの言葉"
+  ],
+  "509143789": [
+   "サヨナラが言える日まで",
+   "キミに贈る歌",
+   "そばにいるから",
+   "月灯り"
+  ],
+  "468870843": [
+   "桜ひとひら",
+   "助手席",
+   "Dear...",
+   "だいじょうぶ"
+  ],
+  "421996252": [
+   "桜ひとひら",
+   "桜ひとひら~vocal & piano ver.~"
+  ],
+  "406937979": [
+   "アイシテルの言葉",
+   "斜め45度",
+   "アイシテルの言葉~piano & vocal ver.~",
+   "斜め45度~piano & vocal ver.~"
+  ]
+ },
+ "album_names": {
+  "6801091520": "",
+  "1803175524": "そよ風のように",
+  "1798863878": "",
+  "1733459898": "カンガルーファイター",
+  "1714750930": "いつかキミと海辺の町で",
+  "1675024727": "新しい空の下で",
+  "1632187074": "好きで好きで",
+  "1597035928": "ギターケースの中の僕",
+  "1590130524": "リスタートライン",
+  "1572582799": "夏のせい",
+  "1537406417": "アコうた",
+  "1537278951": "だれかのはなし",
+  "1537257782": "",
+  "1537276635": "最後の恋",
+  "1538259976": "空色のゆめ",
+  "1537255711": "",
+  "509143789": "サヨナラが言える日まで",
+  "468870843": "桜ひとひら スペシャルエディション",
+  "421996252": "桜ひとひら",
+  "406937979": "アイシテルの言葉"
+ },
+ "bands": [],
+ "credits": {
+  "works": {},
+  "songs": {
+   "アイシテルの言葉プロモーションビデオ": {
+    "作曲": [
+     "中嶋ユキノ"
+    ],
+    "作詞": [
+     "中嶋ユキノ"
+    ]
+   },
+   "アイシテルの言葉": {
+    "編曲": [
+     "向谷倶楽部",
+     "山川恵津子"
+    ],
+    "エンジニア": [
+     "渡辺久之"
+    ],
+    "録音": [
+     "佐藤宏章"
+    ],
+    "作曲": [
+     "中嶋ユキノ"
+    ],
+    "作詞": [
+     "中嶋ユキノ"
+    ]
+   },
+   "斜め45度": {
+    "編曲": [
+     "向谷倶楽部",
+     "山川恵津子"
+    ],
+    "エンジニア": [
+     "渡辺久之"
+    ],
+    "録音": [
+     "佐藤宏章"
+    ],
+    "作曲": [
+     "中嶋ユキノ"
+    ],
+    "作詞": [
+     "中嶋ユキノ"
+    ]
+   },
+   "ギターケースの中の僕": {
+    "作曲": [
+     "浜田省吾",
+     "中嶋ユキノ"
+    ],
+    "作詞": [
+     "中嶋ユキノ"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "中嶋ユキノ": "35a81646-3103-43fd-98d2-85be638c5241",
+  "向谷倶楽部": "2a628b60-ba55-4cc4-adfa-9b3ae8624fa3",
+  "渡辺久之": "22934c0c-4778-4fb7-8767-2049f136ecb1",
+  "山川恵津子": "2ff5a788-544e-4c00-b21c-f1fc188e9b4a",
+  "佐藤宏章": "44e190ba-0adb-4c79-adc2-96526389c228",
+  "浜田省吾": "530591a7-33c7-4515-9b1b-2926c76ec0d1"
+ },
+ "credits_tried": "2026-12-19"
+}

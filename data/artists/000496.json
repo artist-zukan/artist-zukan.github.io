@@ -1,0 +1,70 @@
+{
+ "id": 496,
+ "name": "まつきあゆむ",
+ "kana": "まつきあゆむ",
+ "roma": "Ayumu Matsuki",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "茨城県",
+ "qid": "Q11278397",
+ "mbid": "af0906d1-c59e-48f7-9278-81ee121d99f9",
+ "added": "2026-12-19",
+ "releases": [
+  {
+   "title": "まつきあゆむ",
+   "kind": "Album",
+   "date": "2008-05-21",
+   "links": []
+  },
+  {
+   "title": "夕暮れの現代音楽",
+   "kind": "Album",
+   "date": "2007-06-06",
+   "links": []
+  },
+  {
+   "title": "Distortion",
+   "kind": "Album",
+   "date": "2006-09-06",
+   "links": []
+  },
+  {
+   "title": "自宅録音",
+   "kind": "Album",
+   "date": "2005-05-11",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://matsukiayumu.com/"
+  },
+  {
+   "type": "blog",
+   "url": "http://d.hatena.ne.jp/matsukiayumu/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/matsukiayumu"
+  },
+  {
+   "type": "soundcloud",
+   "url": "https://soundcloud.com/matsukiayumu"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%81%BE%E3%81%A4%E3%81%8D%E3%81%82%E3%82%86%E3%82%80"
+  }
+ ],
+ "updated": "2026-12-19",
+ "apple_tried": "2026-12-19",
+ "bands": [],
+ "credits": {
+  "works": {},
+  "songs": {}
+ },
+ "credit_ids": {},
+ "credits_tried": "2026-12-19"
+}

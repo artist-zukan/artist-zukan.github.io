@@ -1,0 +1,29 @@
+{
+ "id": 505,
+ "name": "ふじろう",
+ "kana": "ふじろう",
+ "roma": "Fujiro",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q11277090",
+ "mbid": "750f37bb-b532-4c94-810b-bb30a2530be7",
+ "added": "2026-12-19",
+ "releases": [
+  {
+   "title": "I’M IN LOVE",
+   "kind": "Album",
+   "date": "1980-10-25",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%81%B5%E3%81%98%E3%82%8D%E3%81%86"
+  }
+ ],
+ "updated": "2026-12-19",
+ "apple_tried": "2026-12-19"
+}

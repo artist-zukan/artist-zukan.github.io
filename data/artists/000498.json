@@ -1,0 +1,105 @@
+{
+ "id": 498,
+ "name": "永野希",
+ "kana": null,
+ "roma": "Nozomi Nagano",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q18382925",
+ "mbid": "b97c0759-a11b-4044-84d0-2b02d9c0711d",
+ "added": "2026-12-19",
+ "releases": [
+  {
+   "title": "LIVE A HAPPY LIFE!",
+   "kind": "EP",
+   "date": "2014-12-28",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://nonchan.jpn.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/nonchachacha"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/nonnonchachacha/"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E6%B0%B8%E9%87%8E%E5%B8%8C"
+  }
+ ],
+ "updated": "2026-12-19",
+ "apple_tried": "2026-12-19",
+ "bands": [
+  {
+   "name": "Little Non",
+   "mbid": "78d3358a-b93f-4f0c-9cb9-7ec159e40069",
+   "member": true,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {},
+  "songs": {
+   "ありのままじゃいられない": {
+    "編曲": [
+     "Haraddy"
+    ],
+    "作曲": [
+     "ノゾミ"
+    ],
+    "作詞": [
+     "ノゾミ"
+    ]
+   },
+   "つぶやきひとつぶ": {
+    "編曲": [
+     "Haraddy"
+    ],
+    "作曲": [
+     "ノゾミ"
+    ],
+    "作詞": [
+     "ノゾミ"
+    ]
+   },
+   "pupillove": {
+    "編曲": [
+     "Little Non"
+    ],
+    "作曲": [
+     "Little Non"
+    ],
+    "作詞": [
+     "Little Non"
+    ]
+   },
+   "native": {
+    "編曲": [
+     "Haraddy"
+    ],
+    "作曲": [
+     "桃井はるこ"
+    ],
+    "作詞": [
+     "桃井はるこ"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "Haraddy": "7e8b1f71-de35-49fa-931c-44cf8b5eccc0",
+  "ノゾミ": "b97c0759-a11b-4044-84d0-2b02d9c0711d",
+  "Little Non": "78d3358a-b93f-4f0c-9cb9-7ec159e40069",
+  "桃井はるこ": "894b0559-6100-4cb2-97f9-b528344cf903"
+ },
+ "credits_tried": "2026-12-19"
+}

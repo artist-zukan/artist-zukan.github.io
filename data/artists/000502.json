@@ -1,0 +1,96 @@
+{
+ "id": 502,
+ "name": "オオタユキ",
+ "kana": "おおたゆき",
+ "roma": "Yuki Ota",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "宮城県",
+ "qid": "Q11291770",
+ "mbid": "d02b029e-2e99-4b1d-8280-0791b721f9dc",
+ "added": "2026-12-19",
+ "releases": [
+  {
+   "title": "陽だまりのブルース",
+   "kind": "Album",
+   "date": "2008-04-16",
+   "links": []
+  },
+  {
+   "title": "peace",
+   "kind": "Album",
+   "date": "2007-05-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/peace/1292158138"
+    }
+   ]
+  },
+  {
+   "title": "マングローブ",
+   "kind": "Album",
+   "date": "2005-12-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%9E%E3%83%B3%E3%82%B0%E3%83%AD%E3%83%BC%E3%83%96/160536258"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "x",
+   "url": "https://x.com/yukiutai"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/160536264"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%82%AA%E3%82%BF%E3%83%A6%E3%82%AD"
+  }
+ ],
+ "updated": "2026-12-19",
+ "apple_tried": "2026-12-19",
+ "apple_ids": [
+  160536264
+ ],
+ "tracks": {
+  "1292158138": [
+   "フラット",
+   "レター",
+   "傘唄",
+   "こころね",
+   "メリー",
+   "カラス",
+   "サムテンダネス",
+   "鰯雲"
+  ],
+  "160536258": [
+   "ジータ",
+   "小さな恋人",
+   "夏の終わり",
+   "景色と人",
+   "ミュウジックレインボウ",
+   "糸",
+   "ぼくもノエル",
+   "ひとつ",
+   "ジータ (アコースティックバージョン)"
+  ]
+ },
+ "album_names": {
+  "1292158138": "",
+  "160536258": "マングローブ"
+ },
+ "bands": [],
+ "credits": {
+  "works": {},
+  "songs": {}
+ },
+ "credit_ids": {},
+ "credits_tried": "2026-12-19"
+}

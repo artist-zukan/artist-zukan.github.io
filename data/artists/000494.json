@@ -1,0 +1,129 @@
+{
+ "id": 494,
+ "added": "2026-12-19",
+ "genres": [
+  "ssw"
+ ],
+ "aka": [
+  "Koichi Kanada"
+ ],
+ "works": [
+  "Beyond Imagination",
+  "証明",
+  "Passion"
+ ],
+ "apple_ids": [
+  1475054294
+ ],
+ "submitted_links": [
+  {
+   "type": "x",
+   "url": "https://x.com/koichi_1216"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/koichi_1216/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/c/niziiro_inco/"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/0llLDLL9FihadFRyhz99t2"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1475054294"
+  },
+  {
+   "type": "official",
+   "url": "https://www.tunecore.co.jp/artists/koichi_k"
+  }
+ ],
+ "fixed": {
+  "name": "カナダコウイチ",
+  "kana": "かなだ こういち"
+ },
+ "name": "カナダコウイチ",
+ "kana": "かなだ こういち",
+ "releases": [
+  {
+   "title": "Beyond Imagination",
+   "kind": "Single",
+   "date": "2026-02-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/beyond-imagination-single/1873202974"
+    }
+   ]
+  },
+  {
+   "title": "証明",
+   "kind": "Single",
+   "date": "2019-10-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%A8%BC%E6%98%8E-single/1484758523"
+    }
+   ]
+  },
+  {
+   "title": "Passion",
+   "kind": "Single",
+   "date": "2019-08-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/passion-single/1475062127"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f563ba1f5fa836208d7e063e",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://www.tunecore.co.jp/artists/koichi_k"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/koichi_1216"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/koichi_1216/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/c/niziiro_inco/"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/0llLDLL9FihadFRyhz99t2"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1475054294"
+  }
+ ],
+ "updated": "2026-12-19",
+ "tracks": {
+  "1873202974": [
+   "可能性"
+  ],
+  "1484758523": [
+   "証明"
+  ],
+  "1475062127": [
+   "Passion"
+  ]
+ },
+ "album_names": {
+  "1873202974": "可能性",
+  "1484758523": "証明",
+  "1475062127": ""
+ }
+}

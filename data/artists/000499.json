@@ -1,0 +1,57 @@
+{
+ "id": 499,
+ "name": "磯崎健史",
+ "kana": "いそざき たけし",
+ "roma": "Takeshi Isozaki",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "神奈川県",
+ "qid": "Q18459197",
+ "mbid": "36d06f31-b512-4ecc-ad71-67b3f47dc77c",
+ "added": "2026-12-19",
+ "releases": [
+  {
+   "title": "Love Days〜あの頃ぼくらは恋しかなかった〜",
+   "kind": "Album",
+   "date": "2003-03-26",
+   "links": []
+  },
+  {
+   "title": "ナフタリン少年",
+   "kind": "Album",
+   "date": "2002-04-24",
+   "links": []
+  },
+  {
+   "title": "太陽の照らす街",
+   "kind": "Single",
+   "date": "2002-03-27",
+   "links": []
+  },
+  {
+   "title": "完璧な恋に堕ちなさい",
+   "kind": "Single",
+   "date": "2002-01-30",
+   "links": []
+  },
+  {
+   "title": "DASH",
+   "kind": "Single",
+   "date": "2001-09-21",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "x",
+   "url": "https://x.com/isozaki_takeshi"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E7%A3%AF%E5%B4%8E%E5%81%A5%E5%8F%B2"
+  }
+ ],
+ "updated": "2026-12-19",
+ "apple_tried": "2026-12-19"
+}
