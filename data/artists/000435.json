@@ -16,7 +16,14 @@
  },
  "name": "堤春乃",
  "kana": "つつみ はるの",
- "releases": [],
+ "releases": [
+  {
+   "title": "残された者",
+   "kind": "Single",
+   "date": "2019-02-26",
+   "links": []
+  }
+ ],
  "links": [
   {
    "type": "ameblo",
@@ -31,5 +38,14 @@
   "季節のメロディ",
   "day by day"
  ],
- "apple_ids": []
+ "apple_ids": [],
+ "extra_works": [
+  {
+   "title": "残された者",
+   "kind": "Single",
+   "date": "2019-02-26",
+   "links": []
+  }
+ ],
+ "apple_tried": "2026-12-18"
 }

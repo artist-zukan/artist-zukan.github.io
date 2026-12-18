@@ -38,5 +38,43 @@
  ],
  "updated": "2026-12-17",
  "apple_tried": "2026-12-17",
- "deezer_tried": "2026-12-17"
+ "deezer_tried": "2026-12-17",
+ "bands": [],
+ "credits": {
+  "works": {},
+  "songs": {
+   "skatmandu": {
+    "プロデュース": [
+     "Phil Earle"
+    ],
+    "作曲": [
+     "Phil Earle"
+    ]
+   },
+   "depthcharge": {
+    "プロデュース": [
+     "Pearl"
+    ],
+    "作詞・作曲": [
+     "Phil Earle"
+    ]
+   },
+   "suckmyphatone": {
+    "プロデュース": [
+     "Phil Earle",
+     "Martin Lee-Stephenson"
+    ],
+    "作曲": [
+     "Phil Earle",
+     "Martin Lee-Stephenson"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "Phil Earle": "1af12ac8-d835-4b5d-a321-0901540411df",
+  "Pearl": "1320c042-6377-42cc-b9a1-39c933dfd763",
+  "Martin Lee-Stephenson": "ffbef886-297d-468f-ad0b-485ba58d711b"
+ },
+ "credits_tried": "2026-12-18"
 }

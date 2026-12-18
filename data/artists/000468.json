@@ -27,5 +27,19 @@
  ],
  "updated": "2026-12-18",
  "apple_tried": "2026-12-18",
- "deezer_tried": "2026-12-18"
+ "deezer_tried": "2026-12-18",
+ "bands": [
+  {
+   "name": "稲村一志と第一巻第百章",
+   "mbid": "2efe36ed-bde0-4d56-af3f-3ee0df15e3bc",
+   "member": true,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {},
+  "songs": {}
+ },
+ "credit_ids": {},
+ "credits_tried": "2026-12-18"
 }
