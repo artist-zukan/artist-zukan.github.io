@@ -26,5 +26,118 @@
  ],
  "updated": "2026-12-17",
  "deezer_tried": "2026-12-16",
- "apple_tried": "2026-12-17"
+ "apple_tried": "2026-12-17",
+ "bands": [
+  {
+   "name": "Bank Band",
+   "mbid": "9f88c846-7248-4fac-be8a-5d728bb95cd8",
+   "member": true,
+   "ended": false
+  },
+  {
+   "name": "Mr.Children",
+   "mbid": "27f0af0e-4d1f-4808-a58b-090e400dcc43",
+   "member": true,
+   "ended": false
+  },
+  {
+   "name": "POSSESSION=80.2 POR CENTO",
+   "mbid": "6c25ac2f-2c9f-4cbb-82b8-8018c39777d3",
+   "member": true,
+   "ended": false
+  },
+  {
+   "name": "Reborn‐Art Session",
+   "mbid": "b14505cf-040f-4c3b-aa6d-5ac441821311",
+   "member": true,
+   "ended": false
+  },
+  {
+   "name": "ウカスカジー",
+   "mbid": "60b06a12-20ea-469d-aba0-8d509f1d9e76",
+   "member": true,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {},
+  "songs": {
+   "手を出すなremixedbyyukihirofukutomi": {
+    "プロデュース": [
+     "小林武史"
+    ],
+    "作詞・作曲": [
+     "GAKU‐MC",
+     "桜井和寿"
+    ]
+   },
+   "リボン": {
+    "作曲": [
+     "NARGO"
+    ],
+    "作詞": [
+     "谷中敦"
+    ]
+   },
+   "hanabi": {
+    "作曲": [
+     "桜井和寿"
+    ],
+    "作詞": [
+     "桜井和寿"
+    ]
+   },
+   "新しいyes": {
+    "作曲": [
+     "小林武史"
+    ],
+    "作詞": [
+     "小林武史"
+    ]
+   },
+   "手を出すな": {
+    "プロデュース": [
+     "小林武史"
+    ],
+    "作詞・作曲": [
+     "GAKU‐MC",
+     "桜井和寿"
+    ]
+   },
+   "月夜のハイウェイドライブ": {
+    "作曲": [
+     "仲井戸麗市"
+    ],
+    "作詞": [
+     "仲井戸麗市"
+    ]
+   },
+   "リボン2020remaster": {
+    "作曲": [
+     "NARGO"
+    ],
+    "作詞": [
+     "谷中敦"
+    ]
+   },
+   "手を出すなremixedbyajapai": {
+    "プロデュース": [
+     "小林武史"
+    ],
+    "作詞・作曲": [
+     "GAKU‐MC",
+     "桜井和寿"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "小林武史": "e69a992e-8225-4ed8-8e3a-69f15d392ea6",
+  "GAKU‐MC": "610bc3ff-926c-4cc8-93c1-99bc4778a5f9",
+  "桜井和寿": "d25157cc-4d7b-4c03-b7ae-d175bfc0e777",
+  "NARGO": "8c1d6c97-5311-40a3-b606-d9c237945aaa",
+  "谷中敦": "33266333-56e9-474e-8994-bd6e741028f2",
+  "仲井戸麗市": "e7805802-e95b-47e5-ab02-5930f6f4cdd5"
+ },
+ "credits_tried": "2026-12-18"
 }

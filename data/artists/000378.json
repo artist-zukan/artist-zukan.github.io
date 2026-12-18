@@ -74,5 +74,91 @@
  "album_names": {
   "1445887468": ""
  },
- "deezer_tried": "2026-12-17"
+ "deezer_tried": "2026-12-17",
+ "bands": [
+  {
+   "name": "JUSTICE LEAGUE PROJECT",
+   "mbid": "18e2570d-07d3-4484-abd6-dd0e63977799",
+   "member": true,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {},
+  "songs": {
+   "sugarshack": {
+    "作曲": [
+     "DJ HAL",
+     "Hiro",
+     "UTA"
+    ],
+    "作詞": [
+     "ARATA",
+     "HI-D",
+     "Hiro",
+     "今村怜央",
+     "TAKANORI",
+     "YUTAKA"
+    ]
+   },
+   "yousaidyoudid": {
+    "作曲": [
+     "HI-D",
+     "日之内エミ",
+     "中野定博"
+    ],
+    "作詞": [
+     "HI-D",
+     "日之内エミ"
+    ]
+   },
+   "モノローグ": {
+    "作曲": [
+     "小森田実"
+    ],
+    "作詞": [
+     "秋元康"
+    ]
+   },
+   "milkyway": {
+    "ミックス": [
+     "Squid ink"
+    ],
+    "プロデュース": [
+     "Noconoco"
+    ],
+    "録音": [
+     "Noconoco"
+    ],
+    "作曲": [
+     "HI-D",
+     "Noconoco"
+    ],
+    "作詞": [
+     "GIPPER",
+     "HI-D",
+     "SKRYU"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "DJ HAL": "a1770632-16cc-43ab-a25a-58b919e95f08",
+  "Hiro": "8499b05c-4d75-406f-a987-84514af2a576",
+  "UTA": "09844bcc-0b32-479f-84f9-9410e32153e7",
+  "ARATA": "b1656f8d-2b63-473d-9c9b-7e0d52701602",
+  "HI-D": "c3a89a41-d22d-44ca-b3c2-5bb20e117c8b",
+  "今村怜央": "12e5416e-217d-4e91-83b4-4c19f370c49b",
+  "TAKANORI": "57145aa7-3b50-448a-83b5-3758dc7f496b",
+  "YUTAKA": "f9893479-a94a-4faa-b105-542ba02bb054",
+  "日之内エミ": "7ece6302-3210-4a82-9703-1726de9499b5",
+  "中野定博": "56ff57ab-0bd8-4f85-aa15-f52e3e2f90b9",
+  "小森田実": "bb504ca7-baf3-4032-ba0b-b90a7747cf45",
+  "秋元康": "de7d12ef-2b9e-4573-9547-71cd58d5893c",
+  "Squid ink": "8f5cb13c-8e6b-4cd8-8c93-31a7faefe0af",
+  "Noconoco": "d3437cc9-de2b-4be9-be3a-cedabbf9c99d",
+  "GIPPER": "2c7fb395-abd6-4d19-8863-90f40dd07776",
+  "SKRYU": "a243b1b7-312e-4b49-9c4a-9a53dce4418f"
+ },
+ "credits_tried": "2026-12-18"
 }

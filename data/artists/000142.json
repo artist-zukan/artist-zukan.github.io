@@ -80,6 +80,10 @@
    "date": "2023-11-20",
    "links": [
     {
+     "type": "shop",
+     "url": "https://hiyatsukin.booth.pm/items/5120802"
+    },
+    {
      "type": "apple",
      "url": "https://music.apple.com/jp/album/maple-leaf-box-ii/1723136280"
     }
@@ -90,6 +94,10 @@
    "kind": "Album",
    "date": "2022-12-30",
    "links": [
+    {
+     "type": "shop",
+     "url": "https://booth.pm/ja/items/4430518"
+    },
     {
      "type": "apple",
      "url": "https://music.apple.com/jp/album/%E8%8A%B1%E6%9E%AF%E3%82%8C%E3%81%AE%E9%AD%94%E5%A5%B3-ep/1678953675"
@@ -1252,7 +1260,7 @@
    "links": []
   }
  ],
- "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174f0888f0c9808968e8cb601bb",
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174f0888f0c9808968e8cb601bb",
  "links": [
   {
    "type": "official",
@@ -1295,7 +1303,7 @@
    "url": "https://ja.wikipedia.org/wiki/%E9%9C%9C%E6%9C%88%E3%81%AF%E3%82%8B%E3%81%8B"
   }
  ],
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "deezer_tried": "2026-12-16",
  "deezer_id": 5471587,
  "jp_titles": {

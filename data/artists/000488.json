@@ -1,0 +1,538 @@
+{
+ "id": 488,
+ "added": "2026-12-18",
+ "genres": [
+  "ssw"
+ ],
+ "works": [
+  "君が好きなのです",
+  "I'm always here",
+  "夏はミラージュ"
+ ],
+ "submitted_links": [
+  {
+   "type": "x",
+   "url": "https://x.com/singer_MIZUKA36"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/sgmk_3682/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/@mizuka941"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@singer_mizuka36"
+  },
+  {
+   "type": "official",
+   "url": "https://www.crave-entertainment.com/team/mizuka"
+  }
+ ],
+ "fixed": {
+  "name": "MIZUKA",
+  "kana": "みずか",
+  "pref": "静岡県"
+ },
+ "name": "MIZUKA",
+ "kana": "みずか",
+ "pref": "静岡県",
+ "apple_ids": [
+  1628993708
+ ],
+ "releases": [
+  {
+   "title": "True and Apple",
+   "kind": "Single",
+   "date": "2026-12-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/true-and-apple-single/6836288150"
+    }
+   ]
+  },
+  {
+   "title": "Summer Memories",
+   "kind": "Single",
+   "date": "2026-07-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/summer-memories-single/6788352602"
+    }
+   ]
+  },
+  {
+   "title": "Summer Is Mirage",
+   "kind": "Single",
+   "date": "2026-07-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/summer-is-mirage-single/6788115999"
+    }
+   ]
+  },
+  {
+   "title": "Summer Beautiful",
+   "kind": "Single",
+   "date": "2026-07-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/summer-beautiful-single/6787599945"
+    }
+   ]
+  },
+  {
+   "title": "Echo",
+   "kind": "Single",
+   "date": "2025-11-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/echo-single/1848081226"
+    }
+   ]
+  },
+  {
+   "title": "Bottidatte (feat. LeoLooP)",
+   "kind": "Single",
+   "date": "2025-10-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bottidatte-feat-leoloop-single/1843262434"
+    }
+   ]
+  },
+  {
+   "title": "Sunflower",
+   "kind": "Single",
+   "date": "2025-07-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sunflower-single/1827638726"
+    }
+   ]
+  },
+  {
+   "title": "Queen Bee (Self Cober)",
+   "kind": "Single",
+   "date": "2025-05-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/queen-bee-self-cober-single/1812166206"
+    }
+   ]
+  },
+  {
+   "title": "Invincible Girl",
+   "kind": "Single",
+   "date": "2025-04-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/invincible-girl-single/1808222700"
+    }
+   ]
+  },
+  {
+   "title": "Make On Pace",
+   "kind": "Single",
+   "date": "2025-01-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/make-on-pace-single/1789500758"
+    }
+   ]
+  },
+  {
+   "title": "Melty Heart",
+   "kind": "Single",
+   "date": "2024-12-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/melty-heart-single/1787230952"
+    }
+   ]
+  },
+  {
+   "title": "Let Me Sing!",
+   "kind": "Single",
+   "date": "2024-12-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/let-me-sing-single/1787237581"
+    }
+   ]
+  },
+  {
+   "title": "Isso",
+   "kind": "Single",
+   "date": "2024-12-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/isso-single/1787231281"
+    }
+   ]
+  },
+  {
+   "title": "Fun!!Fun!!Fun!!",
+   "kind": "Single",
+   "date": "2024-12-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fun-fun-fun-single/1787231315"
+    }
+   ]
+  },
+  {
+   "title": "That's Good!!",
+   "kind": "Single",
+   "date": "2024-11-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/thats-good-single/1778811082"
+    }
+   ]
+  },
+  {
+   "title": "My Dear",
+   "kind": "Single",
+   "date": "2024-07-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/my-dear-single/1756863788"
+    }
+   ]
+  },
+  {
+   "title": "The Younger Law",
+   "kind": "Single",
+   "date": "2024-06-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-younger-law-single/1751492540"
+    }
+   ]
+  },
+  {
+   "title": "Mezame",
+   "kind": "Single",
+   "date": "2024-05-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mezame-single/1745695439"
+    }
+   ]
+  },
+  {
+   "title": "Uragaeshi (Self Cover)",
+   "kind": "Single",
+   "date": "2023-07-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/uragaeshi-self-cover-single/1714776627"
+    }
+   ]
+  },
+  {
+   "title": "Summer Lover (feat. Rivolegg)",
+   "kind": "Single",
+   "date": "2023-07-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/summer-lover-feat-rivolegg-single/1701737101"
+    }
+   ]
+  },
+  {
+   "title": "Last Message",
+   "kind": "Single",
+   "date": "2023-07-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/last-message-single/1709776446"
+    }
+   ]
+  },
+  {
+   "title": "Ato1cm",
+   "kind": "Single",
+   "date": "2023-06-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ato1cm-single/1692510639"
+    }
+   ]
+  },
+  {
+   "title": "I'm Drank You",
+   "kind": "Single",
+   "date": "2023-05-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/im-drank-you-single/1687666396"
+    }
+   ]
+  },
+  {
+   "title": "To You",
+   "kind": "Single",
+   "date": "2023-04-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/to-you-single/1681765326"
+    }
+   ]
+  },
+  {
+   "title": "Girls!!",
+   "kind": "Single",
+   "date": "2023-04-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/girls-single/1681777612"
+    }
+   ]
+  },
+  {
+   "title": "I'm Always Here",
+   "kind": "Single",
+   "date": "2023-03-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/im-always-here-single/1676723302"
+    }
+   ]
+  },
+  {
+   "title": "I Love You",
+   "kind": "Single",
+   "date": "2023-02-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-love-you-single/1671386117"
+    }
+   ]
+  },
+  {
+   "title": "I Am I",
+   "kind": "Single",
+   "date": "2023-01-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-am-i-single/1665412631"
+    }
+   ]
+  },
+  {
+   "title": "きっと輝ける",
+   "kind": "Single",
+   "date": "2022-07-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%8D%E3%81%A3%E3%81%A8%E8%BC%9D%E3%81%91%E3%82%8B-single/1634949415"
+    }
+   ]
+  },
+  {
+   "title": "Magic Hour",
+   "kind": "Single",
+   "date": "2022-06-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/magic-hour-single/1629049152"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "https://www.crave-entertainment.com/team/mizuka"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/singer_MIZUKA36"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/sgmk_3682/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@singer_mizuka36"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/@mizuka941"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1628993708"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/342737"
+  }
+ ],
+ "updated": "2026-12-18",
+ "tracks": {
+  "6836288150": [
+   "本音とりんご"
+  ],
+  "6788352602": [
+   "夏はミラージュ",
+   "夏が、落ちた (first take ver.)",
+   "Summer Beautiful"
+  ],
+  "6788115999": [
+   "夏はミラージュ"
+  ],
+  "6787599945": [
+   "Summer Beautiful"
+  ],
+  "1848081226": [
+   "Echo"
+  ],
+  "1843262434": [
+   "ボッチだって (feat. LeoLooP)"
+  ],
+  "1827638726": [
+   "Sunflower"
+  ],
+  "1812166206": [
+   "Queen Bee (self cober)"
+  ],
+  "1808222700": [
+   "無敵ガール"
+  ],
+  "1789500758": [
+   "MAKE ON PACE"
+  ],
+  "1787230952": [
+   "Melty heart"
+  ],
+  "1787237581": [
+   "LET ME SING!"
+  ],
+  "1787231281": [
+   "いっそ"
+  ],
+  "1787231315": [
+   "FUN!!FUN!!FUN!!"
+  ],
+  "1778811082": [
+   "That's GOOD!!"
+  ],
+  "1756863788": [
+   "My dear"
+  ],
+  "1751492540": [
+   "年下の掟"
+  ],
+  "1745695439": [
+   "目覚め"
+  ],
+  "1714776627": [
+   "裏返し(Self cover)"
+  ],
+  "1701737101": [
+   "Summer Lover (feat. リヴォルエッグ)"
+  ],
+  "1709776446": [
+   "Last message"
+  ],
+  "1692510639": [
+   "あと1cm"
+  ],
+  "1687666396": [
+   "I'm drank you"
+  ],
+  "1681765326": [
+   "To You"
+  ],
+  "1681777612": [
+   "GIRLS!!"
+  ],
+  "1676723302": [
+   "I'm always here"
+  ],
+  "1671386117": [
+   "君が好きなのです"
+  ],
+  "1665412631": [
+   "I am I"
+  ],
+  "1634949415": [
+   "きっと輝ける"
+  ],
+  "1629049152": [
+   "magic hour"
+  ]
+ },
+ "album_names": {
+  "6836288150": "本音とりんご",
+  "6788352602": "",
+  "6788115999": "夏はミラージュ",
+  "6787599945": "",
+  "1848081226": "",
+  "1843262434": "ボッチだって (feat. LeoLooP)",
+  "1827638726": "",
+  "1812166206": "",
+  "1808222700": "無敵ガール",
+  "1789500758": "",
+  "1787230952": "",
+  "1787237581": "",
+  "1787231281": "いっそ",
+  "1787231315": "",
+  "1778811082": "",
+  "1756863788": "",
+  "1751492540": "年下の掟",
+  "1745695439": "目覚め",
+  "1714776627": "裏返し(Self cover)",
+  "1701737101": "Summer Lover (feat. リヴォルエッグ)",
+  "1709776446": "",
+  "1692510639": "あと1cm",
+  "1687666396": "",
+  "1681765326": "",
+  "1681777612": "",
+  "1676723302": "",
+  "1671386117": "君が好きなのです",
+  "1665412631": "",
+  "1634949415": "きっと輝ける",
+  "1629049152": ""
+ },
+ "deezer_tried": "2026-12-18",
+ "deezer_id": 342737,
+ "jp_titles": {},
+ "icon": "https://cdn-images.dzcdn.net/images/artist/8e68ad546fd6a9d363f582bb8cce71c4/250x250-000000-80-0-0.jpg"
+}
