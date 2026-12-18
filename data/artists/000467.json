@@ -111,6 +111,10 @@
    "url": "https://music.apple.com/jp/artist/144723261"
   },
   {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/1326271"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E3%81%82%E3%82%8A%E3%81%BE%E3%81%97%E3%81%AE"
   }
@@ -241,5 +245,9 @@
   "カワノミチオ": "0dc8cd85-9e55-424c-9860-1970189502b2",
   "ありましの": "982bb0ab-541d-4c55-8f07-f4e23343d8a9"
  },
- "credits_tried": "2026-12-18"
+ "credits_tried": "2026-12-18",
+ "deezer_tried": "2026-12-18",
+ "deezer_id": 1326271,
+ "jp_titles": {},
+ "icon": ""
 }

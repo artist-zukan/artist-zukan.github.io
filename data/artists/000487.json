@@ -446,6 +446,10 @@
    "url": "https://music.apple.com/jp/artist/75162492"
   },
   {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/6005166"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E4%B8%80%E5%8D%81%E4%B8%89%E5%8D%81%E4%B8%80"
   }
@@ -1144,5 +1148,8 @@
   "松本隆": "06a8c77c-9151-4be8-9968-7cce63dc634a",
   "松任谷由実": "0d27f48b-c8d7-464b-85e5-5a2b823436c9"
  },
- "credits_tried": "2026-12-18"
+ "credits_tried": "2026-12-18",
+ "deezer_tried": "2026-12-18",
+ "deezer_id": 6005166,
+ "jp_titles": {}
 }

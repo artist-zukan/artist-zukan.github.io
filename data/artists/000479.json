@@ -243,6 +243,10 @@
    "url": "https://music.apple.com/jp/artist/207340907"
   },
   {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/4944065"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E3%81%BE%E3%81%8D%E3%81%A1%E3%82%83%E3%82%93%E3%81%90"
   }
@@ -403,5 +407,9 @@
   "songs": {}
  },
  "credit_ids": {},
- "credits_tried": "2026-12-18"
+ "credits_tried": "2026-12-18",
+ "deezer_tried": "2026-12-18",
+ "deezer_id": 4944065,
+ "jp_titles": {},
+ "icon": "https://cdn-images.dzcdn.net/images/artist/b678d6e3dc3a5da7ced14728fd52d351/250x250-000000-80-0-0.jpg"
 }

@@ -21,6 +21,10 @@
   {
    "type": "official",
    "url": "https://www.powerpop.co.jp/minekomine/info.html"
+  },
+  {
+   "type": "litlink",
+   "url": "https://lit.link/minekomine"
   }
  ],
  "fixed": {
@@ -39,6 +43,10 @@
   {
    "type": "official",
    "url": "https://www.powerpop.co.jp/minekomine/info.html"
+  },
+  {
+   "type": "litlink",
+   "url": "https://lit.link/minekomine"
   },
   {
    "type": "x",

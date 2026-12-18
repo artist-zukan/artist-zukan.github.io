@@ -189,6 +189,10 @@
    "url": "https://music.apple.com/jp/artist/74995555"
   },
   {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/1578438"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%B3%E3%83%BB%E3%82%B5%E3%83%AA%E3%83%BC"
   }
@@ -554,5 +558,8 @@
   "服部良一": "63a4bfb3-cf2e-47d8-a4aa-de47b0253762",
   "サトウハチロー": "898af3f4-86e2-41dc-9ff5-f35a62429e36"
  },
- "credits_tried": "2026-12-18"
+ "credits_tried": "2026-12-18",
+ "deezer_tried": "2026-12-18",
+ "deezer_id": 1578438,
+ "jp_titles": {}
 }

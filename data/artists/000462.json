@@ -25,6 +25,10 @@
   {
    "type": "youtube",
    "url": "https://www.youtube.com/@Takahashi_Azumi"
+  },
+  {
+   "type": "litlink",
+   "url": "https://lit.link/azumitakahashi"
   }
  ],
  "fixed": {
@@ -99,6 +103,10 @@
   {
    "type": "official",
    "url": "https://www.azumitakahashiweb.com/"
+  },
+  {
+   "type": "litlink",
+   "url": "https://lit.link/azumitakahashi"
   },
   {
    "type": "x",

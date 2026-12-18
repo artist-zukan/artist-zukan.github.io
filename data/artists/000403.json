@@ -16,6 +16,10 @@
   {
    "type": "tiktok",
    "url": "https://www.tiktok.com/@jsmn_jakajaka"
+  },
+  {
+   "type": "litlink",
+   "url": "https://lit.link/jsmn_jakajaka"
   }
  ],
  "fixed": {
@@ -26,6 +30,10 @@
  "kana": "まつりか",
  "releases": [],
  "links": [
+  {
+   "type": "litlink",
+   "url": "https://lit.link/jsmn_jakajaka"
+  },
   {
    "type": "instagram",
    "url": "https://www.instagram.com/jsmn_jakajaka/"
@@ -39,6 +47,6 @@
    "url": "https://www.youtube.com/channel/UCtexqBzLunCuf3Ymz-wE1Cg"
   }
  ],
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "deezer_tried": "2026-12-17"
 }

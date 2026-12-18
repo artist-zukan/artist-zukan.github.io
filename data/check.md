@@ -1,3 +1,8 @@
 # 手で確かめるとリンクを補える人
 
-いまは居ません。
+- まつりか（403）: https://lit.link/jsmn_jakajaka — 未登録: 公式サイト、X、Spotify、Apple Music
+- 美根（457）: https://lit.link/minekomine — 未登録: YouTube、Spotify、Apple Music
+- 姫乃たま（458）: https://lit.link/himenotama — 未登録: Spotify、Apple Music
+- 梶有紀子（460）: https://linktr.ee/kajiyukiko1112 — 未登録: Spotify
+- 高橋あず美（462）: https://lit.link/azumitakahashi — 未登録: Spotify
+- 荒牧リョウ（464）: https://lit.link/xxRyoAramakixx — 未登録: 公式サイト、Spotify

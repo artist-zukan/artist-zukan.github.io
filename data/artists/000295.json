@@ -62,5 +62,19 @@
  ],
  "updated": "2026-12-17",
  "apple_tried": "2026-12-17",
- "deezer_tried": "2026-12-17"
+ "deezer_tried": "2026-12-17",
+ "bands": [
+  {
+   "name": "ポルノグラフィティ",
+   "mbid": "95de09ab-3142-4798-9c70-c2e8e1d7374d",
+   "member": true,
+   "ended": true
+  }
+ ],
+ "credits": {
+  "works": {},
+  "songs": {}
+ },
+ "credit_ids": {},
+ "credits_tried": "2026-12-18"
 }

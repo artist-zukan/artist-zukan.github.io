@@ -479,6 +479,10 @@
    "url": "https://mora.jp/artist/403966/"
   },
   {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/54240512"
+  },
+  {
    "type": "soundcloud",
    "url": "https://soundcloud.com/yoshizawakayoko"
   },
@@ -911,5 +915,8 @@
   "皆川博子": "170ccebc-7003-49c8-8ef1-2d1567e45195",
   "権藤知彦": "dd7e8ab6-d46b-40b9-9405-8fec8845b217"
  },
- "credits_tried": "2026-12-18"
+ "credits_tried": "2026-12-18",
+ "deezer_tried": "2026-12-18",
+ "deezer_id": 54240512,
+ "jp_titles": {}
 }

@@ -274,5 +274,228 @@
  "jp_titles": {},
  "icon": "",
  "passed": true,
- "deezer_tried": "2026-12-17"
+ "deezer_tried": "2026-12-17",
+ "bands": [],
+ "credits": {
+  "works": {
+   "bice": {
+    "マスタリング": [
+     "小泉由香"
+    ]
+   }
+  },
+  "songs": {
+   "stilllife": {
+    "編曲": [
+     "bice",
+     "清水弘貴"
+    ],
+    "ミックス": [
+     "髙山徹"
+    ],
+    "プロデュース": [
+     "bice",
+     "清水弘貴"
+    ],
+    "録音": [
+     "髙山徹"
+    ]
+   },
+   "oneonone": {
+    "作曲": [
+     "Daryl Hall"
+    ],
+    "作詞": [
+     "Daryl Hall"
+    ]
+   },
+   "crueltobekind": {
+    "作詞・作曲": [
+     "Ian Gomm",
+     "Nick Lowe"
+    ]
+   },
+   "noneedtoworry": {
+    "編曲": [
+     "bice"
+    ],
+    "作曲": [
+     "bice"
+    ]
+   },
+   "emptyglass": {
+    "編曲": [
+     "bice"
+    ],
+    "作曲": [
+     "bice"
+    ]
+   },
+   "behindsummer": {
+    "編曲": [
+     "bice"
+    ],
+    "ミックス": [
+     "髙山徹"
+    ],
+    "プロデュース": [
+     "bice"
+    ],
+    "録音": [
+     "髙山徹"
+    ]
+   },
+   "lazytrip": {
+    "編曲": [
+     "渡辺善太郎"
+    ],
+    "ミックス": [
+     "髙山徹"
+    ],
+    "プロデュース": [
+     "bice",
+     "渡辺善太郎"
+    ],
+    "録音": [
+     "髙山徹"
+    ]
+   },
+   "7truths7liesヴァージンロードの彼方でinstrumentalversion": {
+    "編曲": [
+     "bice"
+    ],
+    "作曲": [
+     "松任谷由実"
+    ],
+    "作詞": [
+     "松任谷由実"
+    ]
+   },
+   "silveregg": {
+    "編曲": [
+     "bice"
+    ],
+    "作曲": [
+     "bice"
+    ]
+   },
+   "badtome": {
+    "作詞・作曲": [
+     "Ian Bairnson",
+     "David Paton"
+    ]
+   },
+   "howdeepisyourlove": {
+    "作詞・作曲": [
+     "Barry Gibb",
+     "Maurice Gibb",
+     "Robin Gibb"
+    ]
+   },
+   "timeaftertime": {
+    "作詞・作曲": [
+     "Rob Hyman",
+     "Cyndi Lauper"
+    ]
+   },
+   "underacloud": {
+    "編曲": [
+     "bice"
+    ],
+    "作曲": [
+     "bice"
+    ]
+   },
+   "thepinkroom": {
+    "編曲": [
+     "bice"
+    ],
+    "作曲": [
+     "bice"
+    ]
+   },
+   "everybodysgottolearnsometime": {
+    "作曲": [
+     "James Warren"
+    ],
+    "作詞": [
+     "James Warren"
+    ]
+   },
+   "funny": {
+    "編曲": [
+     "bice"
+    ],
+    "作曲": [
+     "bice"
+    ]
+   },
+   "fromlivingroom": {
+    "編曲": [
+     "bice"
+    ],
+    "作曲": [
+     "bice"
+    ]
+   },
+   "lovewilltearusapart": {
+    "作曲": [
+     "Ian Curtis",
+     "Peter Hook",
+     "Stephen Morris",
+     "Bernard Sumner"
+    ],
+    "作詞": [
+     "Ian Curtis"
+    ]
+   },
+   "あくび": {
+    "編曲": [
+     "bice"
+    ],
+    "ミックス": [
+     "髙山徹"
+    ],
+    "プロデュース": [
+     "bice"
+    ],
+    "録音": [
+     "髙山徹"
+    ]
+   },
+   "xanadu": {
+    "作曲": [
+     "Jeff Lynne"
+    ],
+    "作詞": [
+     "Jeff Lynne"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "小泉由香": "e5254e5c-4390-48f2-acd9-151b920768db",
+  "bice": "f760c0d7-c0a8-4a91-802a-55d97d39f248",
+  "清水弘貴": "b9c91e10-f9c8-4520-bf2d-607a4dfcb602",
+  "髙山徹": "26a0214f-124a-4beb-a2b4-6b54aa09c3e5",
+  "Daryl Hall": "31a4c5ca-1899-4a44-a4b1-31e1921ddf17",
+  "Ian Gomm": "0f5d9ba9-c1e4-4156-bffc-af6d7e257e7a",
+  "Nick Lowe": "a3d5a6bf-c86d-44d3-969b-f345620009c6",
+  "渡辺善太郎": "d6522d3a-a224-4c5d-9a6d-cb60d66920c9",
+  "松任谷由実": "0d27f48b-c8d7-464b-85e5-5a2b823436c9",
+  "Ian Bairnson": "cd5a063f-2fd2-4271-956c-56678df04db5",
+  "David Paton": "a2930d99-e1c9-4ec8-a0f6-3c27136c4744",
+  "Barry Gibb": "b02e4ca5-312a-4d2e-b087-30db9d5ec579",
+  "Maurice Gibb": "00ef990b-098d-4bf6-897b-708e35638854",
+  "Robin Gibb": "71bcb5be-394c-4c04-bb38-35982e8a94d3",
+  "Rob Hyman": "ac3a43db-8437-44c5-b8b8-740a7211dde9",
+  "Cyndi Lauper": "7bd9e20e-74b9-446a-a2ed-a223f82a36e7",
+  "James Warren": "635fac8a-692e-4fa3-8a76-7344370dd4bc",
+  "Ian Curtis": "10ae1bf6-88b2-4fb4-8fbe-8227a49803d3",
+  "Peter Hook": "73e7c483-9f3e-4a72-a359-582452fbaeac",
+  "Stephen Morris": "b3036249-8b39-4d02-a312-d31a63497bbc",
+  "Bernard Sumner": "6fa2e161-200e-475a-8492-3755594581f9",
+  "Jeff Lynne": "372304d0-5e6a-4030-bc2b-09bdb0ee8abb"
+ },
+ "credits_tried": "2026-12-18"
 }

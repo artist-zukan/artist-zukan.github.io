@@ -424,6 +424,10 @@
    "url": "https://music.apple.com/jp/artist/1583142750"
   },
   {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/96428222"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/TOMOVSKY"
   }
@@ -577,5 +581,9 @@
   "songs": {}
  },
  "credit_ids": {},
- "credits_tried": "2026-12-18"
+ "credits_tried": "2026-12-18",
+ "deezer_tried": "2026-12-18",
+ "deezer_id": 96428222,
+ "jp_titles": {},
+ "icon": "https://cdn-images.dzcdn.net/images/artist/763541e083274115d6695e898375b876/250x250-000000-80-0-0.jpg"
 }
