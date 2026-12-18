@@ -50,5 +50,39 @@
  ],
  "updated": "2026-12-17",
  "apple_tried": "2026-12-17",
- "deezer_tried": "2026-12-17"
+ "deezer_tried": "2026-12-17",
+ "bands": [],
+ "credits": {
+  "works": {},
+  "songs": {
+   "bouncewithmett2000steps": {
+    "ミックス": [
+     "2-Step",
+     "DJ Shodai"
+    ]
+   },
+   "forthemomentsorrowfulmadnessinstrumental": {
+    "エンジニア": [
+     "小西康陽"
+    ]
+   },
+   "bouncewithmett2000stepsdub": {
+    "ミックス": [
+     "2-Step",
+     "DJ Shodai"
+    ]
+   },
+   "forthemomentsorrowfulmadness": {
+    "エンジニア": [
+     "小西康陽"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "2-Step": "5632e5fb-51dc-4c6e-84dc-b4f008c731f1",
+  "DJ Shodai": "ff0618c1-b276-4597-bdc2-955be192b13d",
+  "小西康陽": "400a22a9-55dc-4317-927f-c1a115f4916f"
+ },
+ "credits_tried": "2026-12-18"
 }
