@@ -284,6 +284,15 @@
   ],
   "tags": [
    "ウクレレ"
+  ],
+  "radio": [
+   {
+    "title": "黒伊佐錦 presents fumikaのしょちゅ・girl",
+    "station": "KBCラジオ",
+    "when": "毎週日曜 18:00〜18:30",
+    "url": "",
+    "radiko": "https://radiko.jp/#!/live/KBC"
+   }
   ]
  },
  "164": {
@@ -712,6 +721,20 @@
   "tags": [
    "ギター",
    "ピアノ"
+  ]
+ },
+ "北村瞳": {
+  "name": "北村瞳",
+  "note": "",
+  "articles": [],
+  "radio": [
+   {
+    "title": "北村瞳の万華鏡days",
+    "station": "FMとやま",
+    "when": "毎週金曜 12:55〜13:00",
+    "url": "https://www.fmtoyama.co.jp/program/mangekyo_days.html",
+    "radiko": "https://radiko.jp/#!/live/FMTOYAMA"
+   }
   ]
  }
 }

@@ -73,3 +73,5 @@ footer{font-size:12px;color:var(--sub);padding-bottom:20px}
 .roles{margin:4px 0 0;font-size:14px;line-height:21px;font-weight:700;color:var(--primary)}
 .profile .kw{display:flex;flex-wrap:wrap;justify-content:center;gap:2px 12px;margin-top:6px;font-size:14px;line-height:21px}.profile .kw span{display:inline-flex;align-items:center;gap:4px}
 @media (hover:hover) and (pointer:fine){.rail,.chips{cursor:grab;scrollbar-width:thin;scrollbar-color:var(--mid) transparent;padding-bottom:10px}.rail::-webkit-scrollbar,.chips::-webkit-scrollbar{display:block;height:6px}.rail.grab,.chips.grab{cursor:grabbing;user-select:none}.grab a,.grab button{pointer-events:none}}
+
+.work .tu { margin: 4px 0 0; font-size: .82rem; color: var(--accent, #b4532a); }

@@ -1653,6 +1653,14 @@
    "rainy day",
    "季節のメロディ",
    "day by day"
+  ],
+  "extra_works": [
+   {
+    "title": "残された者",
+    "kind": "Single",
+    "date": "2019-02-26",
+    "links": []
+   }
   ]
  },
  {
@@ -1967,6 +1975,19 @@
    "君が好きなのです",
    "I'm always here",
    "夏はミラージュ"
+  ]
+ },
+ {
+  "name": "北村瞳",
+  "kana": "きたむら ひとみ",
+  "genres": [
+   "ssw"
+  ],
+  "pref": "富山県",
+  "links": [
+   "https://kitamurahitomi.jp/",
+   "https://x.com/hitomi_k36",
+   "https://www.youtube.com/@kitamurahitomi"
   ]
  }
 ]

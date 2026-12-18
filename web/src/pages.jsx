@@ -430,6 +430,10 @@ export function Artist({ data: a }) {
           <li key={l.u}><Out href={l.u} className="card linkbtn"><Icon name={ICON[l.t] ?? 'globe'} /><span><b>{l.l}</b>{(twice(l.t) || l.s[0] === '@') && <small>{l.s}</small>}</span></Out></li>))}</ul>
       </section>
       {a.live && <Live a={a} />}
+      {a.radio?.length > 0 && <section><h2>ラジオ</h2><div className="stack">{a.radio.map((x) => (
+        <div key={x.t} className="card voice"><p><b>{x.t}</b></p><p>{[x.s, x.w].filter(Boolean).join('　')}</p>
+          <div className="wraps">{x.r && <Out href={x.r} className="chip">radikoで聴く</Out>}{x.u && <Out href={x.u} className="chip">番組のページ</Out>}</div></div>))}
+        <p className="note">radikoは、放送地域の外ではプレミアム会員で聴けます。</p></div></section>}
       {(a.voice?.length > 0 || a.note || a.arts?.length > 0 || a.tags?.length > 0) && <section><h2>この人を知る</h2><div className="stack">
         {a.tags?.length > 0 && <div className="wraps">{a.tags.map((t) => <Link key={t} to={`?q=${encodeURIComponent(t)}`} className="chip">{t}</Link>)}</div>}
         {a.voice?.length > 0 && <dl className="card voice">{a.voice.map(([q, t]) => <div key={q}><dt>{q}</dt><dd>{t}</dd></div>)}<p className="note">本人の回答</p></dl>}
@@ -449,7 +453,7 @@ export function Artist({ data: a }) {
         </div></section>}
       <section><div className="head"><h2>作品一覧</h2>{a.releases.length > 0 && <span className="count">{a.releases.length}作品</span>}</div>
         {a.releases.length ? <ul className="list">{rel.map((r, i) => (
-          <li key={i} className="card"><div className="work"><div className="grow"><p><span className="mono">{r.y || '年不明'}</span><small>{KIND[r.k] ?? r.k}</small>{r.b && <small>{r.b} 名義</small>}</p><h3>{r.t}</h3></div>
+          <li key={i} className="card"><div className="work"><div className="grow"><p><span className="mono">{r.y || '年不明'}</span><small>{KIND[r.k] ?? r.k}</small>{r.b && <small>{r.b} 名義</small>}</p><h3>{r.t}</h3>{r.tu && <p className="tu">{r.tu}</p>}</div>
             <button type="button" className={'btn small' + (r.l.length || r.a ? ' main' : '')} aria-label={`${r.t}をサブスクで聴く`} onClick={() => setSheet({ title: r.t, query: `${r.b ?? a.name} ${r.t}`, links: r.l, album: r.a })}>{r.l.length || r.a ? 'サブスク' : '探す'}</button></div>
             <Credits c={r.c} />
             {r.s && <details className="songs"><summary>収録曲 {r.s.length}曲<Icon name="next" size={16} /></summary><ol>{r.s.map((t, n) => (

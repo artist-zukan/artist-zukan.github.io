@@ -48,6 +48,7 @@ def about(a, people):
     p = people.get(str(a["id"])) or people.get(a["name"], {})
     return {"voice": a.get("voice", []), "note": p.get("note", ""), "tags": p.get("tags", []), "roles": p.get("roles", []),
             "guest": [{"t": x["title"], "b": x["by"], "k": x["kind"], "r": x.get("role", ""), "y": str(x.get("year") or ""), "u": safe_url(x.get("url")) or ""} for x in p.get("guest", [])],
+            "radio": [{"t": x["title"], "s": x["station"], "w": x.get("when", ""), "u": safe_url(x.get("url")) or "", "r": safe_url(x.get("radiko")) or ""} for x in p.get("radio", [])],
             "only": [{"t": x["title"], "w": x["where"], "y": str(x.get("year") or ""), "u": x["url"]} for x in p.get("only", []) if safe_url(x["url"])],
             "arts": [{"t": x["about"], "m": x["media"], "y": str(x.get("year") or ""), "u": x["url"]} for x in p.get("articles", []) if safe_url(x["url"])]}
 
@@ -181,6 +182,22 @@ def words(w):
     return " ".join([*w["tags"], *w["roles"], *(f"{x['t']} {x['b']}" for x in w["guest"]), *(x["t"] for x in w["only"]), *(x["t"] for x in w["arts"]), *(t for _, t in w["voice"]), w["note"]]).strip()
 
 
+TIEUPS = None
+
+
+def tieup(a, r):
+    """ドラマや映画、CMで使われた曲なら、その作品名を添える（data/tieups.json）。"""
+    global TIEUPS
+    if TIEUPS is None:
+        p = DATA / "tieups.json"
+        TIEUPS = {}
+        for h in json.loads(p.read_text("utf-8")) if p.exists() else []:
+            if h.get("name") and h.get("title"):
+                w = h["work"] if re.fullmatch(r"CM|スポーツ|合唱", h["kind"]) else f"「{h['work']}」"
+                TIEUPS[(norm(h["name"]), norm(h["title"]))] = f"{h['kind']}{w}{h.get('role') or 'で使われた曲'}"
+    return TIEUPS.get((norm(a["name"]), norm(plain_title(r["title"])))) or TIEUPS.get((norm(a["name"]), norm(r["title"])))
+
+
 def detail(a, pages, ties, mbids, hand):
     first = lambda fn: next((fn(l["url"]) for l in a["links"] if fn(l["url"])), None)
     ig = first(lambda u: (re.fullmatch(r"https://www\.instagram\.com/([\w.]+)/?", u) or [None, None])[1])
@@ -188,7 +205,7 @@ def detail(a, pages, ties, mbids, hand):
             "aka": a.get("aka", []), "units": units(a, pages, ties, mbids), "genres": [g["label"] for g in S["genres"] if g["key"] in a["genres"]], "updated": a["updated"],
             "icon": safe_url(a.get("icon")) or "", "links": slim(a["links"]),
             "embed": {"spotify": first(spotify_id), "youtube": first(youtube_channel), "instagram": ig},
-            "releases": [{"t": r["title"], "k": r["kind"], "y": r["date"][:4], "l": slim(r["links"]), **({"a": x} if (x := inside(a, r)) else {}), **({"b": r["by"]} if r.get("by") else {}), **({"s": ts} if (ts := songs(a, r)) else {}), **credits(a, r, hand)} for r in a["releases"]]}
+            "releases": [{"t": r["title"], "k": r["kind"], "y": r["date"][:4], "l": slim(r["links"]), **({"a": x} if (x := inside(a, r)) else {}), **({"b": r["by"]} if r.get("by") else {}), **({"s": ts} if (ts := songs(a, r)) else {}), **({"tu": tu} if (tu := tieup(a, r)) else {}), **credits(a, r, hand)} for r in a["releases"]]}
 
 
 def chronicle(arts, today):
