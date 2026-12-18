@@ -47,7 +47,8 @@ def about(a, people):
     """人となり: 本人の言葉（申請フォーム）、編集部のひとこと、取材記事（題名は載せず、自前の紹介文とリンクだけ）。"""
     p = people.get(str(a["id"])) or people.get(a["name"], {})
     return {"voice": a.get("voice", []), "note": p.get("note", ""), "tags": p.get("tags", []), "roles": p.get("roles", []),
-            "guest": [{"t": x["title"], "b": x["by"], "k": x["kind"], "r": x.get("role", ""), "y": str(x.get("year") or ""), "u": safe_url(x.get("url")) or ""} for x in p.get("guest", [])],
+            "guest": [{"t": x["title"], "b": x["by"], "k": x["kind"], "r": x.get("role", ""), "y": str(x.get("year") or ""), "d": x.get("date", ""), "o": x.get("on", ""), "u": safe_url(x.get("url")) or ""}
+                      for x in sorted(p.get("guest", []), key=lambda x: str(x.get("date") or x.get("year") or ""), reverse=True)],
             "radio": [{"t": x["title"], "s": x["station"], "w": x.get("when", ""), "u": safe_url(x.get("url")) or "", "r": safe_url(x.get("radiko")) or ""} for x in p.get("radio", [])],
             "only": [{"t": x["title"], "w": x["where"], "y": str(x.get("year") or ""), "u": x["url"]} for x in p.get("only", []) if safe_url(x["url"])],
             "arts": [{"t": x["about"], "m": x["media"], "y": str(x.get("year") or ""), "u": x["url"]} for x in p.get("articles", []) if safe_url(x["url"])]}

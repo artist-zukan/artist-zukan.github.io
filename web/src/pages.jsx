@@ -462,7 +462,7 @@ export function Artist({ data: a }) {
         {rel.length < a.releases.length && <button type="button" className="btn wide" onClick={() => setEvery(true)}>残り{a.releases.length - rel.length}作品を見る</button>}
       </section>
       {a.guest?.length > 0 && <section><h2>参加・提供した曲</h2><ul className="list">{a.guest.map((x) => (
-        <li key={x.t} className="card"><div className="work"><div className="grow"><p>{x.y && <span className="mono">{x.y}</span>}<small>{x.k}</small>{x.r && <small>{x.r}</small>}</p><h3>{x.t}</h3><small>{x.b}</small></div>
+        <li key={x.t} className="card"><div className="work"><div className="grow"><p>{(x.d || x.y) && <span className="mono">{x.d ? `${x.d.replaceAll('-', '/')} 発売` : x.y}</span>}<small>{x.k}</small>{x.r && <small>{x.r}</small>}</p><h3>{x.t}</h3><small>{x.b}</small>{x.o && <p className="tu">{x.o}</p>}</div>
           <button type="button" className="btn small main" aria-label={`${x.t}をサブスクで聴く`} onClick={() => setSheet({ title: x.t, query: `${x.b.replace(/（.*/, '')} ${x.t.replace(/\s*feat.*/i, '')}`, links: x.u ? [{ t: 'youtube', l: 'YouTube', u: x.u }] : [] })}>聴く</button></div></li>))}</ul></section>}
       {a.only?.length > 0 && <section><h2>ここだけで聴ける曲</h2><div className="stack">{a.only.map((x) => <Out key={x.u} href={x.u} className="card row"><Icon name="video" /><span className="grow"><b>{x.t}</b><small>{[x.w, x.y && `${x.y}年`].filter(Boolean).join(' ・ ')}</small></span><Icon name="next" /></Out>)}</div></section>}
       <p className="note">{a.updated.replaceAll('-', '/')} 確認　{site.entries?.link ? <a href={fix}>この情報を直す・消す</a> : <Out href={fix}>この情報を直す・消す</Out>}</p>

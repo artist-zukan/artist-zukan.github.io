@@ -52,3 +52,4 @@ Wikidata、MusicBrainz、iTunes Search APIから取得し、人選には日本�
 
 - `data/tieups.json` … ドラマ・映画・アニメ・CMなどで使われた曲。`{"year", "kind", "work", "plot", "name", "title", "how", "role"}`。role は「主題歌」「エンディングテーマ」など。作品一覧の曲名の下と、年表に出ます。
 - `data/people.json` の `radio` … 本人がパーソナリティのレギュラー番組。`[{"title", "station", "when", "url", "radiko"}]`。radiko は放送局のライブページ（例 `https://radiko.jp/#!/live/FMTOYAMA`）。いま放送中だと公式サイトで確かめられたものだけ載せ、終わった番組は消します。
+- `data/people.json` の `guest` … ほかの人に提供した曲や、参加した曲。`[{"title", "by"（歌う人）, "kind"（提供・コラボなど）, "role"（作詞・作曲など）, "date"（発売日 YYYY-MM-DD）, "year", "on"（収録作品やタイアップ）, "url"}]`。本人の公式サイトの WORKS などで確かめたものだけ。発売日の新しい順に出ます。
