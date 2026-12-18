@@ -12,7 +12,7 @@ CONFIG = json.loads((ROOT / "config.json").read_text("utf-8"))
 # key, 表示名, グループ, ドメイン
 PLATFORMS = [
     ("official", "公式サイト", "公式", None),
-    ("blog", "ブログ", "公式", None),
+    ("blog", "ブログ", "公式", r"(^blog\.|(^|\.)(hatenablog\.(com|jp)|hatenadiary\.(com|jp|org)|hateblo\.jp|livedoor\.(blog|jp|biz)|blog\.jp|blog\d*\.fc2\.com|seesaa\.net|jugem\.jp|exblog\.jp|cocolog-nifty\.com|muragon\.com|blog\.goo\.ne\.jp|blogspot\.com|tumblr\.com|blog\.livedoor\.jp)$)"),
     ("note", "note", "公式", r"(^|\.)note\.com$"),
     ("ameblo", "アメブロ", "公式", r"(^|\.)ameblo\.jp$"),
     ("fanclub", "ファンクラブ", "公式", r"(^|\.)(fanicon\.net|bitfan\.id)$"),
