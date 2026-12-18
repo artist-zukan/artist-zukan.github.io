@@ -1,5 +1,5 @@
 """毎日の収集。公開API（Wikidata / MusicBrainz / iTunes Search / Spotify oEmbed）だけを使う。
-APIキー不要。リットリンクとLinkCoreのページは読みに行かず、URLだけを扱う。"""
+APIキー不要。lit.linkとLinkCoreのページは読みに行かず、URLをリンクとして載せるだけ。"""
 import argparse, csv, datetime as dt, hashlib, io, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 from common import *
 from titles import JA, fold, is_romaji

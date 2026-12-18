@@ -4,6 +4,7 @@ import { BASE, load, parse } from './router.js'
 export const Nav = createContext({ go: () => {}, site: {} })
 
 const P = {
+  link: 'M10 14a4 4 0 0 0 5.700 0l3-3a4 4 0 0 0-5.700-5.700l-1 1M14 10a4 4 0 0 0-5.700 0l-3 3a4 4 0 0 0 5.700 5.700l1-1',
   search: 'M11 4a7 7 0 1 1 0 14 7 7 0 0 1 0-14m5 12 4.5 4.5',
   back: 'M20 12H5m6-7-7 7 7 7', next: 'm9 5 7 7-7 7', close: 'M6 6l12 12M18 6 6 18', plus: 'M12 5v14M5 12h14', bag: 'M5 8h14l1 12H4zM8.500 10V7a3.500 3.500 0 0 1 7 0v3', ticket: 'M4 7h16v3.500a1.500 1.500 0 0 0 0 3V17H4v-3.500a1.500 1.500 0 0 0 0-3zM14 7v10',
   pin: 'M12 21s7-6.2 7-11.5a7 7 0 0 0-14 0C5 14.800 12 21 12 21m0-9.500a2 2 0 1 0 0-4 2 2 0 0 0 0 4',
@@ -21,7 +22,7 @@ export const Icon = ({ name, size = 20, fill }) => (
     strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d={P[name]} /></svg>
 )
 export const ICON = { official: 'globe', shop: 'bag', blog: 'book', note: 'book', ameblo: 'book', fanclub: 'heart', x: 'chat', threads: 'chat',
-  facebook: 'chat', instagram: 'camera', tiktok: 'note', youtube: 'video', niconico: 'video', twitch: 'video', showroom: 'video', '17live': 'video', pococha: 'video', twitcasting: 'video', whowatch: 'video', mixch: 'video', bigo: 'video', iriam: 'video', standfm: 'note', spoon: 'note', wikipedia: 'book' }
+  facebook: 'chat', instagram: 'camera', tiktok: 'note', youtube: 'video', niconico: 'video', twitch: 'video', showroom: 'video', '17live': 'video', pococha: 'video', twitcasting: 'video', whowatch: 'video', mixch: 'video', bigo: 'video', iriam: 'video', standfm: 'note', spoon: 'note', wikipedia: 'book', litlink: 'link', linkcore: 'link', linktree: 'link', linkfire: 'link' }
 
 export function Link({ to, children, onOpen, ...rest }) {
   const { go } = useContext(Nav)

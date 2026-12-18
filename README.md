@@ -30,7 +30,7 @@
 
 ## データ
 
-Wikidata、MusicBrainz、iTunes Search APIから取得し、人選には日本語版Wikipediaの紹介文を使っています（本文は保存しません）。アイコンは画像を保存せず、SpotifyまたはDeezerが公開しているURLを参照します。リットリンクやLinkCoreなどのまとめページは、サイトに載せず、自動での読み取りもしません（リットリンクは規約で他ユーザーの情報収集や競合事業を禁じています）。
+Wikidata、MusicBrainz、iTunes Search APIから取得し、人選には日本語版Wikipediaの紹介文を使っています（本文は保存しません）。アイコンは画像を保存せず、SpotifyまたはDeezerが公開しているURLを参照します。lit.linkやLinkCoreなどのまとめページは、本人のSNSや公式サイトに貼られているURLをリンクとして載せます。ページの中身を自動で読み取ることはしません（lit.linkは規約で他ユーザーの情報収集を禁じています）。毎週の作業でも、本人のプロフィール欄などでURLを見かけたら `data/manual.json` の links に足すだけにします。
 
 ## 足りないリンクを補う
 

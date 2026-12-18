@@ -17,7 +17,7 @@ PLATFORMS = [
     ("ameblo", "アメブロ", "公式", r"(^|\.)ameblo\.jp$"),
     ("fanclub", "ファンクラブ", "公式", r"(^|\.)(fanicon\.net|bitfan\.id)$"),
     ("shop", "グッズ・通販", "物販", r"(^|\.)(base\.shop|base\.ec|thebase\.in|theshop\.jp|stores\.jp|suzuri\.jp|booth\.pm|minne\.com|creema\.jp|myshopify\.com|up-t\.jp|ttrinity\.jp)$"),
-    ("litlink", "リットリンク", "リンクまとめ", r"(^|\.)lit\.link$"),
+    ("litlink", "lit.link", "リンクまとめ", r"(^|\.)lit\.link$"),
     ("linktree", "Linktree", "リンクまとめ", r"(^|\.)linktr\.ee$"),
     ("linkcore", "LinkCore", "リンクまとめ", r"(^|\.)linkco\.re$"),
     ("linkfire", "lnk.to", "リンクまとめ", r"(^|\.)lnk\.to$"),
@@ -57,12 +57,12 @@ PLATFORMS = [
 LABEL = {k: l for k, l, _, _ in PLATFORMS}
 GROUP = {k: g for k, _, g, _ in PLATFORMS}
 ORDER = {k: i for i, (k, *_ ) in enumerate(PLATFORMS)}
-GROUP_ORDER = ["公式", "物販", "SNS", "動画", "ライブ配信", "サブスク", "資料"]
+GROUP_ORDER = ["公式", "物販", "リンクまとめ", "SNS", "動画", "ライブ配信", "サブスク", "資料"]
 
 
 def shown(links):
-    """サイトに載せるリンク。リットリンクやLinkCoreなどのまとめサービスは控えるだけで載せない。"""
-    return [l for l in links if GROUP[l["type"]] != "リンクまとめ"]
+    """サイトに載せるリンク。lit.linkやLinkCoreなどのまとめページも、リンクとして載せる（ページの中身は読みに行かない）。"""
+    return list(links)
 
 
 def safe_url(u):
