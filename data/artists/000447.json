@@ -32,7 +32,195 @@
  },
  "name": "まるり",
  "kana": "まるり",
- "releases": [],
+ "releases": [
+  {
+   "title": "Bitter",
+   "kind": "EP",
+   "date": "2026-11-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bitter-ep/6838586244"
+    }
+   ]
+  },
+  {
+   "title": "MIRROR MIRROR",
+   "kind": "Single",
+   "date": "2026-10-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mirror-mirror-single/6824806990"
+    }
+   ]
+  },
+  {
+   "title": "アイマイ",
+   "kind": "Single",
+   "date": "2026-08-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A2%E3%82%A4%E3%83%9E%E3%82%A4-single/6800584976"
+    }
+   ]
+  },
+  {
+   "title": "エンドロール",
+   "kind": "Single",
+   "date": "2026-05-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A8%E3%83%B3%E3%83%89%E3%83%AD%E3%83%BC%E3%83%AB-single/6809567617"
+    }
+   ]
+  },
+  {
+   "title": "フラッシュバック",
+   "kind": "Single",
+   "date": "2026-02-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%95%E3%83%A9%E3%83%83%E3%82%B7%E3%83%A5%E3%83%90%E3%83%83%E3%82%AF-single/6790046586"
+    }
+   ]
+  },
+  {
+   "title": "キミワズライ",
+   "kind": "Single",
+   "date": "2025-11-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AD%E3%83%9F%E3%83%AF%E3%82%BA%E3%83%A9%E3%82%A4-single/6790044932"
+    }
+   ]
+  },
+  {
+   "title": "Blue Knock",
+   "kind": "Single",
+   "date": "2025-09-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/blue-knock-single/6790041911"
+    }
+   ]
+  },
+  {
+   "title": "Jelly Beans",
+   "kind": "Album",
+   "date": "2025-08-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/jelly-beans/6790042235"
+    }
+   ]
+  },
+  {
+   "title": "HEI♡N",
+   "kind": "Single",
+   "date": "2025-06-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hei-n-single/1869792818"
+    }
+   ]
+  },
+  {
+   "title": "my dear",
+   "kind": "Single",
+   "date": "2024-12-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/my-dear-single/6790041208"
+    }
+   ]
+  },
+  {
+   "title": "Haruiro",
+   "kind": "Single",
+   "date": "2024-04-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/haruiro-single/1738395814"
+    }
+   ]
+  },
+  {
+   "title": "Brave",
+   "kind": "Single",
+   "date": "2024-03-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/brave-single/1734596378"
+    }
+   ]
+  },
+  {
+   "title": "Melty",
+   "kind": "Single",
+   "date": "2023-12-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/melty-single/1718364707"
+    }
+   ]
+  },
+  {
+   "title": "Ily",
+   "kind": "Single",
+   "date": "2023-06-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ily-single/1688962473"
+    }
+   ]
+  },
+  {
+   "title": "Hoshino Taiyou",
+   "kind": "Single",
+   "date": "2022-10-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hoshino-taiyou-single/1645981741"
+    }
+   ]
+  },
+  {
+   "title": "Hontono Watashi",
+   "kind": "Single",
+   "date": "2022-08-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hontono-watashi-single/1641024490"
+    }
+   ]
+  },
+  {
+   "title": "好きだよ",
+   "kind": "Single",
+   "date": "2022-05-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A5%BD%E3%81%8D%E3%81%A0%E3%82%88-single/1622774118"
+    }
+   ]
+  }
+ ],
  "links": [
   {
    "type": "official",
@@ -53,8 +241,104 @@
   {
    "type": "youtube",
    "url": "https://www.youtube.com/channel/UCjy9O6T3nobpVDsLfnZ7Evw"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1622902293"
   }
  ],
  "updated": "2026-12-18",
- "deezer_tried": "2026-12-18"
+ "deezer_tried": "2026-12-18",
+ "works": [
+  "ホントの私",
+  "好きだよ",
+  "星のタイヨウ",
+  "アイマイ"
+ ],
+ "apple_ids": [
+  1622902293
+ ],
+ "tracks": {
+  "6838586244": [
+   "誰にも愛されなくていいから",
+   "キミワズライ",
+   "アイマイ",
+   "フラッシュバック",
+   "Liar",
+   "エンドロール"
+  ],
+  "6824806990": [
+   "MIRROR MIRROR"
+  ],
+  "6800584976": [
+   "アイマイ"
+  ],
+  "6809567617": [
+   "エンドロール"
+  ],
+  "6790046586": [
+   "フラッシュバック"
+  ],
+  "6790044932": [
+   "キミワズライ"
+  ],
+  "6790041911": [
+   "Blue Knock"
+  ],
+  "6790042235": [
+   "TeLL Me",
+   "HEI♡N",
+   "SAD",
+   "Bouquet",
+   "my dear",
+   "HEI♡N (Sped Up)",
+   "my dear (Sped Up)"
+  ],
+  "1869792818": [
+   "HEI♡N"
+  ],
+  "6790041208": [
+   "my dear"
+  ],
+  "1738395814": [
+   "春色"
+  ],
+  "1734596378": [
+   "brave"
+  ],
+  "1718364707": [
+   "melty"
+  ],
+  "1688962473": [
+   "ily"
+  ],
+  "1645981741": [
+   "星のタイヨウ"
+  ],
+  "1641024490": [
+   "ホントの私"
+  ],
+  "1622774118": [
+   "好きだよ"
+  ]
+ },
+ "album_names": {
+  "6838586244": "",
+  "6824806990": "",
+  "6800584976": "アイマイ",
+  "6809567617": "エンドロール",
+  "6790046586": "フラッシュバック",
+  "6790044932": "キミワズライ",
+  "6790041911": "",
+  "6790042235": "",
+  "1869792818": "",
+  "6790041208": "",
+  "1738395814": "春色",
+  "1734596378": "",
+  "1718364707": "",
+  "1688962473": "",
+  "1645981741": "星のタイヨウ",
+  "1641024490": "ホントの私",
+  "1622774118": "好きだよ"
+ }
 }

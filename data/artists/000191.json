@@ -56,5 +56,263 @@
  "fixed": {
   "name": "吉田美和"
  },
- "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028fe3ce93a6692a19d3657a71"
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028fe3ce93a6692a19d3657a71",
+ "bands": [
+  {
+   "name": "DREAMS COME TRUE",
+   "mbid": "f984ebbf-8534-4163-9cb8-295c91535446",
+   "member": true,
+   "ended": false
+  },
+  {
+   "name": "FUNK THE PEANUTS",
+   "mbid": "df1d8326-3c82-48ff-bbbb-4b2bbb1c6bd1",
+   "member": true,
+   "ended": false
+  },
+  {
+   "name": "アンドレ中村とオホーツクボーイズ",
+   "mbid": "ad7362ca-cc9b-4b5d-b185-d546c76ae7ea",
+   "member": true,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {},
+  "songs": {
+   "themeofbeautyandharmony2forstrings": {
+    "編曲": [
+     "Greg Adams"
+    ],
+    "ミックス": [
+     "Al Schmitt"
+    ],
+    "プロデュース": [
+     "Al Schmitt",
+     "吉田美和"
+    ],
+    "録音": [
+     "Al Schmitt",
+     "Ed Tuton"
+    ],
+    "作曲": [
+     "吉田美和"
+    ],
+    "作詞": [
+     "吉田美和"
+    ]
+   },
+   "告白": {
+    "編曲": [
+     "中村正人",
+     "Greg Adams"
+    ],
+    "ミックス": [
+     "Al Schmitt"
+    ],
+    "プロデュース": [
+     "Al Schmitt",
+     "吉田美和"
+    ],
+    "録音": [
+     "Al Schmitt",
+     "Ed Tuton"
+    ],
+    "作曲": [
+     "吉田美和"
+    ],
+    "作詞": [
+     "吉田美和"
+    ]
+   },
+   "themeofbeautyandharmony2": {
+    "ミックス": [
+     "Al Schmitt"
+    ],
+    "プロデュース": [
+     "Al Schmitt",
+     "吉田美和"
+    ],
+    "録音": [
+     "Al Schmitt",
+     "Ed Tuton"
+    ],
+    "作曲": [
+     "吉田美和"
+    ],
+    "作詞": [
+     "吉田美和"
+    ]
+   },
+   "あなたのかわいい人": {
+    "編曲": [
+     "中村正人",
+     "Greg Adams"
+    ],
+    "ミックス": [
+     "Al Schmitt"
+    ],
+    "プロデュース": [
+     "Al Schmitt",
+     "吉田美和"
+    ],
+    "録音": [
+     "Al Schmitt",
+     "Ed Tuton"
+    ],
+    "作曲": [
+     "吉田美和"
+    ],
+    "作詞": [
+     "吉田美和"
+    ]
+   },
+   "お願いします": {
+    "編曲": [
+     "中村正人",
+     "Greg Adams"
+    ],
+    "ミックス": [
+     "Al Schmitt"
+    ],
+    "プロデュース": [
+     "Al Schmitt",
+     "吉田美和"
+    ],
+    "録音": [
+     "Al Schmitt",
+     "Ed Tuton"
+    ],
+    "作曲": [
+     "吉田美和"
+    ],
+    "作詞": [
+     "吉田美和"
+    ]
+   },
+   "夢の続き": {
+    "編曲": [
+     "中村正人",
+     "Greg Adams"
+    ],
+    "ミックス": [
+     "Al Schmitt"
+    ],
+    "プロデュース": [
+     "Al Schmitt",
+     "吉田美和"
+    ],
+    "録音": [
+     "Al Schmitt",
+     "Ed Tuton"
+    ],
+    "作曲": [
+     "吉田美和"
+    ],
+    "作詞": [
+     "吉田美和"
+    ]
+   },
+   "おとなじゃん": {
+    "編曲": [
+     "中村正人",
+     "Greg Adams"
+    ],
+    "ミックス": [
+     "Al Schmitt"
+    ],
+    "プロデュース": [
+     "Al Schmitt",
+     "吉田美和"
+    ],
+    "録音": [
+     "Al Schmitt",
+     "Ed Tuton"
+    ],
+    "作曲": [
+     "吉田美和"
+    ],
+    "作詞": [
+     "吉田美和"
+    ]
+   },
+   "どうしてこんなに": {
+    "編曲": [
+     "中村正人",
+     "Greg Adams"
+    ],
+    "ミックス": [
+     "Al Schmitt"
+    ],
+    "プロデュース": [
+     "Al Schmitt",
+     "吉田美和"
+    ],
+    "録音": [
+     "Al Schmitt",
+     "Ed Tuton"
+    ],
+    "作曲": [
+     "吉田美和"
+    ],
+    "作詞": [
+     "吉田美和"
+    ]
+   },
+   "thelessons": {
+    "編曲": [
+     "中村正人",
+     "Greg Adams"
+    ],
+    "ミックス": [
+     "Al Schmitt"
+    ],
+    "プロデュース": [
+     "Al Schmitt",
+     "吉田美和"
+    ],
+    "録音": [
+     "Al Schmitt",
+     "Ed Tuton"
+    ],
+    "作曲": [
+     "吉田美和"
+    ],
+    "作詞": [
+     "吉田美和"
+    ]
+   },
+   "涙の万華鏡": {
+    "編曲": [
+     "中村正人",
+     "Greg Adams"
+    ],
+    "ミックス": [
+     "Al Schmitt"
+    ],
+    "プロデュース": [
+     "Al Schmitt",
+     "吉田美和"
+    ],
+    "録音": [
+     "Al Schmitt",
+     "Ed Tuton"
+    ],
+    "作曲": [
+     "吉田美和"
+    ],
+    "作詞": [
+     "吉田美和"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "Greg Adams": "fa4b6c78-9ca7-4958-a49e-9b0c2302a8d7",
+  "Al Schmitt": "c7230059-e1f0-420a-8710-4781ca060134",
+  "吉田美和": "024f0dcd-6ab3-4b79-90e9-7ed0fff30f10",
+  "Ed Tuton": "8107d092-0009-4015-b25e-a4595364d854",
+  "中村正人": "ccd52f00-cdd6-4551-984b-e045be63c2f5"
+ },
+ "credits_tried": "2026-12-18"
 }

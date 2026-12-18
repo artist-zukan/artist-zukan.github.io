@@ -78,7 +78,7 @@
    "url": "https://ja.wikipedia.org/wiki/%E5%B2%A1%E6%9C%AC%E4%BB%81%E5%BF%97"
   }
  ],
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "deezer_tried": "2026-12-16",
  "apple_tried": "2026-12-17",
  "apple_ids": [
@@ -130,5 +130,37 @@
  "fixed": {
   "name": "岡本仁志"
  },
- "icon": "https://image-cdn-fa.spotifycdn.com/image/ab6761610000517427504fb93057c34c6bd162f0"
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab6761610000517427504fb93057c34c6bd162f0",
+ "bands": [
+  {
+   "name": "GARNET CROW",
+   "mbid": "a624cc1c-5f25-4e7d-987f-3eb6383f7984",
+   "member": true,
+   "ended": true
+  },
+  {
+   "name": "PURE SOUND Inc.",
+   "mbid": "d2ba8b2e-03b4-45d1-acd6-2d108653af95",
+   "member": true,
+   "ended": true
+  }
+ ],
+ "credits": {
+  "works": {},
+  "songs": {
+   "angelswehaveheardonhigh": {
+    "編曲": [
+     "岡本仁志"
+    ],
+    "作曲": [
+     "[traditional]"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "岡本仁志": "fdc1d175-6739-4be3-b23d-e436299d2c45",
+  "[traditional]": "9be7f096-97ec-4615-8957-8d40b5dcbc41"
+ },
+ "credits_tried": "2026-12-18"
 }
