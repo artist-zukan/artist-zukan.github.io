@@ -418,7 +418,7 @@ export function Artist({ data: a }) {
         {a.kana && <p className="yomi">{a.kana}</p>}
         <h1>{a.name}</h1>
         {a.aka.length > 0 && <p className="yomi aka">旧名義：{a.aka.join('、')}</p>}
-        {a.roles?.length > 0 && <p className="roles">{a.roles.join(' ・ ')}</p>}
+        {a.roles?.length > 0 && <p className="roles">{a.roles.join(' ・ ')}</p>}{a.craft && <p className="roles">{a.craft}</p>}
         <p className="kw">{a.pref && <span><Icon name="pin" size={15} />{a.pref}出身</span>}{a.genres.map((g) => <span key={g}>{g}</span>)}</p>
       </section>
       <section aria-label="公式リンクとサブスク" className="actions">
@@ -526,7 +526,7 @@ export function About() {
   const { site } = useContext(Nav)
   return (
     <main className="page prose">
-      <p>{site.name}は、日本のアーティストの公式サイト、SNS、YouTube、サブスクのリンクと、リリース作品をまとめる非公式のサイトです。シンガーソングライターを中心に、曲は作らずに歌う人、バンドやユニットも載せています。毎日少しずつ追加しています。</p>
+      <p>{site.name}は、日本のアーティストの公式サイト、SNS、YouTube、サブスクのリンクと、リリース作品をまとめる非公式のサイトです。自分の内面を、自分で曲づくりに関わって表現するシンガーソングライターが中心です。ほかの作家の曲を歌うシンガー、アイドル、バンドやユニットも、ジャンルを分けて載せています。毎日少しずつ追加しています。</p>
       <p>有名かどうかより、自分の歌と向き合い、歌い続けているかを大切にしています。大きく取り上げられる機会が少ない人ほど、出会える場所でありたいと考えています。</p>
       <p>長く歌ってきた方も、亡くなった方も載せています。音楽は、対等に生き続けるものだからです。そのうえで、今歌っている人やこれからの人が埋もれないように、トップではそうした人を先に紹介します。</p>
       <p>作品には、作詞・作曲・編曲、録音、ジャケットのデザインや写真など、関わった方のクレジットも、分かる範囲で載せていきます。</p>

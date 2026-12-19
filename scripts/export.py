@@ -46,7 +46,7 @@ def songs(a, r):
 def about(a, people):
     """人となり: 本人の言葉（申請フォーム）、編集部のひとこと、取材記事（題名は載せず、自前の紹介文とリンクだけ）。"""
     p = people.get(str(a["id"])) or people.get(a["name"], {})
-    return {"voice": a.get("voice", []), "note": p.get("note", ""), "tags": p.get("tags", []), "roles": p.get("roles", []),
+    return {"voice": a.get("voice", []), "note": p.get("note", ""), "tags": p.get("tags", []), "roles": p.get("roles", []), "craft": p.get("craft", ""),
             "guest": [{"t": x["title"], "b": x["by"], "k": x["kind"], "r": x.get("role", ""), "y": str(x.get("year") or ""), "d": x.get("date", ""), "o": x.get("on", ""), "u": safe_url(x.get("url")) or ""}
                       for x in sorted(p.get("guest", []), key=lambda x: str(x.get("date") or x.get("year") or ""), reverse=True)],
             "radio": [{"t": x["title"], "s": x["station"], "w": x.get("when", ""), "u": safe_url(x.get("url")) or "", "r": safe_url(x.get("radiko")) or ""} for x in p.get("radio", [])],

@@ -29,6 +29,11 @@
       "key": "folk",
       "label": "民謡・和楽器",
       "auto": false
+    },
+    {
+      "key": "idol",
+      "label": "アイドル",
+      "auto": false
     }
   ],
   "form_entries": {
