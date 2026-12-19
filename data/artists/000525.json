@@ -1,0 +1,153 @@
+{
+ "id": 525,
+ "name": "二宮愛",
+ "kana": "にのみや あい",
+ "roma": "Ai Ninomiya",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "神奈川県",
+ "qid": "Q21015498",
+ "mbid": "ddf8822f-182d-4e4c-bbd5-f68e21b3f822",
+ "added": "2026-12-20",
+ "releases": [
+  {
+   "title": "Speed of Light",
+   "kind": "Single",
+   "date": "2019-11-19",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=6C5sfOOvWwA"
+    },
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4o469Mz5jMw0vkjm3vHyrX"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1570635076"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/234407132"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/186264504"
+    }
+   ]
+  },
+  {
+   "title": "Speed of Light",
+   "kind": "Single",
+   "date": "2019-11-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/cn/album/1570635076"
+    }
+   ]
+  },
+  {
+   "title": "From The Kitchen Corner",
+   "kind": "Album",
+   "date": "2015-02-04",
+   "links": []
+  },
+  {
+   "title": "Flight Number 002",
+   "kind": "Album",
+   "date": "2015-02-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id959847744"
+    }
+   ]
+  },
+  {
+   "title": "All I Want For Christmas Is You ~恋人たちのクリスマス~",
+   "kind": "Single",
+   "date": "2014-12-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id949360903"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/ANTCD-13033/"
+    }
+   ]
+  },
+  {
+   "title": "Flight Number 001",
+   "kind": "Album",
+   "date": "2013-08-07",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab6761610000517461ffa89225a8283371a04c1b",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://aininomiya.net/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/aininomiya"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/aininomiya/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/ninomiyaai"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UC9TiDWPi8bVxss_cAO2vBOw"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/3nPF1TR8NKvo5Lz9TME4N7"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E4%BA%8C%E5%AE%AE%E6%84%9B"
+  }
+ ],
+ "updated": "2026-12-20",
+ "apple_tried": "2026-12-20",
+ "tracks": {
+  "1570635076": [
+   "Speed of Light",
+   "Speed of Light (Instrumental Version)"
+  ],
+  "959847744": [
+   "I Love You More",
+   "Tasty",
+   "Count Down To The Best Love",
+   "It's Alright",
+   "Don't Forget About Me",
+   "Runaway From You",
+   "Don't Let Go Of Your Dreams",
+   "Fallin' To You",
+   "Feelings",
+   "Just Follow Your Beat",
+   "Can't Change The Way",
+   "Bestest Thing",
+   "Count Down To The Best Love (re:plus remix)"
+  ],
+  "949360903": [
+   "All I Want For Christmas Is You ~恋人たちのクリスマス~"
+  ]
+ },
+ "album_names": {
+  "1570635076": "",
+  "959847744": "",
+  "949360903": "All I Want For Christmas Is You ~恋人たちのクリスマス~"
+ }
+}

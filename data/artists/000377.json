@@ -113,7 +113,7 @@
   {
    "title": "Lamp & Stool",
    "kind": "Album",
-   "date": "2010-08-25",
+   "date": "2010-08-11",
    "links": [
     {
      "type": "apple",
@@ -178,14 +178,20 @@
   },
   {
    "title": "世界でいちばん頑張ってる君に",
-   "kind": "Single",
-   "date": "2005-11-16",
+   "kind": "EP",
+   "date": "2007-03-14",
    "links": [
     {
      "type": "apple",
      "url": "https://music.apple.com/jp/album/%E4%B8%96%E7%95%8C%E3%81%A7%E3%81%84%E3%81%A1%E3%81%B0%E3%82%93%E9%A0%91%E5%BC%B5%E3%81%A3%E3%81%A6%E3%82%8B%E5%90%9B%E3%81%AB-ep/1597887196"
     }
    ]
+  },
+  {
+   "title": "世界でいちばん頑張ってる君に",
+   "kind": "Single",
+   "date": "2005-11-16",
+   "links": []
   },
   {
    "title": "winter sports rainbow",
@@ -262,7 +268,7 @@
    "url": "https://ja.wikipedia.org/wiki/%E9%9D%92%E6%9C%A8%E6%85%B6%E5%89%87"
   }
  ],
- "updated": "2026-12-17",
+ "updated": "2026-12-20",
  "apple_tried": "2026-12-17",
  "apple_ids": [
   79310706

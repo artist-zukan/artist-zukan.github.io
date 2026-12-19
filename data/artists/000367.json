@@ -267,17 +267,6 @@
    ]
   },
   {
-   "title": "東京ワッショイ",
-   "kind": "Album",
-   "date": "1989",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/%E6%9D%B1%E4%BA%AC%E3%83%AF%E3%83%83%E3%82%B7%E3%83%A7%E3%82%A4/1343075139"
-    }
-   ]
-  },
-  {
    "title": "Omerice",
    "kind": "EP",
    "date": "1983-09-21",
@@ -300,6 +289,17 @@
    ]
   },
   {
+   "title": "東京ワッショイ",
+   "kind": "Album",
+   "date": "1979-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%9D%B1%E4%BA%AC%E3%83%AF%E3%83%83%E3%82%B7%E3%83%A7%E3%82%A4/1343075139"
+    }
+   ]
+  },
+  {
    "title": "HARD FOLK KENJI",
    "kind": "Album",
    "date": "1975-10-21",
@@ -308,7 +308,7 @@
   {
    "title": "嘆きのウクレレ",
    "kind": "Album",
-   "date": "1972-12-10",
+   "date": "1972-01-01",
    "links": [
     {
      "type": "apple",
@@ -319,7 +319,7 @@
   {
    "title": "満足できるかな",
    "kind": "Album",
-   "date": "1971-11",
+   "date": "1971-01-01",
    "links": [
     {
      "type": "apple",
@@ -353,7 +353,7 @@
    "url": "https://ja.wikipedia.org/wiki/%E9%81%A0%E8%97%A4%E8%B3%A2%E5%8F%B8"
   }
  ],
- "updated": "2026-12-17",
+ "updated": "2026-12-20",
  "apple_tried": "2026-12-17",
  "apple_ids": [
   76058525

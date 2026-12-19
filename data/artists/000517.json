@@ -1,0 +1,140 @@
+{
+ "id": 517,
+ "name": "サガユウキ",
+ "kana": "サガユウキ",
+ "roma": "Yuki Saga",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "青森県",
+ "qid": "Q11304420",
+ "mbid": "99683427-d040-4339-b687-19c8ce855ba5",
+ "added": "2026-12-20",
+ "releases": [
+  {
+   "title": "青い森",
+   "kind": "Album",
+   "date": "2008-02-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%9D%92%E3%81%84%E6%A3%AE/272578995"
+    }
+   ]
+  },
+  {
+   "title": "Iha",
+   "kind": "Single",
+   "date": "2008-02-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/iha-single/272153712"
+    }
+   ]
+  },
+  {
+   "title": "初雪",
+   "kind": "Single",
+   "date": "2007-11-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%88%9D%E9%9B%AA-ep/267981892"
+    }
+   ]
+  },
+  {
+   "title": "水色の風",
+   "kind": "Single",
+   "date": "2007-06-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B0%B4%E8%89%B2%E3%81%AE%E9%A2%A8-ep/257714602"
+    }
+   ]
+  },
+  {
+   "title": "霙",
+   "kind": "Single",
+   "date": "2007-01-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%9C%99-mizore-ep/212277869"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.1000show.jp/sagayuuki/prof.html"
+  },
+  {
+   "type": "blog",
+   "url": "http://blog.livedoor.jp/sagayuuki/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/sagayuuki"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/206642501"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%82%AC%E3%83%A6%E3%82%A6%E3%82%AD"
+  }
+ ],
+ "updated": "2026-12-20",
+ "apple_tried": "2026-12-20",
+ "apple_ids": [
+  206642501
+ ],
+ "tracks": {
+  "272578995": [
+   "飛ばない鳥",
+   "霙",
+   "桜咲く頃には",
+   "アマオト",
+   "水色の風",
+   "青い森",
+   "へばな",
+   "そういえば",
+   "銀河の夢",
+   "アイラヴユー",
+   "初雪",
+   "Iha",
+   "小さな恋の物語"
+  ],
+  "272153712": [
+   "Iha"
+  ],
+  "267981892": [
+   "初雪",
+   "飛ばない鳥",
+   "初雪 (Acoustic Version)",
+   "初雪 (Instrumental)"
+  ],
+  "257714602": [
+   "水色の風",
+   "そういえば",
+   "水色の風 (Piano Version)",
+   "水色の風 (Instrumental)"
+  ],
+  "212277869": [
+   "霙",
+   "銀河の夢"
+  ]
+ },
+ "album_names": {
+  "272578995": "青い森",
+  "272153712": "",
+  "267981892": "初雪",
+  "257714602": "水色の風",
+  "212277869": "霙"
+ }
+}

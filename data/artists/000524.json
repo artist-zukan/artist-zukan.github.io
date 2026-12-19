@@ -1,0 +1,83 @@
+{
+ "id": 524,
+ "name": "多田慎也",
+ "kana": "ただ しんや",
+ "roma": "Shinya Tada",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "東京都",
+ "qid": "Q11316122",
+ "mbid": "17bf6f2f-2378-4417-a262-ed85ace538cb",
+ "added": "2026-12-20",
+ "releases": [
+  {
+   "title": "melody life",
+   "kind": "Album",
+   "date": "2012-11-07",
+   "links": []
+  },
+  {
+   "title": "BEST〜Omnibus1〜",
+   "kind": "Album",
+   "date": "2011-11-16",
+   "links": []
+  },
+  {
+   "title": "優しいヒーロー",
+   "kind": "Single",
+   "date": "2011-06-15",
+   "links": []
+  },
+  {
+   "title": "Tokyo Fiction",
+   "kind": "Album",
+   "date": "2011-02-09",
+   "links": []
+  },
+  {
+   "title": "Tokyo Signal",
+   "kind": "Album",
+   "date": "2010-06-16",
+   "links": []
+  },
+  {
+   "title": "Tokyo Calling",
+   "kind": "Album",
+   "date": "2009-12-02",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "https://tadashinya.jp/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/tada_shinya"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/tada_staff"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/tadashinya_official/"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/tadashinya1206/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/tadashinya"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A4%9A%E7%94%B0%E6%85%8E%E4%B9%9F"
+  }
+ ],
+ "updated": "2026-12-20",
+ "apple_tried": "2026-12-20"
+}

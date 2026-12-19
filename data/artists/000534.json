@@ -1,0 +1,499 @@
+{
+ "id": 534,
+ "name": "JYONGRI",
+ "kana": "じょんり",
+ "roma": "JYONGRI",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q3543461",
+ "mbid": "22a1161f-966c-4c38-aba0-c99cb59806de",
+ "added": "2026-12-20",
+ "releases": [
+  {
+   "title": "Yume",
+   "kind": "Single",
+   "date": "2025-01-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yume-single/1791057325"
+    }
+   ]
+  },
+  {
+   "title": "Rock Bottom",
+   "kind": "Single",
+   "date": "2021-07-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rock-bottom-single/1574387666"
+    }
+   ]
+  },
+  {
+   "title": "Unhappy",
+   "kind": "Single",
+   "date": "2021-01-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5VIxzqu6hNtYBV1kpJbXJg"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1545856393"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/194809792"
+    }
+   ]
+  },
+  {
+   "title": "Puzzle",
+   "kind": "Single",
+   "date": "2020-05-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/puzzle-single/1511858609"
+    }
+   ]
+  },
+  {
+   "title": "TRAIN",
+   "kind": "Single",
+   "date": "2019-10-09",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6abtNr6Mt1FfSemyA7SWsE"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1481968764"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/113354872"
+    }
+   ]
+  },
+  {
+   "title": "Element",
+   "kind": "Single",
+   "date": "2019-07-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6SZTZIUxlzRuVJdO55fLga"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1471853790"
+    }
+   ]
+  },
+  {
+   "title": "Purple Cloud",
+   "kind": "Single",
+   "date": "2018-05-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/purple-cloud-single/1384295372"
+    }
+   ]
+  },
+  {
+   "title": "Free My Soul",
+   "kind": "Single",
+   "date": "2012-06-13",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/705FjJ4JeebO6UDuQbtGH0"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/720569655"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/05099970566956/"
+    }
+   ]
+  },
+  {
+   "title": "JYONGRI BEST TRACKS",
+   "kind": "Album",
+   "date": "2010-10-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/jyongri-best-tracks/720588062"
+    }
+   ]
+  },
+  {
+   "title": "Without You",
+   "kind": "Single",
+   "date": "2010-08-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/without-you-ep/715908676"
+    }
+   ]
+  },
+  {
+   "title": "無敵な愛",
+   "kind": "Single",
+   "date": "2009-08-19",
+   "links": []
+  },
+  {
+   "title": "Muteki na Ai",
+   "kind": "EP",
+   "date": "2009-08-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/muteki-na-ai-ep/720572613"
+    }
+   ]
+  },
+  {
+   "title": "Maybe Someday",
+   "kind": "Single",
+   "date": "2009-04-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/maybe-someday-ep/720587014"
+    }
+   ]
+  },
+  {
+   "title": "Winter Love Story",
+   "kind": "Single",
+   "date": "2008-12-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/winter-love-story-ep/716739615"
+    }
+   ]
+  },
+  {
+   "title": "Love Forever",
+   "kind": "Album",
+   "date": "2008-07-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-forever/724282211"
+    }
+   ]
+  },
+  {
+   "title": "Unchanging Love 〜君がいれば〜",
+   "kind": "Single",
+   "date": "2008-06-04",
+   "links": []
+  },
+  {
+   "title": "Unchanging Love -Kimi Ga Ireba-",
+   "kind": "EP",
+   "date": "2008-06-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/unchanging-love-kimi-ga-ireba-ep/1773349545"
+    }
+   ]
+  },
+  {
+   "title": "Kissing Me",
+   "kind": "Single",
+   "date": "2008-01-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/720538507"
+    }
+   ]
+  },
+  {
+   "title": "Yakusoku Renai Yakusoku Story Version",
+   "kind": "Single",
+   "date": "2007-08-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yakusoku-renai-yakusoku-story-version-single/720522713"
+    }
+   ]
+  },
+  {
+   "title": "Lullaby For You",
+   "kind": "Single",
+   "date": "2007-07-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/723579907"
+    }
+   ]
+  },
+  {
+   "title": "Catch Me (Trance Version)",
+   "kind": "Single",
+   "date": "2007-07-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/catch-me-trance-version-single/715522554"
+    }
+   ]
+  },
+  {
+   "title": "Close To Fantasy",
+   "kind": "Album",
+   "date": "2007-03-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/72TBzKN367KGa3fs70nUCc"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/nz/album/720486766"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/332914"
+    }
+   ]
+  },
+  {
+   "title": "Hop, Step, Jump!",
+   "kind": "Single",
+   "date": "2007-02-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hop-step-jump-ep/720485901"
+    }
+   ]
+  },
+  {
+   "title": "Possession / My All For You",
+   "kind": "Single",
+   "date": "2006-12-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/possession-my-all-for-you/724207812"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab6761610000517405271261d11aca95ac830667",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://jyongri.fc.yahoo.co.jp/"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/jyongri-blog"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/2nhtTPwrBARMWGTEwOygKo"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/206145498"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/244761"
+  }
+ ],
+ "updated": "2026-12-20",
+ "tracks": {
+  "1791057325": [
+   "YUME"
+  ],
+  "1574387666": [
+   "Rock Bottom"
+  ],
+  "1545856393": [
+   "Unhappy"
+  ],
+  "1511858609": [
+   "Puzzle"
+  ],
+  "1481968764": [
+   "TRAIN"
+  ],
+  "1471853790": [
+   "Element"
+  ],
+  "1384295372": [
+   "Purple Cloud"
+  ],
+  "720569655": [
+   "Free My Soul"
+  ],
+  "720588062": [
+   "~約束~",
+   "Maybe Someday",
+   "Winter Love Story",
+   "Without You",
+   "Possession",
+   "Unchanging Love ~君がいれば~",
+   "Amanojyaku",
+   "Walking",
+   "Special",
+   "Lullaby For You",
+   "Kissing Me",
+   "Blue Destiny",
+   "First Kiss",
+   "無敵な愛",
+   "First Goodbye"
+  ],
+  "715908676": [
+   "Without You",
+   "ストーリー",
+   "Without You (Instrumental)",
+   "ストーリー (Instrumental)"
+  ],
+  "720572613": [
+   "無敵な愛",
+   "Start",
+   "Maybe Someday (ピアノ弾き語りVer.)",
+   "無敵な愛 (Instrumental)",
+   "START (Instrumental)"
+  ],
+  "720587014": [
+   "Maybe Someday",
+   "Special",
+   "First Kiss",
+   "Maybe Someday (Instrumental)",
+   "Special (Instrumental)",
+   "First Kiss (Instrumental)"
+  ],
+  "716739615": [
+   "Winter Love Story",
+   "Tender Touch",
+   "Blue Destiny",
+   "Winter Love Story (Instrumental)",
+   "Tender Touch (Instrumental)",
+   "Blue Destiny (Instrumental)"
+  ],
+  "724282211": [
+   "Love Forever",
+   "Tender Touch",
+   "Kissing Me",
+   "Unchanging Love -Kimi ga Ireba- (with Whisper)",
+   "Catch Me",
+   "Lullaby For You",
+   "Watashi no Taiyou",
+   "Naitemo Iiyo",
+   "You're the One",
+   "Lovers DRIVE",
+   "The Chills",
+   "Still in Love",
+   "Stars"
+  ],
+  "1773349545": [
+   "Unchanging Love ～君がいれば～",
+   "Trust & Try",
+   "YOUR SONG",
+   "Unchanging Love ～君がいれば～ (Instrumental)",
+   "Trust & Try (Instrumental)"
+  ],
+  "720538507": [
+   "Kissing Me",
+   "You're the One",
+   "Lullaby For You (English Version)",
+   "Kissing Me (Instrumental)",
+   "You're the One (Instrumental)"
+  ],
+  "720522713": [
+   "~約束~ (恋愛約束Story Version)"
+  ],
+  "723579907": [
+   "Lullaby For You",
+   "Catch Me",
+   "Lovers DRIVE",
+   "-Yakusoku- (Live Version)",
+   "Lullaby For You (Instrumental)",
+   "Catch Me (Instrumental)",
+   "Lovers Drive (Instrumental)"
+  ],
+  "715522554": [
+   "Catch me (Trance Version)"
+  ],
+  "720486766": [
+   "Getting Funky!",
+   "Possession",
+   "Hop,Step,Jump!",
+   "Ichizu",
+   "Stay",
+   "Let Me In",
+   "My All For You",
+   "Romeo&Juliet",
+   "~約束~",
+   "Lost Girl",
+   "Wherever"
+  ],
+  "720485901": [
+   "Hop,Step,Jump!",
+   "Romeo&Juliet",
+   "Hop,Step,Jump! (Instrumental)",
+   "Romeo&Juliet (Instrumental)"
+  ],
+  "724207812": [
+   "Possession",
+   "My All for You",
+   "Possession (English Version)",
+   "Possession (Chris Paul Club Remix)",
+   "Re-Possessed (Possession-Chris Paul Dub Mix)",
+   "Possession (Instrumental)",
+   "My All for You (Instrumental)",
+   "Possession (Vocal Track)",
+   "My All for You (Vocal Track)"
+  ]
+ },
+ "album_names": {
+  "1791057325": "",
+  "1574387666": "",
+  "1545856393": "",
+  "1511858609": "",
+  "1481968764": "",
+  "1471853790": "",
+  "1384295372": "",
+  "720569655": "",
+  "720588062": "",
+  "715908676": "",
+  "720572613": "無敵な愛",
+  "720587014": "",
+  "716739615": "",
+  "724282211": "",
+  "1773349545": "Unchanging Love ～君がいれば～",
+  "720538507": "",
+  "720522713": "~約束~ (恋愛約束Story Version)",
+  "723579907": "",
+  "715522554": "",
+  "720486766": "",
+  "720485901": "",
+  "724207812": ""
+ }
+}

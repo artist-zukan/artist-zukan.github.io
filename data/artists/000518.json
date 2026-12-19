@@ -1,0 +1,456 @@
+{
+ "id": 518,
+ "name": "サトウヒロコ",
+ "kana": "サトウ ヒロコ",
+ "roma": "Hiroko Satō",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "栃木県",
+ "qid": "Q11304876",
+ "mbid": "6fb179f9-63b9-4080-abff-ab50f5aad8fa",
+ "added": "2026-12-20",
+ "releases": [
+  {
+   "title": "New Day",
+   "kind": "Album",
+   "date": "2026-01-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/new-day/1860177961"
+    }
+   ]
+  },
+  {
+   "title": "New Day",
+   "kind": "Single",
+   "date": "2025-11-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/new-day-single/1851975093"
+    }
+   ]
+  },
+  {
+   "title": "Hand in Hand",
+   "kind": "Single",
+   "date": "2025-09-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hand-in-hand-single/1835334586"
+    }
+   ]
+  },
+  {
+   "title": "Stardust Stage",
+   "kind": "Single",
+   "date": "2025-08-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/stardust-stage-single/1828892414"
+    }
+   ]
+  },
+  {
+   "title": "A Million I Love Yous",
+   "kind": "Single",
+   "date": "2025-07-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/a-million-i-love-yous-single/1821383587"
+    }
+   ]
+  },
+  {
+   "title": "Kaerou -Let's Go Home-",
+   "kind": "Single",
+   "date": "2025-06-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kaerou-lets-go-home-single/1818534256"
+    }
+   ]
+  },
+  {
+   "title": "Wind from Outside",
+   "kind": "Single",
+   "date": "2025-05-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/wind-from-outside-single/1809050894"
+    }
+   ]
+  },
+  {
+   "title": "Going!",
+   "kind": "Single",
+   "date": "2025-05-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/going-single/1812567925"
+    }
+   ]
+  },
+  {
+   "title": "Words of a New Start",
+   "kind": "Single",
+   "date": "2025-04-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/words-of-a-new-start-single/1803362296"
+    }
+   ]
+  },
+  {
+   "title": "Snow Falling",
+   "kind": "Album",
+   "date": "2025-04-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/snow-falling/1802545743"
+    }
+   ]
+  },
+  {
+   "title": "Love Will Save Me",
+   "kind": "Single",
+   "date": "2025-04-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-will-save-me-single/1803342074"
+    }
+   ]
+  },
+  {
+   "title": "Kanpyo Song",
+   "kind": "Single",
+   "date": "2025-04-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kanpyo-song-single/1802547314"
+    }
+   ]
+  },
+  {
+   "title": "Free Spirit",
+   "kind": "Album",
+   "date": "2025-04-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/free-spirit/1803064140"
+    }
+   ]
+  },
+  {
+   "title": "Cherry Blossoms Falling",
+   "kind": "Album",
+   "date": "2025-04-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cherry-blossoms-falling/1802545792"
+    }
+   ]
+  },
+  {
+   "title": "Strawberry Song",
+   "kind": "Single",
+   "date": "2025-03-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/strawberry-song-single/1801475568"
+    }
+   ]
+  },
+  {
+   "title": "We Are Travelers",
+   "kind": "Single",
+   "date": "2024-11-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/we-are-travelers-single/1775348852"
+    }
+   ]
+  },
+  {
+   "title": "My Boat (2025 Remaster)",
+   "kind": "Single",
+   "date": "2024-02-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/my-boat-2025-remaster-single/1843104887"
+    }
+   ]
+  },
+  {
+   "title": "わたしの舟",
+   "kind": "Single",
+   "date": "2024-01-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%8F%E3%81%9F%E3%81%97%E3%81%AE%E8%88%9F-single/1721998556"
+    }
+   ]
+  },
+  {
+   "title": "小さなタネ",
+   "kind": "Single",
+   "date": "2022-08-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%B0%8F%E3%81%95%E3%81%AA%E3%82%BF%E3%83%8D-single/1635309823"
+    }
+   ]
+  },
+  {
+   "title": "流星",
+   "kind": "Single",
+   "date": "2020-01-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B5%81%E6%98%9F-single/1556653683"
+    }
+   ]
+  },
+  {
+   "title": "キセキ",
+   "kind": "Album",
+   "date": "2013-06-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AD%E3%82%BB%E3%82%AD/1605699382"
+    }
+   ]
+  },
+  {
+   "title": "RUN",
+   "kind": "Album",
+   "date": "2013-06-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/run-ep/1802542760"
+    }
+   ]
+  },
+  {
+   "title": "FREE SPIRITS",
+   "kind": "Album",
+   "date": "2005-08-05",
+   "links": []
+  },
+  {
+   "title": "「Deep Love ドラマ版 アユの物語」オリジナル・サウンドトラック",
+   "kind": "Album",
+   "date": "2005-02-23",
+   "links": []
+  },
+  {
+   "title": "DeepLove 第1章",
+   "kind": "Single",
+   "date": "2004-12-15",
+   "links": []
+  },
+  {
+   "title": "17",
+   "kind": "Album",
+   "date": "1999-12-18",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://hiroko310.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/hiroko310"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/サトウヒロコ-124337720944588"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1233532462"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%88%E3%82%A6%E3%83%92%E3%83%AD%E3%82%B3"
+  }
+ ],
+ "updated": "2026-12-20",
+ "apple_tried": "2026-12-20",
+ "apple_ids": [
+  1233532462
+ ],
+ "tracks": {
+  "1860177961": [
+   "New Day",
+   "美しい人",
+   "金魚",
+   "君は支配者",
+   "私の人生は最高",
+   "言葉じゃなくて",
+   "inner",
+   "ひとつだけ",
+   "愛痕 (あいこん)",
+   "星屑のステージ (Remix)",
+   "帰ろう (Remix)",
+   "100万回の愛してる (Remix)",
+   "手と手 (Remix)",
+   "心の火"
+  ],
+  "1851975093": [
+   "New Day"
+  ],
+  "1835334586": [
+   "手と手"
+  ],
+  "1828892414": [
+   "星屑のステージ"
+  ],
+  "1821383587": [
+   "100万回の愛してる"
+  ],
+  "1818534256": [
+   "帰ろう"
+  ],
+  "1809050894": [
+   "外からの風"
+  ],
+  "1812567925": [
+   "Going!"
+  ],
+  "1803362296": [
+   "ハジマリノコトバ"
+  ],
+  "1802545743": [
+   "君は独りじゃない～original～",
+   "流星",
+   "体温",
+   "大事なこと",
+   "3匹の子猫の物語",
+   "ユキフルサクラ〜session〜"
+  ],
+  "1803342074": [
+   "愛が私を救ってくれるの",
+   "すべて捧げる"
+  ],
+  "1802547314": [
+   "かんぴょうのうた",
+   "かんぴょうのうた (acoustic version)"
+  ],
+  "1803064140": [
+   "つたえに行くよ今君に",
+   "Dance Dance Dance",
+   "夢の中で会おうね",
+   "レイラ",
+   "18分の1",
+   "Diamond",
+   "さよなら",
+   "コイビトモダチ",
+   "スラム",
+   "Happy Birthday",
+   "ヤスラ木"
+  ],
+  "1802545792": [
+   "ユキフルサクラ〜opening〜",
+   "君は独りじゃないPart.2",
+   "キライ",
+   "壊れない私",
+   "ナンニモナイ",
+   "このゆびとまれ",
+   "ユキフルサクラ〜original〜"
+  ],
+  "1801475568": [
+   "いちごの歌"
+  ],
+  "1775348852": [
+   "僕らは旅人"
+  ],
+  "1843104887": [
+   "わたしの舟",
+   "わたしの舟 弾き語り (pianos ver.)"
+  ],
+  "1721998556": [
+   "わたしの舟"
+  ],
+  "1635309823": [
+   "小さなタネ"
+  ],
+  "1556653683": [
+   "流星"
+  ],
+  "1605699382": [
+   "SIGNAL",
+   "私だけ忘れて",
+   "パズル",
+   "扉の鍵",
+   "真昼の月",
+   "ハレルヤ",
+   "Your Love",
+   "ひだまり",
+   "一等星",
+   "キセキ"
+  ],
+  "1802542760": [
+   "RUN",
+   "よこがお",
+   "ただそれだけの事で",
+   "Small World〜はじまりの唄〜"
+  ]
+ },
+ "album_names": {
+  "1860177961": "",
+  "1851975093": "",
+  "1835334586": "手と手",
+  "1828892414": "星屑のステージ",
+  "1821383587": "100万回の愛してる",
+  "1818534256": "帰ろう",
+  "1809050894": "外からの風",
+  "1812567925": "",
+  "1803362296": "ハジマリノコトバ",
+  "1802545743": "雪フル",
+  "1803342074": "愛が私を救ってくれるの",
+  "1802547314": "かんぴょうのうた",
+  "1803064140": "",
+  "1802545792": "桜フル",
+  "1801475568": "いちごの歌",
+  "1775348852": "僕らは旅人",
+  "1843104887": "わたしの舟 (2025 Remaster)",
+  "1721998556": "わたしの舟",
+  "1635309823": "小さなタネ",
+  "1556653683": "流星",
+  "1605699382": "キセキ",
+  "1802542760": ""
+ },
+ "bands": [],
+ "credits": {
+  "works": {},
+  "songs": {}
+ },
+ "credit_ids": {},
+ "credits_tried": "2026-12-20"
+}

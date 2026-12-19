@@ -1,0 +1,970 @@
+{
+ "id": 526,
+ "name": "カノエラナ",
+ "kana": "カノエラナ",
+ "roma": "KANOERANA",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q28068076",
+ "mbid": "a42d7e0a-8d8a-42c8-be97-475903a5ec16",
+ "added": "2026-12-20",
+ "releases": [
+  {
+   "title": "深槽",
+   "kind": "Album",
+   "date": "2026-11-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B7%B1%E6%A7%BD/6824747375"
+    }
+   ]
+  },
+  {
+   "title": "UCHUU KAIGOU",
+   "kind": "Single",
+   "date": "2026-06-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/uchuu-kaigou-single/6771678607"
+    }
+   ]
+  },
+  {
+   "title": "人間観測",
+   "kind": "EP",
+   "date": "2025-11-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5brbj4fBr89Q3Pn6MaB10c"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1849605240"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/849798602"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/471418308"
+    }
+   ]
+  },
+  {
+   "title": "Ningen Kansoku",
+   "kind": "EP",
+   "date": "2025-11-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ningen-kansoku-ep/1849605240"
+    }
+   ]
+  },
+  {
+   "title": "Reversible Baby",
+   "kind": "Single",
+   "date": "2024-10-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/reversible-baby-single/1769302022"
+    }
+   ]
+  },
+  {
+   "title": "リバーシブルベイベー",
+   "kind": "Single",
+   "date": "2024-10-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7loPqJhywWem2pzvfTH1fx"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1769302022"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000014/NOPA-6292/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/645274841"
+    }
+   ]
+  },
+  {
+   "title": "Irodori",
+   "kind": "Single",
+   "date": "2024-05-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/irodori-single/1735675924"
+    }
+   ]
+  },
+  {
+   "title": "イロドリ",
+   "kind": "Single",
+   "date": "2024-04-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2DJBLrJSA045LLJGhtFqgP"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1735675924"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000014/NOPA-5813/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/559976582"
+    }
+   ]
+  },
+  {
+   "title": "Queen of the Night",
+   "kind": "Single",
+   "date": "2023-11-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1708200017"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/490323945"
+    }
+   ]
+  },
+  {
+   "title": "ヒカリ",
+   "kind": "Single",
+   "date": "2023-10-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2JxlRVQYBDDFJ3CZ3fkynY"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1710155982"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/495897401"
+    }
+   ]
+  },
+  {
+   "title": "Hikari",
+   "kind": "Single",
+   "date": "2023-10-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hikari-single/1710155982"
+    }
+   ]
+  },
+  {
+   "title": "ヨトギバナシ",
+   "kind": "Single",
+   "date": "2023-01-09",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7uoZJ3vla3xRXzn9quVO88"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1659363701"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_kgU0zCuzjrh52RRbPDAqUa5-OBz68YisU"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0BPSVQ4KJ"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/launch?target=album&item=mb0000000002ae6f8b&cc=JP&v=1"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/09d290fe2a16d3d07b76?t=1671008470&lf=29359e69bb0f623f83e97159ee9588cc"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A1024410646/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000014/NOPA-3340/"
+    }
+   ]
+  },
+  {
+   "title": "Yotogibanashi",
+   "kind": "Single",
+   "date": "2023-01-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yotogibanashi-single/1659363701"
+    }
+   ]
+  },
+  {
+   "title": "歌楽的イノセンス",
+   "kind": "Album",
+   "date": "2022-08-03",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2VjDJ7c5uLLd0Yts8DeCLz"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1634371163"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000014/NOPA-3339/"
+    }
+   ]
+  },
+  {
+   "title": "Kagakuteki innocence",
+   "kind": "Album",
+   "date": "2022-08-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kagakuteki-innocence/1634371163"
+    }
+   ]
+  },
+  {
+   "title": "Gluttonic Love",
+   "kind": "Single",
+   "date": "2022-03-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/gluttonic-love-single/1614587590"
+    }
+   ]
+  },
+  {
+   "title": "Yakou Ressha",
+   "kind": "Single",
+   "date": "2022-02-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yakou-ressha-single/1609419387"
+    }
+   ]
+  },
+  {
+   "title": "キンギョバチ",
+   "kind": "Single",
+   "date": "2022-01-26",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3b0uUWITNCJLycX3smrciS"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1604558668"
+    }
+   ]
+  },
+  {
+   "title": "Kingyobachi",
+   "kind": "Single",
+   "date": "2022-01-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kingyobachi-single/1604558668"
+    }
+   ]
+  },
+  {
+   "title": "昼想夜夢",
+   "kind": "Album",
+   "date": "2021-09-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1Ne63hK5X80tMNTDZNhaR7"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1583934765"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000071/KBCH-0005/"
+    }
+   ]
+  },
+  {
+   "title": "Chuusouyamu",
+   "kind": "Album",
+   "date": "2021-09-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/chuusouyamu/1583934765"
+    }
+   ]
+  },
+  {
+   "title": "Nyanko Patorooru",
+   "kind": "Single",
+   "date": "2021-06-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nyanko-patorooru-single/1570564894"
+    }
+   ]
+  },
+  {
+   "title": "ぼっち3",
+   "kind": "Album",
+   "date": "2020-10-14",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7tfUyU83G4AlDuBCb5hF60"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1533022879"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000033/A90388/"
+    }
+   ]
+  },
+  {
+   "title": "月と星空",
+   "kind": "Single",
+   "date": "2020-10-03",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=5o-IPUMRtWM"
+    },
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6Ng9zk9ZKoewxY9YOGtFQX"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1530148575"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1009968667/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000033/A89606/"
+    }
+   ]
+  },
+  {
+   "title": "Hajimeteno Tsurizao",
+   "kind": "Single",
+   "date": "2020-07-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hajimeteno-tsurizao-single/1521603975"
+    }
+   ]
+  },
+  {
+   "title": "「尊い」〜解き放たれし二次元歌集〜",
+   "kind": "Album",
+   "date": "2020-04-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/06BGLIVlEKZHE5iA9X84hM"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1504613922"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000033/A83693/"
+    }
+   ]
+  },
+  {
+   "title": "盾と矛",
+   "kind": "Album",
+   "date": "2019-12-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%9B%BE%E3%81%A8%E7%9F%9B/1486762231"
+    }
+   ]
+  },
+  {
+   "title": "セミ",
+   "kind": "EP",
+   "date": "2019-08-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%BB%E3%83%9F-ep/1473245228"
+    }
+   ]
+  },
+  {
+   "title": "ヨクアルオハナシ",
+   "kind": "Single",
+   "date": "2019-04-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1560270881"
+    }
+   ]
+  },
+  {
+   "title": "Yoku Aru Ohanashi",
+   "kind": "Single",
+   "date": "2019-04-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yoku-aru-ohanashi-single/6835894774"
+    }
+   ]
+  },
+  {
+   "title": "ダンストゥダンス",
+   "kind": "EP",
+   "date": "2019-03-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%80%E3%83%B3%E3%82%B9%E3%83%88%E3%82%A5%E3%83%80%E3%83%B3%E3%82%B9-ep/1453472394"
+    }
+   ]
+  },
+  {
+   "title": "Botti 2 Remix",
+   "kind": "Album",
+   "date": "2018-11-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/botti-2-remix/1439291754"
+    }
+   ]
+  },
+  {
+   "title": "ぼっち2",
+   "kind": "Album",
+   "date": "2018-06-30",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4wEFhSf4BtsjrsrkxHNPeD"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1525493664"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/163814752"
+    }
+   ]
+  },
+  {
+   "title": "Botti 2",
+   "kind": "Album",
+   "date": "2018-06-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/botti-2/1525493664"
+    }
+   ]
+  },
+  {
+   "title": "「キョウカイセン」",
+   "kind": "Album",
+   "date": "2018-02-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7AhSypcVCNPtKlMUlHMKmZ"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/190295690663/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/55091702"
+    }
+   ]
+  },
+  {
+   "title": "Kyokaisen",
+   "kind": "Album",
+   "date": "2018-02-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kyokaisen/1324761776"
+    }
+   ]
+  },
+  {
+   "title": "Kanoe Bousou",
+   "kind": "Album",
+   "date": "2017-07-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kanoe-bousou/1238764326"
+    }
+   ]
+  },
+  {
+   "title": "「カノエ上等。」",
+   "kind": "EP",
+   "date": "2017-02-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1185649051"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/190295850159/"
+    }
+   ]
+  },
+  {
+   "title": "Kanoe Joutou",
+   "kind": "Album",
+   "date": "2017-02-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kanoe-joutou/1185649051"
+    }
+   ]
+  },
+  {
+   "title": "おーい兄ちゃん",
+   "kind": "Single",
+   "date": "2016-11-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%8A%E3%83%BC%E3%81%84%E5%85%84%E3%81%A1%E3%82%83%E3%82%93-single/1171704717"
+    }
+   ]
+  },
+  {
+   "title": "「カノエ参上。」",
+   "kind": "EP",
+   "date": "2016-08-31",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4CtNV7390GNOSqw9vUb8vo"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1133223389"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/190295926663/"
+    }
+   ]
+  },
+  {
+   "title": "恋する地縛霊",
+   "kind": "Single",
+   "date": "2016-07-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1124244604"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/190295934415/"
+    }
+   ]
+  },
+  {
+   "title": "「ヒトミシリ。」",
+   "kind": "EP",
+   "date": "2016-03-09",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4BZbM8KrdsQdkyOIoyDaJT"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1084254397"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000071/4573204400038/"
+    }
+   ]
+  },
+  {
+   "title": "I -「幻影に舞う白銀」イメージソング-",
+   "kind": "Single",
+   "date": "2015-12-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-%E5%B9%BB%E5%BD%B1%E3%81%AB%E8%88%9E%E3%81%86%E7%99%BD%E9%8A%80-%E3%82%A4%E3%83%A1%E3%83%BC%E3%82%B8%E3%82%BD%E3%83%B3%E3%82%B0-single/1063568452"
+    }
+   ]
+  },
+  {
+   "title": "「カノエラナです。」",
+   "kind": "EP",
+   "date": "2015-07-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AB%E3%83%8E%E3%82%A8%E3%83%A9%E3%83%8A%E3%81%A7%E3%81%99-ep/1037725962"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051740763ba6a1d22877c57785eb0",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://www.kanoerana.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/kanoerana7"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/kanoerana/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/kanoerana"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCDKCyrXCr1W4zE-lOw7YBRQ"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/41xWPhTGTkBVZwftEX2Xft"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1037725964"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/1108833/"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%8E%E3%82%A8%E3%83%A9%E3%83%8A"
+  }
+ ],
+ "updated": "2026-12-20",
+ "tracks": {
+  "6824747375": [
+   "獏",
+   "海獣のラヴァンド",
+   "難攻不落の獣道",
+   "椿屋奇奇怪怪ノ事件",
+   "遊園の城",
+   "月のストロー",
+   "アッチェレランド"
+  ],
+  "6771678607": [
+   "スコーピオンに乗って",
+   "レプリカバードは空を飛ぶ"
+  ],
+  "1849605240": [
+   "先生に言ってやろ!",
+   "WANI",
+   "ロンリースターは羊を数える",
+   "塵箱とオオカミ",
+   "ODD ODD"
+  ],
+  "1769302022": [
+   "リバーシブルベイベー",
+   "COCO♡ギャル",
+   "人間やめたい"
+  ],
+  "1735675924": [
+   "イロドリ",
+   "裏切り者のラブソング",
+   "揺れる"
+  ],
+  "1708200017": [
+   "Queen of the Night",
+   "ヒカリ",
+   "ハニーホリック"
+  ],
+  "1710155982": [
+   "ヒカリ"
+  ],
+  "1659363701": [
+   "ヨトギバナシ"
+  ],
+  "1634371163": [
+   "思春期中二話症候群",
+   "ラブレターヤブレタ",
+   "グラトニック・ラヴ",
+   "天高く響け 青嵐の様に",
+   "ヤコウレッシャ",
+   "キンギョバチ",
+   "心に愛論",
+   "無垢なる主人のpuppet show",
+   "ラフレシア",
+   "秋の空またはオレンジの夕暮れ"
+  ],
+  "1614587590": [
+   "グラトニック・ラヴ"
+  ],
+  "1609419387": [
+   "ヤコウレッシャ"
+  ],
+  "1604558668": [
+   "キンギョバチ"
+  ],
+  "1583934765": [
+   "prologue",
+   "open the door",
+   "人喰いオオカミとエリーゼ",
+   "仮初めの心臓",
+   "月光のトロイメライ",
+   "アリスは夢を見ることが出来ない",
+   "夢日記",
+   "愛でたしめでた死",
+   "epilogue"
+  ],
+  "1570564894": [
+   "にゃんこパトロール",
+   "にゃんこパトロール(カラオケ)"
+  ],
+  "1533022879": [
+   "君が僕のことを一生忘れられないように",
+   "ヒナゲシ",
+   "サブドミナント",
+   "my friend",
+   "かぜ",
+   "あの子のダーリン",
+   "コンクリィとジャンゴォ",
+   "添えんでいい"
+  ],
+  "1530148575": [
+   "月と星空 - 「トニカクカワイイ」ED"
+  ],
+  "1521603975": [
+   "ハジメテノツリザオ"
+  ],
+  "1504613922": [
+   "残酷な天使のテーゼ",
+   "徒花ネクロマンシー",
+   "NO,Thank You!",
+   "1/2",
+   "ハッピー・ジャムジャム",
+   "Pray",
+   "プレパレ-ド",
+   "シリウス"
+  ],
+  "1486762231": [
+   "1113344449990",
+   "嘘とリコーダー",
+   "ダンストゥダンス",
+   "猫の逆襲",
+   "タピオカミルクティーのうた",
+   "jOKER",
+   "(タイムカプセル)",
+   "セミ",
+   "花束の幸福論",
+   "最後の晩餐",
+   "ねぇダーリン (Live)"
+  ],
+  "1473245228": [
+   "セミ",
+   "(タイムカプセル)"
+  ],
+  "1560270881": [],
+  "6835894774": [
+   "ヨクアルオハナシ"
+  ],
+  "1453472394": [
+   "ダンストゥダンス",
+   "猫の逆襲"
+  ],
+  "1439291754": [
+   "本能的恋愛のすゝめ (Kokku Remix)",
+   "ねぇダーリン (Cloudy Remix)",
+   "ああ友よ (77% Remix)",
+   "同窓会 (Future Lagoon Remix)",
+   "ピアス (Brit Pop Remix)",
+   "れいにぃがぁる (HIMEBOZE Remix)",
+   "慟哭 (You & I Remix)",
+   "花束と導火線 (無音Kiss Remix)"
+  ],
+  "1525493664": [
+   "本能的恋愛のすゝめ",
+   "ねぇダーリン",
+   "ああ友よ",
+   "同窓会",
+   "ピアス",
+   "れいにぃがぁる",
+   "慟哭",
+   "花束と導火線"
+  ],
+  "1324761776": [
+   "カノエラナです。改",
+   "トーキョー",
+   "おーい兄ちゃん",
+   "サンビョウカン",
+   "恋する地縛霊",
+   "地縛霊に恋をした",
+   "嘘つき",
+   "たのしいバストの数え歌",
+   "エスカレーターエレベーター",
+   "ダイエットのうた",
+   "あーした天気になぁれ",
+   "シャトルラン",
+   "ツキウサギ",
+   "ヒトミシリ",
+   "星と太陽(Live)"
+  ],
+  "1238764326": [
+   "私立カノエ厨学校校歌",
+   "沼に落ちて",
+   "たのしいバストの数え歌",
+   "ダイエットのうた",
+   "SNS",
+   "バレンタインのうた",
+   "あなたとわたし、あかねいろ(Live)"
+  ],
+  "1185649051": [
+   "トーキョー",
+   "おーい兄ちゃん",
+   "マネキネコ",
+   "ひとりかく恋慕",
+   "ピザまん",
+   "恋とか愛とかそーいうの",
+   "こまか(Live)"
+  ],
+  "1171704717": [
+   "おーい兄ちゃん"
+  ],
+  "1133223389": [
+   "シャトルラン",
+   "恋する地縛霊",
+   "My World",
+   "夏の祭りのわっしょい歌",
+   "あたしの彼氏は二次元の人",
+   "大事にしてもらえよ"
+  ],
+  "1124244604": [
+   "恋する地縛霊"
+  ],
+  "1084254397": [
+   "ヒトミシリ",
+   "モットアタシヲ",
+   "I (2016 Remastering)",
+   "キミにコイしてニジュウネン (Acoustic ver.)"
+  ],
+  "1063568452": [
+   "I",
+   "I -Instrumental-"
+  ],
+  "1037725962": [
+   "カノエラナです。",
+   "真夏に片想い?",
+   "へるぷみー!",
+   "僕はロボット",
+   "START"
+  ]
+ },
+ "album_names": {
+  "6824747375": "深槽",
+  "6771678607": "宇宙会合",
+  "1849605240": "人間観測",
+  "1769302022": "リバーシブルベイベー",
+  "1735675924": "イロドリ",
+  "1708200017": "",
+  "1710155982": "ヒカリ",
+  "1659363701": "ヨトギバナシ",
+  "1634371163": "歌楽的イノセンス",
+  "1614587590": "グラトニック・ラヴ",
+  "1609419387": "ヤコウレッシャ",
+  "1604558668": "キンギョバチ",
+  "1583934765": "昼想夜夢",
+  "1570564894": "にゃんこパトロール",
+  "1533022879": "ぼっち3",
+  "1530148575": "月と星空 - 「トニカクカワイイ」ED",
+  "1521603975": "ハジメテノツリザオ",
+  "1504613922": "「尊い」〜解き放たれし二次元歌集〜",
+  "1486762231": "盾と矛",
+  "1473245228": "セミ",
+  "1560270881": "",
+  "6835894774": "ヨクアルオハナシ",
+  "1453472394": "ダンストゥダンス",
+  "1439291754": "ぼっち2りみっくす",
+  "1525493664": "ぼっち2",
+  "1324761776": "「キョウカイセン」",
+  "1238764326": "「カノエ暴走。」",
+  "1185649051": "「カノエ上等。」",
+  "1171704717": "おーい兄ちゃん",
+  "1133223389": "「カノエ参上。」",
+  "1124244604": "恋する地縛霊",
+  "1084254397": "「ヒトミシリ。」",
+  "1063568452": "I -「幻影に舞う白銀」イメージソング-",
+  "1037725962": "「カノエラナです。」"
+ }
+}

@@ -1,0 +1,633 @@
+{
+ "id": 535,
+ "name": "森本ナムア",
+ "kana": null,
+ "roma": "Namua Morimoto",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q30922946",
+ "mbid": "d9704c53-d3c3-4d84-aff2-5b3652434a8b",
+ "added": "2026-12-20",
+ "releases": [
+  {
+   "title": "Sunshine Boy",
+   "kind": "Single",
+   "date": "2026-07-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sunshine-boy-single/6792638288"
+    }
+   ]
+  },
+  {
+   "title": "Mission",
+   "kind": "Single",
+   "date": "2026-06-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mission-single/6777323568"
+    }
+   ]
+  },
+  {
+   "title": "Hanabi",
+   "kind": "Single",
+   "date": "2025-09-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hanabi-single/1835107171"
+    }
+   ]
+  },
+  {
+   "title": "S-A-K-U-R-A",
+   "kind": "Single",
+   "date": "2025-03-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/s-a-k-u-r-a-single/1803778192"
+    }
+   ]
+  },
+  {
+   "title": "Dreamin'",
+   "kind": "Single",
+   "date": "2025-02-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dreamin-single/1791920420"
+    }
+   ]
+  },
+  {
+   "title": "Matsuri",
+   "kind": "Single",
+   "date": "2025-01-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/matsuri-single/1791262166"
+    }
+   ]
+  },
+  {
+   "title": "Water & Rose",
+   "kind": "Single",
+   "date": "2024-10-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/water-rose-single/1776769488"
+    }
+   ]
+  },
+  {
+   "title": "Soul Love",
+   "kind": "EP",
+   "date": "2024-07-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3jpHIXbTnfSIGNgBDNNNNG"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/soul-love-ep/1755676440"
+    }
+   ]
+  },
+  {
+   "title": "Christmas With You",
+   "kind": "Single",
+   "date": "2023-11-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/christmas-with-you-single/1718375942"
+    }
+   ]
+  },
+  {
+   "title": "rope",
+   "kind": "Single",
+   "date": "2023-02-28",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0UKYjydA35QoJ6JkREhPYk"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rope-single/1674488721"
+    }
+   ]
+  },
+  {
+   "title": "Look At Me",
+   "kind": "Single",
+   "date": "2022-07-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/look-at-me-single/1633480335"
+    }
+   ]
+  },
+  {
+   "title": "Last Darkness",
+   "kind": "Album",
+   "date": "2022-05-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/last-darkness/1622417563"
+    }
+   ]
+  },
+  {
+   "title": "私なんてない",
+   "kind": "Single",
+   "date": "2022-01-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%A7%81%E3%81%AA%E3%82%93%E3%81%A6%E3%81%AA%E3%81%84-single/1605631360"
+    }
+   ]
+  },
+  {
+   "title": "Wani",
+   "kind": "Single",
+   "date": "2021-06-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/wani-single/1571031372"
+    }
+   ]
+  },
+  {
+   "title": "もう逃げない。 (feat. ATTABOY(SHIN from CLIFF EDGE))",
+   "kind": "Single",
+   "date": "2020-12-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%82%E3%81%86%E9%80%83%E3%81%92%E3%81%AA%E3%81%84-feat-attaboy-shin-from-cliff-edge-single/1543149384"
+    }
+   ]
+  },
+  {
+   "title": "Wanna Be Happy..Gonna Be Happy..",
+   "kind": "Single",
+   "date": "2020-10-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/wanna-be-happy-gonna-be-happy-single/1534673812"
+    }
+   ]
+  },
+  {
+   "title": "Tsumaranai Mainichi",
+   "kind": "Single",
+   "date": "2020-03-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tsumaranai-mainichi-single/1556004069"
+    }
+   ]
+  },
+  {
+   "title": "Watashiwo Mitenakutemo…",
+   "kind": "Single",
+   "date": "2019-10-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/watashiwo-mitenakutemo-single/1481315532"
+    }
+   ]
+  },
+  {
+   "title": "Sangatsu No Uso",
+   "kind": "Single",
+   "date": "2019-03-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sangatsu-no-uso-single/1456343090"
+    }
+   ]
+  },
+  {
+   "title": "Lonely Love",
+   "kind": "Album",
+   "date": "2019-02-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lonely-love/1449692477"
+    }
+   ]
+  },
+  {
+   "title": "Eienno Chikai (feat. 武井勇輝)",
+   "kind": "Single",
+   "date": "2018-12-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/eienno-chikai-feat-%E6%AD%A6%E4%BA%95%E5%8B%87%E8%BC%9D-single/1442041703"
+    }
+   ]
+  },
+  {
+   "title": "PLAYLIST ~sukinahito no sukinahito~",
+   "kind": "Single",
+   "date": "2018-10-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/playlist-sukinahito-no-sukinahito-single/1435578353"
+    }
+   ]
+  },
+  {
+   "title": "Manatsu No Orion",
+   "kind": "Single",
+   "date": "2018-07-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/manatsu-no-orion-single/1416447758"
+    }
+   ]
+  },
+  {
+   "title": "しっとして。。",
+   "kind": "Single",
+   "date": "2018-06-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%97%E3%81%A3%E3%81%A8%E3%81%97%E3%81%A6-single/1397293143"
+    }
+   ]
+  },
+  {
+   "title": "楪〜yuzuriha〜",
+   "kind": "Single",
+   "date": "2018-06-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%A5%AA-yuzuriha-single/1385346236"
+    }
+   ]
+  },
+  {
+   "title": "だーくらぶ",
+   "kind": "Single",
+   "date": "2017-10-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%A0%E3%83%BC%E3%81%8F%E3%82%89%E3%81%B6-single/1292174154"
+    }
+   ]
+  },
+  {
+   "title": "No Living Without You... (feat. SENSE)",
+   "kind": "Single",
+   "date": "2017-08-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/no-living-without-you-feat-sense-single/1259702779"
+    }
+   ]
+  },
+  {
+   "title": "Poison Love",
+   "kind": "Album",
+   "date": "2017-02-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/poison-love/1198857012"
+    }
+   ]
+  },
+  {
+   "title": "どうしても好きで、、 feat. HI",
+   "kind": "Single",
+   "date": "2017-01-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%A9%E3%81%86%E3%81%97%E3%81%A6%E3%82%82%E5%A5%BD%E3%81%8D%E3%81%A7-feat-hi-d-single/1187842776"
+    }
+   ]
+  },
+  {
+   "title": "1000の夜、1000の恋 feat. 佐藤広大",
+   "kind": "Single",
+   "date": "2016-12-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1000%E3%81%AE%E5%A4%9C-1000%E3%81%AE%E6%81%8B-feat-%E4%BD%90%E8%97%A4%E5%BA%83%E5%A4%A7-single/1179967753"
+    }
+   ]
+  },
+  {
+   "title": "君との約束 (feat. USU aka SQUEZ)",
+   "kind": "Single",
+   "date": "2016-11-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%90%9B%E3%81%A8%E3%81%AE%E7%B4%84%E6%9D%9F-feat-usu-aka-squez-single/1168870879"
+    }
+   ]
+  },
+  {
+   "title": "bad boy & bad girl feat. 秀吉",
+   "kind": "Single",
+   "date": "2016-10-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bad-boy-bad-girl-feat-%E7%A7%80%E5%90%89-single/1160613918"
+    }
+   ]
+  },
+  {
+   "title": "翼をください",
+   "kind": "Single",
+   "date": "2016-02-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%BF%BC%E3%82%92%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84-single/1083004146"
+    }
+   ]
+  },
+  {
+   "title": "S・O・K・U・B・A・K・U!!",
+   "kind": "Single",
+   "date": "2016-01-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/s-o-k-u-b-a-k-u-single/1068745226"
+    }
+   ]
+  },
+  {
+   "title": "Alone Time..",
+   "kind": "Single",
+   "date": "2015-07-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/alone-time-single/1013812169"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e028fcd75eadc2cb12acd1821b5",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://morimotonamua.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/morimotonamua"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/namua_morimoto/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@namuamorimoto"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/morimotonamua"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/@namuamorimoto"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/2cV4HSkYuanjCB4pVvFq6e"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1013812237"
+  },
+  {
+   "type": "recochoku",
+   "url": "https://recochoku.jp/artist/2000443230/"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E6%A3%AE%E6%9C%AC%E3%83%8A%E3%83%A0%E3%82%A2"
+  }
+ ],
+ "updated": "2026-12-20",
+ "tracks": {
+  "6792638288": [
+   "Sunshine boy"
+  ],
+  "6777323568": [
+   "Mission"
+  ],
+  "1835107171": [
+   "HANABI"
+  ],
+  "1803778192": [
+   "S-A-K-U-R-A"
+  ],
+  "1791920420": [
+   "Dreamin’"
+  ],
+  "1791262166": [
+   "祭"
+  ],
+  "1776769488": [
+   "Water & Rose"
+  ],
+  "1755676440": [
+   "Blue Sky",
+   "Beautiful Sight",
+   "Moon Light",
+   "TRUE LOVE"
+  ],
+  "1718375942": [
+   "君とクリスマス"
+  ],
+  "1674488721": [
+   "rope"
+  ],
+  "1633480335": [
+   "Look at me"
+  ],
+  "1622417563": [
+   "3月の嘘",
+   "PLAYLIST 〜好きな人の好きな人〜",
+   "わたしを見てなくても...",
+   "check for me",
+   "つまらない毎日",
+   "wanna be happy..gonna be happy..",
+   "運命共同体",
+   "もう逃げない。 (feat. ATTABOY(SHIN from CLIFF EDGE))",
+   "迷路",
+   "WANI",
+   "私なんてない",
+   "さよならは言えない。 (feat. WISE)"
+  ],
+  "1605631360": [
+   "私なんてない"
+  ],
+  "1571031372": [
+   "WANI"
+  ],
+  "1543149384": [
+   "もう逃げない。 (feat. ATTABOY (SHIN from CLIFF EDGE))"
+  ],
+  "1534673812": [
+   "wanna be happy..gonna be happy.."
+  ],
+  "1556004069": [
+   "つまらない毎日"
+  ],
+  "1481315532": [
+   "わたしを見てなくても…"
+  ],
+  "1456343090": [
+   "3月の嘘"
+  ],
+  "1449692477": [
+   "永遠の誓い (feat. 武井勇輝)",
+   "だーくらぶ",
+   "M-O-L (feat. Mr.Low-D)",
+   "PLAYLIST ~好きな人の好きな人~",
+   "真夏のオリオン",
+   "しっとして。。",
+   "no living without you... (feat. SENSE)",
+   "Red tears ~悲しい愛のオルゴール~",
+   "black swan",
+   "beautiful GIRL",
+   "FAKE or TRUE?",
+   "PISTOL (feat. SCARDOG)",
+   "楪 ~yuzuriha~"
+  ],
+  "1442041703": [
+   "永遠の誓い (feat. 武井勇輝)"
+  ],
+  "1435578353": [
+   "PLAYLIST ~好きな人の好きな人~"
+  ],
+  "1416447758": [
+   "真夏のオリオン"
+  ],
+  "1397293143": [
+   "しっとして。。"
+  ],
+  "1385346236": [
+   "楪〜yuzuriha〜"
+  ],
+  "1292174154": [
+   "だーくらぶ"
+  ],
+  "1259702779": [
+   "No Living Without You... (feat. SENSE)"
+  ],
+  "1198857012": [
+   "1000の夜、1000の恋 (feat. 佐藤広大)",
+   "Alone Time..",
+   "気分",
+   "Bad Boy & Bad Girl (feat. 秀吉)",
+   "Phantom",
+   "ひとり",
+   "S•O•K•U•B•A•K•U!!",
+   "どうしても好きで、、 (feat. HI",
+   "彼",
+   "君との約束 (feat. USU aka SQUEZ)",
+   "What Is the Purpose of Life?",
+   "翼をください"
+  ],
+  "1187842776": [
+   "どうしても好きで、、 feat. HI"
+  ],
+  "1179967753": [
+   "1000の夜、1000の恋 feat. 佐藤広大"
+  ],
+  "1168870879": [
+   "君との約束 (feat. USU aka SQUEZ )"
+  ],
+  "1160613918": [
+   "bad boy & bad girl feat. 秀吉"
+  ],
+  "1083004146": [
+   "翼をください"
+  ],
+  "1068745226": [
+   "S・O・K・U・B・A・K・U!!"
+  ],
+  "1013812169": [
+   "Alone Time.."
+  ]
+ },
+ "album_names": {
+  "6792638288": "",
+  "6777323568": "",
+  "1835107171": "",
+  "1803778192": "",
+  "1791920420": "",
+  "1791262166": "祭",
+  "1776769488": "",
+  "1755676440": "",
+  "1718375942": "君とクリスマス",
+  "1674488721": "",
+  "1633480335": "",
+  "1622417563": "",
+  "1605631360": "私なんてない",
+  "1571031372": "",
+  "1543149384": "もう逃げない。 (feat. ATTABOY(SHIN from CLIFF EDGE))",
+  "1534673812": "",
+  "1556004069": "つまらない毎日",
+  "1481315532": "わたしを見てなくても…",
+  "1456343090": "3月の嘘",
+  "1449692477": "",
+  "1442041703": "永遠の誓い (feat. 武井勇輝)",
+  "1435578353": "PLAYLIST ~好きな人の好きな人~",
+  "1416447758": "真夏のオリオン",
+  "1397293143": "しっとして。。",
+  "1385346236": "楪〜yuzuriha〜",
+  "1292174154": "だーくらぶ",
+  "1259702779": "",
+  "1198857012": "",
+  "1187842776": "どうしても好きで、、 feat. HI",
+  "1179967753": "1000の夜、1000の恋 feat. 佐藤広大",
+  "1168870879": "君との約束 (feat. USU aka SQUEZ)",
+  "1160613918": "bad boy & bad girl feat. 秀吉",
+  "1083004146": "翼をください",
+  "1068745226": "",
+  "1013812169": ""
+ }
+}

@@ -1,0 +1,241 @@
+{
+ "id": 532,
+ "name": "CLOW",
+ "kana": null,
+ "roma": "Clow",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "北海道",
+ "qid": "Q28691965",
+ "mbid": "8b27b82e-f1c5-4057-a8fc-85176f1de46c",
+ "added": "2026-12-20",
+ "releases": [
+  {
+   "title": "CLOW",
+   "kind": "Album",
+   "date": "2024-05-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2zo7Wu4mErDctlVxM9Tvmo"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/clow/1745472529"
+    }
+   ]
+  },
+  {
+   "title": "Good Day",
+   "kind": "Single",
+   "date": "2024-03-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/good-day-single/1735209444"
+    }
+   ]
+  },
+  {
+   "title": "Usumurasaki",
+   "kind": "Single",
+   "date": "2024-02-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/usumurasaki-single/1729063678"
+    }
+   ]
+  },
+  {
+   "title": "Good Night",
+   "kind": "EP",
+   "date": "2023-10-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/good-night-ep/1710759081"
+    }
+   ]
+  },
+  {
+   "title": "はなむけ",
+   "kind": "EP",
+   "date": "2023-02-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%AF%E3%81%AA%E3%82%80%E3%81%91-ep/1661925557"
+    }
+   ]
+  },
+  {
+   "title": "eutopia",
+   "kind": "EP",
+   "date": "2022-01-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/eutopia-ep/1602357593"
+    }
+   ]
+  },
+  {
+   "title": "Asa Wo",
+   "kind": "EP",
+   "date": "2019-07-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/asa-wo-ep/1798890245"
+    }
+   ]
+  },
+  {
+   "title": "Amayadori",
+   "kind": "EP",
+   "date": "2018-11-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/amayadori-ep/1798899955"
+    }
+   ]
+  },
+  {
+   "title": "Yasagashi",
+   "kind": "Album",
+   "date": "2018-02-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yasagashi/1798891462"
+    }
+   ]
+  },
+  {
+   "title": "Dear Frame",
+   "kind": "EP",
+   "date": "2017-01-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dear-frame-ep/6835769783"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://clowofficial.wixsite.com/clow"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/clowdesu"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCRM6mzllQbxncickwLNneNw"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1190203493"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/CLOW"
+  }
+ ],
+ "updated": "2026-12-20",
+ "apple_tried": "2026-12-20",
+ "apple_ids": [
+  1190203493
+ ],
+ "tracks": {
+  "1745472529": [
+   "TOTTEOKI",
+   "プリーズ・フィクション",
+   "ごきげん",
+   "グッド・デイ",
+   "薄紫",
+   "さいごの航海",
+   "どうき",
+   "チャリをこぐ",
+   "マフラー",
+   "世界",
+   "しんしん"
+  ],
+  "1735209444": [
+   "グッドデイ"
+  ],
+  "1729063678": [
+   "薄紫"
+  ],
+  "1710759081": [
+   "プリーズ・フィクション",
+   "電線と行く",
+   "おまじない",
+   "さいごの航海",
+   "Good Night"
+  ],
+  "1661925557": [
+   "駆けてゆく",
+   "ラ・ラ・バイ",
+   "分かる",
+   "遠い日",
+   "宙返り"
+  ],
+  "1602357593": [
+   "しんしん",
+   "TOTTEOKI",
+   "待ち合わせ",
+   "雲を漕ぐ",
+   "ユートピア"
+  ],
+  "1798890245": [
+   "朝を",
+   "同じ電車",
+   "おまじない",
+   "おもいのこし"
+  ],
+  "1798899955": [
+   "あま宿り",
+   "電線と行く",
+   "普通",
+   "僕の歌"
+  ],
+  "1798891462": [
+   "スクロール",
+   "自己暗示",
+   "Hair Make",
+   "分かる",
+   "Title of Daily",
+   "さいごの航海",
+   "みんな同じ恋の歌ばっか つまんない",
+   "プリーズ・フィクション",
+   "Good Night"
+  ],
+  "6835769783": [
+   "スクロール",
+   "Hair Make",
+   "みんな同じ恋の歌ばっか つまんない",
+   "Dialogue",
+   "普通",
+   "おいてきたもの"
+  ]
+ },
+ "album_names": {
+  "1745472529": "",
+  "1735209444": "グッドデイ",
+  "1729063678": "薄紫",
+  "1710759081": "グッドナイト",
+  "1661925557": "はなむけ",
+  "1602357593": "",
+  "1798890245": "あさを",
+  "1798899955": "あま宿り",
+  "1798891462": "やさがし",
+  "6835769783": ""
+ }
+}

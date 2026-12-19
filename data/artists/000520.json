@@ -1,0 +1,342 @@
+{
+ "id": 520,
+ "name": "坂本つとむ",
+ "kana": "さかもと つとむ",
+ "roma": "Tsutomu Sakamoto",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "愛知県",
+ "qid": "Q20040242",
+ "mbid": "a9e89dec-14c3-4987-be3e-e0c944af2db4",
+ "added": "2026-12-20",
+ "releases": [
+  {
+   "title": "人生上等！",
+   "kind": "Album",
+   "date": "2023-01-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%BA%BA%E7%94%9F%E4%B8%8A%E7%AD%89/1882013476"
+    }
+   ]
+  },
+  {
+   "title": "それが答えになればいい",
+   "kind": "Single",
+   "date": "2022-05-14",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3kCRiqBeNBPHpx3eQL4Qfs"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1621003503"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/313723937"
+    }
+   ]
+  },
+  {
+   "title": "BITTER SWEETS ～苦い果実",
+   "kind": "Single",
+   "date": "2022-02-12",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2tPtbV8lndPLQsWfziKtWQ"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000870966_hires/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/291509252"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bitter-sweets-%E8%8B%A6%E3%81%84%E6%9E%9C%E5%AE%9F-single/1607627262"
+    }
+   ]
+  },
+  {
+   "title": "夜景",
+   "kind": "Single",
+   "date": "2021-11-03",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/397P7bO0bQ2EApA4DZzpGt"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1589412332"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000010/4988004163289/"
+    }
+   ]
+  },
+  {
+   "title": "LOSTプロポーズ",
+   "kind": "Single",
+   "date": "2021-05-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5GIee7WLm8mRh7b5qYScbh"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1564723662"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000010/4988004161780/"
+    }
+   ]
+  },
+  {
+   "title": "旅の空から",
+   "kind": "Single",
+   "date": "2021-01-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4Zeerh43iWY5T4FwgMnPJt"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1546195367"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000725709_hires/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/195344672"
+    }
+   ]
+  },
+  {
+   "title": "冬恋歌",
+   "kind": "Single",
+   "date": "2020-11-30",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5CTRpN4KHI6LP9vY7umCMy"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1541091937"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000708277_hires/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/187476242"
+    }
+   ]
+  },
+  {
+   "title": "セカンドプロポーズ -君しか愛せはしない-",
+   "kind": "Single",
+   "date": "2020-10-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%BB%E3%82%AB%E3%83%B3%E3%83%89%E3%83%97%E3%83%AD%E3%83%9D%E3%83%BC%E3%82%BA-%E5%90%9B%E3%81%97%E3%81%8B%E6%84%9B%E3%81%9B%E3%81%AF%E3%81%97%E3%81%AA%E3%81%84-single/1535638052"
+    }
+   ]
+  },
+  {
+   "title": "波風を纏いながら",
+   "kind": "Single",
+   "date": "2020-08-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B3%A2%E9%A2%A8%E3%82%92%E7%BA%8F%E3%81%84%E3%81%AA%E3%81%8C%E3%82%89-single/1526088961"
+    }
+   ]
+  },
+  {
+   "title": "夏色の恋",
+   "kind": "Single",
+   "date": "2020-07-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%8F%E8%89%B2%E3%81%AE%E6%81%8B-single/1523452978"
+    }
+   ]
+  },
+  {
+   "title": "しゃれにならねえ",
+   "kind": "Single",
+   "date": "2020-07-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/75Sm86DCJd5cv8OpqhIZlr"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1522143606"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/158718232"
+    }
+   ]
+  },
+  {
+   "title": "夜の果てに吹く風よ",
+   "kind": "Single",
+   "date": "2020-04-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1FIf0WmUgnLvCWtdd8suHT"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000608968_hires/"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%9C%E3%81%AE%E6%9E%9C%E3%81%A6%E3%81%AB%E5%90%B9%E3%81%8F%E9%A2%A8%E3%82%88-single/1505747712"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174ff911b7771623b530a4e16b5",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://queenscompany.co.jp/%E5%9D%82%E6%9C%AC%E3%81%A4%E3%81%A8%E3%82%80/"
+  },
+  {
+   "type": "official",
+   "url": "https://queenscompany.co.jp/TsutomuSakamoto/"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/sakamoto-tsutomu/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/0124tsutomu"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/M4upU1SH6A0iUHU"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/tsutomu.sakamoto/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/tsutomu.sakamoto.37"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/%E5%9D%82%E6%9C%AC%E3%81%A4%E3%81%A8%E3%82%80TsutomuSakamotoChannel"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/1jBoO1DfMKzoIyOauLgvyX"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1505734893"
+  },
+  {
+   "type": "recochoku",
+   "url": "https://recochoku.jp/artist/2001313305/"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/1241918/"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%9D%82%E6%9C%AC%E3%81%A4%E3%81%A8%E3%82%80"
+  }
+ ],
+ "updated": "2026-12-20",
+ "apple_tried": "2026-12-20",
+ "apple_ids": [
+  1505734893
+ ],
+ "tracks": {
+  "1882013476": [
+   "しゃれにならねえ",
+   "夏色の恋",
+   "LOSTプロポーズ",
+   "夜の果てに吹く風よ",
+   "BITTER SWEETS～苦い果実",
+   "冬恋歌",
+   "波風を纏いながら",
+   "夜景",
+   "旅の空から",
+   "それが答えになればいい",
+   "Oh!Lady",
+   "人生上等!～O世代の身上書～"
+  ],
+  "1621003503": [
+   "それが答えになればいい"
+  ],
+  "1607627262": [
+   "BITTER SWEETS 〜苦い果実"
+  ],
+  "1589412332": [],
+  "1564723662": [],
+  "1546195367": [
+   "旅の空から"
+  ],
+  "1541091937": [
+   "冬恋歌"
+  ],
+  "1535638052": [
+   "セカンドプロポーズ -君しか愛せはしない-"
+  ],
+  "1526088961": [
+   "波風を纏いながら"
+  ],
+  "1523452978": [
+   "夏色の恋"
+  ],
+  "1522143606": [
+   "しゃれにならねえ"
+  ],
+  "1505747712": [
+   "夜の果てに吹く風よ"
+  ]
+ },
+ "album_names": {
+  "1882013476": "人生上等!",
+  "1621003503": "それが答えになればいい",
+  "1607627262": "BITTER SWEETS 〜苦い果実",
+  "1589412332": "",
+  "1564723662": "",
+  "1546195367": "旅の空から",
+  "1541091937": "冬恋歌",
+  "1535638052": "セカンドプロポーズ -君しか愛せはしない-",
+  "1526088961": "波風を纏いながら",
+  "1523452978": "夏色の恋",
+  "1522143606": "しゃれにならねえ",
+  "1505747712": "夜の果てに吹く風よ"
+ }
+}

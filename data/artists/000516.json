@@ -1,0 +1,45 @@
+{
+ "id": 516,
+ "name": "世手子",
+ "kana": "よてこ",
+ "roma": "Yoteko",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q17687796",
+ "mbid": "080d3c41-71fe-48d6-b992-48b08350a663",
+ "added": "2026-12-20",
+ "releases": [
+  {
+   "title": "月の上の城",
+   "kind": "Single",
+   "date": "2017-02-15",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/rojide/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/yozzeko"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/rojide/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCnvlUSkJOtN57CdQNeHzHQQ"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E4%B8%96%E6%89%8B%E5%AD%90"
+  }
+ ],
+ "updated": "2026-12-20",
+ "apple_tried": "2026-12-20"
+}

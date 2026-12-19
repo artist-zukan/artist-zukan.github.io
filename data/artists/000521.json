@@ -1,0 +1,130 @@
+{
+ "id": 521,
+ "name": "みきちゅ",
+ "kana": "みきちゅ",
+ "roma": "Mikichu",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "宮城県",
+ "qid": "Q17361492",
+ "mbid": "15dbccb7-66aa-4425-82b5-911af55dcd3d",
+ "added": "2026-12-20",
+ "releases": [
+  {
+   "title": "ポメラニアン",
+   "kind": "Album",
+   "date": "2020-02-11",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3WoBbaWlXqp7oWXbg56bEL"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1571595297"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/279476202"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/187155429"
+    }
+   ]
+  },
+  {
+   "title": "きえないメロディ 〜10周年セレクトアルバム〜",
+   "kind": "Album",
+   "date": "2019-06-05",
+   "links": []
+  },
+  {
+   "title": "可愛い屋さん",
+   "kind": "Single",
+   "date": "2015-01-27",
+   "links": []
+  },
+  {
+   "title": "夢の舞台ズII",
+   "kind": "Album",
+   "date": "2014-01-26",
+   "links": []
+  },
+  {
+   "title": "夢の舞台ズ",
+   "kind": "Album",
+   "date": "2013-07-14",
+   "links": []
+  },
+  {
+   "title": "Seirēn",
+   "kind": "EP",
+   "date": "2013",
+   "links": []
+  },
+  {
+   "title": "Pray for you",
+   "kind": "EP",
+   "date": "2013",
+   "links": [
+    {
+     "type": "shop",
+     "url": "https://mikichu-shop.booth.pm/items/1836565"
+    }
+   ]
+  },
+  {
+   "title": "恋愛パズル",
+   "kind": "Single",
+   "date": "2012-11-14",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://mikichu-magic.jimdo.com/"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/mi7ki/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/mikichu_magic"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/mikichujpn/"
+  },
+  {
+   "type": "soundcloud",
+   "url": "https://soundcloud.com/mikichu-magic"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%81%BF%E3%81%8D%E3%81%A1%E3%82%85"
+  }
+ ],
+ "updated": "2026-12-20",
+ "apple_tried": "2026-12-20",
+ "tracks": {
+  "1571595297": [
+   "心が死にきってしまう前に",
+   "アイドルの秘密(Rerecording ver)",
+   "ホシノキマリ",
+   "ちゃらっちゃっちゃら feat.CHEAP CREAM",
+   "人生は不平等だけどッ!feat.柏木しいな、桜野羽咲、白水桜太郎(from DEARSTAGE)",
+   "サーカス&恋愛相談(cover)",
+   "CORE Fate",
+   "もしも咲かない種だったとしても",
+   "music",
+   "ポメラニアン(限界突破ver)"
+  ]
+ },
+ "album_names": {
+  "1571595297": "ポメラニアン"
+ }
+}

@@ -1,0 +1,370 @@
+{
+ "id": 530,
+ "name": "黒川沙良",
+ "kana": "くろかわ さら",
+ "roma": "Sala Kurokawa",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q28685971",
+ "mbid": "1a514945-d242-4436-b137-1e3681be0056",
+ "added": "2026-12-20",
+ "releases": [
+  {
+   "title": "Born to Fly",
+   "kind": "EP",
+   "date": "2025-06-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/born-to-fly-ep/1817342522"
+    }
+   ]
+  },
+  {
+   "title": "Bestie!!",
+   "kind": "Single",
+   "date": "2025-05-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bestie-single/1813573723"
+    }
+   ]
+  },
+  {
+   "title": "ダンシング・ヒーロー (Eat You Up)",
+   "kind": "Single",
+   "date": "2025-05-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6KnEQRVPle5AplY5b8GPJW"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1806317557"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/737243891"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/427964857"
+    }
+   ]
+  },
+  {
+   "title": "Because I Want to Be Your Sunshine",
+   "kind": "Single",
+   "date": "2023-12-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/because-i-want-to-be-your-sunshine-single/1719839011"
+    }
+   ]
+  },
+  {
+   "title": "また来世",
+   "kind": "Single",
+   "date": "2023-11-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%BE%E3%81%9F%E6%9D%A5%E4%B8%96-single/1715983359"
+    }
+   ]
+  },
+  {
+   "title": "LOVE",
+   "kind": "Single",
+   "date": "2023-10-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-single/1711181561"
+    }
+   ]
+  },
+  {
+   "title": "Secret Call",
+   "kind": "Single",
+   "date": "2023-09-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/secret-call-single/1703019780"
+    }
+   ]
+  },
+  {
+   "title": "pulse part II",
+   "kind": "Single",
+   "date": "2022-12-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/pulse-part-ii-single/1658269983"
+    }
+   ]
+  },
+  {
+   "title": "Pulse",
+   "kind": "Single",
+   "date": "2022-11-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/pulse-single/1651840287"
+    }
+   ]
+  },
+  {
+   "title": "I'm Going My Way",
+   "kind": "Single",
+   "date": "2022-08-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/im-going-my-way-single/1640448858"
+    }
+   ]
+  },
+  {
+   "title": "いいじゃん",
+   "kind": "Single",
+   "date": "2021-03-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%84%E3%81%84%E3%81%98%E3%82%83%E3%82%93-single/1553420501"
+    }
+   ]
+  },
+  {
+   "title": "ブリコー",
+   "kind": "Single",
+   "date": "2020-05-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%96%E3%83%AA%E3%82%B3%E3%83%BC-single/1509378025"
+    }
+   ]
+  },
+  {
+   "title": "イイネシナイデ",
+   "kind": "Single",
+   "date": "2019-11-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A4%E3%82%A4%E3%83%8D%E3%82%B7%E3%83%8A%E3%82%A4%E3%83%87-single/1486304357"
+    }
+   ]
+  },
+  {
+   "title": "Prelude",
+   "kind": "Album",
+   "date": "2016-11-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/22J8BrY8nMnB8tcU74Js3A"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1171302033"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000033/A50271/"
+    }
+   ]
+  },
+  {
+   "title": "Keep on trying - Now Best One",
+   "kind": "Single",
+   "date": "2016-11-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/keep-on-trying-now-best-one-single/1167502233"
+    }
+   ]
+  },
+  {
+   "title": "Blue",
+   "kind": "Single",
+   "date": "2016-08-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/blue-single/1133533026"
+    }
+   ]
+  },
+  {
+   "title": "Silent Night",
+   "kind": "Single",
+   "date": "2015-12-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/silent-night-single/1059947120"
+    }
+   ]
+  },
+  {
+   "title": "On My Piano",
+   "kind": "Album",
+   "date": "2015-07-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/on-my-piano/1016748015"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174e1e283a1a2f5513c201f65ea",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.sala-kurokawa.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/salatun224"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/kurokawa_sala/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/kurokawa.sala"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/5gfV2sADb4hk8v0l3TxN15"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/906262092"
+  },
+  {
+   "type": "recochoku",
+   "url": "https://recochoku.jp/artist/2000268325/"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/496972/"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E9%BB%92%E5%B7%9D%E6%B2%99%E8%89%AF"
+  }
+ ],
+ "updated": "2026-12-20",
+ "tracks": {
+  "1817342522": [
+   "Bestie!!",
+   "On My Way",
+   "抱きしめて",
+   "絶望と希望の間で",
+   "You Are My Sweet Heart"
+  ],
+  "1813573723": [
+   "Bestie!!"
+  ],
+  "1806317557": [
+   "ダンシング・ヒーロー (Eat You Up) (feat. 黒川沙良)"
+  ],
+  "1719839011": [
+   "あなたの太陽でいたいから"
+  ],
+  "1715983359": [
+   "また来世"
+  ],
+  "1711181561": [
+   "LOVE"
+  ],
+  "1703019780": [
+   "Secret Call"
+  ],
+  "1658269983": [
+   "pulse part II"
+  ],
+  "1651840287": [
+   "Pulse"
+  ],
+  "1640448858": [
+   "I'm Going My Way"
+  ],
+  "1553420501": [
+   "いいじゃん"
+  ],
+  "1509378025": [
+   "ブリコー"
+  ],
+  "1486304357": [
+   "イイネシナイデ"
+  ],
+  "1171302033": [
+   "Embrace",
+   "Keep on trying",
+   "Blue",
+   "Allnight",
+   "Now Best One",
+   "Find out〜One Thing〜",
+   "Appreciate",
+   "17さい",
+   "その光を私に射して",
+   "Goodbye",
+   "I Think Of You"
+  ],
+  "1167502233": [
+   "Keep on trying",
+   "Now Best One"
+  ],
+  "1133533026": [
+   "Blue"
+  ],
+  "1059947120": [
+   "Silent Night"
+  ],
+  "1016748015": [
+   "ガールズトーク",
+   "My Life",
+   "I Still Love You",
+   "優しい雨",
+   "Hanabi",
+   "二人の夏",
+   "月の光 ~ good night"
+  ]
+ },
+ "album_names": {
+  "1817342522": "",
+  "1813573723": "",
+  "1806317557": "ダンシング・ヒーロー (Eat You Up) (feat. 黒川沙良)",
+  "1719839011": "あなたの太陽でいたいから",
+  "1715983359": "また来世",
+  "1711181561": "",
+  "1703019780": "",
+  "1658269983": "",
+  "1651840287": "",
+  "1640448858": "",
+  "1553420501": "いいじゃん",
+  "1509378025": "ブリコー",
+  "1486304357": "イイネシナイデ",
+  "1171302033": "",
+  "1167502233": "",
+  "1133533026": "",
+  "1059947120": "",
+  "1016748015": ""
+ }
+}

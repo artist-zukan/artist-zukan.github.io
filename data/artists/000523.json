@@ -1,0 +1,195 @@
+{
+ "id": 523,
+ "name": "ナイス橋本",
+ "kana": "ないす はしもと",
+ "roma": "Nice Hashimoto",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "長崎県",
+ "qid": "Q11323575",
+ "mbid": "ff04bab3-4126-4829-a89b-d056c7438c7a",
+ "added": "2026-12-20",
+ "releases": [
+  {
+   "title": "Watasenakatta Present",
+   "kind": "Single",
+   "date": "2009-11-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/watasenakatta-present-single/336306881"
+    }
+   ]
+  },
+  {
+   "title": "あなたをもっと好きになる",
+   "kind": "Album",
+   "date": "2009-03-04",
+   "links": []
+  },
+  {
+   "title": "Anata O Motto Suki Ni Naru",
+   "kind": "EP",
+   "date": "2009-03-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/anata-o-motto-suki-ni-naru-ep/305419441"
+    }
+   ]
+  },
+  {
+   "title": "OLD★NEW",
+   "kind": "Album",
+   "date": "2008-03-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/old-new/275383087"
+    }
+   ]
+  },
+  {
+   "title": "マイ★フレンド/ゼンブシアワセ",
+   "kind": "Single",
+   "date": "2008-03-05",
+   "links": []
+  },
+  {
+   "title": "ワスレナイ...。",
+   "kind": "Single",
+   "date": "2007-11-07",
+   "links": []
+  },
+  {
+   "title": "夏の手紙",
+   "kind": "Single",
+   "date": "2007-06-20",
+   "links": []
+  },
+  {
+   "title": "AFTER THE RAIN",
+   "kind": "Album",
+   "date": "2007-02-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/after-the-rain/216387794"
+    }
+   ]
+  },
+  {
+   "title": "キンミライ。",
+   "kind": "Single",
+   "date": "2007-01-31",
+   "links": []
+  },
+  {
+   "title": "キミは君★",
+   "kind": "Single",
+   "date": "2006-10-04",
+   "links": []
+  },
+  {
+   "title": "nice to meet you",
+   "kind": "Album",
+   "date": "2006-03-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nice-to-meet-you/145711762"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.nicehashimoto.com/"
+  },
+  {
+   "type": "official",
+   "url": "http://www.jvcmusic.co.jp/speedstar/-/Artist/A020521.html"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/nice-hashimoto/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/tominary"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/145711766"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%8A%E3%82%A4%E3%82%B9%E6%A9%8B%E6%9C%AC"
+  }
+ ],
+ "updated": "2026-12-20",
+ "apple_tried": "2026-12-20",
+ "apple_ids": [
+  145711766
+ ],
+ "tracks": {
+  "336306881": [
+   "渡せなかったプレゼント"
+  ],
+  "305419441": [
+   "あなたをもっと好きになる feat. コヤマユウ",
+   "拳をあげて feat. ET",
+   "enter the stage feat. 風味堂",
+   "チャンス feat. タカチャ",
+   "ココロのそばで feat. note native",
+   "一筋の光"
+  ],
+  "275383087": [
+   "マイ★フレンド",
+   "ゼンブシアワセ(album mix)",
+   "CITY★CONNECTION feat.西寺郷太(NONA REEVES)",
+   "どこでもイパネマ",
+   "NICE ROCK★",
+   "夏の手紙",
+   "パレードの朝... (interlude)",
+   "parade",
+   "ワスレナイ...。",
+   "あいかわらずですか feat. デリカテッセン, BEAT★NATURE, ヒデナルド ヒップホッパパ",
+   "baby",
+   "アシタ"
+  ],
+  "216387794": [
+   "新しい朝",
+   "キミは君★",
+   "i love you",
+   "tornado love",
+   "nice on the beats pt.2",
+   "キンミライ。",
+   "1.2.3 (old new mix)",
+   "in the fresh !!!!",
+   "maple syrup",
+   "ストロベリーパイ",
+   "おふろのうた",
+   "サヨナラ"
+  ],
+  "145711762": [
+   "1.2.3",
+   "beautiful days",
+   "before the school",
+   "after the school",
+   "nice on the beats",
+   "雨カラー",
+   "ずっとソバニ",
+   "カリフォルニア"
+  ]
+ },
+ "album_names": {
+  "336306881": "渡せなかったプレゼント",
+  "305419441": "あなたをもっと好きになる",
+  "275383087": "",
+  "216387794": "",
+  "145711762": ""
+ }
+}

@@ -34,21 +34,21 @@
    ]
   },
   {
+   "title": "メモリアル",
+   "kind": "Album",
+   "date": "2002-04-24",
+   "links": []
+  },
+  {
    "title": "GOLDEN☆BEST/河島英五 SINGLES",
    "kind": "Album",
-   "date": "2002-11-20",
+   "date": "2002-01-01",
    "links": [
     {
      "type": "apple",
      "url": "https://music.apple.com/jp/album/golden-best-%E6%B2%B3%E5%B3%B6%E8%8B%B1%E4%BA%94-singles/1536706059"
     }
    ]
-  },
-  {
-   "title": "メモリアル",
-   "kind": "Album",
-   "date": "2002-04-24",
-   "links": []
   },
   {
    "title": "酒と泪と男と女",
@@ -100,7 +100,7 @@
   {
    "title": "自選集",
    "kind": "Album",
-   "date": "1993-10-21",
+   "date": "1993-01-01",
    "links": [
     {
      "type": "apple",
@@ -175,7 +175,7 @@
    ]
   }
  ],
- "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027e15a46201413ca08c46c2d6",
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e027e15a46201413ca08c46c2d6",
  "links": [
   {
    "type": "official",
@@ -194,7 +194,7 @@
    "url": "https://ja.wikipedia.org/wiki/%E6%B2%B3%E5%B3%B6%E8%8B%B1%E4%BA%94"
   }
  ],
- "updated": "2026-12-17",
+ "updated": "2026-12-20",
  "apple_tried": "2026-12-17",
  "apple_ids": [
   382578593

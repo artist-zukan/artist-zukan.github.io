@@ -1,0 +1,766 @@
+{
+ "id": 527,
+ "name": "Keishi Tanaka",
+ "kana": null,
+ "roma": "Keishi Tanaka",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q28682353",
+ "mbid": "e9996df6-8bdc-4e30-a594-ece37daa2fb6",
+ "added": "2026-12-20",
+ "releases": [
+  {
+   "title": "This Night Is Yours",
+   "kind": "Single",
+   "date": "2026-07-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/this-night-is-yours-single/6783589393"
+    }
+   ]
+  },
+  {
+   "title": "The Comfortable Room (feat. Lostage)",
+   "kind": "Single",
+   "date": "2026-01-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-comfortable-room-feat-lostage-single/1866827139"
+    }
+   ]
+  },
+  {
+   "title": "Like A Diary",
+   "kind": "Album",
+   "date": "2025-01-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5K9dQuDCEJ1GEp6zFr4Dod"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1790343047"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/697132751"
+    }
+   ]
+  },
+  {
+   "title": "Anywhere, by NEW KICKS",
+   "kind": "Album",
+   "date": "2024-11-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1GkM1pDmj3ttunQorhgqZ3"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1774205088"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/657636871"
+    }
+   ]
+  },
+  {
+   "title": "Oboroge",
+   "kind": "Single",
+   "date": "2024-07-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/oboroge-single/1755115361"
+    }
+   ]
+  },
+  {
+   "title": "See Your Heart",
+   "kind": "Single",
+   "date": "2024-04-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/see-your-heart-single/1740280365"
+    }
+   ]
+  },
+  {
+   "title": "Kokorotachi",
+   "kind": "Single",
+   "date": "2024-02-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kokorotachi-single/1727269186"
+    }
+   ]
+  },
+  {
+   "title": "Joy",
+   "kind": "Single",
+   "date": "2023-09-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/joy-single/1703985782"
+    }
+   ]
+  },
+  {
+   "title": "One Love (Summer Vibes Remix)",
+   "kind": "Single",
+   "date": "2023-05-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/one-love-summer-vibes-remix-single/1685823383"
+    }
+   ]
+  },
+  {
+   "title": "Chase After",
+   "kind": "Album",
+   "date": "2022-12-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5KSfx4K0FaEvn38gpgR5sS"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1652721992"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/372256237"
+    }
+   ]
+  },
+  {
+   "title": "Christmas Is All Yours",
+   "kind": "Single",
+   "date": "2022-11-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/christmas-is-all-yours-single/1717722980"
+    }
+   ]
+  },
+  {
+   "title": "Ame",
+   "kind": "Single",
+   "date": "2022-06-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ame-single/1627389185"
+    }
+   ]
+  },
+  {
+   "title": "Sunny",
+   "kind": "Single",
+   "date": "2022-02-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sunny-single/1608148636"
+    }
+   ]
+  },
+  {
+   "title": "I'm With You",
+   "kind": "Single",
+   "date": "2021-08-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/im-with-you-single/1580743865"
+    }
+   ]
+  },
+  {
+   "title": "Billboard Live 2021",
+   "kind": "Single",
+   "date": "2021-04-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/billboard-live-2021-single/1563052463"
+    }
+   ]
+  },
+  {
+   "title": "Avenue",
+   "kind": "EP",
+   "date": "2020-12-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/avenue-ep/1540884775"
+    }
+   ]
+  },
+  {
+   "title": "The Smoke Is You (Bubbs remix)",
+   "kind": "Single",
+   "date": "2020-11-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-smoke-is-you-bubbs-remix-single/1537521397"
+    }
+   ]
+  },
+  {
+   "title": "The Smoke Is You Release Tour at Your Home",
+   "kind": "Album",
+   "date": "2020-09-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1528581279"
+    }
+   ]
+  },
+  {
+   "title": "The Smoke Is You (feat. Kan Sano)",
+   "kind": "Single",
+   "date": "2020-04-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-smoke-is-you-feat-kan-sano-single/1505944040"
+    }
+   ]
+  },
+  {
+   "title": "One Love",
+   "kind": "Single",
+   "date": "2019-09-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/one-love-single/1479666039"
+    }
+   ]
+  },
+  {
+   "title": "Love of After the Rain",
+   "kind": "Single",
+   "date": "2019-04-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-of-after-the-rain-single/1457291389"
+    }
+   ]
+  },
+  {
+   "title": "Clips Vol. 2",
+   "kind": "Album",
+   "date": "2019-03-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/clips-vol-2/1892948831"
+    }
+   ]
+  },
+  {
+   "title": "Clips Vol. 1",
+   "kind": "Album",
+   "date": "2019-03-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/clips-vol-1/1892948440"
+    }
+   ]
+  },
+  {
+   "title": "Clips - Disc 2",
+   "kind": "Album",
+   "date": "2019-03-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/321agUantHCoHoLmPuhcZi"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1456237710"
+    }
+   ]
+  },
+  {
+   "title": "Clips - Disc 1",
+   "kind": "Album",
+   "date": "2019-03-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/62tBq1eIFhjMqvyN1NtbVf"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1456339771"
+    }
+   ]
+  },
+  {
+   "title": "BREATH",
+   "kind": "Album",
+   "date": "2019-03-13",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1N5MrcVRXTkDxhrRFEhd00"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1459621789"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/93421562"
+    }
+   ]
+  },
+  {
+   "title": "Break It Down",
+   "kind": "Single",
+   "date": "2018-05-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/break-it-down-single/1382165619"
+    }
+   ]
+  },
+  {
+   "title": "This Feelin’ Only Knows",
+   "kind": "Single",
+   "date": "2018-01-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/this-feelin-only-knows-single/1335526033"
+    }
+   ]
+  },
+  {
+   "title": "What’s A Trunk?",
+   "kind": "Album",
+   "date": "2016-11-09",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3Y4wtt98pWFZmiOAwJPjGD"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1159627312"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/287580042"
+    }
+   ]
+  },
+  {
+   "title": "Just A Side Of Love",
+   "kind": "Single",
+   "date": "2016-07-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/just-a-side-of-love-single/1895599010"
+    }
+   ]
+  },
+  {
+   "title": "Hello, New Kicks",
+   "kind": "Single",
+   "date": "2016-02-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hello-new-kicks-single/6776987535"
+    }
+   ]
+  },
+  {
+   "title": "透明色のクルージング",
+   "kind": "EP",
+   "date": "2015-05-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%80%8F%E6%98%8E%E8%89%B2%E3%81%AE%E3%82%AF%E3%83%AB%E3%83%BC%E3%82%B8%E3%83%B3%E3%82%B0-ep/1893532583"
+    }
+   ]
+  },
+  {
+   "title": "Alley",
+   "kind": "Album",
+   "date": "2015-04-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5Rtbl7JanEXitGBC0eoeIN"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/976428499"
+    }
+   ]
+  },
+  {
+   "title": "素敵な影の結末",
+   "kind": "Single",
+   "date": "2015-04-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%B4%A0%E6%95%B5%E3%81%AA%E5%BD%B1%E3%81%AE%E7%B5%90%E6%9C%AB-single/1887751960"
+    }
+   ]
+  },
+  {
+   "title": "Floatin' Groove",
+   "kind": "Single",
+   "date": "2015-03-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/floatin-groove-single/1895599265"
+    }
+   ]
+  },
+  {
+   "title": "CRYBABY'S GIRL  (C/W TWIN SONGS)",
+   "kind": "Single",
+   "date": "2014-11-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/crybabys-girl-c-w-twin-songs-single/1895599474"
+    }
+   ]
+  },
+  {
+   "title": "秘密の森",
+   "kind": "Single",
+   "date": "2013-12-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%A7%98%E5%AF%86%E3%81%AE%E6%A3%AE-single/6776987915"
+    }
+   ]
+  },
+  {
+   "title": "Fill",
+   "kind": "Album",
+   "date": "2013-01-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fill/1895717829"
+    }
+   ]
+  },
+  {
+   "title": "夜の終わり",
+   "kind": "Album",
+   "date": "2012-04-11",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174986d74d38dd9060cf08ce490",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://keishitanaka.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/keishitanaka"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/keishitanaka/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/keishi.tanaka.378"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/5G0ElMmupqds9jeahi6BSK"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/505106373"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/65765832"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/Keishi_Tanaka"
+  }
+ ],
+ "updated": "2026-12-20",
+ "tracks": {
+  "6783589393": [
+   "君の夜には"
+  ],
+  "1866827139": [
+   "居心地のいい部屋 (feat. lostage)"
+  ],
+  "1790343047": [
+   "First Page",
+   "Precious Time (feat. Ryu Matsuyama)",
+   "Roll A Die",
+   "Colors",
+   "心たち",
+   "おぼろげ",
+   "I’ll Be There",
+   "Joy",
+   "See Your Heart",
+   "Hope",
+   "Dawn Again"
+  ],
+  "1774205088": [
+   "青のサーカス (Live at KINEMA CLUB, 2024)",
+   "素敵な影の結末 (Live at KINEMA CLUB, 2024)",
+   "Just A Side Of Love (Live at KINEMA CLUB, 2024)",
+   "Let Me Feel It (Live at KINEMA CLUB, 2024)",
+   "雨 (Live at KINEMA CLUB, 2024)",
+   "Stars And Lies (Live at KINEMA CLUB, 2024)",
+   "夜の終わり (Live at KINEMA CLUB, 2024)",
+   "Slow Dance (Live at KINEMA CLUB, 2024)",
+   "This Feelin’ Only Knows (Live at KINEMA CLUB, 2024)",
+   "One Love (Live at KINEMA CLUB, 2024)",
+   "The Smoke Is You (Live at KINEMA CLUB, 2024)",
+   "透明色のクルージング (Live at KINEMA CLUB, 2024)",
+   "See Your Heart (Live at KINEMA CLUB, 2024)",
+   "おぼろげ (Live at KINEMA CLUB, 2024)"
+  ],
+  "1755115361": [
+   "おぼろげ"
+  ],
+  "1740280365": [
+   "See Your Heart",
+   "See Your Heart (TMM2 Remix)"
+  ],
+  "1727269186": [
+   "心たち"
+  ],
+  "1703985782": [
+   "Joy"
+  ],
+  "1685823383": [
+   "One Love (Summer Vibes Remix)"
+  ],
+  "1652721992": [
+   "Will",
+   "Let Me Feel It (feat. 関口シンゴ)",
+   "A Base Of Life",
+   "雨",
+   "Sunny",
+   "Call Me Up",
+   "Christmas Is All Yours",
+   "Slow Dance",
+   "青のサーカス (feat. 村松拓)",
+   "I’ m With You"
+  ],
+  "1717722980": [
+   "Christmas Is All Yours"
+  ],
+  "1627389185": [
+   "雨"
+  ],
+  "1608148636": [
+   "Sunny"
+  ],
+  "1580743865": [
+   "I'm With You"
+  ],
+  "1563052463": [
+   "あこがれ (Live at Billboard Live TOKYO, 2021)",
+   "透明色のクルージング (Live at Billboard Live TOKYO, 2021)",
+   "Floatin’ Groove (Live at Billboard Live TOKYO, 2021)"
+  ],
+  "1540884775": [
+   "Where You Know",
+   "One Love (AVENUE Version)",
+   "The Smoke Is You (feat. Kan Sano)",
+   "Fallin’ Down",
+   "揺れる葉 (feat. oysm)"
+  ],
+  "1537521397": [
+   "The Smoke Is You (Bubbs remix)"
+  ],
+  "1528581279": [],
+  "1505944040": [],
+  "1479666039": [],
+  "1457291389": [],
+  "1892948831": [
+   "冬の青 (feat. Ropes) [Studio Session Version]",
+   "Anything You Want",
+   "More Today Than Yesterday",
+   "Look For The Silver Lining",
+   "Oh Lori",
+   "せかいの車窓から",
+   "Humming",
+   "Twin Songs (feat. TGMX)",
+   "City Bounce (Keishi Clapin' mix for Sawagi)",
+   "Hello, New Kicks (Kai Takahashi -LUCKY TAPES- Remix)",
+   "Floatin' Groove (Manceau Remix)",
+   "It’s Only My Rule (George -Mop of Head- Remix)",
+   "傘を持たない君と音楽を (fox capture plan Remix)",
+   "Crybaby's Girl (Nite Own Remix)"
+  ],
+  "1892948440": [
+   "Crybaby's Girl",
+   "Just A Side Of Love",
+   "Another Way (is so nice)",
+   "Floatin’ Groove",
+   "Hello",
+   "秘密の森",
+   "9月の甘い香り",
+   "Wonderful Seasons",
+   "傘を持たない君と音楽を",
+   "冬の青",
+   "あこがれ",
+   "真夜中の魚",
+   "I Like It",
+   "It's Only My Rule",
+   "透明色のクルージング (feat. fox capture plan)",
+   "Like Her",
+   "Hello, New Kicks",
+   "素敵な影の結末",
+   "夜の終わり"
+  ],
+  "1456237710": [],
+  "1456339771": [],
+  "1459621789": [
+   "Breath",
+   "Show Respect",
+   "雨上がりの恋",
+   "How’s It Going? (Skit)",
+   "This Feelin’ Only Knows",
+   "知らない街の大聖堂",
+   "Untitled",
+   "Some Rooms",
+   "Break It Down",
+   "疎雨"
+  ],
+  "1382165619": [],
+  "1335526033": [],
+  "1159627312": [],
+  "1895599010": [
+   "Just A Side Of Love (feat. LEARNERS)",
+   "Look For The Silver Lining"
+  ],
+  "6776987535": [
+   "Hello, New Kicks",
+   "Hello, New Kicks (Kai Takahashi Remix)",
+   "Hello, New Kicks (Instrumental)"
+  ],
+  "1893532583": [
+   "透明色のクルージング (feat. fox capture plan)",
+   "Anything You Want (John Valenti Cover) [feat. fox capture plan]",
+   "More Today Than Yesterday (feat. fox capture plan)",
+   "After Rain (feat. fox capture plan) [fox capture plan Remix]",
+   "透明色のクルージング (fox capture plan Instrumental Version)"
+  ],
+  "976428499": [],
+  "1887751960": [
+   "素敵な影の結末"
+  ],
+  "1895599265": [
+   "Floatin’ Groove",
+   "Floatin' Groove (Manceau Remix)",
+   "Crybaby’s Girl (Nite Own Remix)"
+  ],
+  "1895599474": [
+   "CRYBABY'S GIRL",
+   "TWIN SONGS"
+  ],
+  "6776987915": [
+   "秘密の森のプロローグ",
+   "秘密の森"
+  ],
+  "1895717829": [
+   "Today's Another Day",
+   "Wonderful Seasons",
+   "After Rain",
+   "Like Her",
+   "Hello",
+   "New Song",
+   "The Unknown Island",
+   "I've Never Seen",
+   "The Day You Do Nothing",
+   "Stars And Lies",
+   "夜の終わり",
+   "Innocent Sound And Silhouette",
+   "Let Me Know",
+   "Swim"
+  ]
+ },
+ "album_names": {
+  "6783589393": "君の夜には",
+  "1866827139": "居心地のいい部屋 (feat. lostage)",
+  "1790343047": "",
+  "1774205088": "",
+  "1755115361": "おぼろげ",
+  "1740280365": "",
+  "1727269186": "心たち",
+  "1703985782": "",
+  "1685823383": "",
+  "1652721992": "",
+  "1717722980": "",
+  "1627389185": "雨",
+  "1608148636": "",
+  "1580743865": "",
+  "1563052463": "",
+  "1540884775": "",
+  "1537521397": "",
+  "1528581279": "",
+  "1505944040": "",
+  "1479666039": "",
+  "1457291389": "",
+  "1892948831": "",
+  "1892948440": "",
+  "1456237710": "",
+  "1456339771": "",
+  "1459621789": "",
+  "1382165619": "",
+  "1335526033": "",
+  "1159627312": "",
+  "1895599010": "",
+  "6776987535": "",
+  "1893532583": "透明色のクルージング",
+  "976428499": "",
+  "1887751960": "素敵な影の結末",
+  "1895599265": "",
+  "1895599474": "",
+  "6776987915": "秘密の森",
+  "1895717829": ""
+ }
+}

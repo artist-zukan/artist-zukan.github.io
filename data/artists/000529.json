@@ -1,0 +1,816 @@
+{
+ "id": 529,
+ "name": "杏子",
+ "kana": "きょうこ",
+ "roma": "Kyoko",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q11522602",
+ "mbid": "1aef4b26-7ac6-4c2c-bb9a-fc6cab03ab09",
+ "added": "2026-12-20",
+ "releases": [
+  {
+   "title": "Tagatameni",
+   "kind": "Single",
+   "date": "2026-04-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tagatameni-single/1894168980"
+    }
+   ]
+  },
+  {
+   "title": "杏子Dance",
+   "kind": "Album",
+   "date": "2023-10-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%9D%8F%E5%AD%90dance/1708374634"
+    }
+   ]
+  },
+  {
+   "title": "杏子BALLAD",
+   "kind": "Album",
+   "date": "2023-09-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%9D%8F%E5%AD%90ballad/1703650055"
+    }
+   ]
+  },
+  {
+   "title": "Kyoko Rock",
+   "kind": "Album",
+   "date": "2023-08-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kyoko-rock/1698449586"
+    }
+   ]
+  },
+  {
+   "title": "30minutes",
+   "kind": "Single",
+   "date": "2022-08-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/30minutes-single/1636784395"
+    }
+   ]
+  },
+  {
+   "title": "VIOLET",
+   "kind": "Album",
+   "date": "2021-04-28",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2AkqbVaJe6wbh76bR4xxIk"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1558391672"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/224344462"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/181306280"
+    }
+   ]
+  },
+  {
+   "title": "Welcome to the Nightmare",
+   "kind": "Single",
+   "date": "2020-11-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/welcome-to-the-nightmare-single/1537700038"
+    }
+   ]
+  },
+  {
+   "title": "One Flame, Two Hearts",
+   "kind": "Single",
+   "date": "2020-06-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/one-flame-two-hearts-single/1516555655"
+    }
+   ]
+  },
+  {
+   "title": "イカサマ美男子 feat. リンダ / Magenta Butterfly",
+   "kind": "Single",
+   "date": "2016-09-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1216704924"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602557546170/"
+    }
+   ]
+  },
+  {
+   "title": "Ikasama Bidanshi / Magenta Butterfly (feat. Linda)",
+   "kind": "EP",
+   "date": "2016-09-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ikasama-bidanshi-magenta-butterfly-feat-linda-ep/1444849880"
+    }
+   ]
+  },
+  {
+   "title": "Flamingo Rose",
+   "kind": "EP",
+   "date": "2015-09-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/flamingo-rose-ep/1445037888"
+    }
+   ]
+  },
+  {
+   "title": "Koisuru Baila Baila",
+   "kind": "Single",
+   "date": "2014-05-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/koisuru-baila-baila-single/1445019175"
+    }
+   ]
+  },
+  {
+   "title": "Down Town Christmas (Reprise)",
+   "kind": "Album",
+   "date": "2012-11-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/down-town-christmas-reprise-ep/1445048597"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/53744002"
+    }
+   ]
+  },
+  {
+   "title": "Sky's My Limit",
+   "kind": "Album",
+   "date": "2012-10-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/skys-my-limit/1443148434"
+    }
+   ]
+  },
+  {
+   "title": "Justess",
+   "kind": "Album",
+   "date": "2010-11-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/justess/1443098226"
+    }
+   ]
+  },
+  {
+   "title": "Just",
+   "kind": "Album",
+   "date": "2010-07-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/just/1442900948"
+    }
+   ]
+  },
+  {
+   "title": "Enamel",
+   "kind": "Album",
+   "date": "2008-07-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/enamel/1443226684"
+    }
+   ]
+  },
+  {
+   "title": "Hybrid Black",
+   "kind": "Album",
+   "date": "2006-09-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hybrid-black/1442869207"
+    }
+   ]
+  },
+  {
+   "title": "Missing Half",
+   "kind": "Album",
+   "date": "2003-08-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/missing-half/1443269830"
+    }
+   ]
+  },
+  {
+   "title": "雨のエレジー",
+   "kind": "Single",
+   "date": "2003-05-28",
+   "links": []
+  },
+  {
+   "title": "Kanashikiwa Remixes",
+   "kind": "EP",
+   "date": "2001-03-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kanashikiwa-remixes-ep/1444883507"
+    }
+   ]
+  },
+  {
+   "title": "Under the Silk Tree",
+   "kind": "Album",
+   "date": "2000-11-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/under-the-silk-tree/1443102952"
+    }
+   ]
+  },
+  {
+   "title": "Hatachino Mamade...",
+   "kind": "Single",
+   "date": "2000-09-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hatachino-mamade-single/1445018806"
+    }
+   ]
+  },
+  {
+   "title": "Yumeochi / Dear Me",
+   "kind": "Single",
+   "date": "2000-05-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yumeochi-dear-me-single/1444853619"
+    }
+   ]
+  },
+  {
+   "title": "永遠という場所",
+   "kind": "Single",
+   "date": "1999-05-12",
+   "links": []
+  },
+  {
+   "title": "Blackthorn Cider",
+   "kind": "Album",
+   "date": "1999-03-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/blackthorn-cider/1442824586"
+    }
+   ]
+  },
+  {
+   "title": "Equal Zero",
+   "kind": "Single",
+   "date": "1999-02-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/equal-zero-single/1445060392"
+    }
+   ]
+  },
+  {
+   "title": "悲しきは…",
+   "kind": "Single",
+   "date": "1998-07-01",
+   "links": []
+  },
+  {
+   "title": "Ijimetemitai",
+   "kind": "Single",
+   "date": "1997-11-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ijimetemitai-single/1443201459"
+    }
+   ]
+  },
+  {
+   "title": "Tokyo Deep London High",
+   "kind": "Album",
+   "date": "1997-06-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tokyo-deep-london-high/1442838054"
+    }
+   ]
+  },
+  {
+   "title": "Happy Birthday",
+   "kind": "Single",
+   "date": "1997-04-23",
+   "links": []
+  },
+  {
+   "title": "Dear Friends: Sotsugyo",
+   "kind": "Single",
+   "date": "1996-02-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dear-friends-sotsugyo-single/1631113743"
+    }
+   ]
+  },
+  {
+   "title": "Twentyth Century Romance",
+   "kind": "Single",
+   "date": "1995-07-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/twentyth-century-romance-single/1631114129"
+    }
+   ]
+  },
+  {
+   "title": "Dear Me",
+   "kind": "Album",
+   "date": "1995-04-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dear-me/1631120488"
+    }
+   ]
+  },
+  {
+   "title": "Hoshi No Kakera O Sagashini Iko",
+   "kind": "Single",
+   "date": "1995-02-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hoshi-no-kakera-o-sagashini-iko-single/1631114468"
+    }
+   ]
+  },
+  {
+   "title": "SWEET BOX〜Rare & Best〜",
+   "kind": "Album",
+   "date": "1994-12-01",
+   "links": []
+  },
+  {
+   "title": "強くなれ",
+   "kind": "Single",
+   "date": "1994-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%BC%B7%E3%81%8F%E3%81%AA%E3%82%8C-single/1536878382"
+    }
+   ]
+  },
+  {
+   "title": "SWEET BOX 〜Rare and Best〜",
+   "kind": "Album",
+   "date": "1994-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sweet-box-rare-and-best/1536879342"
+    }
+   ]
+  },
+  {
+   "title": "別天地",
+   "kind": "Album",
+   "date": "1993-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%88%A5%E5%A4%A9%E5%9C%B0/1536876329"
+    }
+   ]
+  },
+  {
+   "title": "アネモネ",
+   "kind": "Single",
+   "date": "1993-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A2%E3%83%8D%E3%83%A2%E3%83%8D-single/1536876245"
+    }
+   ]
+  },
+  {
+   "title": "NAKED EYES",
+   "kind": "Album",
+   "date": "1992-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/naked-eyes/1536876162"
+    }
+   ]
+  },
+  {
+   "title": "DISTANCIA～この胸の約束～",
+   "kind": "Single",
+   "date": "1992-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/distancia-%E3%81%93%E3%81%AE%E8%83%B8%E3%81%AE%E7%B4%84%E6%9D%9F-single/1536875933"
+    }
+   ]
+  },
+  {
+   "title": "彼方へ…",
+   "kind": "Single",
+   "date": "1991-09-01",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174818c7b15ad342f2f1cb8c308",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.office-augusta.com/kyoko/"
+  },
+  {
+   "type": "blog",
+   "url": "http://kyoko.weblogs.jp/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/anzunokodomo"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/official.kyoko"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/5HRqEGJI62dhk2BuO65mnr"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/211210590"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/176658357"
+  }
+ ],
+ "updated": "2026-12-20",
+ "tracks": {
+  "1894168980": [
+   "誰がために"
+  ],
+  "1708374634": [],
+  "1703650055": [],
+  "1698449586": [],
+  "1636784395": [
+   "30minutes"
+  ],
+  "1558391672": [
+   "VIOLET",
+   "The Black Knight",
+   "Heaven’s Door",
+   "the days 〜幸せをどうか〜",
+   "One Flame, Two Hearts",
+   "Why Boy",
+   "Love Like Thunder",
+   "“Hell, it’s me”",
+   "Welcome to the Nightmare",
+   "調子乗ってDance"
+  ],
+  "1537700038": [
+   "Welcome to the nightmare"
+  ],
+  "1516555655": [
+   "One Flame, Two Hearts"
+  ],
+  "1216704924": [],
+  "1444849880": [
+   "イカサマ美男子 (feat. リンダ)",
+   "Magenta Butterfly",
+   "Illumina",
+   "あなたにアディクション",
+   "イカサマ美男子 (feat. リンダ) [Backing Track]",
+   "Magenta Butterfly (Backing Track)"
+  ],
+  "1445037888": [
+   "Flamingo Rose",
+   "Endless Summer Rain",
+   "The sugar song of FLAMINGO ROSE",
+   "Irresponsible",
+   "I want all your love"
+  ],
+  "1445019175": [
+   "恋するBAILA BAILA",
+   "One in a million (SOIL&\"PIMP\"Ver.)"
+  ],
+  "1445048597": [
+   "Down Town Christmas (Reprise)",
+   "惑星タイマー (Live)",
+   "イコール ゼロ (Live)",
+   "ねぇ、もっと (Live)",
+   "DISTANCIA ~この胸の約束~ (20 Years After Ver. / Live)",
+   "Down Town Christmas (Reprise / backing track)"
+  ],
+  "1443148434": [
+   "DISTANCIA ~この胸の約束~ (20 Years After Ver.)",
+   "タイムリミット",
+   "悲しきは… (feat. Raimon)",
+   "JAVA BLUES",
+   "アヴァンギャルド",
+   "ねぇ、もっと",
+   "BUSU",
+   "Lullaby of Birdland",
+   "Poison Ivy",
+   "イヌ (Tokyo Sessions)",
+   "口いっぱいの愛を",
+   "Silly Scandals",
+   "Hello Alone"
+  ],
+  "1443098226": [
+   "Wandering Boots",
+   "www.~World Wide Wisteria~",
+   "冬の花火",
+   "青猫",
+   "最後に愛を それはアナタに~a swan song~",
+   "Gibier",
+   "ガールズトーク スイーツ ランジェリー",
+   "ちいさな旅"
+  ],
+  "1442900948": [
+   "恋するサンビスタ",
+   "特別な A Midsummer Night",
+   "ねぇ、もっと",
+   "色派",
+   "Cold Case",
+   "un-fine ~under your control~",
+   "TARGET",
+   "BABY QUEEN"
+  ],
+  "1443226684": [
+   "ENAMEL",
+   "Red Clover",
+   "The 満点! 富士",
+   "雷火",
+   "Nobody's Home (raw gradation mix)",
+   "倶楽部ベネチアンDisco",
+   "色即是空",
+   "マッチ売りのシンデレラ",
+   "エミリーエ",
+   "DANCE BABY DANCE (Princess Hatenko Version)",
+   "カスタネット ~Lady Day~",
+   "雲雀"
+  ],
+  "1442869207": [
+   "幕末wasshoi",
+   "Poison Ivy",
+   "アヴァンギャルド",
+   "雨 ~Rain on Lips~",
+   "秘蜜の花園",
+   "巴里の憂鬱",
+   "ハイブリッド・愛",
+   "惑星タイマー",
+   "Wonder London ~Future calling~"
+  ],
+  "1443269830": [
+   "口いっぱいの愛を",
+   "胡蝶蘭",
+   "放浪者 ~vagabond~",
+   "雨のエレジー",
+   "春の映写機",
+   "シンガプーラ",
+   "SUMMER of LOVE (杏子 version)",
+   "MUDDY FLOWER",
+   "毒を食らわば",
+   "Missing Half",
+   "たんぽぽ"
+  ],
+  "1444883507": [],
+  "1443102952": [
+   "Just Because",
+   "セブンティーン",
+   "あの日から遥か遠く",
+   "二十歳のままで・・・~逝ってしまったあの人へ~ (Silk Mix)",
+   "阿佐谷北 3:00am",
+   "ユメオチ",
+   "帰省",
+   "Easy Going J-POP Blues~but I like it~",
+   "未来世紀(秘)クラブ",
+   "Hello Alone",
+   "Sonnet #9"
+  ],
+  "1445018806": [],
+  "1444853619": [
+   "ユメオチ",
+   "Dear Me(From Best Album「MEMORY LANE」)",
+   "2001年 歌謡曲"
+  ],
+  "1442824586": [
+   "イコール ゼロ",
+   "MELON (UK Mix)",
+   "ジェラシー",
+   "悲しきは・・・",
+   "星のかけらを探しに行こう (Acoustic Version)",
+   "イジメテミタイ(DrugOn Mix) [DrugOn Mix]",
+   "Are You OK?",
+   "夜に詠める うた",
+   "BLESS YOU",
+   "星のかけらを探しに行こう Reprise"
+  ],
+  "1445060392": [
+   "イコール ゼロ",
+   "ステレオタイプ",
+   "夜に詠める うた"
+  ],
+  "1443201459": [
+   "イジメテミタイ (DrugOn Mix)",
+   "MELON",
+   "JOHNNY MOON DOGの行方に関する仮説"
+  ],
+  "1442838054": [
+   "イヌ (Tokyo Sessions)",
+   "未だ 私は試行錯誤してる",
+   "BREAK UP(Never Cry)",
+   "INU (London Sessions)",
+   "情熱のアカデミック・ボーイ",
+   "Happy Birthday (Acoustic Version)",
+   "Limbo Dancer",
+   "上弦の月の下で",
+   "MISS NANCY BOY",
+   "HALNAIM (Original Soundtrack)",
+   "ごめん",
+   "Happy Birthday (Single Version Remix)"
+  ],
+  "1631113743": [
+   "Dear Friends ～卒業～",
+   "時代は変わる",
+   "Dear Friends ～卒業～ (インストゥルメンタル)"
+  ],
+  "1631114129": [
+   "20世紀ロマンス",
+   "CAT HOUSE",
+   "20世紀ロマンス (インストゥルメンタル)"
+  ],
+  "1631120488": [
+   "星のかけらを探しに行こう",
+   "恋愛大未遂",
+   "グラビアの果実 (フィーユ)",
+   "走ってゆけ",
+   "あなたに還りたい",
+   "地団駄",
+   "HATAMEIWAKU",
+   "BOY",
+   "人魚姫 ～foreget-me-not～",
+   "Dear Me"
+  ],
+  "1631114468": [
+   "星のかけらを探しに行こう",
+   "こんなにI need you more",
+   "星のかけらを探しに行こう (インストゥルメンタル)"
+  ],
+  "1536878382": [
+   "強くなれ",
+   "迷路の街",
+   "強くなれ (カラオケバージョン)"
+  ],
+  "1536879342": [
+   "強くなれ",
+   "禁欲主義",
+   "彼方へ…",
+   "ビデオと不眠症とPOSY RING",
+   "24th or 25th",
+   "Kissと嘘",
+   "アネモネ",
+   "寒い夏",
+   "Guilty",
+   "DOWN TOWN CHRISTMAS",
+   "DISTANCIA〜この胸の約束〜",
+   "天然恋愛ノススメ",
+   "ロックン・ロール・ウィドウ"
+  ],
+  "1536876329": [
+   "別天地",
+   "寒い夏",
+   "Jurassic Honeymoon",
+   "禁欲主義",
+   "心のベクトル",
+   "Galileo A Go Go",
+   "はじめての憂鬱",
+   "Kissと嘘",
+   "La nif",
+   "アネモネ 〜プロローグ〜"
+  ],
+  "1536876245": [
+   "アネモネ",
+   "DOWN TOWN CHRISTMAS",
+   "アネモネ (オリジナル・カラオケ)"
+  ],
+  "1536876162": [
+   "夜の非常識",
+   "遺伝子の宿命",
+   "DISTANCIA〜この胸の約束〜",
+   "シーツの中でSHI! SHI! SHI!",
+   "二番目に愛されて",
+   "ビデオと不眠症とPOSY RING",
+   "彼女の事故",
+   "MISS YOU",
+   "なし崩しの週末 (Deep Mix)",
+   "DOWN TOWN CHRISTMAS"
+  ],
+  "1536875933": [
+   "DISTANCIA〜この胸の約束〜",
+   "なし崩しの週末",
+   "DISTANCIA〜この胸の約束〜 (オリジナル・カラオケ)"
+  ]
+ },
+ "album_names": {
+  "1894168980": "誰がために",
+  "1708374634": "",
+  "1703650055": "",
+  "1698449586": "",
+  "1636784395": "",
+  "1558391672": "",
+  "1537700038": "",
+  "1516555655": "",
+  "1216704924": "",
+  "1444849880": "イカサマ美男子 / Magenta Butterfly (feat. リンダ)",
+  "1445037888": "",
+  "1445019175": "恋するBAILA BAILA",
+  "1445048597": "",
+  "1443148434": "",
+  "1443098226": "",
+  "1442900948": "",
+  "1443226684": "",
+  "1442869207": "",
+  "1443269830": "",
+  "1444883507": "",
+  "1443102952": "",
+  "1445018806": "",
+  "1444853619": "ユメオチ / ディア・ミー",
+  "1442824586": "",
+  "1445060392": "イコール ゼロ",
+  "1443201459": "イジメテミタイ",
+  "1442838054": "",
+  "1631113743": "Dear Friends ～卒業～",
+  "1631114129": "20世紀ロマンス",
+  "1631120488": "",
+  "1631114468": "星のかけらを探しに行こう",
+  "1536878382": "強くなれ",
+  "1536879342": "",
+  "1536876329": "別天地",
+  "1536876245": "アネモネ",
+  "1536876162": "",
+  "1536875933": "DISTANCIA〜この胸の約束〜"
+ }
+}
