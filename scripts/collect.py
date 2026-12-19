@@ -170,7 +170,7 @@ def wiki_qid(title):
         props = p.get("pageprops") or {}
         if p.get("missing") or "disambiguation" in props:
             print(f"  ? Wikipediaに記事がないか、同名の一覧: {title}")
-        elif re.search("歌手|シンガー|ミュージシャン|音楽|バンド|ボーカル|ヴォーカル", (p.get("extract") or "")[:400]):
+        elif re.search("歌手|シンガー|ミュージシャン|音楽|バンド|ボーカル|ヴォーカル|アイドル", (p.get("extract") or "")[:400]):
             return props.get("wikibase_item")
         else:
             print(f"  ? 歌手の記事ではない: {title} … {(p.get('extract') or '')[:60]}")
