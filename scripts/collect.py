@@ -838,7 +838,10 @@ def write_checklist(artists):
 
 def video_titles():
     """people.json の related（関連する動画）の題名とチャンネル名を、YouTubeの oEmbed で控える。APIキー不要。"""
-    people = json.loads((DATA / "people.json").read_text("utf-8"))
+    src = DATA / "people.json"
+    if not src.exists():
+        return
+    people = json.loads(src.read_text("utf-8"))
     path = DATA / "video_titles.json"
     known = json.loads(path.read_text("utf-8")) if path.exists() else {}
     for p in people.values():
