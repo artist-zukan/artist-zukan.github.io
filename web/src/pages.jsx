@@ -449,7 +449,7 @@ export function Artist({ data: a }) {
           {a.videos?.length > 0 && <div className="video"><iframe className="yt" title="おすすめの動画" loading="lazy"
             src={`https://www.youtube-nocookie.com/embed/${a.videos[0].v}?playsinline=1${a.videos.length > 1 ? `&playlist=${a.videos.map((x) => x.v).join(',')}` : ''}`}
             allow="autoplay; encrypted-media; fullscreen; picture-in-picture" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen />
-            {a.videos.length > 1 && <p className="note">続けて再生：{a.videos.map((x) => x.t).filter(Boolean).join(' → ')}</p>}</div>}
+            {a.videos.length > 1 && <p className="note">続けて再生：{a.videos.slice(0, 2).map((x) => x.t).filter(Boolean).join(' → ')}</p>}</div>}
           {e.spotify && <iframe title="Spotifyプレーヤー" loading="lazy" height="352" src={`https://open.spotify.com/embed/artist/${e.spotify}`} allow="encrypted-media; fullscreen" />}
           {e.youtube && <YouTube key={e.youtube} channel={e.youtube} origin={site.origin} />}
           {e.instagram && (insta ? <div className="ig"><iframe title="Instagram" src={`https://www.instagram.com/${e.instagram}/embed/`} /></div>
