@@ -2185,5 +2185,39 @@
    "がんばってるよ"
   ],
   "roma": "honon"
+ },
+ {
+  "name": "キョンソ",
+  "kana": "きょんそ",
+  "aka": [
+   "KyoungSeo",
+   "경서"
+  ],
+  "roma": "kyoungseo",
+  "genres": [
+   "ssw"
+  ],
+  "links": [],
+  "works": [
+   "夜空の星を"
+  ],
+  "extra_works": [
+   {
+    "title": "夜空の星を",
+    "kind": "Single",
+    "date": "2024-06-12",
+    "songs": [
+     "夜空の星を"
+    ]
+   },
+   {
+    "title": "Shiny Star(2020)（밤하늘의 별을）",
+    "kind": "Single",
+    "date": "2020-11-14",
+    "songs": [
+     "Shiny Star(2020)（밤하늘의 별을）"
+    ]
+   }
+  ]
  }
 ]
