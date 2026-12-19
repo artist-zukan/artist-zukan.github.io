@@ -5,8 +5,11 @@
   "ssw"
  ],
  "works": [
-  "ReStart",
-  "スタートライン"
+  "スタートライン",
+  "ふるさと",
+  "私を強くした人",
+  "Street",
+  "伝えたいこと"
  ],
  "submitted_links": [
   {
@@ -22,8 +25,12 @@
    "url": "https://www.instagram.com/saga_oldriver/"
   },
   {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@airi.furukawa"
+  },
+  {
    "type": "youtube",
-   "url": "https://www.youtube.com/@airifurukawa2542"
+   "url": "https://www.youtube.com/channel/UCL75PPSet8Ef87EaHYyAR0Q"
   }
  ],
  "fixed": {
@@ -34,8 +41,154 @@
  "name": "古川愛理",
  "kana": "ふるかわ あいり",
  "pref": "佐賀県",
- "apple_ids": [],
- "releases": [],
+ "apple_ids": [
+  1490690820
+ ],
+ "releases": [
+  {
+   "title": "Hometown",
+   "kind": "Single",
+   "date": "2026-08-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hometown-single/6804342501"
+    }
+   ]
+  },
+  {
+   "title": "Loneliness",
+   "kind": "Single",
+   "date": "2026-03-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/loneliness-single/1885855586"
+    }
+   ]
+  },
+  {
+   "title": "Startline",
+   "kind": "Single",
+   "date": "2026-02-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/startline-single/1874483555"
+    }
+   ]
+  },
+  {
+   "title": "Message",
+   "kind": "EP",
+   "date": "2023-12-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/message-ep/1868274199"
+    }
+   ]
+  },
+  {
+   "title": "幸せ",
+   "kind": "EP",
+   "date": "2022-07-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%B9%B8%E3%81%9B-ep/1634323739"
+    }
+   ]
+  },
+  {
+   "title": "Temakisushi",
+   "kind": "Single",
+   "date": "2022-02-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/temakisushi-single/1609821397"
+    }
+   ]
+  },
+  {
+   "title": "私を強くした人",
+   "kind": "Single",
+   "date": "2021-05-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%A7%81%E3%82%92%E5%BC%B7%E3%81%8F%E3%81%97%E3%81%9F%E4%BA%BA-single/1568908611"
+    }
+   ]
+  },
+  {
+   "title": "Street",
+   "kind": "Single",
+   "date": "2021-05-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/street-single/1564052382"
+    }
+   ]
+  },
+  {
+   "title": "I Keep Changing",
+   "kind": "Album",
+   "date": "2020-11-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-keep-changing/1859176603"
+    }
+   ]
+  },
+  {
+   "title": "嘘",
+   "kind": "Single",
+   "date": "2020-09-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%98%98-single/1532865633"
+    }
+   ]
+  },
+  {
+   "title": "アクシデント",
+   "kind": "Single",
+   "date": "2020-09-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%87%E3%83%B3%E3%83%88-single/1533057212"
+    }
+   ]
+  },
+  {
+   "title": "You Are Me",
+   "kind": "Single",
+   "date": "2020-09-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/you-are-me-single/1533057256"
+    }
+   ]
+  },
+  {
+   "title": "あなたへ",
+   "kind": "Single",
+   "date": "2019-12-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%81%AA%E3%81%9F%E3%81%B8-single/1490719295"
+    }
+   ]
+  }
+ ],
  "links": [
   {
    "type": "official",
@@ -50,10 +203,91 @@
    "url": "https://www.instagram.com/saga_oldriver/"
   },
   {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@airi.furukawa"
+  },
+  {
    "type": "youtube",
-   "url": "https://www.youtube.com/@airifurukawa2542"
+   "url": "https://www.youtube.com/channel/UCL75PPSet8Ef87EaHYyAR0Q"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1490690820"
   }
  ],
- "updated": "2026-12-18",
- "deezer_tried": "2026-12-18"
+ "updated": "2026-12-20",
+ "deezer_tried": "2026-12-18",
+ "tracks": {
+  "6804342501": [
+   "ふるさと"
+  ],
+  "1885855586": [
+   "孤独"
+  ],
+  "1874483555": [
+   "スタートライン"
+  ],
+  "1868274199": [
+   "たった一言",
+   "愛した人よ",
+   "ReStart",
+   "傷",
+   "私を強くした人",
+   "ダメ男が好きな女"
+  ],
+  "1634323739": [
+   "命",
+   "Street",
+   "幸せ",
+   "My axis",
+   "まだ見たことのない世界",
+   "えろ本"
+  ],
+  "1609821397": [
+   "Temakisushi"
+  ],
+  "1568908611": [
+   "私を強くした人"
+  ],
+  "1564052382": [
+   "Street"
+  ],
+  "1859176603": [
+   "アクシデント",
+   "嘘",
+   "思春期",
+   "You are me",
+   "Whatever someone says",
+   "Fight young people"
+  ],
+  "1532865633": [
+   "嘘"
+  ],
+  "1533057212": [
+   "アクシデント"
+  ],
+  "1533057256": [
+   "You are me"
+  ],
+  "1490719295": [
+   "最後のラブソング",
+   "苦しい",
+   "アクシデント"
+  ]
+ },
+ "album_names": {
+  "6804342501": "ふるさと",
+  "1885855586": "孤独",
+  "1874483555": "スタートライン",
+  "1868274199": "伝えたいこと",
+  "1634323739": "幸せ",
+  "1609821397": "",
+  "1568908611": "私を強くした人",
+  "1564052382": "",
+  "1859176603": "",
+  "1532865633": "嘘",
+  "1533057212": "アクシデント",
+  "1533057256": "",
+  "1490719295": "あなたへ"
+ }
 }
