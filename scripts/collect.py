@@ -836,6 +836,21 @@ def write_checklist(artists):
     (DATA / "check.md").write_text("# 手で確かめるとリンクを補える人\n\n" + ("\n".join(rows) or "いまは居ません。") + "\n", "utf-8")
 
 
+def video_titles():
+    """people.json の related（関連する動画）の題名とチャンネル名を、YouTubeの oEmbed で控える。APIキー不要。"""
+    people = json.loads((DATA / "people.json").read_text("utf-8"))
+    path = DATA / "video_titles.json"
+    known = json.loads(path.read_text("utf-8")) if path.exists() else {}
+    for p in people.values():
+        for v in p.get("related", []):
+            i = v.get("id", "")
+            if re.fullmatch(r"[\w-]{11}", i) and i not in known:
+                r = get("https://www.youtube.com/oembed", {"url": f"https://www.youtube.com/watch?v={i}", "format": "json"})
+                if r and r.get("title"):
+                    known[i] = {"title": r["title"], "author": r.get("author_name", "")}
+    path.write_text(json.dumps(known, ensure_ascii=False, indent=1) + "\n", "utf-8")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--new", type=int, default=CONFIG["new_per_day"])
@@ -849,6 +864,7 @@ def main():
     attempt(submissions, artists, nid, default=0)
     attempt(form_submissions, artists, max([a["id"] for a in artists] + [nid - 1]) + 1, default=0)
     attempt(manual_entries, artists, max([a["id"] for a in artists] + [nid - 1]) + 1, default=0)
+    attempt(video_titles, default=None)
     nid = max([a["id"] for a in artists] + [nid - 1]) + 1
     blocked = {l.split("#")[0].strip() for l in (DATA / "blocklist.txt").read_text("utf-8").splitlines()} - {""}
     qids, mbids = {a.get("qid") for a in artists} - {None}, {a.get("mbid") for a in artists} - {None}
