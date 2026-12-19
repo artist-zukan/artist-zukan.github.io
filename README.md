@@ -61,3 +61,4 @@ Wikidata、MusicBrainz、iTunes Search APIから取得し、人選には日本�
 - `singer` シンガー … 主にほかの作家の曲を歌う人。作詞だけ自分でする人は `people.json` の `craft` に「ほとんどの曲を自分で作詞」のように書く
 - `idol` アイドル
 - `band` バンド
+- `data/people.json` の `only` … サブスクには無く、YouTube や LINE MUSIC など1か所でだけ聴ける本人の曲。`[{"title", "where"（どこで、どんな形で公開されているか）, "year", "url"}]`。本人の公式チャンネルの動画だけ。カバー曲、ライブ映像、ショート動画の切り抜きは入れない（ショート一覧へのリンクは1つだけ可）。
