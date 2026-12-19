@@ -1053,9 +1053,13 @@
   {
    "type": "soundcloud",
    "url": "https://soundcloud.com/akasaki-music"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/AKASAKI"
   }
  ],
- "updated": "2026-12-17",
+ "updated": "2026-12-20",
  "tracks": {
   "6822553430": [
    "チョコ摩訶不思議"

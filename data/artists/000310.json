@@ -2,7 +2,7 @@
  "id": 310,
  "name": "水越けいこ",
  "kana": "みずこし けいこ",
- "roma": "Mizukoshi Keiko",
+ "roma": "Keiko Mizukoshi",
  "genres": [
   "ssw"
  ],
@@ -74,9 +74,13 @@
   {
    "type": "ameblo",
    "url": "https://ameblo.jp/keiko-mizukoshi"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E8%B6%8A%E3%81%91%E3%81%84%E3%81%93"
   }
  ],
- "updated": "2026-12-17",
+ "updated": "2026-12-20",
  "apple_tried": "2026-12-17",
  "deezer_tried": "2026-12-17",
  "bands": [],

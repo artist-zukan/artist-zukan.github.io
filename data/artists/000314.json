@@ -2,15 +2,81 @@
  "id": 314,
  "name": "松尾清憲",
  "kana": "まつお きよのり",
- "roma": "Matsuo Kiyonori",
+ "roma": "Kiyonori Matsuo",
  "genres": [
   "ssw"
  ],
- "pref": null,
+ "pref": "福岡県",
  "qid": "Q3548341",
  "mbid": "5f9ed260-e8e7-45b4-9ac4-6eefc9177878",
  "added": "2026-12-17",
  "releases": [
+  {
+   "title": "Young and Innocent",
+   "kind": "Album",
+   "date": "2024-06-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/young-and-innocent/1744105354"
+    }
+   ]
+  },
+  {
+   "title": "ジュリア",
+   "kind": "Single",
+   "date": "2024-04-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B8%E3%83%A5%E3%83%AA%E3%82%A2-single/1740460345"
+    }
+   ]
+  },
+  {
+   "title": "All the World is Made of Stories",
+   "kind": "Album",
+   "date": "2018-09-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/all-the-world-is-made-of-stories/1434667902"
+    }
+   ]
+  },
+  {
+   "title": "THIS TINY WORLD",
+   "kind": "Album",
+   "date": "2015-11-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/this-tiny-world/1053368925"
+    }
+   ]
+  },
+  {
+   "title": "One More Smile",
+   "kind": "Album",
+   "date": "2011-10-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/one-more-smile/1776746006"
+    }
+   ]
+  },
+  {
+   "title": "Mastuo Kiyonori No Shouzou - Romain No Sangensyoku",
+   "kind": "Album",
+   "date": "2009-02-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mastuo-kiyonori-no-shouzou-romain-no-sangensyoku/1776955593"
+    }
+   ]
+  },
   {
    "title": "イバラード時間 サウンドトラック 特典CD",
    "kind": "Album",
@@ -27,17 +93,104 @@
    "title": "Spin",
    "kind": "Album",
    "date": "2004-01-21",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/spin/1776955592"
+    }
+   ]
+  },
+  {
+   "title": "HELLO SHAKESPEARE",
+   "kind": "Album",
+   "date": "2002-06-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hello-shakespeare/362286137"
+    }
+   ]
+  },
+  {
+   "title": "passion glory",
+   "kind": "EP",
+   "date": "2000-12-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/passion-glory-ep/362261170"
+    }
+   ]
+  },
+  {
+   "title": "Brain Park",
+   "kind": "EP",
+   "date": "2000-03-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/brain-park-ep/362285832"
+    }
+   ]
+  },
+  {
+   "title": "NO THANK YOU",
+   "kind": "Album",
+   "date": "1987-03-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/no-thank-you/1712591836"
+    }
+   ]
+  },
+  {
+   "title": "Help! Help! Help!",
+   "kind": "Album",
+   "date": "1985-11-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/help-help-help/1712591404"
+    }
+   ]
+  },
+  {
+   "title": "SIDE EFFECTS",
+   "kind": "Album",
+   "date": "1985-04-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/side-effects/1712593634"
+    }
+   ]
   }
  ],
  "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174d22be9e9b72219a897d0d730",
  "links": [
   {
+   "type": "x",
+   "url": "https://x.com/KiyonoriMatsuo"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/matsuo30th"
+  },
+  {
    "type": "spotify",
    "url": "https://open.spotify.com/artist/4BgnR1lZwUCAeDXom6OBDY"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/440241309"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%B0%BE%E6%B8%85%E6%86%B2"
   }
  ],
- "updated": "2026-12-17",
+ "updated": "2026-12-20",
  "apple_tried": "2026-12-17",
  "bands": [],
  "credits": {
@@ -65,5 +218,165 @@
   "松尾清憲": "5f9ed260-e8e7-45b4-9ac4-6eefc9177878",
   "湯川れい子": "f8ad2e62-79aa-4d36-9878-7c71d8d23e75"
  },
- "credits_tried": "2026-12-18"
+ "credits_tried": "2026-12-18",
+ "tracks": {
+  "1744105354": [
+   "夢見た少年(I Had a Dream)",
+   "スパークするぜ",
+   "ロング・ロング・ビーチ",
+   "煌めきのアラベスク",
+   "Night People",
+   "BETWEEN ～ 君との間に",
+   "Color of Love",
+   "風のアリア",
+   "ビギナーズ",
+   "恋ゆえに",
+   "I Want You Back",
+   "ジュリア"
+  ],
+  "1740460345": [
+   "ジュリア"
+  ],
+  "1434667902": [
+   "All the World is Made of Stories",
+   "Midnight Train Called Desire",
+   "恋するテレフォン",
+   "アンダーグラウンド・アイドル",
+   "I Love You, Girl",
+   "Some Boys Don't Cry",
+   "エコノミック・ダンサー",
+   "雨のスペースロケット",
+   "イエロー・グリーン ・パープル",
+   "月はイリュージョニスト",
+   "透明人間の告白(インビジブル・マン)",
+   "モダンタイムス"
+  ],
+  "1053368925": [
+   "Primary Philosophy",
+   "子会社ラヴ・アフェア",
+   "Knock On My Door",
+   "Everybody Has a Love Song in Each Mind",
+   "闇なら火花を飛ばせ",
+   "My Tiny World",
+   "プラネット (孤独な惑星)",
+   "アフタヌーン・ティーはいかがかな?",
+   "涙をながそう",
+   "セルフポートレート",
+   "Nobody But You",
+   "時計とテニスコート"
+  ],
+  "1776746006": [
+   "WING",
+   "Beautiful World",
+   "まだ遅くはない",
+   "ラジオ・デイズ",
+   "Dear Mr.Sunshine",
+   "One More Smile",
+   "LaLa",
+   "それは突然に始まった",
+   "Raindrops",
+   "僕はレプリカ",
+   "Love So Deep"
+  ],
+  "1776955593": [
+   "太陽が泣いている",
+   "MUSIC",
+   "天使は知らない",
+   "ブルー・ローズ",
+   "Urban Swimmer",
+   "A Song for Utopia",
+   "彷徨えるBeast",
+   "彼女はミステリアス",
+   "Go Away from the Bad World",
+   "カレイドスコープの王国",
+   "素敵なジャパニーズ・ガール (エクストラ・ニュー・トラック)"
+  ],
+  "1776955592": [
+   "火星のように 月のように",
+   "デンジャラス・ゾーン",
+   "SUNFLOWER",
+   "Balloon",
+   "亜熱帯の記憶",
+   "シュプール",
+   "涙はジグソーパズル",
+   "彼女はブルーをワイプアウトする",
+   "僕を探して (エクストラ・ニュー・トラック)"
+  ],
+  "362286137": [
+   "The Music Never Dies(そして歌は続く)",
+   "ハロー・ミスター・シェイクスピア",
+   "青空のDestination",
+   "恋はあやふやで",
+   "アイビスが目醒める時",
+   "雨の日のミセス・ジョーンズ",
+   "僕が蒸気のようにとろけたら",
+   "The Music Never Dies(Reprise)"
+  ],
+  "362261170": [
+   "瞳の中のラビリンス",
+   "彼女はそれを我慢出来ない",
+   "マイ・ルネッサンス",
+   "月のような少女(Moon light girl)",
+   "君にメランコリーブルース",
+   "Good Times Bad Times"
+  ],
+  "362285832": [
+   "これは一月に満たぬ愛",
+   "エデンの南",
+   "グッバイ・ガール",
+   "憂鬱という名の雨",
+   "愚かになって キスしてしまえよ"
+  ],
+  "1712591836": [
+   "穴の中で僕たち",
+   "クルエル ワールド",
+   "愚かな女",
+   "ゲット ユー ダウン ブルー",
+   "サニー シャイニー モーニング",
+   "渚にて",
+   "OH! キャロライン",
+   "テレビジョンの誘惑",
+   "Futatsunokataomoi"
+  ],
+  "1712591404": [
+   "僕等のハックルベリーフィン",
+   "アマゾンボーイ",
+   "ムーンライト ランデヴー",
+   "ハイヒールでタイトロープ",
+   "TIME LIMIT LOVE",
+   "さよならはヴァニラ色",
+   "イノセントアイズ",
+   "ヤンガーガール",
+   "PLASTIC LADY",
+   "アルコールモナムール",
+   "星達レクイエム"
+  ],
+  "1712593634": [
+   "愛しのロージー",
+   "5月のSUICIDE",
+   "For Your Love",
+   "シャングリラ",
+   "サンセット・ドリーマー",
+   "エスケイプ・ドライブ",
+   "TEA FOR YOU",
+   "アスピリン・ノイローゼ",
+   "JULIET",
+   "夢のブリッジズ"
+  ]
+ },
+ "album_names": {
+  "1744105354": "",
+  "1740460345": "ジュリア",
+  "1434667902": "",
+  "1053368925": "",
+  "1776746006": "",
+  "1776955593": "松尾清憲の肖像-ロマンの三原色",
+  "1776955592": "",
+  "362286137": "",
+  "362261170": "",
+  "362285832": "",
+  "1712591836": "",
+  "1712591404": "",
+  "1712593634": "SIDE EFFECTS～恋の副作用"
+ }
 }
