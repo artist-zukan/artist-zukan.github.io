@@ -444,6 +444,10 @@
    "url": "https://recochoku.jp/artist/2000443230/"
   },
   {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/13975555"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E6%A3%AE%E6%9C%AC%E3%83%8A%E3%83%A0%E3%82%A2"
   }
@@ -629,5 +633,12 @@
   "1083004146": "翼をください",
   "1068745226": "",
   "1013812169": ""
+ },
+ "deezer_tried": "2026-12-20",
+ "deezer_id": 13975555,
+ "jp_titles": {
+  "2019-10-11": "わたしを見てなくても…",
+  "2017-10-27": "だーくらぶ",
+  "2016-03-02": "翼をください"
  }
 }

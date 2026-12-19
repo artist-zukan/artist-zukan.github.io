@@ -125,6 +125,10 @@
    "url": "https://music.apple.com/jp/artist/145711766"
   },
   {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/198784737"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E3%83%8A%E3%82%A4%E3%82%B9%E6%A9%8B%E6%9C%AC"
   }
@@ -191,5 +195,9 @@
   "275383087": "",
   "216387794": "",
   "145711762": ""
- }
+ },
+ "deezer_tried": "2026-12-20",
+ "deezer_id": 198784737,
+ "jp_titles": {},
+ "icon": "https://cdn-images.dzcdn.net/images/artist/f0f190cf8024b52d54739a23fbc63253/250x250-000000-80-0-0.jpg"
 }

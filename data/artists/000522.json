@@ -125,6 +125,10 @@
    "url": "https://mora.jp/artist/671479/"
   },
   {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/119459852"
+  },
+  {
    "type": "soundcloud",
    "url": "https://soundcloud.com/tomofumi-tanizawa"
   },
@@ -140,5 +144,9 @@
  },
  "album_names": {
   "446322635": ""
- }
+ },
+ "deezer_tried": "2026-12-20",
+ "deezer_id": 119459852,
+ "jp_titles": {},
+ "icon": "https://cdn-images.dzcdn.net/images/artist/04c84fa522f76e2239878b0f9beeaaa8/250x250-000000-80-0-0.jpg"
 }

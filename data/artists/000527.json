@@ -762,5 +762,58 @@
   "1895599474": "",
   "6776987915": "秘密の森",
   "1895717829": ""
- }
+ },
+ "bands": [],
+ "credits": {
+  "works": {},
+  "songs": {
+   "anythingyouwant": {
+    "作詞・作曲": [
+     "Joseph Spinazola",
+     "John Valenti"
+    ]
+   },
+   "ohlori": {
+    "作詞・作曲": [
+     "Billy Alessi",
+     "Bobby Alessi"
+    ]
+   },
+   "lookforthesilverlining": {
+    "作曲": [
+     "Jerome Kern"
+    ],
+    "作詞": [
+     "Buddy DeSylva"
+    ]
+   },
+   "moretodaythanyesterday": {
+    "作曲": [
+     "Pat Upton"
+    ],
+    "作詞": [
+     "Pat Upton"
+    ]
+   },
+   "せかいの車窓から": {
+    "作曲": [
+     "中川理沙"
+    ],
+    "作詞": [
+     "中川理沙"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "Joseph Spinazola": "b993e46c-6d7b-4321-b6fb-581f3cd3639c",
+  "John Valenti": "0066ae43-649b-44a9-8d3f-b66bf3ca2808",
+  "Billy Alessi": "19969434-377e-40c9-a619-67ca4aac710d",
+  "Bobby Alessi": "91d5b215-54cb-4272-b9c5-b84af4310b60",
+  "Jerome Kern": "8fb64b2e-db8b-4579-ad08-f324ef1bf494",
+  "Buddy DeSylva": "37c16e49-0d6f-4fdd-bdd6-63e99607a831",
+  "Pat Upton": "ca59d5db-a7b2-4e5d-8116-5a234b45c636",
+  "中川理沙": "93048bd5-930e-4e84-94f8-e1b971e57607"
+ },
+ "credits_tried": "2026-12-20"
 }

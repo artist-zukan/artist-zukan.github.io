@@ -296,6 +296,10 @@
    "url": "https://music.apple.com/jp/artist/1233532462"
   },
   {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/177499667"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%88%E3%82%A6%E3%83%92%E3%83%AD%E3%82%B3"
   }
@@ -452,5 +456,12 @@
   "songs": {}
  },
  "credit_ids": {},
- "credits_tried": "2026-12-20"
+ "credits_tried": "2026-12-20",
+ "deezer_tried": "2026-12-20",
+ "deezer_id": 177499667,
+ "jp_titles": {
+  "2024-01-10": "わたしの舟",
+  "2022-08-08": "小さなタネ"
+ },
+ "icon": "https://cdn-images.dzcdn.net/images/artist/ac93c7f0ebf528e5cec923cdf9d17582/250x250-000000-80-0-0.jpg"
 }
