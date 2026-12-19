@@ -444,8 +444,12 @@ export function Artist({ data: a }) {
         ? <Link key={u.n} to={`artist/${u.p}/`} className="card row" onOpen={morph}><Avatar id={u.p} name={u.n} icon="" size="s" /><span className="grow"><b>{u.n}</b><small>{u.d}</small></span><Icon name="next" /></Link>
         : <div key={u.n} className="card voice"><p><b>{u.n}</b></p>{u.d && <p>{u.d}</p>}
           <div className="wraps">{u.p && <Link to={`artist/${u.p}/`} className="chip" onOpen={morph}>{u.n}のページへ</Link>}{u.l.map((l) => <Out key={l.u} href={l.u} className="chip">{l.l}</Out>)}</div></div>))}{!ties && a.units.length > 6 && <button type="button" className="btn wide" onClick={() => setTies(true)}>残り{a.units.length - 6}組を見る</button>}</div></section>}
-      {(e.spotify || e.youtube || e.instagram) && <section><h2>まずは聴いてみる</h2>
+      {(e.spotify || e.youtube || e.instagram || a.videos?.length > 0) && <section><h2>まずは聴いてみる</h2>
         <div className="embeds">
+          {a.videos?.length > 0 && <div className="video"><iframe className="yt" title="おすすめの動画" loading="lazy"
+            src={`https://www.youtube-nocookie.com/embed/${a.videos[0].v}?playsinline=1${a.videos.length > 1 ? `&playlist=${a.videos.slice(1).map((x) => x.v).join(',')}` : ''}`}
+            allow="autoplay; encrypted-media; fullscreen; picture-in-picture" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen />
+            {a.videos.length > 1 && <p className="note">続けて再生：{a.videos.map((x) => x.t).filter(Boolean).join(' → ')}</p>}</div>}
           {e.spotify && <iframe title="Spotifyプレーヤー" loading="lazy" height="352" src={`https://open.spotify.com/embed/artist/${e.spotify}`} allow="encrypted-media; fullscreen" />}
           {e.youtube && <YouTube key={e.youtube} channel={e.youtube} origin={site.origin} />}
           {e.instagram && (insta ? <div className="ig"><iframe title="Instagram" src={`https://www.instagram.com/${e.instagram}/embed/`} /></div>

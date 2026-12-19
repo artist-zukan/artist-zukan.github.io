@@ -62,3 +62,4 @@ Wikidata、MusicBrainz、iTunes Search APIから取得し、人選には日本�
 - `idol` アイドル
 - `band` バンド
 - `data/people.json` の `only` … サブスクには無く、YouTube や LINE MUSIC など1か所でだけ聴ける本人の曲。`[{"title", "where"（どこで、どんな形で公開されているか）, "year", "url"}]`。本人の公式チャンネルの動画だけ。カバー曲、ライブ映像、ショート動画の切り抜きは入れない（ショート一覧へのリンクは1つだけ可）。
+- `data/people.json` の `videos` … ページの「まずは聴いてみる」で最初に流すおすすめ動画。`[{"id": "YouTubeの動画ID（11文字）", "title": "表示名"}]`。1本目が流れ、終わると2本目以降が続けて再生されます。本人の公式動画か、THE FIRST TAKE など公式チャンネルの動画だけ。
