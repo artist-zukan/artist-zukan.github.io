@@ -141,6 +141,19 @@
     "links": [
      "https://music.apple.com/jp/album/%E3%81%95%E3%82%88%E3%81%AA%E3%82%89%E3%81%AE%E5%91%8A%E7%99%BD-type-b-single/1207547657"
     ]
+   },
+   {
+    "title": "詩メモcollection1",
+    "kind": "EP",
+    "date": "2025-03-15",
+    "links": [],
+    "songs": [
+     "あの子にあげる",
+     "たまたま",
+     "あなたは親友",
+     "恋を諦めかけているあなたへ",
+     "やっぱり…"
+    ]
    }
   ]
  },
@@ -2085,10 +2098,10 @@
   "links": [
    "https://x.com/koichi_1216",
    "https://www.instagram.com/koichi_1216/",
-   "https://www.youtube.com/c/niziiro_inco/",
    "https://open.spotify.com/artist/0llLDLL9FihadFRyhz99t2",
    "https://music.apple.com/jp/artist/1475054294",
-   "https://www.tunecore.co.jp/artists/koichi_k"
+   "https://www.tunecore.co.jp/artists/koichi_k",
+   "https://lit.link/koichik"
   ],
   "apple_ids": [
    1475054294
@@ -2097,6 +2110,13 @@
    "Beyond Imagination",
    "証明",
    "Passion"
+  ],
+  "units": [
+   {
+    "name": "虹彩インコ",
+    "page": "虹彩インコ",
+    "about": "カナダコウイチさんがボーカルとギターをつとめる、名古屋の3人組ポップスバンド。2019年に「Palet（パレット）」から改名しました。"
+   }
   ]
  },
  {
@@ -2114,6 +2134,31 @@
   "works": [
    "purple",
    "みどりいろ"
+  ]
+ },
+ {
+  "name": "虹彩インコ",
+  "kana": "にじいろいんこ",
+  "genres": [
+   "band"
+  ],
+  "pref": "愛知県",
+  "aka": [
+   "Palet"
+  ],
+  "links": [
+   "https://www.niziiro-inco.com/",
+   "https://x.com/niziiro_inco",
+   "https://www.youtube.com/c/niziiro_inco/"
+  ],
+  "shops": [
+   "https://niziiroinco.base.shop/"
+  ],
+  "works": [
+   "転生",
+   "CLAP！",
+   "これからもよろしくね",
+   "いろどり"
   ]
  }
 ]
