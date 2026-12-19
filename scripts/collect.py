@@ -854,6 +854,27 @@ def video_titles():
     path.write_text(json.dumps(known, ensure_ascii=False, indent=1) + "\n", "utf-8")
 
 
+def birthdays():
+    """Wikidataの生年月日（P569、日まで分かるもの、人のみ）から誕生日の「月-日」だけを控える。年は持たない。"""
+    path = DATA / "birthdays.json"
+    known = json.loads(path.read_text("utf-8")) if path.exists() else {}
+    arts = [json.loads(f.read_text("utf-8")) for f in ARTISTS.glob("*.json")]
+    todo = [(a["id"], a["qid"]) for a in arts if a.get("qid") and str(a["id"]) not in known]
+    for k in range(0, len(todo), 50):
+        part = todo[k:k + 50]
+        r = get("https://www.wikidata.org/w/api.php", {"action": "wbgetentities", "ids": "|".join(q for _, q in part), "props": "claims", "format": "json"})
+        for i, q in part:
+            c = ((r or {}).get("entities") or {}).get(q, {}).get("claims", {})
+            human = any(x.get("mainsnak", {}).get("datavalue", {}).get("value", {}).get("id") == "Q5" for x in c.get("P31", []))
+            day = ""
+            for x in c.get("P569", []):
+                v = x.get("mainsnak", {}).get("datavalue", {}).get("value", {})
+                if v.get("precision") == 11 and (m := re.match(r"[+-]\d+-(\d\d)-(\d\d)", v.get("time", ""))):
+                    day = f"{m[1]}-{m[2]}"; break
+            known[str(i)] = day if human else ""
+    path.write_text(json.dumps(known, ensure_ascii=False, indent=0, sort_keys=True) + "\n", "utf-8")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--new", type=int, default=CONFIG["new_per_day"])
@@ -868,6 +889,7 @@ def main():
     attempt(form_submissions, artists, max([a["id"] for a in artists] + [nid - 1]) + 1, default=0)
     attempt(manual_entries, artists, max([a["id"] for a in artists] + [nid - 1]) + 1, default=0)
     attempt(video_titles, default=None)
+    attempt(birthdays, default=None)
     nid = max([a["id"] for a in artists] + [nid - 1]) + 1
     blocked = {l.split("#")[0].strip() for l in (DATA / "blocklist.txt").read_text("utf-8").splitlines()} - {""}
     qids, mbids = {a.get("qid") for a in artists} - {None}, {a.get("mbid") for a in artists} - {None}

@@ -231,6 +231,8 @@ export function Home({ data, hydrating }) {
     return all.filter((a) => (!f.row || inRow(a, f.row)) && (!f.pref || a.p === f.pref) && (!f.genre || a.g.includes(f.genre)) && (!f.now || a.u) && (!q || hay(a).includes(q) || talk(a).includes(q)))
       .sort((a, b) => (q ? hay(b).includes(q) - hay(a).includes(q) : 0) || SORTS[f.sort](a, b))
   }, [all, f])
+  const today = new Intl.DateTimeFormat('ja-JP', { timeZone: 'Asia/Tokyo', month: '2-digit', day: '2-digit' }).format(new Date()).replace('/', '-')
+  const bday = useMemo(() => (all ? all.filter((a) => a.b === today) : []), [all, today])
   const rows = list ?? (filtering || f.sort !== 'new' ? [] : data.list)
   const total = list ? list.length : data.total
   const shown = tiles ? show * 1.5 : show
@@ -265,6 +267,11 @@ export function Home({ data, hydrating }) {
       {data.tags?.length > 0 && <section aria-label="キーワード" className="kw"><h2>キーワードでさがす</h2>
         <div className="chips">{data.tags.map((t) => <button key={t} type="button" className="chip" aria-pressed={f.q === t} onClick={() => set({ ...BLANK, sort: f.sort, q: f.q === t ? '' : t })}>{t}</button>)}</div></section>}
       {!filtering && data.total > 0 && <>
+        {bday.length > 0 && <section className="bday"><div className="head"><h2>今日がお誕生日 🎂</h2><span className="count">{+today.slice(0, 2)}月{+today.slice(3)}日</span></div>
+          <p className="note intro">おめでとうございます！ みんなでお祝いしましょう 🎉</p>
+          <ul className="list">{bday.map((a) => (
+            <li key={a.i}><Link to={`artist/${a.i}/`} className="card row" onOpen={morph}><Avatar id={a.i} name={a.n} icon={a.v} size="m" />
+              <span className="grow"><b>{a.n}</b><small>{a.p}</small></span><Icon name="next" /></Link></li>))}</ul></section>}
         {data.faces?.length > 0 && <section><div className="head"><h2>クローズアップ</h2><span className="count">日替わり</span></div>
           <p className="note intro">自分の歌を作り、歌い続けている人たち。まだ知らない歌に出会えるかもしれません。</p>
           <ul className="list">{data.faces.map((a) => (
@@ -446,9 +453,7 @@ export function Artist({ data: a }) {
           <div className="wraps">{u.p && <Link to={`artist/${u.p}/`} className="chip" onOpen={morph}>{u.n}のページへ</Link>}{u.l.map((l) => <Out key={l.u} href={l.u} className="chip">{l.l}</Out>)}</div></div>))}{!ties && a.units.length > 6 && <button type="button" className="btn wide" onClick={() => setTies(true)}>残り{a.units.length - 6}組を見る</button>}</div></section>}
       {(e.spotify || e.youtube || e.instagram || a.videos?.length > 0) && <section><h2>まずは聴いてみる</h2>
         <div className="embeds">
-          {a.videos?.length > 0 && <div className="video"><iframe className="yt" title="おすすめの動画" loading="lazy"
-            src={`https://www.youtube-nocookie.com/embed/${a.videos[0].v}?playsinline=1${a.videos.length > 1 ? `&playlist=${a.videos.map((x) => x.v).join(',')}` : ''}`}
-            allow="autoplay; encrypted-media; fullscreen; picture-in-picture" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen />
+          {a.videos?.length > 0 && <div className="video"><YouTubeQueue ids={a.videos.map((x) => x.v)} />
             {a.videos.length > 1 && <p className="note">続けて再生：{a.videos.slice(0, 2).map((x) => x.t).filter(Boolean).join(' → ')}</p>}</div>}
           {e.spotify && <iframe title="Spotifyプレーヤー" loading="lazy" height="352" src={`https://open.spotify.com/embed/artist/${e.spotify}`} allow="encrypted-media; fullscreen" />}
           {e.youtube && <YouTube key={e.youtube} channel={e.youtube} origin={site.origin} />}
@@ -554,3 +559,24 @@ export function About() {
 export const Missing = () => (
   <main className="page"><Empty icon="search" title="ページが見つかりません" text="移動したか、掲載を終えた可能性があります。"><Link to="" className="btn main">名前でさがす</Link></Empty></main>
 )
+
+// おすすめ動画。書いた順に続けて再生し、字幕は最初は消しておく（見たい人はプレーヤーのCCで出せる）
+function YouTubeQueue({ ids }) {
+  const ref = useRef(null)
+  useEffect(() => {
+    const send = (func, args = []) => ref.current?.contentWindow?.postMessage(JSON.stringify({ event: 'command', func, args }), '*')
+    const onMsg = (e) => {
+      if (e.source !== ref.current?.contentWindow) return
+      let m; try { m = JSON.parse(e.data) } catch { return }
+      const st = m.event === 'onStateChange' ? m.info : m.info?.playerState
+      if (st === 1 || st === 3) { send('unloadModule', ['captions']); send('setOption', ['captions', 'track', {}]) }
+    }
+    addEventListener('message', onMsg)
+    return () => removeEventListener('message', onMsg)
+  }, [])
+  const listen = () => ref.current?.contentWindow?.postMessage(JSON.stringify({ event: 'listening', id: 1, channel: 'widget' }), '*')
+  const q = `playsinline=1&enablejsapi=1&cc_load_policy=0&hl=ja${ids.length > 1 ? `&playlist=${ids.join(',')}` : ''}`
+  return <iframe ref={ref} className="yt" title="おすすめの動画" loading="lazy" onLoad={listen}
+    src={`https://www.youtube-nocookie.com/embed/${ids[0]}?${q}`}
+    allow="autoplay; encrypted-media; fullscreen; picture-in-picture" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen />
+}

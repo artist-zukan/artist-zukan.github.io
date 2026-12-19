@@ -263,6 +263,12 @@ def main():
         a["releases"] = unite(fold(rename(a["releases"], names.get(str(a["id"])))))
     people = json.loads((DATA / "people.json").read_text("utf-8")) if (DATA / "people.json").exists() else {}
     life = {a["id"]: about(a, people) for a in arts}
+    bpath = DATA / "birthdays.json"
+    bdays = json.loads(bpath.read_text("utf-8")) if bpath.exists() else {}
+    for a in arts:     # people.json の birthday（"MM-DD"）があればそちらを優先
+        p = people.get(str(a["id"])) or people.get(a["name"], {})
+        if re.fullmatch(r"\d\d-\d\d", b := p.get("birthday", "") or bdays.get(str(a["id"]), "")):
+            a["_bd"] = b
     today = dt.datetime.now(dt.timezone(dt.timedelta(hours=9))).date()
     m = DATA / "manual.json"
     picked = {norm(e.get("name")) for e in json.loads(m.read_text("utf-8")) if not e.get("big")} if m.exists() else set()
@@ -281,7 +287,7 @@ def main():
     staff = lambda a: " ".join(list(dict.fromkeys(n for n in a.get("credit_ids", {}) if norm(n) != norm(a["name"])))[:60])
     index = [{"i": a["id"], "n": a["name"], "k": a.get("kana") or "", "r": a.get("roma") or roma(a.get("kana") or a["name"]), "a": " ".join(x for n in a.get("aka", []) for x in (n, yomi(n), roma(n)) if x) + (" " + roma(a["kana"]) if a.get("roma") and a.get("kana") else "") + " " + re.sub(r"(?<=[aiueo])[uh](?![aiueo])|(?<=o)o", "", roma(a.get("kana") or a["name"])), **({"old": a["aka"]} if a.get("aka") else {}),
               "w": row_of(a.get("kana"), a["name"], a.get("roma")), "p": a.get("pref") or "", "g": a["genres"],
-              "v": safe_url(a.get("icon")) or "", "y": max([r["date"] for r in a["releases"]], default=""), "d": a["added"], **({"u": 1} if now(a) else {}),
+              "v": safe_url(a.get("icon")) or "", "y": max([r["date"] for r in a["releases"]], default=""), "d": a["added"], **({"u": 1} if now(a) else {}), **({"b": a["_bd"]} if a.get("_bd") else {}),
               **({"s": x} if (x := " ".join([words(life[a["id"]]), *(u["name"] for u in a.get("units", [])), staff(a)]).strip()) else {}), **({"t": t} if (t := life[a["id"]]["tags"]) else {})}
              for a in arts]
     since = f"{today.year - 3}-01-01"       # 新作ページは月ごとにさかのぼれる。入口には最近4か月を出す
