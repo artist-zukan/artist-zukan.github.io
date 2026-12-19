@@ -74,6 +74,10 @@
    "url": "https://www.instagram.com/taku1/"
   },
   {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/198316947"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%82%AA%E3%82%BC%E3%82%AD%E3%82%BF%E3%82%AF"
   }
@@ -148,5 +152,9 @@
   "大和田建樹": "c0aac756-ab0e-44b4-9773-84d3e187a2a3",
   "矢野直美": "3affc36d-0871-4eff-a451-861be4549fe9"
  },
- "credits_tried": "2026-12-19"
+ "credits_tried": "2026-12-19",
+ "deezer_tried": "2026-12-19",
+ "deezer_id": 198316947,
+ "jp_titles": {},
+ "icon": "https://cdn-images.dzcdn.net/images/artist/3180dab7db813a04ea8818494a950cef/250x250-000000-80-0-0.jpg"
 }

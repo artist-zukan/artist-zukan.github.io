@@ -25,10 +25,6 @@
    "url": "https://www.instagram.com/koichi_1216/"
   },
   {
-   "type": "youtube",
-   "url": "https://www.youtube.com/c/niziiro_inco/"
-  },
-  {
    "type": "spotify",
    "url": "https://open.spotify.com/artist/0llLDLL9FihadFRyhz99t2"
   },
@@ -39,6 +35,14 @@
   {
    "type": "official",
    "url": "https://www.tunecore.co.jp/artists/koichi_k"
+  },
+  {
+   "type": "litlink",
+   "url": "https://lit.link/koichik"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/c/niziiro_inco/"
   }
  ],
  "fixed": {
@@ -82,11 +86,15 @@
    ]
   }
  ],
- "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f563ba1f5fa836208d7e063e",
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f563ba1f5fa836208d7e063e",
  "links": [
   {
    "type": "official",
    "url": "https://www.tunecore.co.jp/artists/koichi_k"
+  },
+  {
+   "type": "litlink",
+   "url": "https://lit.link/koichik"
   },
   {
    "type": "x",
@@ -107,6 +115,10 @@
   {
    "type": "apple",
    "url": "https://music.apple.com/jp/artist/1475054294"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/73600132"
   }
  ],
  "updated": "2026-12-19",
@@ -125,5 +137,15 @@
   "1873202974": "可能性",
   "1484758523": "証明",
   "1475062127": ""
- }
+ },
+ "units": [
+  {
+   "name": "虹彩インコ",
+   "page": "虹彩インコ",
+   "about": "カナダコウイチさんがボーカルとギターをつとめる、名古屋の3人組ポップスバンド。2019年に「Palet（パレット）」から改名しました。"
+  }
+ ],
+ "deezer_tried": "2026-12-19",
+ "deezer_id": 73600132,
+ "jp_titles": {}
 }

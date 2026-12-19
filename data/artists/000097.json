@@ -39,6 +39,19 @@
  "pref": "山梨県",
  "releases": [
   {
+   "title": "詩メモcollection1",
+   "kind": "EP",
+   "date": "2025-03-15",
+   "links": [],
+   "songs": [
+    "あの子にあげる",
+    "たまたま",
+    "あなたは親友",
+    "恋を諦めかけているあなたへ",
+    "やっぱり…"
+   ]
+  },
+  {
    "title": "じゃんけんぽ",
    "kind": "Single",
    "date": "2024-12-04",
@@ -1183,7 +1196,7 @@
    "url": "https://ja.wikipedia.org/wiki/Erica_%28%E6%AD%8C%E6%89%8B%29"
   }
  ],
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "deezer_tried": "2026-12-16",
  "deezer_id": 391615,
  "jp_titles": {},
@@ -1637,6 +1650,19 @@
    ],
    "links": [
     "https://music.apple.com/jp/album/%E3%81%95%E3%82%88%E3%81%AA%E3%82%89%E3%81%AE%E5%91%8A%E7%99%BD-type-b-single/1207547657"
+   ]
+  },
+  {
+   "title": "詩メモcollection1",
+   "kind": "EP",
+   "date": "2025-03-15",
+   "links": [],
+   "songs": [
+    "あの子にあげる",
+    "たまたま",
+    "あなたは親友",
+    "恋を諦めかけているあなたへ",
+    "やっぱり…"
    ]
   }
  ],

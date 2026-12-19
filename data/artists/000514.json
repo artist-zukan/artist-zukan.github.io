@@ -1,0 +1,331 @@
+{
+ "id": 514,
+ "added": "2026-12-19",
+ "genres": [
+  "band"
+ ],
+ "aka": [
+  "Palet"
+ ],
+ "works": [
+  "転生",
+  "CLAP！",
+  "これからもよろしくね",
+  "いろどり"
+ ],
+ "submitted_links": [
+  {
+   "type": "official",
+   "url": "https://www.niziiro-inco.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/niziiro_inco"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/c/niziiro_inco/"
+  },
+  {
+   "type": "shop",
+   "url": "https://niziiroinco.base.shop/"
+  }
+ ],
+ "fixed": {
+  "name": "虹彩インコ",
+  "kana": "にじいろいんこ",
+  "pref": "愛知県"
+ },
+ "name": "虹彩インコ",
+ "kana": "にじいろいんこ",
+ "pref": "愛知県",
+ "apple_ids": [
+  1480946836
+ ],
+ "releases": [
+  {
+   "title": "KimiBoku",
+   "kind": "Album",
+   "date": "2026-04-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kimiboku/6803848345"
+    }
+   ]
+  },
+  {
+   "title": "Kohakutou -Amber Sugar-",
+   "kind": "Single",
+   "date": "2026-03-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kohakutou-amber-sugar-single/1882706566"
+    }
+   ]
+  },
+  {
+   "title": "Irodori",
+   "kind": "Album",
+   "date": "2025-04-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/irodori/6803846064"
+    }
+   ]
+  },
+  {
+   "title": "A Niche Selection from Palet",
+   "kind": "Album",
+   "date": "2024-12-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/a-niche-selection-from-palet/1782465993"
+    }
+   ]
+  },
+  {
+   "title": "Love Song",
+   "kind": "Single",
+   "date": "2024-05-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-song-single/1743370267"
+    }
+   ]
+  },
+  {
+   "title": "Hanamizuki (feat. Yo Hitoto) [Cover]",
+   "kind": "Single",
+   "date": "2023-09-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hanamizuki-feat-yo-hitoto-cover-single/1704619485"
+    }
+   ]
+  },
+  {
+   "title": "Chikai",
+   "kind": "Single",
+   "date": "2023-02-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/chikai-single/1668770228"
+    }
+   ]
+  },
+  {
+   "title": "Clap!",
+   "kind": "Single",
+   "date": "2022-12-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/clap-single/1659834118"
+    }
+   ]
+  },
+  {
+   "title": "Imasora",
+   "kind": "Single",
+   "date": "2022-11-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/imasora-single/1652079974"
+    }
+   ]
+  },
+  {
+   "title": "Brandnew Colors",
+   "kind": "Album",
+   "date": "2022-09-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/brandnew-colors/1783735205"
+    }
+   ]
+  },
+  {
+   "title": "プロポーズ",
+   "kind": "Single",
+   "date": "2020-11-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%97%E3%83%AD%E3%83%9D%E3%83%BC%E3%82%BA-single/1540258342"
+    }
+   ]
+  },
+  {
+   "title": "リトライ",
+   "kind": "Single",
+   "date": "2020-10-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%AA%E3%83%88%E3%83%A9%E3%82%A4-single/1535373752"
+    }
+   ]
+  },
+  {
+   "title": "冬彩 -ふゆいろ-",
+   "kind": "Single",
+   "date": "2019-12-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%86%AC%E5%BD%A9-%E3%81%B5%E3%82%86%E3%81%84%E3%82%8D-single/1492891318"
+    }
+   ]
+  },
+  {
+   "title": "clockwise (feat. ciibar)",
+   "kind": "Single",
+   "date": "2019-11-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/clockwise-feat-ciibar-single/1489020665"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "https://www.niziiro-inco.com/"
+  },
+  {
+   "type": "shop",
+   "url": "https://niziiroinco.base.shop/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/niziiro_inco"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/c/niziiro_inco/"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1480946836"
+  }
+ ],
+ "updated": "2026-12-19",
+ "tracks": {
+  "6803848345": [
+   "Infinity",
+   "RISE UP",
+   "ひとなつのまぼろし",
+   "空飛ぶベッドで",
+   "琥珀糖",
+   "共鳴",
+   "通学路",
+   "君と僕らが紡ぐ未来 (2026 Rerecorded)"
+  ],
+  "1882706566": [
+   "琥珀糖"
+  ],
+  "6803846064": [
+   "イマソラ (2025 Rerecorded)",
+   "CLAP! (2025 Rerecorded)",
+   "冬彩 -ふゆいろ",
+   "clockwise (2025 Rerecorded)",
+   "誓い (2025 Rerecorded)",
+   "ラブソング (2025 Rerecorded)",
+   "いろどり"
+  ],
+  "1782465993": [
+   "dialogue",
+   "明日へ",
+   "Don't worry",
+   "帰り道",
+   "rain",
+   "ヒカル",
+   "閃光",
+   "いもむし",
+   "僕は大人になった",
+   "休日",
+   "夢捨て人",
+   "独り前夜",
+   "Blue Monday",
+   "アイノウタ",
+   "ブルーベリームース",
+   "バニラ",
+   "グリーンピース",
+   "anniversary -始まりの花火-",
+   "日が暮れる",
+   "扉の向こうへ"
+  ],
+  "1743370267": [
+   "ラブソング"
+  ],
+  "1704619485": [
+   "ハナミズキ (feat. 一青窈) [Cover]"
+  ],
+  "1668770228": [
+   "誓い"
+  ],
+  "1659834118": [
+   "CLAP!"
+  ],
+  "1652079974": [
+   "イマソラ"
+  ],
+  "1783735205": [
+   "君と僕らが紡ぐ未来",
+   "橙",
+   "人見知りのうた",
+   "bouquet",
+   "リトライ",
+   "時空列車",
+   "動物園に行こう",
+   "プロポーズ",
+   "手をのばして",
+   "JOY TOWN",
+   "これからもよろしくね",
+   "雨雲シンドローム",
+   "あいことば",
+   "奇跡",
+   "転生"
+  ],
+  "1540258342": [
+   "プロポーズ"
+  ],
+  "1535373752": [
+   "リトライ"
+  ],
+  "1492891318": [
+   "冬彩 -ふゆいろ-"
+  ],
+  "1489020665": [
+   "clockwise (feat. ciibar)"
+  ]
+ },
+ "album_names": {
+  "6803848345": "",
+  "1882706566": "琥珀糖",
+  "6803846064": "彩",
+  "1782465993": "",
+  "1743370267": "ラブソング",
+  "1704619485": "ハナミズキ (feat. 一青窈) [Cover]",
+  "1668770228": "誓い",
+  "1659834118": "",
+  "1652079974": "イマソラ",
+  "1783735205": "",
+  "1540258342": "プロポーズ",
+  "1535373752": "リトライ",
+  "1492891318": "冬彩 -ふゆいろ-",
+  "1489020665": ""
+ },
+ "deezer_tried": "2026-12-19"
+}

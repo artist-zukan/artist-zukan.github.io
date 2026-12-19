@@ -50,6 +50,10 @@
    "url": "https://x.com/matsukiayumu"
   },
   {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/1709534"
+  },
+  {
    "type": "soundcloud",
    "url": "https://soundcloud.com/matsukiayumu"
   },
@@ -66,5 +70,9 @@
   "songs": {}
  },
  "credit_ids": {},
- "credits_tried": "2026-12-19"
+ "credits_tried": "2026-12-19",
+ "deezer_tried": "2026-12-19",
+ "deezer_id": 1709534,
+ "jp_titles": {},
+ "icon": "https://cdn-images.dzcdn.net/images/artist/f3c11ff3edd741144b05f372aaca68e8/250x250-000000-80-0-0.jpg"
 }

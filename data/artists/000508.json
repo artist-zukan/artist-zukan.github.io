@@ -317,6 +317,10 @@
    "url": "https://music.apple.com/jp/artist/379021797"
   },
   {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/6094280"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%B6%8B%E3%83%A6%E3%82%AD%E3%83%8E"
   }
@@ -541,5 +545,8 @@
   "佐藤宏章": "44e190ba-0adb-4c79-adc2-96526389c228",
   "浜田省吾": "530591a7-33c7-4515-9b1b-2926c76ec0d1"
  },
- "credits_tried": "2026-12-19"
+ "credits_tried": "2026-12-19",
+ "deezer_tried": "2026-12-19",
+ "deezer_id": 6094280,
+ "jp_titles": {}
 }

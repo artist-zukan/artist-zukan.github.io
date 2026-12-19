@@ -53,5 +53,38 @@
   }
  ],
  "updated": "2026-12-19",
- "apple_tried": "2026-12-19"
+ "apple_tried": "2026-12-19",
+ "bands": [],
+ "credits": {
+  "works": {},
+  "songs": {
+   "dramaticnonfictionbgmversion": {
+    "編曲": [
+     "EFFY"
+    ],
+    "作曲": [
+     "磯崎剛"
+    ],
+    "作詞": [
+     "松井洋平"
+    ]
+   },
+   "恋一夜夢一夜instrumental": {
+    "作曲": [
+     "磯崎健史"
+    ],
+    "作詞": [
+     "磯崎健史"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "EFFY": "740b6d81-1663-44ab-895a-9d01f4c1c46d",
+  "磯崎剛": "21a58042-a2b1-4c35-9f7d-fb7925b7463d",
+  "松井洋平": "55c67c1e-92a1-4454-9e6e-30c3fbad0d86",
+  "磯崎健史": "36d06f31-b512-4ecc-ad71-67b3f47dc77c"
+ },
+ "credits_tried": "2026-12-19",
+ "deezer_tried": "2026-12-19"
 }

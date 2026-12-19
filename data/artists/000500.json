@@ -130,5 +130,20 @@
  "album_names": {
   "155831777": "並ください ~Chapter2~",
   "155831443": "イノキン"
- }
+ },
+ "bands": [
+  {
+   "name": "嘉門達夫とナリ天ボーイズ",
+   "mbid": "e6e7c835-f425-4636-b937-4678850abdc8",
+   "member": true,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {},
+  "songs": {}
+ },
+ "credit_ids": {},
+ "credits_tried": "2026-12-19",
+ "deezer_tried": "2026-12-19"
 }
