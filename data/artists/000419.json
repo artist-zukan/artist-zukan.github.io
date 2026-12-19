@@ -2,7 +2,7 @@
  "id": 419,
  "added": "2026-12-18",
  "genres": [
-  "ssw"
+  "singer"
  ],
  "qid": "Q236799",
  "submitted_links": [],
@@ -1377,7 +1377,7 @@
    "links": []
   }
  ],
- "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174ffe31f67563bd1d6e33ea574",
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174ffe31f67563bd1d6e33ea574",
  "links": [
   {
    "type": "official",
@@ -1404,7 +1404,7 @@
    "url": "https://ja.wikipedia.org/wiki/%E5%80%89%E6%9C%A8%E9%BA%BB%E8%A1%A3"
   }
  ],
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "tracks": {
   "6828760229": [
    "Secret of my heart",
