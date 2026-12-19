@@ -123,3 +123,10 @@ def unite(releases):
 def yomi(name):
     """旧名義を、よみがなでも探せるように。「中村舞子」→「なかむらまいこ」"""
     return "".join(x["hira"] for x in _kks.convert(name)) if _kks and re.search(r"[一-龥]", name) else ""
+
+
+def roma(text):
+    """よみがな（なければ名前）から、ヘボン式のローマ字を作る。日本語を打てない人も探せるように。「ほのん」→「honon」"""
+    if not _kks or not text:
+        return ""
+    return " ".join(w for w in ("".join(x["hepburn"] for x in _kks.convert(part)) for part in text.split()) if w).lower()
