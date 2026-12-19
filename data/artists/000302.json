@@ -2,7 +2,7 @@
  "id": 302,
  "name": "宝達奈巳",
  "kana": null,
- "roma": "Hōtatsu Nami",
+ "roma": "Nami Hōtatsu",
  "genres": [
   "ssw"
  ],
@@ -165,14 +165,14 @@
    ]
   }
  ],
- "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024cb8ca985ae47b10eaf90358",
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024cb8ca985ae47b10eaf90358",
  "links": [
   {
    "type": "spotify",
    "url": "https://open.spotify.com/artist/0aALsrjkCNgrrEH4trMprc"
   }
  ],
- "updated": "2026-12-17",
+ "updated": "2026-12-20",
  "apple_tried": "2026-12-17",
  "tracks": {
   "1775555477": []

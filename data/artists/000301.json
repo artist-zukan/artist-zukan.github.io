@@ -114,7 +114,7 @@
   {
    "title": "DREAM",
    "kind": "Single",
-   "date": "2015-06-24",
+   "date": "2015-06-17",
    "links": [
     {
      "type": "apple",
@@ -145,17 +145,6 @@
    ]
   },
   {
-   "title": "Singing",
-   "kind": "Single",
-   "date": "2006-12-13",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/singing-single/1537234434"
-    }
-   ]
-  },
-  {
    "title": "RING TO THE HEAVENS",
    "kind": "Album",
    "date": "2006-05-31",
@@ -167,13 +156,13 @@
    ]
   },
   {
-   "title": "Hello. Hello.",
-   "kind": "Album",
-   "date": "2006-03-08",
+   "title": "Singing",
+   "kind": "Single",
+   "date": "2006-01-01",
    "links": [
     {
      "type": "apple",
-     "url": "https://music.apple.com/jp/album/hello-hello-single/1537232831"
+     "url": "https://music.apple.com/jp/album/singing-single/1537234434"
     }
    ]
   },
@@ -185,6 +174,17 @@
     {
      "type": "apple",
      "url": "https://music.apple.com/jp/album/ice-age-%E6%B0%B7%E6%B2%B3%E6%9C%9F%E3%81%AE%E5%AD%90%E4%BE%9B%E3%81%9F%E3%81%A1-single/1537233352"
+    }
+   ]
+  },
+  {
+   "title": "Hello. Hello.",
+   "kind": "Album",
+   "date": "2006-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hello-hello-single/1537232831"
     }
    ]
   },
@@ -271,7 +271,7 @@
    "url": "https://ja.wikipedia.org/wiki/%E5%B2%B8%E8%B0%B7%E9%A6%99"
   }
  ],
- "updated": "2026-12-17",
+ "updated": "2026-12-20",
  "apple_tried": "2026-12-17",
  "apple_ids": [
   394845681

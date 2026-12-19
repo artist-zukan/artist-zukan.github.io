@@ -1,12 +1,12 @@
 {
  "id": 298,
  "name": "星野源",
- "kana": null,
- "roma": "Hoshino Gen",
+ "kana": "ほしの げん",
+ "roma": "Gen Hoshino",
  "genres": [
   "ssw"
  ],
- "pref": null,
+ "pref": "埼玉県",
  "qid": "Q11286857",
  "mbid": "2c6c53ea-09d4-4d98-b174-c9aa83d4fecf",
  "added": "2026-12-17",
@@ -1018,12 +1018,24 @@
    "url": "https://www.hoshinogen.com/"
   },
   {
+   "type": "official",
+   "url": "https://www.jvcmusic.co.jp/-/Artist/A023121.html"
+  },
+  {
    "type": "x",
    "url": "https://x.com/gen_senden"
   },
   {
+   "type": "x",
+   "url": "https://x.com/ymp_staff"
+  },
+  {
    "type": "instagram",
    "url": "https://www.instagram.com/iamgenhoshino/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@genhoshino_official"
   },
   {
    "type": "facebook",
@@ -1072,9 +1084,13 @@
   {
    "type": "tidal",
    "url": "https://tidal.com/artist/4938397"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E6%98%9F%E9%87%8E%E6%BA%90"
   }
  ],
- "updated": "2026-12-17",
+ "updated": "2026-12-20",
  "tracks": {
   "6794274432": [
    "好き"

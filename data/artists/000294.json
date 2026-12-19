@@ -1,12 +1,12 @@
 {
  "id": 294,
  "name": "原みどり",
- "kana": "はらみどり",
- "roma": "Hara Midori",
+ "kana": "はら みどり",
+ "roma": "Midori Hara",
  "genres": [
   "ssw"
  ],
- "pref": null,
+ "pref": "栃木県",
  "qid": "Q11326778",
  "mbid": "a4ac46e6-1672-4083-9211-db6b4233326b",
  "added": "2026-12-17",
@@ -98,9 +98,13 @@
   {
    "type": "deezer",
    "url": "https://www.deezer.com/artist/1134675"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%8E%9F%E3%81%BF%E3%81%A9%E3%82%8A"
   }
  ],
- "updated": "2026-12-17",
+ "updated": "2026-12-20",
  "tracks": {
   "1540690201": [
    "アマロ・ジャバロ",

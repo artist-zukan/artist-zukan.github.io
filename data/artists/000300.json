@@ -421,12 +421,12 @@
    "date": "2004-07-22",
    "links": [
     {
-     "type": "mora",
-     "url": "https://mora.jp/package/43000152/LACM-4136/"
-    },
-    {
      "type": "apple",
      "url": "https://music.apple.com/jp/album/going-my-way-single/266714989"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000152/LACM-4136/"
     }
    ]
   },
@@ -440,6 +440,12 @@
    "title": "サクラサクミライコイユメ",
    "kind": "Single",
    "date": "2003-07-24",
+   "links": []
+  },
+  {
+   "title": "Fragment ~The heat haze of summer~ Rock Ver. / 夏の終わりに… Vocal Ver.",
+   "kind": "Single",
+   "date": "2002-10-06",
    "links": []
   },
   {
@@ -476,7 +482,7 @@
    "url": "https://ja.wikipedia.org/wiki/Yozuca%2A"
   }
  ],
- "updated": "2026-12-17",
+ "updated": "2026-12-20",
  "apple_tried": "2026-12-17",
  "apple_ids": [
   266648352
