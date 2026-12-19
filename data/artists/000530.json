@@ -366,5 +366,26 @@
   "1133533026": "",
   "1059947120": "",
   "1016748015": ""
- }
+ },
+ "bands": [],
+ "credits": {
+  "works": {},
+  "songs": {
+   "ダンシングヒーローeatyouup": {
+    "作曲": [
+     "Tony Baker",
+     "Angelina Kyte"
+    ],
+    "作詞": [
+     "篠原仁志"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "Tony Baker": "98b2300b-84df-4503-826a-fbec51dfbb2f",
+  "Angelina Kyte": "debe5961-346f-4de7-9ea7-1baea77752d4",
+  "篠原仁志": "398150f8-20ef-40db-86ce-18d32246c25c"
+ },
+ "credits_tried": "2026-12-20"
 }

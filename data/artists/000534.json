@@ -498,5 +498,203 @@
  },
  "deezer_tried": "2026-12-20",
  "deezer_id": 244761,
- "jp_titles": {}
+ "jp_titles": {},
+ "bands": [],
+ "credits": {
+  "works": {},
+  "songs": {
+   "loversdriveinstrumental": {
+    "編曲": [
+     "本田優一郎"
+    ],
+    "作曲": [
+     "JYONGRI"
+    ],
+    "作詞": [
+     "JYONGRI"
+    ]
+   },
+   "lullabyforyou": {
+    "編曲": [
+     "森俊之"
+    ],
+    "プロデュース": [
+     "森俊之"
+    ],
+    "作曲": [
+     "JYONGRI"
+    ],
+    "作詞": [
+     "JYONGRI"
+    ]
+   },
+   "catchmeinstrumental": {
+    "編曲": [
+     "Jimmy Jam",
+     "Terry Lewis"
+    ],
+    "プロデュース": [
+     "Jimmy Jam",
+     "Terry Lewis"
+    ],
+    "作曲": [
+     "JYONGRI"
+    ],
+    "作詞": [
+     "JYONGRI"
+    ]
+   },
+   "unchanginglove君がいれば": {
+    "作曲": [
+     "JYONGRI"
+    ],
+    "作詞": [
+     "JYONGRI"
+    ]
+   },
+   "lullabyforyouinstrumental": {
+    "編曲": [
+     "森俊之"
+    ],
+    "プロデュース": [
+     "森俊之"
+    ],
+    "作曲": [
+     "JYONGRI"
+    ],
+    "作詞": [
+     "JYONGRI"
+    ]
+   },
+   "youretheone": {
+    "編曲": [
+     "鳥山雄司"
+    ],
+    "作曲": [
+     "JYONGRI"
+    ],
+    "作詞": [
+     "JYONGRI"
+    ]
+   },
+   "約束liveversion": {
+    "編曲": [
+     "鳥山雄司"
+    ],
+    "作曲": [
+     "JYONGRI"
+    ],
+    "作詞": [
+     "JYONGRI"
+    ]
+   },
+   "yoursong": {
+    "作曲": [
+     "Elton John"
+    ],
+    "作詞": [
+     "Bernie Taupin"
+    ]
+   },
+   "lullabyforyouenglishversion": {
+    "編曲": [
+     "森俊之"
+    ],
+    "作曲": [
+     "JYONGRI"
+    ],
+    "作詞": [
+     "JYONGRI"
+    ]
+   },
+   "unchanginglove君がいればinstrumental": {
+    "作曲": [
+     "JYONGRI"
+    ],
+    "作詞": [
+     "JYONGRI"
+    ]
+   },
+   "kissingmeinstrumental": {
+    "編曲": [
+     "Jeeve"
+    ],
+    "作曲": [
+     "JYONGRI"
+    ],
+    "作詞": [
+     "JYONGRI"
+    ]
+   },
+   "unchanginglove君がいればwithwhisper": {
+    "作曲": [
+     "JYONGRI"
+    ],
+    "作詞": [
+     "JYONGRI"
+    ]
+   },
+   "kissingme": {
+    "編曲": [
+     "Jeeve"
+    ],
+    "作曲": [
+     "JYONGRI"
+    ],
+    "作詞": [
+     "JYONGRI"
+    ]
+   },
+   "loversdrive": {
+    "編曲": [
+     "本田優一郎"
+    ],
+    "作曲": [
+     "JYONGRI"
+    ],
+    "作詞": [
+     "JYONGRI"
+    ]
+   },
+   "youretheoneinstrumental": {
+    "編曲": [
+     "鳥山雄司"
+    ],
+    "作曲": [
+     "JYONGRI"
+    ],
+    "作詞": [
+     "JYONGRI"
+    ]
+   },
+   "catchme": {
+    "編曲": [
+     "Jimmy Jam",
+     "Terry Lewis"
+    ],
+    "プロデュース": [
+     "Jimmy Jam",
+     "Terry Lewis"
+    ],
+    "作曲": [
+     "JYONGRI"
+    ],
+    "作詞": [
+     "JYONGRI"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "本田優一郎": "0a735e1a-8670-45c6-919f-33b64fb0acf3",
+  "JYONGRI": "22a1161f-966c-4c38-aba0-c99cb59806de",
+  "森俊之": "6547d3e4-8f1c-4453-bcc3-ad71a31d1259",
+  "Jimmy Jam": "d79976d7-d895-480e-83c2-877f4cdd7073",
+  "Terry Lewis": "e458eba7-ccb7-47bb-8057-473330c61040",
+  "鳥山雄司": "58cc50d3-0c81-481e-9e83-dab4033bdc50",
+  "Elton John": "b83bc61f-8451-4a5d-8b8e-7e9ed295e822",
+  "Bernie Taupin": "9a0d0b2d-a727-44a6-a172-53766f186834",
+  "Jeeve": "7a2c179d-7d06-480b-b2a7-c359755337e7"
+ },
+ "credits_tried": "2026-12-20"
 }
