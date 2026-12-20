@@ -1,0 +1,59 @@
+{
+ "id": 555,
+ "name": "ヒラマミキオ",
+ "kana": "ひらま みきお",
+ "roma": "Mikio Hirama",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "北海道",
+ "qid": "Q11330303",
+ "mbid": "196571a2-58a6-42cb-bbb3-ddcd16dfcf68",
+ "added": "2026-12-21",
+ "releases": [
+  {
+   "title": "When I feel the sun in tokyo",
+   "kind": "Album",
+   "date": "2007-06-27",
+   "links": []
+  },
+  {
+   "title": "Beautiful View",
+   "kind": "Album",
+   "date": "2002-10-14",
+   "links": []
+  },
+  {
+   "title": "ミッキー/YUME TO NEGOTO",
+   "kind": "Album",
+   "date": "2001-07-26",
+   "links": []
+  },
+  {
+   "title": "ミッキー/ミッキーショウ",
+   "kind": "Album",
+   "date": "1999-11-15",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.myspace.com/jetaimemickey"
+  },
+  {
+   "type": "blog",
+   "url": "https://mikio-hirama.tumblr.com/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/mikiohiramamusic"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%92%E3%83%A9%E3%83%9E%E3%83%9F%E3%82%AD%E3%82%AA"
+  }
+ ],
+ "updated": "2026-12-21",
+ "apple_tried": "2026-12-21"
+}

@@ -1,0 +1,45 @@
+{
+ "id": 559,
+ "name": "ハシケン",
+ "kana": "ハシケン",
+ "roma": "Hashiken",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "埼玉県",
+ "qid": "Q11326331",
+ "mbid": "ed20c014-7c5e-45e0-91ab-a7890c6487d6",
+ "added": "2026-12-21",
+ "releases": [
+  {
+   "title": "「千年の愉楽」オリジナル・サウンド・トラック/中村瑞希・ハシケン",
+   "kind": "Album",
+   "date": "2013-03-06",
+   "links": []
+  },
+  {
+   "title": "青い月",
+   "kind": "Single",
+   "date": "2012-11-14",
+   "links": []
+  },
+  {
+   "title": "TSUMUGI",
+   "kind": "Album",
+   "date": "2010-04-07",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.hasiken.com/"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%82%B7%E3%82%B1%E3%83%B3"
+  }
+ ],
+ "updated": "2026-12-21",
+ "apple_tried": "2026-12-21"
+}

@@ -1,0 +1,41 @@
+{
+ "id": 557,
+ "name": "浜端ヨウヘイ",
+ "kana": "はまばた ようへい",
+ "roma": "Yōhei Hamabata",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "京都府",
+ "qid": "Q20042331",
+ "mbid": "6494c9ff-fdc0-4c30-a499-381cf1501aca",
+ "added": "2026-12-21",
+ "releases": [
+  {
+   "title": "結",
+   "kind": "Single",
+   "date": "2014-11-05",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.office-augusta.com/yohei/index.html"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/yohe_bigman"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/youhei.official"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E6%B5%9C%E7%AB%AF%E3%83%A8%E3%82%A6%E3%83%98%E3%82%A4"
+  }
+ ],
+ "updated": "2026-12-21",
+ "apple_tried": "2026-12-21"
+}

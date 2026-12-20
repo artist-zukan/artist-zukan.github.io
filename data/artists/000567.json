@@ -1,0 +1,544 @@
+{
+ "id": 567,
+ "name": "湯木慧",
+ "kana": null,
+ "roma": "Akira Yuki",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q30924127",
+ "mbid": "3012d595-1d9b-47f4-a6ac-45f90e0e849e",
+ "added": "2026-12-21",
+ "releases": [
+  {
+   "title": "僕がこの世界を歌うのなら",
+   "kind": "Album",
+   "date": "2025-04-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5626tZuwOyEuzMpic9h7Xd"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1805559613"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000033/PA00183434-0-1/"
+    }
+   ]
+  },
+  {
+   "title": "O",
+   "kind": "Album",
+   "date": "2024-07-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/o/1752616083"
+    }
+   ]
+  },
+  {
+   "title": "春に僕はなくなる",
+   "kind": "Single",
+   "date": "2023-03-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%98%A5%E3%81%AB%E5%83%95%E3%81%AF%E3%81%AA%E3%81%8F%E3%81%AA%E3%82%8B-single/1671148848"
+    }
+   ]
+  },
+  {
+   "title": "魚の僕には",
+   "kind": "Single",
+   "date": "2022-12-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%AD%9A%E3%81%AE%E5%83%95%E3%81%AB%E3%81%AF-single/1657130697"
+    }
+   ]
+  },
+  {
+   "title": "W",
+   "kind": "Album",
+   "date": "2022-02-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2FGmHObMmfstPFxOx3a7II"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1608401092"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_mBmisqJ1HH6fw9OSYiLJzeyJnWtlJlulk"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B09RT8G1W8"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb000000000258dd7f"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/d953a1acdd9e1cf29b21"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000033/PA00095956-0-1/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/292835052"
+    }
+   ]
+  },
+  {
+   "title": "二酸化炭素",
+   "kind": "Single",
+   "date": "2021-12-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%BA%8C%E9%85%B8%E5%8C%96%E7%82%AD%E7%B4%A0-single/1598292345"
+    }
+   ]
+  },
+  {
+   "title": "心解く",
+   "kind": "Single",
+   "date": "2021-09-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%BF%83%E8%A7%A3%E3%81%8F-single/1585022078"
+    }
+   ]
+  },
+  {
+   "title": "拍手喝采",
+   "kind": "Single",
+   "date": "2021-08-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%8B%8D%E6%89%8B%E5%96%9D%E9%87%87-single/1577505791"
+    }
+   ]
+  },
+  {
+   "title": "O",
+   "kind": "EP",
+   "date": "2021-07-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7ca4guz7tMMjKCYPRVnnvC"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1752616083"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000033/PA00156988-0-1/"
+    }
+   ]
+  },
+  {
+   "title": "スモーク",
+   "kind": "Single",
+   "date": "2020-08-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0TqVs2tqMXGSnYVM6ojU9N"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1523255639"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_n5ugsau1d-ck_W83rfKO5QtFhaQwCAols"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B08F54NGY4"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb0000000001d5a96d"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-65379_F/"
+    }
+   ]
+  },
+  {
+   "title": "Smoke",
+   "kind": "EP",
+   "date": "2020-07-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/smoke-ep/1526082601"
+    }
+   ]
+  },
+  {
+   "title": "Careless Grace",
+   "kind": "Single",
+   "date": "2020-07-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/careless-grace-single/1521193458"
+    }
+   ]
+  },
+  {
+   "title": "Tsuioku",
+   "kind": "Single",
+   "date": "2020-07-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tsuioku-single/1518534288"
+    }
+   ]
+  },
+  {
+   "title": "Zattou",
+   "kind": "Single",
+   "date": "2020-06-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/zattou-single/1516204093"
+    }
+   ]
+  },
+  {
+   "title": "Answer",
+   "kind": "Single",
+   "date": "2020-06-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/answer-single/1513543023"
+    }
+   ]
+  },
+  {
+   "title": "一匹狼",
+   "kind": "Single",
+   "date": "2019-08-07",
+   "links": []
+  },
+  {
+   "title": "Ippiki Ookami",
+   "kind": "Single",
+   "date": "2019-08-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ippiki-ookami-single/1472096064"
+    }
+   ]
+  },
+  {
+   "title": "誕生〜バースデイ〜",
+   "kind": "Single",
+   "date": "2019-06-05",
+   "links": []
+  },
+  {
+   "title": "Tanjou-Birthday-",
+   "kind": "EP",
+   "date": "2019-06-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tanjou-birthday-ep/1459947975"
+    }
+   ]
+  },
+  {
+   "title": "チャイム/嘘のあと",
+   "kind": "Single",
+   "date": "2019-02-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%81%E3%83%A3%E3%82%A4%E3%83%A0-%E5%98%98%E3%81%AE%E3%81%82%E3%81%A8-single/1569172938"
+    }
+   ]
+  },
+  {
+   "title": "蘇生",
+   "kind": "Album",
+   "date": "2018-10-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6d8SmOUxzDxvZqs5ptfu8a"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1569170027"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_kSO1JEQF9_hPKUKiyhWPJ182U4ivLFPNk"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B095S137DK"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb000000000222b939"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/2a4c6681a840679b2922"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000033/A72261/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/232810202"
+    }
+   ]
+  },
+  {
+   "title": "音色パレットとうたことば",
+   "kind": "EP",
+   "date": "2017-09-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%9F%B3%E8%89%B2%E3%83%91%E3%83%AC%E3%83%83%E3%83%88%E3%81%A8%E3%81%86%E3%81%9F%E3%81%93%E3%81%A8%E3%81%B0-ep/1569168028"
+    }
+   ]
+  },
+  {
+   "title": "決めるのは\"今の僕\"、生きるのは\"明後日の僕ら\"",
+   "kind": "EP",
+   "date": "2017-02-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B1%BA%E3%82%81%E3%82%8B%E3%81%AE%E3%81%AF-%E4%BB%8A%E3%81%AE%E5%83%95-%E7%94%9F%E3%81%8D%E3%82%8B%E3%81%AE%E3%81%AF-%E6%98%8E%E5%BE%8C%E6%97%A5%E3%81%AE%E5%83%95%E3%82%89-ep/1569166396"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174972811569e89bbd560e1aa37",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://yukiakira.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/reo_guitar"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/yuki_akirart"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/yukiakira_art/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCGrKkuUsidKWjC7xxxr1UdA"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/6CLuhpHEjf2V9eTf0yAYUr"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1340890258"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/134049012"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E6%B9%AF%E6%9C%A8%E6%85%A7"
+  }
+ ],
+ "updated": "2026-12-21",
+ "tracks": {
+  "1805559613": [
+   "image",
+   "かわるがわる感情に飲まれても",
+   "earth",
+   "ふるさと",
+   "being picky",
+   "となって。怒鳴って。",
+   "バードコール",
+   "一匹狼(弾き語りver)",
+   "金魚(弾き語りver)",
+   "スモーク(弾き語りver)",
+   "XT(弾き語りver)",
+   "バースデイ(弾き語りver)"
+  ],
+  "1752616083": [
+   "LOVE ME",
+   "輪",
+   "YOU",
+   "魚の僕には",
+   "331",
+   "春に僕はなくなる",
+   "愛real life"
+  ],
+  "1671148848": [
+   "春に僕はなくなる"
+  ],
+  "1657130697": [
+   "魚の僕には"
+  ],
+  "1608401092": [
+   "WithWho?New2DoubleTalkin’DoubleYou",
+   "拍手喝采",
+   "火傷",
+   "二酸化炭素",
+   "嘘のあと (feat. 実)",
+   "十愛のうた",
+   "金魚",
+   "スモーク",
+   "心解く",
+   "MahounoHimitsu",
+   "二人の魔法",
+   "選択",
+   "バースデイ",
+   "一匹狼",
+   "ありがとうございました",
+   "一期一会 -2022-",
+   "XT"
+  ],
+  "1598292345": [
+   "二酸化炭素"
+  ],
+  "1585022078": [
+   "心解く"
+  ],
+  "1577505791": [
+   "拍手喝采"
+  ],
+  "1523255639": [
+   "スモーク"
+  ],
+  "1526082601": [
+   "Answer",
+   "雑踏",
+   "追憶",
+   "Careless Grace",
+   "スモーク",
+   "狭間"
+  ],
+  "1521193458": [
+   "Careless Grace"
+  ],
+  "1518534288": [
+   "追憶"
+  ],
+  "1516204093": [
+   "雑踏"
+  ],
+  "1513543023": [
+   "Answer"
+  ],
+  "1472096064": [
+   "33.123806, 131.294222",
+   "一匹狼",
+   "金魚"
+  ],
+  "1459947975": [
+   "98/06/05 11:40",
+   "産声",
+   "バースデイ",
+   "極彩"
+  ],
+  "1569172938": [
+   "チャイム",
+   "嘘のあと"
+  ],
+  "1569170027": [
+   "キズグチ reborn by MI8k",
+   "ニンゲンサマ reborn by Picon",
+   "キオク reborn by Sasanomaly",
+   "カゲ reborn by Yamato Kasai(from Mili)",
+   "ミチシルベ reborn by Yosuke Sato",
+   "TUNING",
+   "ソンザイショウメイ - 弾き語り -",
+   "ヒガンバナ - アコースティック -",
+   "ナナジュウヨンオクノセカイ - 弾き語り -",
+   "モウジョウミャク - アコースティック -",
+   "イチゴイチエ - 弾き語り -",
+   "[BONUS TRACK] ハートレス - 路地裏録音 -"
+  ],
+  "1569168028": [
+   "碧に染めてゆくだけ",
+   "アルストロメリア",
+   "魔法の言葉",
+   "万華鏡",
+   "存在証明"
+  ],
+  "1569166396": [
+   "一期一会",
+   "網状脈",
+   "迷想",
+   "流れない涙",
+   "74億の世界"
+  ]
+ },
+ "album_names": {
+  "1805559613": "僕がこの世界を歌うのなら",
+  "1752616083": "",
+  "1671148848": "春に僕はなくなる",
+  "1657130697": "魚の僕には",
+  "1608401092": "",
+  "1598292345": "二酸化炭素",
+  "1585022078": "心解く",
+  "1577505791": "拍手喝采",
+  "1523255639": "スモーク",
+  "1526082601": "スモーク",
+  "1521193458": "",
+  "1518534288": "追憶",
+  "1516204093": "雑踏",
+  "1513543023": "",
+  "1472096064": "一匹狼",
+  "1459947975": "誕生~バースデイ~",
+  "1569172938": "チャイム/嘘のあと",
+  "1569170027": "蘇生",
+  "1569168028": "音色パレットとうたことば",
+  "1569166396": "決めるのは”今の僕”、生きるのは”明後日の僕ら”"
+ },
+ "bands": [],
+ "credits": {
+  "works": {},
+  "songs": {}
+ },
+ "credit_ids": {},
+ "credits_tried": "2026-12-21"
+}

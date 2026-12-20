@@ -1,0 +1,855 @@
+{
+ "id": 566,
+ "name": "中田裕二",
+ "kana": null,
+ "roma": "Nakada Yuji",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q11366766",
+ "mbid": "b3a733e5-d40d-4d4a-a7e9-4c1ad16c922c",
+ "added": "2026-12-21",
+ "releases": [
+  {
+   "title": "砂上の楼閣",
+   "kind": "Album",
+   "date": "2026-10-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%A0%82%E4%B8%8A%E3%81%AE%E6%A5%BC%E9%96%A3/6812961583"
+    }
+   ]
+  },
+  {
+   "title": "捜索願",
+   "kind": "Single",
+   "date": "2026-08-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%8D%9C%E7%B4%A2%E9%A1%98-single/6798528694"
+    }
+   ]
+  },
+  {
+   "title": "Bokurano Date Show",
+   "kind": "Single",
+   "date": "2026-03-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bokurano-date-show-single/1886069489"
+    }
+   ]
+  },
+  {
+   "title": "GARIGARI",
+   "kind": "Single",
+   "date": "2025-09-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/garigari-single/1833407597"
+    }
+   ]
+  },
+  {
+   "title": "ARCHAIC SMILE",
+   "kind": "Album",
+   "date": "2024-05-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/archaic-smile/1741668106"
+    }
+   ]
+  },
+  {
+   "title": "中田裕二 trio saloon TOUR 19 \"minimal dandyism 3\" at Billboard Live TOKYO, September 19th, 2019",
+   "kind": "Album",
+   "date": "2023-05-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%B8%AD%E7%94%B0%E8%A3%95%E4%BA%8C-trio-saloon-tour-19-minimal-dandyism-3-at-billboard/1864058455"
+    }
+   ]
+  },
+  {
+   "title": "YUJI NAKADA 10TH ANNIVERSARY SPECIAL LIVE vol.3“中田裕二の椿屋探訪” August 28th, 2021",
+   "kind": "Album",
+   "date": "2023-05-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1683262241"
+    }
+   ]
+  },
+  {
+   "title": "LINE LIVE 2018 (\"Sanctuary\" Limited Edition Bonus Disc)",
+   "kind": "Album",
+   "date": "2023-05-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/line-live-2018-sanctuary-limited-edition-bonus-disc/1864056506"
+    }
+   ]
+  },
+  {
+   "title": "\"中田裕二の謡うロマン街道\" at 高崎 少林山達磨寺大講堂, 2018年9月15日",
+   "kind": "Album",
+   "date": "2023-05-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%B8%AD%E7%94%B0%E8%A3%95%E4%BA%8C%E3%81%AE%E8%AC%A1%E3%81%86%E3%83%AD%E3%83%9E%E3%83%B3%E8%A1%97%E9%81%93-at-%E9%AB%98%E5%B4%8E-%E5%B0%91%E6%9E%97%E5%B1%B1%E9%81%94%E7%A3%A8%E5%AF%BA%E5%A4%A7%E8%AC%9B%E5%A0%82-2018%E5%B9%B49%E6%9C%8815%E6%97%A5/1864058675"
+    }
+   ]
+  },
+  {
+   "title": "MOONAGE",
+   "kind": "Album",
+   "date": "2023-04-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/moonage/1864058623"
+    }
+   ]
+  },
+  {
+   "title": "ハグレモノ",
+   "kind": "Single",
+   "date": "2023-04-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%8F%E3%82%B0%E3%83%AC%E3%83%A2%E3%83%8E-single/1864055731"
+    }
+   ]
+  },
+  {
+   "title": "LITTLE CHANGES",
+   "kind": "Album",
+   "date": "2021-11-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/little-changes/1865067878"
+    }
+   ]
+  },
+  {
+   "title": "わが身ひとつ",
+   "kind": "Single",
+   "date": "2021-10-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%8F%E3%81%8C%E8%BA%AB%E3%81%B2%E3%81%A8%E3%81%A4-single/1864914518"
+    }
+   ]
+  },
+  {
+   "title": "Terrible Lady",
+   "kind": "Single",
+   "date": "2021-09-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/terrible-lady-single/1864912667"
+    }
+   ]
+  },
+  {
+   "title": "TWILIGHT WANDERERS BEST OF YUJI NAKADA -2011-2020-",
+   "kind": "Album",
+   "date": "2021-03-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/twilight-wanderers-best-of-yuji-nakada-2011-2020/1889121149"
+    }
+   ]
+  },
+  {
+   "title": "PORTAS",
+   "kind": "Album",
+   "date": "2020-11-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/portas/1865148149"
+    }
+   ]
+  },
+  {
+   "title": "BACK TO MYSELF (2021 Remaster)",
+   "kind": "Single",
+   "date": "2020-10-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/back-to-myself-2021-remaster-single/1864913111"
+    }
+   ]
+  },
+  {
+   "title": "君が為に",
+   "kind": "Single",
+   "date": "2020-09-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%90%9B%E3%81%8C%E7%82%BA%E3%81%AB-single/1862899101"
+    }
+   ]
+  },
+  {
+   "title": "DOUBLE STANDARD",
+   "kind": "Album",
+   "date": "2020-04-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/double-standard/1865146932"
+    }
+   ]
+  },
+  {
+   "title": "Sanctuary",
+   "kind": "Album",
+   "date": "2019-05-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sanctuary/1862905418"
+    }
+   ]
+  },
+  {
+   "title": "幻を突き止めて",
+   "kind": "Single",
+   "date": "2019-04-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%B9%BB%E3%82%92%E7%AA%81%E3%81%8D%E6%AD%A2%E3%82%81%E3%81%A6-single/1862904293"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000010/4988004153365/"
+    }
+   ]
+  },
+  {
+   "title": "ランナー",
+   "kind": "Single",
+   "date": "2019-03-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%A9%E3%83%B3%E3%83%8A%E3%83%BC-single/1862903960"
+    }
+   ]
+  },
+  {
+   "title": "NOBODY KNOWS",
+   "kind": "Album",
+   "date": "2018-03-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nobody-knows/1864057787"
+    }
+   ]
+  },
+  {
+   "title": "thickness",
+   "kind": "Album",
+   "date": "2017-03-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/thickness/1862907024"
+    }
+   ]
+  },
+  {
+   "title": "THE OPERATION/IT'S SO EASY",
+   "kind": "EP",
+   "date": "2016-08-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-operation-its-so-easy-ep/1862907298"
+    }
+   ]
+  },
+  {
+   "title": "ただひとつの太陽",
+   "kind": "EP",
+   "date": "2016-04-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%9F%E3%81%A0%E3%81%B2%E3%81%A8%E3%81%A4%E3%81%AE%E5%A4%AA%E9%99%BD-ep/1862906815"
+    }
+   ]
+  },
+  {
+   "title": "LIBERTY",
+   "kind": "Album",
+   "date": "2015-11-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/liberty/1865147588"
+    }
+   ]
+  },
+  {
+   "title": "STONEFLOWER",
+   "kind": "EP",
+   "date": "2015-08-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/stoneflower-ep/1862899775"
+    }
+   ]
+  },
+  {
+   "title": "BACK TO MELLOW",
+   "kind": "Album",
+   "date": "2014-11-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/back-to-mellow/1862905529"
+    }
+   ]
+  },
+  {
+   "title": "薄紅",
+   "kind": "EP",
+   "date": "2014-10-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%96%84%E7%B4%85-ep/1862904698"
+    }
+   ]
+  },
+  {
+   "title": "SONG COMPOSITE",
+   "kind": "Album",
+   "date": "2014-06-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/song-composite/1862906994"
+    }
+   ]
+  },
+  {
+   "title": "アンビヴァレンスの功罪",
+   "kind": "Album",
+   "date": "2013-09-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A2%E3%83%B3%E3%83%93%E3%83%B4%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%E3%81%AE%E5%8A%9F%E7%BD%AA/699251874"
+    }
+   ]
+  },
+  {
+   "title": "MIDNIGHT FLYER",
+   "kind": "Single",
+   "date": "2013-07-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/midnight-flyer-single/667996210"
+    }
+   ]
+  },
+  {
+   "title": "MY LITTLE IMPERIAL (Bonus Video Version)",
+   "kind": "Album",
+   "date": "2012-09-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/my-little-imperial-bonus-video-version/557774115"
+    }
+   ]
+  },
+  {
+   "title": "MY LITTLE IMPERIAL",
+   "kind": "Album",
+   "date": "2012-09-19",
+   "links": []
+  },
+  {
+   "title": "灰の夢",
+   "kind": "Single",
+   "date": "2012-08-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%81%B0%E3%81%AE%E5%A4%A2-single/550039528"
+    }
+   ]
+  },
+  {
+   "title": "ひかりのまち",
+   "kind": "Single",
+   "date": "2011-12-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%B2%E3%81%8B%E3%82%8A%E3%81%AE%E3%81%BE%E3%81%A1-single/479749762"
+    }
+   ]
+  },
+  {
+   "title": "ベール",
+   "kind": "Single",
+   "date": "2011-11-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%99%E3%83%BC%E3%83%AB-single/476211283"
+    }
+   ]
+  },
+  {
+   "title": "ECOLE DE ROMANTISME",
+   "kind": "Album",
+   "date": "2011-03-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ecole-de-romantisme/476604492"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://yujinakada.com/"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/256802577"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/418375/"
+  }
+ ],
+ "updated": "2026-12-21",
+ "tracks": {
+  "6812961583": [
+   "HEROES IN VAIN",
+   "WILD SIDE",
+   "Far Away",
+   "GARIGARI (2026 Remaster)",
+   "うたかた",
+   "バイアス",
+   "捜索願",
+   "沈みゆく街",
+   "疾風",
+   "風と共に在りて"
+  ],
+  "6798528694": [
+   "捜索願"
+  ],
+  "1886069489": [
+   "僕らの Date Show"
+  ],
+  "1833407597": [
+   "GARIGARI"
+  ],
+  "1741668106": [
+   "ビターネス",
+   "ADABANA",
+   "安物",
+   "わが暗黒",
+   "わたしの欲しいもの",
+   "KEU",
+   "ロング・ラン",
+   "限りあるすべて",
+   "分身",
+   "DECADENCE"
+  ],
+  "1864058455": [
+   "リバースのカード (Live)",
+   "Nobody Knows (Live)",
+   "テンション (Live)",
+   "ロータス (Live)",
+   "PURPLE (Live)",
+   "ただひとつの太陽 (Live)",
+   "ランナー (Live)",
+   "サザン・ウィンド (Live)",
+   "THE OPERATION (Live)",
+   "STONEFLOWER (Live)",
+   "誘惑 (Live)",
+   "海猫 (Live)"
+  ],
+  "1683262241": [],
+  "1864056506": [
+   "マレダロ (Studio Live)",
+   "正体 (Studio Live)",
+   "ランナー (Studio Live)",
+   "星屑のステージ (Studio Live)",
+   "誘惑 (Studio Live)",
+   "いばらのみち (Studio Live)",
+   "シンデレラ (Studio Live)",
+   "moonlight (Studio Live)",
+   "終わらないこの旅を (Studio Live)"
+  ],
+  "1864058675": [
+   "ロータス (Live)",
+   "夏の終りのハーモニー (Live)",
+   "はじまりはいつも雨 (Live)",
+   "薄紅 (Live)",
+   "正体 (Live)",
+   "ウナ・セラ・ディ東京 (Live)",
+   "結詞 (Live)",
+   "おてもやん (Live)",
+   "シルエット・ロマンス (Live)",
+   "ただひとつの太陽 (Live)",
+   "Deeper (Live)",
+   "虹の階段 (Live)",
+   "白日 (Live)"
+  ],
+  "1864058623": [
+   "ハグレモノ",
+   "尽きせぬ炎",
+   "罪人たち",
+   "ビルディング",
+   "ふしあな",
+   "真空",
+   "蒼ざめた光",
+   "SEESAW",
+   "解けない謎",
+   "存在"
+  ],
+  "1864055731": [
+   "ハグレモノ"
+  ],
+  "1865067878": [
+   "Little Changes",
+   "Terrible Lady",
+   "口ほどにもない",
+   "魔性",
+   "けがれのなか",
+   "疑問",
+   "眩暈",
+   "こまりもの",
+   "わが身ひとつ",
+   "PALE STRANGER"
+  ],
+  "1864914518": [
+   "わが身ひとつ"
+  ],
+  "1864912667": [
+   "Terrible Lady"
+  ],
+  "1889121149": [
+   "ひかりのまち (2021 Remaster)",
+   "ベール (2021 Remaster)",
+   "リバースのカード (2021 Remaster)",
+   "白日 (2021 Remaster)",
+   "灰の夢 (2021 Remaster)",
+   "FUTEKI (2021 Remaster)",
+   "UNDO (2021 Remaster)",
+   "MIDNIGHT FLYER (2021 Remaster)",
+   "ユートピア (2021 Remaster)",
+   "薄紅 (Album Mix)",
+   "誘惑 (Album Mix)",
+   "愛の摂理 (2021 Remaster)",
+   "STONEFLOWER (2021 Remaster)",
+   "en nui (2021 Remaster)",
+   "朝焼けの彼方に (2021 Remaster)",
+   "DIVERS",
+   "ただひとつの太陽 (2021 Remaster)",
+   "THE OPERATION (2021 Remaster)",
+   "IT'S SO EASY (2021 Remaster)",
+   "Deeper (2021 Remaster)",
+   "Nobody Knows (2021 Remaster)",
+   "正体 (2021 Remaster)",
+   "ロータス (2021 Remaster)",
+   "ランナー (2021 Remaster)",
+   "幻を突き止めて (2021 Remaster)",
+   "月の憂い (2021 Remaster)",
+   "海猫 (2021 Remaster)",
+   "DOUBLE STANDARD (2021 Remaster)",
+   "どうどうめぐり (2021 Remaster)",
+   "君が為に (2021 Remaster)",
+   "BACK TO MYSELF (2021 Remaster)",
+   "ゼロ (2021 Remaster)",
+   "TWILIGHT WANDERERS (2021 Remaster)"
+  ],
+  "1865148149": [
+   "プネウマ",
+   "BACK TO MYSELF",
+   "ゼロ",
+   "おさな心",
+   "あげくの果て",
+   "夢の街",
+   "Predawn",
+   "DAY BY DAY",
+   "ふさわしい言葉",
+   "君が為に (Portas Version)"
+  ],
+  "1864913111": [
+   "BACK TO MYSELF (2021 Remaster)"
+  ],
+  "1862899101": [
+   "君が為に"
+  ],
+  "1865146932": [
+   "DOUBLE STANDARD",
+   "海猫",
+   "どうどうめぐり",
+   "蜃気楼",
+   "グラビティ",
+   "UPDATER",
+   "火影",
+   "愛の前で消えろ",
+   "長い会話",
+   "輪郭のないもの"
+  ],
+  "1862905418": [
+   "フラストレーション",
+   "ランナー (Mix)",
+   "誰の所為",
+   "月の憂い",
+   "テンション",
+   "幻を突き止めて (Mix)",
+   "レールのない列車",
+   "ONLY I KNOW",
+   "サンクチュアリ",
+   "終わらないこの旅を"
+  ],
+  "1862904293": [
+   "幻を突き止めて"
+  ],
+  "1862903960": [
+   "ランナー"
+  ],
+  "1864057787": [
+   "Nobody Knows",
+   "正体",
+   "ロータス",
+   "BLACK SUGAR",
+   "傘はいらない",
+   "静かな朝",
+   "マレダロ",
+   "CITY SLIDE",
+   "むせかえる夜",
+   "オールウェイズ"
+  ],
+  "1862907024": [
+   "femme fatale",
+   "静かなる三日月",
+   "ラフター・パーティー",
+   "IT'S SO EASY",
+   "何故に今は在る",
+   "Deeper",
+   "リビルド",
+   "ただひとつの太陽",
+   "ギミー・ナウ",
+   "愛に気づけよ",
+   "THE OPERATION"
+  ],
+  "1862907298": [
+   "THE OPERATION",
+   "IT'S SO EASY",
+   "接吻",
+   "モンロー・ウォーク",
+   "不時着"
+  ],
+  "1862906815": [
+   "ただひとつの太陽",
+   "夜をこえろ",
+   "ただひとつの太陽 (カラオケ)",
+   "夜をこえろ (カラオケ)"
+  ],
+  "1865147588": [
+   "WOMAN",
+   "KILL YOUR SMILE",
+   "en nui",
+   "SO SO GOOD",
+   "リボルバー",
+   "とまどい",
+   "MUSK",
+   "ヴィーナス",
+   "朝焼けの彼方に",
+   "月の恋人たち",
+   "STONEFLOWER"
+  ],
+  "1862899775": [
+   "STONEFLOWER",
+   "en nui",
+   "ROUNDABOUT",
+   "イニシアチブ"
+  ],
+  "1862905529": [
+   "愛の摂理",
+   "誘惑 (Album Mix)",
+   "世界は手のうちに",
+   "そのぬくもりの中で",
+   "未成熟",
+   "髪を指で巻く女",
+   "PURPLE",
+   "ドア",
+   "薄紅 (Album Mix)",
+   "サブウェイを乗り継いで",
+   "LOVERS SECRET"
+  ],
+  "1862904698": [
+   "薄紅",
+   "誘惑",
+   "モーション",
+   "Steady"
+  ],
+  "1862906994": [
+   "スローモーション",
+   "シクラメンのかほり",
+   "あの日にかえりたい",
+   "Missing",
+   "いっそセレナーデ",
+   "ロマン",
+   "シングル・アゲイン",
+   "シンシア",
+   "愛し君へ",
+   "シルエット・ロマンス",
+   "情熱",
+   "恋人はワイン色",
+   "紫陽花~bonus track~"
+  ],
+  "699251874": [
+   "TERMINAL",
+   "MIDNIGHT FLYER [album mix]",
+   "ENEMY",
+   "彼女のレインブーツ",
+   "blue morning",
+   "アンビバレンス",
+   "プリズム",
+   "マイ・フェイバリット",
+   "HEROINE",
+   "ユートピア",
+   "旅路",
+   "サンライズ"
+  ],
+  "667996210": [
+   "MIDNIGHT FLYER",
+   "BUG",
+   "イニシアチブ"
+  ],
+  "557774115": [
+   "MY LITTLE IMPERIAL",
+   "DANCE IN FLAMES",
+   "デイジー",
+   "FUTEKI",
+   "灰の夢",
+   "ノスタルジア",
+   "UNDO",
+   "春雷",
+   "話をしないか",
+   "女神のインテリジェンス",
+   "セレナーデ",
+   "静寂のホリゾント",
+   "つかずはなれず"
+  ],
+  "550039528": [
+   "灰の夢"
+  ],
+  "479749762": [
+   "ひかりのまち"
+  ],
+  "476211283": [
+   "ベール"
+  ],
+  "476604492": [
+   "sunday monday",
+   "リバースのカード",
+   "LOST GENERATION SOUL SINGER",
+   "迷宮",
+   "バルコニー",
+   "記憶の部屋",
+   "ベール",
+   "白日",
+   "虹の階段",
+   "endless",
+   "ご機嫌いかが"
+  ]
+ },
+ "album_names": {
+  "6812961583": "砂上の楼閣",
+  "6798528694": "捜索願",
+  "1886069489": "僕らの Date Show",
+  "1833407597": "",
+  "1741668106": "",
+  "1864058455": "中田裕二 trio saloon TOUR 19 \"minimal dandyism 3\" at Billboard Live TOKYO, September 19th, 2019",
+  "1683262241": "",
+  "1864056506": "",
+  "1864058675": "\"中田裕二の謡うロマン街道\" at 高崎 少林山達磨寺大講堂, 2018年9月15日",
+  "1864058623": "",
+  "1864055731": "ハグレモノ",
+  "1865067878": "",
+  "1864914518": "わが身ひとつ",
+  "1864912667": "",
+  "1889121149": "",
+  "1865148149": "",
+  "1864913111": "",
+  "1862899101": "君が為に",
+  "1865146932": "",
+  "1862905418": "",
+  "1862904293": "幻を突き止めて",
+  "1862903960": "ランナー",
+  "1864057787": "",
+  "1862907024": "",
+  "1862907298": "",
+  "1862906815": "ただひとつの太陽",
+  "1865147588": "",
+  "1862899775": "",
+  "1862905529": "",
+  "1862904698": "薄紅",
+  "1862906994": "",
+  "699251874": "アンビヴァレンスの功罪",
+  "667996210": "",
+  "557774115": "",
+  "550039528": "灰の夢",
+  "479749762": "ひかりのまち",
+  "476211283": "ベール",
+  "476604492": ""
+ },
+ "bands": [],
+ "credits": {
+  "works": {},
+  "songs": {
+   "マテリアルlive": {
+    "作曲": [
+     "中田裕二"
+    ],
+    "作詞": [
+     "中田裕二"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "中田裕二": "b3a733e5-d40d-4d4a-a7e9-4c1ad16c922c"
+ },
+ "credits_tried": "2026-12-21"
+}

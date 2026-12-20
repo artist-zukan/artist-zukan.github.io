@@ -1,0 +1,67 @@
+{
+ "id": 563,
+ "name": "ななみ",
+ "kana": "ななみ",
+ "roma": "Nanami",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "大分県",
+ "qid": "Q22126882",
+ "mbid": "b03c27ca-c98f-450b-aef8-d44a8869b302",
+ "added": "2026-12-21",
+ "releases": [
+  {
+   "title": "Light in the Darkness",
+   "kind": "Album",
+   "date": "2016-06-29",
+   "links": []
+  },
+  {
+   "title": "Lovin’ You あなたと繋がる6つの方法",
+   "kind": "EP",
+   "date": "2015-11-11",
+   "links": []
+  },
+  {
+   "title": "ななみ",
+   "kind": "Album",
+   "date": "2015-05-13",
+   "links": []
+  },
+  {
+   "title": "愛が叫んでる",
+   "kind": "Single",
+   "date": "2014-10-08",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://73music.jp/index.html"
+  },
+  {
+   "type": "official",
+   "url": "http://73music.jp/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/NanamiCome"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/73music"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCHQ0lgRQ8mHwBCwYEMgcbWA"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%81%AA%E3%81%AA%E3%81%BF"
+  }
+ ],
+ "updated": "2026-12-21",
+ "apple_tried": "2026-12-21"
+}

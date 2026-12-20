@@ -1,0 +1,39 @@
+{
+ "id": 564,
+ "name": "レーモンド松屋",
+ "kana": null,
+ "roma": "Raymond Matsuya",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q11350072",
+ "mbid": "2b9d5709-1c87-4a21-8b55-811fe23bdec3",
+ "added": "2026-12-21",
+ "releases": [
+  {
+   "title": "咲き乱れる花",
+   "kind": "Single",
+   "date": "2020-04-15",
+   "links": []
+  },
+  {
+   "title": "ふたりのアイランド",
+   "kind": "Single",
+   "date": "2014-09-03",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://raymondm.com/"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%AC%E3%83%BC%E3%83%A2%E3%83%B3%E3%83%89%E6%9D%BE%E5%B1%8B"
+  }
+ ],
+ "updated": "2026-12-21",
+ "apple_tried": "2026-12-21"
+}

@@ -1,0 +1,108 @@
+{
+ "id": 565,
+ "name": "中川勝彦",
+ "kana": null,
+ "roma": "Nakagawa Katsuhiko",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q3275186",
+ "mbid": "826a629e-6b27-4279-bcf3-0ca746b35ad3",
+ "added": "2026-12-21",
+ "releases": [
+  {
+   "title": "ゴールデン☆ベスト 中川勝彦",
+   "kind": "Album",
+   "date": "2024-10-30",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4EH4F4g6vZroWjSpXGXvW6"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1771695650"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/650526191"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/390611551"
+    }
+   ]
+  },
+  {
+   "title": "ペントハウスの夏",
+   "kind": "Album",
+   "date": "1995-09-25",
+   "links": []
+  },
+  {
+   "title": "ダブル・フィーチャー",
+   "kind": "Album",
+   "date": "1995-09-25",
+   "links": []
+  },
+  {
+   "title": "してみたい",
+   "kind": "Album",
+   "date": "1995-09-25",
+   "links": []
+  },
+  {
+   "title": "MAJI-MAGIC",
+   "kind": "Album",
+   "date": "1995-09-25",
+   "links": []
+  },
+  {
+   "title": "FROM PUBERTY",
+   "kind": "Album",
+   "date": "1995-09-25",
+   "links": []
+  },
+  {
+   "title": "HUMAN RHYTHM",
+   "kind": "Album",
+   "date": "1989-08-21",
+   "links": []
+  },
+  {
+   "title": "LOVER PEOPLE",
+   "kind": "Album",
+   "date": "1988-09-21",
+   "links": []
+  }
+ ],
+ "links": [],
+ "updated": "2026-12-21",
+ "apple_tried": "2026-12-21",
+ "tracks": {
+  "1771695650": [
+   "してみたい (Single Version) [2024 Remaster]",
+   "夜風からビーチ・ムーン (2024 Remaster)",
+   "雨の動物園 (2024 Remaster)",
+   "花の首飾り (2024 Remaster)",
+   "please, understand me (2024 Remaster)",
+   "白く光る (2024 Remaster)",
+   "Skinny (2024 Remaster)",
+   "ROCKAHOLIC (2024 Remaster)",
+   "ナンシー・Chang! (Remix) [2024 Remaster]",
+   "クール・ロマンティック (2024 Remaster)",
+   "邪悉茗・夜 (ジャスミン・ナイト) [2024 Remaster]",
+   "PUBERTYからの通信 (2024 Remaster)",
+   "聖者の群れ (2024 Remaster)",
+   "from シンデレラ (2024 Remaster)",
+   "Be My Girl (2024 Remaster)",
+   "Over Sex (Remix Version) [2024 Remaster]",
+   "ラスト・ウィッシュ-同じ色のクリスマス"
+  ]
+ },
+ "album_names": {
+  "1771695650": "ゴールデン☆ベスト 中川勝彦"
+ },
+ "passed": true
+}

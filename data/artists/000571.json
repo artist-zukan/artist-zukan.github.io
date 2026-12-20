@@ -1,0 +1,1739 @@
+{
+ "id": 571,
+ "name": "コレサワ",
+ "kana": "コレサワ",
+ "roma": "Koresawa",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q30934932",
+ "mbid": "7b9e3651-f9b1-4c62-8679-3fd7bdab307c",
+ "added": "2026-12-21",
+ "releases": [
+  {
+   "title": "Brunch Ni I Miss You",
+   "kind": "Single",
+   "date": "2026-10-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/brunch-ni-i-miss-you-single/6818447281"
+    }
+   ]
+  },
+  {
+   "title": "PINK BEARS",
+   "kind": "Album",
+   "date": "2026-08-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/53q0Ur1x3S7zsO7uEzU5u2"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/pink-bears/6789383577"
+    }
+   ]
+  },
+  {
+   "title": "ずっと1番にしてね",
+   "kind": "Single",
+   "date": "2026-05-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7y38Camf4Rn7MFSVgWPUp5"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1895229500"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000013/COKM-46536_L44/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/970202261"
+    }
+   ]
+  },
+  {
+   "title": "Zutto Ichibanni Shitene",
+   "kind": "Single",
+   "date": "2026-05-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/zutto-ichibanni-shitene-single/1895229500"
+    }
+   ]
+  },
+  {
+   "title": "Saigo no Bento",
+   "kind": "Single",
+   "date": "2026-03-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1881859911"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/932946731"
+    }
+   ]
+  },
+  {
+   "title": "あたしの恋人",
+   "kind": "EP",
+   "date": "2025-11-12",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/18co3GDmsoL1A2frzjnihF"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1848297084"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/845554682"
+    }
+   ]
+  },
+  {
+   "title": "Atashi no Koibito",
+   "kind": "EP",
+   "date": "2025-11-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/atashi-no-koibito-ep/1848297084"
+    }
+   ]
+  },
+  {
+   "title": "I Love Me",
+   "kind": "Single",
+   "date": "2025-09-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1837319662"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/812613451"
+    }
+   ]
+  },
+  {
+   "title": "あたしを選んだ君とあたしを選ばなかった君へ",
+   "kind": "Album",
+   "date": "2025-03-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5zMjE09DDAZ3miHKZZmfhr"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1794733243"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000013/COKM-45523/"
+    }
+   ]
+  },
+  {
+   "title": "To the one who chose me and the one who did not choose me",
+   "kind": "Album",
+   "date": "2025-03-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/to-the-one-who-chose-me-and-the-one-who-did-not-choose-me/1794733243"
+    }
+   ]
+  },
+  {
+   "title": "Don't Cheat!",
+   "kind": "Single",
+   "date": "2024-11-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1777983638"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/668423021"
+    }
+   ]
+  },
+  {
+   "title": "元彼女のみなさまへ",
+   "kind": "Single",
+   "date": "2024-09-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1763577075"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000013/COKM-45248/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/632674231"
+    }
+   ]
+  },
+  {
+   "title": "Dear ex-girlfriends",
+   "kind": "Single",
+   "date": "2024-09-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dear-ex-girlfriends-single/1763577075"
+    }
+   ]
+  },
+  {
+   "title": "日々愛々",
+   "kind": "EP",
+   "date": "2024-03-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7A82mHia7alj13QXGc6MDQ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1731783522"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000013/COKM-44507/"
+    }
+   ]
+  },
+  {
+   "title": "Hibi AiAi",
+   "kind": "Album",
+   "date": "2024-03-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hibi-aiai/1731783522"
+    }
+   ]
+  },
+  {
+   "title": "Please Santa Claus",
+   "kind": "Single",
+   "date": "2023-11-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1715600686"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/513246811"
+    }
+   ]
+  },
+  {
+   "title": "At the End of the Live",
+   "kind": "Single",
+   "date": "2023-08-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1698656060"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/473271895"
+    }
+   ]
+  },
+  {
+   "title": "かわいくしながら待ってるね",
+   "kind": "EP",
+   "date": "2023-04-05",
+   "links": []
+  },
+  {
+   "title": "I'll Be Cute When You See Me",
+   "kind": "Album",
+   "date": "2023-04-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ill-be-cute-when-you-see-me/1677730612"
+    }
+   ]
+  },
+  {
+   "title": "Meow Meow Meow",
+   "kind": "Single",
+   "date": "2023-02-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1670046256"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/514588752"
+    }
+   ]
+  },
+  {
+   "title": "Goodbye lover",
+   "kind": "Single",
+   "date": "2022-11-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1650888821"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/514561812"
+    }
+   ]
+  },
+  {
+   "title": "サマラブ",
+   "kind": "EP",
+   "date": "2022-08-09",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7eUgZkOJL1L3N8mxKC9XOq"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1633353705"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2002949138/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000013/COKM-43834/"
+    }
+   ]
+  },
+  {
+   "title": "Summer Love",
+   "kind": "Album",
+   "date": "2022-08-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/summer-love/1633353705"
+    }
+   ]
+  },
+  {
+   "title": "Pinky Swear",
+   "kind": "Single",
+   "date": "2022-06-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1625627268"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/513645882"
+    }
+   ]
+  },
+  {
+   "title": "May the Sky Above You Be the Sky as You Wish",
+   "kind": "Single",
+   "date": "2022-04-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/61CHoqxs4Eqs0rLqMoaDOi"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1617768666"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/513645422"
+    }
+   ]
+  },
+  {
+   "title": "May the Sky Above You Be Clear Blue as You Wish",
+   "kind": "Single",
+   "date": "2022-04-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/may-the-sky-above-you-be-clear-blue-as-you-wish-single/1617768666"
+    }
+   ]
+  },
+  {
+   "title": "純愛クローゼット",
+   "kind": "Album",
+   "date": "2021-03-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5sZ9pXCCxfRLpVJ6QLrMw9"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1550220953"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000014/KICS-93973/"
+    }
+   ]
+  },
+  {
+   "title": "Junai Closet",
+   "kind": "Album",
+   "date": "2021-03-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/junai-closet/1550220953"
+    }
+   ]
+  },
+  {
+   "title": "Atashi ga shindemo",
+   "kind": "Single",
+   "date": "2020-11-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/atashi-ga-shindemo-single/1539855610"
+    }
+   ]
+  },
+  {
+   "title": "憂鬱も愛して",
+   "kind": "Single",
+   "date": "2020-08-05",
+   "links": []
+  },
+  {
+   "title": "Yuutsu mo aishite(Reko chan edition)",
+   "kind": "Single",
+   "date": "2020-07-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yuutsu-mo-aishite-reko-chan-edition-single/1522241613"
+    }
+   ]
+  },
+  {
+   "title": "Yuutsu mo aishite",
+   "kind": "Single",
+   "date": "2020-05-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yuutsu-mo-aishite-single/1512073913"
+    }
+   ]
+  },
+  {
+   "title": "失恋スクラップ",
+   "kind": "EP",
+   "date": "2020-01-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%B1%E6%81%8B%E3%82%B9%E3%82%AF%E3%83%A9%E3%83%83%E3%83%97/1490385558"
+    }
+   ]
+  },
+  {
+   "title": "センチメンタルに刺された",
+   "kind": "Single",
+   "date": "2019-11-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%BB%E3%83%B3%E3%83%81%E3%83%A1%E3%83%B3%E3%82%BF%E3%83%AB%E3%81%AB%E5%88%BA%E3%81%95%E3%82%8C%E3%81%9F-single/1486707466"
+    }
+   ]
+  },
+  {
+   "title": "Sentimental ni Sasareta",
+   "kind": "Single",
+   "date": "2019-11-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7hddoUbeHdqwDUHVSXtgif"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1486707466"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/426873557"
+    }
+   ]
+  },
+  {
+   "title": "いただきます",
+   "kind": "Single",
+   "date": "2019-10-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%84%E3%81%9F%E3%81%A0%E3%81%8D%E3%81%BE%E3%81%99-single/1482727445"
+    }
+   ]
+  },
+  {
+   "title": "Itadakimasu",
+   "kind": "Single",
+   "date": "2019-10-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6W4kr0meXM2Ckc5oswJU2O"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1482727445"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/426873737"
+    }
+   ]
+  },
+  {
+   "title": "恋人失格",
+   "kind": "Single",
+   "date": "2019-06-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1466941064"
+    }
+   ]
+  },
+  {
+   "title": "コレでしょ",
+   "kind": "Album",
+   "date": "2018-09-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B3%E3%83%AC%E3%81%A7%E3%81%97%E3%82%87/1421607341"
+    }
+   ]
+  },
+  {
+   "title": "Tomodachidakarakana",
+   "kind": "Single",
+   "date": "2018-05-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tomodachidakarakana-single/1371327786"
+    }
+   ]
+  },
+  {
+   "title": "君とぬいぐるみ",
+   "kind": "Single",
+   "date": "2018-04-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1359634738"
+    }
+   ]
+  },
+  {
+   "title": "コレカラー",
+   "kind": "Album",
+   "date": "2017-08-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B3%E3%83%AC%E3%82%AB%E3%83%A9%E3%83%BC/1251257537"
+    }
+   ]
+  },
+  {
+   "title": "たばこ",
+   "kind": "Single",
+   "date": "2017-03-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1215143085"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb0000000001252198"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000028/NONPKG-00213/"
+    }
+   ]
+  },
+  {
+   "title": "ジエイポップ",
+   "kind": "EP",
+   "date": "2016-09-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4Yx329a8uxdHXcVksl460L"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1151331150"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000013/RECO-4/"
+    }
+   ]
+  },
+  {
+   "title": "Jiei Pop",
+   "kind": "EP",
+   "date": "2016-09-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/jiei-pop-ep/1151331150"
+    }
+   ]
+  },
+  {
+   "title": "女子、ジョーキョー。",
+   "kind": "EP",
+   "date": "2015-12-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0y8PgQuMjAc29sr7Hc3q5n"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1063702343"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000013/RECO-3/"
+    }
+   ]
+  },
+  {
+   "title": "Joshi, Jyokyo.",
+   "kind": "EP",
+   "date": "2015-12-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/joshi-jyokyo-ep/1063702343"
+    }
+   ]
+  },
+  {
+   "title": "シュシュ",
+   "kind": "Single",
+   "date": "2015-08-26",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6Xz4JgKedZTvDf0GVHYttl"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1027699673"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000013/COKM-33070/"
+    }
+   ]
+  },
+  {
+   "title": "Chouchou",
+   "kind": "Single",
+   "date": "2015-08-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/chouchou-single/1027699673"
+    }
+   ]
+  },
+  {
+   "title": "君のバンド",
+   "kind": "EP",
+   "date": "2015-04-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3Y9buaGIuhEd3kWzYdkGG0"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/985165202"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000013/RECO-2/"
+    }
+   ]
+  },
+  {
+   "title": "Kimi No Band",
+   "kind": "EP",
+   "date": "2015-04-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kimi-no-band-ep/985165202"
+    }
+   ]
+  },
+  {
+   "title": "憂鬱も愛して",
+   "kind": "EP",
+   "date": "2014-03-05",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051741864c79ab1ec0da907d8d88f",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://columbia.jp/artist-info/koresawa/"
+  },
+  {
+   "type": "official",
+   "url": "https://koresawa.jp/"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/guitr-hisa/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/koresawa_519"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/koresawa519/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@koresawa_519"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCY47aDuWPpH18NJlidLg04A"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/6sX1XKgDIiAcVZof0SgWUe"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/985165843"
+  },
+  {
+   "type": "recochoku",
+   "url": "https://recochoku.jp/artist/2000389140/"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/473937/"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/13550265"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%83%AC%E3%82%B5%E3%83%AF"
+  }
+ ],
+ "updated": "2026-12-21",
+ "tracks": {
+  "6818447281": [
+   "ブランチにアイ・ミス・ユー"
+  ],
+  "6789383577": [
+   "あたしにすればいいのに!",
+   "元カノになるの",
+   "ずっと1番にしてね",
+   "最後のべんとう",
+   "にゃんにゃんにゃん (パンクにゃんにゃん)",
+   "一生推せる女の子",
+   "5AM",
+   "お気に入り"
+  ],
+  "1895229500": [
+   "ずっと1番にしてね"
+  ],
+  "1881859911": [
+   "最後のべんとう"
+  ],
+  "1848297084": [
+   "あたしの恋人",
+   "I LOVE ME",
+   "前髪",
+   "もうすぐ大人になっちゃうから",
+   "優しくない女の子"
+  ],
+  "1837319662": [
+   "I LOVE ME"
+  ],
+  "1794733243": [
+   "あたしを選ばなかった君へ",
+   "かわいいもん",
+   "SPARK!!",
+   "ほっぺた",
+   "浮気したらあかんで",
+   "元彼女のみなさまへ",
+   "最上級にかわいいの!",
+   "お嫁さんになるの",
+   "君がおじいちゃんあたしがおばあちゃん",
+   "朝帰り",
+   "にゃんにゃんにゃん",
+   "♡人生♡",
+   "ファミレスへGo!"
+  ],
+  "1777983638": [
+   "浮気したらあかんで"
+  ],
+  "1763577075": [
+   "元彼女のみなさまへ"
+  ],
+  "1731783522": [
+   "君がおじいちゃんあたしがおばあちゃん",
+   "Fコード",
+   "ライブ終わりに",
+   "君のタトゥー",
+   "デートの前の夜に",
+   "お願いサンタクロース",
+   "この日々を"
+  ],
+  "1715600686": [
+   "お願いサンタクロース"
+  ],
+  "1698656060": [
+   "ライブ終わりに"
+  ],
+  "1677730612": [
+   "真っ赤な爪と牛乳",
+   "最後の行ってきます",
+   "ペーパードライバー",
+   "にゃんにゃんにゃん",
+   "さよなら恋人",
+   "君が帰った後には",
+   "♡人生♡"
+  ],
+  "1670046256": [
+   "にゃんにゃんにゃん"
+  ],
+  "1650888821": [
+   "さよなら恋人"
+  ],
+  "1633353705": [
+   "SPARK!!",
+   "ゆびきりげんまん",
+   "きっと夏",
+   "BGMにならない夜",
+   "君の住む街の天気が都合のいい空でありますように",
+   "ぷんぷん",
+   "サマーエンド"
+  ],
+  "1625627268": [
+   "ゆびきりげんまん"
+  ],
+  "1617768666": [
+   "君の住む街の天気が都合のいい空でありますように"
+  ],
+  "1550220953": [
+   "あたしが死んでも",
+   "バスタイム",
+   "愛を着て",
+   "右耳のピアス",
+   "この恋はスクープされない",
+   "Drama",
+   "スーパーでデート",
+   "ミッドナイトをかけぬけて",
+   "Moon",
+   "いただきます",
+   "憂鬱も愛して",
+   "オシロスコープ"
+  ],
+  "1539855610": [
+   "あたしが死んでも"
+  ],
+  "1522241613": [
+   "憂鬱も愛して",
+   "それってつまり"
+  ],
+  "1512073913": [
+   "憂鬱も愛して",
+   "ご褒美みたいな日"
+  ],
+  "1490385558": [
+   "Day by Day",
+   "最後の彼女になりたかった",
+   "恋人失格",
+   "帰りたくないって",
+   "センチメンタルに刺された",
+   "やっぱり泣くよ",
+   "バカでしょ"
+  ],
+  "1486707466": [
+   "センチメンタルに刺された"
+  ],
+  "1482727445": [
+   "いただきます"
+  ],
+  "1466941064": [
+   "恋人失格"
+  ],
+  "1421607341": [
+   "彼氏はいません今夜だけ",
+   "いたいいたい",
+   "泣く門には福きたる",
+   "パープル",
+   "夜にして",
+   "君と満員電車",
+   "友達だからかな",
+   "東京コロッケ",
+   "悪いユメ",
+   "プラネタリウムに憧れた",
+   "君とぬいぐるみ",
+   "最後の有給"
+  ],
+  "1371327786": [
+   "友達だからかな"
+  ],
+  "1359634738": [
+   "君とぬいぐるみ"
+  ],
+  "1251257537": [
+   "SSW",
+   "死ぬこと以外かすり傷",
+   "君のバンド",
+   "あたしを彼女にしたいなら",
+   "たばこ",
+   "失恋ソングを歌ったあとに",
+   "お姉ちゃんにだけ部屋があったことまだ恨んでるのかな",
+   "君とインドカレー",
+   "阪急電車と2DK",
+   "女子諸君",
+   "24歳",
+   "これから"
+  ],
+  "1215143085": [
+   "たばこ"
+  ],
+  "1151331150": [
+   "J-POP",
+   "ショートカットに憧れて",
+   "バックアップ",
+   "シンデレラ",
+   "おやじ"
+  ],
+  "1063702343": [
+   "あたしを彼女にしたいなら",
+   "トーキョー",
+   "最終電車",
+   "シティーガール",
+   "シュシュ"
+  ],
+  "1027699673": [
+   "シュシュ"
+  ],
+  "985165202": [
+   "君のバンド",
+   "笑えよ乙女",
+   "わんちゃん",
+   "洗濯物",
+   "君のバンド (カラオケ)"
+  ]
+ },
+ "album_names": {
+  "6818447281": "ブランチにアイ・ミス・ユー",
+  "6789383577": "",
+  "1895229500": "ずっと1番にしてね",
+  "1881859911": "最後のべんとう",
+  "1848297084": "あたしの恋人",
+  "1837319662": "",
+  "1794733243": "あたしを選んだ君とあたしを選ばなかった君へ",
+  "1777983638": "浮気したらあかんで",
+  "1763577075": "元彼女のみなさまへ",
+  "1731783522": "日々愛々",
+  "1715600686": "お願いサンタクロース",
+  "1698656060": "ライブ終わりに",
+  "1677730612": "かわいくしながら待ってるね",
+  "1670046256": "にゃんにゃんにゃん",
+  "1650888821": "さよなら恋人",
+  "1633353705": "サマラブ",
+  "1625627268": "ゆびきりげんまん",
+  "1617768666": "君の住む街の天気が都合のいい空でありますように",
+  "1550220953": "純愛クローゼット",
+  "1539855610": "あたしが死んでも",
+  "1522241613": "憂鬱も愛して<れ子ちゃん盤>",
+  "1512073913": "憂鬱も愛して<通常盤>",
+  "1490385558": "失恋スクラップ",
+  "1486707466": "センチメンタルに刺された",
+  "1482727445": "いただきます",
+  "1466941064": "恋人失格",
+  "1421607341": "コレでしょ",
+  "1371327786": "友達だからかな",
+  "1359634738": "君とぬいぐるみ",
+  "1251257537": "コレカラー",
+  "1215143085": "たばこ",
+  "1151331150": "ジエイポップ",
+  "1063702343": "女子、ジョーキョー。",
+  "1027699673": "シュシュ",
+  "985165202": "君のバンド"
+ },
+ "bands": [],
+ "credits": {
+  "works": {},
+  "songs": {
+   "この恋はスクープされない": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "あたしを彼女にしたいなら": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "お姉ちゃんにだけ部屋があったことまだ恨んでるのかな": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "あたしにすればいいのに": {
+    "ミックス": [
+     "阿部幸介"
+    ],
+    "プロデュース": [
+     "コレサワ"
+    ],
+    "録音": [
+     "阿部幸介"
+    ],
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "いたいいたい": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "スーパーでデート": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "drama": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "bgmにならない夜": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "spark": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "パープル": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "デートの前の夜に": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "お嫁さんになるの": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "moon": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "fコード": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "あたしを選ばなかった君へ": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "さよなら恋人": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "いただきます": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "たばこ": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "バスタイム": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "プラネタリウムに憧れた": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "ssw": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "にゃんにゃんにゃん": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "かわいいもん": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "ファミレスへgo": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "お願いサンタクロース": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "サマーエンド": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "ぷんぷん": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "きっと夏": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "5am": {
+    "ミックス": [
+     "阿部幸介"
+    ],
+    "プロデュース": [
+     "コレサワ"
+    ],
+    "録音": [
+     "阿部幸介"
+    ],
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "にゃんにゃんにゃんパンクにゃんにゃん": {
+    "ミックス": [
+     "阿部幸介"
+    ],
+    "プロデュース": [
+     "コレサワ"
+    ],
+    "録音": [
+     "阿部幸介"
+    ],
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "この日々を": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "お気に入り": {
+    "ミックス": [
+     "阿部幸介"
+    ],
+    "プロデュース": [
+     "コレサワ"
+    ],
+    "録音": [
+     "阿部幸介"
+    ],
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "ずっと1番にしてね": {
+    "ミックス": [
+     "阿部幸介"
+    ],
+    "プロデュース": [
+     "コレサワ"
+    ],
+    "録音": [
+     "阿部幸介"
+    ],
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "24歳": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "あたしが死んでも": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "これから": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "オシロスコープ": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "人生": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "彼氏はいません今夜だけ": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "最上級にかわいいの": {
+    "編曲": [
+     "ha-j",
+     "川口圭太"
+    ],
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "朝帰り": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "最後のべんとう": {
+    "ミックス": [
+     "阿部幸介"
+    ],
+    "プロデュース": [
+     "コレサワ"
+    ],
+    "録音": [
+     "阿部幸介"
+    ],
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "東京コロッケ": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "君のタトゥー": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "最後の彼女になりたかったlive2020年12月5日コレサワonemanlive2020冬に会えたらより": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "真っ赤な爪と牛乳": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "君がおじいちゃんあたしがおばあちゃん": {
+    "編曲": [
+     "ひぐちけい"
+    ],
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "君の住む街の天気が都合のいい空でありますように": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "ペーパードライバー": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "浮気したらあかんで": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "友達だからかな": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "憂鬱も愛して": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "ゆびきりげんまん": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "君とインドカレー": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "一生推せる女の子": {
+    "ミックス": [
+     "阿部幸介"
+    ],
+    "プロデュース": [
+     "コレサワ"
+    ],
+    "録音": [
+     "阿部幸介"
+    ],
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "最後の行ってきます": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "ミッドナイトをかけぬけて": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "君と満員電車": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "愛を着て": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "失恋ソングを歌ったあとに": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "君とぬいぐるみ": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "女子諸君": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "泣く門には福きたる": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "恋人失格": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "最後の彼女になりたかった": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "君が帰った後には": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "死ぬこと以外かすり傷": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "元彼女のみなさまへ": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "ほっぺた": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "最後の有給": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "ライブ終わりに": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "悪いユメ": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "阪急電車と2dk": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "君のバンド": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "夜にして": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "右耳のピアス": {
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   },
+   "元カノになるの": {
+    "ミックス": [
+     "阿部幸介"
+    ],
+    "プロデュース": [
+     "コレサワ"
+    ],
+    "録音": [
+     "阿部幸介"
+    ],
+    "作曲": [
+     "コレサワ"
+    ],
+    "作詞": [
+     "コレサワ"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "コレサワ": "7b9e3651-f9b1-4c62-8679-3fd7bdab307c",
+  "阿部幸介": "36169c9b-76d5-48f2-aabe-38a229415108",
+  "ha-j": "e8337ec4-22e2-46fd-9a9a-0d4e37988422",
+  "川口圭太": "d28b29bd-d477-4f81-9463-399de04b7055",
+  "ひぐちけい": "8312f51e-3bea-48ad-9cf4-2cf655fe0c2e"
+ },
+ "credits_tried": "2026-12-21"
+}
