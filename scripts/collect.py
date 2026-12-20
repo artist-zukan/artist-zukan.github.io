@@ -235,7 +235,8 @@ def picked_albums(ids):
 def add_works(rel, works):
     """手で確かめた作品を足す。同じ題名があればリンクだけ補う。"""
     for w in works:
-        hit = next((r for r in rel if norm(r["title"]) == norm(w["title"])), None)
+        same = [r for r in rel if norm(r["title"]) == norm(w["title"])]
+        hit = next((r for r in same if w.get("date") and r["date"] == w["date"]), same[0] if same else None)    # 同じ題名が何度も出ているときは、日付が合うものに
         if not hit:
             hit = {"title": w["title"], "kind": w.get("kind", "Single"), "date": w.get("date", ""), "links": [], **({"songs": w["songs"]} if w.get("songs") else {})}
             rel.append(hit)

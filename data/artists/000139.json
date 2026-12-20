@@ -68,7 +68,12 @@
    "title": "ぼくたちの失敗",
    "kind": "Single",
    "date": "1993-01-25",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%BC%E3%81%8F%E3%81%9F%E3%81%A1%E3%81%AE%E5%A4%B1%E6%95%97/1716543779?i=1716544008"
+    }
+   ]
   },
   {
    "title": "狼少年 wolf boy",
@@ -593,5 +598,15 @@
   "早川博二": "5ff727be-ccfe-4563-96d4-ccb9bd393c11",
   "石川鷹彦": "56634d03-43a9-4ab6-a4b1-7dea28f31b67"
  },
- "credits_tried": "2026-12-17"
+ "credits_tried": "2026-12-17",
+ "extra_works": [
+  {
+   "title": "ぼくたちの失敗",
+   "kind": "Single",
+   "date": "1993-01-25",
+   "links": [
+    "https://music.apple.com/jp/album/%E3%81%BC%E3%81%8F%E3%81%9F%E3%81%A1%E3%81%AE%E5%A4%B1%E6%95%97/1716543779?i=1716544008"
+   ]
+  }
+ ]
 }

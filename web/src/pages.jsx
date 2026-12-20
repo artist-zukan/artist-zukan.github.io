@@ -241,6 +241,7 @@ export function Home({ data, hydrating }) {
       <form role="search" className="searchbar" onSubmit={(e) => { e.preventDefault(); document.activeElement?.blur() }}>
         <input type="search" aria-label="名前やキーワードで検索" placeholder="名前やキーワード（例：路上ライブ）" autoComplete="off" enterKeyHint="search"
           value={f.q} onChange={(e) => set({ q: e.target.value })} />
+        {f.q && <button type="button" className="clear" aria-label="入力を消す" onMouseDown={(e) => e.preventDefault()} onClick={(e) => { set({ q: '' }); e.currentTarget.closest('form').querySelector('input').focus() }}><Icon name="close" /></button>}
         <button type="submit" className="round main" aria-label="検索する"><Icon name="search" /></button>
       </form>
       <section aria-label="絞り込み" className="filters">
