@@ -19,16 +19,93 @@
  },
  "name": "アゼリン・デビソン",
  "kana": "あぜりんでびそん",
- "releases": [],
+ "releases": [
+  {
+   "title": "Bigger Than Me",
+   "kind": "Album",
+   "date": "2005-02-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bigger-than-me/208152060"
+    }
+   ]
+  },
+  {
+   "title": "Life",
+   "kind": "Single",
+   "date": "2004-09-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/life-single/402349125"
+    }
+   ]
+  },
+  {
+   "title": "Sweet is the Melody",
+   "kind": "Album",
+   "date": "2002-10-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sweet-is-the-melody/1319461205"
+    }
+   ]
+  }
+ ],
  "links": [
   {
    "type": "official",
    "url": "https://www.sonymusic.co.jp/artist/AselinDebison/"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/15085869"
   }
  ],
  "updated": "2026-12-20",
  "deezer_tried": "2026-12-20",
  "apple_ids": [
   15085869
- ]
+ ],
+ "tracks": {
+  "208152060": [
+   "Life",
+   "Faze",
+   "Miss You",
+   "The Friend In Me",
+   "Thank You (4 Breaking My Heart)",
+   "Had to Grow Up",
+   "Bigger Than Me",
+   "Stupid Things",
+   "Lazy Days",
+   "Cat In the Sun",
+   "Most of All"
+  ],
+  "402349125": [
+   "Life"
+  ],
+  "1319461205": [
+   "Sweet is the Melody",
+   "The Dance You Choose",
+   "Rise Again",
+   "Moonlight Shadow",
+   "Over the Rainbow / What a Wonderful World (Medley)",
+   "Out of the Woods",
+   "Driftwood",
+   "Some Days",
+   "Once in Every Life",
+   "Love so Rare",
+   "Getting Dark Again",
+   "To Say Goodbye to You",
+   "The Island",
+   "The Gift"
+  ]
+ },
+ "album_names": {
+  "208152060": "",
+  "402349125": "",
+  "1319461205": ""
+ }
 }
