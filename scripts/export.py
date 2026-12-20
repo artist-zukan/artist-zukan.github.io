@@ -54,7 +54,7 @@ def yid(u):
 def about(a, people):
     """人となり: 本人の言葉（申請フォーム）、編集部のひとこと、取材記事（題名は載せず、自前の紹介文とリンクだけ）。"""
     p = people.get(str(a["id"])) or people.get(a["name"], {})
-    return {"voice": a.get("voice", []), "note": p.get("note", ""), "tags": p.get("tags", []), "roles": p.get("roles", []), "craft": p.get("craft", ""), "related": [{"v": x["id"], "t": (VT.get(x["id"]) or {}).get("title") or x.get("title", ""), "c": (VT.get(x["id"]) or {}).get("author", ""), "n": x.get("note", "")} for x in p.get("related", []) if re.fullmatch(r"[\w-]{11}", x.get("id", ""))], "videos": [{"v": x["id"], "t": x.get("title", "")} for x in p.get("videos", []) if re.fullmatch(r"[\w-]{11}", x.get("id", ""))],
+    return {"voice": a.get("voice", []), "note": p.get("note", ""), "tags": p.get("tags", []), "roles": p.get("roles", []), "craft": p.get("craft", ""), "intro": p.get("intro", "")[:120], "related": [{"v": x["id"], "t": (VT.get(x["id"]) or {}).get("title") or x.get("title", ""), "c": (VT.get(x["id"]) or {}).get("author", ""), "n": x.get("note", "")} for x in p.get("related", []) if re.fullmatch(r"[\w-]{11}", x.get("id", ""))], "videos": [{"v": x["id"], "t": x.get("title", "")} for x in p.get("videos", []) if re.fullmatch(r"[\w-]{11}", x.get("id", ""))],
             "guest": [{"t": x["title"], "b": x["by"], "k": x["kind"], "r": x.get("role", ""), "y": str(x.get("year") or ""), "d": x.get("date", ""), "o": x.get("on", ""), "u": safe_url(x.get("url")) or ""}
                       for x in sorted(p.get("guest", []), key=lambda x: str(x.get("date") or x.get("year") or ""), reverse=True)],
             "radio": [{"t": x["title"], "s": x["station"], "w": x.get("when", ""), "u": safe_url(x.get("url")) or "", "r": safe_url(x.get("radiko")) or ""} for x in p.get("radio", [])],

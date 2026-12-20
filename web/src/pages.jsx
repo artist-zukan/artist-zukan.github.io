@@ -1,6 +1,7 @@
 import { useContext, useEffect, useMemo, useRef, useState } from 'react'
 import { getIndex, indexNow } from './router.js'
 import { played } from './count.js'
+import qrcode from 'qrcode-generator'
 import { Avatar, Icon, ICON, Link, Nav, Out, Photo, Sheet, morph, toggleFav, useFavs } from './ui.jsx'
 
 const ROWS = ['あ', 'か', 'さ', 'た', 'な', 'は', 'ま', 'や', 'ら', 'わ', '他']
@@ -14,6 +15,15 @@ const key = (a) => (a.o ??= hira(a.k || a.r || a.n))
 const kana = (a, b) => ROWS.indexOf(a.w) - ROWS.indexOf(b.w) || key(a).localeCompare(key(b), 'ja')
 const SORTS = { new: (a, b) => b.d.localeCompare(a.d) || (b.u ?? 0) - (a.u ?? 0) || b.i - a.i, rel: (a, b) => b.y.localeCompare(a.y) || kana(a, b), kana }
 const BLANK = { q: '', row: '', pref: '', genre: '', now: '', sort: 'new' }
+const REGIONS = {
+  '北海道・東北': ['北海道', '青森県', '岩手県', '宮城県', '秋田県', '山形県', '福島県'],
+  関東: ['茨城県', '栃木県', '群馬県', '埼玉県', '千葉県', '東京都', '神奈川県'],
+  中部: ['新潟県', '富山県', '石川県', '福井県', '山梨県', '長野県', '岐阜県', '静岡県', '愛知県'],
+  近畿: ['三重県', '滋賀県', '京都府', '大阪府', '兵庫県', '奈良県', '和歌山県'],
+  '中国・四国': ['鳥取県', '島根県', '岡山県', '広島県', '山口県', '徳島県', '香川県', '愛媛県', '高知県'],
+  '九州・沖縄': ['福岡県', '佐賀県', '長崎県', '熊本県', '大分県', '宮崎県', '鹿児島県', '沖縄県'],
+}
+const inPlace = (p, sel) => !sel || p === sel || !!REGIONS[sel]?.includes(p)
 const fromURL = () => {
   const p = new URLSearchParams(location.search), f = { ...BLANK }
   for (const k in f) if (p.get(k)) f[k] = p.get(k)
@@ -229,7 +239,7 @@ export function Home({ data, hydrating }) {
   const list = useMemo(() => {
     if (!all) return null
     const q = hira(f.q)
-    return all.filter((a) => (!f.row || inRow(a, f.row)) && (!f.pref || a.p === f.pref) && (!f.genre || a.g.includes(f.genre)) && (!f.now || a.u) && (!q || hay(a).includes(q) || talk(a).includes(q)))
+    return all.filter((a) => (!f.row || inRow(a, f.row)) && inPlace(a.p, f.pref) && (!f.genre || a.g.includes(f.genre)) && (!f.now || a.u) && (!q || hay(a).includes(q) || talk(a).includes(q)))
       .sort((a, b) => (q ? hay(b).includes(q) - hay(a).includes(q) : 0) || SORTS[f.sort](a, b))
   }, [all, f])
   const today = new Intl.DateTimeFormat('ja-JP', { timeZone: 'Asia/Tokyo', month: '2-digit', day: '2-digit' }).format(new Date()).replace('/', '-')
@@ -259,7 +269,10 @@ export function Home({ data, hydrating }) {
           {site.genres.length > 1 && <select aria-label="ジャンル" value={f.genre} onChange={(e) => set({ genre: e.target.value })}>
             <option value="">ジャンル：すべて</option>{site.genres.map((g) => <option key={g.key} value={g.key}>{g.label}</option>)}</select>}
           <select aria-label="出身地" value={f.pref} onChange={(e) => set({ pref: e.target.value })}>
-            <option value="">出身地：全国</option>{data.prefs.map(([p, n]) => <option key={p} value={p}>{p}（{n}）</option>)}</select>
+            <option value="">出身地：全国</option>{Object.entries(REGIONS).map(([r, ps]) => {
+              const here = data.prefs.filter(([p]) => ps.includes(p)), n = here.reduce((t, [, c]) => t + c, 0)
+              return n > 0 && <optgroup key={r} label={r}><option value={r}>{r}すべて（{n}）</option>{here.map(([p, c]) => <option key={p} value={p}>{p}（{c}）</option>)}</optgroup>
+            })}</select>
           <select aria-label="活動" value={f.now} onChange={(e) => set({ now: e.target.value })}>
             <option value="">活動：すべて</option><option value="1">いま活動中</option></select>
           <select aria-label="並び順" value={f.sort} onChange={(e) => set({ sort: e.target.value })}>
@@ -429,6 +442,7 @@ export function Artist({ data: a }) {
         {a.aka.length > 0 && <p className="yomi aka">旧名義：{a.aka.join('、')}</p>}
         {a.roles?.length > 0 && <p className="roles">{a.roles.join(' ・ ')}</p>}{a.craft && <p className="roles">{a.craft}</p>}
         <p className="kw">{a.pref && <span><Icon name="pin" size={15} />{a.pref}出身</span>}{a.genres.map((g) => <span key={g}>{g}</span>)}</p>
+        {a.intro && <p className="intro">{a.intro}</p>}
       </section>
       <section aria-label="公式リンクとサブスク" className="actions">
         <div className="lead">
@@ -479,6 +493,7 @@ export function Artist({ data: a }) {
       {a.related?.length > 0 && <section><h2>関連する動画</h2><p className="note">本人以外の方が作った動画や、本人の曲にまつわる動画です。</p><div className="stack">{a.related.map((x) => (
         <Out key={x.v} href={`https://www.youtube.com/watch?v=${x.v}`} className="card row"><img className="thumb" src={`https://i.ytimg.com/vi/${x.v}/mqdefault.jpg`} alt="" loading="lazy" width="96" height="54" />
           <span className="grow"><b>{x.t || 'YouTubeの動画'}</b><small>{[x.c, x.n].filter(Boolean).join(' ・ ')}</small></span><Icon name="next" /></Out>))}</div></section>}
+      <PageQR id={a.id} name={a.name} />
       <p className="note">{a.updated.replaceAll('-', '/')} 確認　{site.entries?.link ? <a href={fix}>この情報を直す・消す</a> : <Out href={fix}>この情報を直す・消す</Out>}</p>
       {big && <Photo src={a.icon} name={a.name} onClose={() => setBig(false)} />}
       {sheet && <Listen {...sheet} onClose={() => setSheet(null)} />}
@@ -584,4 +599,23 @@ function YouTubeQueue({ ids }) {
   return <iframe ref={ref} className="yt" title="おすすめの動画" loading="lazy" onLoad={listen}
     src={`https://www.youtube-nocookie.com/embed/${ids[0]}?${q}`}
     allow="autoplay; encrypted-media; fullscreen; picture-in-picture" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen />
+}
+
+// このページのQRコード。チラシや物販に貼って、紙からこのページに来てもらう
+export function PageQR({ id, name }) {
+  const url = `https://artist-zukan.github.io/artist/${id}/`
+  const svg = useMemo(() => { const q = qrcode(0, 'M'); q.addData(url); q.make(); return q.createSvgTag({ cellSize: 6, margin: 4, scalable: true }) }, [url])
+  const save = () => {
+    const img = new Image()
+    img.onload = () => {
+      const c = document.createElement('canvas'); c.width = c.height = 1024
+      const g = c.getContext('2d'); g.fillStyle = '#fff'; g.fillRect(0, 0, 1024, 1024); g.drawImage(img, 0, 0, 1024, 1024)
+      const a = document.createElement('a'); a.download = `${name}_アーティスト図鑑_QR.png`; a.href = c.toDataURL('image/png'); a.click()
+    }
+    img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg)
+  }
+  return <section className="qr"><h2>このページのQRコード</h2>
+    <p className="note">チラシや物販に貼ると、スマホのカメラでこのページを開けます。</p>
+    <div className="qrbox" dangerouslySetInnerHTML={{ __html: svg }} />
+    <button type="button" className="btn" onClick={save}>画像で保存</button></section>
 }
