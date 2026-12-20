@@ -15,6 +15,10 @@
   {
    "type": "x",
    "url": "https://x.com/ocharock"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/moki98per/"
   }
  ],
  "fixed": {
@@ -23,8 +27,21 @@
  },
  "name": "茂木雅世",
  "kana": "もぎまさよ",
- "apple_ids": [],
+ "apple_ids": [
+  526038376
+ ],
  "releases": [
+  {
+   "title": "How to Make Yummy Tea",
+   "kind": "EP",
+   "date": "2012-05-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/how-to-make-yummy-tea-ep/526038370"
+    }
+   ]
+  },
   {
    "title": "おいしいお茶のいれかたのうた",
    "kind": "Album",
@@ -39,6 +56,14 @@
   {
    "type": "x",
    "url": "https://x.com/ocharock"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/moki98per/"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/526038376"
   }
  ],
  "updated": "2026-12-20",
@@ -52,5 +77,17 @@
     "続・おいしいお茶のいれかたのうた"
    ]
   }
- ]
+ ],
+ "tracks": {
+  "526038370": [
+   "おいしいお茶のいれかたのうた",
+   "おいしいお茶のいれかたのうた (英語バージョン)",
+   "続・おいしいお茶のいれかたのうた",
+   "おいしいお茶のいれかたのうた (KARAOKE)",
+   "続・おいしいお茶のいれかたのうた (KARAOKE)"
+  ]
+ },
+ "album_names": {
+  "526038370": "おいしいお茶のいれかたのうた"
+ }
 }
