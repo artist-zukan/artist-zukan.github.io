@@ -2430,5 +2430,29 @@
    "2人の未来",
    "好き"
   ]
+ },
+ {
+  "name": "biki",
+  "kana": "びき",
+  "genres": [
+   "ssw"
+  ],
+  "pref": "埼玉県",
+  "links": [
+   "https://x.com/biki_music",
+   "https://www.instagram.com/biki_music_/",
+   "https://www.tiktok.com/@biki_music",
+   "https://open.spotify.com/artist/0lRvsuwuZHJMX3njHHppEf",
+   "https://music.apple.com/jp/artist/1827848683"
+  ],
+  "apple_ids": [
+   1827848683
+  ],
+  "works": [
+   "Spark",
+   "Ma-ikka",
+   "MosaiC",
+   "August Lover"
+  ]
  }
 ]
