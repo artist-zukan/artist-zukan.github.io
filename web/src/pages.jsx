@@ -455,8 +455,10 @@ export function Artist({ data: a }) {
       {a.live && <Live a={a} />}
       {a.radio?.length > 0 && <section><h2>ラジオ</h2><div className="stack">{a.radio.map((x) => (
         <div key={x.t} className="card voice"><p><b>{x.t}</b></p><p>{[x.s, x.w].filter(Boolean).join('　')}</p>
-          <div className="wraps">{x.r && <Out href={x.r} className="chip">radikoで聴く</Out>}{x.u && <Out href={x.u} className="chip">番組のページ</Out>}</div></div>))}
-        <p className="note">radikoは、放送地域の外ではプレミアム会員で聴けます。</p></div></section>}
+          <div className="wraps">{x.r && <Out href={`https://radiko.jp/#!/search/live?key=${encodeURIComponent(x.t)}&filter=&start_day=&end_day=&region_id=all&page_idx=0`} className="chip">radikoで番組をさがす</Out>}
+            {x.r && <Out href={`https://radiko.jp/#!/search/timeshift?key=${encodeURIComponent(x.t)}&filter=&start_day=&end_day=&region_id=all&page_idx=0`} className="chip">過去1週間の放送</Out>}
+            {x.r && <Out href={x.r} className="chip">放送局を開く</Out>}{x.u && <Out href={x.u} className="chip">番組のページ</Out>}</div></div>))}
+        <p className="note">radikoは、放送地域の外ではプレミアム会員で聴けます。過去1週間の放送は、タイムフリーで聴けます。</p></div></section>}
       {(a.voice?.length > 0 || a.note || a.arts?.length > 0 || a.tags?.length > 0) && <section><h2>この人を知る</h2><div className="stack">
         {a.tags?.length > 0 && <div className="wraps">{a.tags.map((t) => <Link key={t} to={`?q=${encodeURIComponent(t)}`} className="chip">{t}</Link>)}</div>}
         {a.voice?.length > 0 && <dl className="card voice">{a.voice.map(([q, t]) => <div key={q}><dt>{q}</dt><dd>{t}</dd></div>)}<p className="note">本人の回答</p></dl>}
