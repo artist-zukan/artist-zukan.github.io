@@ -139,7 +139,7 @@
   {
    "title": "one",
    "kind": "Album",
-   "date": "2019-12-18",
+   "date": "2019-10-16",
    "links": [
     {
      "type": "apple",
@@ -238,7 +238,7 @@
   {
    "title": "ミナミカゼ",
    "kind": "Album",
-   "date": "2015-06-18",
+   "date": "2015-06-17",
    "links": [
     {
      "type": "apple",
@@ -315,7 +315,7 @@
   {
    "title": "綾蝶〜アヤハブラ〜",
    "kind": "Album",
-   "date": "2014-04-26",
+   "date": "2014-02-26",
    "links": [
     {
      "type": "apple",
@@ -546,7 +546,7 @@
    ]
   }
  ],
- "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174c4d417edadee2193b0432baa",
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174c4d417edadee2193b0432baa",
  "links": [
   {
    "type": "official",
@@ -601,7 +601,7 @@
    "url": "https://ja.wikipedia.org/wiki/%E5%9F%8E%E5%8D%97%E6%B5%B7"
   }
  ],
- "updated": "2026-12-18",
+ "updated": "2026-12-20",
  "apple_tried": "2026-12-18",
  "apple_ids": [
   299133314

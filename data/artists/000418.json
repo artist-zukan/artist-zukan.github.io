@@ -58,12 +58,12 @@
      "url": "https://open.spotify.com/album/3NhTGqHMAitIT9G4uhfc65"
     },
     {
-     "type": "mora",
-     "url": "https://mora.jp/package/43000074/TCJPR0001259618/"
-    },
-    {
      "type": "apple",
      "url": "https://music.apple.com/jp/album/after-all-all-mine/1793041603"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0001259618/"
     }
    ]
   },
@@ -188,6 +188,17 @@
     {
      "type": "apple",
      "url": "https://music.apple.com/jp/album/1668769160"
+    }
+   ]
+  },
+  {
+   "title": "TRUE ROMANCE",
+   "kind": "Single",
+   "date": "2022-11-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/true-romance-single/1652015118"
     }
    ]
   },
@@ -424,12 +435,12 @@
      "url": "https://open.spotify.com/album/7zcKjuLUT5iRpD9GiUVznN"
     },
     {
-     "type": "mora",
-     "url": "https://mora.jp/package/43000074/TCJPR0000314058/"
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/true-romance/1130621705"
     },
     {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/true-romance-single/1652015118"
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000314058/"
     }
    ]
   },
@@ -494,7 +505,7 @@
    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%AF%94%E8%89%AF%E7%91%9E%E5%B8%8C"
   }
  ],
- "updated": "2026-12-18",
+ "updated": "2026-12-20",
  "apple_tried": "2026-12-18",
  "apple_ids": [
   969906359
@@ -657,6 +668,20 @@
    "Back Mirror",
    "Love Love Love (Remix by SFLATno.5)",
    "Back Mirror (Lost Weekend Ver.)"
+  ],
+  "1130621705": [
+   "Romance Intro",
+   "TIME LIMIT",
+   "微熱",
+   "Everything Gives Me Chance What I Love It",
+   "焚き火",
+   "Good Night",
+   "帆掛け舟",
+   "Sunday Monday",
+   "aspiration",
+   "ハッピーバースデー",
+   "目覚めのラブソング",
+   "High-end Veil"
   ]
  },
  "album_names": {
@@ -692,7 +717,8 @@
   "1270101773": "",
   "1652015118": "",
   "1111506341": "目覚めのラブソング",
-  "969906358": ""
+  "969906358": "",
+  "1130621705": ""
  },
  "bands": [],
  "credits": {
