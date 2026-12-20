@@ -1,0 +1,762 @@
+{
+ "id": 541,
+ "added": "2026-12-20",
+ "genres": [
+  "ssw"
+ ],
+ "aka": [
+  "魏如萱",
+  "Waa Wei"
+ ],
+ "apple_ids": [
+  426913195
+ ],
+ "submitted_links": [
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/waawei/"
+  }
+ ],
+ "fixed": {
+  "name": "ワー・ウェイ",
+  "kana": "わーうぇい"
+ },
+ "name": "ワー・ウェイ",
+ "kana": "わーうぇい",
+ "releases": [
+  {
+   "title": "普通的日子 (電影「深度安靜」宣傳曲)",
+   "kind": "Single",
+   "date": "2026-01-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%99%AE%E9%80%9A%E7%9A%84%E6%97%A5%E5%AD%90-%E9%9B%BB%E5%BD%B1-%E6%B7%B1%E5%BA%A6%E5%AE%89%E9%9D%9C-%E5%AE%A3%E5%82%B3%E6%9B%B2-single/1867803611"
+    }
+   ]
+  },
+  {
+   "title": "珍珠刑",
+   "kind": "Album",
+   "date": "2024-12-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%8F%8D%E7%8F%A0%E5%88%91/1785187486"
+    }
+   ]
+  },
+  {
+   "title": "惡口",
+   "kind": "Single",
+   "date": "2024-12-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%83%A1%E5%8F%A3-single/1783293489"
+    }
+   ]
+  },
+  {
+   "title": "城里的月光 (电影《穿过月亮的旅行》月光守护曲)",
+   "kind": "Single",
+   "date": "2024-04-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%9F%8E%E9%87%8C%E7%9A%84%E6%9C%88%E5%85%89-%E7%94%B5%E5%BD%B1-%E7%A9%BF%E8%BF%87%E6%9C%88%E4%BA%AE%E7%9A%84%E6%97%85%E8%A1%8C-%E6%9C%88%E5%85%89%E5%AE%88%E6%8A%A4%E6%9B%B2-single/1743388450"
+    }
+   ]
+  },
+  {
+   "title": "我在紐約打電話給你",
+   "kind": "Single",
+   "date": "2023-11-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%88%91%E5%9C%A8%E7%B4%90%E7%B4%84%E6%89%93%E9%9B%BB%E8%A9%B1%E7%B5%A6%E4%BD%A0-single/1714396293"
+    }
+   ]
+  },
+  {
+   "title": "吼喲 (HAVE A NICE :DAY 巡迴演唱會 Live)",
+   "kind": "Single",
+   "date": "2023-02-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%90%BC%E5%96%B2-have-a-nice-day-%E5%B7%A1%E8%BF%B4%E6%BC%94%E5%94%B1%E6%9C%83-live-single/1670262333"
+    }
+   ]
+  },
+  {
+   "title": "我爸的筆 (HAVE A NICE :DAY 巡迴演唱會 Live)",
+   "kind": "Single",
+   "date": "2023-02-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%88%91%E7%88%B8%E7%9A%84%E7%AD%86-have-a-nice-day-%E5%B7%A1%E8%BF%B4%E6%BC%94%E5%94%B1%E6%9C%83-live-single/1664704243"
+    }
+   ]
+  },
+  {
+   "title": "買你 (HAVE A NICE :DAY 巡迴演唱會 Live)",
+   "kind": "Single",
+   "date": "2023-01-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%B2%B7%E4%BD%A0-have-a-nice-day-%E5%B7%A1%E8%BF%B4%E6%BC%94%E5%94%B1%E6%9C%83-live-single/1664704410"
+    }
+   ]
+  },
+  {
+   "title": "Love is the answer",
+   "kind": "Single",
+   "date": "2022-12-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-is-the-answer-single/1659990103"
+    }
+   ]
+  },
+  {
+   "title": "哎呀哎呀",
+   "kind": "Single",
+   "date": "2022-06-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%93%8E%E5%91%80%E5%93%8E%E5%91%80-single/1625681105"
+    }
+   ]
+  },
+  {
+   "title": "抉擇 HAVE A NICE :DAY巡迴演唱會 (Live)",
+   "kind": "Single",
+   "date": "2022-01-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%8A%89%E6%93%87-have-a-nice-day%E5%B7%A1%E8%BF%B4%E6%BC%94%E5%94%B1%E6%9C%83-live-single/1603971994"
+    }
+   ]
+  },
+  {
+   "title": "查有此人 (電視劇《茶金》主題曲客語版)",
+   "kind": "Single",
+   "date": "2021-12-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%9F%A5%E6%9C%89%E6%AD%A4%E4%BA%BA-%E9%9B%BB%E8%A6%96%E5%8A%87-%E8%8C%B6%E9%87%91-%E4%B8%BB%E9%A1%8C%E6%9B%B2%E5%AE%A2%E8%AA%9E%E7%89%88-single/1599473430"
+    }
+   ]
+  },
+  {
+   "title": "查有此人 (電視劇《茶金》主題曲)",
+   "kind": "Single",
+   "date": "2021-11-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%9F%A5%E6%9C%89%E6%AD%A4%E4%BA%BA-%E9%9B%BB%E8%A6%96%E5%8A%87-%E8%8C%B6%E9%87%91-%E4%B8%BB%E9%A1%8C%E6%9B%B2-single/1593462557"
+    }
+   ]
+  },
+  {
+   "title": "奶奶",
+   "kind": "Single",
+   "date": "2021-05-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A5%B6%E5%A5%B6-single/1565466892"
+    }
+   ]
+  },
+  {
+   "title": "四月是適合說謊的日子 (feat. 裘德)",
+   "kind": "Single",
+   "date": "2021-04-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%9B%9B%E6%9C%88%E6%98%AF%E9%81%A9%E5%90%88%E8%AA%AA%E8%AC%8A%E7%9A%84%E6%97%A5%E5%AD%90-feat-%E8%A3%98%E5%BE%B7-single/1563341039"
+    }
+   ]
+  },
+  {
+   "title": "Have A Nice Day",
+   "kind": "Album",
+   "date": "2021-02-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/have-a-nice-day/1568844070"
+    }
+   ]
+  },
+  {
+   "title": "Only you (GMA special version) [feat. 蔡旻佑]",
+   "kind": "Single",
+   "date": "2020-09-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/only-you-gma-special-version-feat-%E8%94%A1%E6%97%BB%E4%BD%91-single/1533781687"
+    }
+   ]
+  },
+  {
+   "title": "街角的祝福",
+   "kind": "Single",
+   "date": "2020-06-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%A1%97%E8%A7%92%E7%9A%84%E7%A5%9D%E7%A6%8F-single/1821104199"
+    }
+   ]
+  },
+  {
+   "title": "藏著並不等於遺忘",
+   "kind": "Album",
+   "date": "2019-11-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%97%8F%E8%91%97%E4%B8%A6%E4%B8%8D%E7%AD%89%E6%96%BC%E9%81%BA%E5%BF%98/1487931231"
+    }
+   ]
+  },
+  {
+   "title": "恐慌症",
+   "kind": "Single",
+   "date": "2019-11-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%81%90%E6%85%8C%E7%97%87-single/1484476118"
+    }
+   ]
+  },
+  {
+   "title": "Maa Wei Milk And Honey 孕期限定演唱會 (Live)",
+   "kind": "Album",
+   "date": "2018-11-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/maa-wei-milk-and-honey-%E5%AD%95%E6%9C%9F%E9%99%90%E5%AE%9A%E6%BC%94%E5%94%B1%E6%9C%83-live/1538115989"
+    }
+   ]
+  },
+  {
+   "title": "曬傷",
+   "kind": "Single",
+   "date": "2018-08-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%9B%AC%E5%82%B7-single/1424129794"
+    }
+   ]
+  },
+  {
+   "title": "Don't cry Don't cry (公視《你的孩子不是你的孩子》片尾曲)",
+   "kind": "Single",
+   "date": "2018-03-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dont-cry-dont-cry-%E5%85%AC%E8%A6%96-%E4%BD%A0%E7%9A%84%E5%AD%A9%E5%AD%90%E4%B8%8D%E6%98%AF%E4%BD%A0%E7%9A%84%E5%AD%A9%E5%AD%90-%E7%89%87%E5%B0%BE%E6%9B%B2-single/1359132774"
+    }
+   ]
+  },
+  {
+   "title": "星期三或禮拜三 (with 馬頔)",
+   "kind": "Single",
+   "date": "2017-07-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%98%9F%E6%9C%9F%E4%B8%89%E6%88%96%E7%A6%AE%E6%8B%9C%E4%B8%89-with-%E9%A6%AC%E9%A0%94-single/1448654705"
+    }
+   ]
+  },
+  {
+   "title": "末路狂花 (Special Edition)",
+   "kind": "Album",
+   "date": "2017-01-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%9C%AB%E8%B7%AF%E7%8B%82%E8%8A%B1-special-edition/1193490530"
+    }
+   ]
+  },
+  {
+   "title": "末路狂花",
+   "kind": "Album",
+   "date": "2016-11-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%9C%AB%E8%B7%AF%E7%8B%82%E8%8A%B1/1171897115"
+    }
+   ]
+  },
+  {
+   "title": "還是要相信愛情啊混蛋們",
+   "kind": "Album",
+   "date": "2014-05-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%82%84%E6%98%AF%E8%A6%81%E7%9B%B8%E4%BF%A1%E6%84%9B%E6%83%85%E5%95%8A%E6%B7%B7%E8%9B%8B%E5%80%91/877962939"
+    }
+   ]
+  },
+  {
+   "title": "織花",
+   "kind": "Single",
+   "date": "2013-10-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%B9%94%E8%8A%B1-single/1498772990"
+    }
+   ]
+  },
+  {
+   "title": "沒有星期五的無人島",
+   "kind": "Single",
+   "date": "2012-10-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B2%92%E6%9C%89%E6%98%9F%E6%9C%9F%E4%BA%94%E7%9A%84%E7%84%A1%E4%BA%BA%E5%B3%B6-single/1493925991"
+    }
+   ]
+  },
+  {
+   "title": "晚安晚安演唱會 (Live)",
+   "kind": "Album",
+   "date": "2012-10-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%99%9A%E5%AE%89%E6%99%9A%E5%AE%89%E6%BC%94%E5%94%B1%E6%9C%83-live/1530761102"
+    }
+   ]
+  },
+  {
+   "title": "不允許哭泣的場合",
+   "kind": "Album",
+   "date": "2011-11-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%B8%8D%E5%85%81%E8%A8%B1%E5%93%AD%E6%B3%A3%E7%9A%84%E5%A0%B4%E5%90%88/1494001980"
+    }
+   ]
+  },
+  {
+   "title": "2010《優雅的刺蝟》香港音樂會 (Live)",
+   "kind": "Album",
+   "date": "2011-11-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/2010-%E5%84%AA%E9%9B%85%E7%9A%84%E5%88%BA%E8%9D%9F-%E9%A6%99%E6%B8%AF%E9%9F%B3%E6%A8%82%E6%9C%83-live/1530762998"
+    }
+   ]
+  },
+  {
+   "title": "在哪裡",
+   "kind": "EP",
+   "date": "2011-01-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%9C%A8%E5%93%AA%E8%A3%A1-ep/1494000758"
+    }
+   ]
+  },
+  {
+   "title": "優雅的刺蝟",
+   "kind": "Album",
+   "date": "2010-05-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%84%AA%E9%9B%85%E7%9A%84%E5%88%BA%E8%9D%9F/1495807943"
+    }
+   ]
+  },
+  {
+   "title": "我爸的筆",
+   "kind": "Single",
+   "date": "2010-02-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%88%91%E7%88%B8%E7%9A%84%E7%AD%86-single/1498928910"
+    }
+   ]
+  },
+  {
+   "title": "泡泡",
+   "kind": "EP",
+   "date": "2008-07-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B3%A1%E6%B3%A1-ep/1495778914"
+    }
+   ]
+  },
+  {
+   "title": "甜蜜生活",
+   "kind": "Album",
+   "date": "2007-11-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%94%9C%E8%9C%9C%E7%94%9F%E6%B4%BB/1631567199"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/waawei/"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/426913195"
+  }
+ ],
+ "updated": "2026-12-20",
+ "tracks": {
+  "1867803611": [
+   "普通的日子 (電影「深度安靜」宣傳曲)"
+  ],
+  "1785187486": [
+   "怪奇的珍珠",
+   "跩 (feat. 楊祐寧)",
+   "劣根",
+   "惡口",
+   "例如離開",
+   "海月 (feat. 竇靖童)",
+   "紙黏土",
+   "好像好像",
+   "你還是你嗎",
+   "哎呀哎呀 (午夜版)"
+  ],
+  "1783293489": [
+   "惡口"
+  ],
+  "1743388450": [
+   "城里的月光 (电影《穿过月亮的旅行》月光守护曲)",
+   "城里的月光 (伴奏)"
+  ],
+  "1714396293": [
+   "我在紐約打電話給你"
+  ],
+  "1670262333": [
+   "吼喲 (HAVE A NICE :DAY 巡迴演唱會 Live)"
+  ],
+  "1664704243": [
+   "我爸的筆 (HAVE A NICE :DAY 巡迴演唱會 Live)"
+  ],
+  "1664704410": [
+   "買你 (HAVE A NICE :DAY 巡迴演唱會 Live)"
+  ],
+  "1659990103": [
+   "Love is the answer"
+  ],
+  "1625681105": [
+   "哎呀哎呀"
+  ],
+  "1603971994": [
+   "抉擇 HAVE A NICE :DAY巡迴演唱會 (Live)"
+  ],
+  "1599473430": [
+   "查有此人 (電視劇《茶金》主題曲客語版))"
+  ],
+  "1593462557": [
+   "查有此人 (電視劇《茶金》主題曲)"
+  ],
+  "1565466892": [
+   "奶奶"
+  ],
+  "1563341039": [
+   "四月是適合說謊的日子 (feat. 裘德)"
+  ],
+  "1568844070": [
+   "奶奶",
+   "賣花的人 (feat. 鮮于貞娥)",
+   "Have A Nice Day",
+   "沒事不哭",
+   "我的菜 (feat. 影子計劃)",
+   "美人",
+   "變形金剛",
+   "大賞",
+   "四月是適合說謊的日子 (feat. 裘德)",
+   "很小很小"
+  ],
+  "1533781687": [
+   "Only you (GMA special version) [feat. 蔡旻佑]"
+  ],
+  "1821104199": [
+   "街角的祝福",
+   "街角的祝福 (伴奏版)"
+  ],
+  "1487931231": [
+   "陪著你",
+   "Don't cry Don't cry (公視《你的孩子不是你的孩子》主題曲)",
+   "Ophelia",
+   "恐慌症",
+   "既然不再假裝自己不是多愁善感的詩人",
+   "星期三或禮拜三 (with 岑寧兒)",
+   "竊笑",
+   "海鷗先生我愛你",
+   "兒歌",
+   "彼個所在",
+   "星期三或禮拜三 (with 馬頔)"
+  ],
+  "1484476118": [
+   "恐慌症"
+  ],
+  "1538115989": [
+   "胎動 (Live)",
+   "Opening (Live)",
+   "一閃一閃亮晶晶 (Live)",
+   "無聲電影 (Live)",
+   "脫光光 (Live)",
+   "愛不愛 (Live)",
+   "曬傷 (Live)",
+   "歌蒂拉與三隻熊 (Live)",
+   "三個字 (Live)",
+   "吼喲 (Live)",
+   "外星人愛我 (Live)",
+   "小黑桑波 (Live)",
+   "溶話 (Live)",
+   "一刀兩刃 (Live)",
+   "麋人 (Live)",
+   "野天鵝 (Live)",
+   "在不確定的世界裡 (Live)",
+   "Don't Cry Don't Cry (Live)",
+   "飛鳥 (Live)",
+   "快樂王子 (Live)",
+   "IF (Live)",
+   "隕石 (Live)",
+   "開始和結束之間 (Live)",
+   "我們 (Live)",
+   "小魚 (Live)",
+   "你啊你啊 (Live)"
+  ],
+  "1424129794": [
+   "曬傷"
+  ],
+  "1359132774": [
+   "Don't cry Don't cry (公視《你的孩子不是你的孩子》片尾曲)"
+  ],
+  "1448654705": [
+   "星期三或禮拜三 (with 馬頔)"
+  ],
+  "1193490530": [
+   "一萬個不回頭的方法",
+   "末路狂花",
+   "I Will Be Fine",
+   "無聲電影",
+   "賈科梅蒂",
+   "雪女",
+   "小魚",
+   "你啊你啊",
+   "歪",
+   "夢露"
+  ],
+  "1171897115": [
+   "一萬個不回頭的方法",
+   "末路狂花",
+   "i will be fine",
+   "無聲電影",
+   "賈科梅蒂",
+   "雪女",
+   "小魚",
+   "你啊你啊",
+   "歪",
+   "夢露"
+  ],
+  "877962939": [
+   "在不確定的世界裡",
+   "還是要相信愛情啊混蛋們",
+   "巴黎的憂鬱",
+   "愛不愛",
+   "背景",
+   "睡蓮",
+   "開始和結束之間",
+   "暗室之後",
+   "捉迷藏",
+   "黑貓的計謀",
+   "好嗎好嗎"
+  ],
+  "1498772990": [
+   "織花"
+  ],
+  "1493925991": [
+   "沒有星期五的無人島",
+   "壞掉的戀曲",
+   "Je t'aime, moi non plus"
+  ],
+  "1530761102": [
+   "脫光光 (Opening) [Live]",
+   "困在 (Live)",
+   "問號 (Live)",
+   "溶話 (Live)",
+   "我不是數學家 (Live)",
+   "我們 (Live)",
+   "ㄧ起去旅行 (Live)",
+   "自然捲 (Live)",
+   "老處女 (Live)",
+   "三個字 (Live)",
+   "我愛你 (Live)",
+   "Je t'aime,moi non plus (Live)",
+   "買你 (Live)",
+   "我爸的筆 (Live)",
+   "吼喲 (Live)",
+   "勾引 (inst) [Live]",
+   "隕石 (Live)",
+   "森山大道 (Live)",
+   "你是不會當樹嗎 (Live)",
+   "If (Live)",
+   "尋找/想想/門 (Live)",
+   "局部的人 (Live)",
+   "糜人 (feat. 魏如昀) [Live]",
+   "7777次的墜落 (feat. 魏如昀) [Live]",
+   "魚 (Live)",
+   "飛鳥 (Live)",
+   "一顆灰塵 (Live)",
+   "脫光光 (Ending) [Live]",
+   "晚安晚安 (Live)",
+   "香格里拉 (Live)",
+   "泡泡 (Live)"
+  ],
+  "1494001980": [
+   "溶話",
+   "三個字",
+   "一時",
+   "脫光光",
+   "抽屜",
+   "隕石",
+   "勾引",
+   "晚安晚安",
+   "我們",
+   "飛鳥",
+   "吼喲",
+   "嗚"
+  ],
+  "1530762998": [
+   "我爸的筆 (Live)",
+   "買你 (Live)",
+   "門 / 香格里拉 (Live)",
+   "一刀兩刃 (Live)",
+   "問號 (Live)",
+   "Ophelia / 冰冷的狂熱 (Live)",
+   "麋人 (Live)",
+   "局部的人 (Live)",
+   "一顆灰塵 (Live)",
+   "泡泡 (Live)"
+  ],
+  "1494000758": [
+   "香格里拉",
+   "我家樓下",
+   "門",
+   "If",
+   "哪"
+  ],
+  "1495807943": [
+   "麋人",
+   "困在",
+   "我不是數學家",
+   "沒有關係",
+   "外星人愛我",
+   "一刀兩刃",
+   "問號",
+   "你是不會當樹嗎",
+   "局部的人",
+   "優雅的刺蝟",
+   "一顆灰塵"
+  ],
+  "1498928910": [
+   "我爸的筆"
+  ],
+  "1495778914": [
+   "等等等",
+   "我在想一首歌",
+   "泡泡",
+   "買你"
+  ],
+  "1631567199": [
+   "拉拉拉拉",
+   "花王",
+   "一起去旅行",
+   "房間",
+   "鑽石",
+   "香水",
+   "女人經痛時",
+   "A Todo Color",
+   "Downtown Café",
+   "拖鞋",
+   "The Space That You're In",
+   "世界末日的某個角落"
+  ]
+ },
+ "album_names": {
+  "1867803611": "普通的日子 (電影「深度安靜」宣傳曲)",
+  "1785187486": "珍珠刑",
+  "1783293489": "惡口",
+  "1743388450": "城里的月光 (电影《穿过月亮的旅行》月光守护曲)",
+  "1714396293": "我在紐約打電話給你",
+  "1670262333": "吼喲 (HAVE A NICE :DAY 巡迴演唱會 Live)",
+  "1664704243": "我爸的筆 (HAVE A NICE :DAY 巡迴演唱會 Live)",
+  "1664704410": "買你 (HAVE A NICE :DAY 巡迴演唱會 Live)",
+  "1659990103": "",
+  "1625681105": "哎呀哎呀",
+  "1603971994": "抉擇 HAVE A NICE :DAY巡迴演唱會 (Live)",
+  "1599473430": "查有此人 (電視劇《茶金》主題曲客語版)",
+  "1593462557": "查有此人 (電視劇《茶金》主題曲)",
+  "1565466892": "奶奶",
+  "1563341039": "四月是適合說謊的日子 (feat. 裘德)",
+  "1568844070": "",
+  "1533781687": "Only you (GMA special version) [feat. 蔡旻佑]",
+  "1821104199": "街角的祝福",
+  "1487931231": "藏著並不等於遺忘",
+  "1484476118": "恐慌症",
+  "1538115989": "Maa Wei Milk And Honey 孕期限定演唱會 (Live)",
+  "1424129794": "曬傷",
+  "1359132774": "Don't cry Don't cry (公視《你的孩子不是你的孩子》片尾曲)",
+  "1448654705": "星期三或禮拜三 (with 馬頔)",
+  "1193490530": "末路狂花 (Special Edition)",
+  "1171897115": "末路狂花",
+  "877962939": "還是要相信愛情啊混蛋們",
+  "1498772990": "織花",
+  "1493925991": "沒有星期五的無人島",
+  "1530761102": "晚安晚安演唱會 (Live)",
+  "1494001980": "不允許哭泣的場合",
+  "1530762998": "2010《優雅的刺蝟》香港音樂會 (Live)",
+  "1494000758": "在哪裡",
+  "1495807943": "優雅的刺蝟",
+  "1498928910": "我爸的筆",
+  "1495778914": "泡泡",
+  "1631567199": "甜蜜生活"
+ },
+ "deezer_tried": "2026-12-20"
+}
