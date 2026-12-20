@@ -12,6 +12,21 @@
  "added": "2026-12-16",
  "releases": [
   {
+   "title": "スマイル週間",
+   "kind": "Album",
+   "date": "2027-01-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0NFmXDMWCQFVISHgPnb4jY"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/6841847154"
+    }
+   ]
+  },
+  {
    "title": "Smile Week",
    "kind": "Album",
    "date": "2027-01-27",
@@ -19,6 +34,29 @@
     {
      "type": "apple",
      "url": "https://music.apple.com/jp/album/smile-week/6841847154"
+    }
+   ]
+  },
+  {
+   "title": "オレンジジュース",
+   "kind": "Single",
+   "date": "2026-12-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/725MFMy0W11qDP84UWPtge"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/A10302B0015949781V/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/1160673181"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/584243183"
     }
    ]
   },
@@ -36,12 +74,16 @@
      "url": "https://music.apple.com/jp/album/6817154167"
     },
     {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/A10302B0015827095V/"
+    },
+    {
      "type": "deezer",
      "url": "https://www.deezer.com/album/1119389272"
     },
     {
      "type": "tidal",
-     "url": "https://tidal.com/album/565129744"
+     "url": "https://tidal.com/album/586662208"
     }
    ]
   },
@@ -1301,7 +1343,7 @@
    "url": "https://ja.wikipedia.org/wiki/%E3%81%82%E3%81%84%E3%81%BF%E3%82%87%E3%82%93"
   }
  ],
- "updated": "2026-12-18",
+ "updated": "2026-12-20",
  "deezer_tried": "2026-12-16",
  "deezer_id": 12003534,
  "jp_titles": {},
