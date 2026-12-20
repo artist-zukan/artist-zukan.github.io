@@ -22,5 +22,31 @@
  "releases": [],
  "links": [],
  "updated": "2026-12-20",
- "deezer_tried": "2026-12-20"
+ "deezer_tried": "2026-12-20",
+ "extra_works": [
+  {
+   "title": "アカシアの雨がやむとき",
+   "kind": "Single",
+   "date": "1960",
+   "songs": [
+    "アカシアの雨がやむとき"
+   ]
+  },
+  {
+   "title": "コーヒー・ルンバ",
+   "kind": "Single",
+   "date": "1961",
+   "songs": [
+    "コーヒー・ルンバ"
+   ]
+  },
+  {
+   "title": "東京ブルース",
+   "kind": "Single",
+   "date": "1964",
+   "songs": [
+    "東京ブルース"
+   ]
+  }
+ ]
 }

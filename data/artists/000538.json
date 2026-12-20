@@ -46,5 +46,15 @@
  "album_names": {
   "1280843458": "逢いたくて逢いたくて"
  },
- "deezer_tried": "2026-12-20"
+ "deezer_tried": "2026-12-20",
+ "extra_works": [
+  {
+   "title": "逢いたくて逢いたくて",
+   "kind": "Single",
+   "date": "1966",
+   "songs": [
+    "逢いたくて逢いたくて"
+   ]
+  }
+ ]
 }

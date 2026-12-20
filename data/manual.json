@@ -274,7 +274,10 @@
    "たいせつな光",
    "POP SISTER"
   ],
-  "links": []
+  "links": [],
+  "genres": [
+   "singer"
+  ]
  },
  {
   "name": "CJ Li",
@@ -2236,5 +2239,48 @@
   "works": [
    "逢いたくて逢いたくて"
   ]
+ },
+ {
+  "name": "チア・チェン",
+  "kana": "ちあちぇん",
+  "aka": [
+   "陳綺貞",
+   "Cheer Chen"
+  ],
+  "roma": "cheer chen",
+  "genres": [
+   "ssw"
+  ],
+  "links": [],
+  "works": []
+ },
+ {
+  "name": "ワー・ウェイ",
+  "kana": "わーうぇい",
+  "aka": [
+   "魏如萱",
+   "Waa Wei"
+  ],
+  "roma": "waa wei",
+  "genres": [
+   "ssw"
+  ],
+  "links": [],
+  "works": []
+ },
+ {
+  "name": "アゼリン・デビソン",
+  "kana": "あぜりんでびそん",
+  "aka": [
+   "Aselin Debison"
+  ],
+  "roma": "aselin debison",
+  "genres": [
+   "singer"
+  ],
+  "links": [
+   "https://www.sonymusic.co.jp/artist/AselinDebison/"
+  ],
+  "works": []
  }
 ]
