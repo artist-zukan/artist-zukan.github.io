@@ -26,12 +26,7 @@
    "title": "ひとひら",
    "kind": "Single",
    "date": "2026-07-07",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/6780714613"
-    }
-   ]
+   "links": []
   },
   {
    "title": "Hitohira",
@@ -73,7 +68,7 @@
    "links": [
     {
      "type": "apple",
-     "url": "https://music.apple.com/jp/album/1839255097"
+     "url": "https://music.apple.com/jp/album/stellar-days-single/1839255097"
     }
    ]
   },
@@ -103,20 +98,7 @@
    "title": "ずっと作りかけのラブソング",
    "kind": "Single",
    "date": "2025-02-26",
-   "links": [
-    {
-     "type": "spotify",
-     "url": "https://open.spotify.com/album/6rf24Fc6PJ5oBbcmwxWfY1"
-    },
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/1795414071"
-    },
-    {
-     "type": "mora",
-     "url": "https://mora.jp/package/43000006/00602475856634_L/"
-    }
-   ]
+   "links": []
   },
   {
    "title": "Zutto Tsukurikake No Love Song",
@@ -168,16 +150,8 @@
    "date": "2023-03-22",
    "links": [
     {
-     "type": "spotify",
-     "url": "https://open.spotify.com/album/1mOLA2DZpudlI6jwQWwUP5"
-    },
-    {
      "type": "apple",
      "url": "https://music.apple.com/jp/album/paint-like-a-child/1673209344"
-    },
-    {
-     "type": "deezer",
-     "url": "https://www.deezer.com/album/417643227"
     }
    ]
   },
@@ -185,16 +159,7 @@
    "title": "イカロス",
    "kind": "Single",
    "date": "2023-02-01",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/1666117885"
-    },
-    {
-     "type": "mora",
-     "url": "https://mora.jp/package/43000006/00602455123152/"
-    }
-   ]
+   "links": []
   },
   {
    "title": "Icarus",
@@ -213,16 +178,8 @@
    "date": "2022-12-07",
    "links": [
     {
-     "type": "spotify",
-     "url": "https://open.spotify.com/album/5OEurtbbC5CNGXEbcAuDMe"
-    },
-    {
      "type": "apple",
-     "url": "https://music.apple.com/gb/album/1655978410"
-    },
-    {
-     "type": "deezer",
-     "url": "https://www.deezer.com/album/381918377"
+     "url": "https://music.apple.com/jp/album/winter-playlist-2022/1655978410"
     }
    ]
   },
@@ -232,16 +189,8 @@
    "date": "2022-10-24",
    "links": [
     {
-     "type": "spotify",
-     "url": "https://open.spotify.com/album/3Dl3Z5Gi3ttH7y6P8a4FVN"
-    },
-    {
      "type": "apple",
-     "url": "https://music.apple.com/gb/album/1649963384"
-    },
-    {
-     "type": "deezer",
-     "url": "https://www.deezer.com/album/366883167"
+     "url": "https://music.apple.com/jp/album/autumn-playlist-2022/1649963384"
     }
    ]
   },
@@ -405,24 +354,8 @@
    "date": "2021-03-17",
    "links": [
     {
-     "type": "spotify",
-     "url": "https://open.spotify.com/album/5IcgF9njHoImlE0Bxe5ijR"
-    },
-    {
      "type": "apple",
-     "url": "https://itunes.apple.com/jp/album/id1554435766"
-    },
-    {
-     "type": "amazon",
-     "url": "https://music.amazon.co.jp/albums/B08X17C8SF"
-    },
-    {
-     "type": "recochoku",
-     "url": "https://recochoku.jp/album/A2002051578/"
-    },
-    {
-     "type": "mora",
-     "url": "https://mora.jp/package/43000006/00602435818900/"
+     "url": "https://music.apple.com/jp/album/evergreen2/1554435766"
     }
    ]
   },
@@ -463,12 +396,7 @@
    "title": "コペルニクス",
    "kind": "Album",
    "date": "2019-12-10",
-   "links": [
-    {
-     "type": "mora",
-     "url": "https://mora.jp/package/43000006/00602508398506/"
-    }
-   ]
+   "links": []
   },
   {
    "title": "Raspberry Lover",
@@ -485,16 +413,7 @@
    "title": "仰げば青空",
    "kind": "Single",
    "date": "2019-03-13",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://itunes.apple.com/jp/album/id1454444398"
-    },
-    {
-     "type": "mora",
-     "url": "https://mora.jp/package/43000006/00602577543302/"
-    }
-   ]
+   "links": []
   },
   {
    "title": "Aogeba Aozora",
@@ -528,16 +447,7 @@
    "title": "鱗(うろこ) -岡崎体育Remix-",
    "kind": "Single",
    "date": "2017-09-06",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://itunes.apple.com/jp/album/id1274054631"
-    },
-    {
-     "type": "mora",
-     "url": "https://mora.jp/package/43000006/00602557961553/"
-    }
-   ]
+   "links": []
   },
   {
    "title": "Uroko (okazakitaiiku Remix)",
@@ -554,28 +464,7 @@
    "title": "All Time Best ハタモトヒロ",
    "kind": "Album",
    "date": "2017-06-14",
-   "links": [
-    {
-     "type": "spotify",
-     "url": "https://open.spotify.com/album/0B2LS3biuVqywSwaquDRAP"
-    },
-    {
-     "type": "apple",
-     "url": "https://itunes.apple.com/jp/album/id1464818667"
-    },
-    {
-     "type": "amazon",
-     "url": "https://music.amazon.co.jp/albums/B07SDF8HLJ"
-    },
-    {
-     "type": "recochoku",
-     "url": "https://recochoku.jp/album/A2000971993/"
-    },
-    {
-     "type": "mora",
-     "url": "https://mora.jp/package/43000006/00602557606515/"
-    }
-   ]
+   "links": []
   },
   {
    "title": "All Time Best Motohiro Hata (Hajimemashite Edition)",
@@ -606,11 +495,7 @@
    "links": [
     {
      "type": "apple",
-     "url": "https://itunes.apple.com/jp/album/id1227533588"
-    },
-    {
-     "type": "mora",
-     "url": "https://mora.jp/package/43000006/00602557535372/"
+     "url": "https://music.apple.com/jp/album/girl-single/1445047934"
     }
    ]
   },
@@ -618,16 +503,13 @@
    "title": "reunion",
    "kind": "Single",
    "date": "2016-12-07",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://itunes.apple.com/jp/album/id1178803593"
-    },
-    {
-     "type": "mora",
-     "url": "https://mora.jp/package/43000006/00602557317251/"
-    }
-   ]
+   "links": []
+  },
+  {
+   "title": "秦 基博と映画主題歌",
+   "kind": "EP",
+   "date": "2016-11-08",
+   "links": []
   },
   {
    "title": "Hata Motohiro To Eiga Shudaika",
@@ -644,16 +526,7 @@
    "title": "70億のピース / 終わりのない空",
    "kind": "Single",
    "date": "2016-10-19",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://itunes.apple.com/jp/album/id1152339034"
-    },
-    {
-     "type": "mora",
-     "url": "https://mora.jp/package/43000001/4547366277463/"
-    }
-   ]
+   "links": []
   },
   {
    "title": "70oku No Piece / Owari No Nai Sora",
@@ -670,16 +543,7 @@
    "title": "スミレ",
    "kind": "Single",
    "date": "2016-02-24",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://itunes.apple.com/jp/album/id1082941661"
-    },
-    {
-     "type": "mora",
-     "url": "https://mora.jp/package/43000001/4988017696705/"
-    }
-   ]
+   "links": []
   },
   {
    "title": "Sumire",
@@ -707,16 +571,7 @@
    "title": "青の光景",
    "kind": "Album",
    "date": "2015-12-16",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://itunes.apple.com/jp/album/id1061000937"
-    },
-    {
-     "type": "mora",
-     "url": "https://mora.jp/package/43000001/4988017696002/"
-    }
-   ]
+   "links": []
   },
   {
    "title": "Ao No Koukei",
@@ -736,11 +591,7 @@
    "links": [
     {
      "type": "apple",
-     "url": "https://itunes.apple.com/jp/album/id1033429677"
-    },
-    {
-     "type": "mora",
-     "url": "https://mora.jp/package/43000001/4988017694671/"
+     "url": "https://music.apple.com/jp/album/q-a-ep/1445018530"
     }
    ]
   },
@@ -748,16 +599,7 @@
    "title": "水彩の月",
    "kind": "Single",
    "date": "2015-06-03",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://itunes.apple.com/jp/album/id995859920"
-    },
-    {
-     "type": "mora",
-     "url": "https://mora.jp/package/43000001/4988017693247/"
-    }
-   ]
+   "links": []
   },
   {
    "title": "Suisai No Tsuki",
@@ -774,16 +616,7 @@
    "title": "evergreen",
    "kind": "Album",
    "date": "2014-10-29",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://itunes.apple.com/jp/album/id921459450"
-    },
-    {
-     "type": "mora",
-     "url": "https://mora.jp/package/43000001/4988017690819/"
-    }
-   ]
+   "links": []
   },
   {
    "title": "Evergreen (Live)",
@@ -800,16 +633,7 @@
    "title": "ひまわりの約束",
    "kind": "Single",
    "date": "2014-08-06",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://itunes.apple.com/jp/album/id899974609"
-    },
-    {
-     "type": "mora",
-     "url": "https://mora.jp/package/43000001/4988017690314/"
-    }
-   ]
+   "links": []
   },
   {
    "title": "Himawari No Yakusoku",
@@ -860,20 +684,7 @@
    "title": "言ノ葉",
    "kind": "Single",
    "date": "2013-05-29",
-   "links": [
-    {
-     "type": "spotify",
-     "url": "https://open.spotify.com/album/0fBfQqaMCXmFe2rgHPi24t"
-    },
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/us/album/1444874423"
-    },
-    {
-     "type": "deezer",
-     "url": "https://www.deezer.com/album/53742932"
-    }
-   ]
+   "links": []
   },
   {
    "title": "Kotonoha",
@@ -929,12 +740,7 @@
    "title": "Down Town Christmas (Reprise)",
    "kind": "Album",
    "date": "2012-11-21",
-   "links": [
-    {
-     "type": "deezer",
-     "url": "https://www.deezer.com/album/53744002"
-    }
-   ]
+   "links": []
   },
   {
    "title": "Dear Mr. Tomorrow",
@@ -985,12 +791,7 @@
    "title": "水無月",
    "kind": "Single",
    "date": "2011-06-15",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/minazuki-ep/1445029147"
-    }
-   ]
+   "links": []
   },
   {
    "title": "Toumeidatta Sekai (From Green Mind 2010 / Live)",
@@ -1053,20 +854,8 @@
    "date": "2010-10-06",
    "links": [
     {
-     "type": "spotify",
-     "url": "https://open.spotify.com/album/6RJ8dTBDiLHZb2tSb76Pdt"
-    },
-    {
      "type": "apple",
-     "url": "https://music.apple.com/gb/album/1443213827"
-    },
-    {
-     "type": "deezer",
-     "url": "https://www.deezer.com/album/53742052"
-    },
-    {
-     "type": "tidal",
-     "url": "https://tidal.com/album/82841184"
+     "url": "https://music.apple.com/jp/album/documentary/1443213827"
     }
    ]
   },
@@ -1259,12 +1048,7 @@
    "title": "コントラスト",
    "kind": "Album",
    "date": "2007-09-26",
-   "links": [
-    {
-     "type": "spotify",
-     "url": "https://open.spotify.com/album/3zQQfkeOgbjCwjA2585J0P"
-    }
-   ]
+   "links": []
   },
   {
    "title": "Contrast",
@@ -1381,7 +1165,7 @@
    "url": "https://ja.wikipedia.org/wiki/%E7%A7%A6%E5%9F%BA%E5%8D%9A"
   }
  ],
- "updated": "2026-12-18",
+ "updated": "2026-12-20",
  "deezer_tried": "2026-12-16",
  "deezer_id": 4929505,
  "jp_titles": {
@@ -1931,6 +1715,17 @@
    "シンクロ",
    "やわらかな午後に遅い朝食を",
    "シンクロ (backing track)"
+  ],
+  "1445047934": [
+   "Girl",
+   "70億のピース (弾き語り Version)",
+   "Girl (backing track)"
+  ],
+  "1445018530": [
+   "Q & A",
+   "恋はやさし野辺の花よ",
+   "Dear Mr. Tomorrow with String Quartet",
+   "Q & A (backing track)"
   ]
  },
  "album_names": {
@@ -2023,7 +1818,9 @@
   "1445012862": "青い蝶",
   "1445053709": "鱗(うろこ)",
   "1445021947": "僕らをつなぐもの",
-  "1444891420": "シンクロ"
+  "1444891420": "シンクロ",
+  "1445047934": "",
+  "1445018530": ""
  },
  "bands": [
   {
