@@ -23,29 +23,6 @@
    "links": []
   },
   {
-   "title": "Single Collection",
-   "kind": "Album",
-   "date": "2011-06-15",
-   "links": [
-    {
-     "type": "spotify",
-     "url": "https://open.spotify.com/album/1S7Y45EMuSAnNrRLeekWjr"
-    },
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/us/album/720499031"
-    },
-    {
-     "type": "deezer",
-     "url": "https://www.deezer.com/album/53618352"
-    },
-    {
-     "type": "tidal",
-     "url": "https://tidal.com/album/200427640"
-    }
-   ]
-  },
-  {
    "title": "浅川マキライヴ 夜",
    "kind": "Album",
    "date": "2011-01-19",
@@ -67,6 +44,29 @@
    "kind": "Album",
    "date": "2007-02-13",
    "links": []
+  },
+  {
+   "title": "Single Collection",
+   "kind": "Album",
+   "date": "2000-04-12",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1S7Y45EMuSAnNrRLeekWjr"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/720499031"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/53618352"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/200427640"
+    }
+   ]
   },
   {
    "title": "闇のなかに置き去りにして-BLACKにGOOD LUCK-",
@@ -294,7 +294,7 @@
    "url": "https://ja.wikipedia.org/wiki/%E6%B5%85%E5%B7%9D%E3%83%9E%E3%82%AD"
   }
  ],
- "updated": "2026-12-18",
+ "updated": "2026-12-20",
  "apple_tried": "2026-12-18",
  "apple_ids": [
   391660263

@@ -147,15 +147,15 @@
   {
    "title": "だめだめだ",
    "kind": "Single",
-   "date": "2014-12-10",
+   "date": "2014-12-03",
    "links": [
-    {
-     "type": "mora",
-     "url": "https://mora.jp/package/43000001/4547366276398/"
-    },
     {
      "type": "apple",
      "url": "https://music.apple.com/jp/album/%E3%81%A0%E3%82%81%E3%81%A0%E3%82%81%E3%81%A0-single/1536311747"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366276398/"
     }
    ]
   },
@@ -261,7 +261,7 @@
    "url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%9F%E3%82%BF%E6%A0%9E"
   }
  ],
- "updated": "2026-12-18",
+ "updated": "2026-12-20",
  "apple_tried": "2026-12-18",
  "apple_ids": [
   649753765
