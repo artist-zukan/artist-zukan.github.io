@@ -725,19 +725,23 @@
   "only": [
    {
     "url": "https://www.youtube.com/watch?v=76x_NQqzyfM",
-    "where": "オリジナル曲（CDのみで配信なし。YouTubeで聴けます）"
+    "where": "オリジナル曲（CDのみで配信なし。YouTubeで聴けます）",
+    "title": "ありがとう、娘より。"
    },
    {
     "url": "https://www.youtube.com/watch?v=g0vuvUmCGec",
-    "where": "オリジナル曲（CDのみで配信なし。YouTubeで聴けます）"
+    "where": "オリジナル曲（CDのみで配信なし。YouTubeで聴けます）",
+    "title": "ラブソング"
    },
    {
     "url": "https://www.youtube.com/watch?v=dZb3yI8wyek",
-    "where": "オリジナル曲（CDのみで配信なし。YouTubeで聴けます）"
+    "where": "オリジナル曲（CDのみで配信なし。YouTubeで聴けます）",
+    "title": "take me far away"
    },
    {
     "url": "https://www.youtube.com/watch?v=a_17gzx6g6A",
-    "where": "オリジナル曲（CDのみで配信なし。YouTubeで聴けます）"
+    "where": "オリジナル曲（CDのみで配信なし。YouTubeで聴けます）",
+    "title": "さよならブールバール"
    }
   ]
  },
