@@ -1,0 +1,110 @@
+{
+ "id": 552,
+ "added": "2026-12-20",
+ "genres": [
+  "ssw"
+ ],
+ "aka": [
+  "朋実 空中世界",
+  "Kuchusekai",
+  "MIDAIR WORLD"
+ ],
+ "works": [
+  "空中世界 -MIDAIR WORLD-",
+  "告ぐ"
+ ],
+ "submitted_links": [
+  {
+   "type": "official",
+   "url": "https://www.midairworld.com/"
+  },
+  {
+   "type": "official",
+   "url": "https://www.tunecore.co.jp/artists/Tomomi-Midair-World-643"
+  }
+ ],
+ "fixed": {
+  "name": "空中世界",
+  "kana": "くうちゅうせかい",
+  "pref": "大阪府"
+ },
+ "name": "空中世界",
+ "kana": "くうちゅうせかい",
+ "pref": "大阪府",
+ "apple_ids": [
+  1496487607
+ ],
+ "releases": [
+  {
+   "title": "Kuchusekai -Midair World-",
+   "kind": "Album",
+   "date": "2021-03-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kuchusekai-midair-world/1713102409"
+    }
+   ]
+  },
+  {
+   "title": "告ぐ",
+   "kind": "Album",
+   "date": "2019-11-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%91%8A%E3%81%90/1497169682"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "https://www.midairworld.com/"
+  },
+  {
+   "type": "official",
+   "url": "https://www.tunecore.co.jp/artists/Tomomi-Midair-World-643"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1496487607"
+  }
+ ],
+ "updated": "2026-12-20",
+ "tracks": {
+  "1713102409": [
+   "影のさやけさ",
+   "世界で一番幸せなのは",
+   "白のタートルネック",
+   "ペトリコールとゲオスミン",
+   "deep sleep",
+   "記憶と夜会のシンクロニシティ",
+   "あの岸の向こう側",
+   "ブラックホール",
+   "終焉の彩",
+   "謝謝",
+   "告ぐ",
+   "money is only a tool",
+   "空中世界"
+  ],
+  "1497169682": [
+   "かなしいかおをみせてごらん",
+   "ブラックホール",
+   "ペトリコールとゲオスミン",
+   "白のタートルネック",
+   "私と猫と電話は続く",
+   "deep sleep",
+   "かわいい生き物 (live recording ver.)",
+   "記憶と夜会のシンクロニシティ (live recording ver.)",
+   "money is only a tool (live recording ver.)",
+   "告ぐ (live recording ver.)"
+  ]
+ },
+ "album_names": {
+  "1713102409": "空中世界 ‐MIDAIR WORLD ‐",
+  "1497169682": "告ぐ"
+ },
+ "deezer_tried": "2026-12-20"
+}

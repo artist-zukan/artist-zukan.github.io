@@ -1,0 +1,118 @@
+{
+ "id": 553,
+ "added": "2026-12-20",
+ "genres": [
+  "band"
+ ],
+ "aka": [
+  "SANZENSEKAI"
+ ],
+ "works": [
+  "燦然世界",
+  "燦然世界2"
+ ],
+ "submitted_links": [
+  {
+   "type": "official",
+   "url": "https://www.tunecore.co.jp/artists/sanzensekai"
+  }
+ ],
+ "fixed": {
+  "name": "燦然世界",
+  "kana": "さんぜんせかい"
+ },
+ "name": "燦然世界",
+ "kana": "さんぜんせかい",
+ "apple_ids": [
+  1647211366
+ ],
+ "releases": [
+  {
+   "title": "Sanzensekai3",
+   "kind": "Album",
+   "date": "2026-08-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sanzensekai3/6803917535"
+    }
+   ]
+  },
+  {
+   "title": "Sanzensekai2",
+   "kind": "EP",
+   "date": "2025-09-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sanzensekai2-ep/1839061144"
+    }
+   ]
+  },
+  {
+   "title": "燦然世界",
+   "kind": "Album",
+   "date": "2022-09-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%87%A6%E7%84%B6%E4%B8%96%E7%95%8C/1645741497"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "https://www.tunecore.co.jp/artists/sanzensekai"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1647211366"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/183765817"
+  }
+ ],
+ "updated": "2026-12-20",
+ "tracks": {
+  "6803917535": [
+   "新世界",
+   "風を切って",
+   "ワールドドリームシフト",
+   "アリス",
+   "TASTE OF MUSIC",
+   "VENUS",
+   "HOME",
+   "One day",
+   "Hug!"
+  ],
+  "1839061144": [
+   "はじまりの朝",
+   "フリーダムハウリング",
+   "衝動",
+   "フィルム",
+   "シンデレラ",
+   "キセキ"
+  ],
+  "1645741497": [
+   "燦然世界",
+   "怒り",
+   "どうにか生きてる",
+   "目眩",
+   "何度でも叫べ",
+   "残酷なハッピーエンド",
+   "Stay alive with me"
+  ]
+ },
+ "album_names": {
+  "6803917535": "燦然世界3",
+  "1839061144": "燦然世界2",
+  "1645741497": "燦然世界"
+ },
+ "deezer_tried": "2026-12-20",
+ "deezer_id": 183765817,
+ "jp_titles": {},
+ "icon": ""
+}
