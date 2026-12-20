@@ -2251,8 +2251,11 @@
   "genres": [
    "ssw"
   ],
-  "links": [],
-  "works": []
+  "links": [
+   "https://www.cheerego.com/"
+  ],
+  "works": [],
+  "wiki": "陳綺貞"
  },
  {
   "name": "ワー・ウェイ",
@@ -2266,7 +2269,8 @@
    "ssw"
   ],
   "links": [],
-  "works": []
+  "works": [],
+  "wiki": "魏如萱"
  },
  {
   "name": "アゼリン・デビソン",

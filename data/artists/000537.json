@@ -19,7 +19,35 @@
  "kana": "にしださちこ",
  "pref": "大阪府",
  "apple_ids": [],
- "releases": [],
+ "releases": [
+  {
+   "title": "東京ブルース",
+   "kind": "Single",
+   "date": "1964",
+   "links": [],
+   "songs": [
+    "東京ブルース"
+   ]
+  },
+  {
+   "title": "コーヒー・ルンバ",
+   "kind": "Single",
+   "date": "1961",
+   "links": [],
+   "songs": [
+    "コーヒー・ルンバ"
+   ]
+  },
+  {
+   "title": "アカシアの雨がやむとき",
+   "kind": "Single",
+   "date": "1960",
+   "links": [],
+   "songs": [
+    "アカシアの雨がやむとき"
+   ]
+  }
+ ],
  "links": [],
  "updated": "2026-12-20",
  "deezer_tried": "2026-12-20",
