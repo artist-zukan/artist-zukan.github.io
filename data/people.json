@@ -358,7 +358,7 @@
     "radiko": "https://radiko.jp/#!/live/KBC"
    }
   ],
-  "craft": "曲は作っていませんが、ウクレレの弾き語りもしています"
+  "craft": "ウクレレの弾き語りもしています"
  },
  "164": {
   "name": "CJ Li",
@@ -720,6 +720,24 @@
     "kind": "コラボ",
     "role": "歌",
     "year": 2019
+   }
+  ],
+  "only": [
+   {
+    "url": "https://www.youtube.com/watch?v=76x_NQqzyfM",
+    "where": "オリジナル曲（CDのみで配信なし。YouTubeで聴けます）"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=g0vuvUmCGec",
+    "where": "オリジナル曲（CDのみで配信なし。YouTubeで聴けます）"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=dZb3yI8wyek",
+    "where": "オリジナル曲（CDのみで配信なし。YouTubeで聴けます）"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=a_17gzx6g6A",
+    "where": "オリジナル曲（CDのみで配信なし。YouTubeで聴けます）"
    }
   ]
  },

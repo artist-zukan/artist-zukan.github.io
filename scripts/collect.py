@@ -846,7 +846,7 @@ def video_titles():
     path = DATA / "video_titles.json"
     known = json.loads(path.read_text("utf-8")) if path.exists() else {}
     for p in people.values():
-        for v in p.get("related", []):
+        for v in [*p.get("related", []), *({"id": m[1]} for x in p.get("only", []) if not x.get("title") and (m := re.search(r"(?:v=|youtu\.be/)([\w-]{11})", x.get("url", ""))))]:
             i = v.get("id", "")
             if re.fullmatch(r"[\w-]{11}", i) and i not in known:
                 r = get("https://www.youtube.com/oembed", {"url": f"https://www.youtube.com/watch?v={i}", "format": "json"})
