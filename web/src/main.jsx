@@ -1,8 +1,10 @@
 import { hydrateRoot } from 'react-dom/client'
 import App from './App.jsx'
 import './style.css'
+import { startCount } from './count.js'
 
 hydrateRoot(document.getElementById('root'), <App first={JSON.parse(document.getElementById('first').textContent)} />)
+startCount()
 
 // PCでは、横に続く欄をマウスでつかんで動かせるようにする。動かした直後のクリックでは、ページを開かない
 let grab = null

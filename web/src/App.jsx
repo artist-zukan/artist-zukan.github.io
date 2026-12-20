@@ -2,6 +2,7 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 import { flushSync } from 'react-dom'
 import { BASE, getIndex, load, parse, titleOf } from './router.js'
 import { Icon, Link, Nav } from './ui.jsx'
+import { page } from './count.js'
 import { About, Artist, Favorites, Home, Missing, News, Request, Years } from './pages.jsx'
 
 const PAGES = { home: Home, artist: Artist, new: News, years: Years, favorites: Favorites, about: About, request: Request, 404: Missing }
@@ -24,6 +25,7 @@ export default function App({ first }) {
     const render = () => {
       flushSync(() => setView((v) => ({ route, data, n: v.n + 1 })))
       document.title = titleOf(route, data, site)
+      page()
       scrollTo(0, pop ? history.state?.y ?? 0 : 0)
     }
     if (document.startViewTransition && !matchMedia('(prefers-reduced-motion: reduce)').matches) document.startViewTransition(render)

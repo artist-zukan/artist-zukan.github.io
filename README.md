@@ -66,3 +66,4 @@ Wikidata、MusicBrainz、iTunes Search APIから取得し、人選には日本�
 - `data/people.json` の `related` … 本人以外の方が作った動画や、本人の曲にまつわる動画へのリンク（埋め込みではなくリンクで並べる）。`[{"id": "YouTubeの動画ID", "note": "ひとこと（例：中国のファンの方の呼びかけで作られた動画）"}]`。題名とチャンネル名は毎日の収集で自動で入ります（data/video_titles.json）。
 - `videos` は書いた順に続けて再生されます。画面の「続けて再生」には最初の2本だけを出し、3本目以降は表示せずに流します。
 - 誕生日 … トップに「今日がお誕生日」を日替わり（日本時間）で出します。Wikidataの生年月日から月日だけを自動で控えます（data/birthdays.json、年は持たない）。分からない人や直したい人は `people.json` に `"birthday": "MM-DD"` を書きます。亡くなった方もお祝いします。
+- 数え取り … GoatCounter（https://artist-zukan.goatcounter.com 、登録はサイト用Gmail）。ページ表示、動画の再生（play/人の番号/動画ID）、作品のサブスクのリンク（listen/人の番号/曲名）、その他の外部リンク（link/人の番号/ドメイン）を数える。誰が押したかは記録しない。web/src/count.js。

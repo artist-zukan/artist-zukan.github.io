@@ -1,5 +1,6 @@
 import { useContext, useEffect, useMemo, useRef, useState } from 'react'
 import { getIndex, indexNow } from './router.js'
+import { played } from './count.js'
 import { Avatar, Icon, ICON, Link, Nav, Out, Photo, Sheet, morph, toggleFav, useFavs } from './ui.jsx'
 
 const ROWS = ['あ', 'か', 'さ', 'た', 'な', 'は', 'ま', 'や', 'ら', 'わ', '他']
@@ -563,7 +564,7 @@ export const Missing = () => (
 
 // おすすめ動画。書いた順に続けて再生し、字幕は最初は消しておく（見たい人はプレーヤーのCCで出せる）
 function YouTubeQueue({ ids }) {
-  const ref = useRef(null)
+  const ref = useRef(null), last = useRef(''), cur = useRef(ids[0])
   useEffect(() => {
     const send = (func, args = []) => ref.current?.contentWindow?.postMessage(JSON.stringify({ event: 'command', func, args }), '*')
     const onMsg = (e) => {
@@ -571,10 +572,13 @@ function YouTubeQueue({ ids }) {
       let m; try { m = JSON.parse(e.data) } catch { return }
       const st = m.event === 'onStateChange' ? m.info : m.info?.playerState
       if (st === 1 || st === 3) { send('unloadModule', ['captions']); send('setOption', ['captions', 'track', {}]) }
+      const vid = m.info?.videoData?.video_id || (typeof m.info?.playlistIndex === 'number' ? ids[m.info.playlistIndex] : '')
+      if (vid) cur.current = vid
+      if (st === 1 && cur.current && cur.current !== last.current) { last.current = cur.current; played(cur.current) }
     }
     addEventListener('message', onMsg)
     return () => removeEventListener('message', onMsg)
-  }, [])
+  }, [ids])
   const listen = () => ref.current?.contentWindow?.postMessage(JSON.stringify({ event: 'listening', id: 1, channel: 'widget' }), '*')
   const q = `playsinline=1&enablejsapi=1&cc_load_policy=0&hl=ja${ids.length > 1 ? `&playlist=${ids.join(',')}` : ''}`
   return <iframe ref={ref} className="yt" title="おすすめの動画" loading="lazy" onLoad={listen}
