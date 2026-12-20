@@ -2491,5 +2491,47 @@
    "ヨイトマケの唄",
    "メケ・メケ"
   ]
+ },
+ {
+  "name": "空中世界",
+  "kana": "くうちゅうせかい",
+  "aka": [
+   "朋実 空中世界",
+   "Kuchusekai",
+   "MIDAIR WORLD"
+  ],
+  "roma": "kuchusekai",
+  "pref": "大阪府",
+  "genres": [
+   "ssw"
+  ],
+  "links": [
+   "https://www.midairworld.com/",
+   "https://www.tunecore.co.jp/artists/Tomomi-Midair-World-643"
+  ],
+  "works": [
+   "空中世界 -MIDAIR WORLD-",
+   "告ぐ"
+  ],
+  "another": true
+ },
+ {
+  "name": "燦然世界",
+  "kana": "さんぜんせかい",
+  "aka": [
+   "SANZENSEKAI"
+  ],
+  "roma": "sanzensekai",
+  "genres": [
+   "band"
+  ],
+  "links": [
+   "https://www.tunecore.co.jp/artists/sanzensekai"
+  ],
+  "works": [
+   "燦然世界",
+   "燦然世界2"
+  ],
+  "another": true
  }
 ]
