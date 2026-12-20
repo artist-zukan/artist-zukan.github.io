@@ -24,7 +24,17 @@
  "name": "茂木雅世",
  "kana": "もぎまさよ",
  "apple_ids": [],
- "releases": [],
+ "releases": [
+  {
+   "title": "おいしいお茶のいれかたのうた",
+   "kind": "Album",
+   "date": "2012",
+   "links": [],
+   "songs": [
+    "続・おいしいお茶のいれかたのうた"
+   ]
+  }
+ ],
  "links": [
   {
    "type": "x",
@@ -32,5 +42,15 @@
   }
  ],
  "updated": "2026-12-20",
- "deezer_tried": "2026-12-20"
+ "deezer_tried": "2026-12-20",
+ "extra_works": [
+  {
+   "title": "おいしいお茶のいれかたのうた",
+   "kind": "Album",
+   "date": "2012",
+   "songs": [
+    "続・おいしいお茶のいれかたのうた"
+   ]
+  }
+ ]
 }
