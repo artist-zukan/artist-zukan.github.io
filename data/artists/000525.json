@@ -149,5 +149,118 @@
   "1570635076": "",
   "959847744": "",
   "949360903": "All I Want For Christmas Is You ~恋人たちのクリスマス~"
- }
+ },
+ "bands": [
+  {
+   "name": "matthews",
+   "mbid": "51481e5c-2aad-4dcd-b733-5bd32a80ea02",
+   "member": true,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {},
+  "songs": {
+   "ムーンライト伝説": {
+    "作曲": [
+     "小諸鉄矢"
+    ],
+    "作詞": [
+     "小田佳奈子"
+    ]
+   },
+   "takeonme": {
+    "作詞・作曲": [
+     "Magne Furuholmen",
+     "Morten Harket",
+     "Paul Waaktaar-Savoy"
+    ]
+   },
+   "firework": {
+    "作詞・作曲": [
+     "Ester Dean",
+     "Mikkel Storleer Eriksen",
+     "Tor Erik Hermansen",
+     "Katy Perry",
+     "Sandy Wilhelm"
+    ]
+   },
+   "godonlyknows": {
+    "作曲": [
+     "Brian Wilson"
+    ],
+    "作詞": [
+     "Tony Asher"
+    ]
+   },
+   "alliwantforchristmasisyou": {
+    "作詞・作曲": [
+     "Walter Afanasieff",
+     "Mariah Carey"
+    ]
+   },
+   "wonderfultonight": {
+    "作曲": [
+     "Eric Clapton"
+    ],
+    "作詞": [
+     "Eric Clapton"
+    ]
+   },
+   "letitgo": {
+    "作詞・作曲": [
+     "Kristen Anderson‐Lopez",
+     "Robert Lopez"
+    ]
+   },
+   "theremustbeanangelplayingwithmyheart": {
+    "作詞・作曲": [
+     "Annie Lennox",
+     "Dave Stewart"
+    ]
+   },
+   "countingstars": {
+    "作曲": [
+     "Ryan Tedder"
+    ],
+    "作詞": [
+     "Ryan Tedder"
+    ]
+   },
+   "tortoiseknight": {
+    "作曲": [
+     "岩崎太整"
+    ],
+    "作詞": [
+     "岩崎太整",
+     "Ai Ninomiya"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "小諸鉄矢": "0e213170-b458-497c-9e5e-eeb58a80a383",
+  "小田佳奈子": "866e0fdb-e3b5-4361-903c-fdca364986a3",
+  "Magne Furuholmen": "1ac73985-2cfa-433a-a6f8-379480e87179",
+  "Morten Harket": "2093207d-cb69-4789-866b-5ac772c9ebd3",
+  "Paul Waaktaar-Savoy": "0ef9b4c4-4a41-4ad8-9c64-98c0419c0150",
+  "Ester Dean": "0b323c4b-1258-4775-a8e2-ee71f4bf9a45",
+  "Mikkel Storleer Eriksen": "3394771a-a36b-4739-bcd9-301d09121af8",
+  "Tor Erik Hermansen": "04c39fec-5b44-4f11-9c73-af4f562334c7",
+  "Katy Perry": "122d63fc-8671-43e4-9752-34e846d62a9c",
+  "Sandy Wilhelm": "d0b364c9-23b5-4e93-87b6-140c8b94a284",
+  "Brian Wilson": "634fe78e-fc6b-4b2a-ba83-c8c66e13a8aa",
+  "Tony Asher": "41c9a213-7975-48ec-bd82-da16f99aa510",
+  "Walter Afanasieff": "f634fc9c-da81-4627-9913-455d638bbfdf",
+  "Mariah Carey": "494e8d09-f85b-4543-892f-a5096aed1cd4",
+  "Eric Clapton": "618b6900-0618-4f1e-b835-bccb17f84294",
+  "Kristen Anderson‐Lopez": "38f2e3b1-cc8d-43d1-b840-929247eeecac",
+  "Robert Lopez": "f2093a7e-2d1d-4a23-aead-37415cf28448",
+  "Annie Lennox": "3e30aebd-0557-4cfd-8fb9-3945afa5d72b",
+  "Dave Stewart": "183da50a-b033-408e-862b-cab1c2425cff",
+  "Ryan Tedder": "0bc6d6e7-0858-4b73-a079-7aa681095f98",
+  "岩崎太整": "92a06ec7-5064-4210-b2ee-2eb50a501755",
+  "Ai Ninomiya": "ddf8822f-182d-4e4c-bbd5-f68e21b3f822"
+ },
+ "credits_tried": "2026-12-20"
 }
