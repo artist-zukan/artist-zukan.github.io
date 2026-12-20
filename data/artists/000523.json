@@ -199,5 +199,39 @@
  "deezer_tried": "2026-12-20",
  "deezer_id": 198784737,
  "jp_titles": {},
- "icon": "https://cdn-images.dzcdn.net/images/artist/f0f190cf8024b52d54739a23fbc63253/250x250-000000-80-0-0.jpg"
+ "icon": "https://cdn-images.dzcdn.net/images/artist/f0f190cf8024b52d54739a23fbc63253/250x250-000000-80-0-0.jpg",
+ "bands": [],
+ "credits": {
+  "works": {},
+  "songs": {
+   "パーティーナイト": {
+    "作曲": [
+     "渡和久"
+    ],
+    "作詞": [
+     "ナイス橋本",
+     "渡和久"
+    ]
+   },
+   "music": {
+    "作曲": [
+     "東里起",
+     "武藤さつき",
+     "ナイス橋本"
+    ],
+    "作詞": [
+     "東里起",
+     "武藤さつき",
+     "ナイス橋本"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "渡和久": "f5fd96b2-eb09-4030-9f4b-d7080c866bed",
+  "ナイス橋本": "ff04bab3-4126-4829-a89b-d056c7438c7a",
+  "東里起": "4f35312c-7c61-4df0-bfc2-e0a2ae83c934",
+  "武藤さつき": "87b3ef4e-6392-429c-acd6-41a45198a703"
+ },
+ "credits_tried": "2026-12-20"
 }

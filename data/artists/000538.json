@@ -1,0 +1,50 @@
+{
+ "id": 538,
+ "added": "2026-12-20",
+ "genres": [
+  "singer"
+ ],
+ "works": [
+  "逢いたくて逢いたくて"
+ ],
+ "submitted_links": [],
+ "fixed": {
+  "name": "園まり",
+  "kana": "そのまり"
+ },
+ "name": "園まり",
+ "kana": "そのまり",
+ "apple_ids": [
+  182506324
+ ],
+ "releases": [
+  {
+   "title": "逢いたくて逢いたくて",
+   "kind": "Single",
+   "date": "1966-01-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%80%A2%E3%81%84%E3%81%9F%E3%81%8F%E3%81%A6%E9%80%A2%E3%81%84%E3%81%9F%E3%81%8F%E3%81%A6-single/1280843458"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/182506324"
+  }
+ ],
+ "updated": "2026-12-20",
+ "tracks": {
+  "1280843458": [
+   "逢いたくて逢いたくて",
+   "あんたなんか"
+  ]
+ },
+ "album_names": {
+  "1280843458": "逢いたくて逢いたくて"
+ },
+ "deezer_tried": "2026-12-20"
+}
