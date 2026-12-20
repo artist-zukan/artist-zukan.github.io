@@ -843,12 +843,7 @@
    "title": "Good job!",
    "kind": "Single",
    "date": "2018-09-26",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://itunes.apple.com/jp/album/id1435855473"
-    }
-   ]
+   "links": []
   },
   {
    "title": "天使よ故郷を聞け／HOME",
@@ -1659,7 +1654,7 @@
    "url": "https://ja.wikipedia.org/wiki/May%27n"
   }
  ],
- "updated": "2026-12-18",
+ "updated": "2026-12-20",
  "deezer_tried": "2026-12-16",
  "deezer_id": 58282972,
  "jp_titles": {},
