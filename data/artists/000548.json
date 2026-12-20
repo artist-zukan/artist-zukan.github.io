@@ -1,0 +1,134 @@
+{
+ "id": 548,
+ "added": "2026-12-20",
+ "genres": [
+  "ssw"
+ ],
+ "works": [
+  "ぼくのふわふわ",
+  "2人の未来",
+  "好き"
+ ],
+ "apple_ids": [
+  1820320594
+ ],
+ "submitted_links": [
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/@chami2626"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/chami_2626"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@chami_2626"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/5fBiHrqjm80I6EEwQjK2oV"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1820320594"
+  }
+ ],
+ "fixed": {
+  "name": "CHAMI",
+  "kana": "ちゃみ"
+ },
+ "name": "CHAMI",
+ "kana": "ちゃみ",
+ "releases": [
+  {
+   "title": "Bokunohuwahuwa",
+   "kind": "Single",
+   "date": "2026-03-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bokunohuwahuwa-single/1885326162"
+    }
+   ]
+  },
+  {
+   "title": "The Future of Two People",
+   "kind": "Single",
+   "date": "2025-07-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-future-of-two-people-single/1829068929"
+    }
+   ]
+  },
+  {
+   "title": "Love",
+   "kind": "Single",
+   "date": "2025-06-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-single/1820337775"
+    }
+   ]
+  },
+  {
+   "title": "Hanbunko (Chami Ver.)",
+   "kind": "Single",
+   "date": "2025-06-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hanbunko-chami-ver-single/1820337183"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0262c8a656e544234188655285",
+ "links": [
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/chami_2626"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@chami_2626"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/@chami2626"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/5fBiHrqjm80I6EEwQjK2oV"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1820320594"
+  }
+ ],
+ "updated": "2026-12-20",
+ "tracks": {
+  "1885326162": [
+   "ぼくのふわふわ"
+  ],
+  "1829068929": [
+   "2人の未来"
+  ],
+  "1820337775": [
+   "好き"
+  ],
+  "1820337183": [
+   "はんぶんこ (CHAMI ver.)"
+  ]
+ },
+ "album_names": {
+  "1885326162": "ぼくのふわふわ",
+  "1829068929": "2人の未来",
+  "1820337775": "好き",
+  "1820337183": "はんぶんこ (CHAMI ver.)"
+ },
+ "deezer_tried": "2026-12-20"
+}

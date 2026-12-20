@@ -1,0 +1,60 @@
+{
+ "id": 543,
+ "added": "2026-12-20",
+ "genres": [
+  "ssw"
+ ],
+ "submitted_links": [
+  {
+   "type": "official",
+   "url": "http://nakagawakimi.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/wakimikimi"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/wakimikimi2/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCtbzVBaLyARxPYrdKC0qWKw"
+  },
+  {
+   "type": "note",
+   "url": "https://note.com/wakimikimi"
+  }
+ ],
+ "fixed": {
+  "name": "中川樹海",
+  "kana": "なかがわ きみ"
+ },
+ "name": "中川樹海",
+ "kana": "なかがわ きみ",
+ "releases": [],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://nakagawakimi.com/"
+  },
+  {
+   "type": "note",
+   "url": "https://note.com/wakimikimi"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/wakimikimi"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/wakimikimi2/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCtbzVBaLyARxPYrdKC0qWKw"
+  }
+ ],
+ "updated": "2026-12-20",
+ "deezer_tried": "2026-12-20"
+}

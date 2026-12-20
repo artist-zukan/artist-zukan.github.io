@@ -1,0 +1,161 @@
+{
+ "id": 549,
+ "added": "2026-12-20",
+ "genres": [
+  "ssw"
+ ],
+ "works": [
+  "Spark",
+  "Ma-ikka",
+  "MosaiC",
+  "August Lover"
+ ],
+ "apple_ids": [
+  1827848683
+ ],
+ "submitted_links": [
+  {
+   "type": "x",
+   "url": "https://x.com/biki_music"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/biki_music_/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@biki_music"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/0lRvsuwuZHJMX3njHHppEf"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1827848683"
+  }
+ ],
+ "fixed": {
+  "name": "biki",
+  "kana": "びき",
+  "pref": "埼玉県"
+ },
+ "name": "biki",
+ "kana": "びき",
+ "pref": "埼玉県",
+ "releases": [
+  {
+   "title": "Spark",
+   "kind": "EP",
+   "date": "2026-10-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/spark-ep/6820881504"
+    }
+   ]
+  },
+  {
+   "title": "Ma-Ikka",
+   "kind": "Single",
+   "date": "2026-10-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ma-ikka-single/6816628885"
+    }
+   ]
+  },
+  {
+   "title": "MosaiC",
+   "kind": "Single",
+   "date": "2026-09-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mosaic-single/6802517355"
+    }
+   ]
+  },
+  {
+   "title": "August Lover",
+   "kind": "Single",
+   "date": "2025-08-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/august-lover-single/1827862534"
+    }
+   ]
+  },
+  {
+   "title": "BIRTH",
+   "kind": "EP",
+   "date": "2023-04-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/birth-ep/1681708523"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0253a538dbd1e0ab10087e6e34",
+ "links": [
+  {
+   "type": "x",
+   "url": "https://x.com/biki_music"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/biki_music_/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@biki_music"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/0lRvsuwuZHJMX3njHHppEf"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1827848683"
+  }
+ ],
+ "updated": "2026-12-20",
+ "tracks": {
+  "6820881504": [
+   "Villain",
+   "まぁいっか",
+   "毒と炎",
+   "ほつれ",
+   "8月の恋人 (2026 Version)",
+   "MosaiC"
+  ],
+  "6816628885": [
+   "まぁいっか"
+  ],
+  "6802517355": [
+   "MosaiC"
+  ],
+  "1827862534": [
+   "8月の恋人"
+  ],
+  "1681708523": [
+   "バク",
+   "MIRROR",
+   "灰景",
+   "正疑",
+   "SPOTLIGHT"
+  ]
+ },
+ "album_names": {
+  "6820881504": "",
+  "6816628885": "まぁいっか",
+  "6802517355": "",
+  "1827862534": "8月の恋人",
+  "1681708523": ""
+ },
+ "deezer_tried": "2026-12-20"
+}

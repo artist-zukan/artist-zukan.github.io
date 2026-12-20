@@ -1,0 +1,194 @@
+{
+ "id": 547,
+ "added": "2026-12-20",
+ "genres": [
+  "ssw"
+ ],
+ "works": [
+  "Topaz",
+  "蓮蕾 -Renrai-",
+  "Swimming Landward",
+  "Manna"
+ ],
+ "apple_ids": [
+  1437770822
+ ],
+ "submitted_links": [
+  {
+   "type": "x",
+   "url": "https://x.com/kaleidoscope_HK"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/natsukibelleza/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UC-5ogZKYnrCmAX9FgHyFKbA"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/5ZzujNEC6xf1z9j5A3JFIj"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1437770822"
+  }
+ ],
+ "fixed": {
+  "name": "Natsuki",
+  "kana": "なつき"
+ },
+ "name": "Natsuki",
+ "kana": "なつき",
+ "releases": [
+  {
+   "title": "Swimming Landward (Relaxed Ver. -Instrumental-)",
+   "kind": "Single",
+   "date": "2026-11-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/swimming-landward-relaxed-ver-instrumental-single/6829433497"
+    }
+   ]
+  },
+  {
+   "title": "Swimming Landward (Relaxed Ver.)",
+   "kind": "Single",
+   "date": "2025-12-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/swimming-landward-relaxed-ver-single/1853741526"
+    }
+   ]
+  },
+  {
+   "title": "Beautiful Tango (Hindi Zahra Cover)",
+   "kind": "Single",
+   "date": "2025-09-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/beautiful-tango-hindi-zahra-cover-single/1833860054"
+    }
+   ]
+  },
+  {
+   "title": "Breath of Love (Live in Tokyo At Gemini Theater)",
+   "kind": "Single",
+   "date": "2025-04-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/breath-of-love-live-in-tokyo-at-gemini-theater-single/1804316222"
+    }
+   ]
+  },
+  {
+   "title": "蓮蕾 (Radio Mix)",
+   "kind": "Single",
+   "date": "2019-05-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%93%AE%E8%95%BE-radio-mix-single/1545935260"
+    }
+   ]
+  },
+  {
+   "title": "Topaz (Live in Tokyo At Gemini Theater)",
+   "kind": "Single",
+   "date": "2019-05-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/topaz-live-in-tokyo-at-gemini-theater-single/1817580167"
+    }
+   ]
+  },
+  {
+   "title": "Topaz",
+   "kind": "Single",
+   "date": "2019-05-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/topaz-single/1748496730"
+    }
+   ]
+  },
+  {
+   "title": "蓮蕾 (Malhar Mix)",
+   "kind": "Single",
+   "date": "2019-05-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%93%AE%E8%95%BE-malhar-mix-single/1516106318"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174d97fa10b596e5f460d3a2ece",
+ "links": [
+  {
+   "type": "x",
+   "url": "https://x.com/kaleidoscope_HK"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/natsukibelleza/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UC-5ogZKYnrCmAX9FgHyFKbA"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/5ZzujNEC6xf1z9j5A3JFIj"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1437770822"
+  }
+ ],
+ "updated": "2026-12-20",
+ "tracks": {
+  "6829433497": [
+   "Swimming Landward (Relaxed Ver. -Instrumental-)"
+  ],
+  "1853741526": [
+   "Swimming Landward (Relaxed Ver.)"
+  ],
+  "1833860054": [
+   "Beautiful Tango (Hindi Zahra Cover)"
+  ],
+  "1804316222": [
+   "Breath of Love (Live In Tokyo at Gemini Theater)"
+  ],
+  "1545935260": [
+   "蓮蕾 (Radio Mix)"
+  ],
+  "1817580167": [
+   "Topaz (Live In Tokyo at Gemini Theater)"
+  ],
+  "1748496730": [
+   "Topaz"
+  ],
+  "1516106318": [
+   "蓮蕾 (Malhar Mix)"
+  ]
+ },
+ "album_names": {
+  "6829433497": "",
+  "1853741526": "",
+  "1833860054": "",
+  "1804316222": "",
+  "1545935260": "蓮蕾 (Radio Mix)",
+  "1817580167": "",
+  "1748496730": "",
+  "1516106318": "蓮蕾 (Malhar Mix)"
+ }
+}

@@ -1,0 +1,136 @@
+{
+ "id": 546,
+ "added": "2026-12-20",
+ "genres": [
+  "singer"
+ ],
+ "works": [
+  "Moon Globe",
+  "Days"
+ ],
+ "apple_ids": [
+  1390903780
+ ],
+ "submitted_links": [
+  {
+   "type": "x",
+   "url": "https://x.com/ramuramu_23"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/ramuramu_23/"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/0bsAcF4tsIt78db009Lz2O"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1390903780"
+  }
+ ],
+ "fixed": {
+  "name": "SARAH",
+  "kana": "さら"
+ },
+ "name": "SARAH",
+ "kana": "さら",
+ "releases": [
+  {
+   "title": "VIP PARTY HITS -BEST DANCE MUSIC- mixed by SARAH",
+   "kind": "Album",
+   "date": "2020-03-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/vip-party-hits-best-dance-music-mixed-by-sarah/1501514407"
+    }
+   ]
+  },
+  {
+   "title": "Moon Globe",
+   "kind": "Single",
+   "date": "2017-09-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/moon-globe-single/1390943604"
+    }
+   ]
+  },
+  {
+   "title": "Days",
+   "kind": "Single",
+   "date": "2017-09-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/days-single/1452461866"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024e00ad69387749073dc92cb4",
+ "links": [
+  {
+   "type": "x",
+   "url": "https://x.com/ramuramu_23"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/ramuramu_23/"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/0bsAcF4tsIt78db009Lz2O"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1390903780"
+  }
+ ],
+ "updated": "2026-12-20",
+ "tracks": {
+  "1501514407": [
+   "Shape of You (SME Cover) [Mixed]",
+   "Taki Taki (SME Trax Cover) [Mixed]",
+   "Lean On (SME Cover) [Mixed]",
+   "Sorry (SME Cover) [Mixed]",
+   "Anywhere (Mixed) [feat. Ann G]",
+   "Back On You (Mixed)",
+   "USED TO BE (Mixed)",
+   "day after day (Mixed)",
+   "Barely Breathing (Mixed) [feat. Lauren Nicole]",
+   "Despacito (Remix) [SME Project Dance Cover] [Mixed]",
+   "Get Low (SME Project Dance Cover) [Mixed]",
+   "LOVE SUNSHINE (DJ TORA & MK Sunset Remix) [Mixed] [feat. SHiON]",
+   "Tonight (Mixed) [feat. Lauren Nicole]",
+   "How To Love (Mixed) [feat. Conan Mac]",
+   "Dura (SME Dance Cover) [Mixed]",
+   "Mama (SME Project Dance Cover) [Mixed]",
+   "Rise (SME Project Dance Cover) [Mixed]",
+   "Nervous (Mixed)",
+   "About You (Mixed)",
+   "Senrigan (Mixed)",
+   "One More Time (SME Project Dance Cover) [Mixed]",
+   "I Want It That Way (SME Dance Cover) [Mixed]",
+   "I Want You Back (SME Project Dance Cover) [Mixed]",
+   "Stickwitu (SME Dance Cover) [Mixed]",
+   "Can't Take My Eyes Off You (SME Project Dance Cover) [Mixed]",
+   "Dancing Queen (SME Cover) [Mixed]",
+   "September (SME Dance Cover) [Mixed]",
+   "Stand by Me (SME Project Dance Cover) [Mixed]"
+  ],
+  "1390943604": [
+   "Moon Globe"
+  ],
+  "1452461866": [
+   "Days"
+  ]
+ },
+ "album_names": {
+  "1501514407": "",
+  "1390943604": "",
+  "1452461866": ""
+ }
+}

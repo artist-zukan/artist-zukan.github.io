@@ -1,0 +1,40 @@
+{
+ "id": 544,
+ "added": "2026-12-20",
+ "genres": [
+  "singer"
+ ],
+ "works": [
+  "虹の世界"
+ ],
+ "submitted_links": [
+  {
+   "type": "x",
+   "url": "https://x.com/shihorainbow"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCkLEwpAn3F_3qwMYQ9OUW2g"
+  }
+ ],
+ "fixed": {
+  "name": "Shiho Rainbow",
+  "kana": "しほ れいんぼー"
+ },
+ "name": "Shiho Rainbow",
+ "kana": "しほ れいんぼー",
+ "apple_ids": [],
+ "releases": [],
+ "links": [
+  {
+   "type": "x",
+   "url": "https://x.com/shihorainbow"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCkLEwpAn3F_3qwMYQ9OUW2g"
+  }
+ ],
+ "updated": "2026-12-20",
+ "deezer_tried": "2026-12-20"
+}
