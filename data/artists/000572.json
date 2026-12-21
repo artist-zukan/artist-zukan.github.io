@@ -1,0 +1,198 @@
+{
+ "id": 572,
+ "added": "2026-12-22",
+ "genres": [
+  "ssw"
+ ],
+ "submitted_links": [
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/310911822"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/kurasawabar"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/momokokurasawa/"
+  }
+ ],
+ "fixed": {
+  "name": "倉沢桃子",
+  "kana": "くらさわ ももこ"
+ },
+ "name": "倉沢桃子",
+ "kana": "くらさわ ももこ",
+ "releases": [
+  {
+   "title": "Michishirube (2023 Mix)",
+   "kind": "Album",
+   "date": "2024-08-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/michishirube-2023-mix/1759901303"
+    }
+   ]
+  },
+  {
+   "title": "Hacchan (2023 Remaster)",
+   "kind": "Album",
+   "date": "2023-12-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hacchan-2023-remaster/1718205820"
+    }
+   ]
+  },
+  {
+   "title": "Genmai to Kappuramen (2023 Remaster)",
+   "kind": "Album",
+   "date": "2023-12-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/genmai-to-kappuramen-2023-remaster/1718205083"
+    }
+   ]
+  },
+  {
+   "title": "Kizuato (2023 Remaster)",
+   "kind": "Album",
+   "date": "2023-11-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kizuato-2023-remaster/1715230653"
+    }
+   ]
+  },
+  {
+   "title": "Taion (2023 Remaster)",
+   "kind": "Album",
+   "date": "2023-10-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/taion-2023-remaster/1709440244"
+    }
+   ]
+  },
+  {
+   "title": "Kioku (2023 Remaster)",
+   "kind": "Album",
+   "date": "2023-09-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kioku-2023-remaster/1706359822"
+    }
+   ]
+  },
+  {
+   "title": "Hello Myself",
+   "kind": "Album",
+   "date": "2008-09-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hello-myself/298408780"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "x",
+   "url": "https://x.com/kurasawabar"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/momokokurasawa/"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/310911822"
+  }
+ ],
+ "updated": "2026-12-22",
+ "tracks": {
+  "1759901303": [
+   "人間らしく (2023 Mix)",
+   "笑顔 (2023 Mix)",
+   "オレンジ (2023 Mix)",
+   "生きてゆくから (2023 Mix)",
+   "ぼくはお月さんじゃないから (2023 Mix)",
+   "君ん家 (2023 Mix)",
+   "おかえり (2023 Mix)"
+  ],
+  "1718205820": [
+   "はっちゃん",
+   "ねぇ はっちゃん",
+   "春の道",
+   "はっちゃん 結婚 おめでとう",
+   "鶏肉と塩コショウ",
+   "ともだち",
+   "理由"
+  ],
+  "1718205083": [
+   "奇蹟",
+   "未完成",
+   "西八王子のバラッド",
+   "ないものねだりのうた",
+   "はっちゃん",
+   "柱にわたしの身長を刻んで嬉しそうにしていた人を思い出している",
+   "命",
+   "他愛のない話",
+   "母になることになりました",
+   "おかえり",
+   "鶏肉と塩コショウ"
+  ],
+  "1715230653": [
+   "奇蹟",
+   "こんな冷たい雨が降る夜は",
+   "軌跡 (2023 Remaster)",
+   "今日ここにいるあなたが",
+   "春の風邪",
+   "他愛のない話",
+   "今日は花火大会",
+   "いのちの成分",
+   "もがいて生く"
+  ],
+  "1709440244": [
+   "そんなふうに僕は",
+   "西八王子のバラッド",
+   "一分一秒",
+   "からあげ",
+   "幸せのスイッチ",
+   "名前を呼んだ",
+   "猫のくせに",
+   "繋ぐ力",
+   "鶏肉と塩コショウ",
+   "空白の一日"
+  ],
+  "1706359822": [
+   "命",
+   "家族写真",
+   "旅の途中",
+   "1208",
+   "孤独の裏、君の隣",
+   "未完成",
+   "あなたが生きるそのやり方が大好きだから傍にいさせて",
+   "オリオン座流星群"
+  ],
+  "298408780": []
+ },
+ "album_names": {
+  "1759901303": "道標 (2023 Mix)",
+  "1718205820": "はっちゃん (2023 Remaster)",
+  "1718205083": "玄米とカップラーメン (2023 Remaster)",
+  "1715230653": "傷跡 (2023 Remaster)",
+  "1709440244": "体温 (2023 Remaster)",
+  "1706359822": "記憶 (2023 Remaster)",
+  "298408780": ""
+ },
+ "deezer_tried": "2026-12-22"
+}

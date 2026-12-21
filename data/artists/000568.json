@@ -472,6 +472,10 @@
    "url": "https://music.apple.com/jp/artist/74493867"
   },
   {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/4072583"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E8%97%A4%E7%AB%B9%E5%96%84"
   }
@@ -1319,5 +1323,8 @@
   "永六輔": "fe5c040c-4a03-468a-986a-2d29e71cc8f5",
   "湯川れい子": "f8ad2e62-79aa-4d36-9878-7c71d8d23e75"
  },
- "credits_tried": "2026-12-21"
+ "credits_tried": "2026-12-21",
+ "deezer_tried": "2026-12-22",
+ "deezer_id": 4072583,
+ "jp_titles": {}
 }

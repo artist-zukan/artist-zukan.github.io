@@ -20,10 +20,18 @@
  ],
  "links": [
   {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/198050487"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E5%A6%BB%E5%A4%AB%E6%9C%A8%E5%B4%87%E6%AC%A1"
   }
  ],
  "updated": "2026-12-21",
- "apple_tried": "2026-12-21"
+ "apple_tried": "2026-12-21",
+ "deezer_tried": "2026-12-22",
+ "deezer_id": 198050487,
+ "jp_titles": {},
+ "icon": ""
 }
