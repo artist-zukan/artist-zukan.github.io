@@ -244,6 +244,12 @@ export function Home({ data, hydrating }) {
   }, [all, f])
   const today = new Intl.DateTimeFormat('ja-JP', { timeZone: 'Asia/Tokyo', month: '2-digit', day: '2-digit' }).format(new Date()).replace('/', '-')
   const bday = useMemo(() => (all ? all.filter((a) => a.b === today) : []), [all, today])
+  const soon = useMemo(() => {     // この先7日のお誕生日（日本時間）
+    if (!all) return []
+    const md = (n) => new Intl.DateTimeFormat('ja-JP', { timeZone: 'Asia/Tokyo', month: '2-digit', day: '2-digit' }).format(new Date(Date.now() + n * 864e5)).replace('/', '-')
+    const days = [1, 2, 3, 4, 5, 6, 7].map(md)
+    return all.filter((a) => days.includes(a.b)).sort((x, y) => days.indexOf(x.b) - days.indexOf(y.b))
+  }, [all, today])
   const rows = list ?? (filtering || f.sort !== 'new' ? [] : data.list)
   const total = list ? list.length : data.total
   const shown = tiles ? show * 1.5 : show
@@ -287,6 +293,10 @@ export function Home({ data, hydrating }) {
           <ul className="list">{bday.map((a) => (
             <li key={a.i}><Link to={`artist/${a.i}/`} className="card row" onOpen={morph}><Avatar id={a.i} name={a.n} icon={a.v} size="m" />
               <span className="grow"><b>{a.n}</b><small>{a.p}</small></span><Icon name="next" /></Link></li>))}</ul></section>}
+        {soon.length > 0 && <section className="bday"><div className="head"><h2>もうすぐお誕生日</h2><span className="count">この先1週間</span></div>
+          <ul className="list">{soon.map((a) => (
+            <li key={a.i}><Link to={`artist/${a.i}/`} className="card row" onOpen={morph}><Avatar id={a.i} name={a.n} icon={a.v} size="m" />
+              <span className="grow"><b>{a.n}</b><small>{+a.b.slice(0, 2)}月{+a.b.slice(3)}日</small></span><Icon name="next" /></Link></li>))}</ul></section>}
         {data.faces?.length > 0 && <section><div className="head"><h2>クローズアップ</h2><span className="count">日替わり</span></div>
           <p className="note intro">自分の歌を作り、歌い続けている人たち。まだ知らない歌に出会えるかもしれません。</p>
           <ul className="list">{data.faces.map((a) => (
