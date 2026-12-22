@@ -1,0 +1,212 @@
+{
+ "id": 575,
+ "name": "上杉昇",
+ "kana": "うえすぎ しょう",
+ "roma": "Shō Uesugi",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "神奈川県",
+ "qid": "Q11359200",
+ "mbid": "90c50249-880d-422b-9ca9-8fd3e28e7038",
+ "added": "2026-12-22",
+ "releases": [
+  {
+   "title": "SPOILS #3 Dragon Blood Jasper",
+   "kind": "Album",
+   "date": "2024-06-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/spoils-3-dragon-blood-jasper/1746377248"
+    }
+   ]
+  },
+  {
+   "title": "SPOILS #2 Azurite in Granite (Selected Version)",
+   "kind": "Album",
+   "date": "2023-05-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/spoils-2-azurite-in-granite-selected-version/1687530444"
+    }
+   ]
+  },
+  {
+   "title": "Sekaigaowarumadewa",
+   "kind": "Single",
+   "date": "2022-12-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sekaigaowarumadewa-single/1656267710"
+    }
+   ]
+  },
+  {
+   "title": "FROZEN WORLD",
+   "kind": "Single",
+   "date": "2013-05-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/frozen-world-single/642761913"
+    }
+   ]
+  },
+  {
+   "title": "SPOILS",
+   "kind": "Album",
+   "date": "2006-12-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/spoils/293803759"
+    }
+   ]
+  },
+  {
+   "title": "Blackout In the Galaxy",
+   "kind": "Album",
+   "date": "2006-02-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/blackout-in-the-galaxy/200900249"
+    }
+   ]
+  },
+  {
+   "title": "poo pee people",
+   "kind": "Single",
+   "date": "2005-11-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/poo-pee-people-single/115212441"
+    }
+   ]
+  },
+  {
+   "title": "飛んで散れ",
+   "kind": "Single",
+   "date": "2005-08-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%A3%9B%E3%82%93%E3%81%A7%E6%95%A3%E3%82%8C-single/115212322"
+    }
+   ]
+  },
+  {
+   "title": "L.O.G",
+   "kind": "EP",
+   "date": "2004-11-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/l-o-g-ep/89319076"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.wesugi.net/"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/89318217"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E6%9D%89%E6%98%87"
+  }
+ ],
+ "updated": "2026-12-22",
+ "apple_tried": "2026-12-22",
+ "apple_ids": [
+  89318217
+ ],
+ "tracks": {
+  "1746377248": [
+   "おうお",
+   "命の別名",
+   "街路樹",
+   "アカシアの雨がやむとき",
+   "WHAT ARE YOU SO AFRAID OF",
+   "DRY YOUR TEARS",
+   "庭師KING",
+   "ズッコケ道中",
+   "月世界",
+   "東京ドリーム",
+   "I'm Here"
+  ],
+  "1687530444": [
+   "都市生活者の夜",
+   "贖罪",
+   "愛の唄",
+   "水のない水槽",
+   "エレーン",
+   "1920",
+   "防人の詩",
+   "黒の舟唄",
+   "飛ぶひと",
+   "夢の中"
+  ],
+  "1656267710": [
+   "世界が終るまでは..."
+  ],
+  "642761913": [
+   "FROZEN WORLD"
+  ],
+  "293803759": [
+   "IT'S SO EASY",
+   "TOY$! [scrambled mix]",
+   "YARD OF BLONDE GIRLS",
+   "SAME SIDE",
+   "CAR SEAT (GOD'S PRESENTS)",
+   "RAPE ME",
+   "MY MY,HEY HEY (OUT OF THE BLUE)",
+   "OH ME",
+   "世情",
+   "寂しさは秋の色",
+   "PATIENCE"
+  ],
+  "200900249": [
+   "雨音",
+   "昼の月",
+   "poo pee people",
+   "(New shit) Tough Luck",
+   "寂寥たる荒野に",
+   "Unknown Track",
+   "飛んで散れ (remix)"
+  ],
+  "115212441": [
+   "poo Pee People",
+   "GROUND'S NAME IS 零"
+  ],
+  "115212322": [
+   "飛んで散れ",
+   "カナリア(RIPPED AWAY VERSION)"
+  ],
+  "89319076": [
+   "LORELEI",
+   "TANGO",
+   "THE GROUND'S NAME IS 零"
+  ]
+ },
+ "album_names": {
+  "1746377248": "",
+  "1687530444": "",
+  "1656267710": "世界が終るまでは...",
+  "642761913": "",
+  "293803759": "",
+  "200900249": "",
+  "115212441": "",
+  "115212322": "飛んで散れ",
+  "89319076": ""
+ }
+}

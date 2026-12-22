@@ -1,0 +1,263 @@
+{
+ "id": 587,
+ "name": "吉野晃一",
+ "kana": "よしの こういち",
+ "roma": "Kōichi Yoshino",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q35567379",
+ "mbid": "dfbd9a54-304c-4c83-982d-dd7bad290c8e",
+ "added": "2026-12-22",
+ "releases": [
+  {
+   "title": "Everytime Kiss",
+   "kind": "Single",
+   "date": "2026-01-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/everytime-kiss-single/1871837603"
+    }
+   ]
+  },
+  {
+   "title": "Last Summer",
+   "kind": "Single",
+   "date": "2025-08-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0Ig2RpsywsWaGXHY3YzVVI"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/last-summer-single/1834896718"
+    }
+   ]
+  },
+  {
+   "title": "If Tokyo Goew Dark",
+   "kind": "Single",
+   "date": "2025-03-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/if-tokyo-goew-dark-single/1805310926"
+    }
+   ]
+  },
+  {
+   "title": "Diary",
+   "kind": "Single",
+   "date": "2025-03-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/diary-single/1800740437"
+    }
+   ]
+  },
+  {
+   "title": "I'm Still in Love With You",
+   "kind": "Single",
+   "date": "2025-03-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/im-still-in-love-with-you-single/1799133727"
+    }
+   ]
+  },
+  {
+   "title": "Christmas Song",
+   "kind": "Single",
+   "date": "2024-12-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/christmas-song-single/1787110340"
+    }
+   ]
+  },
+  {
+   "title": "CANVAS",
+   "kind": "EP",
+   "date": "2024-12-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2njBCduR6H5MWzdrkhXHZH"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/canvas-ep/1783067587"
+    }
+   ]
+  },
+  {
+   "title": "Season",
+   "kind": "EP",
+   "date": "2022-06-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/season-ep/1625217089"
+    }
+   ]
+  },
+  {
+   "title": "桜",
+   "kind": "Single",
+   "date": "2022-04-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%A1%9C-single/1617782239"
+    }
+   ]
+  },
+  {
+   "title": "Symphony",
+   "kind": "Single",
+   "date": "2022-02-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/symphony-single/1607715663"
+    }
+   ]
+  },
+  {
+   "title": "君は",
+   "kind": "Single",
+   "date": "2021-05-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%90%9B%E3%81%AF-single/1564649026"
+    }
+   ]
+  },
+  {
+   "title": "D.I.Y",
+   "kind": "Album",
+   "date": "2020-12-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/d-i-y/1545947647"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024fc50bcbceedeee56deb6995",
+ "links": [
+  {
+   "type": "x",
+   "url": "https://x.com/ykoichiofficial"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/ykoichiofficia2"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/koichi_official1/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@koichi_yoshino"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/0TLUMZfhFadO4A2lQqZgFx"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1345809393"
+  },
+  {
+   "type": "recochoku",
+   "url": "https://recochoku.jp/artist/2001407746/"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%90%89%E9%87%8E%E6%99%83%E4%B8%80"
+  }
+ ],
+ "updated": "2026-12-22",
+ "tracks": {
+  "1871837603": [
+   "Everytime kiss"
+  ],
+  "1834896718": [
+   "Last Summer"
+  ],
+  "1805310926": [
+   "東京が真っ暗になれば"
+  ],
+  "1800740437": [
+   "Diary"
+  ],
+  "1799133727": [
+   "I'm still in love with you"
+  ],
+  "1787110340": [
+   "Christmas Song"
+  ],
+  "1783067587": [
+   "Sky",
+   "Special",
+   "Cherish",
+   "Crazy my love",
+   "なんだかBlue",
+   "CANVAS"
+  ],
+  "1625217089": [
+   "Dance with me",
+   "Boogie Drive",
+   "ByeBye",
+   "I miss you",
+   "君と僕の話",
+   "Dance with me (Instrumental)",
+   "Boogie Drive (Instrumental)",
+   "ByeBye (Instrumental)",
+   "I miss you (Instrumental)",
+   "君と僕の話 (Instrumental)"
+  ],
+  "1617782239": [
+   "桜"
+  ],
+  "1607715663": [
+   "Symphony"
+  ],
+  "1564649026": [
+   "君は"
+  ],
+  "1545947647": [
+   "Blend room",
+   "Super Lover",
+   "恋",
+   "missin U",
+   "Candle",
+   "Lucky Smoke Chocolate",
+   "PRIDE"
+  ]
+ },
+ "album_names": {
+  "1871837603": "",
+  "1834896718": "",
+  "1805310926": "東京が真っ暗になれば",
+  "1800740437": "",
+  "1799133727": "",
+  "1787110340": "",
+  "1783067587": "",
+  "1625217089": "",
+  "1617782239": "桜",
+  "1607715663": "",
+  "1564649026": "君は",
+  "1545947647": ""
+ }
+}

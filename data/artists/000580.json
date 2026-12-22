@@ -1,0 +1,188 @@
+{
+ "id": 580,
+ "name": "工藤ちゃん",
+ "kana": null,
+ "roma": "Kudō-chan",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q24868509",
+ "mbid": "6613f535-2aab-48aa-bd80-8d9ccd60c4e4",
+ "added": "2026-12-22",
+ "releases": [
+  {
+   "title": "夏に見た夢",
+   "kind": "Album",
+   "date": "2022-11-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6Pg1lxgiyVqMugxGSL5be4"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1670289992"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/bigup13540073/"
+    }
+   ]
+  },
+  {
+   "title": "四角い部屋",
+   "kind": "Single",
+   "date": "2022-06-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/08UNe516Etm9MGOX0XyVYn"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1628350879"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/bigup13379481/"
+    }
+   ]
+  },
+  {
+   "title": "エクスフレンズ",
+   "kind": "Album",
+   "date": "2019-10-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4ZdwuTW5uGA5t7yDxEmWp3"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1500691804"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/bigup13068479/"
+    }
+   ]
+  },
+  {
+   "title": "君といた部屋",
+   "kind": "Album",
+   "date": "2018-05-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4Tg3HB3G9YbcJ4KNKyoUCD"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1497261243"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/bigup13060617/"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a949302f1ffcbc9651bf58f8",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://rhkudo-cmyyk.wixsite.com/kudo-chan"
+  },
+  {
+   "type": "blog",
+   "url": "https://kudochan.tumblr.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/kudo_chan_bot"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/traum_katze"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/traum_katze/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCQi0Hah-B-r4mWjvEJHOzAw"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/2ES0I1zHlMsUmhvp9LQckz"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1406779486"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B7%A5%E8%97%A4%E3%81%A1%E3%82%83%E3%82%93"
+  }
+ ],
+ "updated": "2026-12-22",
+ "tracks": {
+  "1670289992": [
+   "なっちゃん",
+   "海風のようだ",
+   "3番目の女β",
+   "ニュートン",
+   "いまどきの女の子",
+   "ハートビート",
+   "他人の食卓",
+   "オーガスト",
+   "あすのゆめ",
+   "メビウス",
+   "東京(仮)",
+   "夏休みが終わる"
+  ],
+  "1628350879": [
+   "四角い部屋"
+  ],
+  "1500691804": [
+   "フレンズ",
+   "アグリー",
+   "バンドマンの女",
+   "シックスティーンガールフレンド",
+   "愛しいなんて",
+   "青空の下でも",
+   "天気がいい日は",
+   "セプテンバー",
+   "ストロベリードリーム",
+   "嘘でもいいから",
+   "あなたの彼女がうらやましい",
+   "ドクターマーチン",
+   "鯉に恋",
+   "燦々サンタ",
+   "秘密のバラード"
+  ],
+  "1497261243": [
+   "ドキドキさせて",
+   "小さな世界",
+   "三番目の女",
+   "低気圧彼女",
+   "低用量彼氏",
+   "Cheereal",
+   "僕と下北沢",
+   "水深5cm",
+   "快楽論",
+   "君に",
+   "音楽",
+   "ワンルームパーティー",
+   "君のいる町"
+  ]
+ },
+ "album_names": {
+  "1670289992": "夏に見た夢",
+  "1628350879": "四角い部屋",
+  "1500691804": "エクスフレンズ",
+  "1497261243": "君といた部屋"
+ }
+}

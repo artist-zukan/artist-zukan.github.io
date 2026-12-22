@@ -1,0 +1,64 @@
+{
+ "id": 578,
+ "name": "上田現",
+ "kana": "うえだ げん",
+ "roma": "Gen Ueda",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "兵庫県",
+ "qid": "Q11359867",
+ "mbid": "682f3d0f-01a8-4459-9172-a0a63055cbde",
+ "added": "2026-12-22",
+ "passed": true,
+ "releases": [
+  {
+   "title": "キコエルカイ〜THE BEST OF UEDA GEN〜",
+   "kind": "Album",
+   "date": "2009-03-18",
+   "links": []
+  },
+  {
+   "title": "Atlas",
+   "kind": "Album",
+   "date": "2008-09-24",
+   "links": []
+  },
+  {
+   "title": "十秒後の世界",
+   "kind": "Album",
+   "date": "2003-11-06",
+   "links": []
+  },
+  {
+   "title": "夕焼けロック",
+   "kind": "Album",
+   "date": "2001-05-16",
+   "links": []
+  },
+  {
+   "title": "森の掟",
+   "kind": "Album",
+   "date": "1996-03-23",
+   "links": []
+  },
+  {
+   "title": "コリアンドル",
+   "kind": "Album",
+   "date": "1991-06-21",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.uedagen.com/"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E7%94%B0%E7%8F%BE"
+  }
+ ],
+ "updated": "2026-12-22",
+ "apple_tried": "2026-12-22"
+}

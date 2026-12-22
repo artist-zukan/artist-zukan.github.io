@@ -1,0 +1,567 @@
+{
+ "id": 582,
+ "name": "中山ラビ",
+ "kana": "なかやま らび",
+ "roma": "Rabi Nakayama",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "東京都",
+ "qid": "Q11364030",
+ "mbid": "8853a584-12f9-4665-a70b-49cf37d9d1b6",
+ "added": "2026-12-22",
+ "passed": true,
+ "releases": [
+  {
+   "title": "ラビ組",
+   "kind": "Album",
+   "date": "2006-07-05",
+   "links": []
+  },
+  {
+   "title": "ゴールデン☆ベスト",
+   "kind": "Album",
+   "date": "2006-07-05",
+   "links": []
+  },
+  {
+   "title": "Golden Best: Nakayama Rabi",
+   "kind": "Album",
+   "date": "2006-07-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/golden-best-nakayama-rabi/1442955339"
+    }
+   ]
+  },
+  {
+   "title": "女です＋なかのあなた（抄録）",
+   "kind": "Album",
+   "date": "2004-10-15",
+   "links": []
+  },
+  {
+   "title": "ひらひら＋もうすぐ（抄録）",
+   "kind": "Album",
+   "date": "2004-10-15",
+   "links": []
+  },
+  {
+   "title": "ラビing",
+   "kind": "Album",
+   "date": "2002-09-21",
+   "links": []
+  },
+  {
+   "title": "ラビ",
+   "kind": "Album",
+   "date": "2001-05-13",
+   "links": []
+  },
+  {
+   "title": "BALANCIN’",
+   "kind": "Album",
+   "date": "1987-03-05",
+   "links": []
+  },
+  {
+   "title": "甘い薬を口に含んで",
+   "kind": "Album",
+   "date": "1983-10-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3ovYvQ7NY5ea6BPkSLQhwR"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1587633160"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/263650882"
+    }
+   ]
+  },
+  {
+   "title": "Amai Kusuriwo Kuchini Fukunde",
+   "kind": "Album",
+   "date": "1983-10-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/amai-kusuriwo-kuchini-fukunde/1587633160"
+    }
+   ]
+  },
+  {
+   "title": "SUKI",
+   "kind": "Album",
+   "date": "1983-04-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6tFQszcjrlXWpMEZwDJQSu"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1587632964"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/263650462"
+    }
+   ]
+  },
+  {
+   "title": "MUZAN",
+   "kind": "Album",
+   "date": "1982-04-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5GEnl7g3S12qD6UaK3yJpb"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1587633127"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/263651512"
+    }
+   ]
+  },
+  {
+   "title": "会えば最高",
+   "kind": "Album",
+   "date": "1980-10-28",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6jB3JACTvbIAv6qTfPdK0a"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1587632968"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/263650072"
+    }
+   ]
+  },
+  {
+   "title": "Aeba Saiko",
+   "kind": "Album",
+   "date": "1980-10-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/aeba-saiko/1587632968"
+    }
+   ]
+  },
+  {
+   "title": "Rabi +3",
+   "kind": "Album",
+   "date": "1980-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rabi-3/1587633077"
+    }
+   ]
+  },
+  {
+   "title": "ラビ",
+   "kind": "EP",
+   "date": "1980",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/13dSb99j3LpeGcWRPXq7MK"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1587633077"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/263651742"
+    }
+   ]
+  },
+  {
+   "title": "はだ絵",
+   "kind": "Album",
+   "date": "1978-10-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2OyeTwQDSmVm2QvDl8suNU"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1587633232"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/263651652"
+    }
+   ]
+  },
+  {
+   "title": "Hadae",
+   "kind": "Album",
+   "date": "1978-10-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hadae/1587633232"
+    }
+   ]
+  },
+  {
+   "title": "Rabi Nakano Anata",
+   "kind": "Album",
+   "date": "1977-08-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rabi-nakano-anata/1587633364"
+    }
+   ]
+  },
+  {
+   "title": "なかのあなた",
+   "kind": "Album",
+   "date": "1977-08",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6WEv1SvTCeNgYrgNS71b4e"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1587633364"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/263651822"
+    }
+   ]
+  },
+  {
+   "title": "ラビ・もうすぐ",
+   "kind": "Album",
+   "date": "1976-12-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7rswegNWU4sQKRHtRfU3w0"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1587633234"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/263651542"
+    }
+   ]
+  },
+  {
+   "title": "Rabi Mousugu +2",
+   "kind": "Album",
+   "date": "1976-12-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rabi-mousugu-2/1587633234"
+    }
+   ]
+  },
+  {
+   "title": "女です",
+   "kind": "Album",
+   "date": "1975-12-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5rOQxEcjzTBvRyAssKl0Nm"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1587633113"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/263651332"
+    }
+   ]
+  },
+  {
+   "title": "Rabi Onnadesu",
+   "kind": "Album",
+   "date": "1975-12-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rabi-onnadesu/1587633113"
+    }
+   ]
+  },
+  {
+   "title": "Rabi Hira Hira",
+   "kind": "Album",
+   "date": "1974-07-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rabi-hira-hira/1587633004"
+    }
+   ]
+  },
+  {
+   "title": "ラビ：ひらひら",
+   "kind": "Album",
+   "date": "1974-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1VH48ebylZSOupTAANdlfn"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1587633004"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/263650162"
+    }
+   ]
+  },
+  {
+   "title": "私ってこんな",
+   "kind": "Album",
+   "date": "1972-12-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1QBiTWWFor2IzF3fr6uSwK"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1587633261"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/263649442"
+    }
+   ]
+  },
+  {
+   "title": "Watashitte Konna",
+   "kind": "Album",
+   "date": "1972-12-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/watashitte-konna/1587633261"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024a88510e81e89d7680f5baae",
+ "links": [
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/rabi.myackpages"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/5RjglKxmO2wkHTuS7WVGeY"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/161159004"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/147535412"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%B1%B1%E3%83%A9%E3%83%93"
+  }
+ ],
+ "updated": "2026-12-22",
+ "tracks": {
+  "1442955339": [
+   "昔の知恵は今滅びてく",
+   "川にそって",
+   "人は少しづつ変る",
+   "ひらひら",
+   "夢のドライブ",
+   "その気になってるわ",
+   "時よおやすみ",
+   "念仏ぐらし",
+   "橋が燃える",
+   "であい",
+   "何年ぶりかで",
+   "色さめて",
+   "星のくだける音きこえますか",
+   "ノスタルジィ",
+   "グッバイ上海"
+  ],
+  "1587633160": [
+   "わるい癖",
+   "甘い薬を口に含んで",
+   "恋上手",
+   "壊れたピアノ",
+   "ミモザの影",
+   "気紛れて",
+   "手相",
+   "お人好し",
+   "広場にて",
+   "不在"
+  ],
+  "1587632964": [
+   "嘆きの南方航路",
+   "愛したりない",
+   "スープをさめさせないで",
+   "海の予感",
+   "無情",
+   "グッバイ上海",
+   "早春",
+   "花物語",
+   "冬のノクターン",
+   "ルフラン"
+  ],
+  "1587633127": [
+   "MUZAN",
+   "港町情話",
+   "スローモーション",
+   "愛のレッスン",
+   "ノスタルジィ",
+   "私の胸は鈴のよう",
+   "言霊",
+   "意地っぱり",
+   "泣けない女",
+   "深い霧"
+  ],
+  "1587632968": [
+   "困った女",
+   "きみのオアシス",
+   "さわれますか",
+   "コーヒータイム",
+   "ダウン・ダウン",
+   "どこのだれですか",
+   "夢の島の王子",
+   "星のくだける音きこえますか",
+   "羽根がない",
+   "ウーララ"
+  ],
+  "1587633077": [
+   "ねえ、やめてごらん (ラビVersion)",
+   "ガンマンのブルース (ラビVersion)",
+   "そんな時最高",
+   "Down Down (ラビVersion)",
+   "時よおやすみ",
+   "心中",
+   "未練"
+  ],
+  "1587633232": [
+   "何年ぶりかで",
+   "決めてしまえば",
+   "むしあつい日の午後",
+   "眠れない夜",
+   "とりもどせないんでしょうか",
+   "半分だけ",
+   "そのままのまま",
+   "風よ",
+   "プリプリプララ",
+   "だから私は"
+  ],
+  "1587633364": [
+   "どうしますか",
+   "さわる",
+   "色さめて",
+   "やらないか",
+   "橋が燃える",
+   "よーいどん",
+   "であい",
+   "夢うる人",
+   "立つ",
+   "よぶ"
+  ],
+  "1587633234": [
+   "一年がおわる",
+   "いいじゃないか",
+   "念仏ぐらし",
+   "白昼夢",
+   "二十才になっても",
+   "ひとりっこ",
+   "かえりたくって",
+   "あの子",
+   "あんた",
+   "そもそも",
+   "アフリカへ",
+   "アワレこの卋にふるものは"
+  ],
+  "1587633113": [
+   "あてのない一日",
+   "ねぇ!やめてごらん",
+   "その気になってるわ",
+   "時にはランボーに",
+   "ガンマンのブルース",
+   "山高帽子",
+   "じっとしてな",
+   "こころがけ",
+   "小さな嵐",
+   "太陽"
+  ],
+  "1587633004": [
+   "川にそって",
+   "人は少しづつ変る",
+   "こえられない",
+   "わかれ",
+   "こうして二人",
+   "たいへんだあ!",
+   "ドアをあけて",
+   "ひらひら",
+   "夢のドライブ",
+   "いいくらし",
+   "祈り"
+  ],
+  "1587633261": [
+   "きっとそうなるわ",
+   "どうしよう",
+   "どんなにしたってさ",
+   "わたしが望むのは",
+   "エントツとけむり",
+   "昔の知恵は今滅びてく",
+   "片足ジャック",
+   "13円50銭",
+   "ちんちん電車",
+   "バッタのように",
+   "私ってこんな"
+  ]
+ },
+ "album_names": {
+  "1442955339": "ゴールデン☆ベスト: 中山ラビ",
+  "1587633160": "甘い薬を口に含んで",
+  "1587632964": "",
+  "1587633127": "",
+  "1587632968": "会えば最高",
+  "1587633077": "ラビ+3",
+  "1587633232": "はだ絵",
+  "1587633364": "ラビ なかのあなた",
+  "1587633234": "ラビ もうすぐ+2",
+  "1587633113": "ラビ 女です",
+  "1587633004": "ラビ ひらひら",
+  "1587633261": "私ってこんな"
+ }
+}

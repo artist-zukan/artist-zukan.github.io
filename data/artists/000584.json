@@ -1,0 +1,119 @@
+{
+ "id": 584,
+ "name": "中野愛子",
+ "kana": "なかの あいこ",
+ "roma": "Aiko Nakano",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "福岡県",
+ "qid": "Q11367590",
+ "mbid": "f2adea5a-5cd5-421c-a2c8-24b169a09c23",
+ "added": "2026-12-22",
+ "releases": [
+  {
+   "title": "カメリアの瞳",
+   "kind": "Single",
+   "date": "2011-05-11",
+   "links": []
+  },
+  {
+   "title": "\"Aria the Scarlet Ammo\" Ending Theme: Camellia no Hitomi",
+   "kind": "Single",
+   "date": "2011-05-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/aria-the-scarlet-ammo-ending-theme-camellia-no-hitomi/432262189"
+    }
+   ]
+  },
+  {
+   "title": "フレンズ",
+   "kind": "Single",
+   "date": "2010-01-27",
+   "links": []
+  },
+  {
+   "title": "Dance In The Vampire Bund  Opening Theme \"Friends\"",
+   "kind": "Single",
+   "date": "2010-01-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dance-in-the-vampire-bund-opening-theme-friends-single/349276693"
+    }
+   ]
+  },
+  {
+   "title": "Kuchinashi",
+   "kind": "Single",
+   "date": "2008-11-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kuchinashi-single/323797620"
+    }
+   ]
+  },
+  {
+   "title": "In the Autumn",
+   "kind": "EP",
+   "date": "2008-08-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/in-the-autumn-ep/323748942"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.jvcmusic.co.jp/-/Artist/A023012.html"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/aiko-nakano0710/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/AikoNakano710"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/289318137"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E9%87%8E%E6%84%9B%E5%AD%90_%28%E3%82%B7%E3%83%B3%E3%82%AC%E3%83%BC%E3%82%BD%E3%83%B3%E3%82%B0%E3%83%A9%E3%82%A4%E3%82%BF%E3%83%BC%29"
+  }
+ ],
+ "updated": "2026-12-22",
+ "tracks": {
+  "432262189": [
+   "カメリアの瞳",
+   "Deep Forest."
+  ],
+  "349276693": [
+   "フレンズ",
+   "ROSA"
+  ],
+  "323797620": [
+   "くちなし",
+   "LOSE"
+  ],
+  "323748942": [
+   "in the Autumn",
+   "NAME",
+   "桜chip"
+  ]
+ },
+ "album_names": {
+  "432262189": "TVアニメーション「緋弾のアリア」 エンディングテーマ『カメリアの瞳』",
+  "349276693": "テレビアニメーション 「ダンス イン ザ ヴァンパイアバンド」 オープニングテーマ 『フレンズ』",
+  "323797620": "くちなし",
+  "323748942": ""
+ }
+}

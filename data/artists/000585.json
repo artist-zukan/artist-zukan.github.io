@@ -1,0 +1,676 @@
+{
+ "id": 585,
+ "name": "ササノマリイ",
+ "kana": "ねこぼーろ",
+ "roma": "Sasanomaly",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q30936493",
+ "mbid": "bf36cd3c-8276-43e6-948e-b8d7f5035040",
+ "added": "2026-12-22",
+ "releases": [
+  {
+   "title": "ねこぼーろセレクション",
+   "kind": "Album",
+   "date": "2024-07-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1753222415"
+    }
+   ]
+  },
+  {
+   "title": "繋ぐ",
+   "kind": "Single",
+   "date": "2024-06-26",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/40Ha1UXjS5vHZBsFeCHFps"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1751861935"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0D6YCGLN7"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1024293911/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/AIXX02582B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/600929502"
+    }
+   ]
+  },
+  {
+   "title": "描いて",
+   "kind": "Single",
+   "date": "2024-06-12",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4uvlRbBFFkikhDWknG0F6w"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1749244675"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0D5M8S6VZ"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1024138776/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/AIXX02573B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/594360072"
+    }
+   ]
+  },
+  {
+   "title": "窮鼠",
+   "kind": "Single",
+   "date": "2024-05-04",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3wnb3Yhv1u82ULe4t7nNre"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1743152397"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0D2NR5MVX"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1023801951/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000100/AIXX02564B00Z_48/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/578072961"
+    }
+   ]
+  },
+  {
+   "title": "プリズム",
+   "kind": "Single",
+   "date": "2024-02-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1j0U81lNEF11yzsqPQAVCN"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1729957980"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/546784332"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/344982268"
+    }
+   ]
+  },
+  {
+   "title": "Little Missing Stars (feat. 初音ミク)",
+   "kind": "Single",
+   "date": "2023-08-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/little-missing-stars-feat-%E5%88%9D%E9%9F%B3%E3%83%9F%E3%82%AF-single/1702513253"
+    }
+   ]
+  },
+  {
+   "title": "トコシエスタ",
+   "kind": "Single",
+   "date": "2023-07-12",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7LcXqq2ETXZWYnqJ8JDeLe"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1695073410"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_la7ZG4WSZSUjkwUb1vnqeQbj-26_r5884"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0C9T94KLK"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/229c9ee6c98200d85405"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A1028253369/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000100/AICL04409B00Z_48/"
+    }
+   ]
+  },
+  {
+   "title": "アンコール",
+   "kind": "Single",
+   "date": "2023-04-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A2%E3%83%B3%E3%82%B3%E3%83%BC%E3%83%AB-single/1682195826"
+    }
+   ]
+  },
+  {
+   "title": "まわりまわる",
+   "kind": "Single",
+   "date": "2022-11-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%BE%E3%82%8F%E3%82%8A%E3%81%BE%E3%82%8F%E3%82%8B-single/1651434693"
+    }
+   ]
+  },
+  {
+   "title": "きっと変わらない色 -ねこぼーろ Version-",
+   "kind": "Single",
+   "date": "2022-07-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%8D%E3%81%A3%E3%81%A8%E5%A4%89%E3%82%8F%E3%82%89%E3%81%AA%E3%81%84%E8%89%B2-%E3%81%AD%E3%81%93%E3%81%BC%E3%83%BC%E3%82%8D-version-single/1631125249"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/AIXX02208B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "きっと変わらない色",
+   "kind": "Single",
+   "date": "2022-06-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%8D%E3%81%A3%E3%81%A8%E5%A4%89%E3%82%8F%E3%82%89%E3%81%AA%E3%81%84%E8%89%B2-single/1628564041"
+    }
+   ]
+  },
+  {
+   "title": "空と虚 (Robotaki Remix)",
+   "kind": "Album",
+   "date": "2021-09-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%A9%BA%E3%81%A8%E8%99%9A-robotaki-remix-sacra-beats-singles/1582959547"
+    }
+   ]
+  },
+  {
+   "title": "空と虚",
+   "kind": "Single",
+   "date": "2021-07-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1574680682"
+    }
+   ]
+  },
+  {
+   "title": "SEI",
+   "kind": "Single",
+   "date": "2020-08-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sei-single/1535635132"
+    }
+   ]
+  },
+  {
+   "title": "年中混乱中",
+   "kind": "Single",
+   "date": "2020-04-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1535632584"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366449822/"
+    }
+   ]
+  },
+  {
+   "title": "SHOUDOU",
+   "kind": "Single",
+   "date": "2019-04-24",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=MLrp4rOXoTs"
+    },
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/31DgtikcEL1Fjbt63AdbRL"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1535628368"
+    },
+    {
+     "type": "soundcloud",
+     "url": "https://soundcloud.com/sasanomaly/shoudou"
+    }
+   ]
+  },
+  {
+   "title": "LOVE",
+   "kind": "Single",
+   "date": "2019-01-16",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=wdx2Ndg-aVs"
+    },
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5a3Bibi1EmsQ7XZ8VvB9KM"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-single/1535628255"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_llKONkNpChy1tkU8kUOpEUf06pV6KxwVo"
+    }
+   ]
+  },
+  {
+   "title": "MUIMI",
+   "kind": "Single",
+   "date": "2018-11-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1440471291"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366384321/"
+    }
+   ]
+  },
+  {
+   "title": "Game of Life EP",
+   "kind": "EP",
+   "date": "2017-06-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/game-of-life-ep/1538104912"
+    }
+   ]
+  },
+  {
+   "title": "タカラバコ TV Edit",
+   "kind": "Single",
+   "date": "2016-10-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%BF%E3%82%AB%E3%83%A9%E3%83%90%E3%82%B3-tv-edit-single/1535622799"
+    }
+   ]
+  },
+  {
+   "title": "タカラバコ",
+   "kind": "Single",
+   "date": "2016-10-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1169954708"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000001/4547366285420/"
+    }
+   ]
+  },
+  {
+   "title": "M(OTHER)",
+   "kind": "Album",
+   "date": "2016-09-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/m-other-ep/1589122012"
+    }
+   ]
+  },
+  {
+   "title": "Fractal",
+   "kind": "Album",
+   "date": "2015-11-14",
+   "links": [
+    {
+     "type": "shop",
+     "url": "https://nekobolo.booth.pm/items/169929"
+    }
+   ]
+  },
+  {
+   "title": "Clock",
+   "kind": "Album",
+   "date": "2015-11-14",
+   "links": []
+  },
+  {
+   "title": "おばけとオモチャ箱",
+   "kind": "Album",
+   "date": "2015-07-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%8A%E3%81%B0%E3%81%91%E3%81%A8%E3%82%AA%E3%83%A2%E3%83%81%E3%83%A3%E7%AE%B1/1589115203"
+    }
+   ]
+  },
+  {
+   "title": "おばけとおもちゃ箱",
+   "kind": "Album",
+   "date": "2015-07-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1589115203"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/263840042"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/49029095"
+    }
+   ]
+  },
+  {
+   "title": "シノニムとヒポクリト",
+   "kind": "Album",
+   "date": "2014-10-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5W5QiIWhyXu55y0YIb1730"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1023260397"
+    }
+   ]
+  },
+  {
+   "title": "synonym and hipocrite",
+   "kind": "Album",
+   "date": "2014-10-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/synonym-and-hipocrite/1023260397"
+    }
+   ]
+  },
+  {
+   "title": "Dot.",
+   "kind": "Album",
+   "date": "2013-11-17",
+   "links": []
+  },
+  {
+   "title": "TEXT",
+   "kind": "Album",
+   "date": "2012-12-15",
+   "links": []
+  },
+  {
+   "title": "graffiti",
+   "kind": "Album",
+   "date": "2012-04-28",
+   "links": []
+  },
+  {
+   "title": "Present",
+   "kind": "Album",
+   "date": "2012",
+   "links": [
+    {
+     "type": "shop",
+     "url": "https://nekobolo.booth.pm/items/169367"
+    }
+   ]
+  },
+  {
+   "title": "NewsPaper",
+   "kind": "Album",
+   "date": "2010-11-14",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174b71fc6f11940691a194a7d14",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://sasanomaly.com/"
+  },
+  {
+   "type": "official",
+   "url": "http://www.sonymusic.co.jp/artist/sasanomaly/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/nekobolo"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/sasanomaly_nekobolo/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/pg/sasanomaly"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCATc47qMk4n-_RJac1Nfp2w"
+  },
+  {
+   "type": "niconico",
+   "url": "http://www.nicovideo.jp/mylist/13459994"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/09KNMqVn02ntZA70RA1xyZ"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/924424626"
+  },
+  {
+   "type": "tidal",
+   "url": "https://tidal.com/artist/16758599"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%82%B5%E3%83%8E%E3%83%9E%E3%83%AA%E3%82%A4"
+  }
+ ],
+ "updated": "2026-12-22",
+ "tracks": {
+  "1753222415": [
+   "カナデトモスソラ ねこぼーろver.",
+   "弾けないギターを片手に。 ねこぼーろver.",
+   "共感覚おばけ ねこぼーろver.",
+   "自傷無色 ねこぼーろver.",
+   "きかせたいのは ねこぼーろver.",
+   "戯言スピーカー ねこぼーろver.",
+   "ふたりで。 ねこぼーろver.",
+   "ハルニキミト ねこぼーろver."
+  ],
+  "1751861935": [
+   "繋ぐ"
+  ],
+  "1749244675": [
+   "描いて"
+  ],
+  "1743152397": [
+   "窮鼠"
+  ],
+  "1729957980": [
+   "プリズム"
+  ],
+  "1702513253": [
+   "Little Missing Stars (feat. 初音ミク)"
+  ],
+  "1695073410": [
+   "トコシエスタ"
+  ],
+  "1682195826": [
+   "アンコール"
+  ],
+  "1651434693": [
+   "まわりまわる"
+  ],
+  "1631125249": [
+   "きっと変わらない色 -ねこぼーろ Version-",
+   "きっと変わらない色"
+  ],
+  "1628564041": [
+   "きっと変わらない色"
+  ],
+  "1582959547": [
+   "空と虚 (Robotaki Remix)"
+  ],
+  "1574680682": [
+   "空と虚"
+  ],
+  "1535635132": [
+   "SEI"
+  ],
+  "1535632584": [
+   "年中混乱中"
+  ],
+  "1535628368": [
+   "SHOUDOU"
+  ],
+  "1535628255": [
+   "LOVE"
+  ],
+  "1440471291": [],
+  "1538104912": [
+   "game of life (feat. boku no lyric no bouyomi)",
+   "歩道橋と走馬燈",
+   "空と散歩",
+   "Halo Hello Continue",
+   "game of life (To be, or not to be)"
+  ],
+  "1535622799": [
+   "タカラバコ TV Edit"
+  ],
+  "1169954708": [],
+  "1589122012": [
+   "M (OTHER)",
+   "Re:verb",
+   "COFFEE",
+   "I MISS YOU",
+   "戯言スピーカー (in synonym)"
+  ],
+  "1589115203": [
+   "オバケトオモチャバコ",
+   "共感覚おばけ",
+   "きかせたいのは",
+   "あいのうた",
+   "アンブレラ",
+   "サニーサニー",
+   "てのひらワンダーランド",
+   "公園と少女",
+   "ライア"
+  ],
+  "1023260397": [
+   "戯言スピーカー",
+   "自傷無色",
+   "オノマトペメガネ",
+   "ふたりで。",
+   "ハルニキミト",
+   "弾けないギターを片手に",
+   "シノニムとヒポクリト",
+   "戯言スピーカー English ver"
+  ]
+ },
+ "album_names": {
+  "1753222415": "ねこぼーろセレクション",
+  "1751861935": "繋ぐ",
+  "1749244675": "描いて",
+  "1743152397": "窮鼠",
+  "1729957980": "プリズム",
+  "1702513253": "Little Missing Stars (feat. 初音ミク)",
+  "1695073410": "トコシエスタ",
+  "1682195826": "アンコール",
+  "1651434693": "まわりまわる",
+  "1631125249": "きっと変わらない色 -ねこぼーろ Version-",
+  "1628564041": "きっと変わらない色",
+  "1582959547": "空と虚 (Robotaki Remix)",
+  "1574680682": "空と虚",
+  "1535635132": "",
+  "1535632584": "年中混乱中",
+  "1535628368": "",
+  "1535628255": "",
+  "1440471291": "",
+  "1538104912": "",
+  "1535622799": "タカラバコ TV Edit",
+  "1169954708": "",
+  "1589122012": "",
+  "1589115203": "おばけとオモチャ箱",
+  "1023260397": "シノニムとヒポクリト"
+ }
+}

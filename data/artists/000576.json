@@ -1,0 +1,69 @@
+{
+ "id": 576,
+ "name": "福山沙織",
+ "kana": "ふくやま さおり",
+ "roma": "Saori Fukuyama",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q24641877",
+ "mbid": "23e98cd1-623a-458b-a3bc-674c24850600",
+ "added": "2026-12-22",
+ "releases": [
+  {
+   "title": "Ultimate Weapon Girl",
+   "kind": "Single",
+   "date": "2019-06-25",
+   "links": []
+  },
+  {
+   "title": "大切な物",
+   "kind": "Album",
+   "date": "",
+   "links": []
+  },
+  {
+   "title": "マブルスカイ",
+   "kind": "Album",
+   "date": "",
+   "links": []
+  },
+  {
+   "title": "Wing Hope",
+   "kind": "Single",
+   "date": "",
+   "links": []
+  },
+  {
+   "title": "ORi",
+   "kind": "Album",
+   "date": "",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://orymania.wix.com/orymania"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/fukuyamasaori/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/oryhime"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/oryhime_official/"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%B1%B1%E6%B2%99%E7%B9%94"
+  }
+ ],
+ "updated": "2026-12-22",
+ "apple_tried": "2026-12-22"
+}

@@ -1,0 +1,597 @@
+{
+ "id": 586,
+ "name": "ん・フェニ",
+ "kana": "ん ふぇに",
+ "roma": "N・FENI",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q34859310",
+ "mbid": "b62576ec-0e06-466e-ae5e-b286926dcca0",
+ "added": "2026-12-22",
+ "releases": [
+  {
+   "title": "Love Manifestation",
+   "kind": "Single",
+   "date": "2026-12-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-manifestation-single/6839942004"
+    }
+   ]
+  },
+  {
+   "title": "ビンテージマンション",
+   "kind": "Single",
+   "date": "2026-10-21",
+   "links": []
+  },
+  {
+   "title": "Vintage Mansion",
+   "kind": "Single",
+   "date": "2026-10-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/vintage-mansion-single/6819912988"
+    }
+   ]
+  },
+  {
+   "title": "MUSCLE",
+   "kind": "Single",
+   "date": "2026-08-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/muscle-single/6798544812"
+    }
+   ]
+  },
+  {
+   "title": "omoutabi",
+   "kind": "Single",
+   "date": "2026-06-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4nthTPyrXEz0dQegBJtPdK"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/6775384546"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_kL2ba9m--8J9GYDBhMNxDxW9-WklTMJZ4"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0H3JWKSMG"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/997165601"
+    }
+   ]
+  },
+  {
+   "title": "tiered skirt",
+   "kind": "Album",
+   "date": "2026-03-11",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1rV3AI55PokCy2KFEE0JEx"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1878613754"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VEAWA-45394/"
+    }
+   ]
+  },
+  {
+   "title": "なにかいいことあるといいな",
+   "kind": "Single",
+   "date": "2026-01-28",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5SlAdXO0tQPbL13yrgOQyk"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/897133922"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/489574997"
+    }
+   ]
+  },
+  {
+   "title": "I hope something good happens",
+   "kind": "Single",
+   "date": "2026-01-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-hope-something-good-happens-single/1867704143"
+    }
+   ]
+  },
+  {
+   "title": "FRIENDS feat. pavilion",
+   "kind": "Single",
+   "date": "2025-11-12",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/74TWnwpeiNNDdKMCSZZ324"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/friends-feat-pavilion-single/1848768588"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/846378772"
+    }
+   ]
+  },
+  {
+   "title": "ラウドおじいちゃん",
+   "kind": "Single",
+   "date": "2025-09-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7mrJx0h31sxAN1GRHJFUvT"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/811390671"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/456818616"
+    }
+   ]
+  },
+  {
+   "title": "Loud Grandpa",
+   "kind": "Single",
+   "date": "2025-09-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/loud-grandpa-single/1835311804"
+    }
+   ]
+  },
+  {
+   "title": "SPARK SPARK",
+   "kind": "Single",
+   "date": "2025-07-30",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7tsm9coBfIixdUpa6c2mF0"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1826041972"
+    }
+   ]
+  },
+  {
+   "title": "日々",
+   "kind": "Single",
+   "date": "2025-04-30",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6BTe6iDUYW9ngb3Zj4Xhpn"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/743180361"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/430415103"
+    }
+   ]
+  },
+  {
+   "title": "Days",
+   "kind": "Single",
+   "date": "2025-04-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/days-single/1807941656"
+    }
+   ]
+  },
+  {
+   "title": "i'm so sorry",
+   "kind": "Single",
+   "date": "2025-03-12",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3QLtxPld9F9lxAPY4bbQtK"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/im-so-sorry-single/1797722884"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/718886661"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/420589484"
+    }
+   ]
+  },
+  {
+   "title": "SCREW IN MY HEAD",
+   "kind": "Single",
+   "date": "2024-12-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1M8rMVgYiXufSQpuRVLeeR"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/screw-in-my-head-single/1783716023"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/682392181"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/405067730"
+    }
+   ]
+  },
+  {
+   "title": "Vetica (feat. wadfah)",
+   "kind": "Single",
+   "date": "2024-11-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/vetica-feat-wadfah-single/1775350062"
+    }
+   ]
+  },
+  {
+   "title": "VETICA",
+   "kind": "Single",
+   "date": "2024-11-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/77LMUTii5tlkv1RcQpuSK7"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/660798011"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/395297443"
+    }
+   ]
+  },
+  {
+   "title": "オールナイトレディオ",
+   "kind": "Single",
+   "date": "2024-09-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6ZW7mkVJdG9ETaKA62NyRm"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/638454391"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/385383322"
+    }
+   ]
+  },
+  {
+   "title": "All Night Radio",
+   "kind": "Single",
+   "date": "2024-09-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/all-night-radio-single/1765683231"
+    }
+   ]
+  },
+  {
+   "title": "SPARKLE EP",
+   "kind": "EP",
+   "date": "2023-10-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2fqhAwZaoyfTTEm9vfuHwp"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1709615653"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/495988251"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/351627497"
+    }
+   ]
+  },
+  {
+   "title": "NO ONE",
+   "kind": "Single",
+   "date": "2023-08-30",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0M2MNl1E6z45Bain6PWjhh"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/no-one-single/1701928309"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/474617785"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/364159318"
+    }
+   ]
+  },
+  {
+   "title": "MAKE",
+   "kind": "Single",
+   "date": "2023-07-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0Tl2LNQLma8bG6eWcww5Cl"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/make-single/1692904731"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/456681375"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/364159290"
+    }
+   ]
+  },
+  {
+   "title": "N's PAST RECORD",
+   "kind": "Album",
+   "date": "2022-11-30",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/49094WvitbL9ru2R9G6VZb"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1654634504"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/401657727"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/350529146"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051740947592fbe76bf11c8ef8422",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://infonfeni.wixsite.com/sakenomitee"
+  },
+  {
+   "type": "official",
+   "url": "https://www.jvcmusic.co.jp/-/Profile/A027944.html"
+  },
+  {
+   "type": "litlink",
+   "url": "https://lit.link/nfeni"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/n__feni"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/n__feni/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCyJNO5xXIbuQBKCpmQqzmhg"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/0EQ1hpoirQ1oH1wFvQb8x0"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1573551252"
+  },
+  {
+   "type": "ytmusic",
+   "url": "https://music.youtube.com/channel/UCjFJ-7pFzioqaNTGMacEaXg"
+  },
+  {
+   "type": "amazon",
+   "url": "https://music.amazon.co.jp/artists/B09SGKPR7G"
+  },
+  {
+   "type": "awa",
+   "url": "https://s.awa.fm/artist/cf34af1fff9045a98c12"
+  },
+  {
+   "type": "recochoku",
+   "url": "https://recochoku.jp/artist/2002266756/"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/160509912"
+  },
+  {
+   "type": "soundcloud",
+   "url": "https://soundcloud.com/user-870170076"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%93%E3%83%BB%E3%83%95%E3%82%A7%E3%83%8B"
+  }
+ ],
+ "updated": "2026-12-22",
+ "tracks": {
+  "6839942004": [
+   "愛の化身"
+  ],
+  "6819912988": [
+   "ビンテージマンション"
+  ],
+  "6798544812": [
+   "MUSCLE"
+  ],
+  "6775384546": [
+   "omoutabi"
+  ],
+  "1878613754": [
+   "mє iη үσυя ∂яєαм",
+   "Merry -band ver-",
+   "i'm so sorry",
+   "SPARK SPARK",
+   "TOFU MENTAL(怒)",
+   "なにかいいことあるといいな",
+   "ラウドおじいちゃん",
+   "FRIENDS feat. pavilion",
+   "i will not be your girlfriend",
+   "日々",
+   "BRING YOU BACK TO LIGHT"
+  ],
+  "1867704143": [
+   "なにかいいことあるといいな"
+  ],
+  "1848768588": [
+   "FRIENDS feat. pavilion"
+  ],
+  "1835311804": [
+   "ラウドおじいちゃん"
+  ],
+  "1826041972": [
+   "SPARK SPARK"
+  ],
+  "1807941656": [
+   "日々"
+  ],
+  "1797722884": [
+   "i'm so sorry"
+  ],
+  "1783716023": [
+   "SCREW IN MY HEAD"
+  ],
+  "1775350062": [
+   "VETICA feat. wadfah"
+  ],
+  "1765683231": [
+   "オールナイトレディオ"
+  ],
+  "1709615653": [
+   "MAKE",
+   "NO ONE",
+   "SUGAR",
+   "CAT"
+  ],
+  "1701928309": [
+   "NO ONE"
+  ],
+  "1692904731": [
+   "MAKE"
+  ],
+  "1654634504": [
+   "●",
+   "neon",
+   "∴∵∴∵∴∵☆",
+   "ロンリーナイト",
+   "lllllll//_",
+   "caramel sauce",
+   "◇◇◇",
+   "Merry",
+   "()〔〕[] {}〈〉",
+   "今を燃やす",
+   "・-・ ・--・",
+   "FUNNY TATTOO SEAL",
+   "SUMMER IS OVER",
+   "love meってんだ。",
+   "□____",
+   "こっちの生活"
+  ]
+ },
+ "album_names": {
+  "6839942004": "愛の化身",
+  "6819912988": "ビンテージマンション",
+  "6798544812": "",
+  "6775384546": "",
+  "1878613754": "",
+  "1867704143": "なにかいいことあるといいな",
+  "1848768588": "",
+  "1835311804": "ラウドおじいちゃん",
+  "1826041972": "",
+  "1807941656": "日々",
+  "1797722884": "",
+  "1783716023": "",
+  "1775350062": "",
+  "1765683231": "オールナイトレディオ",
+  "1709615653": "",
+  "1701928309": "",
+  "1692904731": "",
+  "1654634504": ""
+ },
+ "bands": [],
+ "credits": {
+  "works": {},
+  "songs": {}
+ },
+ "credit_ids": {},
+ "credits_tried": "2026-12-22"
+}

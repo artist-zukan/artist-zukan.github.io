@@ -1,0 +1,45 @@
+{
+ "id": 583,
+ "name": "百々和宏",
+ "kana": "もも かずひろ",
+ "roma": "Kazuhiro Momo",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q24899442",
+ "mbid": "7da4d04d-4e8e-404f-b353-9d9d9398dfc2",
+ "added": "2026-12-22",
+ "releases": [
+  {
+   "title": "窓",
+   "kind": "Album",
+   "date": "2012-04-25",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.momokazuhiro.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/Momokazuhiro"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/momo_kazuhiro/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/geeksleepsheep.official"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E7%99%BE%E3%80%85%E5%92%8C%E5%AE%8F"
+  }
+ ],
+ "updated": "2026-12-22",
+ "apple_tried": "2026-12-22"
+}

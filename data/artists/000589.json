@@ -1,0 +1,559 @@
+{
+ "id": 589,
+ "name": "Miyuu",
+ "kana": null,
+ "roma": "Miyuu",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q38277653",
+ "mbid": "86fa2c90-e109-4272-ad61-c47a4c2b525d",
+ "added": "2026-12-22",
+ "releases": [
+  {
+   "title": "MILESTONE",
+   "kind": "EP",
+   "date": "2024-06-26",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5hCb1IiOYAaHRPrC6sVVo2"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1747529327"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/ANTCD-A0000013607/"
+    }
+   ]
+  },
+  {
+   "title": "gingerbread",
+   "kind": "Single",
+   "date": "2023-12-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1pv0NWR0ZuhkrvyjZPn8G3"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1717375150"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/ANTCD-A0000012015/"
+    }
+   ]
+  },
+  {
+   "title": "magnet",
+   "kind": "Single",
+   "date": "2023-07-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4GXj0HZmPsJngEMEzbFE1x"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1693534069"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/ANTCD-A0000010614/"
+    }
+   ]
+  },
+  {
+   "title": "SNOW",
+   "kind": "Single",
+   "date": "2022-12-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/snow-single/1655827531"
+    }
+   ]
+  },
+  {
+   "title": "ride on",
+   "kind": "Single",
+   "date": "2022-05-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/05IL3ynMadtHGQ46kHonfZ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1621066712"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/ANTCD-A0000007180/"
+    }
+   ]
+  },
+  {
+   "title": "Have a good trip 〜MIYAZAKI〜",
+   "kind": "Single",
+   "date": "2022-05-04",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/20yhwKSjgmiF9EpYeTj1Cr"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1620319797"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/ANTCD-A0000007178/"
+    }
+   ]
+  },
+  {
+   "title": "LA LA RAINBOW",
+   "kind": "Album",
+   "date": "2021-03-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3GBoP9yWLC3odb0s8dYB0H"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/us/album/id1552717884"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B08YPGBMFQ"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2002018649/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/ANTCD-A0000003654/"
+    }
+   ]
+  },
+  {
+   "title": "love you in blue",
+   "kind": "Single",
+   "date": "2021-01-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-you-in-blue-single/1547914304"
+    }
+   ]
+  },
+  {
+   "title": "my friend (feat.Michael Kaneko)",
+   "kind": "Single",
+   "date": "2020-10-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/my-friend-feat-michael-kaneko-single/1532376493"
+    }
+   ]
+  },
+  {
+   "title": "summer together",
+   "kind": "Single",
+   "date": "2020-07-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2egYQb7ZFqmYRSAXTv2qlV"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1522650013"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2001797772/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/ANTCD-A0000001931/"
+    }
+   ]
+  },
+  {
+   "title": "BLUE・S・LOWLY",
+   "kind": "Album",
+   "date": "2020-02-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1498193209"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/ANTCD-A0000001091/"
+    }
+   ]
+  },
+  {
+   "title": "very merry Xmas",
+   "kind": "Single",
+   "date": "2019-12-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1489452783"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/ANTCD-A0000000723/"
+    }
+   ]
+  },
+  {
+   "title": "HERE COMES THE SOUND!",
+   "kind": "EP",
+   "date": "2019-07-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5MXDYFgYwiH5zsMVyyplbs"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/us/album/id1471086991"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/AVCD-96311/"
+    }
+   ]
+  },
+  {
+   "title": "Find the Way",
+   "kind": "Single",
+   "date": "2019-02-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/find-the-way-single/1452994114"
+    }
+   ]
+  },
+  {
+   "title": "closer again",
+   "kind": "Single",
+   "date": "2019-02-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/closer-again-single/1450239793"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/ANTCD-30396/"
+    }
+   ]
+  },
+  {
+   "title": "COME ONE,COME ALL",
+   "kind": "EP",
+   "date": "2018-11-14",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2R2dZNpLFFho5uSoRjnzsb"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/us/album/id1440249677"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/ANTCD-29705/"
+    }
+   ]
+  },
+  {
+   "title": "Really Wanna Go Far Away",
+   "kind": "Single",
+   "date": "2018-10-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/really-wanna-go-far-away-single/1437363424"
+    }
+   ]
+  },
+  {
+   "title": "under the sky",
+   "kind": "Single",
+   "date": "2018-09-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/under-the-sky-single/1434379705"
+    }
+   ]
+  },
+  {
+   "title": "Your way",
+   "kind": "Single",
+   "date": "2018-08-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/your-way-single/1413176362"
+    }
+   ]
+  },
+  {
+   "title": "Until the rain stops",
+   "kind": "Single",
+   "date": "2018-07-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/until-the-rain-stops-single/1404209672"
+    }
+   ]
+  },
+  {
+   "title": "dandelions",
+   "kind": "Single",
+   "date": "2018-06-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dandelions-single/1388236839"
+    }
+   ]
+  },
+  {
+   "title": "into you",
+   "kind": "Single",
+   "date": "2017-08-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/into-you-single/1263324554"
+    }
+   ]
+  },
+  {
+   "title": "Where we’ll be",
+   "kind": "Single",
+   "date": "2016-12-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/where-well-be-single/1184262686"
+    }
+   ]
+  },
+  {
+   "title": "Southern Waves",
+   "kind": "Single",
+   "date": "2016-09-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/southern-waves-single/1147064998"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab6761610000517435e5295e9fc4a6db3cb02256",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://avex.jp/miyuu/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/MIYUUamazing"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/MIYUUamazing/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@miyuuamazing"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UC2vMy0jDGhg0N5K0nqEQ6Jw"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/6r5DBRzP1cJGTHrnptDrSR"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1147065009"
+  },
+  {
+   "type": "recochoku",
+   "url": "https://recochoku.jp/artist/2000634557/"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/713343/"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/Miyuu"
+  }
+ ],
+ "updated": "2026-12-22",
+ "tracks": {
+  "1747529327": [
+   "Over You",
+   "Summer in love",
+   "gingerbread",
+   "magnet",
+   "Bad Day",
+   "246"
+  ],
+  "1717375150": [
+   "gingerbread"
+  ],
+  "1693534069": [
+   "magnet"
+  ],
+  "1655827531": [
+   "SNOW"
+  ],
+  "1621066712": [
+   "ride on"
+  ],
+  "1620319797": [
+   "Have a good trip ～MIYAZAKI～"
+  ],
+  "1552717884": [
+   "introduction - over the rainbow",
+   "love you in blue",
+   "my friend (feat. Michael Kaneko)",
+   "yellow light tonight",
+   "indigo night",
+   "step it (pray)",
+   "fly",
+   "summer together",
+   "red",
+   "shine on you",
+   "purple",
+   "reprise - red"
+  ],
+  "1547914304": [
+   "love you in blue"
+  ],
+  "1532376493": [
+   "my friend (feat.Michael Kaneko)"
+  ],
+  "1522650013": [
+   "summer together"
+  ],
+  "1498193209": [
+   "introduction ~on the road~",
+   "no one",
+   "Sing Love Song",
+   "sea",
+   "two of you",
+   "someone's tune",
+   "Restart",
+   "very merry Xmas",
+   "Southern Waves(Acoustic Studio session)",
+   "Try (Acoustic Studio session)",
+   "outroduction ~very merry Xmas demo~"
+  ],
+  "1489452783": [
+   "very merry Xmas"
+  ],
+  "1471086991": [
+   "Exceed",
+   "Go away",
+   "Find the way",
+   "You got the love",
+   "closer again",
+   "Try"
+  ],
+  "1452994114": [
+   "Find the Way"
+  ],
+  "1450239793": [
+   "closer again"
+  ],
+  "1440249677": [
+   "never be fine",
+   "Your way",
+   "into you",
+   "dandelions",
+   "on the wind",
+   "Really Wanna Go Far Away",
+   "under the sky",
+   "Until the rain stops"
+  ],
+  "1437363424": [
+   "Really Wanna Go Far Away"
+  ],
+  "1434379705": [
+   "under the sky"
+  ],
+  "1413176362": [
+   "Your way"
+  ],
+  "1404209672": [
+   "Until the rain stops"
+  ],
+  "1388236839": [
+   "dandelions"
+  ],
+  "1263324554": [
+   "into you"
+  ],
+  "1184262686": [
+   "Where we'll be",
+   "Southern Waves",
+   "Catch Up The Sky"
+  ],
+  "1147064998": [
+   "Southern Waves"
+  ]
+ },
+ "album_names": {
+  "1747529327": "",
+  "1717375150": "",
+  "1693534069": "",
+  "1655827531": "",
+  "1621066712": "",
+  "1620319797": "",
+  "1552717884": "",
+  "1547914304": "",
+  "1532376493": "",
+  "1522650013": "",
+  "1498193209": "",
+  "1489452783": "",
+  "1471086991": "",
+  "1452994114": "",
+  "1450239793": "",
+  "1440249677": "",
+  "1437363424": "",
+  "1434379705": "",
+  "1413176362": "",
+  "1404209672": "",
+  "1388236839": "",
+  "1263324554": "",
+  "1184262686": "",
+  "1147064998": ""
+ }
+}

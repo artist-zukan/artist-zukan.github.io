@@ -1,0 +1,188 @@
+{
+ "id": 579,
+ "name": "上田知華",
+ "kana": "うえだ ちか",
+ "roma": "Chika Ueda",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "東京都",
+ "qid": "Q11359879",
+ "mbid": "f40473b5-c910-4ac2-9abc-62c9fe8142ae",
+ "added": "2026-12-22",
+ "passed": true,
+ "releases": [
+  {
+   "title": "PIECE OF MY WISH〜上田知華のおと〜/上田知華 提供曲集",
+   "kind": "Album",
+   "date": "2022-04-20",
+   "links": []
+  },
+  {
+   "title": "ゴールデン☆ベスト 上田知華",
+   "kind": "Album",
+   "date": "2013-11-20",
+   "links": []
+  },
+  {
+   "title": "La La La",
+   "kind": "Album",
+   "date": "1999-03-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/la-la-la/1435855584"
+    }
+   ]
+  },
+  {
+   "title": "Time To Say Goodbye",
+   "kind": "Single",
+   "date": "1999-01-21",
+   "links": []
+  },
+  {
+   "title": "Asa Hiru Yoru Hare",
+   "kind": "Album",
+   "date": "1992-11-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/asa-hiru-yoru-hare/1608357499"
+    }
+   ]
+  },
+  {
+   "title": "I WILL",
+   "kind": "Album",
+   "date": "1991-09-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2EkDGVW6MIqJtJaFe06rJC"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1608358842"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/292696532"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/215099372"
+    }
+   ]
+  },
+  {
+   "title": "OKITE",
+   "kind": "Album",
+   "date": "1989-06-21",
+   "links": []
+  },
+  {
+   "title": "Classiest",
+   "kind": "Album",
+   "date": "1984-08-04",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2qXBGbAiKc3nerufaEEZzd"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1435855149"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/401969437"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/351774813"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.uedachika.com"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/76120038"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E7%94%B0%E7%9F%A5%E8%8F%AF"
+  }
+ ],
+ "updated": "2026-12-22",
+ "apple_tried": "2026-12-22",
+ "apple_ids": [
+  76120038
+ ],
+ "tracks": {
+  "1435855584": [
+   "あおうか",
+   "Oranges",
+   "Bubble Bath",
+   "Movies",
+   "Cream & Sugar",
+   "The Night Is Over",
+   "Lena",
+   "Time To Say Goodbye",
+   "So Much Rain",
+   "こんな日は ひとりにしない",
+   "Garden",
+   "おやすみ",
+   "カレンダー"
+  ],
+  "1608357499": [
+   "HOMESICK",
+   "SUMMER'S END",
+   "SNOW IN THE PARK",
+   "THAT'S WHY YOU CAN'T",
+   "もう二度と会えなくても…",
+   "日々のいろ",
+   "ASH",
+   "CROSS THE RIVER",
+   "BROWNY MOON",
+   "SCENE'92",
+   "HOLY NIGHT TONIGHT"
+  ],
+  "1608358842": [
+   "RAINY RAINY RAIN",
+   "LOVE TRAIN",
+   "BABY DON'T CHANGE YOUR MIND",
+   "LEAN ON ME",
+   "I WILL",
+   "9 TO 5",
+   "COLORS",
+   "I CAN SMELL THE SWIMMING POOL",
+   "ROLLING ON",
+   "愛があるって・・・",
+   "I WILL (インストゥルメンタル)"
+  ],
+  "1435855149": [
+   "Hurricane",
+   "Starry Night",
+   "読みかけの短編集",
+   "長い夢",
+   "思い出のバルコニー",
+   "10月のWeather Forecast",
+   "窓際のハイヒール",
+   "日曜日の狂騒曲",
+   "ピンクのリボンが結べない",
+   "Last Dance"
+  ]
+ },
+ "album_names": {
+  "1435855584": "",
+  "1608357499": "朝昼夜晴れ",
+  "1608358842": "",
+  "1435855149": ""
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "id": 577,
+ "name": "平賀さち枝",
+ "kana": "ひらが さちえ",
+ "roma": "Sachie Hiraga",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q24859569",
+ "mbid": "3cd9062c-5f77-497e-a52b-440b9c395203",
+ "added": "2026-12-22",
+ "releases": [
+  {
+   "title": "ギフト/いつもふたりで",
+   "kind": "Single",
+   "date": "2013-11-13",
+   "links": []
+  },
+  {
+   "title": "23歳",
+   "kind": "Album",
+   "date": "2012-04-04",
+   "links": []
+  },
+  {
+   "title": "さっちゃん",
+   "kind": "Album",
+   "date": "2011-04-20",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.hiragasachie.info/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/HiragaSachie"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/hiragasachie/"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E8%B3%80%E3%81%95%E3%81%A1%E6%9E%9D"
+  }
+ ],
+ "updated": "2026-12-22",
+ "apple_tried": "2026-12-22"
+}

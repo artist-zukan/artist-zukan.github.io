@@ -1,0 +1,886 @@
+{
+ "id": 590,
+ "name": "a子",
+ "kana": "えーこ",
+ "roma": "ako",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": null,
+ "mbid": "85f706ec-d049-43bd-836e-2a38f86488ac",
+ "added": "2026-12-22",
+ "releases": [
+  {
+   "title": "bow wow (feat. pami)",
+   "kind": "Single",
+   "date": "2026-10-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bow-wow-feat-pami-single/6815917579"
+    }
+   ]
+  },
+  {
+   "title": "bow wow",
+   "kind": "Single",
+   "date": "2026-10-14",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0miZErkqxT4TcCtpqf77Lb"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/6810706673"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/1075725762"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/560081304"
+    }
+   ]
+  },
+  {
+   "title": "lovely moments",
+   "kind": "Album",
+   "date": "2026-05-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4aidhRWi94AgpfwmNQnOCD"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1895581993"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0GYNFVCWW"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-07324/"
+    }
+   ]
+  },
+  {
+   "title": "ハーモニー",
+   "kind": "Single",
+   "date": "2026-04-13",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7zXJAAal6WqBhADoHsHrx1"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1889097562"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0GVF8HJB6"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-07277/"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/509572482"
+    }
+   ]
+  },
+  {
+   "title": "Turn It Up",
+   "kind": "Single",
+   "date": "2026-01-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/183Fxgy7unRFPAZyc6tjhp"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1864085294"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0GCHWTWD8"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-07089/"
+    }
+   ]
+  },
+  {
+   "title": "モナリザ",
+   "kind": "Single",
+   "date": "2025-10-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2uGB8ooRwl2AUJJIGIv8mW"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1842300505"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0FSKY12NV"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1028680278/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-06802/"
+    }
+   ]
+  },
+  {
+   "title": "Mona Lisa",
+   "kind": "Single",
+   "date": "2025-10-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mona-lisa-single/1842300505"
+    }
+   ]
+  },
+  {
+   "title": "MOVE MOVE",
+   "kind": "Single",
+   "date": "2025-07-09",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2y2XVJGL0hihtyKQJLq1UR"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/move-move-single/1822233663"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/444148876"
+    }
+   ]
+  },
+  {
+   "title": "PAPER MOON",
+   "kind": "Single",
+   "date": "2025-04-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5sXDnd3QYEkFGYRJIlV9DI"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1806267625"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0F3HVR7N7"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1027442703/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-06379/"
+    }
+   ]
+  },
+  {
+   "title": "朝が近い夜",
+   "kind": "Single",
+   "date": "2025-01-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2xZX57NY8CdVtHoopJ3FCZ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1786940457"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0DR8H52KR"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1026755282/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-06223/"
+    }
+   ]
+  },
+  {
+   "title": "Twilight",
+   "kind": "Single",
+   "date": "2025-01-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/twilight-single/1786940457"
+    }
+   ]
+  },
+  {
+   "title": "ときめき",
+   "kind": "Single",
+   "date": "2024-11-13",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/19BGSsqTVaNk6RKYYdd7kQ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1775887143"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0DKTHF1YK"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1025762986/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-06103/"
+    }
+   ]
+  },
+  {
+   "title": "heart race",
+   "kind": "Single",
+   "date": "2024-11-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/heart-race-single/1775887143"
+    }
+   ]
+  },
+  {
+   "title": "GENE",
+   "kind": "Album",
+   "date": "2024-07-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/02YMpTWtl4ZYGwyDtDpSKl"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1752992571"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0D7HLPJN7"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2004579356/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCCA-06312/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/603758412"
+    }
+   ]
+  },
+  {
+   "title": "LAZY",
+   "kind": "Single",
+   "date": "2024-04-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0OCm5RpB0BYQhrYpH3unft"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1739507537"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0CZSV4BF3"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-05772/"
+    }
+   ]
+  },
+  {
+   "title": "惑星",
+   "kind": "Single",
+   "date": "2024-02-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5GPaYEIdlA6ozkFDrz34Zx"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1727646938"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-05617/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/539928062"
+    }
+   ]
+  },
+  {
+   "title": "Steal Your Heart",
+   "kind": "EP",
+   "date": "2023-12-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7DMwYGYZLwTPLhgPibhEkq"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1716840612"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCCI-00014/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/513221271"
+    }
+   ]
+  },
+  {
+   "title": "racy",
+   "kind": "Single",
+   "date": "2023-11-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1WHbuGwCu7BumeZtxl4k38"
+    }
+   ]
+  },
+  {
+   "title": "trank",
+   "kind": "Single",
+   "date": "2023-09-13",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0mcReQHeeMJzIG8BFCyQJf"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1703721467"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-05300/"
+    }
+   ]
+  },
+  {
+   "title": "あたしの全部を愛せない",
+   "kind": "Single",
+   "date": "2023-06-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0OunnU4xFgcVZBbFZ61kHQ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1690740215"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-05150/"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/298728139"
+    }
+   ]
+  },
+  {
+   "title": "シニスター",
+   "kind": "Single",
+   "date": "2023-04-12",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3en4RwQh65pS5GtV9cZCcn"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VE3WT-10326/"
+    }
+   ]
+  },
+  {
+   "title": "Sinister",
+   "kind": "Single",
+   "date": "2023-04-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sinister-single/1678898452"
+    }
+   ]
+  },
+  {
+   "title": "暴く春",
+   "kind": "Single",
+   "date": "2022-12-28",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2fIYGVS9QPcWS95wSqLdXs"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VE3WT-10185/"
+    }
+   ]
+  },
+  {
+   "title": "Resist",
+   "kind": "Single",
+   "date": "2022-12-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/resist-single/1659328318"
+    }
+   ]
+  },
+  {
+   "title": "愛はいつも",
+   "kind": "Single",
+   "date": "2022-10-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1649266890"
+    }
+   ]
+  },
+  {
+   "title": "Love Is Always",
+   "kind": "Single",
+   "date": "2022-10-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-is-always-single/1649266890"
+    }
+   ]
+  },
+  {
+   "title": "太陽",
+   "kind": "Single",
+   "date": "2022-08-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5MfsRSyPjJ5BcufN5r6LEO"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VE3WA-19903/"
+    }
+   ]
+  },
+  {
+   "title": "The Sun",
+   "kind": "Single",
+   "date": "2022-08-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-sun-single/1638642895"
+    }
+   ]
+  },
+  {
+   "title": "ジェラシー",
+   "kind": "Single",
+   "date": "2022-05-04",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3v7z7bpCO5BAwm6s6hL9vZ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1619290184"
+    }
+   ]
+  },
+  {
+   "title": "ANTI BLUE",
+   "kind": "EP",
+   "date": "2022-01-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2GMgfddCOMg5kioJOUth2C"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1601780903"
+    }
+   ]
+  },
+  {
+   "title": "どろり",
+   "kind": "Single",
+   "date": "2021-12-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%A9%E3%82%8D%E3%82%8A-single/1597215567"
+    }
+   ]
+  },
+  {
+   "title": "Diver",
+   "kind": "Single",
+   "date": "2021-08-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/diver-single/1579271934"
+    }
+   ]
+  },
+  {
+   "title": "somewhere",
+   "kind": "Single",
+   "date": "2021-06-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/somewhere-single/1571663550"
+    }
+   ]
+  },
+  {
+   "title": "As I landed on Mars",
+   "kind": "Single",
+   "date": "2021-04-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/as-i-landed-on-mars-single/1560113846"
+    }
+   ]
+  },
+  {
+   "title": "bye",
+   "kind": "Single",
+   "date": "2021-01-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bye-single/1546427224"
+    }
+   ]
+  },
+  {
+   "title": "青",
+   "kind": "Single",
+   "date": "2020-11-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%9D%92-single/1536864048"
+    }
+   ]
+  },
+  {
+   "title": "潜在的MISTY",
+   "kind": "EP",
+   "date": "2020-09-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/25ETCpkwuBWfSHrViYEAJq"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1528145022"
+    }
+   ]
+  },
+  {
+   "title": "drug",
+   "kind": "Single",
+   "date": "2020-08-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/drug-single/1524917524"
+    }
+   ]
+  },
+  {
+   "title": "水泡",
+   "kind": "Single",
+   "date": "2020-07-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B0%B4%E6%B3%A1-single/1520519396"
+    }
+   ]
+  },
+  {
+   "title": "肺",
+   "kind": "Single",
+   "date": "2020-06-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%82%BA-single/1515663567"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174f0ba97c426926eefb55b82be",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://akolondog.net/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/mjgptw___ad"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/mjgptw___ad/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCOeG6YTLjO7JApWPl_q0D-A"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/4ckGkK52pqm5j41Voz7lg4"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1516311137"
+  },
+  {
+   "type": "amazon",
+   "url": "https://music.amazon.co.jp/artists/B003VC5BZS"
+  },
+  {
+   "type": "recochoku",
+   "url": "https://recochoku.jp/artist/2002667393/"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/1770144/"
+  }
+ ],
+ "updated": "2026-12-22",
+ "tracks": {
+  "6815917579": [
+   "bow wow (feat. pami)"
+  ],
+  "6810706673": [],
+  "1895581993": [
+   "恋は生まれた",
+   "モナリザ",
+   "朝が近い夜",
+   "magic",
+   "Turn It Up",
+   "ずっと消えない",
+   "ラヴ・レター",
+   "MOVE MOVE",
+   "Happy Summer Baby",
+   "フィールヤング",
+   "Earl Gray",
+   "ハーモニー"
+  ],
+  "1889097562": [
+   "ハーモニー"
+  ],
+  "1864085294": [
+   "Turn It Up"
+  ],
+  "1842300505": [
+   "モナリザ"
+  ],
+  "1822233663": [
+   "MOVE MOVE"
+  ],
+  "1806267625": [
+   "PAPER MOON"
+  ],
+  "1786940457": [
+   "朝が近い夜"
+  ],
+  "1775887143": [
+   "ときめき"
+  ],
+  "1752992571": [
+   "good morning",
+   "惑星",
+   "あたしの全部を愛せない",
+   "miss u",
+   "ベージュと桃色",
+   "天使",
+   "samurai",
+   "情緒",
+   "racy",
+   "つまらん",
+   "LAZY",
+   "愛はいつも",
+   "ボーダーライン"
+  ],
+  "1739507537": [
+   "LAZY"
+  ],
+  "1727646938": [
+   "惑星"
+  ],
+  "1716840612": [
+   "あたしの全部を愛せない",
+   "trank",
+   "racy",
+   "samurai",
+   "太陽"
+  ],
+  "1703721467": [
+   "trank"
+  ],
+  "1690740215": [
+   "あたしの全部を愛せない"
+  ],
+  "1678898452": [
+   "シニスター"
+  ],
+  "1659328318": [
+   "暴く春"
+  ],
+  "1649266890": [
+   "愛はいつも"
+  ],
+  "1638642895": [
+   "太陽"
+  ],
+  "1619290184": [
+   "ジェラシー"
+  ],
+  "1601780903": [
+   "情緒",
+   "天使",
+   "As I landed on Mars",
+   "bye",
+   "どろり",
+   "somewhere"
+  ],
+  "1597215567": [
+   "どろり"
+  ],
+  "1579271934": [
+   "Diver"
+  ],
+  "1571663550": [
+   "somewhere"
+  ],
+  "1560113846": [
+   "As I landed on Mars"
+  ],
+  "1546427224": [
+   "bye"
+  ],
+  "1536864048": [
+   "青"
+  ],
+  "1528145022": [
+   "CHAOS",
+   "熱帯夜",
+   "肺",
+   "水泡",
+   "drug",
+   "ろれつ"
+  ],
+  "1524917524": [
+   "drug"
+  ],
+  "1520519396": [
+   "水泡"
+  ],
+  "1515663567": [
+   "肺"
+  ]
+ },
+ "album_names": {
+  "6815917579": "",
+  "6810706673": "",
+  "1895581993": "",
+  "1889097562": "ハーモニー",
+  "1864085294": "",
+  "1842300505": "モナリザ",
+  "1822233663": "",
+  "1806267625": "",
+  "1786940457": "朝が近い夜",
+  "1775887143": "ときめき",
+  "1752992571": "",
+  "1739507537": "",
+  "1727646938": "惑星",
+  "1716840612": "",
+  "1703721467": "",
+  "1690740215": "あたしの全部を愛せない",
+  "1678898452": "シニスター",
+  "1659328318": "暴く春",
+  "1649266890": "愛はいつも",
+  "1638642895": "太陽",
+  "1619290184": "ジェラシー",
+  "1601780903": "",
+  "1597215567": "どろり",
+  "1579271934": "",
+  "1571663550": "",
+  "1560113846": "",
+  "1546427224": "",
+  "1536864048": "青",
+  "1528145022": "潜在的MISTY",
+  "1524917524": "",
+  "1520519396": "水泡",
+  "1515663567": "肺"
+ }
+}
