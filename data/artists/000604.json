@@ -1,0 +1,355 @@
+{
+ "id": 604,
+ "name": "橋爪もも",
+ "kana": "はしづめ もも",
+ "roma": "Momo Hashidume",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q43423630",
+ "mbid": "a2901bff-f46f-4693-afda-cb567b01de4a",
+ "added": "2026-12-23",
+ "releases": [
+  {
+   "title": "くまだよ",
+   "kind": "Single",
+   "date": "2026-12-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%8F%E3%81%BE%E3%81%A0%E3%82%88-single/6836245854"
+    }
+   ]
+  },
+  {
+   "title": "1週間の夢",
+   "kind": "Single",
+   "date": "2026-07-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1%E9%80%B1%E9%96%93%E3%81%AE%E5%A4%A2-single/6785325669"
+    }
+   ]
+  },
+  {
+   "title": "変態",
+   "kind": "Album",
+   "date": "2024-05-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5RtHoXeRM5PlYCNwhzrSQ2"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1743096134"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000071/HSDM02/"
+    }
+   ]
+  },
+  {
+   "title": "hentai",
+   "kind": "Album",
+   "date": "2024-05-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hentai/1743096134"
+    }
+   ]
+  },
+  {
+   "title": "さよなら",
+   "kind": "EP",
+   "date": "2021-11-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0OKcOOPekb4PzYo7zVa2nn"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1594311301"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000033/PA00092853-0-1/"
+    }
+   ]
+  },
+  {
+   "title": "猫です",
+   "kind": "Single",
+   "date": "2021-05-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/46IdL9WvGLGumQC0KKwaGQ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1565077391"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000033/PA00087331-0-1/"
+    }
+   ]
+  },
+  {
+   "title": "本音とは醜くも尊い",
+   "kind": "Album",
+   "date": "2019-04-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6ibzNmKhs0GDwFbrNaHwyv"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1456739741"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000016/TKCA-74781/"
+    }
+   ]
+  },
+  {
+   "title": "夜道",
+   "kind": "EP",
+   "date": "2018-06-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/02aEXzm4i8XukZ57wkT9sL"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1398886761"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000016/TKCA-74664/"
+    }
+   ]
+  },
+  {
+   "title": "自由",
+   "kind": "Single",
+   "date": "2018-04-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%87%AA%E7%94%B1-single/1371388956"
+    }
+   ]
+  },
+  {
+   "title": "願い",
+   "kind": "Album",
+   "date": "2017-10-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%A1%98%E3%81%84/1292167109"
+    }
+   ]
+  },
+  {
+   "title": "文庫Xの歌 願い",
+   "kind": "Single",
+   "date": "2017-10-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2Yc58AskM3EvKmYcxjN8Px"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1292167109"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000016/TKCA-74587/"
+    }
+   ]
+  },
+  {
+   "title": "終わりよければ",
+   "kind": "EP",
+   "date": "2015-09-09",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3aAu8wCkBTr1Mnm5Cm2EPl"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1036576970"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000033/A42564/"
+    }
+   ]
+  },
+  {
+   "title": "青のワルツ",
+   "kind": "Single",
+   "date": "2014-05-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7iNHr0K1djfdx3dwCLB1Y9"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1670036573"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000071/ZACD028/"
+    }
+   ]
+  },
+  {
+   "title": "Aono Waltz",
+   "kind": "Single",
+   "date": "2014-05-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/aono-waltz-single/1670036573"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab6761610000517454865f60d4b7246428ec1e5e",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://momo.officialblog.jp/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/HasidumeMomo"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UC9trtTr6e6vKLzxtJn5GeTg"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/32H5lYs2XqxowfxjKDKV4B"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/885677445"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E6%A9%8B%E7%88%AA%E3%82%82%E3%82%82"
+  }
+ ],
+ "updated": "2026-12-23",
+ "tracks": {
+  "6836245854": [
+   "くまだよ"
+  ],
+  "6785325669": [
+   "1週間の夢"
+  ],
+  "1743096134": [
+   "花火",
+   "心が鳴る方へ",
+   "むりっす",
+   "R.I.P",
+   "怪物と万年筆",
+   "キスをして",
+   "怒号の雨",
+   "口角",
+   "まともな人間",
+   "変態"
+  ],
+  "1594311301": [
+   "猫です",
+   "アヴァンチュール",
+   "オムライス",
+   "脈々"
+  ],
+  "1565077391": [
+   "猫です"
+  ],
+  "1456739741": [
+   "内包された女の子",
+   "バレリーナ",
+   "リセット",
+   "夢現",
+   "願い",
+   "公然の秘密",
+   "自己愛性障害",
+   "甘い娘",
+   "ヒーロー",
+   "本音とは醜くも尊い",
+   "天国への土産話",
+   "今更"
+  ],
+  "1398886761": [
+   "自由",
+   "依存未遂",
+   "小説家",
+   "ドッペルゲンガー",
+   "僕は知らなかった",
+   "独身"
+  ],
+  "1371388956": [
+   "自由"
+  ],
+  "1292167109": [
+   "願い",
+   "私の涙で咲いた花",
+   "小さな声",
+   "願い オリジナルカラオケ",
+   "私の涙で咲いた花 オリジナルカラオケ",
+   "小さな声 オリジナルカラオケ"
+  ],
+  "1036576970": [
+   "M",
+   "散々",
+   "おとしもの",
+   "彼女の思い込み",
+   "謝罪文"
+  ],
+  "1670036573": [
+   "青のワルツ",
+   "屋上と制服",
+   "浮遊"
+  ]
+ },
+ "album_names": {
+  "6836245854": "くまだよ",
+  "6785325669": "1週間の夢",
+  "1743096134": "変態",
+  "1594311301": "さよなら",
+  "1565077391": "猫です",
+  "1456739741": "本音とは醜くも尊い",
+  "1398886761": "夜道",
+  "1371388956": "自由",
+  "1292167109": "願い",
+  "1036576970": "終わりよければ",
+  "1670036573": "青のワルツ"
+ },
+ "bands": [],
+ "credits": {
+  "works": {},
+  "songs": {}
+ },
+ "credit_ids": {},
+ "credits_tried": "2026-12-23"
+}

@@ -1,0 +1,588 @@
+{
+ "id": 592,
+ "name": "ハセガワダイスケ",
+ "kana": "ハセガワダイスケ",
+ "roma": "Daisuke Hasegawa",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q27917345",
+ "mbid": "0c4c5644-46ed-4b27-8b04-dce7aa75c57c",
+ "added": "2026-12-23",
+ "releases": [
+  {
+   "title": "re:Arise",
+   "kind": "Single",
+   "date": "2026-02-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/re-arise-single/1874180039"
+    }
+   ]
+  },
+  {
+   "title": "WOVEN NOTES (Single ver.)",
+   "kind": "Single",
+   "date": "2025-03-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/woven-notes-single-ver-single/1800394956"
+    }
+   ]
+  },
+  {
+   "title": "ステージの向こう側 (feat. たけはなしょうた)",
+   "kind": "Single",
+   "date": "2025-01-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B8%E3%81%AE%E5%90%91%E3%81%93%E3%81%86%E5%81%B4-feat-%E3%81%9F%E3%81%91%E3%81%AF%E3%81%AA%E3%81%97%E3%82%87%E3%81%86%E3%81%9F-single/1786961789"
+    }
+   ]
+  },
+  {
+   "title": "Revolvers",
+   "kind": "EP",
+   "date": "2024-02-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/revolvers-ep/1726162179"
+    }
+   ]
+  },
+  {
+   "title": "HALO",
+   "kind": "Single",
+   "date": "2023-08-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/halo-single/1698972094"
+    }
+   ]
+  },
+  {
+   "title": "カラーリング バイ G-レコ (劇場版『Gのレコンギスタ Ⅳ』「激闘に叫ぶ愛」エンディングテーマ)",
+   "kind": "Single",
+   "date": "2022-07-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AB%E3%83%A9%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%B0-%E3%83%90%E3%82%A4-g-%E3%83%AC%E3%82%B3-%E5%8A%87%E5%A0%B4%E7%89%88-g%E3%81%AE%E3%83%AC%E3%82%B3%E3%83%B3%E3%82%AE%E3%82%B9%E3%82%BF-%E6%BF%80%E9%97%98%E3%81%AB%E5%8F%AB%E3%81%B6%E6%84%9B-%E3%82%A8%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%86%E3%83%BC%E3%83%9E-single/1631181437"
+    }
+   ]
+  },
+  {
+   "title": "カラーリング バイ G-レコ",
+   "kind": "Single",
+   "date": "2022-07-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5JqvjrwI64lGv2nnN6JJ7s"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1631181437"
+    }
+   ]
+  },
+  {
+   "title": "ONE VOICE",
+   "kind": "Single",
+   "date": "2022-05-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/one-voice-single/1622782548"
+    }
+   ]
+  },
+  {
+   "title": "青の歌",
+   "kind": "Single",
+   "date": "2022-03-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%9D%92%E3%81%AE%E6%AD%8C-single/1609198101"
+    }
+   ]
+  },
+  {
+   "title": "君がいるから",
+   "kind": "Single",
+   "date": "2022-03-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%90%9B%E3%81%8C%E3%81%84%E3%82%8B%E3%81%8B%E3%82%89-single/1609198094"
+    }
+   ]
+  },
+  {
+   "title": "こだま",
+   "kind": "Single",
+   "date": "2022-03-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%93%E3%81%A0%E3%81%BE-single/1609197744"
+    }
+   ]
+  },
+  {
+   "title": "TEN",
+   "kind": "Single",
+   "date": "2022-03-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ten-single/1609197929"
+    }
+   ]
+  },
+  {
+   "title": "STARTEND",
+   "kind": "Single",
+   "date": "2022-03-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/startend-single/1609197967"
+    }
+   ]
+  },
+  {
+   "title": "STAR",
+   "kind": "Single",
+   "date": "2022-03-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/star-single/1609197653"
+    }
+   ]
+  },
+  {
+   "title": "75%",
+   "kind": "Single",
+   "date": "2022-02-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/75-single/1603383916"
+    }
+   ]
+  },
+  {
+   "title": "裏切り者のレクイエム",
+   "kind": "Single",
+   "date": "2019-03-27",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000033/A71361/"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%A3%8F%E5%88%87%E3%82%8A%E8%80%85%E3%81%AE%E3%83%AC%E3%82%AF%E3%82%A4%E3%82%A8%E3%83%A0-single/1454374617"
+    }
+   ]
+  },
+  {
+   "title": "Great Days",
+   "kind": "Single",
+   "date": "2016-10-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1500512430"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000033/A50047/"
+    }
+   ]
+  },
+  {
+   "title": "ハイフン・スタッカート(アニメ「ガンダムGのレコンギスタ」第3話挿入歌)",
+   "kind": "Single",
+   "date": "2014-10-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%8F%E3%82%A4%E3%83%95%E3%83%B3-%E3%82%B9%E3%82%BF%E3%83%83%E3%82%AB%E3%83%BC%E3%83%88-%E3%82%A2%E3%83%8B%E3%83%A1-%E3%82%AC%E3%83%B3%E3%83%80%E3%83%A0g%E3%81%AE%E3%83%AC%E3%82%B3%E3%83%B3%E3%82%AE%E3%82%B9%E3%82%BF-%E7%AC%AC3%E8%A9%B1%E6%8C%BF%E5%85%A5%E6%AD%8C-single/927207062"
+    }
+   ]
+  },
+  {
+   "title": "ハイフン・スタッカート",
+   "kind": "Single",
+   "date": "2014-10-11",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/16fOnM1TkpGfMXGJAyN3pV"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1691514480"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000033/10198575/"
+    }
+   ]
+  },
+  {
+   "title": "Gの閃光(アニメバージョン)",
+   "kind": "Single",
+   "date": "2014-10-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/g%E3%81%AE%E9%96%83%E5%85%89-%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3-single/919933070"
+    }
+   ]
+  },
+  {
+   "title": "Gの閃光(アニメ「ガンダムGのレコンギスタ」エンディグテーマ)",
+   "kind": "Single",
+   "date": "2014-09-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/g%E3%81%AE%E9%96%83%E5%85%89-%E3%82%A2%E3%83%8B%E3%83%A1-%E3%82%AC%E3%83%B3%E3%83%80%E3%83%A0g%E3%81%AE%E3%83%AC%E3%82%B3%E3%83%B3%E3%82%AE%E3%82%B9%E3%82%BF-%E3%82%A8%E3%83%B3%E3%83%87%E3%82%A3%E3%82%B0%E3%83%86%E3%83%BC%E3%83%9E-single/910923951"
+    }
+   ]
+  },
+  {
+   "title": "Gの閃光",
+   "kind": "Single",
+   "date": "2014-09-03",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/13Eg018l5DKvJplyrOPdcB"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id910923951"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1000754805/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000033/A36664/"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://daisukehasegawa.net"
+  },
+  {
+   "type": "blog",
+   "url": "http://haseblog.jugem.jp/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/hasenano"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/hasegawadsk"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/910923964"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/426452/"
+  },
+  {
+   "type": "bandcamp",
+   "url": "https://daisukehasegawa.bandcamp.com/"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%82%BB%E3%82%AC%E3%83%AF%E3%83%80%E3%82%A4%E3%82%B9%E3%82%B1"
+  }
+ ],
+ "updated": "2026-12-23",
+ "apple_tried": "2026-12-23",
+ "apple_ids": [
+  910923964
+ ],
+ "tracks": {
+  "1874180039": [
+   "re:Arise"
+  ],
+  "1800394956": [
+   "WOVEN NOTES (Single ver.)"
+  ],
+  "1786961789": [
+   "ステージの向こう側 (feat. たけはなしょうた)"
+  ],
+  "1726162179": [
+   "Revolvers",
+   "HALO -春",
+   "You Got Rhythm -夏-",
+   "Crescent -秋-",
+   "One Night Snow -冬-",
+   "Pate Night"
+  ],
+  "1698972094": [
+   "HALO"
+  ],
+  "1631181437": [
+   "カラーリング バイ G-レコ (劇場版『Gのレコンギスタ Ⅳ』「激闘に叫ぶ愛」エンディングテーマ)"
+  ],
+  "1622782548": [
+   "ONE VOICE"
+  ],
+  "1609198101": [
+   "青の歌"
+  ],
+  "1609198094": [
+   "君がいるから"
+  ],
+  "1609197744": [],
+  "1609197929": [
+   "TEN"
+  ],
+  "1609197967": [
+   "STARTEND"
+  ],
+  "1609197653": [
+   "STAR"
+  ],
+  "1603383916": [
+   "75%"
+  ],
+  "1454374617": [
+   "裏切り者のレクイエム",
+   "裏切り者のレクイエム– English Ver.-",
+   "裏切り者のレクイエム (Instrumental)"
+  ],
+  "1500512430": [],
+  "927207062": [
+   "ハイフン・スタッカート(アニメ「ガンダムGのレコンギスタ」第3話挿入歌)"
+  ],
+  "1691514480": [
+   "ハイフン・スタッカート"
+  ],
+  "919933070": [
+   "Gの閃光(アニメバージョン)"
+  ],
+  "910923951": [
+   "Gの閃光(アニメ「ガンダムGのレコンギスタ」エンディグテーマ)"
+  ]
+ },
+ "album_names": {
+  "1874180039": "",
+  "1800394956": "",
+  "1786961789": "ステージの向こう側 (feat. たけはなしょうた)",
+  "1726162179": "",
+  "1698972094": "",
+  "1631181437": "カラーリング バイ G-レコ (劇場版『Gのレコンギスタ Ⅳ』「激闘に叫ぶ愛」エンディングテーマ)",
+  "1622782548": "",
+  "1609198101": "青の歌",
+  "1609198094": "君がいるから",
+  "1609197744": "",
+  "1609197929": "",
+  "1609197967": "",
+  "1609197653": "",
+  "1603383916": "",
+  "1454374617": "裏切り者のレクイエム",
+  "1500512430": "",
+  "927207062": "ハイフン・スタッカート(アニメ「ガンダムGのレコンギスタ」第3話挿入歌)",
+  "1691514480": "ハイフン・スタッカート",
+  "919933070": "Gの閃光(アニメバージョン)",
+  "910923951": "Gの閃光(アニメ「ガンダムGのレコンギスタ」エンディグテーマ)"
+ },
+ "bands": [],
+ "credits": {
+  "works": {},
+  "songs": {
+   "youaremywoman": {
+    "編曲": [
+     "菅野祐悟"
+    ],
+    "作曲": [
+     "菅野祐悟"
+    ],
+    "作詞": [
+     "青木カレン"
+    ]
+   },
+   "ハイフンスタッカート": {
+    "編曲": [
+     "菅野祐悟"
+    ],
+    "作曲": [
+     "菅野祐悟"
+    ],
+    "作詞": [
+     "井荻麟"
+    ]
+   },
+   "greatdays": {
+    "編曲": [
+     "菅野祐悟"
+    ],
+    "作曲": [
+     "菅野祐悟"
+    ],
+    "作詞": [
+     "エンドケイプ"
+    ]
+   },
+   "ひとひら": {
+    "編曲": [
+     "原田萌喜"
+    ],
+    "作曲": [
+     "原田萌喜"
+    ],
+    "作詞": [
+     "深川琴美"
+    ]
+   },
+   "裏切り者のレクイエムgiornover": {
+    "編曲": [
+     "菅野祐悟"
+    ],
+    "作曲": [
+     "菅野祐悟"
+    ],
+    "作詞": [
+     "藤林聖子"
+    ]
+   },
+   "greatdaysinstrumental": {
+    "編曲": [
+     "菅野祐悟"
+    ],
+    "作曲": [
+     "菅野祐悟"
+    ],
+    "作詞": [
+     "エンドケイプ"
+    ]
+   },
+   "裏切り者のレクイエムinstrumental": {
+    "作曲": [
+     "菅野祐悟"
+    ],
+    "作詞": [
+     "藤林聖子"
+    ]
+   },
+   "裏切り者のレクイエムdiavolover": {
+    "編曲": [
+     "菅野祐悟"
+    ],
+    "作曲": [
+     "菅野祐悟"
+    ],
+    "作詞": [
+     "藤林聖子"
+    ]
+   },
+   "canzonipreferite": {
+    "編曲": [
+     "菅野祐悟"
+    ],
+    "作曲": [
+     "菅野祐悟"
+    ],
+    "作詞": [
+     "ハセガワダイスケ"
+    ]
+   },
+   "裏切り者のレクイエムenglishver": {
+    "作曲": [
+     "菅野祐悟"
+    ],
+    "作詞": [
+     "藤林聖子"
+    ]
+   },
+   "カラーリングバイgレコ": {
+    "編曲": [
+     "菅野祐悟"
+    ],
+    "作曲": [
+     "菅野祐悟"
+    ],
+    "作詞": [
+     "井荻麟"
+    ]
+   },
+   "gの閃光tvサイズ": {
+    "編曲": [
+     "菅野祐悟"
+    ],
+    "作曲": [
+     "菅野祐悟"
+    ],
+    "作詞": [
+     "井荻麟"
+    ]
+   },
+   "裏切り者のレクイエム": {
+    "作曲": [
+     "菅野祐悟"
+    ],
+    "作詞": [
+     "藤林聖子"
+    ]
+   },
+   "greatdaysenglishver": {
+    "編曲": [
+     "菅野祐悟"
+    ],
+    "作曲": [
+     "菅野祐悟"
+    ],
+    "作詞": [
+     "青木カレン"
+    ]
+   },
+   "gの閃光": {
+    "編曲": [
+     "菅野祐悟"
+    ],
+    "作曲": [
+     "菅野祐悟"
+    ],
+    "作詞": [
+     "井荻麟"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "菅野祐悟": "fa79598f-03f0-4428-9c00-f5c7a105b78d",
+  "青木カレン": "35933b1b-080d-4a19-a940-46a904da1ef3",
+  "井荻麟": "7fe08d2a-99e4-4395-8825-5653079876ab",
+  "エンドケイプ": "dda6292c-7449-434a-b728-423b33d09210",
+  "原田萌喜": "30178325-e068-429a-a708-05c0cce1aeb9",
+  "深川琴美": "8a82fc1e-d691-4f32-aaf2-baf48cb3c168",
+  "藤林聖子": "89cf1d6b-2999-4a37-af06-70ea0039fadd",
+  "ハセガワダイスケ": "0c4c5644-46ed-4b27-8b04-dce7aa75c57c"
+ },
+ "credits_tried": "2026-12-23"
+}

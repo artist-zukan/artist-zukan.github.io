@@ -1,0 +1,335 @@
+{
+ "id": 599,
+ "name": "伊藤サチコ",
+ "kana": "いとう さちこ",
+ "roma": "Sachiko Itō",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "秋田県",
+ "qid": "Q11379790",
+ "mbid": "b5d74f24-4e30-4747-80c6-764e45c6ef39",
+ "added": "2026-12-23",
+ "releases": [
+  {
+   "title": "あぶくのようなもの / 温度",
+   "kind": "Single",
+   "date": "2024-01-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%81%B6%E3%81%8F%E3%81%AE%E3%82%88%E3%81%86%E3%81%AA%E3%82%82%E3%81%AE-%E6%B8%A9%E5%BA%A6-single/1726124460"
+    }
+   ]
+  },
+  {
+   "title": "truthful special edition",
+   "kind": "Album",
+   "date": "2023-10-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/truthful-special-edition/1710571645"
+    }
+   ]
+  },
+  {
+   "title": "時の芸術",
+   "kind": "Album",
+   "date": "2012-08-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%99%82%E3%81%AE%E8%8A%B8%E8%A1%93/1139628753"
+    }
+   ]
+  },
+  {
+   "title": "Toki no Geijyutsu",
+   "kind": "Album",
+   "date": "2012-08-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/toki-no-geijyutsu/1536878028"
+    }
+   ]
+  },
+  {
+   "title": "ジブリを聴きながら、上を向いて歩こう",
+   "kind": "Album",
+   "date": "2011-08-03",
+   "links": []
+  },
+  {
+   "title": "Truthful II",
+   "kind": "EP",
+   "date": "2011-06-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/truthful-ii-ep/1536874441"
+    }
+   ]
+  },
+  {
+   "title": "感情と水",
+   "kind": "Album",
+   "date": "2010-10-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%84%9F%E6%83%85%E3%81%A8%E6%B0%B4/512166091"
+    }
+   ]
+  },
+  {
+   "title": "カレンダー EP",
+   "kind": "Album",
+   "date": "2008-06-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC-ep/283570849"
+    }
+   ]
+  },
+  {
+   "title": "Truthful",
+   "kind": "Album",
+   "date": "2007-11-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/truthful/388609437"
+    }
+   ]
+  },
+  {
+   "title": "三日月の夜",
+   "kind": "Album",
+   "date": "2005-10-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%B8%89%E6%97%A5%E6%9C%88%E3%81%AE%E5%A4%9C/1678893648"
+    }
+   ]
+  },
+  {
+   "title": "僕の場所",
+   "kind": "Album",
+   "date": "2004-07-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%83%95%E3%81%AE%E5%A0%B4%E6%89%80/1678887422"
+    }
+   ]
+  },
+  {
+   "title": "カレンダー",
+   "kind": "Single",
+   "date": "2002-10-23",
+   "links": []
+  },
+  {
+   "title": "さようなら,木",
+   "kind": "Album",
+   "date": "2002-03-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%95%E3%82%88%E3%81%86%E3%81%AA%E3%82%89-%E6%9C%A8/1678885079"
+    }
+   ]
+  },
+  {
+   "title": "心の扉",
+   "kind": "Single",
+   "date": "2002-01-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%BF%83%E3%81%AE%E6%89%89-ep/283570025"
+    }
+   ]
+  },
+  {
+   "title": "宿題",
+   "kind": "Single",
+   "date": "2001-07-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%AE%BF%E9%A1%8C-ep/283569160"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://ito-sachiko.com/"
+  },
+  {
+   "type": "official",
+   "url": "http://www.itosachiko.com/"
+  },
+  {
+   "type": "blog",
+   "url": "http://blog.ito-sachiko.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/itosachiko"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/283569164"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E8%97%A4%E3%82%B5%E3%83%81%E3%82%B3"
+  }
+ ],
+ "updated": "2026-12-23",
+ "apple_tried": "2026-12-23",
+ "apple_ids": [
+  283569164
+ ],
+ "tracks": {
+  "1726124460": [
+   "あぶくのようなもの",
+   "温度"
+  ],
+  "1710571645": [
+   "心の扉",
+   "嫌いになってください。",
+   "赤い魚",
+   "1.2.3.",
+   "僕の場所",
+   "MUSIC LIFE",
+   "さようなら、木"
+  ],
+  "1139628753": [
+   "迷路は続くよどこまでも迷路は続くよどこまでも",
+   "トレイン〜朝の電車〜",
+   "桜並木",
+   "キスしてみたい",
+   "飛べない鳥",
+   "絵",
+   "流れ星に",
+   "あれは恋だった",
+   "伝えること",
+   "あなたは僕を知らない",
+   "街の絵の具箱"
+  ],
+  "1536878028": [
+   "迷路は続くよ どこまでも",
+   "トレイン~朝の電車~",
+   "桜並木",
+   "キスしてみたい",
+   "飛べない鳥",
+   "絵",
+   "流れ星に",
+   "あれは恋だった",
+   "伝えること",
+   "あなたは僕を知らない",
+   "街の絵の具箱"
+  ],
+  "1536874441": [
+   "宿題",
+   "かげぼうし",
+   "ぼくの神様",
+   "カレンダー",
+   "奇跡の日々"
+  ],
+  "512166091": [
+   "僕は変わった",
+   "Hello,Goodbye",
+   "花の気持ち",
+   "僕が蒔いた種",
+   "くすんだ壁",
+   "-recollect-",
+   "風船",
+   "富士山",
+   "I'm still me,and You're still you.",
+   "keep smile",
+   "このままではダメになる",
+   "恋の毒",
+   "終わって始まる",
+   "食べて生きる"
+  ],
+  "283570849": [
+   "カレンダー",
+   "あの日のこと",
+   "コップが割れた日"
+  ],
+  "388609437": [
+   "悲しきメロディー",
+   "ハチミツ",
+   "僕は変わった",
+   "尊敬する君へ",
+   "眠りの唄"
+  ],
+  "1678893648": [
+   "1.2.3",
+   "雨だれの涙",
+   "三日月の夜",
+   "夢の途中",
+   "退屈しのぎ",
+   "東京の空",
+   "天気雨",
+   "心心と"
+  ],
+  "1678887422": [
+   "春の道(Introduction)",
+   "僕の場所",
+   "MUSIC LIFE",
+   "夕陽ありがとう",
+   "赤い魚",
+   "マフラー",
+   "春の道",
+   "コップが割れた日(弾き語り)"
+  ],
+  "1678885079": [
+   "宿題",
+   "虹と夕日と",
+   "花束",
+   "消灯",
+   "カレンダー",
+   "心の扉",
+   "カモメ",
+   "万華鏡",
+   "さようなら、木",
+   "ぼくの日々は映画のように、",
+   "嫌いになって下さい"
+  ],
+  "283570025": [
+   "心の扉",
+   "虹と夕日と",
+   "ハンカチ"
+  ],
+  "283569160": [
+   "宿題",
+   "帰り道",
+   "嫌いになって下さい。"
+  ]
+ },
+ "album_names": {
+  "1726124460": "あぶくのようなもの / 温度",
+  "1710571645": "",
+  "1139628753": "時の芸術",
+  "1536878028": "時の芸術",
+  "1536874441": "",
+  "512166091": "感情と水",
+  "283570849": "カレンダー EP",
+  "388609437": "",
+  "1678893648": "三日月の夜",
+  "1678887422": "僕の場所",
+  "1678885079": "さようなら、木",
+  "283570025": "心の扉",
+  "283569160": "宿題"
+ }
+}

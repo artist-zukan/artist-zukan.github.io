@@ -1,0 +1,178 @@
+{
+ "id": 595,
+ "name": "宮崎歩",
+ "kana": "みやざき あゆみ",
+ "roma": "Miyazaki Ayumi",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q1366868",
+ "mbid": "8a129fa1-efa8-4aa0-ae3c-3140cf80c2d5",
+ "added": "2026-12-23",
+ "releases": [
+  {
+   "title": "brave heart-THE BEGINNING Ver.-",
+   "kind": "Single",
+   "date": "2023-10-27",
+   "links": []
+  },
+  {
+   "title": "Beat Hit!-THE BEGINNING New Vocal Arrange Ver.-",
+   "kind": "Single",
+   "date": "2023-10-27",
+   "links": []
+  },
+  {
+   "title": "With The Will",
+   "kind": "Single",
+   "date": "2022-12-25",
+   "links": []
+  },
+  {
+   "title": "零～始まりの場所～",
+   "kind": "Single",
+   "date": "2021-12-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4xpvT3DUWq3XAAQWdVHo7p"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000020/TAMP-10059/"
+    }
+   ]
+  },
+  {
+   "title": "その先へ",
+   "kind": "Single",
+   "date": "2020-02-19",
+   "links": []
+  },
+  {
+   "title": "brave heart〜LAST EVOLUTION Version〜",
+   "kind": "Single",
+   "date": "2020-02-19",
+   "links": []
+  },
+  {
+   "title": "Butter-Fly ~tri.Version~",
+   "kind": "Single",
+   "date": "2018-05-02",
+   "links": []
+  },
+  {
+   "title": "アイコトバ",
+   "kind": "Single",
+   "date": "2017-09-27",
+   "links": []
+  },
+  {
+   "title": "brave heart -tri.Version-",
+   "kind": "Single",
+   "date": "2016-06-01",
+   "links": []
+  },
+  {
+   "title": "brave heart 〜tri.Version〜",
+   "kind": "Single",
+   "date": "2015-11-25",
+   "links": []
+  },
+  {
+   "title": "Show you my brave hearts",
+   "kind": "Album",
+   "date": "2015-11-18",
+   "links": []
+  },
+  {
+   "title": "Beat Hit!/FOREVER FRIENDS",
+   "kind": "EP",
+   "date": "2012",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id520595943"
+    }
+   ]
+  },
+  {
+   "title": "Break up!",
+   "kind": "Single",
+   "date": "2000-05-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/break-up-ep/520527325"
+    }
+   ]
+  },
+  {
+   "title": "Power Play",
+   "kind": "Single",
+   "date": "2000-04-05",
+   "links": []
+  },
+  {
+   "title": "brave heart",
+   "kind": "Single",
+   "date": "1999-06-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/brave-heart-ep/520694883"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02497596c7134664593551cbd6",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.ayumi-miyazaki.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/Ayumi__Miyazaki"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/0uLVjzyBNMNKmlStlQvPT7"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/74491543"
+  }
+ ],
+ "updated": "2026-12-23",
+ "apple_tried": "2026-12-23",
+ "apple_ids": [
+  74491543
+ ],
+ "tracks": {
+  "520595943": [
+   "Beat Hit!",
+   "FOREVER FRIENDS",
+   "Beat Hit!(Instrumental)",
+   "FOREVER FRIENDS(Instrumental)"
+  ],
+  "520527325": [
+   "Break up!",
+   "絶対オーライ~デジメンタルアップ!~",
+   "Break up!(オリジナル・カラオケ)",
+   "絶対オーライ~デジメンタルアップ!~(オリジナル・カラオケ)"
+  ],
+  "520694883": [
+   "brave heart",
+   "進化でガッツ!",
+   "brave heart(オリジナル・カラオケ)",
+   "進化でガッツ!(オリジナル・カラオケ)"
+  ]
+ },
+ "album_names": {
+  "520595943": "",
+  "520527325": "",
+  "520694883": ""
+ }
+}

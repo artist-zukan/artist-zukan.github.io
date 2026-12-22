@@ -1,0 +1,33 @@
+{
+ "id": 600,
+ "name": "菅井宏美",
+ "kana": "すがい ひろみ",
+ "roma": "Hiromi Sugai",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q28682612",
+ "mbid": "4967b29f-6621-4de1-b1e6-27d5748ad01f",
+ "added": "2026-12-23",
+ "releases": [
+  {
+   "title": "透きとおる世界がきこえる",
+   "kind": "Album",
+   "date": "2020-07-29",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "x",
+   "url": "https://x.com/mumu_tsuzuri"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E8%8F%85%E4%BA%95%E5%AE%8F%E7%BE%8E"
+  }
+ ],
+ "updated": "2026-12-23",
+ "apple_tried": "2026-12-23"
+}

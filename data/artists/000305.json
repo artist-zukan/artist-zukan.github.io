@@ -12,6 +12,17 @@
  "added": "2026-12-17",
  "releases": [
   {
+   "title": "夕日のひと滴 / Under the Blue Sky ～短い手紙のような歌",
+   "kind": "Single",
+   "date": "2026-12-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%95%E6%97%A5%E3%81%AE%E3%81%B2%E3%81%A8%E6%BB%B4-under-the-blue-sky-%E7%9F%AD%E3%81%84%E6%89%8B%E7%B4%99%E3%81%AE%E3%82%88%E3%81%86%E3%81%AA%E6%AD%8C-single/6842384004"
+    }
+   ]
+  },
+  {
    "title": "ON THE ROAD 1988",
    "kind": "Album",
    "date": "2026-11-25",
@@ -1786,6 +1797,10 @@
    "HIGH SCHOOL ROCK & ROLL",
    "生まれたところを遠く離れて",
    "とらわれの貧しい心で"
+  ],
+  "6842384004": [
+   "夕日のひと滴",
+   "Under the Blue Sky ～短い手紙のような歌"
   ]
  },
  "album_names": {
@@ -1863,7 +1878,8 @@
   "1537259459": "木枯しの季節/独りぼっちのハイウェイ (analog single)",
   "1536092549": "",
   "1537259398": "愛のかけひき/キャンパスの冬 (analog single)",
-  "1536092569": "生まれたところを遠く離れて"
+  "1536092569": "生まれたところを遠く離れて",
+  "6842384004": "夕日のひと滴 / Under the Blue Sky ～短い手紙のような歌"
  },
  "bands": [
   {

@@ -1,0 +1,144 @@
+{
+ "id": 596,
+ "name": "五十嵐浩晃",
+ "kana": "いがらし ひろあき",
+ "roma": "Hiroaki Igarashi",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "北海道",
+ "qid": "Q11372144",
+ "mbid": "96e7731e-d6e2-40e4-bea5-98c1b4d67b0c",
+ "added": "2026-12-23",
+ "releases": [
+  {
+   "title": "Ever",
+   "kind": "Single",
+   "date": "2002-11-15",
+   "links": []
+  },
+  {
+   "title": "DESTINATION",
+   "kind": "Album",
+   "date": "1989-06-21",
+   "links": []
+  },
+  {
+   "title": "DISTANCE",
+   "kind": "Album",
+   "date": "1988-10-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2vJvsntTSxNWCr3aT2kssg"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1713696542"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/LACE09125B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "Wing",
+   "kind": "Album",
+   "date": "1982",
+   "links": []
+  },
+  {
+   "title": "想い出のサマー・ソング",
+   "kind": "Single",
+   "date": "1981-08-26",
+   "links": []
+  },
+  {
+   "title": "Sailing Dream",
+   "kind": "Album",
+   "date": "1981",
+   "links": []
+  },
+  {
+   "title": "愛は風まかせ/NORTHERN SCENE",
+   "kind": "Album",
+   "date": "1980",
+   "links": []
+  },
+  {
+   "title": "ナチュラル・ロード",
+   "kind": "Album",
+   "date": "1980",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/75yR1F6iDyjamIQEaiLLs6"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1537123170"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/MHXX02539B00Z/"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029f01f2c277819fcfa1942888",
+ "links": [
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/hiroaki.igarashi.page"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCZ0w2lArXdw2boVHUq69Ncw"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/6ivkFznCYVOgtXtGHmcwl3"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/317805707"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E4%BA%94%E5%8D%81%E5%B5%90%E6%B5%A9%E6%99%83"
+  }
+ ],
+ "updated": "2026-12-23",
+ "tracks": {
+  "1713696542": [
+   "サマー・トワイライト",
+   "MUSIC",
+   "Song of Love",
+   "DISTANCE",
+   "レイクサイド・メモリー",
+   "風のデュエット",
+   "再会",
+   "10年後",
+   "愛する人と",
+   "二人だけのX'mas (with ラジ)",
+   "New Year を迎えるために"
+  ],
+  "1537123170": [
+   "ペガサスの朝",
+   "フォギー・ナイト",
+   "小さな明日",
+   "雪が降る前に",
+   "ナチュラル・ロード",
+   "ブリージー・ナイト",
+   "流星群",
+   "イノセント",
+   "いつまでも",
+   "幸せいろのなみだ"
+  ]
+ },
+ "album_names": {
+  "1713696542": "",
+  "1537123170": "ナチュラル・ロード"
+ }
+}

@@ -1,0 +1,430 @@
+{
+ "id": 606,
+ "name": "南壽あさ子",
+ "kana": "なす あさこ",
+ "roma": "Asako Nasu",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "千葉県",
+ "qid": "Q11407655",
+ "mbid": "11236da1-6669-466b-8946-daba042e1cf9",
+ "added": "2026-12-23",
+ "releases": [
+  {
+   "title": "Amulet",
+   "kind": "Album",
+   "date": "2025-06-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/amulet/1818068264"
+    }
+   ]
+  },
+  {
+   "title": "呼吸のおまもり / 鉄塔",
+   "kind": "Single",
+   "date": "2021-11-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1mi07dl6G9WGUD080QMm27"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1591142219"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000019/4542519015190/"
+    }
+   ]
+  },
+  {
+   "title": "Neutral",
+   "kind": "Album",
+   "date": "2019-10-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/neutral/1481463805"
+    }
+   ]
+  },
+  {
+   "title": "すみれになって",
+   "kind": "Single",
+   "date": "2019-07-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%99%E3%81%BF%E3%82%8C%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%A6-single/1469852100"
+    }
+   ]
+  },
+  {
+   "title": "forget me not【通常盤】",
+   "kind": "Album",
+   "date": "2017-08-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/forget-me-not-%E9%80%9A%E5%B8%B8%E7%9B%A4/1259055128"
+    }
+   ]
+  },
+  {
+   "title": "forget me not",
+   "kind": "Album",
+   "date": "2017-08-09",
+   "links": []
+  },
+  {
+   "title": "勿忘草の待つ丘",
+   "kind": "Single",
+   "date": "2017-06-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%8B%BF%E5%BF%98%E8%8D%89%E3%81%AE%E5%BE%85%E3%81%A4%E4%B8%98-single/1237103362"
+    }
+   ]
+  },
+  {
+   "title": "flora",
+   "kind": "Single",
+   "date": "2016-09-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/flora-single/1154868777"
+    }
+   ]
+  },
+  {
+   "title": "八月のモス・グリーン",
+   "kind": "Single",
+   "date": "2016-08-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%85%AB%E6%9C%88%E3%81%AE%E3%83%A2%E3%82%B9-%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3-single/1137846462"
+    }
+   ]
+  },
+  {
+   "title": "エネルギーのうた (弾き唄い Ver.)",
+   "kind": "Single",
+   "date": "2016-07-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A8%E3%83%8D%E3%83%AB%E3%82%AE%E3%83%BC%E3%81%AE%E3%81%86%E3%81%9F-%E5%BC%BE%E3%81%8D%E5%94%84%E3%81%84-ver-single/1133845651"
+    }
+   ]
+  },
+  {
+   "title": "Panorama",
+   "kind": "Album",
+   "date": "2015-06-10",
+   "links": []
+  },
+  {
+   "title": "Panorama",
+   "kind": "Album",
+   "date": "2015-06-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/panorama/999233249"
+    }
+   ]
+  },
+  {
+   "title": "かたむすび",
+   "kind": "Single",
+   "date": "2015-05-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id988303052"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000034/TFDS-00309/"
+    }
+   ]
+  },
+  {
+   "title": "Katamusubi",
+   "kind": "Single",
+   "date": "2015-05-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/katamusubi-single/988303052"
+    }
+   ]
+  },
+  {
+   "title": "みるいろの星",
+   "kind": "Single",
+   "date": "2014-06-25",
+   "links": []
+  },
+  {
+   "title": "Miruiro-no Hoshi",
+   "kind": "EP",
+   "date": "2014-06-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/miruiro-no-hoshi-ep/1000642210"
+    }
+   ]
+  },
+  {
+   "title": "Donguri-to Hana-No Sora",
+   "kind": "EP",
+   "date": "2014-02-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/donguri-to-hana-no-sora-ep/849587030"
+    }
+   ]
+  },
+  {
+   "title": "Watashino Nostalgia",
+   "kind": "EP",
+   "date": "2013-10-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/watashino-nostalgia-ep/786847184"
+    }
+   ]
+  },
+  {
+   "title": "Landscape",
+   "kind": "EP",
+   "date": "2012-11-21",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174b4bdf124ccb954ca28b1de0e",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.nasuasaco.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/nasuasaco"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/nasuasaco_staff"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/nasuasaco/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/nasuasaco"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCRUm8I43eY53uBK2Aj0Tnxg"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/6Rcq2r6IBYCP0FdHciTNq3"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/786847239"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%8D%97%E5%A3%BD%E3%81%82%E3%81%95%E5%AD%90"
+  }
+ ],
+ "updated": "2026-12-23",
+ "tracks": {
+  "1818068264": [
+   "珈琲フロート漂流記",
+   "あなたがいる",
+   "時の環",
+   "オン・ザ・スクリーン",
+   "ローファー",
+   "あおもりもりもりのうた",
+   "あじき路地",
+   "幸せの途中",
+   "がんばるひとへ",
+   "パラブルの島",
+   "呼吸のおまもり"
+  ],
+  "1591142219": [],
+  "1481463805": [
+   "BIRD SONG",
+   "サーカディアン・リズム・ショー",
+   "Shenandoah",
+   "すみれになって",
+   "星の瞳",
+   "月夜ガラス",
+   "魔法の庭",
+   "Noir",
+   "鉄塔",
+   "SPACY BOY",
+   "永遠の少女"
+  ],
+  "1469852100": [
+   "すみれになって"
+  ],
+  "1259055128": [
+   "On My Way",
+   "勿忘草の待つ丘",
+   "flora",
+   "ビートラム",
+   "杏子屋娘",
+   "ロマンティック街道",
+   "八月のモス・グリーン",
+   "エネルギーのうた",
+   "ここだよ",
+   "forget me not"
+  ],
+  "1237103362": [
+   "勿忘草の待つ丘"
+  ],
+  "1154868777": [
+   "flora",
+   "このごろ、そのひぐらしで"
+  ],
+  "1137846462": [
+   "八月のモス・グリーン"
+  ],
+  "1133845651": [
+   "エネルギーのうた (弾き唄い Ver.)",
+   "エネルギーのうた (Piano Instrumental)"
+  ],
+  "999233249": [
+   "サンセット・サイドストーリー",
+   "わたしのノスタルジア",
+   "少年たち",
+   "どんぐりと花の空",
+   "みるいろの星",
+   "それがいいな",
+   "パノラマライン",
+   "かたむすび",
+   "PASSWORD",
+   "ちいさなラズベリー",
+   "ペーパームーンへ連れ出して",
+   "やり過ごされた時間たち"
+  ],
+  "988303052": [
+   "かたむすび"
+  ],
+  "1000642210": [
+   "みるいろの星",
+   "邂逅",
+   "みるいろの星 (Instrumental)",
+   "邂逅 (Instrumental)",
+   "みるいろの星 (弾き唄い Ver.)"
+  ],
+  "849587030": [
+   "どんぐりと花の空",
+   "狼にベルガモット",
+   "どんぐりと花の空 (Instrumental)",
+   "狼にベルガモット (Instrumental)",
+   "狼にベルガモット (赤ずきんちゃん Ver.)"
+  ],
+  "786847184": [
+   "わたしのノスタルジア",
+   "うろこ雲とソーダ水槽",
+   "わたしのノスタルジア (Instrumental)",
+   "うろこ雲とソーダ水槽 (Instrumental)",
+   "フランネル (弾き唄い Ver.)",
+   "冬の旅人 (弾き唄い Ver.)"
+  ]
+ },
+ "album_names": {
+  "1818068264": "",
+  "1591142219": "",
+  "1481463805": "",
+  "1469852100": "すみれになって",
+  "1259055128": "forget me not【通常盤】",
+  "1237103362": "勿忘草の待つ丘",
+  "1154868777": "",
+  "1137846462": "八月のモス・グリーン",
+  "1133845651": "エネルギーのうた (弾き唄い Ver.)",
+  "999233249": "",
+  "988303052": "かたむすび",
+  "1000642210": "みるいろの星",
+  "849587030": "どんぐりと花の空",
+  "786847184": "わたしのノスタルジア"
+ },
+ "bands": [
+  {
+   "name": "ESTACION",
+   "mbid": "52fe1c9e-02f3-433d-a387-e7db8a690a0e",
+   "member": true,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {},
+  "songs": {
+   "虹と雪のバラード": {
+    "作曲": [
+     "村井邦彦"
+    ],
+    "作詞": [
+     "河邨文一郎"
+    ]
+   },
+   "みるいろの星": {
+    "編曲": [
+     "TK",
+     "佐藤帆乃佳"
+    ],
+    "作曲": [
+     "南壽あさ子"
+    ],
+    "作詞": [
+     "南壽あさ子"
+    ]
+   },
+   "回遊魚の原風景": {
+    "編曲": [
+     "湯浅篤"
+    ],
+    "作曲": [
+     "南壽あさ子"
+    ],
+    "作詞": [
+     "南壽あさ子"
+    ]
+   },
+   "虹と雪のバラードカラオケ": {
+    "作曲": [
+     "村井邦彦"
+    ],
+    "作詞": [
+     "河邨文一郎"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "村井邦彦": "2849e217-6d97-43d0-b33a-4c580a3d7629",
+  "河邨文一郎": "2cb7ff8e-72c1-43f8-b77e-40d79ca35c27",
+  "TK": "6114677c-fa8f-4d87-960a-3f1169aaef89",
+  "佐藤帆乃佳": "dc0b344d-ad89-455a-a16b-c725371cd661",
+  "南壽あさ子": "11236da1-6669-466b-8946-daba042e1cf9",
+  "湯浅篤": "e170385b-6ba5-45d1-8942-48cddf14d655"
+ },
+ "credits_tried": "2026-12-23"
+}

@@ -1,0 +1,564 @@
+{
+ "id": 597,
+ "name": "荒木真樹彦",
+ "kana": null,
+ "roma": "Araki Makihiko",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q11618723",
+ "mbid": "b0a12a26-df15-4d5e-924e-76f95d69ef10",
+ "added": "2026-12-23",
+ "releases": [
+  {
+   "title": "AME AME YO",
+   "kind": "Single",
+   "date": "2025-06-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ame-ame-yo-single/1825820098"
+    }
+   ]
+  },
+  {
+   "title": "sotowa-ame",
+   "kind": "Single",
+   "date": "2023-08-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sotowa-ame-single/1703518003"
+    }
+   ]
+  },
+  {
+   "title": "GREATEST HITS of MAKIHIKO ARAKI  -Christmas Selection-",
+   "kind": "Album",
+   "date": "2022-10-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/greatest-hits-of-makihiko-araki-christmas-selection/1648643469"
+    }
+   ]
+  },
+  {
+   "title": "Letters",
+   "kind": "Album",
+   "date": "2021-11-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/letters/1593141335"
+    }
+   ]
+  },
+  {
+   "title": "Cafe Acoustic Guitar -70~80's Rock Vol.1-",
+   "kind": "Album",
+   "date": "2019-08-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cafe-acoustic-guitar-70-80s-rock-vol-1/1476036719"
+    }
+   ]
+  },
+  {
+   "title": "For You -Dx-",
+   "kind": "Single",
+   "date": "2011-11-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/for-you-dx-single/550377104"
+    }
+   ]
+  },
+  {
+   "title": "Gospelax 1",
+   "kind": "Single",
+   "date": "2010-09-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/gospelax-1-single/521634529"
+    }
+   ]
+  },
+  {
+   "title": "Get Back Real Yourself",
+   "kind": "Single",
+   "date": "2010-03-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/get-back-real-yourself-single/536440465"
+    }
+   ]
+  },
+  {
+   "title": "Ketchup -Remastered-",
+   "kind": "Single",
+   "date": "2005-04-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ketchup-remastered-single/528521882"
+    }
+   ]
+  },
+  {
+   "title": "Real",
+   "kind": "Album",
+   "date": "1995-09-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/real/1712594555"
+    }
+   ]
+  },
+  {
+   "title": "Tears",
+   "kind": "Single",
+   "date": "1994-09-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tears-single/1712595058"
+    }
+   ]
+  },
+  {
+   "title": "BACCHUS",
+   "kind": "Album",
+   "date": "1993-12-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bacchus/1700428513"
+    }
+   ]
+  },
+  {
+   "title": "Lantis: Yuwaku No Mirai",
+   "kind": "Single",
+   "date": "1993-09-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lantis-yuwaku-no-mirai-single/1700446113"
+    }
+   ]
+  },
+  {
+   "title": "Yume No Chikara",
+   "kind": "Single",
+   "date": "1992-11-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yume-no-chikara-single/1700253866"
+    }
+   ]
+  },
+  {
+   "title": "破妖の剣〜音楽編 VOL.1〜",
+   "kind": "Album",
+   "date": "1992-11-10",
+   "links": []
+  },
+  {
+   "title": "Gomennasai (Edit Type)",
+   "kind": "Single",
+   "date": "1991-10-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/gomennasai-edit-type-single/1700255968"
+    }
+   ]
+  },
+  {
+   "title": "Karajan",
+   "kind": "Album",
+   "date": "1991-07-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/karajan/1698326475"
+    }
+   ]
+  },
+  {
+   "title": "みんなライオンのせいだ",
+   "kind": "Single",
+   "date": "1991-06-25",
+   "links": []
+  },
+  {
+   "title": "Minna Lion No Sei Da",
+   "kind": "Single",
+   "date": "1991-06-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/minna-lion-no-sei-da-single/1700251231"
+    }
+   ]
+  },
+  {
+   "title": "Alone: Fuyu No Hikari",
+   "kind": "Single",
+   "date": "1990-12-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/alone-fuyu-no-hikari-single/1700255944"
+    }
+   ]
+  },
+  {
+   "title": "XX, XY",
+   "kind": "Single",
+   "date": "1990-05-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/xx-xy-single/1700235810"
+    }
+   ]
+  },
+  {
+   "title": "Baby, You Cry",
+   "kind": "Album",
+   "date": "1990-03-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/baby-you-cry/1700254346"
+    }
+   ]
+  },
+  {
+   "title": "Oh My God",
+   "kind": "Single",
+   "date": "1990-02-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/oh-my-god-single/1700251548"
+    }
+   ]
+  },
+  {
+   "title": "Solitude ga owaru toki",
+   "kind": "Single",
+   "date": "1989-11-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/solitude-ga-owaru-toki-single/1700253803"
+    }
+   ]
+  },
+  {
+   "title": "I Need Your Love",
+   "kind": "Single",
+   "date": "1989-06-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-need-your-love-single/1700255938"
+    }
+   ]
+  },
+  {
+   "title": "SYBER‐BEAT",
+   "kind": "Album",
+   "date": "1988-10-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/syber-beat/1700254205"
+    }
+   ]
+  },
+  {
+   "title": "1999",
+   "kind": "Single",
+   "date": "1988-08-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1999-single/1700251501"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.arakimakihiko.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/arkmaxico"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/521634535"
+  }
+ ],
+ "updated": "2026-12-23",
+ "apple_tried": "2026-12-23",
+ "apple_ids": [
+  521634535
+ ],
+ "tracks": {
+  "1825820098": [
+   "AME AME YO"
+  ],
+  "1703518003": [
+   "外は雨"
+  ],
+  "1648643469": [
+   "Angel my love soul",
+   "LOVE LOVE LOVE",
+   "MERRY CHRISTMAS BLUFF",
+   "DON'T BELEVE IT",
+   "I'm always with you",
+   "CHRISTMAS MURMUR",
+   "GO GO SHINE",
+   "Happiness comes today -gospel-(2022 Remix)",
+   "賞味期限 -2012-",
+   "WHAT A BEAUTIFUL!",
+   "HIKARE!",
+   "You Can Stand",
+   "FOR YOU -DX-",
+   "虫",
+   "Prayers(2022 Remix)"
+  ],
+  "1593141335": [
+   "Letters",
+   "あっち向いてて",
+   "それが人間",
+   "愛はめり込んで",
+   "それを君と分かち合いたいのさ",
+   "言葉が君を愛してる",
+   "BOWWOW",
+   "君に逢うのは年一回",
+   "遊びかそれとも恋か",
+   "僕は乗ったさ",
+   "鍵を持たなきゃ",
+   "いざないたもれ",
+   "君に会いたい",
+   "また会う日まで",
+   "前の僕じゃない"
+  ],
+  "1476036719": [
+   "Every Breath You Take",
+   "Band on the run",
+   "Just The Way You Are",
+   "New Kid In Town",
+   "Don’t Stop Me Now",
+   "Starman",
+   "Brown Sugar",
+   "Sweet Emotion",
+   "Hard Luck Woman",
+   "More Than a Feeling",
+   "Lowdown"
+  ],
+  "550377104": [
+   "FOR YOU -DX-",
+   "LOVE LOVE LOVE"
+  ],
+  "521634529": [
+   "Love Me Tonight (Gospel Version)",
+   "Nothing here what gets me pain (Gospel Version)"
+  ],
+  "536440465": [
+   "Get Back Real Yourself (Original Version)",
+   "Nothing here what gets me pain",
+   "Get Back Real Yourself (Real Sexy Version)"
+  ],
+  "528521882": [
+   "KETCHUP (remastering)",
+   "TOKYO JOH (remastering)",
+   "KEEP IT UP!"
+  ],
+  "1712594555": [
+   "Real (prelude)",
+   "Kiss痛い",
+   "パラドックス",
+   "夜の千の瞳",
+   "Real",
+   "月とルーレット",
+   "Miss July",
+   "悲劇",
+   "CRAZY LOVE",
+   "～Drive into the night～",
+   "僕だけが愛せない顔",
+   "デッサン",
+   "All for Love"
+  ],
+  "1712595058": [
+   "Tears",
+   "賞味期限",
+   "Tears (ORIGINAL KARAOKE)"
+  ],
+  "1700428513": [
+   "Overture",
+   "LANTIS -誘惑の未来",
+   "1,000,000の太陽",
+   "XX, XY",
+   "1999 (Single Version)",
+   "ごめんなさい (EDIT TYPE)",
+   "Solitudeが終わるとき (1993 BACCHUS Mix)",
+   "Oh My God",
+   "Smoke On The Water",
+   "Jealousy",
+   "I NEED YOUR LOVE",
+   "LOVE ME TONIGHT",
+   "Revival Rain",
+   "alone -冬の光-"
+  ],
+  "1700446113": [
+   "LANTIS -誘惑の未来-",
+   "BLACK",
+   "LANTIS -誘惑の未来"
+  ],
+  "1700253866": [
+   "夢の力",
+   "ひとつたりないUsually"
+  ],
+  "1700255968": [
+   "ごめんなさい (EDIT TYPE)",
+   "夢の行方"
+  ],
+  "1698326475": [
+   "遊ぶが勝ちさ",
+   "ごめんなさい",
+   "What Can I",
+   "夢の行方",
+   "あやういひと",
+   "みんなライオンのせいだ",
+   "1,000,000の太陽",
+   "週末 ～ウィークエンド～ (Acoustic Version)",
+   "君だけに弱いんだ",
+   "思惑の距離",
+   "君と過ぎた夏"
+  ],
+  "1700251231": [
+   "みんなライオンのせいだ",
+   "週末 ～ウィークエンド～"
+  ],
+  "1700255944": [
+   "alone -冬の光-",
+   "Sexy Sexy"
+  ],
+  "1700235810": [
+   "XX, XY",
+   "We Don't Recall",
+   "XX, XY (Instrumental)"
+  ],
+  "1700254346": [
+   "Baby, You Cry (Introduction)",
+   "Nice Girl",
+   "We Don't Recall",
+   "Jealousy",
+   "Oh My God",
+   "Solitudeが終わるとき",
+   "Pandora's Box",
+   "Ironical Dance",
+   "Revival Rain",
+   "Joy",
+   "Baby, You Cry"
+  ],
+  "1700251548": [
+   "Oh My God",
+   "No Thank You -Max = Zero-"
+  ],
+  "1700253803": [
+   "Solitudeが終わるとき (Single Version)",
+   "Wet for me"
+  ],
+  "1700255938": [
+   "I NEED YOUR LOVE",
+   "夢は海の底に"
+  ],
+  "1700254205": [
+   "NU-HORIZONS",
+   "POISON DARK",
+   "MISS LIMOUSINE",
+   "Rock Night",
+   "LOVE ME TONIGHT",
+   "M・A・X",
+   "1999",
+   "MIND BABYLON",
+   "TOGETHER",
+   "FIGARO -Nightmare-",
+   "BEHIND YOUR LOVE"
+  ],
+  "1700251501": [
+   "1999 (Single Version)",
+   "Rock Night"
+  ]
+ },
+ "album_names": {
+  "1825820098": "",
+  "1703518003": "外は雨",
+  "1648643469": "",
+  "1593141335": "",
+  "1476036719": "",
+  "550377104": "",
+  "521634529": "",
+  "536440465": "",
+  "528521882": "",
+  "1712594555": "",
+  "1712595058": "",
+  "1700428513": "",
+  "1700446113": "LANTIS -誘惑の未来-",
+  "1700253866": "夢の力",
+  "1700255968": "ごめんなさい (EDIT TYPE)",
+  "1698326475": "",
+  "1700251231": "みんなライオンのせいだ",
+  "1700255944": "alone -冬の光-",
+  "1700235810": "",
+  "1700254346": "",
+  "1700251548": "",
+  "1700253803": "Solitudeが終わるとき",
+  "1700255938": "",
+  "1700254205": "",
+  "1700251501": ""
+ },
+ "bands": [
+  {
+   "name": "Rie ScrAmble",
+   "mbid": "14213662-a398-4702-9eca-8ec495f3a47a",
+   "member": true,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {},
+  "songs": {
+   "dontcrymylove": {
+    "作曲": [
+     "荒木真樹彦"
+    ],
+    "作詞": [
+     "松井五郎"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "荒木真樹彦": "b0a12a26-df15-4d5e-924e-76f95d69ef10",
+  "松井五郎": "b816d2f2-e72b-40eb-8a13-91cad4c3eb23"
+ },
+ "credits_tried": "2026-12-23"
+}

@@ -208,5 +208,36 @@
   "115212441": "",
   "115212322": "飛んで散れ",
   "89319076": ""
- }
+ },
+ "bands": [
+  {
+   "name": "WANDS",
+   "mbid": "1fbdfe2a-2dd3-4059-a83a-5ed0184d2e22",
+   "member": true,
+   "ended": true
+  },
+  {
+   "name": "al.ni.co",
+   "mbid": "2fdb57bd-2754-4285-8e0d-aebbe482d0f7",
+   "member": true,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {},
+  "songs": {
+   "それだけなのに": {
+    "作曲": [
+     "川島だりあ"
+    ],
+    "作詞": [
+     "川島だりあ"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "川島だりあ": "9a50cc9e-bc9c-423b-bfb9-38d3a52880de"
+ },
+ "credits_tried": "2026-12-23"
 }

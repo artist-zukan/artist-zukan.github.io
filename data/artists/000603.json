@@ -1,0 +1,889 @@
+{
+ "id": 603,
+ "name": "沢田知可子",
+ "kana": "さわだ ちかこ",
+ "roma": "Sawada Chikaco",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q11553269",
+ "mbid": "c2bfa790-3f87-41e0-b06f-23f6926582cc",
+ "added": "2026-12-23",
+ "releases": [
+  {
+   "title": "ときぐすり",
+   "kind": "Album",
+   "date": "2026-06-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%A8%E3%81%8D%E3%81%90%E3%81%99%E3%82%8A/6774404902"
+    }
+   ]
+  },
+  {
+   "title": "愛の讃歌",
+   "kind": "Single",
+   "date": "2024-10-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%84%9B%E3%81%AE%E8%AE%83%E6%AD%8C-single/1772607366"
+    }
+   ]
+  },
+  {
+   "title": "Shiawase Wa Yurushite Kureru",
+   "kind": "Single",
+   "date": "2024-04-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shiawase-wa-yurushite-kureru-single/1737831526"
+    }
+   ]
+  },
+  {
+   "title": "Vintage Ⅱ ～時がめぐるなら～",
+   "kind": "Album",
+   "date": "2023-06-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/vintage-%E6%99%82%E3%81%8C%E3%82%81%E3%81%90%E3%82%8B%E3%81%AA%E3%82%89/1754304628"
+    }
+   ]
+  },
+  {
+   "title": "Rainy Days And Mondays",
+   "kind": "Single",
+   "date": "2023-03-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rainy-days-and-mondays-single/1676406374"
+    }
+   ]
+  },
+  {
+   "title": "I Need to Be in Love",
+   "kind": "Single",
+   "date": "2022-11-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-need-to-be-in-love-single/1654144399"
+    }
+   ]
+  },
+  {
+   "title": "Vintage",
+   "kind": "Album",
+   "date": "2022-03-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/vintage/1612225312"
+    }
+   ]
+  },
+  {
+   "title": "ひとたびも-祈りの声",
+   "kind": "Single",
+   "date": "2022-02-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%B2%E3%81%A8%E3%81%9F%E3%81%B3%E3%82%82-%E7%A5%88%E3%82%8A%E3%81%AE%E5%A3%B0-single/1608827740"
+    }
+   ]
+  },
+  {
+   "title": "Smile",
+   "kind": "Single",
+   "date": "2021-12-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/smile-single/1598052396"
+    }
+   ]
+  },
+  {
+   "title": "Life -Shiawaseno Tane-",
+   "kind": "EP",
+   "date": "2018-06-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/life-shiawaseno-tane-ep/1398111080"
+    }
+   ]
+  },
+  {
+   "title": "LIFE ～シアワセの種～",
+   "kind": "EP",
+   "date": "2018-06-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2p184B0ULkBArxrjACmrh4"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1398111080"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/66466142"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/90657971"
+    }
+   ]
+  },
+  {
+   "title": "Cocolo Uta - Best & Cover 30",
+   "kind": "Album",
+   "date": "2017-06-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cocolo-uta-best-cover-30/1442302784"
+    }
+   ]
+  },
+  {
+   "title": "あなたと出会えた街だから~SAWADA Version~「カラオケ」",
+   "kind": "Single",
+   "date": "2014-12-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%81%AA%E3%81%9F%E3%81%A8%E5%87%BA%E4%BC%9A%E3%81%88%E3%81%9F%E8%A1%97%E3%81%A0%E3%81%8B%E3%82%89-sawada-version-%E3%82%AB%E3%83%A9%E3%82%AA%E3%82%B1-single/946275979"
+    }
+   ]
+  },
+  {
+   "title": "あなたと出会えた街だから~SAWADA Version~",
+   "kind": "Single",
+   "date": "2014-12-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%81%AA%E3%81%9F%E3%81%A8%E5%87%BA%E4%BC%9A%E3%81%88%E3%81%9F%E8%A1%97%E3%81%A0%E3%81%8B%E3%82%89-sawada-version-single/946283682"
+    }
+   ]
+  },
+  {
+   "title": "Sing with Me -episode 1-",
+   "kind": "Album",
+   "date": "2014-09-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sing-with-me-episode-1/906667948"
+    }
+   ]
+  },
+  {
+   "title": "In Your Eyes + I Miss You",
+   "kind": "Album",
+   "date": "2013-12-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/in-your-eyes-i-miss-you/1443146048"
+    }
+   ]
+  },
+  {
+   "title": "Adagio",
+   "kind": "Album",
+   "date": "2012-10-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/adagio/569417530"
+    }
+   ]
+  },
+  {
+   "title": "慕情",
+   "kind": "EP",
+   "date": "2012-02-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%85%95%E6%83%85-ep/570640006"
+    }
+   ]
+  },
+  {
+   "title": "PREMIUM BEST 一期一会",
+   "kind": "Album",
+   "date": "2011-09-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/premium-best-%E4%B8%80%E6%9C%9F%E4%B8%80%E4%BC%9A/553398003"
+    }
+   ]
+  },
+  {
+   "title": "光のしずく",
+   "kind": "Single",
+   "date": "2011-05-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%85%89%E3%81%AE%E3%81%97%E3%81%9A%E3%81%8F-single/432834999"
+    }
+   ]
+  },
+  {
+   "title": "生まれ変わっても恋をして (feat. AZC)",
+   "kind": "Single",
+   "date": "2010-12-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%94%9F%E3%81%BE%E3%82%8C%E5%A4%89%E3%82%8F%E3%81%A3%E3%81%A6%E3%82%82%E6%81%8B%E3%82%92%E3%81%97%E3%81%A6-feat-azc-single/404697244"
+    }
+   ]
+  },
+  {
+   "title": "歌姫ものがたり",
+   "kind": "Album",
+   "date": "2009-02-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%AD%8C%E5%A7%AB%E3%82%82%E3%81%AE%E3%81%8C%E3%81%9F%E3%82%8A/304962998"
+    }
+   ]
+  },
+  {
+   "title": "花心(はなごころ)",
+   "kind": "Album",
+   "date": "2007-09-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%8A%B1%E5%BF%83-%E3%81%AF%E3%81%AA%E3%81%94%E3%81%93%E3%82%8D/263480818"
+    }
+   ]
+  },
+  {
+   "title": "Towa No Uta - One By One",
+   "kind": "Album",
+   "date": "2005-08-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/towa-no-uta-one-by-one/151842186"
+    }
+   ]
+  },
+  {
+   "title": "美しい国",
+   "kind": "EP",
+   "date": "2005-02-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%BE%8E%E3%81%97%E3%81%84%E5%9B%BD-ep/151838920"
+    }
+   ]
+  },
+  {
+   "title": "Love Is …",
+   "kind": "Album",
+   "date": "2003-10-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-is/151841019"
+    }
+   ]
+  },
+  {
+   "title": "Boys Be …",
+   "kind": "Album",
+   "date": "2002-11-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/boys-be/151840396"
+    }
+   ]
+  },
+  {
+   "title": "Rhapsody",
+   "kind": "Album",
+   "date": "2001-08-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rhapsody/151839465"
+    }
+   ]
+  },
+  {
+   "title": "幸せになろう/会いたい",
+   "kind": "Single",
+   "date": "1996-02-25",
+   "links": []
+  },
+  {
+   "title": "Day by day",
+   "kind": "Single",
+   "date": "1995-03-10",
+   "links": []
+  },
+  {
+   "title": "彼女の瞳",
+   "kind": "Single",
+   "date": "1994-03-02",
+   "links": []
+  },
+  {
+   "title": "Best〜幸せになろう〜",
+   "kind": "Album",
+   "date": "1993",
+   "links": []
+  },
+  {
+   "title": "ふたり",
+   "kind": "Single",
+   "date": "1992-04-22",
+   "links": []
+  },
+  {
+   "title": "womyn",
+   "kind": "Album",
+   "date": "1992-04-22",
+   "links": []
+  },
+  {
+   "title": "Cherish",
+   "kind": "Album",
+   "date": "1991-06-28",
+   "links": []
+  },
+  {
+   "title": "LIVE ON THE TURF",
+   "kind": "Single",
+   "date": "1990-07-25",
+   "links": []
+  },
+  {
+   "title": "会いたい",
+   "kind": "Single",
+   "date": "1990-06-27",
+   "links": []
+  },
+  {
+   "title": "Aitai",
+   "kind": "Single",
+   "date": "1990-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/aitai-single/1445116052"
+    }
+   ]
+  },
+  {
+   "title": "Heart Size -In Your Eyes II-",
+   "kind": "Album",
+   "date": "1989-05-03",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02af54b93049effee84f14f7fc",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.chikaco.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/sawadachikaco"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/1cpDDMq3VbNnVr45wkeHzb"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/77653270"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/13300003"
+  }
+ ],
+ "updated": "2026-12-23",
+ "tracks": {
+  "6774404902": [
+   "Amazing Grace",
+   "ときぐすり〜KITAKATA〜",
+   "水の郷〜おいでよ米原〜",
+   "MY WAY",
+   "旅立ちの鐘音(チャイム)",
+   "花は咲く",
+   "ふるさと",
+   "花の記憶",
+   "会いたい(ときぐすりバージョン)",
+   "りんどうの花",
+   "風の恩送り",
+   "BANANA WINDS〜しあわせのごちそう〜",
+   "愛の讃歌",
+   "ひとたびも -祈りの声 空也上人和歌(拾遣妙)より"
+  ],
+  "1772607366": [
+   "愛の讃歌",
+   "MY WAY",
+   "花の記憶"
+  ],
+  "1737831526": [
+   "しあわせは許してくれる",
+   "キミと僕の永遠",
+   "遠く"
+  ],
+  "1754304628": [
+   "青春の輝き",
+   "そよ風の誘惑",
+   "落葉のコンチェルト",
+   "雨の日と月曜日は",
+   "ひまわり",
+   "So in Love",
+   "無造作紳士",
+   "若葉のころ",
+   "The Water Is Wide",
+   "恋の面影",
+   "I Wish You Love",
+   "A House Is Not a Home",
+   "時がめぐるなら~Solitude",
+   "会いたい~ストリングス・バージョン",
+   "As Time Goes By"
+  ],
+  "1676406374": [
+   "Rainy Days And Mondays",
+   "Loss Of Love"
+  ],
+  "1654144399": [
+   "I Need to Be in Love",
+   "The Water Is Wide"
+  ],
+  "1612225312": [
+   "(They Long To Be) Close To You",
+   "もしも… ‒If‒",
+   "Alone Again (Naturally)",
+   "月灯りのワルツ",
+   "The Windmills of Your Mind",
+   "Raindrops Keep Fallin' on My Head",
+   "You Needed Me",
+   "Love is Blind",
+   "Unchained Melody",
+   "Moliendo cafe",
+   "Moon River",
+   "Smile",
+   "Over the Rainbow",
+   "The Rose"
+  ],
+  "1608827740": [
+   "ひとたびも-祈りの声",
+   "この星の歩き方",
+   "しあわせは許してくれる"
+  ],
+  "1598052396": [
+   "Smile",
+   "Smile (feat. Neo-Ris)"
+  ],
+  "1398111080": [
+   "シアワセの種",
+   "背中越しの砂時計",
+   "思い出と一緒に",
+   "いつか思い出になるまで",
+   "Together",
+   "ありがとう さようなら"
+  ],
+  "1442302784": [
+   "幸せになろう",
+   "冬のほたる",
+   "百年の恋",
+   "ふたりの風景",
+   "Day by day",
+   "幸せの薫る我が家",
+   "空を見上げてごらん (長岡花火バージョン)",
+   "奇跡のダイヤモンド",
+   "MAYA",
+   "月の歌薬",
+   "GIFT (Premium Edition)",
+   "天国ポスト",
+   "いのちからのおくりもの",
+   "ありがとう (Premium Edition)",
+   "会いたい",
+   "恋人と呼ばせて",
+   "忘れられない",
+   "COME INTO MY LIFE",
+   "Boy",
+   "ふたり",
+   "My Revolution",
+   "ロビンソン",
+   "初恋",
+   "YaYa~あの時代を忘れない~",
+   "桃色吐息",
+   "さくら",
+   "Pride",
+   "どんなときも。",
+   "夢で逢えたら",
+   "さとうきび畑"
+  ],
+  "946275979": [
+   "あなたと出会えた街だから~SAWADA Version~「カラオケ」"
+  ],
+  "946283682": [
+   "あなたと出会えた街だから~SAWADA Version~"
+  ],
+  "906667948": [
+   "ハレルヤ",
+   "言葉じゃなくても",
+   "異国の街へ",
+   "ちいさなて",
+   "キミと僕の永遠",
+   "天使の分け前",
+   "あなたと出会えた街だから",
+   "幸せのドア",
+   "私の花"
+  ],
+  "1443146048": [
+   "I...love...you...",
+   "Not in goodbye",
+   "ひとりぼっちの夜",
+   "Marie",
+   "WHITE MAGIC",
+   "Cassiopeia",
+   "恋人と呼ばせて Let me call your sweet heart",
+   "砂浜",
+   "瞳の中に",
+   "Suddenly",
+   "Silent Rain",
+   "COME INTO MY LIFE",
+   "Live On the Turf",
+   "I miss you",
+   "Ms. ENERGY",
+   "Distress~胸が痛い",
+   "Curious Girl",
+   "会いたい",
+   "トゥインクルスター"
+  ],
+  "569417530": [
+   "Doctor Doctor",
+   "リリィ",
+   "ありのままで",
+   "風を連れて",
+   "MAYA",
+   "生まれ変わっても恋をして",
+   "ヤハラテナ",
+   "光のしずく",
+   "慕情",
+   "月の歌薬",
+   "空を見上げてごらん",
+   "Good Night"
+  ],
+  "570640006": [
+   "慕情",
+   "リリィ",
+   "慕情(カラオケ)",
+   "リリィ(カラオケ)"
+  ],
+  "553398003": [
+   "幸せになろう",
+   "一期一会 Premium Edition",
+   "GIFT Premium Edition",
+   "会いたい Strings Version",
+   "少年時代 Premium Edition",
+   "初恋",
+   "Boy",
+   "KEN Premium Edition",
+   "瑠璃色の地球",
+   "月のふたり",
+   "Rosa Amarilla",
+   "恋の詩、詩って…。 Premium Edition",
+   "Day by day",
+   "美しい国",
+   "見上げてごらん夜の星を Premium Edition",
+   "ありがとう Premium Edition"
+  ],
+  "432834999": [
+   "光のしずく"
+  ],
+  "404697244": [
+   "生まれ変わっても恋をして (feat. AZC)"
+  ],
+  "304962998": [
+   "プロローグ",
+   "喝采",
+   "海を見ていた午後",
+   "オリビアを聴きながら",
+   "越冬つばめ",
+   "秋桜",
+   "雨",
+   "サイレントイヴ",
+   "恋に落ちて",
+   "ハナミズキ",
+   "愛は花、君はその種子",
+   "歌姫ものがたり"
+  ],
+  "263480818": [
+   "美しい涙",
+   "いのちの実",
+   "花心",
+   "奇蹟の花",
+   "花",
+   "一期一会",
+   "会いたい",
+   "花音へ",
+   "赤いスイートピー",
+   "空を見上げてごらん",
+   "ありがとう"
+  ],
+  "151842186": [
+   "one by one ~永遠の詩~ (ワン バイ ワン)",
+   "恋人と呼ばせて",
+   "二十歳のころ",
+   "Boy",
+   "Day by day",
+   "しゃぼん玉",
+   "美しい国",
+   "gift",
+   "微笑って",
+   "カーネーション",
+   "少年時代",
+   "瑠璃色の地球",
+   "いのちの色",
+   "いつもいつでも",
+   "会いたい (2001ストリングスバージョン) [NA]",
+   "幸せになろう"
+  ],
+  "151838920": [
+   "美しい国",
+   "夜に燈ともし",
+   "あけがたにくる人よ",
+   "だましてください言葉やさしく",
+   "降りつむ",
+   "美しい国 (インストゥルメンタル)",
+   "だましてください言葉やさしく (インストゥルメンタル)"
+  ],
+  "151841019": [
+   "夢人",
+   "天使のブランケット",
+   "あの日に逢いたい",
+   "Rosa Amarilla",
+   "月のふたり",
+   "カーネーション",
+   "この街で",
+   "ひとり",
+   "Requiem",
+   "しあわせはどこに",
+   "いのちの色",
+   "瑠璃色の地球"
+  ],
+  "151840396": [
+   "君はあの夏グラウンドで",
+   "少年時代",
+   "初恋",
+   "オーブル街",
+   "さよならをするために",
+   "川の流れのように",
+   "お嫁においで",
+   "Boy",
+   "大きな古時計",
+   "gift",
+   "見上げてごらん夜の星を",
+   "君はあの夏グラウンドで ~Again~ (~Again~)"
+  ],
+  "151839465": [
+   "With love",
+   "恋の詩、うたって…。",
+   "明日へ届け",
+   "KEN",
+   "しゃぼん玉",
+   "愛いっぱいの自転車",
+   "二十歳のころ",
+   "哀しい予感",
+   "会いたい (2001ストリングス・バージョン) [NA]",
+   "たまゆら"
+  ],
+  "1445116052": [
+   "会いたい",
+   "Silent Rain"
+  ]
+ },
+ "album_names": {
+  "6774404902": "ときぐすり",
+  "1772607366": "愛の讃歌",
+  "1737831526": "しあわせは許してくれる",
+  "1754304628": "Vintage Ⅱ ～時がめぐるなら～",
+  "1676406374": "",
+  "1654144399": "",
+  "1612225312": "",
+  "1608827740": "ひとたびも-祈りの声",
+  "1598052396": "",
+  "1398111080": "LIFE ~シアワセの種~",
+  "1442302784": "こころ唄 ~Best & Cover 30~",
+  "946275979": "あなたと出会えた街だから~SAWADA Version~「カラオケ」",
+  "946283682": "あなたと出会えた街だから~SAWADA Version~",
+  "906667948": "",
+  "1443146048": "",
+  "569417530": "",
+  "570640006": "慕情",
+  "553398003": "PREMIUM BEST 一期一会",
+  "432834999": "光のしずく",
+  "404697244": "生まれ変わっても恋をして (feat. AZC)",
+  "304962998": "歌姫ものがたり",
+  "263480818": "花心(はなごころ)",
+  "151842186": "永遠の詩 (one by one)",
+  "151838920": "美しい国",
+  "151841019": "",
+  "151840396": "",
+  "151839465": "ラプソディ",
+  "1445116052": "会いたい"
+ },
+ "bands": [],
+ "credits": {
+  "works": {},
+  "songs": {
+   "そして僕は途方に暮れる": {
+    "編曲": [
+     "林仁"
+    ],
+    "作曲": [
+     "大沢誉志幸"
+    ],
+    "作詞": [
+     "銀色夏生"
+    ]
+   },
+   "少年時代": {
+    "作曲": [
+     "平井夏美",
+     "井上陽水"
+    ],
+    "作詞": [
+     "井上陽水"
+    ],
+    "編曲": [
+     "平井夏美"
+    ]
+   },
+   "夢の途中": {
+    "編曲": [
+     "大坪稔明"
+    ],
+    "作曲": [
+     "来生たかお"
+    ],
+    "作詞": [
+     "来生えつこ"
+    ]
+   },
+   "夢の途中オリジナルカラオケ": {
+    "作曲": [
+     "来生たかお"
+    ],
+    "作詞": [
+     "来生えつこ"
+    ]
+   },
+   "愛の奇跡": {
+    "作曲": [
+     "田辺信一"
+    ],
+    "作詞": [
+     "中村小太郎"
+    ]
+   },
+   "幸せのドア": {
+    "編曲": [
+     "林仁"
+    ],
+    "作曲": [
+     "林仁"
+    ],
+    "作詞": [
+     "沢田知可子"
+    ]
+   },
+   "会いたい": {
+    "編曲": [
+     "芳野藤丸"
+    ],
+    "作曲": [
+     "財津和夫"
+    ],
+    "作詞": [
+     "沢ちひろ"
+    ]
+   },
+   "夢で逢えたら": {
+    "編曲": [
+     "小野沢篤"
+    ],
+    "作曲": [
+     "大滝詠一"
+    ],
+    "作詞": [
+     "大滝詠一"
+    ]
+   },
+   "恋人と呼ばせてletmecallyoursweetheart": {
+    "編曲": [
+     "笹路正徳"
+    ],
+    "作曲": [
+     "井上大輔"
+    ],
+    "作詞": [
+     "門谷憲二"
+    ]
+   },
+   "ふたり": {
+    "作曲": [
+     "山口美央子"
+    ],
+    "作詞": [
+     "沢ちひろ"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "林仁": "360a239a-1540-4956-bf3c-5468aecdb160",
+  "大沢誉志幸": "1e5a7213-c5b3-4471-bc47-4ee768ae2de1",
+  "銀色夏生": "9a6503e6-c6b5-400f-9295-540df4321189",
+  "平井夏美": "fc352042-d427-48d1-98b2-07143fd645fa",
+  "井上陽水": "278ee887-eea4-432c-81c7-f0fa8790d5fb",
+  "大坪稔明": "3146f0dd-a2c4-4dd6-923d-ddc6f87135b2",
+  "来生たかお": "5c45e24b-b812-4567-a374-71806a1fbe5d",
+  "来生えつこ": "14c4fcfa-c7a6-4b9c-8f06-2c5288b4bd21",
+  "田辺信一": "02fb1db4-fbe9-44df-8fe2-96690f7603e5",
+  "中村小太郎": "d204c88b-efa0-4358-bfd5-d8ffe24e5c99",
+  "沢田知可子": "c2bfa790-3f87-41e0-b06f-23f6926582cc",
+  "芳野藤丸": "2e2ab6e6-2f5b-406f-84a9-822194251949",
+  "財津和夫": "d2fcc4b3-66b3-4764-aca3-03dcf9f9b7c6",
+  "沢ちひろ": "a89daf44-93a6-4382-839b-28ebfce5a80b",
+  "小野沢篤": "0b436bf4-eff2-4839-85cc-f2559cb47e65",
+  "大滝詠一": "e4aa4f0c-3d21-4ad2-ad2a-7d34da50373e",
+  "笹路正徳": "6dd4b421-2f17-48a0-8b35-990b72501b19",
+  "井上大輔": "31f392ff-aacf-480b-b96e-c5b795d707bc",
+  "門谷憲二": "5cd8eb49-7ec7-4bf3-be63-45e020684b2c",
+  "山口美央子": "108a6d7f-7c6e-43d5-8788-87c7bb246053"
+ },
+ "credits_tried": "2026-12-23"
+}

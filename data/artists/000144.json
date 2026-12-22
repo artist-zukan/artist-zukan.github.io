@@ -12,6 +12,17 @@
  "added": "2026-12-16",
  "releases": [
   {
+   "title": "FRUITS TOUR LIVE AT SHIBUYA 1996.10.16",
+   "kind": "Album",
+   "date": "2026-12-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fruits-tour-live-at-shibuya-1996-10-16/6842749553"
+    }
+   ]
+  },
+  {
    "title": "シグナル (名前のない混沌)",
    "kind": "Single",
    "date": "2026-10-02",
@@ -2326,6 +2337,22 @@
    "ヒナギク月に照らされて",
    "裸の瞳",
    "星の下 路の上"
+  ],
+  "6842749553": [
+   "インターナショナル・ホーボー・キング (Live Version)",
+   "十代の潜水生活 (Live Version)",
+   "君をさがしている (朝が来るまで) [Live Version]",
+   "Vanity Factory (Live Version)",
+   "天国に続く芝生の丘 (Live Version)",
+   "ヤァ! ソウルボーイ (Live Version)",
+   "僕にできることは (Live Version)",
+   "水上バスに乗って (Live Version)",
+   "経験の唄 (Live Version)",
+   "太陽だけが見えている -子供たちは大丈夫 (Live Version)",
+   "霧の中のダライラマ (Live Version)",
+   "そこにいてくれてありがとう -R・D・レインに捧ぐ (Live Version)",
+   "ぼくは大人になった (Live Version)",
+   "DOWN TOWN BOY (Live Version)"
   ]
  },
  "album_names": {
@@ -2413,7 +2440,8 @@
   "1536972196": "",
   "1536973642": "",
   "1170091274": "或る秋の日",
-  "1604131595": "星の下 路の上"
+  "1604131595": "星の下 路の上",
+  "6842749553": ""
  },
  "bands": [
   {

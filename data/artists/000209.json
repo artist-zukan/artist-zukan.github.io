@@ -12,6 +12,17 @@
  "added": "2026-12-16",
  "releases": [
   {
+   "title": "Golden Best Naomi Tamura Complete Warner Years",
+   "kind": "Album",
+   "date": "2026-12-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/golden-best-naomi-tamura-complete-warner-years/6839459031"
+    }
+   ]
+  },
+  {
    "title": "Singin' in the Summer Sky",
    "kind": "Single",
    "date": "2024-08-13",
@@ -779,6 +790,37 @@
    "ゆずれない願い",
    "あの日の二人はもういない",
    "ゆずれない願い (カラオケ)"
+  ],
+  "6839459031": [
+   "CUT OF LOVE (2026 Remaster)",
+   "Graceful Life (2026 Remaster)",
+   "日差しの強い日は ひまわりのように太陽をあびて進もう (2026 Remaster)",
+   "星降る夜に (2026 Remaster)",
+   "ALWAYS (2026 Remaster)",
+   "Nightmare (2026 Remaster)",
+   "きらいになれたらいい (2026 Remaster)",
+   "Pretty little lies (2026 Remaster)",
+   "僕であるために (2026 Remaster)",
+   "逢いたいときに限って (2026 Remaster)",
+   "Don't be afraid (2026 Remaster)",
+   "CUT OF LOVE (カラオケ) [2026 Remaster]",
+   "extra flesh (2026 Remaster)",
+   "春夏秋冬 (2026 Remaster)",
+   "一秒先の現実 一秒前の憂鬱 (2026 Remaster)",
+   "さよならが残した傷痕 (2026 Remaster)",
+   "Radical love (2026 Remaster)",
+   "SWEET 7DAYS (2026 Remaster)",
+   "カサブランカ・ダンディ (2026 Remaster)",
+   "鋼 (2026 Remaster)",
+   "雨の音をtululi",
+   "呼吸してる (2026 Remaster)",
+   "月のように (2026 Remaster)",
+   "Feel my way どんな時がきても (2026 Remaster)",
+   "extra flesh (Single Version) [2026 Remaster]",
+   "Lookin' back on real part of me (2026 Remaster)",
+   "カサブランカ・ダンディ (インストゥルメンタル) [2026 Remaster]",
+   "SWEET 7DAYS (カラオケ) [2026 Remaster]",
+   "extra flesh (Single version) [カラオケ] [2026 Remaster]"
   ]
  },
  "album_names": {
@@ -809,7 +851,8 @@
   "1573283049": "",
   "1443114371": "",
   "1512905162": "ゆずれない願い (Complete ver)",
-  "6817051160": "ゆずれない願い"
+  "6817051160": "ゆずれない願い",
+  "6839459031": "ゴールデン☆ベスト 田村直美 コンプリート・ワーナー・イヤーズ"
  },
  "bands": [
   {

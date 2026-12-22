@@ -1,0 +1,41 @@
+{
+ "id": 601,
+ "name": "藤崎結朱",
+ "kana": "ふじさき ゆず",
+ "roma": "Yuzu Fujisaki",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q28688013",
+ "mbid": "3bfebec7-d966-4483-9b35-33c87044414d",
+ "added": "2026-12-23",
+ "releases": [
+  {
+   "title": "Dimension sky",
+   "kind": "Single",
+   "date": "2016-11-09",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://yuzu-fujisaki.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/yuz523ponz"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/yuz523ponz"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E8%97%A4%E5%B4%8E%E7%B5%90%E6%9C%B1"
+  }
+ ],
+ "updated": "2026-12-23",
+ "apple_tried": "2026-12-23"
+}

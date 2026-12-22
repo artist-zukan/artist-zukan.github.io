@@ -226,6 +226,17 @@
    ]
   },
   {
+   "title": "Lupakan Engkau Dan Aku",
+   "kind": "Single",
+   "date": "2021-05-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lupakan-engkau-dan-aku-single/6850519669"
+    }
+   ]
+  },
+  {
    "title": "Terminal",
    "kind": "Album",
    "date": "2021-04-28",
@@ -1537,6 +1548,9 @@
    "the end of shite",
    "bed",
    "Count Backwards"
+  ],
+  "6850519669": [
+   "Lupakan Engkau Dan Aku"
   ]
  },
  "deezer_tried": "2026-12-17",
@@ -1608,7 +1622,8 @@
   "1536222046": "",
   "1538887574": "",
   "1536308806": "プリズム",
-  "1536221488": ""
+  "1536221488": "",
+  "6850519669": ""
  },
  "bands": [
   {

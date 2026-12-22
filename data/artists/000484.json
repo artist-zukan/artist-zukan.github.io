@@ -12,6 +12,17 @@
  "added": "2026-12-18",
  "releases": [
   {
+   "title": "Future",
+   "kind": "Single",
+   "date": "2026-12-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/future-single/6850507158"
+    }
+   ]
+  },
+  {
    "title": "The Voice of the Wind",
    "kind": "Single",
    "date": "2026-10-28",
@@ -74,6 +85,17 @@
     {
      "type": "apple",
      "url": "https://music.apple.com/jp/album/sprout-re-recording-single/1890088475"
+    }
+   ]
+  },
+  {
+   "title": "Seeds for the Future",
+   "kind": "EP",
+   "date": "2023-12-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/seeds-for-the-future-ep/6850508827"
     }
    ]
   },
@@ -247,6 +269,15 @@
    "夢の通いみち",
    "Night Rainbow",
    "萌芽〜hoga〜"
+  ],
+  "6850507158": [
+   "未来"
+  ],
+  "6850508827": [
+   "Past",
+   "灯火 (piano ver.)",
+   "絆の向こうへ (piano ver.)",
+   "萌芽 (re"
   ]
  },
  "album_names": {
@@ -257,7 +288,9 @@
   "1610671842": "",
   "1890220108": "淡色の街 (acoustic ver.)",
   "6809455117": "",
-  "1890215257": ""
+  "1890215257": "",
+  "6850507158": "未来",
+  "6850508827": "未来への種"
  },
  "bands": [],
  "credits": {

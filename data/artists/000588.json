@@ -349,5 +349,65 @@
   "1581367444": "",
   "1575517785": "",
   "1536748897": ""
- }
+ },
+ "bands": [],
+ "credits": {
+  "works": {},
+  "songs": {
+   "withoutloveinstrumental": {
+    "作曲": [
+     "Jimmy Jam",
+     "Terry Lewis",
+     "LMYK"
+    ],
+    "作詞": [
+     "Jimmy Jam",
+     "Terry Lewis",
+     "LMYK"
+    ]
+   },
+   "withoutlovemusicvideo": {
+    "作曲": [
+     "Jimmy Jam",
+     "Terry Lewis",
+     "LMYK"
+    ],
+    "作詞": [
+     "Jimmy Jam",
+     "Terry Lewis",
+     "LMYK"
+    ]
+   },
+   "withoutlove": {
+    "作曲": [
+     "Jimmy Jam",
+     "Terry Lewis",
+     "LMYK"
+    ],
+    "作詞": [
+     "Jimmy Jam",
+     "Terry Lewis",
+     "LMYK"
+    ]
+   },
+   "tvアニメヴィンランドサガseason2ノンクレジットエンディング映像": {
+    "作曲": [
+     "Jimmy Jam",
+     "Terry Lewis",
+     "LMYK"
+    ],
+    "作詞": [
+     "Jimmy Jam",
+     "Terry Lewis",
+     "LMYK"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "Jimmy Jam": "d79976d7-d895-480e-83c2-877f4cdd7073",
+  "Terry Lewis": "e458eba7-ccb7-47bb-8057-473330c61040",
+  "LMYK": "de5c18e9-5563-442f-b1b7-56cce2bce2e6"
+ },
+ "credits_tried": "2026-12-23"
 }

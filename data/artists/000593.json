@@ -1,0 +1,128 @@
+{
+ "id": 593,
+ "name": "植田真衣",
+ "kana": "うえだ まい",
+ "roma": "Mai Ueda",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "福岡県",
+ "qid": "Q27917700",
+ "mbid": "f7340505-b47a-4ffd-940d-32d57a7e050b",
+ "added": "2026-12-23",
+ "releases": [
+  {
+   "title": "Bramley",
+   "kind": "Album",
+   "date": "2023-10-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bramley/1749002693"
+    }
+   ]
+  },
+  {
+   "title": "GOOD NIGHT",
+   "kind": "Album",
+   "date": "2021-06-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/good-night/1569032693"
+    }
+   ]
+  },
+  {
+   "title": "アラカルト",
+   "kind": "Album",
+   "date": "2018-05-26",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/78k9C8B331eXfE8MvailXz"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000784886/"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A2%E3%83%A9%E3%82%AB%E3%83%AB%E3%83%88/1569033094"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "https://uedamai.amebaownd.com/"
+  },
+  {
+   "type": "shop",
+   "url": "https://uedamai.thebase.in/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/mai2kaburu"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/ondieeenu"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/@uedamai"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/596613531"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E6%A4%8D%E7%94%B0%E7%9C%9F%E8%A1%A3"
+  }
+ ],
+ "updated": "2026-12-23",
+ "apple_tried": "2026-12-23",
+ "apple_ids": [
+  596613531
+ ],
+ "tracks": {
+  "1749002693": [
+   "bramley",
+   "屋根裏の話",
+   "蝶番",
+   "BUBBA",
+   "チーク",
+   "ビートビートビート",
+   "ええがっこ",
+   "シークレットサンシャイン"
+  ],
+  "1569032693": [
+   "call name",
+   "今夜も白い羊に乗って",
+   "エンデバーとヘルシンキ",
+   "ミッドナイトフレーズ",
+   "ベイブ",
+   "夜行船",
+   "君のつづき",
+   "ランドリータイム"
+  ],
+  "1569033094": [
+   "Alice",
+   "雨",
+   "言葉",
+   "さよならにハロー",
+   "震わせて",
+   "ベッドメイク",
+   "魔法",
+   "東京"
+  ]
+ },
+ "album_names": {
+  "1749002693": "",
+  "1569032693": "",
+  "1569033094": "アラカルト"
+ }
+}

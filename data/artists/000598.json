@@ -1,0 +1,527 @@
+{
+ "id": 598,
+ "name": "我那覇美奈",
+ "kana": "がなは みな",
+ "roma": "Ganaha Mina",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q11495896",
+ "mbid": "ad04cae5-a404-483f-860b-ef7526a9918f",
+ "added": "2026-12-23",
+ "releases": [
+  {
+   "title": "With A Wish",
+   "kind": "Single",
+   "date": "2016-04-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/with-a-wish-single/1100564457"
+    }
+   ]
+  },
+  {
+   "title": "ゴールデン☆ベスト 我那覇 美奈 初心忘ルベカラズ",
+   "kind": "Album",
+   "date": "2013-07-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B4%E3%83%BC%E3%83%AB%E3%83%87%E3%83%B3-%E3%83%99%E3%82%B9%E3%83%88-%E6%88%91%E9%82%A3%E8%A6%87-%E7%BE%8E%E5%A5%88-%E5%88%9D%E5%BF%83%E5%BF%98%E3%83%AB%E3%83%99%E3%82%AB%E3%83%A9%E3%82%BA/672617063"
+    }
+   ]
+  },
+  {
+   "title": "茜",
+   "kind": "Single",
+   "date": "2012-02-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%8C%9C-single/502794835"
+    }
+   ]
+  },
+  {
+   "title": "ブルー・バタフライ",
+   "kind": "Single",
+   "date": "2008-09-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%96%E3%83%AB%E3%83%BC-%E3%83%90%E3%82%BF%E3%83%95%E3%83%A9%E3%82%A4-single/972046547"
+    }
+   ]
+  },
+  {
+   "title": "永遠の楽園",
+   "kind": "Single",
+   "date": "2006-12-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B0%B8%E9%81%A0%E3%81%AE%E6%A5%BD%E5%9C%92-single/211856023"
+    }
+   ]
+  },
+  {
+   "title": "風、光る",
+   "kind": "Album",
+   "date": "2006-04-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%A2%A8-%E5%85%89%E3%82%8B/743409559"
+    }
+   ]
+  },
+  {
+   "title": "風になりたい",
+   "kind": "Single",
+   "date": "2006-03-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%A2%A8%E3%81%AB%E3%81%AA%E3%82%8A%E3%81%9F%E3%81%84-single/135065561"
+    }
+   ]
+  },
+  {
+   "title": "砂の祈り",
+   "kind": "Single",
+   "date": "2004-09-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%A0%82%E3%81%AE%E7%A5%88%E3%82%8A-single/762105122"
+    }
+   ]
+  },
+  {
+   "title": "月の雫",
+   "kind": "Single",
+   "date": "2004-05-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%9C%88%E3%81%AE%E9%9B%AB-single/767964711"
+    }
+   ]
+  },
+  {
+   "title": "ねがい",
+   "kind": "Single",
+   "date": "2003-04-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%AD%E3%81%8C%E3%81%84-single/762108933"
+    }
+   ]
+  },
+  {
+   "title": "終わらない夏",
+   "kind": "Single",
+   "date": "2002-07-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%B5%82%E3%82%8F%E3%82%89%E3%81%AA%E3%81%84%E5%A4%8F-single/762124837"
+    }
+   ]
+  },
+  {
+   "title": "終らない夏",
+   "kind": "Single",
+   "date": "2002-07-31",
+   "links": []
+  },
+  {
+   "title": "momentum",
+   "kind": "Album",
+   "date": "2002-04-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/momentum/743374346"
+    }
+   ]
+  },
+  {
+   "title": "フルワセテ!",
+   "kind": "Single",
+   "date": "2002-02-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%95%E3%83%AB%E3%83%AF%E3%82%BB%E3%83%86-single/762114550"
+    }
+   ]
+  },
+  {
+   "title": "ひとつだけ",
+   "kind": "Single",
+   "date": "2001-10-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%B2%E3%81%A8%E3%81%A4%E3%81%A0%E3%81%91-single/762128124"
+    }
+   ]
+  },
+  {
+   "title": "20",
+   "kind": "Album",
+   "date": "2001-03-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/20/743283280"
+    }
+   ]
+  },
+  {
+   "title": "二十歳のうわごと",
+   "kind": "Single",
+   "date": "2001-02-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%BA%8C%E5%8D%81%E6%AD%B3%E3%81%AE%E3%81%86%E3%82%8F%E3%81%94%E3%81%A8-single/767964238"
+    }
+   ]
+  },
+  {
+   "title": "ふたつのあした",
+   "kind": "Single",
+   "date": "2000-07-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%B5%E3%81%9F%E3%81%A4%E3%81%AE%E3%81%82%E3%81%97%E3%81%9F-single/767961411"
+    }
+   ]
+  },
+  {
+   "title": "トラヴェリング・サンズ",
+   "kind": "Single",
+   "date": "2000-02-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%88%E3%83%A9%E3%83%B4%E3%82%A7%E3%83%AA%E3%83%B3%E3%82%B0-%E3%82%B5%E3%83%B3%E3%82%BA-single/767975210"
+    }
+   ]
+  },
+  {
+   "title": "TRAVELING SUNS",
+   "kind": "Album",
+   "date": "2000-02-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/traveling-suns/743260660"
+    }
+   ]
+  },
+  {
+   "title": "太陽",
+   "kind": "Single",
+   "date": "1999-11-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%AA%E9%99%BD-single/767959289"
+    }
+   ]
+  },
+  {
+   "title": "All I wish",
+   "kind": "Single",
+   "date": "1999-06-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/all-i-wish-single/767953066"
+    }
+   ]
+  },
+  {
+   "title": "きみにとどくまで...",
+   "kind": "Album",
+   "date": "1999-03-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%8D%E3%81%BF%E3%81%AB%E3%81%A8%E3%81%A9%E3%81%8F%E3%81%BE%E3%81%A7/743218131"
+    }
+   ]
+  },
+  {
+   "title": "TEARS 〜時間 (とき) の中で…",
+   "kind": "EP",
+   "date": "1998-10-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tears-%E6%99%82%E9%96%93-%E3%81%A8%E3%81%8D-%E3%81%AE%E4%B8%AD%E3%81%A7-ep/767972099"
+    }
+   ]
+  },
+  {
+   "title": "TEARS 〜 時間の中で...",
+   "kind": "Single",
+   "date": "1998-10-31",
+   "links": []
+  },
+  {
+   "title": "微熱",
+   "kind": "Single",
+   "date": "1998-08-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%BE%AE%E7%86%B1-single/767970942"
+    }
+   ]
+  },
+  {
+   "title": "桜のころ",
+   "kind": "Single",
+   "date": "1998-02-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%A1%9C%E3%81%AE%E3%81%93%E3%82%8D-single/767969906"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/ganaha-blog/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/mina_ganaha"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/pages/%E6%88%91%E9%82%A3%E8%A6%87-%E7%BE%8E%E5%A5%88/732912830055558"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/251891080"
+  }
+ ],
+ "updated": "2026-12-23",
+ "apple_tried": "2026-12-23",
+ "apple_ids": [
+  251891080
+ ],
+ "tracks": {
+  "1100564457": [
+   "With A Wish",
+   "希望のつぼみ",
+   "With A Wish【English Version】"
+  ],
+  "672617063": [
+   "桜のころ",
+   "TEARS 〜時間 (とき) の中で…",
+   "サイレントナイト",
+   "点滅 (1998 オリジナルVer.)",
+   "All I wish",
+   "太陽",
+   "ふたつのあした",
+   "二十歳のうわごと",
+   "ひとつだけ",
+   "終わらない夏 (2013 New Edit)",
+   "ねがい",
+   "ノスタルジア (Independent Breath Ver.)",
+   "月の雫",
+   "砂の祈り",
+   "優しい涙",
+   "茜"
+  ],
+  "502794835": [
+   "茜"
+  ],
+  "972046547": [
+   "ブルー・バタフライ"
+  ],
+  "211856023": [
+   "永遠の楽園"
+  ],
+  "743409559": [
+   "Cinnamon Chai",
+   "月の雫",
+   "風になりたい",
+   "グミの木",
+   "ココア",
+   "深呼吸",
+   "マーマレード色した空",
+   "砂の祈り",
+   "檸檬",
+   "風を見たかい",
+   "Sunshine",
+   "渚にて",
+   "長靴をぬいだ猫",
+   "ヒーロー",
+   "ヒトリゴト",
+   "青空",
+   "月の雫 Reprise"
+  ],
+  "135065561": [
+   "風になりたい"
+  ],
+  "762105122": [
+   "砂の祈り",
+   "青の彼方へ",
+   "月の雫 with strings"
+  ],
+  "767964711": [
+   "月の雫",
+   "ほしつぼみ",
+   "青空"
+  ],
+  "762108933": [
+   "ねがい",
+   "ねがい <pure voices>",
+   "花の咲く街 <acoustic session>"
+  ],
+  "762124837": [
+   "終わらない夏",
+   "8月の風",
+   "終わらない夏(Instrumental)"
+  ],
+  "743374346": [
+   "恋のダーツ",
+   "16",
+   "honey",
+   "?(クエスチョン)",
+   "Alice",
+   "ひとつだけ",
+   "フルワセテ!",
+   "予感",
+   "スーパースター"
+  ],
+  "762114550": [
+   "フルワセテ!",
+   "愛のうた",
+   "フルワセテ!(Instrumental)"
+  ],
+  "762128124": [
+   "ひとつだけ",
+   "真夜中の砂嵐",
+   "ひとつだけ(Instrumental)"
+  ],
+  "743283280": [
+   "二十歳のうわごと",
+   "日曜に",
+   "夢はどこだろう",
+   "白く優しく",
+   "ラヴレター",
+   "波の音",
+   "言わないで",
+   "思ひ出",
+   "寄り道",
+   "ふたつのあした"
+  ],
+  "767964238": [
+   "二十歳のうわごと",
+   "寄り道",
+   "二十歳のうわごと(Instrumental)"
+  ],
+  "767961411": [
+   "ふたつのあした",
+   "点滅",
+   "ふたつのあした(Instrumental)"
+  ],
+  "767975210": [
+   "トラヴェリング・サンズ",
+   "隣人(トナリビト)",
+   "トラヴェリング・サンズ(Instrumental)"
+  ],
+  "743260660": [
+   "Primrose-Yellow",
+   "All I wish",
+   "L.N.O.",
+   "「サヨナラ」の日",
+   "トラヴェリング・サンズ",
+   "地球の砂場",
+   "スタイル 2",
+   "羽があるから",
+   "さよならのあとに咲く花",
+   "あたらしいくつ",
+   "太陽"
+  ],
+  "767959289": [
+   "太陽",
+   "ホーリー・ゴッド・マリア",
+   "太陽(Instrumental )"
+  ],
+  "767953066": [
+   "All I wish",
+   "あたらしいくつ",
+   "All I wish (Instrumental)"
+  ],
+  "743218131": [
+   "バランス",
+   "君に届くまで...",
+   "TEARS 〜時間 (とき) の中で…",
+   "泳ぐ雪",
+   "桜のころ",
+   "逃げ水",
+   "ルビー色した月の訳",
+   "ノスタルジア",
+   "微熱",
+   "花の咲く街"
+  ],
+  "767972099": [
+   "TEARS 〜時間 (とき) の中で…",
+   "サイレントナイト",
+   "TEARS 〜時間 (とき) の中で… (オリジナルカラオケ)",
+   "TEARS 〜時間 (とき) の中で… (O"
+  ],
+  "767970942": [
+   "微熱",
+   "アノ雲ヲ追イカケヨウ",
+   "微熱 (オリジナルカラオケ)"
+  ],
+  "767969906": [
+   "桜のころ",
+   "春と1/2",
+   "桜のころ (オリジナル・カラオケ)"
+  ]
+ },
+ "album_names": {
+  "1100564457": "",
+  "672617063": "ゴールデン☆ベスト 我那覇 美奈 初心忘ルベカラズ",
+  "502794835": "茜",
+  "972046547": "ブルー・バタフライ",
+  "211856023": "永遠の楽園",
+  "743409559": "風、光る",
+  "135065561": "風になりたい",
+  "762105122": "砂の祈り",
+  "767964711": "月の雫",
+  "762108933": "ねがい",
+  "762124837": "終わらない夏",
+  "743374346": "",
+  "762114550": "フルワセテ!",
+  "762128124": "ひとつだけ",
+  "743283280": "",
+  "767964238": "二十歳のうわごと",
+  "767961411": "ふたつのあした",
+  "767975210": "トラヴェリング・サンズ",
+  "743260660": "",
+  "767959289": "太陽",
+  "767953066": "",
+  "743218131": "きみにとどくまで...",
+  "767972099": "TEARS 〜時間 (とき) の中で…",
+  "767970942": "微熱",
+  "767969906": "桜のころ"
+ }
+}

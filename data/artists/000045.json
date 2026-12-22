@@ -12,6 +12,17 @@
  "added": "2026-12-16",
  "releases": [
   {
+   "title": "P.S. RED I",
+   "kind": "Single",
+   "date": "2026-12-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/p-s-red-i-single/6842959500"
+    }
+   ]
+  },
+  {
    "title": "RIZAN",
    "kind": "Single",
    "date": "2026-09-22",
@@ -534,6 +545,9 @@
    "JEALOUS DOG",
    "愛なき道",
    "Little Flower"
+  ],
+  "6842959500": [
+   "P.S. RED I"
   ]
  },
  "album_names": {
@@ -559,7 +573,8 @@
   "1562434675": "",
   "74945129": "志庵",
   "1562433915": "遠くまで",
-  "75670531": "マグマ"
+  "75670531": "マグマ",
+  "6842959500": ""
  },
  "bands": [
   {

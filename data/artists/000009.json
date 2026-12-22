@@ -12,6 +12,17 @@
  "added": "2026-12-16",
  "releases": [
   {
+   "title": "LOVE IS BORN ~23rd Anniversary 2026~ (Live)",
+   "kind": "Album",
+   "date": "2026-12-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-is-born-23rd-anniversary-2026-live/6838612671"
+    }
+   ]
+  },
+  {
    "title": "LOVE IS BORN ~22nd Anniversary 2025~ (Live)",
    "kind": "Album",
    "date": "2025-12-24",
@@ -2365,6 +2376,27 @@
    "向日葵",
    "桃ノ花ビラ(Instrumental)",
    "向日葵(Instrumental)"
+  ],
+  "6838612671": [
+   "Opening SE (LOVE IS BORN ~23rd Anniversary 2026~) [Live]",
+   "Hello me (LOVE IS BORN ~23rd Anniversary 2026~) [Live]",
+   "黒毛和牛上塩タン焼680円 (BLACK HAIR BEEF ver.) [LOVE IS BORN ~23rd Anniversary 2026~] [Live]",
+   "桃ノ花ビラ (LOVE IS BORN ~23rd Anniversary 2026~) [Live]",
+   "ふたつ星記念日 (LOVE IS BORN ~23rd Anniversary 2026~) [Live]",
+   "私 (LOVE IS BORN ~23rd Anniversary 2026~) [Live]",
+   "人形 (LOVE IS BORN ~23rd Anniversary 2026~) [Live]",
+   "HEART (LOVE IS BORN ~23rd Anniversary 2026~) [Live]",
+   "プラネタリウム (LOVE IS BORN ~23rd Anniversary 2026~) [Live]",
+   "Birthday Song (LOVE IS BORN ~23rd Anniversary 2026~) [Live]",
+   "サクラハラハラ (LOVE IS BORN ~23rd Anniversary 2026~) [Live]",
+   "アクション10.5 (LOVE IS BORN ~23rd Anniversary 2026~) [Live]",
+   "グッバイ蕎麦 (LOVE IS BORN ~23rd Anniversary 2026~) [Live]",
+   "I'm lonely (LOVE IS BORN ~23rd Anniversary 2026~) [Live]",
+   "なんだっけ (LOVE IS BORN ~23rd Anniversary 2026~) [Live]",
+   "タイムマシーン (LOVE IS BORN ~23rd Anniversary 2026~) [Live]",
+   "骨骨 (LOVE IS BORN ~23rd Anniversary 2026~) [Live]",
+   "kit palette (LOVE IS BORN ~23rd Anniversary 2026~) [Live]",
+   "さくらんぼ (LOVE IS BORN ~23rd Anniversary 2026~) [Live]"
   ]
  },
  "album_names": {
@@ -2456,7 +2488,8 @@
   "76106703": "",
   "972563901": "甘えんぼ",
   "972562977": "さくらんぼ",
-  "976072512": "桃ノ花ビラ"
+  "976072512": "桃ノ花ビラ",
+  "6838612671": ""
  },
  "bands": [
   {

@@ -1,0 +1,340 @@
+{
+ "id": 602,
+ "name": "渡辺あゆ香",
+ "kana": "わたなべ あゆか",
+ "roma": "Ayuka Watanabe",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q40040995",
+ "mbid": "bf5b1d8f-1b7b-43f8-91f3-88e198e3ae46",
+ "added": "2026-12-23",
+ "releases": [
+  {
+   "title": "Signal Scope",
+   "kind": "Single",
+   "date": "2026-09-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/signal-scope-single/6805055037"
+    }
+   ]
+  },
+  {
+   "title": "Hiyasinsu",
+   "kind": "Single",
+   "date": "2025-09-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hiyasinsu-single/6768621819"
+    }
+   ]
+  },
+  {
+   "title": "I Don't Forget You",
+   "kind": "Single",
+   "date": "2025-04-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-dont-forget-you-single/6768618181"
+    }
+   ]
+  },
+  {
+   "title": "Sunrise Melody",
+   "kind": "Single",
+   "date": "2024-06-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sunrise-melody-single/1796116208"
+    }
+   ]
+  },
+  {
+   "title": "Musubi",
+   "kind": "Single",
+   "date": "2023-01-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/musubi-single/1686941394"
+    }
+   ]
+  },
+  {
+   "title": "歌うことをやめた",
+   "kind": "Album",
+   "date": "2022-11-13",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3x1nPpsfUFTWwb7HLnRJat"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0001021129/"
+    }
+   ]
+  },
+  {
+   "title": "She Stopped Singing the Song",
+   "kind": "Album",
+   "date": "2022-11-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/she-stopped-singing-the-song/1686779892"
+    }
+   ]
+  },
+  {
+   "title": "Aquarium (Bund Arrange)",
+   "kind": "Single",
+   "date": "2020-12-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/aquarium-bund-arrange-single/1571062134"
+    }
+   ]
+  },
+  {
+   "title": "花束",
+   "kind": "EP",
+   "date": "2020-06-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3VLiPOQujNcNp38x1qf648"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%8A%B1%E6%9D%9F-single/1519635014"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000736892/"
+    }
+   ]
+  },
+  {
+   "title": "Colourmell 〜からめる〜",
+   "kind": "EP",
+   "date": "2018-11-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6nRUaGFsMTadJiFw9DnQcS"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/colourmell-%E3%81%8B%E3%82%89%E3%82%81%E3%82%8B/1482081168"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000557989/"
+    }
+   ]
+  },
+  {
+   "title": "Brand New Door",
+   "kind": "Single",
+   "date": "2017-09-27",
+   "links": []
+  },
+  {
+   "title": "忘れ物探しに",
+   "kind": "Single",
+   "date": "2016-12-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%BF%98%E3%82%8C%E7%89%A9%E6%8E%A2%E3%81%97%E3%81%AB-single/1185264763"
+    }
+   ]
+  },
+  {
+   "title": "例のにゃにゃにゃにゃの歌",
+   "kind": "Single",
+   "date": "2016-08-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%BE%8B%E3%81%AE%E3%81%AB%E3%82%83%E3%81%AB%E3%82%83%E3%81%AB%E3%82%83%E3%81%AB%E3%82%83%E3%81%AE%E6%AD%8C-single/1146536006"
+    }
+   ]
+  },
+  {
+   "title": "夢の翼",
+   "kind": "EP",
+   "date": "2016-05-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%A2%E3%81%AE%E7%BF%BC-ep/1118306313"
+    }
+   ]
+  },
+  {
+   "title": "ニコニコ日東バスの歌",
+   "kind": "Single",
+   "date": "2016-05-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%8B%E3%82%B3%E3%83%8B%E3%82%B3%E6%97%A5%E6%9D%B1%E3%83%90%E3%82%B9%E3%81%AE%E6%AD%8C-single/1118301587"
+    }
+   ]
+  },
+  {
+   "title": "星のように...",
+   "kind": "Single",
+   "date": "2012-12-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%98%9F%E3%81%AE%E3%82%88%E3%81%86%E3%81%AB-single/1140135664"
+    }
+   ]
+  },
+  {
+   "title": "桜色霞めば",
+   "kind": "Single",
+   "date": "2012-09-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%A1%9C%E8%89%B2%E9%9C%9E%E3%82%81%E3%81%B0-single/1348618086"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02cea97bf285aebde80f967dea",
+ "links": [
+  {
+   "type": "x",
+   "url": "https://x.com/nabepyonn"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/watanabeayuka"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/ayuka_music/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/@ayukachannel"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/4UPyNcWlyWEWCrd27sAVzi"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1118301605"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E6%B8%A1%E8%BE%BA%E3%81%82%E3%82%86%E9%A6%99"
+  }
+ ],
+ "updated": "2026-12-23",
+ "tracks": {
+  "6805055037": [
+   "Signal Scope"
+  ],
+  "6768621819": [
+   "ヒヤシンス"
+  ],
+  "6768618181": [
+   "君を忘れられない"
+  ],
+  "1796116208": [
+   "朝焼けのメロディー",
+   "太陽に向かって",
+   "夢の翼 (2024Remastered)"
+  ],
+  "1686941394": [
+   "結"
+  ],
+  "1686779892": [
+   "歌うことをやめた",
+   "Funny Days",
+   "aquarium",
+   "星のように...",
+   "ant march",
+   "ありが超",
+   "パーティーに来るならば"
+  ],
+  "1571062134": [
+   "aquarium (bund arrange)"
+  ],
+  "1519635014": [
+   "花束"
+  ],
+  "1482081168": [
+   "君を食べちゃいたい",
+   "嘘とアオハル",
+   "明日も会いたい",
+   "不透明人間",
+   "Dearest.",
+   "忘れ物探しに",
+   "いじっぱりんごちゃんの歌 ~2018~",
+   "夢の翼 (2018 birthday LIVE)"
+  ],
+  "1185264763": [
+   "忘れ物探しに",
+   "忘れ物探しに (instrumental)"
+  ],
+  "1146536006": [
+   "例のにゃにゃにゃにゃの歌"
+  ],
+  "1118306313": [
+   "夢の翼",
+   "君がいる",
+   "summer vacation",
+   "とある隣人のお小さな願い",
+   "帰り道"
+  ],
+  "1118301587": [
+   "ニコニコ日東バスの歌"
+  ],
+  "1140135664": [
+   "星のように..."
+  ],
+  "1348618086": [
+   "桜色霞めば"
+  ]
+ },
+ "album_names": {
+  "6805055037": "",
+  "6768621819": "ヒヤシンス",
+  "6768618181": "君を忘れられない",
+  "1796116208": "朝焼けのメロディー",
+  "1686941394": "結",
+  "1686779892": "歌うことをやめた",
+  "1571062134": "",
+  "1519635014": "花束",
+  "1482081168": "Colourmell ~からめる~",
+  "1185264763": "忘れ物探しに",
+  "1146536006": "例のにゃにゃにゃにゃの歌",
+  "1118306313": "夢の翼",
+  "1118301587": "ニコニコ日東バスの歌",
+  "1140135664": "星のように...",
+  "1348618086": "桜色霞めば"
+ },
+ "bands": [],
+ "credits": {
+  "works": {},
+  "songs": {}
+ },
+ "credit_ids": {},
+ "credits_tried": "2026-12-23"
+}
