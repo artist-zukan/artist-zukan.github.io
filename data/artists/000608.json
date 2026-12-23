@@ -1,0 +1,35 @@
+{
+ "id": 608,
+ "added": "2026-12-24",
+ "genres": [
+  "singer"
+ ],
+ "submitted_links": [
+  {
+   "type": "x",
+   "url": "https://x.com/hirameku_suika"
+  },
+  {
+   "type": "shop",
+   "url": "https://suzuri.jp/hirameku_suika"
+  }
+ ],
+ "fixed": {
+  "name": "気ままなリョーコ",
+  "kana": "きままな りょーこ"
+ },
+ "name": "気ままなリョーコ",
+ "kana": "きままな りょーこ",
+ "releases": [],
+ "links": [
+  {
+   "type": "shop",
+   "url": "https://suzuri.jp/hirameku_suika"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/hirameku_suika"
+  }
+ ],
+ "updated": "2026-12-24"
+}

@@ -1,0 +1,41 @@
+{
+ "id": 609,
+ "name": "鈴乃姫苺",
+ "kana": "すずの きいちご",
+ "roma": "Kiichigo Suzuno",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q30922932",
+ "mbid": "9d08bf91-8a35-44cc-99c9-394f9e7518a5",
+ "added": "2026-12-24",
+ "releases": [
+  {
+   "title": "Shiny Angel",
+   "kind": "Single",
+   "date": "2016-06-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shiny-angel-single/1126251797"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1126251804"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E9%88%B4%E4%B9%83%E5%A7%AB%E8%8B%BA"
+  }
+ ],
+ "updated": "2026-12-24",
+ "apple_tried": "2026-12-24",
+ "apple_ids": [
+  1126251804
+ ]
+}

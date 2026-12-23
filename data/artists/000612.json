@@ -1,0 +1,73 @@
+{
+ "id": 612,
+ "name": "イズミフミ",
+ "kana": "いずみふみ",
+ "roma": "Izumi Fumi",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "北海道",
+ "qid": "Q30936073",
+ "mbid": "ddf4c59a-6b33-475e-8f19-8d32df6ec60a",
+ "added": "2026-12-24",
+ "releases": [
+  {
+   "title": "一匹狼の宴",
+   "kind": "Album",
+   "date": "2022-02-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2jLjWlSydzXJh8dN9lXYYM"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1609023393"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/bigup13331979/"
+    }
+   ]
+  },
+  {
+   "title": "おままごと日和",
+   "kind": "EP",
+   "date": "2020-07-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6A4AcgIPK6bWHtMtdLpAne"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1522628385"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/bigup13102806/"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "x",
+   "url": "https://x.com/izumifumi"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/izumifumi/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UC4V8nghqAsPdPtcpj9WiZ3A"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%82%BA%E3%83%9F%E3%83%95%E3%83%9F"
+  }
+ ],
+ "updated": "2026-12-24",
+ "apple_tried": "2026-12-24"
+}

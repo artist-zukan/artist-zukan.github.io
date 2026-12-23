@@ -1,0 +1,241 @@
+{
+ "id": 619,
+ "name": "夢乃ゆき",
+ "kana": "ゆめの ゆき",
+ "roma": "Yuki Yumeno",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "岩手県",
+ "qid": "Q55538147",
+ "mbid": "7bf18d94-b8eb-46a8-8a37-00d3eb1f39d1",
+ "added": "2026-12-24",
+ "releases": [
+  {
+   "title": "世界",
+   "kind": "Album",
+   "date": "2026-04-26",
+   "links": []
+  },
+  {
+   "title": "Which Is Which",
+   "kind": "Single",
+   "date": "2026-02-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7CiKSI5ccoSjJIAO5hYKMm"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1874171028"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0001641864/"
+    }
+   ]
+  },
+  {
+   "title": "コントラスト",
+   "kind": "Single",
+   "date": "2025-12-26",
+   "links": []
+  },
+  {
+   "title": "～カモメロ!～ 音楽コレクション・プレビュー版",
+   "kind": "Single",
+   "date": "2025-12-23",
+   "links": []
+  },
+  {
+   "title": "猫忍えくすはーとSPIN!2 初回版封入特典",
+   "kind": "Single",
+   "date": "2025-11-28",
+   "links": []
+  },
+  {
+   "title": "Utopia or Dystopia / 再会系女子はどうすりゃいいですか?",
+   "kind": "Single",
+   "date": "2025-08-12",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4sdZnSHUQPhGFAfSpijt9Q"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1831877559"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0001445701/"
+    }
+   ]
+  },
+  {
+   "title": "Blue Skies -DayDream mix-",
+   "kind": "EP",
+   "date": "2025-06-30",
+   "links": [
+    {
+     "type": "shop",
+     "url": "https://booth.pm/ja/items/7115272"
+    }
+   ]
+  },
+  {
+   "title": "Special Love",
+   "kind": "Album",
+   "date": "2024-12-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1870205838"
+    }
+   ]
+  },
+  {
+   "title": "オールユーニードイズオーディナリーズ",
+   "kind": "Album",
+   "date": "2024-10-27",
+   "links": []
+  },
+  {
+   "title": "everlasting",
+   "kind": "Single",
+   "date": "2023-12-21",
+   "links": [
+    {
+     "type": "shop",
+     "url": "http://studiocomodo.booth.pm/items/5358123"
+    }
+   ]
+  },
+  {
+   "title": "Floating Summer",
+   "kind": "Single",
+   "date": "2023-11-08",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0kIY6FiuLZd0HTEeUgydUA"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1713957880"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2003849504/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0001092918/"
+    }
+   ]
+  },
+  {
+   "title": "猫忍えくすはーとSPIN! 初回版封入特典",
+   "kind": "Single",
+   "date": "2023-09-29",
+   "links": []
+  },
+  {
+   "title": "MY NUTRIENTS",
+   "kind": "EP",
+   "date": "2023-04-30",
+   "links": []
+  },
+  {
+   "title": "CAMOUFLAGE",
+   "kind": "Album",
+   "date": "2021-04-25",
+   "links": []
+  },
+  {
+   "title": "ぬきたし音楽祭",
+   "kind": "Album",
+   "date": "2020-12-30",
+   "links": []
+  },
+  {
+   "title": "FEEL BLUE",
+   "kind": "EP",
+   "date": "2020-10-25",
+   "links": []
+  },
+  {
+   "title": "one man show",
+   "kind": "EP",
+   "date": "2019-10-18",
+   "links": []
+  },
+  {
+   "title": "マイルームコレクション",
+   "kind": "EP",
+   "date": "2019-04-28",
+   "links": []
+  },
+  {
+   "title": "クダンノフォークロア 主題歌CD",
+   "kind": "Single",
+   "date": "2019-04-26",
+   "links": []
+  },
+  {
+   "title": "昨日みた夢",
+   "kind": "Single",
+   "date": "2018-10-28",
+   "links": []
+  },
+  {
+   "title": "color code",
+   "kind": "EP",
+   "date": "2018-04-29",
+   "links": []
+  },
+  {
+   "title": "ゴールデンアワー ORIGINAL SOUND TRACK",
+   "kind": "Album",
+   "date": "2017-07-28",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ec894b240cd10f1fba4feb2f",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://www.yumenoyuki.com/"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/yumeno--yuki/"
+  },
+  {
+   "type": "shop",
+   "url": "https://yumenoyuki.booth.pm/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/Yumeno_Yuki"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCHgrY6Olm3rMvmDn7Z5EKuA"
+  },
+  {
+   "type": "niconico",
+   "url": "https://www.nicovideo.jp/user/374334"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/6pYscbdU7HrIRnpJVC2AMZ"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A4%A2%E4%B9%83%E3%82%86%E3%81%8D"
+  }
+ ],
+ "updated": "2026-12-24"
+}

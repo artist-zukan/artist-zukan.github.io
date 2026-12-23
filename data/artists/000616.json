@@ -1,0 +1,64 @@
+{
+ "id": 616,
+ "name": "佐藤嘉風",
+ "kana": null,
+ "roma": "Yoshinori Satō",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q11383865",
+ "mbid": "9b530fa4-632a-48ea-bfc0-42ecbb0a0570",
+ "added": "2026-12-24",
+ "releases": [
+  {
+   "title": "WONDERLAND",
+   "kind": "Album",
+   "date": "2013-11-06",
+   "links": []
+  },
+  {
+   "title": "PLANET",
+   "kind": "Album",
+   "date": "2011-11-11",
+   "links": []
+  },
+  {
+   "title": "佐藤嘉風×作曲家・渡辺岳夫の世界",
+   "kind": "Album",
+   "date": "2010-06-06",
+   "links": []
+  },
+  {
+   "title": "流々淡々",
+   "kind": "Album",
+   "date": "2007-10-17",
+   "links": []
+  },
+  {
+   "title": "SUGAR",
+   "kind": "Album",
+   "date": "2007-04-11",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "https://www.satohkafu.com/"
+  },
+  {
+   "type": "blog",
+   "url": "http://blog.livedoor.jp/fumarufumimaru/"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/kafu.satoh/"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E8%97%A4%E5%98%89%E9%A2%A8"
+  }
+ ],
+ "updated": "2026-12-24"
+}

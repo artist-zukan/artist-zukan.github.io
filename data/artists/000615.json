@@ -1,0 +1,62 @@
+{
+ "id": 615,
+ "name": "信政誠",
+ "kana": "のぶまさ まこと",
+ "roma": "Makoto Nobumasa",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "長崎県",
+ "qid": "Q38276398",
+ "mbid": "03985cf9-5bf0-439e-a062-bfd9329ac3eb",
+ "added": "2026-12-24",
+ "releases": [
+  {
+   "title": "パノラマエール",
+   "kind": "Album",
+   "date": "2012-07-25",
+   "links": []
+  },
+  {
+   "title": "春うららか",
+   "kind": "Single",
+   "date": "2012-04-18",
+   "links": []
+  },
+  {
+   "title": "紅樹 nobumako no uta",
+   "kind": "Album",
+   "date": "2011-10-19",
+   "links": []
+  },
+  {
+   "title": "新樹 nobumako no uta",
+   "kind": "Album",
+   "date": "2011-05-25",
+   "links": []
+  },
+  {
+   "title": "nobumako standard",
+   "kind": "Album",
+   "date": "2009-11-25",
+   "links": []
+  },
+  {
+   "title": "僕らの部屋",
+   "kind": "Single",
+   "date": "2005-10-21",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "https://www.nobumako.com/"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E4%BF%A1%E6%94%BF%E8%AA%A0"
+  }
+ ],
+ "updated": "2026-12-24"
+}

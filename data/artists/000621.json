@@ -1,0 +1,126 @@
+{
+ "id": 621,
+ "name": "高井息吹",
+ "kana": "たかい いぶき",
+ "roma": "Ibuki Takai",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q48763215",
+ "mbid": "076b18cd-e81a-4124-a06b-f0b7564d1ab0",
+ "added": "2026-12-24",
+ "releases": [
+  {
+   "title": "Wonder Tree",
+   "kind": "Album",
+   "date": "2026-10-28",
+   "links": []
+  },
+  {
+   "title": "金星の声",
+   "kind": "EP",
+   "date": "2024-07-31",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/27lKCDOkBoZ273qWt0U10X"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1756723979"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0001204573/"
+    }
+   ]
+  },
+  {
+   "title": "高井息吹と眠る星座 at Billboard LIVE",
+   "kind": "Album",
+   "date": "2023-12-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1719256589"
+    }
+   ]
+  },
+  {
+   "title": "PIANO",
+   "kind": "EP",
+   "date": "2023-02-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1664693357"
+    }
+   ]
+  },
+  {
+   "title": "kaléidoscope",
+   "kind": "EP",
+   "date": "2020-11-04",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6wBZfE8knCVa7yzmUg9rwt"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1536526442"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000033/A92085/"
+    }
+   ]
+  },
+  {
+   "title": "世界の秘密",
+   "kind": "Album",
+   "date": "2017-12-20",
+   "links": []
+  },
+  {
+   "title": "yoru wo koeru",
+   "kind": "Album",
+   "date": "2017-05-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1236887626"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174c08bce41a45008f7f8ad7a85",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://www.takaiibuki.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/pf_eve"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/eve1015/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCGIw8xNjFFWZ8i1xSvZH3ZA"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/7zfwhvxWePJ4CqKqkbndML"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E4%BA%95%E6%81%AF%E5%90%B9"
+  }
+ ],
+ "updated": "2026-12-24"
+}

@@ -1,0 +1,232 @@
+{
+ "id": 620,
+ "name": "なの小夕子",
+ "kana": null,
+ "roma": "Sayuko Nano",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q56346551",
+ "mbid": "49617fba-e09d-4218-9312-70339125102e",
+ "added": "2026-12-24",
+ "releases": [
+  {
+   "title": "Gattai Shite Anata Ni Naritai",
+   "kind": "Single",
+   "date": "2026-08-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/gattai-shite-anata-ni-naritai-single/6796895591"
+    }
+   ]
+  },
+  {
+   "title": "Gyun Gyun",
+   "kind": "Single",
+   "date": "2026-03-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/gyun-gyun-single/1877053571"
+    }
+   ]
+  },
+  {
+   "title": "Heart Neon",
+   "kind": "EP",
+   "date": "2024-08-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6Gxstk3ah6CqSsF20Qqm3o"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/heart-neon-ep/1760930784"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0001214685/"
+    }
+   ]
+  },
+  {
+   "title": "共犯者",
+   "kind": "EP",
+   "date": "2022-02-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2ltZrW49KhLWJ7H1vTFI7u"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1607015306"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000181/4570058850675/"
+    }
+   ]
+  },
+  {
+   "title": "東京アンダーグラウンド",
+   "kind": "Album",
+   "date": "2020-12-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5pzccKCmhjYUxhTlnSaVuk"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%9D%B1%E4%BA%AC%E3%82%A2%E3%83%B3%E3%83%80%E3%83%BC%E3%82%B0%E3%83%A9%E3%82%A6%E3%83%B3%E3%83%89/1553905877"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000739738/"
+    }
+   ]
+  },
+  {
+   "title": "クラゲ",
+   "kind": "Single",
+   "date": "2020-06-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4qL5iTrY9BX2sj6JHtueLa"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AF%E3%83%A9%E3%82%B2-single/1516237160"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000648817/"
+    }
+   ]
+  },
+  {
+   "title": "かわいくてごめんね。",
+   "kind": "Single",
+   "date": "2018-11-11",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5T6X60P5noNq9nujuRtuBk"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%8B%E3%82%8F%E3%81%84%E3%81%8F%E3%81%A6%E3%81%94%E3%82%81%E3%82%93%E3%81%AD-single/1442691390"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000488741/"
+    }
+   ]
+  },
+  {
+   "title": "結婚",
+   "kind": "EP",
+   "date": "2018-06-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6yjsExodGCMBGlFZTosVuV"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%B5%90%E5%A9%9A-ep/1435027165"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000473188/"
+    }
+   ]
+  },
+  {
+   "title": "天国はじめました。",
+   "kind": "EP",
+   "date": "2018-01-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2tDRgG81Qj2C17aXNgK4NW"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%A9%E5%9B%BD%E3%81%AF%E3%81%98%E3%82%81%E3%81%BE%E3%81%97%E3%81%9F-ep/1435027462"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000473186/"
+    }
+   ]
+  },
+  {
+   "title": "きみと一緒なら地獄でもいいよ",
+   "kind": "Album",
+   "date": "2018-01-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%8D%E3%81%BF%E3%81%A8%E4%B8%80%E7%B7%92%E3%81%AA%E3%82%89%E5%9C%B0%E7%8D%84%E3%81%A7%E3%82%82%E3%81%84%E3%81%84%E3%82%88/1332378474"
+    }
+   ]
+  },
+  {
+   "title": "きみと一緒なら地獄でもいいよ",
+   "kind": "EP",
+   "date": "2015-09-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2oAEymVk6YMNJkq2axuGsr"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000414669/"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174171519fca7a9fdaf02d295dd",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://sayukonano.wix.com/sayukonano"
+  },
+  {
+   "type": "shop",
+   "url": "https://nanogdl.base.shop/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/sayukonano_e"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/infonanosayuko"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/@nanosayuko"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/4A7Gw39b9MbVRBKYhuUqjR"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/935247573"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%81%AA%E3%81%AE%E5%B0%8F%E5%A4%95%E5%AD%90"
+  }
+ ],
+ "updated": "2026-12-24"
+}

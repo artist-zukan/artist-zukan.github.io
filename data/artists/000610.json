@@ -1,0 +1,42 @@
+{
+ "id": 610,
+ "name": "矢内景子",
+ "kana": "やない けいこ",
+ "roma": "Keiko Yanai",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q38278425",
+ "mbid": "1ba6fb93-2990-4bc6-a92b-1b3fc8e95ca0",
+ "added": "2026-12-24",
+ "releases": [
+  {
+   "title": "箱を被る",
+   "kind": "Single",
+   "date": "2021-02-26",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/13Xnbbu41WYd2nRSG4WM1O"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1554397850"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "x",
+   "url": "https://x.com/yanaikeiko"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E7%9F%A2%E5%86%85%E6%99%AF%E5%AD%90"
+  }
+ ],
+ "updated": "2026-12-24",
+ "apple_tried": "2026-12-24"
+}

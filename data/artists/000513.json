@@ -2,11 +2,11 @@
  "id": 513,
  "name": "佐井好子",
  "kana": "さい よしこ",
- "roma": "Sai Yoshiko",
+ "roma": "Yoshiko Sai",
  "genres": [
   "ssw"
  ],
- "pref": null,
+ "pref": "奈良県",
  "qid": "Q11382759",
  "mbid": "7c924158-2a25-429d-a162-5365c33bd1a4",
  "added": "2026-12-19",
@@ -224,15 +224,15 @@
    "links": []
   }
  ],
- "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e025d94268e054c9f92055b8d61",
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e025d94268e054c9f92055b8d61",
  "links": [
   {
    "type": "official",
-   "url": "http://p-vine.jp/artists/sai-yoshiko"
+   "url": "http://www.saiyoshiko.com/"
   },
   {
    "type": "official",
-   "url": "http://www.saiyoshiko.com/"
+   "url": "http://p-vine.jp/artists/sai-yoshiko"
   },
   {
    "type": "spotify",
@@ -249,9 +249,13 @@
   {
    "type": "tidal",
    "url": "https://tidal.com/artist/23198644"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E4%BA%95%E5%A5%BD%E5%AD%90"
   }
  ],
- "updated": "2026-12-19",
+ "updated": "2026-12-24",
  "tracks": {
   "1844570764": [
    "冬の地下道",

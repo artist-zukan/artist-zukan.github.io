@@ -1,0 +1,45 @@
+{
+ "id": 611,
+ "name": "谷瑠美",
+ "kana": null,
+ "roma": "Rumi Tani",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q30932704",
+ "mbid": "2b66e6cc-a2af-44a0-870a-d055a374a564",
+ "added": "2026-12-24",
+ "releases": [
+  {
+   "title": "Woo",
+   "kind": "Album",
+   "date": "2017-05-10",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.tanirumi.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/rumitani"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/rumitani/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/tanirumi.dancevocal"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E8%B0%B7%E7%91%A0%E7%BE%8E"
+  }
+ ],
+ "updated": "2026-12-24",
+ "apple_tried": "2026-12-24"
+}

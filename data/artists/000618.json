@@ -1,0 +1,48 @@
+{
+ "id": 618,
+ "name": "小平加奈",
+ "kana": "おだいら かな",
+ "roma": "Kana Odaira",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q30927962",
+ "mbid": "32a152e1-9558-42f8-847f-bfbe779cd3cf",
+ "added": "2026-12-24",
+ "releases": [
+  {
+   "title": "歌う理由",
+   "kind": "EP",
+   "date": "2022-05-04",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "https://kana-odaira.main.jp/"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/odaira-kana/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/KanaOdaira"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/kana.odairal"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCtzhrUqYh8mivsYtBM6o2AA"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%B9%B3%E5%8A%A0%E5%A5%88"
+  }
+ ],
+ "updated": "2026-12-24"
+}

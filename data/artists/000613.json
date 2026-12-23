@@ -1,0 +1,66 @@
+{
+ "id": 613,
+ "name": "加奈崎芳太郎",
+ "kana": "かなざき よしたろう",
+ "roma": "Yoshitarō Kanazaki",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "北海道",
+ "qid": "Q11398589",
+ "mbid": "fc198505-0caa-43e1-b08d-ab6850ae82a8",
+ "added": "2026-12-24",
+ "releases": [
+  {
+   "title": "ピアノ-フォルテ",
+   "kind": "Album",
+   "date": "2009-02-18",
+   "links": []
+  },
+  {
+   "title": "12フレット",
+   "kind": "Album",
+   "date": "2004-06-01",
+   "links": []
+  },
+  {
+   "title": "1999.12.22 JeanJean Last Solo Night",
+   "kind": "Album",
+   "date": "2000-05-01",
+   "links": []
+  },
+  {
+   "title": "さらば東京",
+   "kind": "Album",
+   "date": "1999-02-20",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://kanazaki.net/"
+  },
+  {
+   "type": "official",
+   "url": "https://www.kanazaki-gig.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/GigNonstop"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/kanazaki_yoshitaro/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/100023251419779"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%8A%A0%E5%A5%88%E5%B4%8E%E8%8A%B3%E5%A4%AA%E9%83%8E"
+  }
+ ],
+ "updated": "2026-12-24"
+}

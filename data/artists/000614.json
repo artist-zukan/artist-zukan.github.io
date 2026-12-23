@@ -1,0 +1,48 @@
+{
+ "id": 614,
+ "name": "Mii",
+ "kana": null,
+ "roma": "Mii",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "兵庫県",
+ "qid": "Q34853695",
+ "mbid": "5e6a3caf-c595-4f76-b75e-84de146fad5c",
+ "added": "2026-12-24",
+ "releases": [
+  {
+   "title": "“HIME”",
+   "kind": "EP",
+   "date": "2019-05-22",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "https://mii-web.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/mii_dd"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/helloimmii/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@miiofficial"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/@HOUSEOFMii"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/Mii_%28%E6%AD%8C%E6%89%8B%29"
+  }
+ ],
+ "updated": "2026-12-24"
+}
