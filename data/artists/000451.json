@@ -23,7 +23,15 @@
   },
   {
    "type": "youtube",
-   "url": "https://www.youtube.com/@eriguitar131"
+   "url": "https://www.youtube.com/channel/UCAD9vv71FkNsaNrudJcFA-Q"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/ogawa.eri.9"
+  },
+  {
+   "type": "twitcasting",
+   "url": "https://twitcasting.tv/eriguitar"
   },
   {
    "type": "shop",
@@ -58,10 +66,18 @@
    "url": "https://www.instagram.com/eriguitar131/"
   },
   {
+   "type": "facebook",
+   "url": "https://www.facebook.com/ogawa.eri.9"
+  },
+  {
    "type": "youtube",
-   "url": "https://www.youtube.com/@eriguitar131"
+   "url": "https://www.youtube.com/channel/UCAD9vv71FkNsaNrudJcFA-Q"
+  },
+  {
+   "type": "twitcasting",
+   "url": "https://twitcasting.tv/eriguitar"
   }
  ],
- "updated": "2026-12-20",
+ "updated": "2026-12-23",
  "deezer_tried": "2026-12-18"
 }

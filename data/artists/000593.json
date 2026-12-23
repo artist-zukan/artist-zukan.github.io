@@ -79,6 +79,10 @@
    "url": "https://music.apple.com/jp/artist/596613531"
   },
   {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/4071198"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E6%A4%8D%E7%94%B0%E7%9C%9F%E8%A1%A3"
   }
@@ -124,5 +128,16 @@
   "1749002693": "",
   "1569032693": "",
   "1569033094": "アラカルト"
- }
+ },
+ "bands": [],
+ "credits": {
+  "works": {},
+  "songs": {}
+ },
+ "credit_ids": {},
+ "credits_tried": "2026-12-23",
+ "deezer_tried": "2026-12-23",
+ "deezer_id": 4071198,
+ "jp_titles": {},
+ "icon": "https://cdn-images.dzcdn.net/images/artist/e38223cf64ac60ea1783a18c099627f3/250x250-000000-80-0-0.jpg"
 }

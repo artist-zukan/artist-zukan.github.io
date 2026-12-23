@@ -315,6 +315,10 @@
   {
    "type": "apple",
    "url": "https://music.apple.com/jp/artist/251891080"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/13772237"
   }
  ],
  "updated": "2026-12-23",
@@ -523,5 +527,9 @@
   "767972099": "TEARS 〜時間 (とき) の中で…",
   "767970942": "微熱",
   "767969906": "桜のころ"
- }
+ },
+ "deezer_tried": "2026-12-23",
+ "deezer_id": 13772237,
+ "jp_titles": {},
+ "icon": "https://cdn-images.dzcdn.net/images/artist/fcee1d4c8679a63fa1a0db7cceb41d40/250x250-000000-80-0-0.jpg"
 }

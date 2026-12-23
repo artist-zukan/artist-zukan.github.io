@@ -311,6 +311,10 @@
   {
    "type": "apple",
    "url": "https://music.apple.com/jp/artist/521634535"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/4492555"
   }
  ],
  "updated": "2026-12-23",
@@ -560,5 +564,9 @@
   "荒木真樹彦": "b0a12a26-df15-4d5e-924e-76f95d69ef10",
   "松井五郎": "b816d2f2-e72b-40eb-8a13-91cad4c3eb23"
  },
- "credits_tried": "2026-12-23"
+ "credits_tried": "2026-12-23",
+ "deezer_tried": "2026-12-23",
+ "deezer_id": 4492555,
+ "jp_titles": {},
+ "icon": "https://cdn-images.dzcdn.net/images/artist/7b9ec7f16df91c1e3f3f75faf721f7ad/250x250-000000-80-0-0.jpg"
 }

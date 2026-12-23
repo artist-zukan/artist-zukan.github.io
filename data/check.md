@@ -1,6 +1,7 @@
 # 手で確かめるとリンクを補える人
 
 - まつりか（403）: https://lit.link/jsmn_jakajaka — 未登録: 公式サイト、X、Spotify、Apple Music
+- seauka（448）: https://lit.link/seauka — 未登録: 公式サイト、X、Spotify、Apple Music
 - 美根（457）: https://lit.link/minekomine — 未登録: YouTube、Spotify、Apple Music
 - 姫乃たま（458）: https://lit.link/himenotama — 未登録: Spotify、Apple Music
 - 梶有紀子（460）: https://linktr.ee/kajiyukiko1112 — 未登録: Spotify

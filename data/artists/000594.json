@@ -463,6 +463,10 @@
    "url": "https://music.apple.com/jp/artist/275237541"
   },
   {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/1336859"
+  },
+  {
    "type": "soundcloud",
    "url": "https://soundcloud.com/area001"
   },
@@ -1055,5 +1059,9 @@
   "songs": {}
  },
  "credit_ids": {},
- "credits_tried": "2026-12-23"
+ "credits_tried": "2026-12-23",
+ "deezer_tried": "2026-12-23",
+ "deezer_id": 1336859,
+ "jp_titles": {},
+ "icon": "https://cdn-images.dzcdn.net/images/artist/b21f3940d70ca0446293ca1980c6fa93/250x250-000000-80-0-0.jpg"
 }

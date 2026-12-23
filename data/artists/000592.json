@@ -312,6 +312,10 @@
    "url": "https://mora.jp/artist/426452/"
   },
   {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/88557412"
+  },
+  {
    "type": "bandcamp",
    "url": "https://daisukehasegawa.bandcamp.com/"
   },
@@ -584,5 +588,12 @@
   "藤林聖子": "89cf1d6b-2999-4a37-af06-70ea0039fadd",
   "ハセガワダイスケ": "0c4c5644-46ed-4b27-8b04-dce7aa75c57c"
  },
- "credits_tried": "2026-12-23"
+ "credits_tried": "2026-12-23",
+ "deezer_tried": "2026-12-23",
+ "deezer_id": 88557412,
+ "jp_titles": {
+  "2025-01-25": "ステージの向こう側",
+  "2019-03-27": "裏切り者のレクイエム"
+ },
+ "icon": "https://cdn-images.dzcdn.net/images/artist/53e97ccad87e896c0affc5ba0d4c49e4/250x250-000000-80-0-0.jpg"
 }

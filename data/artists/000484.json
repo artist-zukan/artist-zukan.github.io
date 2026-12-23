@@ -186,6 +186,10 @@
    "url": "https://music.apple.com/jp/artist/959224752"
   },
   {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/57936352"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E3%81%9B%E3%82%8A%E3%81%8B%E3%81%AA"
   }
@@ -298,5 +302,8 @@
   "songs": {}
  },
  "credit_ids": {},
- "credits_tried": "2026-12-18"
+ "credits_tried": "2026-12-18",
+ "deezer_tried": "2026-12-23",
+ "deezer_id": 57936352,
+ "jp_titles": {}
 }

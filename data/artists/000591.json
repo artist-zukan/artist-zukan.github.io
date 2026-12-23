@@ -148,6 +148,10 @@
   {
    "type": "apple",
    "url": "https://music.apple.com/jp/artist/1211522341"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/5994624"
   }
  ],
  "updated": "2026-12-23",
@@ -196,5 +200,9 @@
   "1381339545": "僕がいる ~15の自分に向けて~",
   "1277712784": "キミといた夏",
   "1204857599": ""
- }
+ },
+ "deezer_tried": "2026-12-23",
+ "deezer_id": 5994624,
+ "jp_titles": {},
+ "icon": ""
 }

@@ -713,6 +713,10 @@
   {
    "type": "mora",
    "url": "https://mora.jp/artist/1770144/"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/153805402"
   }
  ],
  "updated": "2026-12-22",
@@ -1203,5 +1207,12 @@
   "Teppei Kakuda": "90d7653a-6547-4605-93ca-21958357ae07",
   "佐藤千亜妃": "903c8585-f055-4818-ac79-7bd5fb95fc54"
  },
- "credits_tried": "2026-12-23"
+ "credits_tried": "2026-12-23",
+ "deezer_tried": "2026-12-23",
+ "deezer_id": 153805402,
+ "jp_titles": {
+  "2026-04-13": "ハーモニー",
+  "2025-01-15": "朝が近い夜",
+  "2022-01-05": "The Things I Thought About You Started To Rhyme (a子 Remix)"
+ }
 }

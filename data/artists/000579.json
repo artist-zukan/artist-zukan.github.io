@@ -115,6 +115,10 @@
    "url": "https://music.apple.com/jp/artist/76120038"
   },
   {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/4781562"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E7%94%B0%E7%9F%A5%E8%8F%AF"
   }
@@ -184,5 +188,9 @@
   "1608357499": "朝昼夜晴れ",
   "1608358842": "",
   "1435855149": ""
- }
+ },
+ "deezer_tried": "2026-12-23",
+ "deezer_id": 4781562,
+ "jp_titles": {},
+ "icon": "https://cdn-images.dzcdn.net/images/artist/6cd4f81e1467213015a4455bf72e3a9c/250x250-000000-80-0-0.jpg"
 }

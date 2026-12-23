@@ -38,6 +38,12 @@
      "url": "https://music.apple.com/jp/album/%E3%83%9E%E3%83%B3%E3%82%B0%E3%83%AD%E3%83%BC%E3%83%96/160536258"
     }
    ]
+  },
+  {
+   "title": "第七話",
+   "kind": "Album",
+   "date": "2002-11-03",
+   "links": []
   }
  ],
  "links": [
@@ -54,7 +60,7 @@
    "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%82%AA%E3%82%BF%E3%83%A6%E3%82%AD"
   }
  ],
- "updated": "2026-12-19",
+ "updated": "2026-12-23",
  "apple_tried": "2026-12-19",
  "apple_ids": [
   160536264

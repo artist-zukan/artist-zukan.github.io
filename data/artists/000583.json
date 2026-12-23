@@ -36,10 +36,18 @@
    "url": "https://www.facebook.com/geeksleepsheep.official"
   },
   {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/59460662"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E7%99%BE%E3%80%85%E5%92%8C%E5%AE%8F"
   }
  ],
  "updated": "2026-12-22",
- "apple_tried": "2026-12-22"
+ "apple_tried": "2026-12-22",
+ "deezer_tried": "2026-12-23",
+ "deezer_id": 59460662,
+ "jp_titles": {},
+ "icon": "https://cdn-images.dzcdn.net/images/artist/4fe1671b4c5790b5c3385eef491e4b3a/250x250-000000-80-0-0.jpg"
 }

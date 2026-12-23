@@ -44,10 +44,18 @@
    "url": "https://www.instagram.com/hiragasachie/"
   },
   {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/423227932"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E8%B3%80%E3%81%95%E3%81%A1%E6%9E%9D"
   }
  ],
  "updated": "2026-12-22",
- "apple_tried": "2026-12-22"
+ "apple_tried": "2026-12-22",
+ "deezer_tried": "2026-12-23",
+ "deezer_id": 423227932,
+ "jp_titles": {},
+ "icon": ""
 }

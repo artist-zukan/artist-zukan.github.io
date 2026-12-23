@@ -15,7 +15,11 @@
   },
   {
    "type": "youtube",
-   "url": "https://www.youtube.com/@seauka"
+   "url": "https://www.youtube.com/channel/UCqoptrT2KjPDxzqK6m5HiiA"
+  },
+  {
+   "type": "litlink",
+   "url": "https://lit.link/seauka"
   }
  ],
  "fixed": {
@@ -27,6 +31,10 @@
  "releases": [],
  "links": [
   {
+   "type": "litlink",
+   "url": "https://lit.link/seauka"
+  },
+  {
    "type": "instagram",
    "url": "https://www.instagram.com/seauka_/"
   },
@@ -36,9 +44,9 @@
   },
   {
    "type": "youtube",
-   "url": "https://www.youtube.com/@seauka"
+   "url": "https://www.youtube.com/channel/UCqoptrT2KjPDxzqK6m5HiiA"
   }
  ],
- "updated": "2026-12-20",
+ "updated": "2026-12-23",
  "deezer_tried": "2026-12-18"
 }
