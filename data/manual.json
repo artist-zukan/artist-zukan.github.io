@@ -1768,6 +1768,7 @@
   "kana": "ひるね"
  },
  {
+  "id": 442,
   "name": "青よりブルーがかっこいい",
   "genres": [
    "band"
@@ -1776,7 +1777,7 @@
    "https://x.com/aoburu_official",
    "https://www.instagram.com/aoyoriblue/",
    "https://www.tiktok.com/@aoburu",
-   "https://www.youtube.com/@aoburu"
+   "https://www.youtube.com/channel/UCO6zakoVZUuhqCb36TGsXjA"
   ],
   "kana": "あおより ぶるーが かっこいい"
  },
@@ -1850,6 +1851,7 @@
   ]
  },
  {
+  "id": 448,
   "name": "seauka",
   "genres": [
    "singer"
@@ -1857,7 +1859,7 @@
   "links": [
    "https://www.instagram.com/seauka_/",
    "https://www.tiktok.com/@seauka_",
-   "https://www.youtube.com/@seauka"
+   "https://www.youtube.com/channel/UCqoptrT2KjPDxzqK6m5HiiA"
   ],
   "kana": "しゅうか"
  },
@@ -1901,6 +1903,7 @@
   ]
  },
  {
+  "id": 451,
   "name": "小川エリ",
   "genres": [
    "ssw"
@@ -1909,7 +1912,9 @@
    "https://ogawaeri.com/",
    "https://x.com/eriguitar",
    "https://www.instagram.com/eriguitar131/",
-   "https://www.youtube.com/@eriguitar131"
+   "https://www.youtube.com/channel/UCAD9vv71FkNsaNrudJcFA-Q",
+   "https://www.facebook.com/ogawa.eri.9",
+   "https://twitcasting.tv/eriguitar"
   ],
   "kana": "おがわ えり",
   "pref": "大阪府",
