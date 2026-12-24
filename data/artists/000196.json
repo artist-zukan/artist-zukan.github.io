@@ -129,11 +129,15 @@
    "url": "http://www.missionphotos.info/"
   },
   {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/4euNL7Mw27qMOhexRSpY7F"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E4%B9%85%E7%B1%B3%E5%B0%8F%E7%99%BE%E5%90%88"
   }
  ],
- "updated": "2026-12-21",
+ "updated": "2026-12-24",
  "deezer_tried": "2026-12-16",
  "apple_tried": "2026-12-17",
  "tracks": {
@@ -309,5 +313,15 @@
   "Phillips Brooks": "1685489d-e7c5-46a2-8303-32a53f3e664b",
   "萩田光雄": "985a2a2c-338a-4047-adec-8bd1d9eb70cc"
  },
- "credits_tried": "2026-12-18"
+ "credits_tried": "2026-12-18",
+ "submitted_links": [
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/4euNL7Mw27qMOhexRSpY7F"
+  }
+ ],
+ "fixed": {
+  "name": "久米小百合"
+ },
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02cd8241b11928aaf663a92644"
 }

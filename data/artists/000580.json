@@ -184,5 +184,19 @@
   "1628350879": "四角い部屋",
   "1500691804": "エクスフレンズ",
   "1497261243": "君といた部屋"
- }
+ },
+ "bands": [
+  {
+   "name": "ポエムアパート",
+   "mbid": "bd4a6a34-6556-4c0c-8f8e-8cafa05aaca3",
+   "member": true,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {},
+  "songs": {}
+ },
+ "credit_ids": {},
+ "credits_tried": "2026-12-24"
 }
