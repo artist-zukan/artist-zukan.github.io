@@ -20,6 +20,10 @@
   {
    "type": "twitcasting",
    "url": "https://twitcasting.tv/aquachocolate_y"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1564038409"
   }
  ],
  "fixed": {
@@ -28,7 +32,118 @@
  },
  "name": "あくあ ゆい",
  "kana": "あくあ ゆい",
- "releases": [],
+ "releases": [
+  {
+   "title": "utopia",
+   "kind": "Album",
+   "date": "2026-03-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/utopia/1883606043"
+    }
+   ]
+  },
+  {
+   "title": "spice",
+   "kind": "Single",
+   "date": "2025-11-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/spice-single/1843778350"
+    }
+   ]
+  },
+  {
+   "title": "カラフル",
+   "kind": "Single",
+   "date": "2024-11-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AB%E3%83%A9%E3%83%95%E3%83%AB-single/1777909762"
+    }
+   ]
+  },
+  {
+   "title": "モノクローム",
+   "kind": "Single",
+   "date": "2024-06-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%A2%E3%83%8E%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%A0-single/1751861499"
+    }
+   ]
+  },
+  {
+   "title": "monochrome",
+   "kind": "EP",
+   "date": "2024-06-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/monochrome-ep/1752472222"
+    }
+   ]
+  },
+  {
+   "title": "アモ",
+   "kind": "Single",
+   "date": "2023-10-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A2%E3%83%A2-single/1709471047"
+    }
+   ]
+  },
+  {
+   "title": "おとしもの",
+   "kind": "Single",
+   "date": "2023-06-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%8A%E3%81%A8%E3%81%97%E3%82%82%E3%81%AE-single/1693543985"
+    }
+   ]
+  },
+  {
+   "title": "操り人形",
+   "kind": "Single",
+   "date": "2023-04-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%93%8D%E3%82%8A%E4%BA%BA%E5%BD%A2-single/1682440474"
+    }
+   ]
+  },
+  {
+   "title": "魔法がなくても",
+   "kind": "Single",
+   "date": "2023-03-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%AD%94%E6%B3%95%E3%81%8C%E3%81%AA%E3%81%8F%E3%81%A6%E3%82%82-single/1673734277"
+    }
+   ]
+  },
+  {
+   "title": "Oh My Little Girl (Street Cover Version)",
+   "kind": "Single",
+   "date": "2022-06-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/oh-my-little-girl-street-cover-version-single/1628328980"
+    }
+   ]
+  }
+ ],
  "links": [
   {
    "type": "x",
@@ -45,8 +160,72 @@
   {
    "type": "twitcasting",
    "url": "https://twitcasting.tv/aquachocolate_y"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1564038409"
   }
  ],
- "updated": "2026-12-22",
- "deezer_tried": "2026-12-22"
+ "updated": "2026-12-24",
+ "deezer_tried": "2026-12-22",
+ "tracks": {
+  "1883606043": [
+   "宝物",
+   "操り人形",
+   "おとしもの",
+   "向日葵",
+   "モノクローム",
+   "群青",
+   "アモ",
+   "太陽と月",
+   "spice",
+   "風の音を",
+   "カラフル",
+   "ユートピア"
+  ],
+  "1843778350": [
+   "spice"
+  ],
+  "1777909762": [
+   "カラフル"
+  ],
+  "1751861499": [
+   "モノクローム"
+  ],
+  "1752472222": [
+   "おとしもの piano version",
+   "魔法がなくても piano version",
+   "栞 piano version",
+   "モノクローム piano version",
+   "明日を好きになるための今日の僕の歌 piano version"
+  ],
+  "1709471047": [
+   "アモ"
+  ],
+  "1693543985": [
+   "おとしもの"
+  ],
+  "1682440474": [
+   "操り人形"
+  ],
+  "1673734277": [
+   "魔法がなくても",
+   "向日葵"
+  ],
+  "1628328980": [
+   "OH MY LITTLE GIRL (Street Cover ver.)"
+  ]
+ },
+ "album_names": {
+  "1883606043": "",
+  "1843778350": "",
+  "1777909762": "カラフル",
+  "1751861499": "モノクローム",
+  "1752472222": "",
+  "1709471047": "アモ",
+  "1693543985": "おとしもの",
+  "1682440474": "操り人形",
+  "1673734277": "魔法がなくても",
+  "1628328980": ""
+ }
 }

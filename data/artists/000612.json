@@ -69,5 +69,38 @@
   }
  ],
  "updated": "2026-12-24",
- "apple_tried": "2026-12-24"
+ "apple_tried": "2026-12-24",
+ "tracks": {
+  "1609023393": [
+   "I WOLF YOU",
+   "Summer Paradise",
+   "SPY",
+   "ダイキライダヨベイビーボーイ",
+   "夏の悪魔",
+   "Lonely Hungry",
+   "ほんとのさよなら",
+   "silent cry",
+   "DIAMOND GIRL",
+   "New color",
+   "蜜の味",
+   "ただいま",
+   "FIGHTING LOVE",
+   "Hold On, Pain Ends",
+   "Odore Groovy Night",
+   "一匹狼のうた"
+  ],
+  "1522628385": [
+   "FIGHTING LOVE",
+   "ダイキライダヨベイビーボーイ",
+   "ほんとのさよなら",
+   "fall down",
+   "DIAMOND GIRL",
+   "蜜の味"
+  ]
+ },
+ "album_names": {
+  "1609023393": "一匹狼の宴",
+  "1522628385": "おままごと日和"
+ },
+ "deezer_tried": "2026-12-24"
 }

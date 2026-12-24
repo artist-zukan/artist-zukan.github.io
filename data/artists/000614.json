@@ -12,10 +12,125 @@
  "added": "2026-12-24",
  "releases": [
   {
+   "title": "Our Lonely Hearts",
+   "kind": "Single",
+   "date": "2026-10-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/our-lonely-hearts-single/6814151472"
+    }
+   ]
+  },
+  {
+   "title": "Through the River",
+   "kind": "Single",
+   "date": "2026-08-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/through-the-river-single/6795873512"
+    }
+   ]
+  },
+  {
+   "title": "Your Light",
+   "kind": "Single",
+   "date": "2026-06-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/your-light-single/6774126590"
+    }
+   ]
+  },
+  {
+   "title": "I Cry",
+   "kind": "Single",
+   "date": "2025-06-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-cry-single/1814052181"
+    }
+   ]
+  },
+  {
+   "title": "Twenty Three",
+   "kind": "Single",
+   "date": "2024-04-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/twenty-three-single/1736365982"
+    }
+   ]
+  },
+  {
+   "title": "I Want It Now",
+   "kind": "Single",
+   "date": "2023-10-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-want-it-now-single/1710132799"
+    }
+   ]
+  },
+  {
+   "title": "Forever",
+   "kind": "Single",
+   "date": "2023-08-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/forever-single/1700938004"
+    }
+   ]
+  },
+  {
+   "title": "Back to Me",
+   "kind": "Single",
+   "date": "2022-03-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/back-to-me-single/1654479068"
+    }
+   ]
+  },
+  {
+   "title": "I'm Sorry",
+   "kind": "Single",
+   "date": "2021-11-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/im-sorry-single/1654476501"
+    }
+   ]
+  },
+  {
    "title": "“HIME”",
    "kind": "EP",
    "date": "2019-05-22",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hime/1458888579"
+    }
+   ]
+  },
+  {
+   "title": "What You Say",
+   "kind": "EP",
+   "date": "2018-07-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/what-you-say-ep/1397281512"
+    }
+   ]
   }
  ],
  "links": [
@@ -40,9 +155,90 @@
    "url": "https://www.youtube.com/@HOUSEOFMii"
   },
   {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1397281513"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/Mii_%28%E6%AD%8C%E6%89%8B%29"
   }
  ],
- "updated": "2026-12-24"
+ "updated": "2026-12-24",
+ "apple_tried": "2026-12-24",
+ "apple_ids": [
+  1397281513
+ ],
+ "tracks": {
+  "6814151472": [
+   "Lonely Hearts (Our Lonely Hearts)",
+   "Aitai (Cover by Mii)"
+  ],
+  "6795873512": [
+   "Through The River"
+  ],
+  "6774126590": [
+   "YOUR LIGHT"
+  ],
+  "1814052181": [
+   "I CRY"
+  ],
+  "1736365982": [
+   "Twenty Three"
+  ],
+  "1710132799": [
+   "I WANT IT NOW"
+  ],
+  "1700938004": [
+   "FOREVER"
+  ],
+  "1654479068": [
+   "back to me"
+  ],
+  "1654476501": [
+   "I'm sorry"
+  ],
+  "1458888579": [
+   "ベスティー #一生仲間",
+   "What You Say",
+   "YOUTH",
+   "キー ケース",
+   "Go Shawty",
+   "Don't You Worry 'Bout A Thing",
+   "\"HIME\""
+  ],
+  "1397281512": [
+   "What You Say",
+   "my castle",
+   "You Better Not...",
+   "What You Say (Instrumental)"
+  ]
+ },
+ "album_names": {
+  "6814151472": "",
+  "6795873512": "",
+  "6774126590": "",
+  "1814052181": "",
+  "1736365982": "",
+  "1710132799": "",
+  "1700938004": "",
+  "1654479068": "",
+  "1654476501": "",
+  "1458888579": "",
+  "1397281512": ""
+ },
+ "bands": [
+  {
+   "name": "Dancing Dolls",
+   "mbid": "b01636a8-3672-4134-ab96-75255b4a1f6b",
+   "member": true,
+   "ended": true
+  }
+ ],
+ "credits": {
+  "works": {},
+  "songs": {}
+ },
+ "credit_ids": {},
+ "credits_tried": "2026-12-24",
+ "deezer_tried": "2026-12-24"
 }

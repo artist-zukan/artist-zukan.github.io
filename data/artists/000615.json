@@ -12,28 +12,59 @@
  "added": "2026-12-24",
  "releases": [
   {
+   "title": "最後の恋",
+   "kind": "Single",
+   "date": "2013-03-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%9C%80%E5%BE%8C%E3%81%AE%E6%81%8B-single/610206306"
+    }
+   ]
+  },
+  {
    "title": "パノラマエール",
    "kind": "Album",
    "date": "2012-07-25",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%91%E3%83%8E%E3%83%A9%E3%83%9E%E3%82%A8%E3%83%BC%E3%83%AB/550949740"
+    }
+   ]
   },
   {
    "title": "春うららか",
    "kind": "Single",
    "date": "2012-04-18",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%98%A5%E3%81%86%E3%82%89%E3%82%89%E3%81%8B-single/514526490"
+    }
+   ]
   },
   {
    "title": "紅樹 nobumako no uta",
    "kind": "Album",
    "date": "2011-10-19",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%B4%85%E6%A8%B9-nobumako-no-uta/465608369"
+    }
+   ]
   },
   {
    "title": "新樹 nobumako no uta",
    "kind": "Album",
    "date": "2011-05-25",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%96%B0%E6%A8%B9-nobumako-no-uta/433115203"
+    }
+   ]
   },
   {
    "title": "nobumako standard",
@@ -54,9 +85,69 @@
    "url": "https://www.nobumako.com/"
   },
   {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/433115204"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E4%BF%A1%E6%94%BF%E8%AA%A0"
   }
  ],
- "updated": "2026-12-24"
+ "updated": "2026-12-24",
+ "apple_tried": "2026-12-24",
+ "apple_ids": [
+  433115204
+ ],
+ "tracks": {
+  "610206306": [
+   "最後の恋",
+   "スカイブルー",
+   "春うららか"
+  ],
+  "550949740": [
+   "春うららか",
+   "蒼の季節 (アルバムミックス)",
+   "真夏のモノローグ",
+   "パノラマエール",
+   "会いたいな… (アルバムミックス)",
+   "モノクロえがお",
+   "メロディー",
+   "未来",
+   "北野坂 (アルバムミックス)",
+   "しまウマうまうま",
+   "強く抱き合えば",
+   "声を聞かせて (アルバムバージョン)"
+  ],
+  "514526490": [
+   "春うららか",
+   "ハートビート",
+   "思い出は土の中に"
+  ],
+  "465608369": [
+   "会いたいな・・・",
+   "君と僕",
+   "北野坂",
+   "c'mooooooon!!",
+   "インナードライ",
+   "元気の素",
+   "ためらい"
+  ],
+  "433115203": [
+   "蒼の季節",
+   "アゲハ蝶",
+   "ルクス",
+   "一人じゃない",
+   "愛の病の君へ",
+   "声を聞かせて",
+   "スローライフ"
+  ]
+ },
+ "album_names": {
+  "610206306": "最後の恋",
+  "550949740": "パノラマエール",
+  "514526490": "春うららか",
+  "465608369": "紅樹 ~nobumako no uta~",
+  "433115203": "新樹 ~nobumako no uta~"
+ },
+ "deezer_tried": "2026-12-24"
 }

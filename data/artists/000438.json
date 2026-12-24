@@ -15,7 +15,15 @@
   },
   {
    "type": "youtube",
-   "url": "https://www.youtube.com/@seikamoka0623"
+   "url": "https://www.youtube.com/channel/UCpfUeEEc8BHrKy_S7j2056w"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/seikamoka"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@seika0623"
   }
  ],
  "fixed": {
@@ -29,14 +37,22 @@
    "url": "https://www.seikafukushima.jp/"
   },
   {
+   "type": "x",
+   "url": "https://x.com/seikamoka"
+  },
+  {
    "type": "instagram",
    "url": "https://www.instagram.com/seikamoka0623/"
   },
   {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@seika0623"
+  },
+  {
    "type": "youtube",
-   "url": "https://www.youtube.com/@seikamoka0623"
+   "url": "https://www.youtube.com/channel/UCpfUeEEc8BHrKy_S7j2056w"
   }
  ],
- "updated": "2026-12-20",
+ "updated": "2026-12-24",
  "deezer_tried": "2026-12-18"
 }

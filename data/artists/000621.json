@@ -15,7 +15,56 @@
    "title": "Wonder Tree",
    "kind": "Album",
    "date": "2026-10-28",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/wonder-tree/6822544022"
+    }
+   ]
+  },
+  {
+   "title": "In the silent woods",
+   "kind": "Single",
+   "date": "2026-10-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/in-the-silent-woods-single/6814319880"
+    }
+   ]
+  },
+  {
+   "title": "I see you (with Ohzora Kimishima)",
+   "kind": "Single",
+   "date": "2026-09-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-see-you-with-ohzora-kimishima-single/6805020940"
+    }
+   ]
+  },
+  {
+   "title": "Earth",
+   "kind": "Single",
+   "date": "2026-08-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/earth-single/6797458591"
+    }
+   ]
+  },
+  {
+   "title": "Moonlight",
+   "kind": "Single",
+   "date": "2025-06-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/moonlight-single/1819280451"
+    }
+   ]
   },
   {
    "title": "金星の声",
@@ -37,6 +86,28 @@
    ]
   },
   {
+   "title": "Kinsei No Koe",
+   "kind": "EP",
+   "date": "2024-07-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kinsei-no-koe-ep/1756723979"
+    }
+   ]
+  },
+  {
+   "title": "高井息吹と眠る星座 at Billboard Live (Live)",
+   "kind": "Album",
+   "date": "2023-12-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%AB%98%E4%BA%95%E6%81%AF%E5%90%B9%E3%81%A8%E7%9C%A0%E3%82%8B%E6%98%9F%E5%BA%A7-at-billboard-live-live/1719256589"
+    }
+   ]
+  },
+  {
    "title": "高井息吹と眠る星座 at Billboard LIVE",
    "kind": "Album",
    "date": "2023-12-22",
@@ -44,6 +115,17 @@
     {
      "type": "apple",
      "url": "https://music.apple.com/jp/album/1719256589"
+    }
+   ]
+  },
+  {
+   "title": "Starlight / Yoakemae",
+   "kind": "Single",
+   "date": "2023-07-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/starlight-yoakemae-single/1695699138"
     }
    ]
   },
@@ -78,10 +160,26 @@
    ]
   },
   {
+   "title": "欠片 / 瞼",
+   "kind": "Single",
+   "date": "2020-01-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%AC%A0%E7%89%87-%E7%9E%BC-single/1494556491"
+    }
+   ]
+  },
+  {
    "title": "世界の秘密",
    "kind": "Album",
    "date": "2017-12-20",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%B8%96%E7%95%8C%E3%81%AE%E7%A7%98%E5%AF%86/1317680431"
+    }
+   ]
   },
   {
    "title": "yoru wo koeru",
@@ -118,9 +216,141 @@
    "url": "https://open.spotify.com/artist/7zfwhvxWePJ4CqKqkbndML"
   },
   {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1172051130"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/12457456"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E4%BA%95%E6%81%AF%E5%90%B9"
   }
  ],
- "updated": "2026-12-24"
+ "updated": "2026-12-24",
+ "apple_tried": "2026-12-24",
+ "apple_ids": [
+  1172051130
+ ],
+ "tracks": {
+  "6822544022": [
+   "地球",
+   "Tick it, Tock it, Turn it True",
+   "ながれていくもの",
+   "circle",
+   "SPELL",
+   "メロー",
+   "little star",
+   "Seaside daydream",
+   "I see you (feat. 君島大空)",
+   "[undulate]",
+   "In the silent woods",
+   "Look closely, find it."
+  ],
+  "6814319880": [
+   "In the silent woods"
+  ],
+  "6805020940": [
+   "I see you (with 君島大空)"
+  ],
+  "6797458591": [
+   "地球"
+  ],
+  "1819280451": [
+   "moonlight"
+  ],
+  "1756723979": [
+   "-BORN-",
+   "tell me",
+   "プラタナス",
+   "金星の声",
+   "きこえる",
+   "ながれぼし"
+  ],
+  "1719256589": [
+   "Lullby (Short ver.) [Live]",
+   "skip girl (Live)",
+   "瞼 (Live)",
+   "幻のように (Live)",
+   "サリュ・ピエロ (Live)",
+   "呼吸 (Live)",
+   "掴めないもの (Live)",
+   "水中 (Live)",
+   "姿の行方 (Live)",
+   "LaLaLa-i (Live)",
+   "名前のない歌 (Live)",
+   "雨雫のワルツ (Live)",
+   "きりん座 (Live)",
+   "star light (Live)",
+   "夜明けまえ (Short ver.) [Live]",
+   "フィナーレ (Live)"
+  ],
+  "1695699138": [
+   "Starlight",
+   "夜明けまえ"
+  ],
+  "1664693357": [
+   "Lullaby",
+   "姿の行方",
+   "グッドバイ、グッドナイト",
+   "呼吸",
+   "名前のない歌",
+   "ピアノ"
+  ],
+  "1536526442": [
+   "-daydream-",
+   "瞼",
+   "幻のように",
+   "サリュ・ピエロ",
+   "ハローグッバイ",
+   "-in a dream-",
+   "万華鏡"
+  ],
+  "1494556491": [
+   "欠片",
+   "瞼"
+  ],
+  "1317680431": [
+   "うつくしい世界",
+   "Carnival",
+   "honey",
+   "saturday afternoon",
+   "marionette",
+   "LaLaLa-i",
+   "-水面",
+   "水中",
+   "青い夢",
+   "今日の秘密"
+  ],
+  "1236887626": [
+   "Wonder Land",
+   "雨雫のワルツ",
+   "きりん座",
+   "ゆらゆら",
+   "掴めないもの",
+   "フィナーレ",
+   "透明"
+  ]
+ },
+ "album_names": {
+  "6822544022": "",
+  "6814319880": "",
+  "6805020940": "I see you (with 君島大空)",
+  "6797458591": "地球",
+  "1819280451": "",
+  "1756723979": "金星の声",
+  "1719256589": "高井息吹と眠る星座 at Billboard Live (Live)",
+  "1695699138": "Starlight / 夜明けまえ",
+  "1664693357": "",
+  "1536526442": "",
+  "1494556491": "欠片 / 瞼",
+  "1317680431": "世界の秘密",
+  "1236887626": ""
+ },
+ "deezer_tried": "2026-12-24",
+ "deezer_id": 12457456,
+ "jp_titles": {
+  "2017-12-20": "世界の秘密"
+ }
 }

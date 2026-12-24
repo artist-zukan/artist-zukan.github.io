@@ -12,10 +12,114 @@
  "added": "2026-12-24",
  "releases": [
   {
+   "title": "Happy Happy",
+   "kind": "Single",
+   "date": "2026-05-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/happy-happy-single/6773880536"
+    }
+   ]
+  },
+  {
+   "title": "Sakuhinsyu2",
+   "kind": "Single",
+   "date": "2024-08-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sakuhinsyu2-single/1765685747"
+    }
+   ]
+  },
+  {
+   "title": "Snow Ballerina.",
+   "kind": "Single",
+   "date": "2024-07-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/snow-ballerina-single/1757811436"
+    }
+   ]
+  },
+  {
+   "title": "A Watch Just for You and Me",
+   "kind": "Single",
+   "date": "2024-06-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/a-watch-just-for-you-and-me-single/1752829179"
+    }
+   ]
+  },
+  {
+   "title": "Sakushika Koji Nishizaki Sakuhinsyu One",
+   "kind": "Single",
+   "date": "2023-10-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sakushika-koji-nishizaki-sakuhinsyu-one-single/1711204224"
+    }
+   ]
+  },
+  {
+   "title": "Ai Noyukue",
+   "kind": "Single",
+   "date": "2023-07-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ai-noyukue-single/1698533376"
+    }
+   ]
+  },
+  {
+   "title": "Ai Wa Owa Ranai",
+   "kind": "Single",
+   "date": "2023-06-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ai-wa-owa-ranai-single/1695178063"
+    }
+   ]
+  },
+  {
+   "title": "Natsunonamida",
+   "kind": "Single",
+   "date": "2023-06-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/natsunonamida-single/1690909735"
+    }
+   ]
+  },
+  {
    "title": "歌う理由",
    "kind": "EP",
    "date": "2022-05-04",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%AD%8C%E3%81%86%E7%90%86%E7%94%B1/1629839968"
+    }
+   ]
+  },
+  {
+   "title": "明日への道しるべ",
+   "kind": "EP",
+   "date": "2018-11-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%98%8E%E6%97%A5%E3%81%B8%E3%81%AE%E9%81%93%E3%81%97%E3%82%8B%E3%81%B9-ep/1629837468"
+    }
+   ]
   }
  ],
  "links": [
@@ -40,9 +144,89 @@
    "url": "https://www.youtube.com/channel/UCtzhrUqYh8mivsYtBM6o2AA"
   },
   {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1629837474"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/216352195"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%B9%B3%E5%8A%A0%E5%A5%88"
   }
  ],
- "updated": "2026-12-24"
+ "updated": "2026-12-24",
+ "apple_tried": "2026-12-24",
+ "apple_ids": [
+  1629837474
+ ],
+ "tracks": {
+  "6773880536": [
+   "Happy Happy"
+  ],
+  "1765685747": [
+   "雪のバレリーナ",
+   "僕と君だけの腕時計"
+  ],
+  "1757811436": [
+   "雪のバレリーナ"
+  ],
+  "1752829179": [
+   "僕と君だけの腕時計"
+  ],
+  "1711204224": [
+   "愛は終わらない",
+   "夏の涙",
+   "愛の行方"
+  ],
+  "1698533376": [
+   "愛の行方"
+  ],
+  "1695178063": [
+   "愛は終わらない"
+  ],
+  "1690909735": [
+   "夏の涙"
+  ],
+  "1629839968": [
+   "introduction",
+   "あなたがくれた愛",
+   "最高のプレゼント",
+   "君のグラスが溢れる前に",
+   "いたいいたいのとんでけ",
+   "JUMP&CLAP‼",
+   "歌う理由"
+  ],
+  "1629837468": [
+   "小さくて大きな足跡",
+   "ママになっていく",
+   "気が付けば",
+   "明日への道しるべ",
+   "パレット"
+  ]
+ },
+ "album_names": {
+  "6773880536": "",
+  "1765685747": "作品集2",
+  "1757811436": "雪のバレリーナ",
+  "1752829179": "僕と君だけの腕時計",
+  "1711204224": "作品集1",
+  "1698533376": "愛の行方",
+  "1695178063": "愛は終わらない",
+  "1690909735": "夏の涙",
+  "1629839968": "歌う理由",
+  "1629837468": "明日への道しるべ"
+ },
+ "bands": [],
+ "credits": {
+  "works": {},
+  "songs": {}
+ },
+ "credit_ids": {},
+ "credits_tried": "2026-12-24",
+ "deezer_tried": "2026-12-24",
+ "deezer_id": 216352195,
+ "jp_titles": {},
+ "icon": ""
 }

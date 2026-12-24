@@ -12,6 +12,215 @@
  "added": "2026-12-24",
  "releases": [
   {
+   "title": "Picture Window",
+   "kind": "Album",
+   "date": "2026-12-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/picture-window/6847418285"
+    }
+   ]
+  },
+  {
+   "title": "Country Town",
+   "kind": "Single",
+   "date": "2026-06-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/country-town-single/6779849081"
+    }
+   ]
+  },
+  {
+   "title": "90's Hit Number",
+   "kind": "Single",
+   "date": "2026-04-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/90s-hit-number-single/1892851857"
+    }
+   ]
+  },
+  {
+   "title": "Acoustic Denim 3",
+   "kind": "Album",
+   "date": "2025-10-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/acoustic-denim-3/1842265926"
+    }
+   ]
+  },
+  {
+   "title": "I Believe",
+   "kind": "Single",
+   "date": "2025-08-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-believe-single/1831167422"
+    }
+   ]
+  },
+  {
+   "title": "Beautiful Melodies",
+   "kind": "Single",
+   "date": "2025-05-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/beautiful-melodies-single/1815137869"
+    }
+   ]
+  },
+  {
+   "title": "Hello Myself",
+   "kind": "Single",
+   "date": "2025-04-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hello-myself-single/1805516898"
+    }
+   ]
+  },
+  {
+   "title": "Story",
+   "kind": "Single",
+   "date": "2024-10-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/story-single/1774375260"
+    }
+   ]
+  },
+  {
+   "title": "Acoustic Denim 2",
+   "kind": "Album",
+   "date": "2024-06-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/acoustic-denim-2/1754099888"
+    }
+   ]
+  },
+  {
+   "title": "Seven Colors (New Edition)",
+   "kind": "Single",
+   "date": "2023-12-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/seven-colors-new-edition-single/1722793187"
+    }
+   ]
+  },
+  {
+   "title": "Acoustic Denim",
+   "kind": "Album",
+   "date": "2023-07-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/acoustic-denim/1694706241"
+    }
+   ]
+  },
+  {
+   "title": "Dearest",
+   "kind": "Single",
+   "date": "2022-12-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dearest-single/1657312889"
+    }
+   ]
+  },
+  {
+   "title": "Dear Friend",
+   "kind": "Album",
+   "date": "2022-10-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dear-friend/1649289302"
+    }
+   ]
+  },
+  {
+   "title": "段々畑で恋の歌",
+   "kind": "Single",
+   "date": "2022-08-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%AE%B5%E3%80%85%E7%95%91%E3%81%A7%E6%81%8B%E3%81%AE%E6%AD%8C-single/1642609010"
+    }
+   ]
+  },
+  {
+   "title": "アインシュタインと浦島太郎",
+   "kind": "Single",
+   "date": "2022-06-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A2%E3%82%A4%E3%83%B3%E3%82%B7%E3%83%A5%E3%82%BF%E3%82%A4%E3%83%B3%E3%81%A8%E6%B5%A6%E5%B3%B6%E5%A4%AA%E9%83%8E-single/1630872690"
+    }
+   ]
+  },
+  {
+   "title": "Kafu Record 3",
+   "kind": "Album",
+   "date": "2021-11-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kafu-record-3/1780519246"
+    }
+   ]
+  },
+  {
+   "title": "Kafu Record 2",
+   "kind": "EP",
+   "date": "2018-03-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kafu-record-2-ep/1364822584"
+    }
+   ]
+  },
+  {
+   "title": "TRULY TRULY DO",
+   "kind": "Album",
+   "date": "2017-04-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/truly-truly-do/1489684040"
+    }
+   ]
+  },
+  {
+   "title": "君へのポエム",
+   "kind": "Album",
+   "date": "2015-02-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%90%9B%E3%81%B8%E3%81%AE%E3%83%9D%E3%82%A8%E3%83%A0/1490384011"
+    }
+   ]
+  },
+  {
    "title": "WONDERLAND",
    "kind": "Album",
    "date": "2013-11-06",
@@ -21,7 +230,12 @@
    "title": "PLANET",
    "kind": "Album",
    "date": "2011-11-11",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/planet/1492902302"
+    }
+   ]
   },
   {
    "title": "佐藤嘉風×作曲家・渡辺岳夫の世界",
@@ -33,13 +247,23 @@
    "title": "流々淡々",
    "kind": "Album",
    "date": "2007-10-17",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B5%81%E3%80%85%E6%B7%A1%E3%80%85/322781957"
+    }
+   ]
   },
   {
    "title": "SUGAR",
    "kind": "Album",
    "date": "2007-04-11",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sugar/255007666"
+    }
+   ]
   }
  ],
  "links": [
@@ -56,9 +280,242 @@
    "url": "https://www.instagram.com/kafu.satoh/"
   },
   {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/255007678"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E8%97%A4%E5%98%89%E9%A2%A8"
   }
  ],
- "updated": "2026-12-24"
+ "updated": "2026-12-24",
+ "apple_tried": "2026-12-24",
+ "apple_ids": [
+  255007678
+ ],
+ "tracks": {
+  "6847418285": [
+   "Dandanbatake de koi no uta",
+   "Uchiage hanabi",
+   "Honyasan e iko",
+   "Itsumono pace de",
+   "Late summer",
+   "Koibumi",
+   "Einstein to Urashimatarou",
+   "Tenkubashi",
+   "Faraway"
+  ],
+  "6779849081": [
+   "Country Town"
+  ],
+  "1892851857": [
+   "90's ヒットナンバー"
+  ],
+  "1842265926": [
+   "I Believe",
+   "ひと回り",
+   "Photograph",
+   "LOVE YOU",
+   "Hello Myself",
+   "ひっかき雲",
+   "A little happy",
+   "シーチキンブルース",
+   "Happy Birthday",
+   "Beautiful Melodies",
+   "君とゆけるなら"
+  ],
+  "1831167422": [
+   "I Believe"
+  ],
+  "1815137869": [
+   "Beautiful Melodies"
+  ],
+  "1805516898": [
+   "Hello Myself"
+  ],
+  "1774375260": [
+   "ひと回り"
+  ],
+  "1754099888": [
+   "打ち上げ花火",
+   "好きだよ",
+   "小さなハッピー",
+   "本屋さんへ行こう",
+   "横浜 Sunny day",
+   "みんな集まる四畳半",
+   "七色 (new edition)",
+   "ロケットブースター",
+   "ウェディング・ベルが聴こえる",
+   "素晴らしい未来"
+  ],
+  "1722793187": [
+   "七色 (new edition)"
+  ],
+  "1694706241": [
+   "アインシュタインと浦島太郎",
+   "愛しさだけで胸が痛いよ",
+   "線香花火",
+   "大切な人",
+   "いつものペースで",
+   "旅立つ君へ",
+   "段々畑で恋の歌",
+   "よく来てくれたね"
+  ],
+  "1657312889": [
+   "大切な人"
+  ],
+  "1649289302": [
+   "beautiful woman",
+   "dear friend",
+   "gogo no utakata",
+   "chillout mountain",
+   "uwa no sora",
+   "ama ga utai tsuzukeru",
+   "motomotone",
+   "quiet castle",
+   "hitorigoto",
+   "nightly music",
+   "magnolia",
+   "katasumi"
+  ],
+  "1642609010": [
+   "段々畑で恋の歌"
+  ],
+  "1630872690": [
+   "アインシュタインと浦島太郎"
+  ],
+  "1780519246": [
+   "Mr.Blackbird",
+   "レコードノイズ",
+   "毎夜",
+   "SWEET SWEET HOME",
+   "ご愛嬌で",
+   "オレンジジュース",
+   "恋文",
+   "黄昏ドッグラン",
+   "セツナシンドローム",
+   "前に前に",
+   "親友という言葉",
+   "FREE MIND",
+   "君の街へ"
+  ],
+  "1364822584": [
+   "カシューナッツ",
+   "首都高ジャム",
+   "もともとね",
+   "風が吹くままに",
+   "薄っぺらなラブソング",
+   "思い出の一両列車"
+  ],
+  "1489684040": [
+   "TRULY TRULY DO - Introduction -",
+   "Because Of You",
+   "Beautiflul Woman",
+   "Nightly Music",
+   "冗談じゃない",
+   "オレンジ色の夕焼け",
+   "CRAZY WORLD",
+   "恋ってむずかしい",
+   "Listen To Me",
+   "思い悩むのはもうやめた",
+   "5:00 AM",
+   "独り言",
+   "TRULY TRULY DO"
+  ],
+  "1490384011": [
+   "君へのポエム",
+   "リップクリーム",
+   "WHY NOT",
+   "若きあの頃",
+   "愛を君に",
+   "ムササビ",
+   "風吹けば",
+   "OH LOVE",
+   "YOU&I"
+  ],
+  "1492902302": [
+   "LONELY BOY",
+   "FEEL",
+   "ABC",
+   "IT’S TOO BAD",
+   "ヒリリ",
+   "魔法のオルゴール",
+   "かたすみ",
+   "かくれんぼ",
+   "それ以上に素敵な事なんてない",
+   "ALONE",
+   "大好きだよを届けましょう",
+   "きみがいたから"
+  ],
+  "322781957": [
+   "無花果の頃",
+   "FINE LINE",
+   "春酔",
+   "HEMPの夕刻",
+   "壁のらく書き",
+   "海鳥になって",
+   "七色",
+   "天空橋",
+   "上の空",
+   "僕、キャラメル",
+   "コオロギのシンフォニー",
+   "寂しさと同じ",
+   "MYSELF"
+  ],
+  "255007666": [
+   "右と左",
+   "Among the night",
+   "目覚め",
+   "真夜中のトロフィー",
+   "Rain",
+   "クロスワードパズル",
+   "午後のうたかた",
+   "やわらかな風"
+  ]
+ },
+ "album_names": {
+  "6847418285": "",
+  "6779849081": "",
+  "1892851857": "90's ヒットナンバー",
+  "1842265926": "",
+  "1831167422": "",
+  "1815137869": "",
+  "1805516898": "",
+  "1774375260": "ひと回り",
+  "1754099888": "",
+  "1722793187": "七色 (new edition)",
+  "1694706241": "",
+  "1657312889": "大切な人",
+  "1649289302": "",
+  "1642609010": "段々畑で恋の歌",
+  "1630872690": "アインシュタインと浦島太郎",
+  "1780519246": "",
+  "1364822584": "",
+  "1489684040": "",
+  "1490384011": "君へのポエム",
+  "1492902302": "",
+  "322781957": "流々淡々",
+  "255007666": ""
+ },
+ "bands": [
+  {
+   "name": "OCEANS",
+   "mbid": "7faa867a-6e0d-4173-a8d5-b193951163e6",
+   "member": true,
+   "ended": false
+  },
+  {
+   "name": "OCEANS",
+   "mbid": "7faa867a-6e0d-4173-a8d5-b193951163e6",
+   "member": true,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {},
+  "songs": {}
+ },
+ "credit_ids": {},
+ "credits_tried": "2026-12-24",
+ "deezer_tried": "2026-12-24"
 }
