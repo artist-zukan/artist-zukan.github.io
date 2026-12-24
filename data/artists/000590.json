@@ -12,6 +12,17 @@
  "added": "2026-12-22",
  "releases": [
   {
+   "title": "peşindeyim",
+   "kind": "Single",
+   "date": "2026-12-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/pe%C5%9Findeyim-single/6850293223"
+    }
+   ]
+  },
+  {
    "title": "bow wow (feat. pami)",
    "kind": "Single",
    "date": "2026-10-14",
@@ -851,6 +862,9 @@
   ],
   "1515663567": [
    "肺"
+  ],
+  "6850293223": [
+   "peşindeyim"
   ]
  },
  "album_names": {
@@ -885,7 +899,8 @@
   "1528145022": "潜在的MISTY",
   "1524917524": "",
   "1520519396": "水泡",
-  "1515663567": "肺"
+  "1515663567": "肺",
+  "6850293223": ""
  },
  "bands": [],
  "credits": {

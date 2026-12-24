@@ -1,0 +1,37 @@
+{
+ "id": 629,
+ "name": "柴田まゆみ",
+ "kana": null,
+ "roma": "Mayumi Shibata",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q48765482",
+ "mbid": "3f43a14f-fe02-4870-b18c-7b0b5fe5b764",
+ "added": "2026-12-25",
+ "releases": [
+  {
+   "title": "白いページの中に and more tracks",
+   "kind": "Album",
+   "date": "2004-12-16",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.teichiku.co.jp/pop_classic/artist/shibata/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/100056898384900"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E6%9F%B4%E7%94%B0%E3%81%BE%E3%82%86%E3%81%BF"
+  }
+ ],
+ "updated": "2026-12-25",
+ "apple_tried": "2026-12-25"
+}

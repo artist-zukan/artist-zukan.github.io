@@ -1,0 +1,727 @@
+{
+ "id": 636,
+ "name": "糸奇はな",
+ "kana": null,
+ "roma": "Itoki Hana",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q47465000",
+ "mbid": "b439ff60-518b-434d-9b6a-56cda5996700",
+ "added": "2026-12-25",
+ "releases": [
+  {
+   "title": "Fragments.",
+   "kind": "Album",
+   "date": "2026-06-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6FVT9SMTnYkSLlYblHHTyl"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0001767857/"
+    }
+   ]
+  },
+  {
+   "title": "Singing with Piano",
+   "kind": "Album",
+   "date": "2025-11-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0n0cp1oQEOdH8A0YFsAoZp"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1850867512"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/471818675"
+    }
+   ]
+  },
+  {
+   "title": "スリーマンス",
+   "kind": "Single",
+   "date": "2025-11-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B9%E3%83%AA%E3%83%BC%E3%83%9E%E3%83%B3%E3%82%B9-singing-with-piano-single/1846030889"
+    }
+   ]
+  },
+  {
+   "title": "Truth",
+   "kind": "Single",
+   "date": "2025-08-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6rMf6XtGwTzvKAgakB4vCl"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1831938014"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_kR8E7_YXKUkGQ22YHXQ99yl1L8ceiIuTA"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0FLQ56VXC"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/launch?target=album&item=mb0000000004987fe9&cc=JP&v=1"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/1f36327fde1093911390"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A1043348828/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000033/PA00199631-0-1/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/807584071"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/455154449"
+    }
+   ]
+  },
+  {
+   "title": "THE GREATEST LIVING SHOW",
+   "kind": "Single",
+   "date": "2023-03-31",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2N9F4BufajXY3H3bVVboo5"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1677274316"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/1062464811"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/282172546"
+    }
+   ]
+  },
+  {
+   "title": "夜明け",
+   "kind": "Single",
+   "date": "2023-03-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%9C%E6%98%8E%E3%81%91-single/1674981361"
+    }
+   ]
+  },
+  {
+   "title": "Skies Forever Blue",
+   "kind": "Single",
+   "date": "2022-10-31",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2ESbDkex59lIb7f7RyNRoU"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1652387835"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/371130087"
+    },
+    {
+     "type": "bandcamp",
+     "url": "https://110ki.bandcamp.com/album/skies-forever-blue"
+    }
+   ]
+  },
+  {
+   "title": "ぼくの死因",
+   "kind": "Single",
+   "date": "2021-03-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%BC%E3%81%8F%E3%81%AE%E6%AD%BB%E5%9B%A0-single/1557839965"
+    }
+   ]
+  },
+  {
+   "title": "リベラ",
+   "kind": "Single",
+   "date": "2020-11-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%AA%E3%83%99%E3%83%A9-single/1538705599"
+    }
+   ]
+  },
+  {
+   "title": "VOID",
+   "kind": "Album",
+   "date": "2020-01-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6rBdfiMrFMJPNYj5HFqNv5"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/void/1492436500"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0832PMJKR"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000033/A80250/"
+    }
+   ]
+  },
+  {
+   "title": "VOID II",
+   "kind": "EP",
+   "date": "2019-12-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/void-ii-ep/1490401640"
+    }
+   ]
+  },
+  {
+   "title": "VOID I",
+   "kind": "EP",
+   "date": "2019-10-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/void-i-ep/1482257345"
+    }
+   ]
+  },
+  {
+   "title": "SLEEP HOUSE",
+   "kind": "Album",
+   "date": "2018-11-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4VDxTXDmvZqc1fNfwpzpJR"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1440557273"
+    }
+   ]
+  },
+  {
+   "title": "PRAY",
+   "kind": "Album",
+   "date": "2018-08-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7xrkwmnnIQElbfn78wuHoi"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1418425430"
+    }
+   ]
+  },
+  {
+   "title": "Kimidenainonara",
+   "kind": "Single",
+   "date": "2018-07-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kimidenainonara-single/1405527475"
+    }
+   ]
+  },
+  {
+   "title": "KIRBY Inst Remixes",
+   "kind": "Album",
+   "date": "2018-04-18",
+   "links": [
+    {
+     "type": "bandcamp",
+     "url": "https://110ki.bandcamp.com/album/kirby-inst-remixes"
+    }
+   ]
+  },
+  {
+   "title": "環",
+   "kind": "Single",
+   "date": "2017-11-01",
+   "links": [
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2001096980/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VTCL-35264_F/"
+    }
+   ]
+  },
+  {
+   "title": "Cycle",
+   "kind": "EP",
+   "date": "2017-11-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cycle-ep/1297865208"
+    }
+   ]
+  },
+  {
+   "title": "ROLE PLAY",
+   "kind": "Single",
+   "date": "2017-02-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/role-play-ep/1440557236"
+    }
+   ]
+  },
+  {
+   "title": "Tainaidokei",
+   "kind": "Single",
+   "date": "2016-11-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tainaidokei-single/1440560017"
+    }
+   ]
+  },
+  {
+   "title": "Coin Song: Edgar & Sabin's Theme (remix)",
+   "kind": "Single",
+   "date": "2015-11-21",
+   "links": [
+    {
+     "type": "soundcloud",
+     "url": "https://soundcloud.com/it0ki/ff6vocal-covercoin-song-edgar-sabins-theme-remix"
+    }
+   ]
+  },
+  {
+   "title": "Home, Sweet Home / Pollyanna",
+   "kind": "Single",
+   "date": "2015-02-13",
+   "links": [
+    {
+     "type": "soundcloud",
+     "url": "https://soundcloud.com/it0ki/mother2-pollyannahomeswwet-home-ver"
+    }
+   ]
+  },
+  {
+   "title": "影 / Shadow (Piko Piko Sound)",
+   "kind": "Single",
+   "date": "2014-07-11",
+   "links": [
+    {
+     "type": "soundcloud",
+     "url": "https://soundcloud.com/it0ki/original-remake-shadow"
+    }
+   ]
+  },
+  {
+   "title": "F-L-O-W-E-R / 狂花水月 (カービィTDXアレンジ)",
+   "kind": "Single",
+   "date": "2014-05-26",
+   "links": [
+    {
+     "type": "soundcloud",
+     "url": "https://soundcloud.com/it0ki/kirbytdx-remixf-l-o-w-e-r-tdx"
+    }
+   ]
+  },
+  {
+   "title": "Queen Sectonia 1st phase クィン・セクトニア 一戦目 (カービィ トリプルデラックス)",
+   "kind": "Single",
+   "date": "2014-02-14",
+   "links": [
+    {
+     "type": "soundcloud",
+     "url": "https://soundcloud.com/it0ki/kirby-queen-sectonia-1st-phase"
+    }
+   ]
+  },
+  {
+   "title": "(Remix) X vs Zero (Megaman X5)",
+   "kind": "Single",
+   "date": "2013-12-23",
+   "links": [
+    {
+     "type": "soundcloud",
+     "url": "https://soundcloud.com/it0ki/remix-x-vs-zero-megaman-x5"
+    }
+   ]
+  },
+  {
+   "title": "''Popopo's'' Green Green's (Kirby)",
+   "kind": "Single",
+   "date": "2013-07-07",
+   "links": [
+    {
+     "type": "soundcloud",
+     "url": "https://soundcloud.com/it0ki/vacal-arrange-remix-popopos"
+    }
+   ]
+  },
+  {
+   "title": "We Miss You",
+   "kind": "Single",
+   "date": "2013-06-24",
+   "links": [
+    {
+     "type": "soundcloud",
+     "url": "https://soundcloud.com/it0ki/chiptune-vocal-cover-we-miss"
+    }
+   ]
+  },
+  {
+   "title": "(Remix) Vs. Drawcia Sorceress (Kirby Canvas Curse)",
+   "kind": "Single",
+   "date": "2013-02-28",
+   "links": [
+    {
+     "type": "soundcloud",
+     "url": "https://soundcloud.com/it0ki/remix-vs-drawcia-sorceress"
+    }
+   ]
+  },
+  {
+   "title": "(Vocal Arrange Remix) Rainbow Resort (Kirby)",
+   "kind": "Single",
+   "date": "2013-01-13",
+   "links": [
+    {
+     "type": "soundcloud",
+     "url": "https://soundcloud.com/it0ki/vocal-arrange-remix-rainbow"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02847347fb4bf22913a8569c53",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://110ki.com/"
+  },
+  {
+   "type": "official",
+   "url": "http://lnrxrnl.wixsite.com/it0ki"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/1t0lc1"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/it0ki/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UC7J1_onbpWeuQnejomUcqrw"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/0Ccg9TCjvlNqgpwmr4P5ko"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1297865209"
+  },
+  {
+   "type": "soundcloud",
+   "url": "https://soundcloud.com/it0ki"
+  },
+  {
+   "type": "bandcamp",
+   "url": "https://110ki.bandcamp.com/"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E7%B3%B8%E5%A5%87%E3%81%AF%E3%81%AA"
+  }
+ ],
+ "updated": "2026-12-25",
+ "tracks": {
+  "1850867512": [
+   "夜明け",
+   "ROLE PLAY - Singing with Piano -",
+   "スイッチ",
+   "わすれられぬ歌",
+   "COLD GHOST - Singing with Piano -",
+   "楽園消失",
+   "Skies Forever Blue - Singing with Piano -",
+   "スリーマンス",
+   "ぼくの死因",
+   "体内時計",
+   "夢日記"
+  ],
+  "1846030889": [
+   "スリーマンス"
+  ],
+  "1831938014": [
+   "Truth"
+  ],
+  "1677274316": [
+   "THE GREATEST LIVING SHOW"
+  ],
+  "1674981361": [
+   "夜明け"
+  ],
+  "1652387835": [],
+  "1557839965": [
+   "ぼくの死因"
+  ],
+  "1538705599": [
+   "リベラ"
+  ],
+  "1492436500": [
+   "悪魔とおどる",
+   "偶像",
+   "かそう",
+   "灰色の幻影",
+   "きみのいちばんになれないのなら",
+   "わすれられぬ歌",
+   "PLAY",
+   "COLD GHOST",
+   "shut down",
+   "スリーマンス",
+   "きみがいた",
+   "heartless",
+   "灰色の幻影(Live / Piano)"
+  ],
+  "1490401640": [
+   "PLAY",
+   "COLD GHOST",
+   "shut down",
+   "スリーマンス",
+   "きみがいた",
+   "heartless"
+  ],
+  "1482257345": [
+   "悪魔とおどる",
+   "偶像",
+   "かそう",
+   "灰色の幻影",
+   "きみのいちばんになれないのなら",
+   "わすれられぬ歌"
+  ],
+  "1440557273": [
+   "ちいさないのり",
+   "DO NOT DISTURB",
+   "Nightmare",
+   "Pillowman",
+   "READY",
+   "Lullaby",
+   "MY ROOM",
+   "LUNAR SIREN",
+   "SHUTTERED DOOR",
+   "MAGICAL PILLOW",
+   "SILENT TRAGEDY",
+   "wake up"
+  ],
+  "1418425430": [
+   "きみでないのなら",
+   "ROLE PLAY",
+   "74",
+   "Pillowman",
+   "A love suicide",
+   "環",
+   "不眠症ロンリーガール",
+   "忘却舞踏",
+   "四角い世界",
+   "Wither",
+   "体内時計",
+   "あこがれ"
+  ],
+  "1405527475": [
+   "きみでないのなら"
+  ],
+  "1297865208": [
+   "環",
+   "EYE",
+   "EYE Instrumental"
+  ],
+  "1440557236": [
+   "ROLE PLAY",
+   "Nightmare",
+   "RESET",
+   "パッチワーク"
+  ],
+  "1440560017": [
+   "体内時計",
+   "マジックミラー"
+  ]
+ },
+ "album_names": {
+  "1850867512": "",
+  "1846030889": "スリーマンス",
+  "1831938014": "",
+  "1677274316": "",
+  "1674981361": "夜明け",
+  "1652387835": "",
+  "1557839965": "ぼくの死因",
+  "1538705599": "リベラ",
+  "1492436500": "",
+  "1490401640": "",
+  "1482257345": "",
+  "1440557273": "",
+  "1418425430": "",
+  "1405527475": "きみでないのなら",
+  "1297865208": "環",
+  "1440557236": "",
+  "1440560017": "体内時計"
+ },
+ "bands": [
+  {
+   "name": "UNDERVEIL ALLSTARS",
+   "mbid": "0f36ea30-688d-40ed-84a8-e20931241229",
+   "member": true,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {},
+  "songs": {
+   "eye": {
+    "編曲": [
+     "kidlit"
+    ],
+    "作曲": [
+     "糸奇はな"
+    ],
+    "作詞": [
+     "糸奇はな"
+    ]
+   },
+   "74": {
+    "編曲": [
+     "Toby Fox",
+     "糸奇はな"
+    ],
+    "イラスト": [
+     "Bani-chan"
+    ]
+   },
+   "echoesofdetermination": {
+    "作曲": [
+     "Toby Fox"
+    ]
+   },
+   "offvocalskiesforeverblue": {
+    "作曲": [
+     "Toby Fox"
+    ],
+    "作詞": [
+     "Toby Fox"
+    ]
+   },
+   "truth": {
+    "編曲": [
+     "兼松衆"
+    ],
+    "作曲": [
+     "糸奇はな"
+    ],
+    "作詞": [
+     "糸奇はな"
+    ]
+   },
+   "iguessiminlove": {
+    "作曲": [
+     "Toby Fox"
+    ]
+   },
+   "eyeinstrumental": {
+    "編曲": [
+     "kidlit"
+    ],
+    "作曲": [
+     "糸奇はな"
+    ],
+    "作詞": [
+     "糸奇はな"
+    ]
+   },
+   "skiesforeverblue": {
+    "作曲": [
+     "Toby Fox"
+    ],
+    "作詞": [
+     "Toby Fox"
+    ]
+   },
+   "環cycle": {
+    "編曲": [
+     "吉良知彦",
+     "上野洋子"
+    ],
+    "作曲": [
+     "吉良知彦"
+    ],
+    "作詞": [
+     "小峰公子"
+    ]
+   },
+   "環cycletvedit": {
+    "作曲": [
+     "吉良知彦"
+    ],
+    "作詞": [
+     "小峰公子"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "kidlit": "8dee9e7c-f2c0-4bd1-8836-e12092455e64",
+  "糸奇はな": "b439ff60-518b-434d-9b6a-56cda5996700",
+  "Toby Fox": "1c26f82c-b35d-4c8e-a1f4-9c20747495c9",
+  "Bani-chan": "64b82322-f9d6-4991-acb8-9bda5623402d",
+  "兼松衆": "2180ab8c-094a-4f06-a3a5-df3b8a699d8b",
+  "吉良知彦": "fc8c5efe-1bc7-4e6b-991e-afaf11006c74",
+  "上野洋子": "bd987000-a1b2-42b2-9120-b3f16aedd3c0",
+  "小峰公子": "c918dd3d-4ec0-49f6-9fc6-01b847883bdd"
+ },
+ "credits_tried": "2026-12-25"
+}

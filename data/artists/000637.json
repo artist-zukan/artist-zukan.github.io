@@ -1,0 +1,1284 @@
+{
+ "id": 637,
+ "name": "奥井亜紀",
+ "kana": "おくい あき",
+ "roma": "Aki Okui",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "兵庫県",
+ "qid": "Q11445593",
+ "mbid": "08710500-0d21-43e2-a59d-83ec0ca1bfed",
+ "added": "2026-12-25",
+ "releases": [
+  {
+   "title": "Golden Best Aki Okui",
+   "kind": "Album",
+   "date": "2026-09-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/golden-best-aki-okui/6800981217"
+    }
+   ]
+  },
+  {
+   "title": "風夢記",
+   "kind": "Album",
+   "date": "2025-01-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/68gxRpdtYqK0IvIGbAi3vC"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1785810384"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/685047361"
+    }
+   ]
+  },
+  {
+   "title": "Kazamuki",
+   "kind": "Album",
+   "date": "2025-01-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kazamuki/1785810384"
+    }
+   ]
+  },
+  {
+   "title": "クリスマスのように",
+   "kind": "Single",
+   "date": "2024-12-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3d8JCV1GRlRyd1emg2zA4k"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1784069351"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0001278018/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/681148641"
+    }
+   ]
+  },
+  {
+   "title": "Like Christmas",
+   "kind": "Single",
+   "date": "2024-12-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/like-christmas-single/1784069351"
+    }
+   ]
+  },
+  {
+   "title": "伝言",
+   "kind": "Single",
+   "date": "2022-04-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4Z7djhXv1DOypxi6YzBp8r"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1614351425"
+    }
+   ]
+  },
+  {
+   "title": "つない手",
+   "kind": "Single",
+   "date": "2021-09-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3TkiTYhcx3Kdylt44x53ic"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1585137180"
+    }
+   ]
+  },
+  {
+   "title": "Wakaii",
+   "kind": "Single",
+   "date": "2020-10-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/27rd1wFzlY9ZPTfdGVZSrJ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1534080372"
+    }
+   ]
+  },
+  {
+   "title": "トロフィー(カラオケ)",
+   "kind": "Single",
+   "date": "2020-04-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%88%E3%83%AD%E3%83%95%E3%82%A3%E3%83%BC-%E3%82%AB%E3%83%A9%E3%82%AA%E3%82%B1-single/1534078781"
+    }
+   ]
+  },
+  {
+   "title": "トロフィー",
+   "kind": "Single",
+   "date": "2020-04-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/79Nznr1qZULIXNmDbrCrck"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1503485929"
+    }
+   ]
+  },
+  {
+   "title": "限りなき旅路",
+   "kind": "Single",
+   "date": "2020-02-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6MB3buhXeKSyAmNAV6VAVn"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1690176915"
+    }
+   ]
+  },
+  {
+   "title": "関西風",
+   "kind": "Single",
+   "date": "2019-12-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3EHX3SZOKq83RAHwuOatDP"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1488737638"
+    }
+   ]
+  },
+  {
+   "title": "Magical Circle",
+   "kind": "Single",
+   "date": "2017-11-15",
+   "links": []
+  },
+  {
+   "title": "プルメリア",
+   "kind": "Single",
+   "date": "2017-08-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0hTRv1YzTZU6VSCherZbSo"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1263779197"
+    }
+   ]
+  },
+  {
+   "title": "OPENER",
+   "kind": "Album",
+   "date": "2012-07-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/opener/543486295"
+    }
+   ]
+  },
+  {
+   "title": "心のファンファーレ(OPENER VER)",
+   "kind": "Single",
+   "date": "2012-07-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/542103366"
+    }
+   ]
+  },
+  {
+   "title": "カランドリエ",
+   "kind": "Single",
+   "date": "2012-05-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/524338458"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000066/ZMCZ-7836/"
+    }
+   ]
+  },
+  {
+   "title": "TVアニメ「黄昏乙女×アムネジア」エンディングテーマ「カランドリエ」",
+   "kind": "EP",
+   "date": "2012-05-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tv%E3%82%A2%E3%83%8B%E3%83%A1-%E9%BB%84%E6%98%8F%E4%B9%99%E5%A5%B3-%E3%82%A2%E3%83%A0%E3%83%8D%E3%82%B8%E3%82%A2-%E3%82%A8%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%86%E3%83%BC%E3%83%9E-%E3%82%AB%E3%83%A9%E3%83%B3%E3%83%89%E3%83%AA%E3%82%A8-ep/524338458"
+    }
+   ]
+  },
+  {
+   "title": "七色アーチ",
+   "kind": "Single",
+   "date": "2012-03-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%B8%83%E8%89%B2%E3%82%A2%E3%83%BC%E3%83%81-single/504249778"
+    }
+   ]
+  },
+  {
+   "title": "音海スイム",
+   "kind": "Album",
+   "date": "2008-04-23",
+   "links": []
+  },
+  {
+   "title": "DENIMUM",
+   "kind": "Album",
+   "date": "2007-08-29",
+   "links": []
+  },
+  {
+   "title": "青空の手紙",
+   "kind": "Album",
+   "date": "2007-04-18",
+   "links": []
+  },
+  {
+   "title": "pp (ピアニシモ)",
+   "kind": "EP",
+   "date": "2005-11-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/pp-%E3%83%94%E3%82%A2%E3%83%8B%E3%82%B7%E3%83%A2-ep/92959223"
+    }
+   ]
+  },
+  {
+   "title": "Cyclong",
+   "kind": "Album",
+   "date": "2004-11-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cyclong/128223652"
+    }
+   ]
+  },
+  {
+   "title": "月の繭",
+   "kind": "Single",
+   "date": "2000-02-04",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2LUayK6Fl8Jffkca2Bdiu2"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1690174769"
+    }
+   ]
+  },
+  {
+   "title": "Straw Color: Single Collection & More (International Version)",
+   "kind": "Album",
+   "date": "1997-09-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/straw-color-single-collection-more-international-version/1672280663"
+    }
+   ]
+  },
+  {
+   "title": "You're the only melody",
+   "kind": "Album",
+   "date": "1996-11-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/youre-the-only-melody/1672563613"
+    }
+   ]
+  },
+  {
+   "title": "Boys Be Brave ~少年よ勇気を持て~",
+   "kind": "Single",
+   "date": "1996-11-10",
+   "links": []
+  },
+  {
+   "title": "Boys Be Brave",
+   "kind": "Single",
+   "date": "1996-11-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/boys-be-brave-single/1672276037"
+    }
+   ]
+  },
+  {
+   "title": "Love & Love",
+   "kind": "Single",
+   "date": "1996-07-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-love-single/1672266472"
+    }
+   ]
+  },
+  {
+   "title": "Shiawase No Iro",
+   "kind": "Single",
+   "date": "1996-04-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shiawase-no-iro-single/1672276376"
+    }
+   ]
+  },
+  {
+   "title": "Voice of Hallelujah",
+   "kind": "Album",
+   "date": "1995-10-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/voice-of-hallelujah/1672282724"
+    }
+   ]
+  },
+  {
+   "title": "Yuki Usagi",
+   "kind": "Single",
+   "date": "1995-09-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yuki-usagi-single/1583786624"
+    }
+   ]
+  },
+  {
+   "title": "晴れてハレルヤ",
+   "kind": "Single",
+   "date": "1995-06-25",
+   "links": []
+  },
+  {
+   "title": "Harete Hareruya",
+   "kind": "Single",
+   "date": "1995-06-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/harete-hareruya-single/1583787472"
+    }
+   ]
+  },
+  {
+   "title": "Wind Climbing",
+   "kind": "Album",
+   "date": "1995-03-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/wind-climbing/1583956955"
+    }
+   ]
+  },
+  {
+   "title": "Nakumonka",
+   "kind": "Single",
+   "date": "1995-02-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nakumonka-single/1583786033"
+    }
+   ]
+  },
+  {
+   "title": "Wind Climbing: Kaze Ni Asobarete",
+   "kind": "Single",
+   "date": "1994-11-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/wind-climbing-kaze-ni-asobarete-single/1583788199"
+    }
+   ]
+  },
+  {
+   "title": "Wind Climbing 〜風にあそばれて〜",
+   "kind": "Single",
+   "date": "1994-11-10",
+   "links": []
+  },
+  {
+   "title": "LOST MELODIES",
+   "kind": "Album",
+   "date": "1994-04-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lost-melodies/1583958513"
+    }
+   ]
+  },
+  {
+   "title": "銀のスプーンで",
+   "kind": "Single",
+   "date": "1993-11-28",
+   "links": []
+  },
+  {
+   "title": "Gin No Spoon De",
+   "kind": "Single",
+   "date": "1993-11-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/gin-no-spoon-de-single/1583781384"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051743cc5f46af5daa7c273bd87cb",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.okuiaki.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/aikioku"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/akiokui/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/okuiaki"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCwuaxsKnFmwICYMXus9oGTg"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/5V9gHCDTCN8JXJo0g9FXjy"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/92958241"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A5%A5%E4%BA%95%E4%BA%9C%E7%B4%80"
+  }
+ ],
+ "updated": "2026-12-25",
+ "tracks": {
+  "6800981217": [
+   "銀のスプーンで (2026 Remaster)",
+   "もう何にもいらない (2026 Remaster)",
+   "Wind Climbing ～風にあそばれて～ (Single Version) [2026 Remaster]",
+   "愛はかける (2026 Remaster)",
+   "泣くもんか (2026 Remaster)",
+   "あしかになってしまいたい (2026 Remaster)",
+   "晴れてハレルヤ (Single Version) [2026 Remaster]",
+   "あなたに会いにいこう (2026 Remaster)",
+   "ゆきうさぎ (Single Mix) [2026 Remaster]",
+   "夢の帆船 (2026 Remaster)",
+   "しあわせのいろ (Single Version) [2026 Remaster]",
+   "風になりたい (Single Version) [2026 Remaster]",
+   "Love & Love (2026 Remaster)",
+   "勝子の就職物語 (2026 Remaster)",
+   "BOYS BE BRAVE ～少年よ勇気を持て～ (Single Version) [2026 Remaster]",
+   "魔法の呪文 (2026 Remaster)"
+  ],
+  "1785810384": [
+   "GOODHELLO",
+   "ポートレート",
+   "軌跡",
+   "ナツノックロック",
+   "北風トランペット",
+   "ソンブレラ",
+   "インヌコナサカス",
+   "レインボーロール",
+   "コール",
+   "蒼思蒼愛",
+   "ソングバード",
+   "クリスマスのように"
+  ],
+  "1784069351": [
+   "クリスマスのように"
+  ],
+  "1614351425": [
+   "伝言",
+   "伝言(カラオケ)"
+  ],
+  "1585137180": [
+   "つない手",
+   "つない手(カラオケ)"
+  ],
+  "1534080372": [
+   "Wakaii",
+   "Wakaii(カラオケ)"
+  ],
+  "1534078781": [
+   "トロフィー(カラオケ)"
+  ],
+  "1503485929": [
+   "トロフィー"
+  ],
+  "1690176915": [
+   "限りなき旅路"
+  ],
+  "1488737638": [
+   "関西風",
+   "関西風(カラオケ)"
+  ],
+  "1263779197": [
+   "プルメリア"
+  ],
+  "543486295": [
+   "インタビュー",
+   "カランドリエ",
+   "怪盗ラヴミー",
+   "ミサイル",
+   "窓",
+   "粒星"
+  ],
+  "542103366": [
+   "心のファンファーレ(OPENER VER)"
+  ],
+  "524338458": [
+   "カランドリエ",
+   "粒星",
+   "カランドリエ (Instrumental)",
+   "粒星 (Instrumental)"
+  ],
+  "504249778": [
+   "七色アーチ"
+  ],
+  "92959223": [
+   "pp - ピアニシモ",
+   "デッサン",
+   "Bloomer"
+  ],
+  "128223652": [
+   "スケアクロウソング",
+   "DENIMUM",
+   "ラヴレター",
+   "目黒川",
+   "cyclong",
+   "cocoroto",
+   "レスキュー",
+   "Desert",
+   "二人の林檎"
+  ],
+  "1690174769": [
+   "月の繭"
+  ],
+  "1672280663": [
+   "Love & Love",
+   "Wind Climbing ～風にあそばれて～ (Single Version)",
+   "ゆきうさぎ (Single Mix)",
+   "BOYS BE BRAVE ～少年よ勇気を持て～ (Single Version)",
+   "銀のスプーンで",
+   "晴れてハレルヤ (Single Version)",
+   "泣くもんか",
+   "しあわせのいろ (Single Version)",
+   "Lost Melodies",
+   "あなたに会いにいこう",
+   "Close to the sky"
+  ],
+  "1672563613": [
+   "グーグー・ア・ガーガー",
+   "Boys Be Brave ～少年よ勇気を持て～",
+   "魔法の呪文",
+   "勝子の就職物語",
+   "しあわせのいろ",
+   "春水面",
+   "You're the only melody",
+   "Love & Love",
+   "Lonely Wolf \"Worry\" ～ウォリーという名のオオカミ～",
+   "風天"
+  ],
+  "1672276037": [
+   "BOYS BE BRAVE ～少年よ勇気を持て～ (Single Version)",
+   "魔法の呪文",
+   "BOYS BE BRAVE ～少年よ勇気を持て～ (Instrumental)"
+  ],
+  "1672266472": [
+   "Love & Love",
+   "勝子の就職物語",
+   "Love & Love (Instrumental)"
+  ],
+  "1672276376": [
+   "しあわせのいろ (Single Version)",
+   "風になりたい (Single Version)",
+   "しあわせのいろ (Instrumental)"
+  ],
+  "1672282724": [
+   "allelujah",
+   "つよくなりたい",
+   "Lovin' you",
+   "勇気の鐘～晴れてハレルヤII～",
+   "ゆきうさぎ",
+   "friends",
+   "晴れてハレルヤ",
+   "The Day After",
+   "夢の帆船",
+   "Tag tea",
+   "Pray snow"
+  ],
+  "1583786624": [
+   "ゆきうさぎ (Single Mix)",
+   "夢の帆船",
+   "ゆきうさぎ (Instrumental)"
+  ],
+  "1583787472": [
+   "晴れてハレルヤ (Single Version)",
+   "あなたに会いにいこう",
+   "晴れてハレルヤ (Instrumental)"
+  ],
+  "1583956955": [
+   "Speed of love",
+   "泣くもんか",
+   "Win Win Wind",
+   "夏予報",
+   "風になりたい",
+   "あしかになってしまいたい",
+   "フィーヨルディー (北の港に住む精霊)",
+   "Wind Climbing ～風にあそばれて～",
+   "愛はかける",
+   "三日月夜",
+   "夕映えにゴスペル"
+  ],
+  "1583786033": [
+   "泣くもんか",
+   "あしかになってしまいたい",
+   "泣くもんか (Instrumental)"
+  ],
+  "1583788199": [
+   "Wind Climbing ～風にあそばれて～",
+   "愛はかける",
+   "Wind Climbing ～風にあそばれて～ (Instrumental)"
+  ],
+  "1583958513": [
+   "銀のスプーンで",
+   "I'm Free",
+   "Close to the sky",
+   "I LOVE YOU",
+   "TAKE OFF",
+   "0.99",
+   "もう何にもいらない",
+   "幸せのつくりかた",
+   "はじめの一歩",
+   "Lost Melodies"
+  ],
+  "1583781384": [
+   "銀のスプーンで",
+   "もう何にもいらない",
+   "銀のスプーンで (Instrumental)"
+  ]
+ },
+ "album_names": {
+  "6800981217": "ゴールデン☆ベスト 奥井亜紀",
+  "1785810384": "風夢記",
+  "1784069351": "クリスマスのように",
+  "1614351425": "伝言",
+  "1585137180": "つない手",
+  "1534080372": "",
+  "1534078781": "トロフィー(カラオケ)",
+  "1503485929": "トロフィー",
+  "1690176915": "限りなき旅路",
+  "1488737638": "関西風",
+  "1263779197": "プルメリア",
+  "543486295": "",
+  "542103366": "心のファンファーレ(OPENER VER)",
+  "524338458": "TVアニメ「黄昏乙女×アムネジア」エンディングテーマ「カランドリエ」",
+  "504249778": "七色アーチ",
+  "92959223": "pp (ピアニシモ)",
+  "128223652": "",
+  "1690174769": "月の繭",
+  "1672280663": "Straw Color -シングルコレクション&モア",
+  "1672563613": "",
+  "1672276037": "BOYS BE BRAVE ～少年よ勇気を持て～",
+  "1672266472": "",
+  "1672276376": "しあわせのいろ",
+  "1672282724": "",
+  "1583786624": "ゆきうさぎ",
+  "1583787472": "晴れてハレルヤ",
+  "1583956955": "",
+  "1583786033": "泣くもんか",
+  "1583788199": "Wind Climbing ～風にあそばれて～",
+  "1583958513": "",
+  "1583781384": "銀のスプーンで"
+ },
+ "bands": [
+  {
+   "name": "ポケモンBW合唱団",
+   "mbid": "b0ea90d2-a82a-4a4d-86f3-cda5b66cafc7",
+   "member": true,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {
+   "voiceofhallelujah": {
+    "デザイン": [
+     "春田秀桂"
+    ],
+    "マスタリング": [
+     "保坂弘幸"
+    ],
+    "写真": [
+     "田村仁"
+    ]
+   }
+  },
+  "songs": {
+   "lovinyou": {
+    "エンジニア": [
+     "早野利宏",
+     "小寺秀樹",
+     "酒井崇裕",
+     "杉原泰三",
+     "高橋尚也",
+     "渡辺修一",
+     "依田慶子"
+    ],
+    "ミックス": [
+     "伊藤圭一"
+    ],
+    "録音": [
+     "伊藤圭一",
+     "鈴木智文",
+     "田村誠",
+     "梅津達男"
+    ]
+   },
+   "とまりぎ": {
+    "作曲": [
+     "村下孝蔵"
+    ],
+    "作詞": [
+     "村下孝蔵"
+    ]
+   },
+   "friends": {
+    "エンジニア": [
+     "早野利宏",
+     "小寺秀樹",
+     "酒井崇裕",
+     "杉原泰三",
+     "高橋尚也",
+     "渡辺修一",
+     "依田慶子"
+    ],
+    "ミックス": [
+     "田村誠"
+    ],
+    "録音": [
+     "伊藤圭一",
+     "鈴木智文",
+     "田村誠",
+     "梅津達男"
+    ]
+   },
+   "windclimbing風にあそばれてオリジナルカラオケ": {
+    "編曲": [
+     "小野寺明敏"
+    ],
+    "作曲": [
+     "奥井亜紀"
+    ],
+    "作詞": [
+     "奥井亜紀"
+    ]
+   },
+   "windclimbing風にあそばれて": {
+    "作曲": [
+     "奥井亜紀"
+    ],
+    "作詞": [
+     "奥井亜紀"
+    ],
+    "編曲": [
+     "小野寺明敏"
+    ]
+   },
+   "thousandnights": {
+    "編曲": [
+     "Kanki"
+    ],
+    "作曲": [
+     "高山みなみ"
+    ],
+    "作詞": [
+     "永野椎菜"
+    ]
+   },
+   "勇気の鐘晴れてハレルヤii": {
+    "エンジニア": [
+     "早野利宏",
+     "小寺秀樹",
+     "酒井崇裕",
+     "杉原泰三",
+     "高橋尚也",
+     "渡辺修一",
+     "依田慶子"
+    ],
+    "ミックス": [
+     "田村誠"
+    ],
+    "録音": [
+     "伊藤圭一",
+     "鈴木智文",
+     "田村誠",
+     "梅津達男"
+    ],
+    "作曲": [
+     "奥井亜紀"
+    ],
+    "作詞": [
+     "奥井亜紀"
+    ]
+   },
+   "allelujah": {
+    "エンジニア": [
+     "早野利宏",
+     "小寺秀樹",
+     "酒井崇裕",
+     "杉原泰三",
+     "高橋尚也",
+     "渡辺修一",
+     "依田慶子"
+    ],
+    "ミックス": [
+     "田村誠"
+    ],
+    "録音": [
+     "伊藤圭一",
+     "鈴木智文",
+     "田村誠",
+     "梅津達男"
+    ],
+    "作曲": [
+     "奥井亜紀"
+    ],
+    "作詞": [
+     "奥井亜紀",
+     "西東レモン"
+    ]
+   },
+   "praysnow": {
+    "エンジニア": [
+     "早野利宏",
+     "小寺秀樹",
+     "酒井崇裕",
+     "杉原泰三",
+     "高橋尚也",
+     "渡辺修一",
+     "依田慶子"
+    ],
+    "ミックス": [
+     "伊藤圭一"
+    ],
+    "録音": [
+     "伊藤圭一",
+     "鈴木智文",
+     "田村誠",
+     "梅津達男"
+    ]
+   },
+   "アヤノの幸福理論": {
+    "作曲": [
+     "じん"
+    ],
+    "作詞": [
+     "じん"
+    ]
+   },
+   "つよくなりたい": {
+    "エンジニア": [
+     "早野利宏",
+     "小寺秀樹",
+     "酒井崇裕",
+     "杉原泰三",
+     "高橋尚也",
+     "渡辺修一",
+     "依田慶子"
+    ],
+    "ミックス": [
+     "田村誠"
+    ],
+    "録音": [
+     "伊藤圭一",
+     "鈴木智文",
+     "田村誠",
+     "梅津達男"
+    ]
+   },
+   "七色アーチ": {
+    "編曲": [
+     "後藤康二"
+    ],
+    "作曲": [
+     "江崎とし子"
+    ],
+    "作詞": [
+     "ピカチュウPJ-2012"
+    ]
+   },
+   "プルメリア": {
+    "編曲": [
+     "ANANT-GARDE EYES"
+    ],
+    "作曲": [
+     "じん"
+    ],
+    "作詞": [
+     "じん"
+    ]
+   },
+   "tagtea": {
+    "エンジニア": [
+     "早野利宏",
+     "小寺秀樹",
+     "酒井崇裕",
+     "杉原泰三",
+     "高橋尚也",
+     "渡辺修一",
+     "依田慶子"
+    ],
+    "ミックス": [
+     "田村誠"
+    ],
+    "録音": [
+     "伊藤圭一",
+     "鈴木智文",
+     "田村誠",
+     "梅津達男"
+    ]
+   },
+   "カランドリエ": {
+    "編曲": [
+     "後藤康二"
+    ],
+    "作曲": [
+     "田代智一"
+    ],
+    "作詞": [
+     "奥井亜紀"
+    ]
+   },
+   "あなたに会いにいこう": {
+    "編曲": [
+     "小野寺明敏"
+    ],
+    "作曲": [
+     "奥井亜紀"
+    ],
+    "作詞": [
+     "奥井亜紀"
+    ]
+   },
+   "thedayafter": {
+    "エンジニア": [
+     "早野利宏",
+     "小寺秀樹",
+     "酒井崇裕",
+     "杉原泰三",
+     "高橋尚也",
+     "渡辺修一",
+     "依田慶子"
+    ],
+    "ミックス": [
+     "田村誠"
+    ],
+    "録音": [
+     "伊藤圭一",
+     "鈴木智文",
+     "田村誠",
+     "梅津達男"
+    ]
+   },
+   "ゆきうさぎ": {
+    "エンジニア": [
+     "早野利宏",
+     "小寺秀樹",
+     "酒井崇裕",
+     "杉原泰三",
+     "高橋尚也",
+     "渡辺修一",
+     "依田慶子"
+    ],
+    "ミックス": [
+     "鈴木智文"
+    ],
+    "録音": [
+     "伊藤圭一",
+     "鈴木智文",
+     "田村誠",
+     "梅津達男"
+    ]
+   },
+   "カランドリエカラオケ": {
+    "編曲": [
+     "後藤康二"
+    ],
+    "作曲": [
+     "田代智一"
+    ],
+    "作詞": [
+     "奥井亜紀"
+    ]
+   },
+   "windclimbing風にあそばれてstud10io5reanimationremix": {
+    "作曲": [
+     "奥井亜紀"
+    ],
+    "作詞": [
+     "奥井亜紀"
+    ]
+   },
+   "心のファンファーレオリジナルカラオケ": {
+    "作曲": [
+     "田代智一"
+    ],
+    "作詞": [
+     "BWプロジェクト"
+    ]
+   },
+   "晴れてハレルヤalbumversion": {
+    "エンジニア": [
+     "早野利宏",
+     "小寺秀樹",
+     "酒井崇裕",
+     "杉原泰三",
+     "高橋尚也",
+     "渡辺修一",
+     "依田慶子"
+    ],
+    "ミックス": [
+     "田村誠"
+    ],
+    "録音": [
+     "伊藤圭一",
+     "鈴木智文",
+     "田村誠",
+     "梅津達男"
+    ],
+    "作曲": [
+     "奥井亜紀"
+    ],
+    "作詞": [
+     "奥井亜紀"
+    ]
+   },
+   "心のファンファーレ": {
+    "編曲": [
+     "後藤康二"
+    ],
+    "作曲": [
+     "田代智一"
+    ],
+    "作詞": [
+     "BWプロジェクト"
+    ]
+   },
+   "限りなき旅路": {
+    "編曲": [
+     "菅野よう子"
+    ],
+    "作曲": [
+     "菅野よう子"
+    ],
+    "作詞": [
+     "C.Piece"
+    ]
+   },
+   "晴れてハレルヤ": {
+    "作曲": [
+     "奥井亜紀"
+    ],
+    "作詞": [
+     "奥井亜紀"
+    ],
+    "編曲": [
+     "小野寺明敏"
+    ]
+   },
+   "粒星": {
+    "編曲": [
+     "深澤秀行"
+    ],
+    "作曲": [
+     "奥井亜紀"
+    ],
+    "作詞": [
+     "奥井亜紀"
+    ]
+   },
+   "夢の帆船": {
+    "エンジニア": [
+     "早野利宏",
+     "小寺秀樹",
+     "酒井崇裕",
+     "杉原泰三",
+     "高橋尚也",
+     "渡辺修一",
+     "依田慶子"
+    ],
+    "ミックス": [
+     "田村誠"
+    ],
+    "録音": [
+     "伊藤圭一",
+     "鈴木智文",
+     "田村誠",
+     "梅津達男"
+    ]
+   },
+   "群青レイン": {
+    "作曲": [
+     "じん"
+    ],
+    "作詞": [
+     "じん"
+    ]
+   },
+   "粒星カラオケ": {
+    "編曲": [
+     "深澤秀行"
+    ],
+    "作曲": [
+     "奥井亜紀"
+    ],
+    "作詞": [
+     "奥井亜紀"
+    ]
+   },
+   "晴れてハレルヤオリジナルカラオケ": {
+    "編曲": [
+     "小野寺明敏"
+    ],
+    "作曲": [
+     "奥井亜紀"
+    ],
+    "作詞": [
+     "奥井亜紀"
+    ]
+   },
+   "月の繭": {
+    "編曲": [
+     "菅野よう子"
+    ],
+    "作曲": [
+     "菅野よう子"
+    ],
+    "作詞": [
+     "井荻麟"
+    ]
+   },
+   "愛はかける": {
+    "編曲": [
+     "小野寺明敏"
+    ],
+    "作曲": [
+     "奥井亜紀"
+    ],
+    "作詞": [
+     "奥井亜紀"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "春田秀桂": "11045068-08a5-48f1-8630-952d59ace486",
+  "保坂弘幸": "57846a30-7fd2-48e9-bf32-1564a5de373d",
+  "田村仁": "371c3053-59e7-4c43-86ca-8b385fc53754",
+  "早野利宏": "967ad4a6-6a34-470b-a8e2-14045bd7db3d",
+  "小寺秀樹": "1e297f5d-57a0-4aff-b30d-62e482342292",
+  "酒井崇裕": "242e545a-0248-46fe-ba8d-326ecce6ee18",
+  "杉原泰三": "f1b167ae-da8d-4e37-a1f1-d1a05d05f5a9",
+  "高橋尚也": "6ce47824-4a05-46f2-a740-d39e5f76992d",
+  "渡辺修一": "5c42f4d7-315f-4630-baad-d90a62c911e6",
+  "依田慶子": "3b2f5015-1443-4355-9809-90657d092c03",
+  "伊藤圭一": "a5e1c139-42ba-44bc-9019-6d8121443a50",
+  "鈴木智文": "ed7ddfcd-1cc0-4a97-bf4c-0b5bf165220c",
+  "田村誠": "7e6d6a8d-d106-4030-ad60-4bacba428f89",
+  "梅津達男": "b535f8a8-a161-43a8-903b-3cf0a6ddf33a",
+  "村下孝蔵": "6eb08ad8-4d22-4fa2-9291-db5892caa9c0",
+  "小野寺明敏": "3dc390e7-8220-4104-a272-395bdbcf7763",
+  "奥井亜紀": "08710500-0d21-43e2-a59d-83ec0ca1bfed",
+  "Kanki": "e95e4056-a364-4812-8c18-8a66b0fc728c",
+  "高山みなみ": "8bf1cf1d-4e65-4ff7-aea8-f0d412674e7f",
+  "永野椎菜": "452a7229-cee1-4d3a-a50a-47219e00f00d",
+  "西東レモン": "0fbaed50-de8f-43af-a26b-7a789f08552f",
+  "じん": "6aaeb333-31bd-42e8-af37-5516a9d5797f",
+  "後藤康二": "1780f2ed-1500-4262-ba20-8f426559954c",
+  "江崎とし子": "26aba375-e84c-44ca-a341-5b76af754522",
+  "ピカチュウPJ-2012": "29c277c7-0979-44bd-89ff-40145b796121",
+  "ANANT-GARDE EYES": "ebe07b92-fa87-42a3-adb1-9ebb1fb43cc5",
+  "田代智一": "05143a28-41be-4e8a-9055-7c06a2e31d4c",
+  "BWプロジェクト": "53181572-ebd3-44b4-94a1-8bc48550cb7f",
+  "菅野よう子": "5ffb73c0-b739-4231-ba22-f8d361be1d45",
+  "C.Piece": "aedc33ce-16f0-468b-9ba8-e7a29ba54bf2",
+  "深澤秀行": "84c2a1ee-f797-4760-a0d2-b20f608911a6",
+  "井荻麟": "7fe08d2a-99e4-4395-8825-5653079876ab"
+ },
+ "credits_tried": "2026-12-25"
+}

@@ -1,0 +1,129 @@
+{
+ "id": 623,
+ "name": "佐田玲子",
+ "kana": "さだ れいこ",
+ "roma": "Reiko Sada",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "長崎県",
+ "qid": "Q11383367",
+ "mbid": "30cb10a2-7219-4153-9b8d-3a3d240648ff",
+ "added": "2026-12-25",
+ "releases": [
+  {
+   "title": "彼方より",
+   "kind": "Album",
+   "date": "2013-01-23",
+   "links": []
+  },
+  {
+   "title": "クリスマスコンサート2009 奇跡",
+   "kind": "Album",
+   "date": "2010-06-30",
+   "links": []
+  },
+  {
+   "title": "Old Friends",
+   "kind": "Album",
+   "date": "2009-06-24",
+   "links": []
+  },
+  {
+   "title": "クリスマスコンサート2007 夢工房",
+   "kind": "Album",
+   "date": "2008-05-08",
+   "links": []
+  },
+  {
+   "title": "アヴェ・マリア〜子供たちのために〜",
+   "kind": "Album",
+   "date": "2007-12-05",
+   "links": []
+  },
+  {
+   "title": "クリスマスコンサート2006 プレゼント",
+   "kind": "Album",
+   "date": "2007-11-07",
+   "links": []
+  },
+  {
+   "title": "クリスマスコンサート2005 \"Time Limit Bottle\"",
+   "kind": "Album",
+   "date": "2006-05-01",
+   "links": []
+  },
+  {
+   "title": "約束 クリスマスコンサート2004",
+   "kind": "Album",
+   "date": "2005-05-01",
+   "links": []
+  },
+  {
+   "title": "佐田玲子 ゴールデン☆ベスト",
+   "kind": "Album",
+   "date": "2004-08-04",
+   "links": []
+  },
+  {
+   "title": "風待ち",
+   "kind": "Album",
+   "date": "2001-09-21",
+   "links": []
+  },
+  {
+   "title": "ゴールデンJポップ〜ザ・ベスト",
+   "kind": "Album",
+   "date": "1999-05-21",
+   "links": []
+  },
+  {
+   "title": "君に幸あれ/好いと",
+   "kind": "Single",
+   "date": "1997-06-21",
+   "links": []
+  },
+  {
+   "title": "あなたの唄になりたい",
+   "kind": "Album",
+   "date": "1997-05-21",
+   "links": []
+  },
+  {
+   "title": "本当は泣きたいのに",
+   "kind": "Album",
+   "date": "1992-02-21",
+   "links": []
+  },
+  {
+   "title": "帰りたい場所/夢はまだ平気ですか",
+   "kind": "Single",
+   "date": "",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.reikoland.com/"
+  },
+  {
+   "type": "official",
+   "url": "https://www.reikoland.net/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/reikolandcafe"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/sada.reiko"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E7%94%B0%E7%8E%B2%E5%AD%90"
+  }
+ ],
+ "updated": "2026-12-25",
+ "apple_tried": "2026-12-25"
+}

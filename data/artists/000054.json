@@ -207,6 +207,29 @@
    "links": []
   },
   {
+   "title": "Animal CD Vol. 2",
+   "kind": "Album",
+   "date": "2018-09-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6hMJWjN1fZhGOzkybPYS7N"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/fr/album/1693374263"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/455354205"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/300744974"
+    }
+   ]
+  },
+  {
    "title": "Tokyo Mermaid",
    "kind": "Album",
    "date": "2018-04-25",
@@ -221,12 +244,6 @@
    "title": "EVOLVE to LOVE –20 years Anniversary BEST–",
    "kind": "Album",
    "date": "2018-02-21",
-   "links": []
-  },
-  {
-   "title": "Animal CD Vol. 2",
-   "kind": "Album",
-   "date": "2018",
    "links": []
   },
   {
@@ -713,7 +730,7 @@
    "links": []
   }
  ],
- "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174972576271f8680f62f6e584a",
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174972576271f8680f62f6e584a",
  "links": [
   {
    "type": "official",
@@ -764,7 +781,7 @@
    "url": "https://ja.wikipedia.org/wiki/KOKIA"
   }
  ],
- "updated": "2026-12-20",
+ "updated": "2026-12-25",
  "tracks": {
   "1876187848": [
    "森羅万象 lights and shadows",
@@ -927,6 +944,19 @@
    "I Believe ~海の底から~",
    "ありがとう… (The Pearl Edition)",
    "The Power of Smile ~a gentle breeze~"
+  ],
+  "1693374263": [
+   "はじまるよー ～いきものの音楽会～",
+   "ニワトリ ～1羽でもニワトリ～",
+   "カンガルー ～カンガルーポケット～",
+   "パンダ ～パステルカラーは夢～",
+   "子ネコ ～je m’appelle 子猫ふわふわ～",
+   "ヘビ ～はにほへび短調夫人～",
+   "ゾウ ～大きな体に負けないハート～",
+   "ゴリラ ～ゴリラさんがコロンだ～",
+   "ロバ ～そんなに多くは知らないけど～",
+   "ネズミ ～お休みでチュ～",
+   "カエル ～春に包まれてケロ～"
   ]
  },
  "album_names": {
@@ -944,7 +974,8 @@
   "1690740932": "",
   "361119275": "",
   "297097542": "",
-  "118215709": ""
+  "118215709": "",
+  "1693374263": ""
  },
  "bands": [],
  "credits": {

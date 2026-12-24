@@ -1,0 +1,299 @@
+{
+ "id": 634,
+ "name": "堀込泰行",
+ "kana": "ほりごめ やすゆき",
+ "roma": "Yasuyuki Horigome",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "埼玉県",
+ "qid": "Q11427808",
+ "mbid": "ec81ed65-e0d6-474b-83a3-ac6bce6f664f",
+ "added": "2026-12-25",
+ "releases": [
+  {
+   "title": "Nuance Shimasho",
+   "kind": "Single",
+   "date": "2026-11-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nuance-shimasho-single/6828297080"
+    }
+   ]
+  },
+  {
+   "title": "Natsu No Zainin",
+   "kind": "Single",
+   "date": "2025-08-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/natsu-no-zainin-single/1827189651"
+    }
+   ]
+  },
+  {
+   "title": "Hoshikuzu-tachi",
+   "kind": "Album",
+   "date": "2023-08-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hoshikuzu-tachi/1699355840"
+    }
+   ]
+  },
+  {
+   "title": "Fruitful",
+   "kind": "Album",
+   "date": "2021-04-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fruitful/1558420875"
+    }
+   ]
+  },
+  {
+   "title": "Good Vibrations 2",
+   "kind": "EP",
+   "date": "2020-05-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/good-vibrations-2-ep/1507330343"
+    }
+   ]
+  },
+  {
+   "title": "What a Wonderful World",
+   "kind": "Album",
+   "date": "2018-10-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/what-a-wonderful-world/1435455416"
+    }
+   ]
+  },
+  {
+   "title": "Good Vibrations",
+   "kind": "EP",
+   "date": "2017-11-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/good-vibrations-ep/1297193691"
+    }
+   ]
+  },
+  {
+   "title": "One",
+   "kind": "Album",
+   "date": "2016-10-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/one/1153920930"
+    }
+   ]
+  },
+  {
+   "title": "“Choice” by 堀込泰行",
+   "kind": "Album",
+   "date": "2016-04-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/choice-by-%E5%A0%80%E8%BE%BC%E6%B3%B0%E8%A1%8C/1105378678"
+    }
+   ]
+  },
+  {
+   "title": "ブランニュー・ソング",
+   "kind": "Single",
+   "date": "2014-11-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%96%E3%83%A9%E3%83%B3%E3%83%8B%E3%83%A5%E3%83%BC-%E3%82%BD%E3%83%B3%E3%82%B0-single/935527190"
+    }
+   ]
+  },
+  {
+   "title": "River",
+   "kind": "Album",
+   "date": "2009-10-21",
+   "links": []
+  },
+  {
+   "title": "馬の骨",
+   "kind": "Album",
+   "date": "2005-09-21",
+   "links": []
+  },
+  {
+   "title": "センチメンタル・ジャーニー",
+   "kind": "Single",
+   "date": "2005-09-07",
+   "links": []
+  },
+  {
+   "title": "燃え殻/Red light,Blue light,Yellow light",
+   "kind": "Single",
+   "date": "2005-06-22",
+   "links": []
+  },
+  {
+   "title": "Mafuyu Monogatari",
+   "kind": "Single",
+   "date": "2004-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mafuyu-monogatari-single/1439651789"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174c6107305a819f4723cb8189e",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://yasuyukihorigome.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/yasuyuki_staff"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/yasuyuki_horigome/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/100070651242511"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCGflRw7IYqXX2TXcND4XW6w"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/1HWivlGf6KbIyxhTlTAlnj"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/193510621"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A0%80%E8%BE%BC%E6%B3%B0%E8%A1%8C"
+  }
+ ],
+ "updated": "2026-12-25",
+ "tracks": {
+  "6828297080": [
+   "ニュアンスしましょ"
+  ],
+  "1827189651": [
+   "夏の罪人"
+  ],
+  "1699355840": [
+   "涙は星屑のように",
+   "アメリカン・クラッカー (Self Cover)",
+   "スウィートソウル (Self Cover)",
+   "WHAT A BEAUTIFUL NIGHT (Self Cover)",
+   "だれかの詩 (Self Cover)"
+  ],
+  "1558420875": [
+   "Stars",
+   "Here, There And Everywhere",
+   "光線",
+   "5月のシンフォニー",
+   "Sunday Driver",
+   "君と僕",
+   "マイガール・マイドリーム",
+   "涙をふいて",
+   "Stars (reprise)"
+  ],
+  "1507330343": [
+   "Sunday in the park + STUTS",
+   "強く優しく + TENDRE",
+   "蟻と惑星 (プラネット) + machìna",
+   "スウィートソウル (Lovers Version) + LITTLE TEMPO",
+   "サンシャインガール + SKIRT"
+  ],
+  "1435455416": [
+   "WHAT A BEAUTIFUL NIGHT",
+   "スクランブルのふたり",
+   "HIGH & LOW",
+   "home sweet home",
+   "Destiny",
+   "砂漠に咲く花",
+   "足跡",
+   "泥棒役者",
+   "Cheers!"
+  ],
+  "1297193691": [
+   "EYE (with D.A.N.)",
+   "THE FLY (with tofubeats)",
+   "バース・コーラス (with □□□ (クチロロ))",
+   "Beautiful Dreamer (with シャムキャッツ)",
+   "Dependent Dreamers (with WONK)",
+   "エイリアンズ (Lovers Version) [with THE NEW SHOES]"
+  ],
+  "1153920930": [
+   "New Day",
+   "Shiny",
+   "Waltz",
+   "Wah Wah Wah",
+   "ブランニュー・ソング",
+   "Jubilee",
+   "さよならテディベア",
+   "Buffalo",
+   "最後の週末",
+   "僕らのかたち"
+  ],
+  "1105378678": [
+   "Cruel To Be Kind",
+   "Rich Girl",
+   "Copacabana",
+   "Light My Fire",
+   "I Can't Tell You Why",
+   "So Far Away",
+   "Oh Pretty Woman",
+   "This Masquerade",
+   "It's Not Unusual",
+   "Tie a Yellow Ribbon Round the Ole Oak Tree"
+  ],
+  "935527190": [
+   "ブランニュー・ソング"
+  ],
+  "1439651789": [
+   "真冬物語",
+   "真冬物語 (instrumental)"
+  ]
+ },
+ "album_names": {
+  "6828297080": "ニュアンスしましょ",
+  "1827189651": "夏の罪人",
+  "1699355840": "星屑たち",
+  "1558420875": "",
+  "1507330343": "",
+  "1435455416": "",
+  "1297193691": "",
+  "1153920930": "",
+  "1105378678": "“Choice” by 堀込泰行",
+  "935527190": "ブランニュー・ソング",
+  "1439651789": "真冬物語"
+ },
+ "bands": [],
+ "credits": {
+  "works": {},
+  "songs": {}
+ },
+ "credit_ids": {},
+ "credits_tried": "2026-12-25"
+}

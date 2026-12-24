@@ -1,0 +1,89 @@
+{
+ "id": 630,
+ "name": "天野花",
+ "kana": "あまの はな",
+ "roma": "Hana Amano",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "東京都",
+ "qid": "Q59134494",
+ "mbid": "27ed83a3-1791-48bd-9b59-1185f23214e4",
+ "added": "2026-12-25",
+ "releases": [
+  {
+   "title": "暁を泳いで",
+   "kind": "Album",
+   "date": "2021-06-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0cKn0q3D7T6SfqD6cLkp14"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1567349456"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000011/4538182954737/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/234137622"
+    }
+   ]
+  },
+  {
+   "title": "甘い夢の終わり",
+   "kind": "Album",
+   "date": "2020-01-22",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.lavaflowrecords.com/amanohana/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/utaohana"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/hana_amn/"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E9%87%8E%E8%8A%B1"
+  }
+ ],
+ "updated": "2026-12-25",
+ "apple_tried": "2026-12-25",
+ "tracks": {
+  "1567349456": [
+   "群青",
+   "幻",
+   "えくぼ",
+   "サプライズ",
+   "アイノケモノ",
+   "girlfriend",
+   "crisis",
+   "尊",
+   "ワンルーム呼吸器",
+   "暁を泳いで",
+   "freesia"
+  ]
+ },
+ "album_names": {
+  "1567349456": "暁を泳いで"
+ },
+ "bands": [],
+ "credits": {
+  "works": {},
+  "songs": {}
+ },
+ "credit_ids": {},
+ "credits_tried": "2026-12-25"
+}

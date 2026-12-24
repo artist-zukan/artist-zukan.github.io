@@ -1,0 +1,667 @@
+{
+ "id": 635,
+ "name": "RIRIKO",
+ "kana": null,
+ "roma": "Ririko",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q45819192",
+ "mbid": "93153d66-7a4e-44c8-8391-71d00ece85b8",
+ "added": "2026-12-25",
+ "releases": [
+  {
+   "title": "Fiction",
+   "kind": "EP",
+   "date": "2026-11-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fiction-ep/6834764207"
+    }
+   ]
+  },
+  {
+   "title": "Ichinoseki",
+   "kind": "EP",
+   "date": "2026-11-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3Vi8t9QbDbYAdYBqZp0i9Y"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/6824155358"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/1125054442"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/570880656"
+    }
+   ]
+  },
+  {
+   "title": "主題花",
+   "kind": "EP",
+   "date": "2024-04-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0vDLIdjqsTnYvIY0k3lPGy"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1739029737"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/568016771"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/355055028"
+    }
+   ]
+  },
+  {
+   "title": "syudaika",
+   "kind": "EP",
+   "date": "2024-04-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6kNBA7JG6hSAM3Kcpri8tQ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1739029737"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/568016771"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/536522388"
+    }
+   ]
+  },
+  {
+   "title": "ウラオモテアクアリウム",
+   "kind": "Single",
+   "date": "2024-01-13",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6bIcdpU12RKvwvW866FFbZ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1721294080"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_kwQ8kEN20r0iEu7CJZuzf-zgpE64Tobsw"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A1031138932/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCCG-02330/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/523577242"
+    }
+   ]
+  },
+  {
+   "title": "Calendula",
+   "kind": "Single",
+   "date": "2023-12-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/calendula-single/1716666020"
+    }
+   ]
+  },
+  {
+   "title": "Flower Pictorial Book",
+   "kind": "Single",
+   "date": "2023-08-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/flower-pictorial-book-single/1700721936"
+    }
+   ]
+  },
+  {
+   "title": "フィクション",
+   "kind": "EP",
+   "date": "2023-03-08",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6Vm3d9YTH8C26h3hfefOwL"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/6834764207"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/1146871461"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/579104820"
+    }
+   ]
+  },
+  {
+   "title": "Kawaikute Kanasii",
+   "kind": "Single",
+   "date": "2022-08-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kawaikute-kanasii-single/6834762976"
+    }
+   ]
+  },
+  {
+   "title": "好きな人消えて",
+   "kind": "Single",
+   "date": "2022-06-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3wHLIJeOhzNHmFvrLnYe5X"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1624421281"
+    }
+   ]
+  },
+  {
+   "title": "Suki Na Hito Kiete",
+   "kind": "Single",
+   "date": "2022-06-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/suki-na-hito-kiete-single/6834761734"
+    }
+   ]
+  },
+  {
+   "title": "ここだけの話",
+   "kind": "EP",
+   "date": "2021-10-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5d4J4sskRmuSc482NmZ8Eg"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%93%E3%81%93%E3%81%A0%E3%81%91%E3%81%AE%E8%A9%B1-ep/1591775550"
+    }
+   ]
+  },
+  {
+   "title": "虹の色よ鮮やかであれ",
+   "kind": "Single",
+   "date": "2021-03-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6ZKV4XIygkXp9FsyBWsLTr"
+    }
+   ]
+  },
+  {
+   "title": "僕らの世界",
+   "kind": "Single",
+   "date": "2020-07-31",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6DiUIaqW7CA6zGCLAKKT4k"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%83%95%E3%82%89%E3%81%AE%E4%B8%96%E7%95%8C-single/1525409044"
+    }
+   ]
+  },
+  {
+   "title": "ロリポップサイダー",
+   "kind": "Single",
+   "date": "2020-06-30",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5tNg6GDNTIFF5soaQlcnXM"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1521256196"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/157565792"
+    }
+   ]
+  },
+  {
+   "title": "愛してたフリ、愛されてたフリ",
+   "kind": "Single",
+   "date": "2020-05-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%84%9B%E3%81%97%E3%81%A6%E3%81%9F%E3%83%95%E3%83%AA-%E6%84%9B%E3%81%95%E3%82%8C%E3%81%A6%E3%81%9F%E3%83%95%E3%83%AA-single/1514918053"
+    }
+   ]
+  },
+  {
+   "title": "アトランティス号、さよなら",
+   "kind": "Single",
+   "date": "2019-11-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A2%E3%83%88%E3%83%A9%E3%83%B3%E3%83%86%E3%82%A3%E3%82%B9%E5%8F%B7-%E3%81%95%E3%82%88%E3%81%AA%E3%82%89-single/1487009390"
+    }
+   ]
+  },
+  {
+   "title": "Vivification",
+   "kind": "Single",
+   "date": "2019-11-09",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4MWdsG5HYzzRq2OAqp4sM3"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/vivification-single/1487015144"
+    }
+   ]
+  },
+  {
+   "title": "その未来へ",
+   "kind": "Single",
+   "date": "2017-10-25",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000152/LACM-14661_HI-24_96/"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051748c107b0e3962c339d84c5c81",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.i-am-ririko.com/"
+  },
+  {
+   "type": "blog",
+   "url": "http://riripero.blogspot.com/"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/rrkblg/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/RIRIPERO"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/ririkonoinsta/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@ririkoriri"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UC8q3Z4xCWuOkB3UTPeYA4kA"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/7Ag3A1k5zkpwMeB3S9DrCm"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1486997183"
+  },
+  {
+   "type": "ytmusic",
+   "url": "https://music.youtube.com/channel/UC4kynZ2ne7MSuADw-aoDAbA"
+  },
+  {
+   "type": "recochoku",
+   "url": "https://recochoku.jp/artist/2000907743/"
+  },
+  {
+   "type": "soundcloud",
+   "url": "https://soundcloud.com/ririko"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/RIRIKO"
+  }
+ ],
+ "updated": "2026-12-25",
+ "tracks": {
+  "6834764207": [
+   "テレパシ",
+   "努力教信者",
+   "ちゃんと大人になってしまった",
+   "Heroine",
+   "フィクション"
+  ],
+  "6824155358": [
+   "Far",
+   "Ichinoseki",
+   "Dusty",
+   "Isp"
+  ],
+  "1739029737": [
+   "春か未来",
+   "花図鑑",
+   "≠philanthropy",
+   "カレンデュラ",
+   "オモイウタ"
+  ],
+  "1721294080": [
+   "ウラオモテアクアリウム (feat. RIRIKO & 佐高陵平)",
+   "ウラオモテアクアリウム (feat. RIRIKO & 佐高陵平) [TV Size]",
+   "ウラオモテアクアリウム (feat. RIRIKO & 佐高陵平) [HANO+7M ReMix]",
+   "ウラオモテアクアリウム (feat. RIRIKO & 佐高陵平) [Instrumental]",
+   "ウラオモテアクアリウム (feat. RIRIKO & 佐高陵平) [HANO+7M ReMix Instrumental]"
+  ],
+  "1716666020": [
+   "カレンデュラ"
+  ],
+  "1700721936": [
+   "花図鑑"
+  ],
+  "6834762976": [
+   "かわいくてかなしい"
+  ],
+  "1624421281": [],
+  "6834761734": [
+   "好きな人消えて"
+  ],
+  "1591775550": [
+   "虹の色よ鮮やかであれ (ここだけの話 ver.)",
+   "生徒A",
+   "ネコカブリスト",
+   "Hibi",
+   "内緒にしよう?",
+   "Should I...?"
+  ],
+  "1525409044": [
+   "僕らの世界"
+  ],
+  "1521256196": [
+   "ロリポップサイダー"
+  ],
+  "1514918053": [
+   "愛してたフリ、愛されてたフリ"
+  ],
+  "1487009390": [
+   "アトランティス号、さよなら"
+  ],
+  "1487015144": [
+   "Vivification"
+  ]
+ },
+ "album_names": {
+  "6834764207": "フィクション",
+  "6824155358": "",
+  "1739029737": "主題花",
+  "1721294080": "ウラオモテアクアリウム (feat. RIRIKO & 佐高陵平)",
+  "1716666020": "カレンデュラ",
+  "1700721936": "花図鑑",
+  "6834762976": "かわいくてかなしい",
+  "1624421281": "",
+  "6834761734": "好きな人消えて",
+  "1591775550": "ここだけの話",
+  "1525409044": "僕らの世界",
+  "1521256196": "ロリポップサイダー",
+  "1514918053": "愛してたフリ、愛されてたフリ",
+  "1487009390": "アトランティス号、さよなら",
+  "1487015144": ""
+ },
+ "bands": [
+  {
+   "name": "NELKE",
+   "mbid": "3d202d36-1219-4e31-bfb9-d73355c66a83",
+   "member": true,
+   "ended": false
+  },
+  {
+   "name": "NELKE",
+   "mbid": "3d202d36-1219-4e31-bfb9-d73355c66a83",
+   "member": true,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {
+   "その未来へ": {
+    "デザイン・イラスト": [
+     "飯塚晴子",
+     "J.C. STAFF"
+    ],
+    "マスタリング": [
+     "袴田剛史"
+    ],
+    "写真": [
+     "大辻隆広"
+    ],
+    "プロデュース": [
+     "原田アツシ",
+     "井上俊次",
+     "木皿陽平",
+     "小島冬樹"
+    ]
+   }
+  },
+  "songs": {
+   "ウラオモテアクアリウムtvsize": {
+    "編曲": [
+     "佐高陵平"
+    ],
+    "プロデュース": [
+     "廣澤優也"
+    ],
+    "作曲": [
+     "佐高陵平"
+    ],
+    "作詞": [
+     "RIRIKO"
+    ]
+   },
+   "ウラオモテアクアリウムinstrumental": {
+    "編曲": [
+     "佐高陵平"
+    ],
+    "プロデュース": [
+     "廣澤優也"
+    ],
+    "作曲": [
+     "佐高陵平"
+    ],
+    "作詞": [
+     "RIRIKO"
+    ]
+   },
+   "ウラオモテアクアリウムhano7mremix": {
+    "作曲": [
+     "佐高陵平"
+    ],
+    "作詞": [
+     "RIRIKO"
+    ]
+   },
+   "時の砂offvocal": {
+    "編曲": [
+     "原田アツシ"
+    ],
+    "ミックス": [
+     "甲斐俊郎"
+    ],
+    "録音": [
+     "甲斐俊郎"
+    ],
+    "作曲": [
+     "RIRIKO"
+    ],
+    "作詞": [
+     "RIRIKO"
+    ]
+   },
+   "ウラオモテアクアリウム": {
+    "編曲": [
+     "佐高陵平"
+    ],
+    "プロデュース": [
+     "廣澤優也"
+    ],
+    "作曲": [
+     "佐高陵平"
+    ],
+    "作詞": [
+     "RIRIKO"
+    ]
+   },
+   "その未来へoffvocal": {
+    "編曲": [
+     "原田アツシ"
+    ],
+    "ミックス": [
+     "甲斐俊郎"
+    ],
+    "録音": [
+     "甲斐俊郎"
+    ],
+    "作曲": [
+     "RIRIKO"
+    ],
+    "作詞": [
+     "RIRIKO"
+    ]
+   },
+   "その未来へ": {
+    "編曲": [
+     "原田アツシ"
+    ],
+    "ミックス": [
+     "甲斐俊郎"
+    ],
+    "録音": [
+     "甲斐俊郎"
+    ],
+    "作曲": [
+     "RIRIKO"
+    ],
+    "作詞": [
+     "RIRIKO"
+    ]
+   },
+   "takeoff": {
+    "編曲": [
+     "原田アツシ"
+    ],
+    "ミックス": [
+     "甲斐俊郎"
+    ],
+    "録音": [
+     "甲斐俊郎"
+    ],
+    "作曲": [
+     "RIRIKO"
+    ],
+    "作詞": [
+     "RIRIKO"
+    ]
+   },
+   "ウラオモテアクアリウムhano7mremixinstrumental": {
+    "作曲": [
+     "佐高陵平"
+    ],
+    "作詞": [
+     "RIRIKO"
+    ]
+   },
+   "時の砂": {
+    "編曲": [
+     "原田アツシ"
+    ],
+    "ミックス": [
+     "甲斐俊郎"
+    ],
+    "録音": [
+     "甲斐俊郎"
+    ],
+    "作曲": [
+     "RIRIKO"
+    ],
+    "作詞": [
+     "RIRIKO"
+    ]
+   },
+   "takeoffoffvocal": {
+    "編曲": [
+     "原田アツシ"
+    ],
+    "ミックス": [
+     "甲斐俊郎"
+    ],
+    "録音": [
+     "甲斐俊郎"
+    ],
+    "作曲": [
+     "RIRIKO"
+    ],
+    "作詞": [
+     "RIRIKO"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "飯塚晴子": "e6128078-aba8-434c-a63f-ca1a8f5b7e4d",
+  "J.C. STAFF": "ea428028-4291-4c8b-8ab0-e2026514d422",
+  "袴田剛史": "e81918a1-7293-4300-acce-243595d1bef3",
+  "大辻隆広": "b5074e73-495a-4a07-8833-186af04edcee",
+  "原田アツシ": "54262b44-17a1-4bf5-9329-ff1bb57128f1",
+  "井上俊次": "19653162-a050-4cfe-8c9a-610f00bdca6d",
+  "木皿陽平": "689323ad-91be-4341-ae7e-52061b0966fc",
+  "小島冬樹": "879b206e-42d6-4a9a-a4ce-12b62a6da8fb",
+  "佐高陵平": "5981bc1a-f3ad-4065-aa54-16ce58812b15",
+  "廣澤優也": "03617355-9d46-4e2f-ae13-efc0ef69646e",
+  "RIRIKO": "93153d66-7a4e-44c8-8391-71d00ece85b8",
+  "甲斐俊郎": "b4b9bb6c-7b59-4426-a183-31099928a6a1"
+ },
+ "credits_tried": "2026-12-25"
+}

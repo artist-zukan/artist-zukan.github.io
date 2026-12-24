@@ -1,0 +1,237 @@
+{
+ "id": 625,
+ "name": "佐々木幸男",
+ "kana": "ささき ゆきお",
+ "roma": "Yukio Sasaki",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "宮城県",
+ "qid": "Q11382205",
+ "mbid": "312a35c3-fbf3-4d18-87b3-2e7ab0278d4b",
+ "added": "2026-12-25",
+ "releases": [
+  {
+   "title": "ONE ON ONE",
+   "kind": "Album",
+   "date": "2008-09-24",
+   "links": []
+  },
+  {
+   "title": "心から",
+   "kind": "Single",
+   "date": "2007-08-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%BF%83%E3%81%8B%E3%82%89-single/261531669"
+    }
+   ]
+  },
+  {
+   "title": "君は風 (Original Cover Art)",
+   "kind": "Single",
+   "date": "2007-08-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%90%9B%E3%81%AF%E9%A2%A8-original-cover-art-single/261530628"
+    }
+   ]
+  },
+  {
+   "title": "ラストシーン",
+   "kind": "Single",
+   "date": "2007-08-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%A9%E3%82%B9%E3%83%88%E3%82%B7%E3%83%BC%E3%83%B3-single/261528947"
+    }
+   ]
+  },
+  {
+   "title": "セプテンバー・バレンタイン (Original Cover Art)",
+   "kind": "Single",
+   "date": "2007-08-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%BB%E3%83%97%E3%83%86%E3%83%B3%E3%83%90%E3%83%BC-%E3%83%90%E3%83%AC%E3%83%B3%E3%82%BF%E3%82%A4%E3%83%B3-original-cover-art-single/261528023"
+    }
+   ]
+  },
+  {
+   "title": "りふれいん (Original Cover Art)",
+   "kind": "Single",
+   "date": "2007-08-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%8A%E3%81%B5%E3%82%8C%E3%81%84%E3%82%93-original-cover-art-single/261529775"
+    }
+   ]
+  },
+  {
+   "title": "Another Life (Original Cover Art)",
+   "kind": "Single",
+   "date": "2007-08-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/another-life-original-cover-art-single/261525752"
+    }
+   ]
+  },
+  {
+   "title": "佐々木幸男",
+   "kind": "Album",
+   "date": "2006-12-21",
+   "links": []
+  },
+  {
+   "title": "LONDON 3RD",
+   "kind": "Album",
+   "date": "2004-07-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/london-3rd/96008949"
+    }
+   ]
+  },
+  {
+   "title": "ポプコン スーパー・セレクション 佐々木幸男 ベスト",
+   "kind": "Album",
+   "date": "2003-03-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%9D%E3%83%97%E3%82%B3%E3%83%B3-%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC-%E3%82%BB%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3-%E4%BD%90%E3%80%85%E6%9C%A8%E5%B9%B8%E7%94%B7-%E3%83%99%E3%82%B9%E3%83%88/388341481"
+    }
+   ]
+  },
+  {
+   "title": "ベスト",
+   "kind": "Album",
+   "date": "2003-03-26",
+   "links": []
+  },
+  {
+   "title": "ほーぼー",
+   "kind": "Album",
+   "date": "1977-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%BB%E3%83%BC%E3%81%BC%E3%83%BC/76022129"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02ff9bcc22fa0bb428446f1945",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://sasaki-yukio.com"
+  },
+  {
+   "type": "blog",
+   "url": "http://stringsmatsu.blogspot.com/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/yukiospotaro"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/6HEaL2v06LkZhOVf3AJbdc"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/76021657"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E3%80%85%E6%9C%A8%E5%B9%B8%E7%94%B7"
+  }
+ ],
+ "updated": "2026-12-25",
+ "tracks": {
+  "261531669": [
+   "心から",
+   "便りにかえて"
+  ],
+  "261530628": [
+   "君は風",
+   "雨風景"
+  ],
+  "261528947": [
+   "ラストシーン",
+   "夢見た\"アローンアゲイン\""
+  ],
+  "261528023": [
+   "セプテンバー・バレンタイン"
+  ],
+  "261529775": [
+   "りふれいん",
+   "流れ春"
+  ],
+  "261525752": [
+   "Another Life",
+   "Moonlight to City Light"
+  ],
+  "96008949": [
+   "Bar Fly",
+   "君は風",
+   "元気です",
+   "ひとりダンス",
+   "空に星があるように",
+   "にぎやかに未来へ",
+   "ママ AMERICA",
+   "破竹の恋 3000 年"
+  ],
+  "388341481": [
+   "りふれいん",
+   "元気です",
+   "Another Life",
+   "ひとり言",
+   "尽きぬ想い",
+   "君は風",
+   "また逢う夜に",
+   "心から",
+   "ここで夏を見送る",
+   "Tの青春",
+   "鬱り気",
+   "凝りもせずラブソング",
+   "ぶるう",
+   "Search My Dreams",
+   "セプテンバー・バレンタイン",
+   "ラストシーン"
+  ],
+  "76022129": [
+   "風待ち",
+   "雨風景",
+   "ここで夏を見送る",
+   "あとのまつり",
+   "君は風",
+   "一日がこんな風に過ぎて行くのなら",
+   "秋一番",
+   "ぶるう",
+   "うすずみ色の空へため息を",
+   "一日がこんな風に・・・",
+   "ほーぼー"
+  ]
+ },
+ "album_names": {
+  "261531669": "心から",
+  "261530628": "君は風 (Original Cover Art)",
+  "261528947": "ラストシーン",
+  "261528023": "セプテンバー・バレンタイン (Original Cover Art)",
+  "261529775": "りふれいん (Original Cover Art)",
+  "261525752": "",
+  "96008949": "",
+  "388341481": "ポプコン スーパー・セレクション 佐々木幸男 ベスト",
+  "76022129": "ほーぼー"
+ }
+}

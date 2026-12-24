@@ -1,0 +1,37 @@
+{
+ "id": 631,
+ "name": "れみふぁ",
+ "kana": "れみふぁ",
+ "roma": "Remifa",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q60230343",
+ "mbid": "4c49a9b9-800c-4446-b22a-cd7253a4c827",
+ "added": "2026-12-25",
+ "releases": [
+  {
+   "title": "永遠求ム",
+   "kind": "Single",
+   "date": "2020-11-18",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "https://remifa-def.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/remifa_def"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%8C%E3%81%BF%E3%81%B5%E3%81%81"
+  }
+ ],
+ "updated": "2026-12-25",
+ "apple_tried": "2026-12-25"
+}

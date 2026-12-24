@@ -1,0 +1,48 @@
+{
+ "id": 624,
+ "name": "佐藤公彦",
+ "kana": "さとう きみひこ",
+ "roma": "Kimihiko Satō",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "東京都",
+ "qid": "Q11383732",
+ "mbid": "606d04c2-77f8-4961-89dc-85246ed1e495",
+ "added": "2026-12-25",
+ "passed": true,
+ "releases": [
+  {
+   "title": "羊は山に（佐藤公彦ライブ）",
+   "kind": "Album",
+   "date": "1975-02-25",
+   "links": []
+  },
+  {
+   "title": "愛そして卒業 Keme VOL.5",
+   "kind": "Album",
+   "date": "1974-06-10",
+   "links": []
+  },
+  {
+   "title": "千羽鶴 Keme VOL.3",
+   "kind": "Album",
+   "date": "1973-03-25",
+   "links": []
+  },
+  {
+   "title": "明日天気になあれ Keme VOL.2",
+   "kind": "Album",
+   "date": "1972-09-15",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E8%97%A4%E5%85%AC%E5%BD%A6"
+  }
+ ],
+ "updated": "2026-12-25",
+ "apple_tried": "2026-12-25"
+}
