@@ -1731,6 +1731,7 @@
   ]
  },
  {
+  "id": 438,
   "name": "福島清香",
   "genres": [
    "singer"
@@ -1738,10 +1739,13 @@
   "links": [
    "https://www.seikafukushima.jp/",
    "https://www.instagram.com/seikamoka0623/",
-   "https://www.youtube.com/@seikamoka0623"
+   "https://www.youtube.com/channel/UCpfUeEEc8BHrKy_S7j2056w",
+   "https://x.com/seikamoka",
+   "https://www.tiktok.com/@seika0623"
   ]
  },
  {
+  "id": 439,
   "name": "加藤里保菜",
   "genres": [
    "singer"
@@ -1750,7 +1754,7 @@
    "https://katorihona.com/",
    "https://x.com/rihonyan103",
    "https://www.instagram.com/rihonyan103/",
-   "https://www.youtube.com/@katorihonaofficial"
+   "https://www.youtube.com/channel/UCMwGdlr1Rm_8s8RdJ-tL8yw"
   ],
   "kana": "かとう りほな"
  },
@@ -1767,13 +1771,14 @@
   ]
  },
  {
+  "id": 441,
   "name": "ひるね。",
   "genres": [
    "band"
   ],
   "links": [
    "https://x.com/hirune_shitai11",
-   "https://www.youtube.com/@hiruneshitai_channel"
+   "https://www.youtube.com/channel/UCoGo0dwfBnVsMIJdsqtvkHQ"
   ],
   "kana": "ひるね"
  },
