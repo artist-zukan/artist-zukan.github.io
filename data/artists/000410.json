@@ -41,11 +41,15 @@
   },
   {
    "type": "youtube",
-   "url": "https://www.youtube.com/@Chara_official"
+   "url": "https://www.youtube.com/channel/UCRJ9KKxG91WwD1gfGahMFGg"
   },
   {
    "type": "facebook",
    "url": "https://www.facebook.com/Chara.Official"
+  },
+  {
+   "type": "linktree",
+   "url": "https://linktr.ee/Chara_official"
   },
   {
    "type": "spotify",
@@ -1033,6 +1037,10 @@
    "url": "https://charaweb.net/"
   },
   {
+   "type": "linktree",
+   "url": "https://linktr.ee/Chara_official"
+  },
+  {
    "type": "x",
    "url": "https://x.com/Chara_xxx_"
   },
@@ -1046,7 +1054,7 @@
   },
   {
    "type": "youtube",
-   "url": "https://www.youtube.com/@Chara_official"
+   "url": "https://www.youtube.com/channel/UCRJ9KKxG91WwD1gfGahMFGg"
   },
   {
    "type": "spotify",
@@ -1065,7 +1073,7 @@
    "url": "https://ja.wikipedia.org/wiki/CHARA"
   }
  ],
- "updated": "2026-12-20",
+ "updated": "2026-12-26",
  "tracks": {
   "6786673174": [
    "Adorable",

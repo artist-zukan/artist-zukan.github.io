@@ -1,0 +1,163 @@
+{
+ "id": 648,
+ "name": "果歩",
+ "kana": null,
+ "roma": "caho",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q121355177",
+ "mbid": "ef5216b7-40e9-45f3-9ff4-02afd489c216",
+ "added": "2026-12-26",
+ "releases": [
+  {
+   "title": "魔法",
+   "kind": "Single",
+   "date": "2025-10-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/03zaBuWvoUeqzjUTvSUNAX"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1840092107"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/819689581"
+    }
+   ]
+  },
+  {
+   "title": "ゆるり",
+   "kind": "Single",
+   "date": "2023-10-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1707990470"
+    }
+   ]
+  },
+  {
+   "title": "きみと過ごした街のなかで",
+   "kind": "EP",
+   "date": "2021-09-01",
+   "links": []
+  },
+  {
+   "title": "女の子の憂鬱",
+   "kind": "Album",
+   "date": "2020-10-28",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5nJ7XS8i2pEViZQK9EYOme"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1536516341"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/512386711"
+    }
+   ]
+  },
+  {
+   "title": "水色の備忘録",
+   "kind": "EP",
+   "date": "2019-10-09",
+   "links": []
+  },
+  {
+   "title": "光の街",
+   "kind": "Single",
+   "date": "2019-02-06",
+   "links": []
+  },
+  {
+   "title": "妄想ガール",
+   "kind": "Album",
+   "date": "2018-12-19",
+   "links": []
+  },
+  {
+   "title": "サヨナラブルー",
+   "kind": "EP",
+   "date": "2018-03-18",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174116f164c0876d234be4432ad",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://www.cahopon.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/caaaho_pon13"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/caho_pon.13/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@caho_pon13"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/@caho1004"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/3eFJ5DLTrkKw1kpb8gz2TS"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1450163776"
+  }
+ ],
+ "updated": "2026-12-26",
+ "tracks": {
+  "1840092107": [
+   "魔法"
+  ],
+  "1707990470": [
+   "ゆるり"
+  ],
+  "1536516341": [
+   "楽園",
+   "きみは美しい",
+   "街と花束",
+   "揺れるドレス",
+   "ロマンスと休日",
+   "ヨルニ",
+   "朝が来るまで、夢の中"
+  ]
+ },
+ "album_names": {
+  "1840092107": "魔法",
+  "1707990470": "ゆるり",
+  "1536516341": "女の子の憂鬱"
+ },
+ "bands": [],
+ "credits": {
+  "works": {},
+  "songs": {
+   "ゆるり": {
+    "作曲": [
+     "果歩"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "果歩": "ef5216b7-40e9-45f3-9ff4-02afd489c216"
+ },
+ "credits_tried": "2026-12-26"
+}

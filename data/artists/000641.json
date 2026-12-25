@@ -1,0 +1,42 @@
+{
+ "id": 641,
+ "name": "寺田十三夫",
+ "kana": null,
+ "roma": "Terada Tomio",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q55050321",
+ "mbid": "d99579ee-bdee-49ea-9797-b621a533ca4e",
+ "added": "2026-12-26",
+ "releases": [
+  {
+   "title": "Dahlia",
+   "kind": "Album",
+   "date": "2013-11-06",
+   "links": []
+  },
+  {
+   "title": "寺田十三夫と信天翁",
+   "kind": "Album",
+   "date": "2001-04-14",
+   "links": []
+  },
+  {
+   "title": "信天翁(あほうどり)",
+   "kind": "Album",
+   "date": "2001-04-14",
+   "links": []
+  },
+  {
+   "title": "雨上がりの街",
+   "kind": "Album",
+   "date": "1973",
+   "links": []
+  }
+ ],
+ "links": [],
+ "updated": "2026-12-26",
+ "apple_tried": "2026-12-26"
+}

@@ -1,0 +1,363 @@
+{
+ "id": 638,
+ "name": "具島直子",
+ "kana": "ぐしま なおこ",
+ "roma": "Gushima Naoko",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q24548879",
+ "mbid": "6befb25b-9470-457b-85e7-887baa50905c",
+ "added": "2026-12-26",
+ "releases": [
+  {
+   "title": "Prism",
+   "kind": "EP",
+   "date": "2023-04-26",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2tyL5tiYxLpIBhVsNvuLaB"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/mx/album/1683097153"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/431656947"
+    }
+   ]
+  },
+  {
+   "title": "Horoscope",
+   "kind": "Single",
+   "date": "2022-06-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1DQ8kl8MsASVTHtY2o4iCx"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1627564627"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/323648657"
+    }
+   ]
+  },
+  {
+   "title": "プリズム",
+   "kind": "Single",
+   "date": "2021-10-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6CJeatWaIuJV8dDqtd6R6Z"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1589741422"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/264773012"
+    }
+   ]
+  },
+  {
+   "title": "Prism",
+   "kind": "Single",
+   "date": "2021-10-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/prism-single/1589741422"
+    }
+   ]
+  },
+  {
+   "title": "URBAN BLUES Presents BEST OF NAOKO GUSHIMA",
+   "kind": "Album",
+   "date": "2019-07-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/urban-blues-presents-best-of-naoko-gushima/1470173013"
+    }
+   ]
+  },
+  {
+   "title": "美しいもの",
+   "kind": "Single",
+   "date": "2011-03-09",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6k8xHGtYOFMN1MDTcPnhT9"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/mx/album/id421982961"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/88104802"
+    }
+   ]
+  },
+  {
+   "title": "Utsukusiimono",
+   "kind": "Single",
+   "date": "2011-03-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/utsukusiimono-single/421982961"
+    }
+   ]
+  },
+  {
+   "title": "具島直子 Best〜Magic Wave",
+   "kind": "Album",
+   "date": "2009-04-22",
+   "links": []
+  },
+  {
+   "title": "I Love You",
+   "kind": "Single",
+   "date": "2009-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-love-you-single/1729980811"
+    }
+   ]
+  },
+  {
+   "title": "MYSTIC SPICE",
+   "kind": "Album",
+   "date": "2007-12-12",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5IIhcRbJft9XKhfI5W728e"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/mx/album/271452863"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/88104912"
+    }
+   ]
+  },
+  {
+   "title": "MISSING YOU",
+   "kind": "Single",
+   "date": "1999-09-29",
+   "links": []
+  },
+  {
+   "title": "mellow medicine",
+   "kind": "Album",
+   "date": "1999-01-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/02qNO6VZBFvBB4OByIe5nC"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1442881484"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/264820672"
+    }
+   ]
+  },
+  {
+   "title": "no.no.no.",
+   "kind": "Single",
+   "date": "1998-07-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/no-no-no-single/1732162638"
+    }
+   ]
+  },
+  {
+   "title": "バイバイ",
+   "kind": "Single",
+   "date": "1998-06-03",
+   "links": []
+  },
+  {
+   "title": "Quiet Emotion",
+   "kind": "Album",
+   "date": "1997-10-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/quiet-emotion/720376672"
+    }
+   ]
+  },
+  {
+   "title": "Tell me oh mama",
+   "kind": "Single",
+   "date": "1997-10-08",
+   "links": []
+  },
+  {
+   "title": "Candy",
+   "kind": "Single",
+   "date": "1997-01-01",
+   "links": []
+  },
+  {
+   "title": "miss.G",
+   "kind": "Album",
+   "date": "1996-06-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/miss-g/720343559"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051744051c48fd30b25c1825db0ce",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://gushimanaoko.net/"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/75Vr32zFTf1oJgGwqWJcfs"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/271499864"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/1315582"
+  }
+ ],
+ "updated": "2026-12-26",
+ "tracks": {
+  "1683097153": [
+   "Prism",
+   "ホロスコープ～星座物語",
+   "Rain",
+   "Close To You",
+   "Horoscope",
+   "Candy (Yaffle Remix)"
+  ],
+  "1627564627": [
+   "Horoscope"
+  ],
+  "1589741422": [
+   "Prism"
+  ],
+  "1470173013": [
+   "mellow medicine",
+   "no. no. no.",
+   "Candy",
+   "Angel",
+   "Tell me oh mama",
+   "you can fly",
+   "Dear My D.J.",
+   "まどろみ",
+   "予感",
+   "missing you",
+   "Dream for 2",
+   "今を生きる",
+   "台風の夜",
+   "So high So high",
+   "声を聴かせて",
+   "モノクローム",
+   "good night"
+  ],
+  "421982961": [
+   "美しいもの"
+  ],
+  "1729980811": [
+   "I Love You"
+  ],
+  "271452863": [
+   "1969",
+   "Honey",
+   "monday",
+   "生活",
+   "lele",
+   "The 59th street bridge song",
+   "私は誰",
+   "ミスティック ブルース",
+   "ストロベリー"
+  ],
+  "1442881484": [
+   "Dear My D.J. (instruments)",
+   "missing you",
+   "Angel",
+   "声を聴かせて",
+   "光と影",
+   "you can fly",
+   "12月の街",
+   "Dear My D.J.",
+   "pure",
+   "mellow medicine",
+   "good night"
+  ],
+  "1732162638": [
+   "no. no. no.",
+   "9月の海",
+   "Candy (KC melts \"miss.G\" Remix)"
+  ],
+  "720376672": [
+   "Tell Me Oh Mama",
+   "予感",
+   "Sunday",
+   "No,no,no.",
+   "まどろみ",
+   "愛はどうして",
+   "My Flame",
+   "So High So High",
+   "かげろう",
+   "Tell me oh mama (Remix)"
+  ],
+  "720343559": [
+   "Melody",
+   "Candy",
+   "台風の夜",
+   "My steady girl",
+   "モノクローム",
+   "Love song",
+   "Dream for 2",
+   "My friend",
+   "今を生きる",
+   "Melody (English version)"
+  ]
+ },
+ "album_names": {
+  "1683097153": "",
+  "1627564627": "",
+  "1589741422": "",
+  "1470173013": "",
+  "421982961": "美しいもの",
+  "1729980811": "",
+  "271452863": "",
+  "1442881484": "",
+  "1732162638": "",
+  "720376672": "",
+  "720343559": ""
+ }
+}

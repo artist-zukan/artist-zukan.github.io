@@ -1,0 +1,436 @@
+{
+ "id": 645,
+ "name": "杉本彩",
+ "kana": null,
+ "roma": "Sugimoto Aya",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q442667",
+ "mbid": "e70c06df-3380-4a08-8b6e-b5e16963a9c3",
+ "added": "2026-12-26",
+ "releases": [
+  {
+   "title": "decadence",
+   "kind": "Album",
+   "date": "2005-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/decadence/6785399674"
+    }
+   ]
+  },
+  {
+   "title": "ゴールデン☆ベスト",
+   "kind": "Album",
+   "date": "2004-09-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B4%E3%83%BC%E3%83%AB%E3%83%87%E3%83%B3-%E3%83%99%E3%82%B9%E3%83%88/1857855780"
+    }
+   ]
+  },
+  {
+   "title": "Femme Fatale",
+   "kind": "Album",
+   "date": "1995-07-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5ZVwypWZcXTcu5mv0cWuOy"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1713010047"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000013/COCA-12700/"
+    }
+   ]
+  },
+  {
+   "title": "私生活",
+   "kind": "Album",
+   "date": "1991-11-06",
+   "links": []
+  },
+  {
+   "title": "オール・オブ・ミー",
+   "kind": "Album",
+   "date": "1991-09-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0fUVyFwqljjwjnq1TzRtEV"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1857867656"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000028/4988007071468/"
+    }
+   ]
+  },
+  {
+   "title": "all of me",
+   "kind": "Album",
+   "date": "1991-09-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/all-of-me/1857867656"
+    }
+   ]
+  },
+  {
+   "title": "Japanese Dream",
+   "kind": "Album",
+   "date": "1990-11-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/44yVNedw32vOz3FSZeRMZ1"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1857852463"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000028/4988007062350/"
+    }
+   ]
+  },
+  {
+   "title": "ゴージャス / Fairy of Love",
+   "kind": "EP",
+   "date": "1990-11-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B4%E3%83%BC%E3%82%B8%E3%83%A3%E3%82%B9-fairy-of-love-ep/1857848579"
+    }
+   ]
+  },
+  {
+   "title": "うさぎ / Celebration <TAMEIKE LIVE VERSION>",
+   "kind": "EP",
+   "date": "1990-06-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%86%E3%81%95%E3%81%8E-celebration-tameike-live-version-ep/1857846443"
+    }
+   ]
+  },
+  {
+   "title": "BODY & SOUL",
+   "kind": "Album",
+   "date": "1990-01-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/body-soul/1857853388"
+    }
+   ]
+  },
+  {
+   "title": "B&S / GIRL FRIEND",
+   "kind": "Single",
+   "date": "1990-01-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/b-s-girl-friend-single/1857844955"
+    }
+   ]
+  },
+  {
+   "title": "灼熱伝説",
+   "kind": "EP",
+   "date": "1989-06-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%81%BC%E7%86%B1%E4%BC%9D%E8%AA%AC-ep/1857851909"
+    }
+   ]
+  },
+  {
+   "title": "日曜はだめよ / 退屈が嫌い",
+   "kind": "Single",
+   "date": "1989-04-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%97%A5%E6%9B%9C%E3%81%AF%E3%81%A0%E3%82%81%E3%82%88-%E9%80%80%E5%B1%88%E3%81%8C%E5%AB%8C%E3%81%84-single/1857842891"
+    }
+   ]
+  },
+  {
+   "title": "日曜はだめよ",
+   "kind": "Single",
+   "date": "1989-04-12",
+   "links": []
+  },
+  {
+   "title": "13日のルナ / 水の中のナイフ",
+   "kind": "Single",
+   "date": "1988-12-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/13%E6%97%A5%E3%81%AE%E3%83%AB%E3%83%8A-%E6%B0%B4%E3%81%AE%E4%B8%AD%E3%81%AE%E3%83%8A%E3%82%A4%E3%83%95-single/1857841631"
+    }
+   ]
+  },
+  {
+   "title": "彩",
+   "kind": "Album",
+   "date": "1988-07-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5XcEGgu599d3qugadB9EHC"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1857848319"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000028/4988007032575/"
+    }
+   ]
+  },
+  {
+   "title": "BOYS / MOON CAT",
+   "kind": "Single",
+   "date": "1988-04-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/boys-moon-cat-single/1857841210"
+    }
+   ]
+  },
+  {
+   "title": "BOYS",
+   "kind": "Single",
+   "date": "1988-04-21",
+   "links": []
+  },
+  {
+   "title": "水の中の小さな太陽",
+   "kind": "Album",
+   "date": "1988",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3HqS0baQHZ04cAcs68vOJQ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1857882776"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000028/4988007191289/"
+    }
+   ]
+  },
+  {
+   "title": "13日のルナ",
+   "kind": "Single",
+   "date": "1988",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051743b8ff3467e53796cf1647c65",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.office-aya.co.jp/"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/sugimoto-aya/"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/sugimoto_aya0719/"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/24s7cChE9YKtDCa7jqoiQL"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1711714070"
+  }
+ ],
+ "updated": "2026-12-26",
+ "tracks": {
+  "6785399674": [
+   "スネーク・アイズ",
+   "名も無きマチネ",
+   "私の身体の八つの戸口",
+   "琥珀に閉じ込めて",
+   "La Vie En noir",
+   "哀しみの静子",
+   "リベルタンゴ",
+   "キリストの涙",
+   "スネーク・アイズ(インストゥルメンタル・ヴァージョン)"
+  ],
+  "1857855780": [
+   "BOYS",
+   "13日のルナ",
+   "水の中のナイフ",
+   "Party Town",
+   "流されて…楽園",
+   "日曜はだめよ",
+   "退屈が嫌い",
+   "B&S",
+   "GIRL FRIEND",
+   "24時間の媚薬",
+   "うさぎ",
+   "ゴージャス",
+   "Fairy of Love",
+   "SHINING",
+   "人魚の憂欝"
+  ],
+  "1713010047": [
+   "PARDON (パルドン)",
+   "KISS",
+   "Mon Amour (モナムール)",
+   "太陽と背中",
+   "悪女のブルース",
+   "CROSS MY HEART",
+   "愛された記憶",
+   "Non Non Non…",
+   "Romance",
+   "悲劇",
+   "Memoir (メモワール)",
+   "SHAKE THAT BODY"
+  ],
+  "1857867656": [
+   "BOYS",
+   "13日のルナ",
+   "月光",
+   "B&S",
+   "LIP NOISE",
+   "惑わせて…",
+   "日曜はだめよ",
+   "STILL",
+   "ブラック・ベルベット",
+   "うさぎ",
+   "ゆっくり愛して",
+   "Passion",
+   "Fairy of Love",
+   "ゴージャス"
+  ],
+  "1857852463": [
+   "GORGEOUS LADY",
+   "TWO MOON",
+   "Passion",
+   "I Need You",
+   "星に願いを",
+   "Fairy of Love",
+   "Sha・La・La",
+   "禁じられた恋",
+   "うさぎ",
+   "Just Love",
+   "ゴージャス"
+  ],
+  "1857848579": [
+   "ゴージャス",
+   "Fairy of Love",
+   "ゴージャス (オリジナル・カラオケ)",
+   "Fairy of Love (オリジナル・カラオケ)"
+  ],
+  "1857846443": [
+   "うさぎ",
+   "Celebration <TAMEIKE LIVE VERSION>",
+   "うさぎ (オリジナル・カラオケ)",
+   "Celebration <TAMEIKE LIVE VERSION> (オリジナル・カラオケ)"
+  ],
+  "1857853388": [
+   "GIRL FRIEND",
+   "Lip Noise",
+   "Wanna Do",
+   "つまさきの密林 (JUNGLE)",
+   "Celebration",
+   "日曜はだめよ (ALBUM VERSION)",
+   "PRUDENT LADY",
+   "Rasgueado",
+   "DANCIN' IN THE RAIN",
+   "B&S"
+  ],
+  "1857844955": [
+   "B&S",
+   "GIRL FRIEND"
+  ],
+  "1857851909": [
+   "24時間の媚薬",
+   "魔女伝説",
+   "惑わせて…",
+   "BURN - BURN - BURN"
+  ],
+  "1857842891": [
+   "日曜はだめよ",
+   "退屈が嫌い"
+  ],
+  "1857841631": [
+   "13日のルナ",
+   "水の中のナイフ"
+  ],
+  "1857848319": [
+   "SHINING",
+   "人魚の憂欝",
+   "GUILTY",
+   "BOYS \"TOKYO MIX\"",
+   "素肌の夜",
+   "STILL"
+  ],
+  "1857841210": [
+   "BOYS",
+   "MOON CAT"
+  ],
+  "1857882776": [
+   "13日のルナ (EXTENDED MIX)",
+   "EVERYTHING IS O.K. NOW",
+   "Party Town",
+   "水の中のナイフ",
+   "ブラック・ベルベット",
+   "ゆっくり愛して",
+   "月光",
+   "流されて…楽園",
+   "ILLUSION",
+   "光の魚たち",
+   "Shaker"
+  ]
+ },
+ "album_names": {
+  "6785399674": "",
+  "1857855780": "ゴールデン☆ベスト",
+  "1713010047": "",
+  "1857867656": "",
+  "1857852463": "",
+  "1857848579": "ゴージャス / Fairy of Love",
+  "1857846443": "うさぎ / Celebration <TAMEIKE LIVE VERSION>",
+  "1857853388": "",
+  "1857844955": "",
+  "1857851909": "灼熱伝説",
+  "1857842891": "日曜はだめよ / 退屈が嫌い",
+  "1857841631": "13日のルナ / 水の中のナイフ",
+  "1857848319": "彩",
+  "1857841210": "",
+  "1857882776": "水の中の小さな太陽"
+ }
+}

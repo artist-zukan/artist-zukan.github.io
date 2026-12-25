@@ -1,0 +1,150 @@
+{
+ "id": 646,
+ "name": "阿部義晴",
+ "kana": null,
+ "roma": "Abe Yoshiharu",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q8056027",
+ "mbid": "32aea00e-d18d-4e57-b8d0-0144b1f36a4d",
+ "added": "2026-12-26",
+ "releases": [
+  {
+   "title": "G",
+   "kind": "Album",
+   "date": "2013-08-07",
+   "links": []
+  },
+  {
+   "title": "R",
+   "kind": "Album",
+   "date": "2013-05-08",
+   "links": []
+  },
+  {
+   "title": "四ツ葉の森(上)",
+   "kind": "Album",
+   "date": "2006-02-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%9B%9B%E3%83%84%E8%91%89%E3%81%AE%E6%A3%AE-%E4%B8%8A/119151729"
+    }
+   ]
+  },
+  {
+   "title": "風花雪月",
+   "kind": "Album",
+   "date": "2001-07-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%A2%A8%E8%8A%B1%E9%9B%AA%E6%9C%88/105931895"
+    }
+   ]
+  },
+  {
+   "title": "44 Magnum",
+   "kind": "Album",
+   "date": "2001-07-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/44-magnum/105927154"
+    }
+   ]
+  },
+  {
+   "title": "RAIN",
+   "kind": "Album",
+   "date": "1999-11-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rain/105936492"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.abedon.co.jp/"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/abeyoshiharu/"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/105923333"
+  }
+ ],
+ "updated": "2026-12-26",
+ "apple_tried": "2026-12-26",
+ "apple_ids": [
+  105923333
+ ],
+ "tracks": {
+  "119151729": [
+   "Undo",
+   "宣告",
+   "風船とキャンバス",
+   "チェーン",
+   "コンクリートの水たまり",
+   "Trauma",
+   "虹色のパレット",
+   "神の粒",
+   "Are You OK?",
+   "Redo",
+   "セイリング",
+   "WAVE"
+  ],
+  "105931895": [
+   "星に願いを",
+   "欲望",
+   "風花雪月",
+   "オセロマン",
+   "愛の温泉",
+   "あいのうた",
+   "護美 (~第3の男のテーマ)",
+   "哀愁の護美",
+   "夕立ち",
+   "開店休業",
+   "苦しき愛"
+  ],
+  "105927154": [
+   "心の地図",
+   "ダイヤの花",
+   "BACK DOOR MAN",
+   "夜空へ",
+   "THROW OFF SHOES",
+   "413",
+   "毎日海を見ながら暮らせたら",
+   "44Magnum",
+   "アーモンド",
+   "ゴエンゴー"
+  ],
+  "105936492": [
+   "晴れ",
+   "地割れ",
+   "IMAGE",
+   "I LOVE YOU, YOU and ME",
+   "RAIN",
+   "PER-SEX",
+   "海",
+   "サッちゃん",
+   "キリの中へ",
+   "かけっこ",
+   "忍者ロック"
+  ]
+ },
+ "album_names": {
+  "119151729": "四ツ葉の森 (上)",
+  "105931895": "風花雪月",
+  "105927154": "",
+  "105936492": ""
+ }
+}

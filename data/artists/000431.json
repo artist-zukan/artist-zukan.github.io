@@ -22,11 +22,19 @@
   },
   {
    "type": "youtube",
-   "url": "https://www.youtube.com/@natsumitunes"
+   "url": "https://www.youtube.com/channel/UC2AP58UrEICmrnKwpqIaLwg"
   },
   {
    "type": "facebook",
    "url": "https://www.facebook.com/natsumitunes"
+  },
+  {
+   "type": "official",
+   "url": "https://natsumitunes.web.fc2.com/"
+  },
+  {
+   "type": "official",
+   "url": "https://profile.ameba.jp/ameba/wildfrontier"
   }
  ],
  "fixed": {
@@ -86,6 +94,14 @@
  ],
  "links": [
   {
+   "type": "official",
+   "url": "https://natsumitunes.web.fc2.com/"
+  },
+  {
+   "type": "official",
+   "url": "https://profile.ameba.jp/ameba/wildfrontier"
+  },
+  {
    "type": "x",
    "url": "https://x.com/natsumitunes"
   },
@@ -99,14 +115,14 @@
   },
   {
    "type": "youtube",
-   "url": "https://www.youtube.com/@natsumitunes"
+   "url": "https://www.youtube.com/channel/UC2AP58UrEICmrnKwpqIaLwg"
   },
   {
    "type": "apple",
    "url": "https://music.apple.com/jp/artist/1551921656"
   }
  ],
- "updated": "2026-12-20",
+ "updated": "2026-12-26",
  "tracks": {
   "1880025641": [
    "輝く世界",

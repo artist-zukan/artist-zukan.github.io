@@ -1,0 +1,364 @@
+{
+ "id": 640,
+ "name": "より子",
+ "kana": "たかの よりこ",
+ "roma": "Yorico",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q8189911",
+ "mbid": "dd63172c-daac-49f0-b1a8-0913fc041748",
+ "added": "2026-12-26",
+ "releases": [
+  {
+   "title": "My Soul",
+   "kind": "Album",
+   "date": "2012-02-15",
+   "links": []
+  },
+  {
+   "title": "記憶",
+   "kind": "Album",
+   "date": "2009-06-17",
+   "links": []
+  },
+  {
+   "title": "Kioku",
+   "kind": "Album",
+   "date": "2009-06-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kioku/720590647"
+    }
+   ]
+  },
+  {
+   "title": "願う",
+   "kind": "Album",
+   "date": "2008-01-16",
+   "links": []
+  },
+  {
+   "title": "Negau",
+   "kind": "Album",
+   "date": "2008-01-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/negau/720539691"
+    }
+   ]
+  },
+  {
+   "title": "やさしいうた",
+   "kind": "Single",
+   "date": "2007-11-21",
+   "links": []
+  },
+  {
+   "title": "Yasashii Uta",
+   "kind": "Single",
+   "date": "2007-11-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yasashii-uta-single/720527241"
+    }
+   ]
+  },
+  {
+   "title": "てのひら",
+   "kind": "Single",
+   "date": "2007-10-17",
+   "links": []
+  },
+  {
+   "title": "Tenohira",
+   "kind": "Single",
+   "date": "2007-10-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tenohira-single/720523430"
+    }
+   ]
+  },
+  {
+   "title": "ココロの鍵",
+   "kind": "Single",
+   "date": "2007-09-19",
+   "links": []
+  },
+  {
+   "title": "Okubyo Na Lion",
+   "kind": "Single",
+   "date": "2007-08-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/okubyo-na-lion-single/720535736"
+    }
+   ]
+  },
+  {
+   "title": "臆病なライオン",
+   "kind": "Single",
+   "date": "2007-08-15",
+   "links": []
+  },
+  {
+   "title": "second VERSE",
+   "kind": "Album",
+   "date": "2006-02-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/second-verse/720482130"
+    }
+   ]
+  },
+  {
+   "title": "さあ今きみと",
+   "kind": "Single",
+   "date": "2006-01-18",
+   "links": []
+  },
+  {
+   "title": "Saa Ima Kimi to",
+   "kind": "Single",
+   "date": "2006-01-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/saa-ima-kimi-to-single/720481597"
+    }
+   ]
+  },
+  {
+   "title": "Hikari / Daia no Hana",
+   "kind": "Single",
+   "date": "2005-11-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hikari-daia-no-hana-single/720467135"
+    }
+   ]
+  },
+  {
+   "title": "HIKARI／ダイアの花",
+   "kind": "Single",
+   "date": "2005-11-02",
+   "links": []
+  },
+  {
+   "title": "Break the Cocoon",
+   "kind": "Single",
+   "date": "2005-07-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/break-the-cocoon-single/720511757"
+    }
+   ]
+  },
+  {
+   "title": "忘れられた桜の木",
+   "kind": "Single",
+   "date": "2005-03-30",
+   "links": []
+  },
+  {
+   "title": "Wasure Rareta Sakura No Ki",
+   "kind": "Single",
+   "date": "2005-03-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/wasure-rareta-sakura-no-ki-single/720451467"
+    }
+   ]
+  },
+  {
+   "title": "Cocoon",
+   "kind": "Album",
+   "date": "2005-01-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cocoon/716365847"
+    }
+   ]
+  },
+  {
+   "title": "Soredeiinodesuka -Radio Mix",
+   "kind": "Single",
+   "date": "2004-12-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/soredeiinodesuka-radio-mix-single/720400288"
+    }
+   ]
+  },
+  {
+   "title": "gap",
+   "kind": "Album",
+   "date": "2002-11-27",
+   "links": []
+  },
+  {
+   "title": "Aizenaha",
+   "kind": "Album",
+   "date": "2002-03-27",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "https://www.universal-music.co.jp/yorico/"
+  },
+  {
+   "type": "official",
+   "url": "http://www.yorico.jp/"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/yorico-loveandmusic/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/YORICO_MUSIC"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/YORICO_staff"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/yorico513/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/yorico.music.official"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCHORJYekRTzB0mffJjeNxtw"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/317783995"
+  }
+ ],
+ "updated": "2026-12-26",
+ "apple_tried": "2026-12-26",
+ "apple_ids": [
+  317783995
+ ],
+ "tracks": {
+  "720590647": [
+   "Memory of Soul",
+   "Dear My Friend",
+   "約束の場所で",
+   "ほんとはね。 (記憶 Version)",
+   "メロスのように",
+   "Home Party",
+   "Shadow",
+   "Chocolate",
+   "働く!より子ブギ",
+   "ミカヅキ",
+   "あなた (記憶 Version)"
+  ],
+  "720539691": [
+   "夢の果実",
+   "ココロの鍵",
+   "臆病なライオン",
+   "Tell Me the Truth",
+   "不確かなモノ",
+   "もしも一つだけ願いが叶うなら",
+   "Uzu",
+   "Darling",
+   "てのひら",
+   "やさしいうた",
+   "星に願いを"
+  ],
+  "720527241": [
+   "やさしいうた",
+   "やさしいうた(Instrumental)"
+  ],
+  "720523430": [
+   "てのひら",
+   "てのひら(Instrumental)"
+  ],
+  "720535736": [
+   "臆病なライオン (オリジナルバージョン)",
+   "臆病なライオン (オリジナルバージョン・インスト)"
+  ],
+  "720482130": [
+   "N.Y",
+   "タイヨウ",
+   "さあ今きみと",
+   "Hikari",
+   "復唱",
+   "second Birthday",
+   "Vant",
+   "Koi",
+   "ダイアの花",
+   "ただ手をあなたに伸ばして",
+   "紡ぐ糸",
+   "うた"
+  ],
+  "720481597": [
+   "さあ今きみと",
+   "さあ今きみと (Instrumental)",
+   "さあ今きみと (「バトルシーン★2005ファースト スーパーREMIX」バージョン)"
+  ],
+  "720467135": [
+   "Hikari",
+   "ダイアの花",
+   "HIKARI (N.Y. version)"
+  ],
+  "720511757": [
+   "Break the Cocoon",
+   "The Blue Dawn"
+  ],
+  "720451467": [
+   "忘れられた桜の木",
+   "鞄"
+  ],
+  "716365847": [
+   "introduction",
+   "I share all with you",
+   "それでいいのですか?",
+   "忘れられた桜の木",
+   "親愛なる絵描きさんへ",
+   "安里屋ユンタ",
+   "Happy Birthday To You (album mix)",
+   "Truth is there",
+   "今、あなたを愛すること",
+   "Break the Cocoon",
+   "あなた"
+  ],
+  "720400288": [
+   "それでいいのですか?"
+  ]
+ },
+ "album_names": {
+  "720590647": "記憶",
+  "720539691": "願う",
+  "720527241": "やさしいうた",
+  "720523430": "てのひら",
+  "720535736": "臆病なライオン",
+  "720482130": "",
+  "720481597": "さあ今きみと",
+  "720467135": "Hikari/ダイアの花",
+  "720511757": "",
+  "720451467": "忘れられた桜の木",
+  "716365847": "",
+  "720400288": "それでいいのですか?"
+ }
+}

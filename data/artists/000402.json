@@ -31,7 +31,11 @@
   },
   {
    "type": "youtube",
-   "url": "https://www.youtube.com/@Gyubin"
+   "url": "https://www.youtube.com/channel/UC_LYo-XUprbXoGL1VtMJbzg"
+  },
+  {
+   "type": "linktree",
+   "url": "https://linktr.ee/live.gyubin"
   },
   {
    "type": "threads",
@@ -199,6 +203,10 @@
    "url": "https://gyubin.net/"
   },
   {
+   "type": "linktree",
+   "url": "https://linktr.ee/live.gyubin"
+  },
+  {
    "type": "x",
    "url": "https://x.com/Gyubin_JP"
   },
@@ -220,7 +228,7 @@
   },
   {
    "type": "youtube",
-   "url": "https://www.youtube.com/@Gyubin"
+   "url": "https://www.youtube.com/channel/UC_LYo-XUprbXoGL1VtMJbzg"
   },
   {
    "type": "apple",
@@ -231,7 +239,7 @@
    "url": "https://www.deezer.com/artist/99728322"
   }
  ],
- "updated": "2026-12-20",
+ "updated": "2026-12-26",
  "tracks": {
   "6808115837": [
    "Everybody!!"

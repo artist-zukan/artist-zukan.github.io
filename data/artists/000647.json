@@ -1,0 +1,65 @@
+{
+ "id": 647,
+ "name": "長谷川きよし",
+ "kana": "はせがわ きよし",
+ "roma": "Hasegawa Kiyoshi",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q11653693",
+ "mbid": "dcf6aa68-357e-4ec1-8234-e6da9571c9a8",
+ "added": "2026-12-26",
+ "releases": [
+  {
+   "title": "LIVE",
+   "kind": "Album",
+   "date": "2013-07-03",
+   "links": []
+  },
+  {
+   "title": "アフター・グロウ",
+   "kind": "Album",
+   "date": "2007-09-12",
+   "links": []
+  },
+  {
+   "title": "遠く離れたおまえに",
+   "kind": "Album",
+   "date": "2006-12-20",
+   "links": []
+  },
+  {
+   "title": "サンデー・サンバ・セッション",
+   "kind": "Album",
+   "date": "2006-12-20",
+   "links": []
+  },
+  {
+   "title": "愛の讃歌〜長谷川きよし シャンソン・カンツォーネ集〜",
+   "kind": "Album",
+   "date": "2005-03-24",
+   "links": []
+  },
+  {
+   "title": "マイ・フェイヴァリット・ソングス",
+   "kind": "Album",
+   "date": "2002-10-23",
+   "links": []
+  },
+  {
+   "title": "長谷川きよしコンプリート・シングルズ",
+   "kind": "Album",
+   "date": "1999-12-16",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://kiyoshi-hasegawa.net/"
+  }
+ ],
+ "updated": "2026-12-26",
+ "apple_tried": "2026-12-26"
+}

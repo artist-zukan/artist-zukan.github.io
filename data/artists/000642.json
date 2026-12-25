@@ -1,0 +1,99 @@
+{
+ "id": 642,
+ "name": "村井博",
+ "kana": null,
+ "roma": "Murai Hiroshi",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q106479681",
+ "mbid": "88fdaa14-a208-47da-9f77-812bddbfd2c8",
+ "added": "2026-12-26",
+ "releases": [
+  {
+   "title": "NATURAL",
+   "kind": "Album",
+   "date": "1990-06-25",
+   "links": []
+  },
+  {
+   "title": "Dolphin Kick",
+   "kind": "Album",
+   "date": "1989-04-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dolphin-kick/1732174962"
+    }
+   ]
+  },
+  {
+   "title": "Natsukashiki Mirai E",
+   "kind": "Single",
+   "date": "1989-03-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/natsukashiki-mirai-e-single/1732174721"
+    }
+   ]
+  },
+  {
+   "title": "Mirror of Hearts",
+   "kind": "Album",
+   "date": "1988-10-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mirror-of-hearts/1732167402"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1620207369"
+  }
+ ],
+ "updated": "2026-12-26",
+ "apple_tried": "2026-12-26",
+ "apple_ids": [
+  1620207369
+ ],
+ "tracks": {
+  "1732174962": [
+   "Painted Blue",
+   "ドルフィン・キック",
+   "熱帯夜",
+   "海沿いのAugust",
+   "哀しみのFake Love",
+   "懐かしき未来へ",
+   "Time Driver",
+   "フォト・メイル",
+   "クライマックスに手をかけて"
+  ],
+  "1732174721": [
+   "懐かしき未来へ",
+   "グレイ (雨の日を選んで…) exciting version for ladies"
+  ],
+  "1732167402": [
+   "Frozen Summer (帰らない夏)",
+   "One Night Dream",
+   "ウィークエンド タイム スリップ",
+   "Ocean (100カラットの砂)",
+   "\"Open your eyes\"",
+   "フェンス越しの夜明け",
+   "見えない時間(とき)",
+   "Break Out",
+   "Mirror of Hearts",
+   "グレイ (雨の日を選んで…)"
+  ]
+ },
+ "album_names": {
+  "1732174962": "",
+  "1732174721": "懐かしき未来へ",
+  "1732167402": ""
+ }
+}

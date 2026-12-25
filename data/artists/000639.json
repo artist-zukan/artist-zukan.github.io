@@ -1,0 +1,239 @@
+{
+ "id": 639,
+ "name": "山口由子",
+ "kana": "やまぐち ゆうこ",
+ "roma": "Yamaguchi Yuuko",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q11466959",
+ "mbid": "99efea01-a103-441c-b6ab-f08444e5d501",
+ "added": "2026-12-26",
+ "releases": [
+  {
+   "title": "山口由子 ゴールデン☆ベスト",
+   "kind": "Album",
+   "date": "2006-07-05",
+   "links": []
+  },
+  {
+   "title": "Golden Best: Yamaguchi Yuko",
+   "kind": "Album",
+   "date": "2006-07-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/golden-best-yamaguchi-yuko/1443265882"
+    }
+   ]
+  },
+  {
+   "title": "Hotel Scandinavia",
+   "kind": "Album",
+   "date": "2001-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hotel-scandinavia/1443799922"
+    }
+   ]
+  },
+  {
+   "title": "believe",
+   "kind": "Single",
+   "date": "1999-02-26",
+   "links": []
+  },
+  {
+   "title": "太陽と月に背いて",
+   "kind": "Single",
+   "date": "1997-02-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%AA%E9%99%BD%E3%81%A8%E6%9C%88%E3%81%AB%E8%83%8C%E3%81%84%E3%81%A6-single/1661062751"
+    }
+   ]
+  },
+  {
+   "title": "COVER GIRL",
+   "kind": "Album",
+   "date": "1996-04-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cover-girl/1660953754"
+    }
+   ]
+  },
+  {
+   "title": "SMILE AGAIN",
+   "kind": "EP",
+   "date": "1996-03-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/smile-again-ep/1661061696"
+    }
+   ]
+  },
+  {
+   "title": "未来の扉",
+   "kind": "EP",
+   "date": "1995-10-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%9C%AA%E6%9D%A5%E3%81%AE%E6%89%89-ep/1660950870"
+    }
+   ]
+  },
+  {
+   "title": "しあわせのみつけかた",
+   "kind": "Album",
+   "date": "1994-09-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%97%E3%81%82%E3%82%8F%E3%81%9B%E3%81%AE%E3%81%BF%E3%81%A4%E3%81%91%E3%81%8B%E3%81%9F/1660952776"
+    }
+   ]
+  },
+  {
+   "title": "そして毎日あなたを思った",
+   "kind": "EP",
+   "date": "1994-08-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%9D%E3%81%97%E3%81%A6%E6%AF%8E%E6%97%A5%E3%81%82%E3%81%AA%E3%81%9F%E3%82%92%E6%80%9D%E3%81%A3%E3%81%9F-ep/1660979832"
+    }
+   ]
+  },
+  {
+   "title": "恋する女達",
+   "kind": "EP",
+   "date": "1994-04-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%81%8B%E3%81%99%E3%82%8B%E5%A5%B3%E9%81%94-ep/1660955906"
+    }
+   ]
+  },
+  {
+   "title": "Natale",
+   "kind": "Album",
+   "date": "1989-11-28",
+   "links": []
+  },
+  {
+   "title": "Pages of Time",
+   "kind": "Album",
+   "date": "1989-04-10",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/yukoyamaguchi/"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/76112468"
+  }
+ ],
+ "updated": "2026-12-26",
+ "apple_tried": "2026-12-26",
+ "apple_ids": [
+  76112468
+ ],
+ "tracks": {
+  "1443265882": [
+   "For You ~ふたつの願い~",
+   "Again",
+   "カルミア",
+   "Bikeに乗って ~Fessey Park Rd.~",
+   "Walking In the Rain",
+   "Today",
+   "Getting to My Soul and Love",
+   "野バラ",
+   "はなび",
+   "真夏のサングリア",
+   "Kitchen Bed",
+   "若葉の頃",
+   "Never the End of the World",
+   "Believe",
+   "ふたりなら"
+  ],
+  "1443799922": [
+   "泣かないで・・・",
+   "All the Little Things",
+   "For You ~ふたつの願い~",
+   "恋人と呼ばないで",
+   "見つめて",
+   "Hotel Scandinavia",
+   "罪と罰",
+   "若葉の頃",
+   "バケーション!!",
+   "Never Say Goodbye",
+   "あなたとワインとお喋り",
+   "Never the End of the World"
+  ],
+  "1661062751": [
+   "太陽と月に背いて",
+   "ジェラシー",
+   "太陽と月に背いて (オリジナルカラオケ)"
+  ],
+  "1660953754": [
+   "太陽がいっぱい",
+   "ジェラシー",
+   "未来の扉"
+  ],
+  "1661061696": [
+   "太陽がいっぱい",
+   "太陽がいっぱい (オリジナルカラオケ)"
+  ],
+  "1660950870": [
+   "未来の扉",
+   "未来の扉 (オリジナルカラオケ)"
+  ],
+  "1660952776": [
+   "「一緒に暮らそう」",
+   "グラスが飛んだ日",
+   "わたしを「ヨロシク」",
+   "そして毎日あなたを思った",
+   "小包",
+   "Rain3",
+   "めぐり逢う朝",
+   "青春の宝物",
+   "恋する女達",
+   "夏の終わり"
+  ],
+  "1660979832": [
+   "そして毎日あなたを思った",
+   "君にできること",
+   "そして毎日あなたを思った (オリジナルカラオケ)",
+   "君にできること (オリジナルカラオケ)"
+  ],
+  "1660955906": [
+   "恋する女達",
+   "小包",
+   "恋する女達 (オリジナルカラオケ)",
+   "小包 (オリジナルカラオケ)"
+  ]
+ },
+ "album_names": {
+  "1443265882": "ゴールデン☆ベスト: 山口由子",
+  "1443799922": "",
+  "1661062751": "太陽と月に背いて",
+  "1660953754": "",
+  "1661061696": "",
+  "1660950870": "未来の扉",
+  "1660952776": "しあわせのみつけかた",
+  "1660979832": "そして毎日あなたを思った",
+  "1660955906": "恋する女達"
+ }
+}

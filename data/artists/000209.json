@@ -23,6 +23,17 @@
    ]
   },
   {
+   "title": "Gimme Five!!",
+   "kind": "Album",
+   "date": "2026-06-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/gimme-five/6851996714"
+    }
+   ]
+  },
+  {
    "title": "Singin' in the Summer Sky",
    "kind": "Single",
    "date": "2024-08-13",
@@ -821,6 +832,16 @@
    "カサブランカ・ダンディ (インストゥルメンタル) [2026 Remaster]",
    "SWEET 7DAYS (カラオケ) [2026 Remaster]",
    "extra flesh (Single version) [カラオケ] [2026 Remaster]"
+  ],
+  "6851996714": [
+   "SWITCH!!",
+   "夏空に歌えば",
+   "GIMME FIVE!!",
+   "Shelter",
+   "Just take it easy!!",
+   "素晴らしき哉、世界",
+   "I swear〜無情な世界に愛をぶち込め〜",
+   "Thank you"
   ]
  },
  "album_names": {
@@ -852,7 +873,8 @@
   "1443114371": "",
   "1512905162": "ゆずれない願い (Complete ver)",
   "6817051160": "ゆずれない願い",
-  "6839459031": "ゴールデン☆ベスト 田村直美 コンプリート・ワーナー・イヤーズ"
+  "6839459031": "ゴールデン☆ベスト 田村直美 コンプリート・ワーナー・イヤーズ",
+  "6851996714": ""
  },
  "bands": [
   {
