@@ -252,6 +252,10 @@
   {
    "type": "apple",
    "url": "https://music.apple.com/jp/artist/317783995"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/215574"
   }
  ],
  "updated": "2026-12-26",
@@ -360,5 +364,9 @@
   "720451467": "忘れられた桜の木",
   "716365847": "",
   "720400288": "それでいいのですか?"
- }
+ },
+ "deezer_tried": "2026-12-26",
+ "deezer_id": 215574,
+ "jp_titles": {},
+ "icon": ""
 }

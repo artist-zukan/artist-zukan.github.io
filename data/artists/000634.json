@@ -188,6 +188,10 @@
    "url": "https://music.apple.com/jp/artist/193510621"
   },
   {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/5162490"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E5%A0%80%E8%BE%BC%E6%B3%B0%E8%A1%8C"
   }
@@ -295,5 +299,8 @@
   "songs": {}
  },
  "credit_ids": {},
- "credits_tried": "2026-12-25"
+ "credits_tried": "2026-12-25",
+ "deezer_tried": "2026-12-26",
+ "deezer_id": 5162490,
+ "jp_titles": {}
 }

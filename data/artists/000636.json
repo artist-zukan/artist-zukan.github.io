@@ -469,6 +469,10 @@
    "url": "https://music.apple.com/jp/artist/1297865209"
   },
   {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/185941197"
+  },
+  {
    "type": "soundcloud",
    "url": "https://soundcloud.com/it0ki"
   },
@@ -723,5 +727,8 @@
   "上野洋子": "bd987000-a1b2-42b2-9120-b3f16aedd3c0",
   "小峰公子": "c918dd3d-4ec0-49f6-9fc6-01b847883bdd"
  },
- "credits_tried": "2026-12-25"
+ "credits_tried": "2026-12-25",
+ "deezer_tried": "2026-12-26",
+ "deezer_id": 185941197,
+ "jp_titles": {}
 }

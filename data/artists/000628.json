@@ -45,7 +45,7 @@
    ]
   },
   {
-   "title": "Kaze wa Higashi kara/Warabeuta",
+   "title": "風は東から/わらべ唄",
    "kind": "Single",
    "date": "1976-02-21",
    "links": [
@@ -56,7 +56,7 @@
    ]
   },
   {
-   "title": "Ittsu no Tegami/Tokyo Gurashi",
+   "title": "一通の手紙/東京暮らし",
    "kind": "Single",
    "date": "1975-11-21",
    "links": [
@@ -67,7 +67,7 @@
    ]
   },
   {
-   "title": "Memory Tomoko Koyano First",
+   "title": "メモリー 古谷野とも子ファースト",
    "kind": "Album",
    "date": "1975-11-05",
    "links": [
@@ -78,7 +78,7 @@
    ]
   },
   {
-   "title": "Umi no Elegy/Ai wa Yureteiru",
+   "title": "海の悲歌/愛はゆれている",
    "kind": "Single",
    "date": "1975-09-21",
    "links": [
@@ -89,7 +89,7 @@
    ]
   },
   {
-   "title": "Shiawase/Yomigaeru Omoide",
+   "title": "しあわせ/よみがえる想い出",
    "kind": "Single",
    "date": "1975-04-25",
    "links": [
@@ -104,6 +104,10 @@
   {
    "type": "apple",
    "url": "https://music.apple.com/jp/artist/1699320857"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/223098065"
   },
   {
    "type": "wikipedia",
@@ -193,5 +197,16 @@
   "1699320552": "メモリー 古谷野とも子ファースト",
   "1699323295": "海の悲歌/愛はゆれている",
   "1699320856": "しあわせ/よみがえる想い出"
- }
+ },
+ "deezer_tried": "2026-12-26",
+ "deezer_id": 223098065,
+ "jp_titles": {
+  "1976-10-05": "青春の片隅で 古谷野とも子Ⅱ",
+  "1975-11-05": "メモリー 古谷野とも子ファースト",
+  "1976-02-21": "風は東から/わらべ唄",
+  "1975-11-21": "一通の手紙/東京暮らし",
+  "1975-09-21": "海の悲歌/愛はゆれている",
+  "1975-04-25": "しあわせ/よみがえる想い出"
+ },
+ "icon": "https://cdn-images.dzcdn.net/images/artist/3944ecf8aef53967d1375eaffe7fbb49/250x250-000000-80-0-0.jpg"
 }

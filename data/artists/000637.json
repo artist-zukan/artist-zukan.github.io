@@ -521,6 +521,10 @@
    "url": "https://music.apple.com/jp/artist/92958241"
   },
   {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/11923247"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E5%A5%A5%E4%BA%95%E4%BA%9C%E7%B4%80"
   }
@@ -1280,5 +1284,8 @@
   "深澤秀行": "84c2a1ee-f797-4760-a0d2-b20f608911a6",
   "井荻麟": "7fe08d2a-99e4-4395-8825-5653079876ab"
  },
- "credits_tried": "2026-12-25"
+ "credits_tried": "2026-12-25",
+ "deezer_tried": "2026-12-26",
+ "deezer_id": 11923247,
+ "jp_titles": {}
 }
