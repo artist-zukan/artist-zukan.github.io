@@ -1,0 +1,570 @@
+{
+ "id": 661,
+ "name": "Edda",
+ "kana": null,
+ "roma": "Edda",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "福岡県",
+ "qid": "Q52376782",
+ "mbid": "897d6775-c84e-4911-a0a1-af66f7be5fde",
+ "added": "2026-12-27",
+ "releases": [
+  {
+   "title": "CRADLE",
+   "kind": "Single",
+   "date": "2024-05-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cradle-single/1743911253"
+    }
+   ]
+  },
+  {
+   "title": "The Ancient Magus' Bride SEASON2 Ending Theme Song Mubansou",
+   "kind": "Single",
+   "date": "2023-05-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-ancient-magus-bride-season2-ending-theme-song/1685592620"
+    }
+   ]
+  },
+  {
+   "title": "無伴奏",
+   "kind": "Single",
+   "date": "2023-04-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0jktIyJHwkEOfT010EGGNT"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1685592620"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VTCL-35358/"
+    }
+   ]
+  },
+  {
+   "title": "Mubansou",
+   "kind": "Single",
+   "date": "2023-04-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mubansou-single/1678038258"
+    }
+   ]
+  },
+  {
+   "title": "CIRCUS",
+   "kind": "EP",
+   "date": "2021-02-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2rNGjkL7iMbcCJm3QHd2Jw"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1551889342"
+    }
+   ]
+  },
+  {
+   "title": "Itsuka No Yume No Yukutokoro",
+   "kind": "Album",
+   "date": "2020-02-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/itsuka-no-yume-no-yukutokoro/1496565765"
+    }
+   ]
+  },
+  {
+   "title": "Imaginary Friend",
+   "kind": "Single",
+   "date": "2019-12-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/imaginary-friend-single/1489147085"
+    }
+   ]
+  },
+  {
+   "title": "ポルターガイスト",
+   "kind": "Single",
+   "date": "2019-11-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7zyKPrISsku4QQMNw44i2n"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1484291443"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/401439547"
+    }
+   ]
+  },
+  {
+   "title": "Poltergeist",
+   "kind": "Single",
+   "date": "2019-11-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/poltergeist-single/1484291443"
+    }
+   ]
+  },
+  {
+   "title": "Amenomachi",
+   "kind": "Single",
+   "date": "2019-10-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/amenomachi-single/1480335925"
+    }
+   ]
+  },
+  {
+   "title": "Karakuridokei to Tang no Machi",
+   "kind": "Album",
+   "date": "2018-11-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/karakuridokei-to-tang-no-machi/1437230198"
+    }
+   ]
+  },
+  {
+   "title": "Flower Step",
+   "kind": "Single",
+   "date": "2018-08-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/flower-step-single/1409492919"
+    }
+   ]
+  },
+  {
+   "title": "ねごとの森のキマイラ",
+   "kind": "EP",
+   "date": "2018-05-23",
+   "links": []
+  },
+  {
+   "title": "Negotono Morino Kimaira",
+   "kind": "EP",
+   "date": "2018-05-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/negotono-morino-kimaira-ep/1369899012"
+    }
+   ]
+  },
+  {
+   "title": "Repeat",
+   "kind": "Single",
+   "date": "2018-01-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/repeat-single/1327192356"
+    }
+   ]
+  },
+  {
+   "title": "チクタク",
+   "kind": "Single",
+   "date": "2017-10-11",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6iOIVTBPCJwGGZEMslmeoq"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1290052592"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VICL-37323/"
+    }
+   ]
+  },
+  {
+   "title": "Distrance",
+   "kind": "Single",
+   "date": "2017-10-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/distrance-single/1287372537"
+    }
+   ]
+  },
+  {
+   "title": "Chikutaku",
+   "kind": "Single",
+   "date": "2017-10-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/chikutaku-single/1290052592"
+    }
+   ]
+  },
+  {
+   "title": "Sankakutobira No Mukougawa",
+   "kind": "EP",
+   "date": "2017-07-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sankakutobira-no-mukougawa-ep/1290052106"
+    }
+   ]
+  },
+  {
+   "title": "半魚人",
+   "kind": "Single",
+   "date": "2017-05-31",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174e236252b120abc6875c0c040",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://eddavilla.jp/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/__e_d_d_a__"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/__e_d_d_a__/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@__e_d_d_a__"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCwxUsBnC4gVTWUNFs-DFZeQ"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/05fBrcz8TP0pSUMIE5fOIW"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1289357898"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/Edda"
+  }
+ ],
+ "updated": "2026-12-27",
+ "tracks": {
+  "1743911253": [
+   "CRADLE",
+   "I think so"
+  ],
+  "1685592620": [
+   "無伴奏",
+   "存在の証明",
+   "シェイプシフター"
+  ],
+  "1678038258": [
+   "無伴奏"
+  ],
+  "1551889342": [
+   "奇跡",
+   "clone",
+   "知らない体温",
+   "Frau.Ebene",
+   "kaleidoscope",
+   "CIRCUS"
+  ],
+  "1496565765": [
+   "こもりうた",
+   "夢日記",
+   "ポルターガイスト",
+   "時をかけ飽きた少女",
+   "Alice in...",
+   "イマジナリーフレンド",
+   "ルンペル",
+   "戯曲",
+   "雨の街",
+   "リブート",
+   "バク"
+  ],
+  "1489147085": [
+   "イマジナリーフレンド"
+  ],
+  "1484291443": [
+   "ポルターガイスト"
+  ],
+  "1480335925": [
+   "雨の街"
+  ],
+  "1437230198": [
+   "からくり時計",
+   "フラワーステップ",
+   "ループ",
+   "エメラルド",
+   "トントン",
+   "リンドン",
+   "星のない空",
+   "宇宙ロケット",
+   "チクタク",
+   "カイバノネイロ",
+   "merry",
+   "導きの詩"
+  ],
+  "1409492919": [
+   "フラワーステップ",
+   "ミラージュ",
+   "魔法"
+  ],
+  "1369899012": [
+   "グールックとキオクのノロイ",
+   "夢のレイニー",
+   "ダルトン",
+   "さよなら人類",
+   "案内人"
+  ],
+  "1327192356": [
+   "リピート"
+  ],
+  "1290052592": [
+   "チクタク",
+   "ディストランス",
+   "魔法"
+  ],
+  "1287372537": [
+   "ディストランス"
+  ],
+  "1290052106": [
+   "不老不死",
+   "半魚人",
+   "エッセンシャルパレード",
+   "ベルベット",
+   "はちゃめちゃアイランド"
+  ]
+ },
+ "album_names": {
+  "1743911253": "",
+  "1685592620": "TVアニメ「魔法使いの嫁 SEASON2」エンディングテーマ 無伴奏",
+  "1678038258": "無伴奏",
+  "1551889342": "",
+  "1496565765": "いつかの夢のゆくところ",
+  "1489147085": "イマジナリーフレンド",
+  "1484291443": "ポルターガイスト",
+  "1480335925": "雨の街",
+  "1437230198": "からくり時計とタングの街",
+  "1409492919": "フラワーステップ",
+  "1369899012": "ねごとの森のキマイラ",
+  "1327192356": "リピート",
+  "1290052592": "チクタク",
+  "1287372537": "ディストランス",
+  "1290052106": "さんかく扉のむこうがわ"
+ },
+ "bands": [
+  {
+   "name": "omoi_dasenai",
+   "mbid": "6ff09773-8920-4a3b-a7c8-8f4fd5e09d25",
+   "member": true,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {
+   "無伴奏": {
+    "アートディレクション": [
+     "山田章吾"
+    ],
+    "デザイン": [
+     "山田章吾"
+    ],
+    "イラスト": [
+     "徳岡紘平"
+    ],
+    "マスタリング": [
+     "内田孝弘"
+    ],
+    "写真": [
+     "宮脇進"
+    ],
+    "プロデュース": [
+     "福田正夫",
+     "福尾龍也",
+     "伊藤将生",
+     "佐々木史朗",
+     "菅井敦"
+    ]
+   },
+   "ポルターガイスト": {
+    "イラスト": [
+     "ｷﾞﾌﾞﾐ〰︎! ﾄ ﾓ ﾀ ｶ"
+    ]
+   }
+  },
+  "songs": {
+   "無伴奏tvedit": {
+    "作曲": [
+     "白戸佑輔"
+    ],
+    "作詞": [
+     "岩里祐穂"
+    ]
+   },
+   "無伴奏": {
+    "ミックス": [
+     "高須寛光"
+    ],
+    "録音": [
+     "永井良和"
+    ],
+    "作曲": [
+     "白戸佑輔"
+    ],
+    "作詞": [
+     "岩里祐穂"
+    ]
+   },
+   "はちゃめちゃアイランド": {
+    "作曲": [
+     "edda",
+     "三輪コウダイ"
+    ],
+    "作詞": [
+     "edda",
+     "三輪コウダイ"
+    ]
+   },
+   "半魚人": {
+    "作曲": [
+     "edda",
+     "三輪コウダイ"
+    ],
+    "作詞": [
+     "edda",
+     "三輪コウダイ"
+    ]
+   },
+   "シェイプシフター": {
+    "ミックス": [
+     "永井良和"
+    ],
+    "録音": [
+     "永井良和"
+    ],
+    "作曲": [
+     "edda"
+    ],
+    "作詞": [
+     "edda"
+    ]
+   },
+   "シェイプシフターwithoutedda": {
+    "ミックス": [
+     "永井良和"
+    ],
+    "録音": [
+     "永井良和"
+    ],
+    "作曲": [
+     "edda"
+    ],
+    "作詞": [
+     "edda"
+    ]
+   },
+   "存在の証明": {
+    "ミックス": [
+     "高須寛光"
+    ],
+    "録音": [
+     "永井良和"
+    ],
+    "作曲": [
+     "清田直人"
+    ],
+    "作詞": [
+     "宮川弾"
+    ]
+   },
+   "存在の証明withoutedda": {
+    "ミックス": [
+     "高須寛光"
+    ],
+    "録音": [
+     "永井良和"
+    ],
+    "作曲": [
+     "清田直人"
+    ],
+    "作詞": [
+     "宮川弾"
+    ]
+   },
+   "無伴奏withoutedda": {
+    "ミックス": [
+     "高須寛光"
+    ],
+    "録音": [
+     "永井良和"
+    ],
+    "作曲": [
+     "白戸佑輔"
+    ],
+    "作詞": [
+     "岩里祐穂"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "山田章吾": "a300ada1-5e08-4d60-9808-9955d22a5f22",
+  "徳岡紘平": "560a05bc-9eee-49be-a2ae-bc4225b0fd0d",
+  "内田孝弘": "4f175468-be0f-4f19-8444-78d13355e7a4",
+  "宮脇進": "a08649bc-2fa6-465b-842f-bad1f532295a",
+  "福田正夫": "f8c0e31a-76d0-4dec-82b0-53ab502987e1",
+  "福尾龍也": "b697107f-271b-4214-b178-c13f0ccc9a74",
+  "伊藤将生": "cdbc54b5-00e6-4e13-9bc7-dc86f3a2c171",
+  "佐々木史朗": "015b5f0f-a481-4d74-bc82-b1f5a05efbd2",
+  "菅井敦": "ac472413-ed6c-4ed3-a1c2-050f6dc192d2",
+  "ｷﾞﾌﾞﾐ〰︎! ﾄ ﾓ ﾀ ｶ": "57dd5f43-9d85-4445-bf57-e47851acf5b6",
+  "白戸佑輔": "57585bc9-d100-4aef-b81c-d50632e70eba",
+  "岩里祐穂": "4b13ad82-e526-4cae-9c36-9db2a70352a1",
+  "高須寛光": "f969ebf6-f8dd-47fa-9c0d-50769a14cb8c",
+  "永井良和": "d8f59f8b-1c00-40ae-a5e1-2f1f81e67e67",
+  "edda": "897d6775-c84e-4911-a0a1-af66f7be5fde",
+  "三輪コウダイ": "8b39e89b-4400-4261-b49d-6b3ed990c86c",
+  "清田直人": "729e21e9-36d7-463c-adf7-5c45e1318eb0",
+  "宮川弾": "7dd62fa4-d408-446e-818d-21548b041559"
+ },
+ "credits_tried": "2026-12-27"
+}

@@ -1,0 +1,55 @@
+{
+ "id": 651,
+ "name": "和久井光司",
+ "kana": null,
+ "roma": "Wakui Kōji",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q11417121",
+ "mbid": "e845e70c-9517-4904-9f77-998d3f80128e",
+ "added": "2026-12-27",
+ "releases": [
+  {
+   "title": "ディランを唄う",
+   "kind": "Album",
+   "date": "2007-11-28",
+   "links": []
+  },
+  {
+   "title": "あの夏の感じ",
+   "kind": "Single",
+   "date": "2003-08-26",
+   "links": []
+  },
+  {
+   "title": "トーチソング・トリロジー",
+   "kind": "Album",
+   "date": "2003-02-15",
+   "links": []
+  },
+  {
+   "title": "フロム・ダスク・ティル・ドーン",
+   "kind": "Album",
+   "date": "2001-06-30",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.flying-dc.com/kw/"
+  },
+  {
+   "type": "blog",
+   "url": "http://kojiwakui.jugem.jp/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/koji_wakui"
+  }
+ ],
+ "updated": "2026-12-27",
+ "apple_tried": "2026-12-27"
+}

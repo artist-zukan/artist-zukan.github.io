@@ -1,0 +1,47 @@
+{
+ "id": 657,
+ "name": "野見山正貴",
+ "kana": null,
+ "roma": "Nomiyama Masaki",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q11646124",
+ "mbid": "9dfb110b-7e67-4e34-999b-b82a5a23eda3",
+ "added": "2026-12-27",
+ "releases": [
+  {
+   "title": "Silent Will",
+   "kind": "Album",
+   "date": "2008-09-24",
+   "links": []
+  },
+  {
+   "title": "最遊記RELOAD Image Album Vol. 2",
+   "kind": "Album",
+   "date": "2004-05-13",
+   "links": []
+  },
+  {
+   "title": "Power of Love",
+   "kind": "Album",
+   "date": "1996-12-04",
+   "links": []
+  },
+  {
+   "title": "face",
+   "kind": "Album",
+   "date": "1993-06-21",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "x",
+   "url": "https://x.com/masaki_nomiyama"
+  }
+ ],
+ "updated": "2026-12-27",
+ "apple_tried": "2026-12-27"
+}

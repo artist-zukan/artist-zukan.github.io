@@ -1,0 +1,65 @@
+{
+ "id": 654,
+ "name": "細坪基佳",
+ "kana": null,
+ "roma": "Hosotsubo Motoyoshi",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q11605813",
+ "mbid": "47165094-0874-428e-9e4b-5c73516dec09",
+ "added": "2026-12-27",
+ "releases": [
+  {
+   "title": "細坪基佳 IN 野音/夢の続きを…始めよう",
+   "kind": "Album",
+   "date": "2012-02-01",
+   "links": []
+  },
+  {
+   "title": "細坪基佳ベスト〜Dear Old Friends〜",
+   "kind": "Album",
+   "date": "2011-01-12",
+   "links": []
+  },
+  {
+   "title": "思い出は風の中に",
+   "kind": "Album",
+   "date": "2009-01-14",
+   "links": []
+  },
+  {
+   "title": "Nature of Year 2006〜君は僕の友達〜",
+   "kind": "Album",
+   "date": "2006-08-09",
+   "links": []
+  },
+  {
+   "title": "mana-zashi",
+   "kind": "Album",
+   "date": "2003-05-21",
+   "links": []
+  },
+  {
+   "title": "夜想曲",
+   "kind": "Album",
+   "date": "2002-04-20",
+   "links": []
+  },
+  {
+   "title": "Autumn Morning",
+   "kind": "Album",
+   "date": "2001-02-21",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.hosotsubo.com/"
+  }
+ ],
+ "updated": "2026-12-27",
+ "apple_tried": "2026-12-27"
+}

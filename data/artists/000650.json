@@ -1,0 +1,61 @@
+{
+ "id": 650,
+ "name": "永井真人",
+ "kana": null,
+ "roma": "Nagai Masato",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q11256226",
+ "mbid": "5969d5d9-a808-4a5a-855e-a9ff036ed3d7",
+ "added": "2026-12-27",
+ "releases": [
+  {
+   "title": "WILD DRIVE",
+   "kind": "Single",
+   "date": "2001-11-21",
+   "links": []
+  },
+  {
+   "title": "WILD&DELICATES",
+   "kind": "Album",
+   "date": "2001-02-21",
+   "links": []
+  },
+  {
+   "title": "蛍",
+   "kind": "Album",
+   "date": "2001-01-24",
+   "links": []
+  },
+  {
+   "title": "P-DOCTOR",
+   "kind": "Single",
+   "date": "2000-12-21",
+   "links": []
+  },
+  {
+   "title": "Eじゃん",
+   "kind": "Single",
+   "date": "2000-07-21",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.nagaimasato.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/onputorikun"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/nagaimasatori/"
+  }
+ ],
+ "updated": "2026-12-27",
+ "apple_tried": "2026-12-27"
+}

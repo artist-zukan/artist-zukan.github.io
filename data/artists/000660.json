@@ -1,0 +1,375 @@
+{
+ "id": 660,
+ "name": "珀",
+ "kana": null,
+ "roma": "Haku",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q128839008",
+ "mbid": "6789f368-333c-48c1-9d1c-2d44dd781523",
+ "added": "2026-12-27",
+ "releases": [
+  {
+   "title": "花の浮橋",
+   "kind": "EP",
+   "date": "2026-09-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%8A%B1%E3%81%AE%E6%B5%AE%E6%A9%8B-ep/6807714321"
+    }
+   ]
+  },
+  {
+   "title": "アスノヨゾラ哨戒班",
+   "kind": "Single",
+   "date": "2026-08-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A2%E3%82%B9%E3%83%8E%E3%83%A8%E3%82%BE%E3%83%A9%E5%93%A8%E6%88%92%E7%8F%AD-single/6794978872"
+    }
+   ]
+  },
+  {
+   "title": "Cradle (feat. 遼遼)",
+   "kind": "Single",
+   "date": "2026-07-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cradle-feat-%E9%81%BC%E9%81%BC-single/6786131676"
+    }
+   ]
+  },
+  {
+   "title": "心做し",
+   "kind": "Single",
+   "date": "2026-06-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%BF%83%E5%81%9A%E3%81%97-single/6772885495"
+    }
+   ]
+  },
+  {
+   "title": "ヒナギク (feat. Nora)",
+   "kind": "Single",
+   "date": "2026-05-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%92%E3%83%8A%E3%82%AE%E3%82%AF-feat-nora-single/1895573359"
+    }
+   ]
+  },
+  {
+   "title": "深海のリトルクライ",
+   "kind": "Single",
+   "date": "2026-04-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B7%B1%E6%B5%B7%E3%81%AE%E3%83%AA%E3%83%88%E3%83%AB%E3%82%AF%E3%83%A9%E3%82%A4-single/1889076457"
+    }
+   ]
+  },
+  {
+   "title": "disbelief",
+   "kind": "Single",
+   "date": "2024-08-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6HB3WYoMPGrlBAlPBBjOCS"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1760261701"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/623497281"
+    }
+   ]
+  },
+  {
+   "title": "まだ誰一人と知らない話を",
+   "kind": "Album",
+   "date": "2023-07-26",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1PCgdYrzUQ2IUo9DhRvs89"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1688120588"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/ANTCD-A0000010219/"
+    }
+   ]
+  },
+  {
+   "title": "Grieve",
+   "kind": "Single",
+   "date": "2022-12-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/grieve-single/1655842541"
+    }
+   ]
+  },
+  {
+   "title": "邂逅の旋律",
+   "kind": "Single",
+   "date": "2022-10-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%82%82%E9%80%85%E3%81%AE%E6%97%8B%E5%BE%8B-single/1646023383"
+    }
+   ]
+  },
+  {
+   "title": "ユーフォリック",
+   "kind": "Single",
+   "date": "2022-08-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%A6%E3%83%BC%E3%83%95%E3%82%A9%E3%83%AA%E3%83%83%E3%82%AF-single/1635924088"
+    }
+   ]
+  },
+  {
+   "title": "碧落の地より",
+   "kind": "Single",
+   "date": "2022-07-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%A2%A7%E8%90%BD%E3%81%AE%E5%9C%B0%E3%82%88%E3%82%8A-single/1631968086"
+    }
+   ]
+  },
+  {
+   "title": "Repent",
+   "kind": "Single",
+   "date": "2022-05-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/repent-single/1619119118"
+    }
+   ]
+  },
+  {
+   "title": "眩耀",
+   "kind": "Single",
+   "date": "2022-04-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%9C%A9%E8%80%80-single/1616474067"
+    }
+   ]
+  },
+  {
+   "title": "FICTION",
+   "kind": "Single",
+   "date": "2022-03-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fiction-single/1621233126"
+    }
+   ]
+  },
+  {
+   "title": "片道旅行記",
+   "kind": "Single",
+   "date": "2021-12-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%89%87%E9%81%93%E6%97%85%E8%A1%8C%E8%A8%98-single/1596393693"
+    }
+   ]
+  },
+  {
+   "title": "ひカゲもの",
+   "kind": "Single",
+   "date": "2021-12-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%B2%E3%82%AB%E3%82%B2%E3%82%82%E3%81%AE-single/1600613562"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174e62216df8fdc3cf488f455ac",
+ "links": [
+  {
+   "type": "x",
+   "url": "https://x.com/ko_haku1224"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/ko_haku_1224/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@ko_haku1224"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCcAflJCosMkzXuJEKmKnLCQ"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/5pYWH9L8OcnvIXS1V1cO2L"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1600108921"
+  },
+  {
+   "type": "ytmusic",
+   "url": "https://music.youtube.com/channel/UCcAflJCosMkzXuJEKmKnLCQ"
+  },
+  {
+   "type": "amazon",
+   "url": "https://music.amazon.co.jp/artists/B09Z29P9P4"
+  },
+  {
+   "type": "line",
+   "url": "https://music.line.me/webapp/artist/mi000000001786bd48"
+  },
+  {
+   "type": "awa",
+   "url": "https://s.awa.fm/artist/40be07d2089dd07cd040"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/1495311/"
+  }
+ ],
+ "updated": "2026-12-27",
+ "tracks": {
+  "6807714321": [
+   "棘",
+   "ヒナギク(feat. Nora)",
+   "花一朶",
+   "Cradle (feat. 遼遼)",
+   "懐旧談",
+   "徒花"
+  ],
+  "6794978872": [
+   "アスノヨゾラ哨戒班"
+  ],
+  "6786131676": [
+   "Cradle (feat. 遼遼)"
+  ],
+  "6772885495": [
+   "心做し"
+  ],
+  "1895573359": [
+   "ヒナギク (feat. Nora)"
+  ],
+  "1889076457": [
+   "深海のリトルクライ"
+  ],
+  "1760261701": [
+   "disbelief"
+  ],
+  "1688120588": [
+   "まだ誰一人と知らない話を",
+   "糠星の備忘録",
+   "眩耀 AL Version",
+   "涙淵に沈む AL Version",
+   "Grieve",
+   "Nocturnal",
+   "ユーフォリック",
+   "Angraecum",
+   "FICTION AL Version",
+   "邂逅の旋律",
+   "ひカゲもの AL Version",
+   "残照とハナムケ",
+   "碧落の地より AL Version",
+   "fragment"
+  ],
+  "1655842541": [
+   "Grieve"
+  ],
+  "1646023383": [
+   "邂逅の旋律"
+  ],
+  "1635924088": [
+   "ユーフォリック"
+  ],
+  "1631968086": [
+   "碧落の地より"
+  ],
+  "1619119118": [
+   "Repent"
+  ],
+  "1616474067": [
+   "眩耀"
+  ],
+  "1621233126": [
+   "FICTION"
+  ],
+  "1596393693": [
+   "片道旅行記"
+  ],
+  "1600613562": [
+   "ひカゲもの"
+  ]
+ },
+ "album_names": {
+  "6807714321": "花の浮橋",
+  "6794978872": "アスノヨゾラ哨戒班",
+  "6786131676": "Cradle (feat. 遼遼)",
+  "6772885495": "心做し",
+  "1895573359": "ヒナギク (feat. Nora)",
+  "1889076457": "深海のリトルクライ",
+  "1760261701": "",
+  "1688120588": "まだ誰一人と知らない話を",
+  "1655842541": "",
+  "1646023383": "邂逅の旋律",
+  "1635924088": "ユーフォリック",
+  "1631968086": "碧落の地より",
+  "1619119118": "",
+  "1616474067": "眩耀",
+  "1621233126": "",
+  "1596393693": "片道旅行記",
+  "1600613562": "ひカゲもの"
+ },
+ "bands": [],
+ "credits": {
+  "works": {},
+  "songs": {
+   "言えない想い": {
+    "作曲": [
+     "珀"
+    ],
+    "作詞": [
+     "みさき"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "珀": "6789f368-333c-48c1-9d1c-2d44dd781523",
+  "みさき": "4bc97fb1-3258-407f-96cd-834a37d371e5"
+ },
+ "credits_tried": "2026-12-27"
+}

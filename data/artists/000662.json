@@ -1,0 +1,220 @@
+{
+ "id": 662,
+ "name": "幸木野花",
+ "kana": "こきのはな",
+ "roma": "Koki Nohana",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": null,
+ "mbid": "bb3d6299-66fe-4621-acd4-c7ca3b9c83db",
+ "added": "2026-12-27",
+ "releases": [
+  {
+   "title": "世界は目の前に",
+   "kind": "Single",
+   "date": "2024-01-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4yXI19ZX9P4edYwLYbI8yC"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1719948961"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/520679502"
+    }
+   ]
+  },
+  {
+   "title": "あなたの見える街まで",
+   "kind": "Single",
+   "date": "2023-12-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4MhBwlJzNpi8902AEUn33t"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1717727096"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/515408212"
+    }
+   ]
+  },
+  {
+   "title": "ラムネの夏",
+   "kind": "Single",
+   "date": "2023-11-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/47IO0t6VbgrW2AGpkO9fVH"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1714428437"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/509660291"
+    }
+   ]
+  },
+  {
+   "title": "ひとりとひとりと",
+   "kind": "EP",
+   "date": "2021",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab6761610000517441a48cb899e435e9a77a1c75",
+ "links": [
+  {
+   "type": "x",
+   "url": "https://x.com/lego_wildflower"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/nohanakoki/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCibO0OBHRwejDykUWDElPHg"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/2Ee82nJvgbVlGFgS98kfPj"
+  },
+  {
+   "type": "ytmusic",
+   "url": "https://music.youtube.com/channel/UCnuLzLIPLwu2nuxCMfIyFdg"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/67561282"
+  },
+  {
+   "type": "soundcloud",
+   "url": "https://soundcloud.com/nohana-koki"
+  }
+ ],
+ "updated": "2026-12-27",
+ "apple_tried": "2026-12-27",
+ "tracks": {
+  "1719948961": [],
+  "1717727096": [],
+  "1714428437": []
+ },
+ "album_names": {
+  "1719948961": "",
+  "1717727096": "",
+  "1714428437": ""
+ },
+ "bands": [
+  {
+   "name": "花と風",
+   "mbid": "cbbed610-7b11-4b4b-94a0-1c3e1faec2f6",
+   "member": true,
+   "ended": false
+  },
+  {
+   "name": "花と風",
+   "mbid": "cbbed610-7b11-4b4b-94a0-1c3e1faec2f6",
+   "member": true,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {
+   "ひとりとひとりと": {
+    "アートワーク": [
+     "幸木野花"
+    ],
+    "作曲": [
+     "幸木野花"
+    ],
+    "作詞": [
+     "幸木野花"
+    ],
+    "マスタリング": [
+     "平松 稜大"
+    ],
+    "ミックス": [
+     "平松 稜大"
+    ]
+   },
+   "世界は目の前に": {
+    "アートワーク": [
+     "幸木野花"
+    ],
+    "作曲": [
+     "幸木野花"
+    ],
+    "作詞": [
+     "幸木野花"
+    ]
+   },
+   "あなたの見える街まで": {
+    "アートワーク": [
+     "幸木野花"
+    ],
+    "作曲": [
+     "幸木野花"
+    ],
+    "作詞": [
+     "幸木野花"
+    ]
+   },
+   "ラムネの夏": {
+    "アートワーク": [
+     "幸木野花"
+    ],
+    "作曲": [
+     "幸木野花"
+    ],
+    "作詞": [
+     "幸木野花"
+    ]
+   }
+  },
+  "songs": {
+   "あなたの見える街まで": {
+    "編曲": [
+     "アポンタイム"
+    ]
+   },
+   "ひとりとひとりと": {
+    "作曲": [
+     "幸木野花"
+    ],
+    "作詞": [
+     "幸木野花"
+    ]
+   },
+   "ラムネの夏": {
+    "編曲": [
+     "アポンタイム"
+    ]
+   },
+   "世界は目の前に": {
+    "編曲": [
+     "アポンタイム"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "幸木野花": "bb3d6299-66fe-4621-acd4-c7ca3b9c83db",
+  "平松 稜大": "3ef3dc21-84ab-498f-9194-941f51d0c751",
+  "アポンタイム": "58b86b45-c388-435d-84c7-697f53db2f07"
+ },
+ "credits_tried": "2026-12-27"
+}

@@ -1,0 +1,39 @@
+{
+ "id": 655,
+ "name": "桐ヶ谷仁",
+ "kana": "きりがや じん",
+ "roma": "Kirigaya Jin",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q108193863",
+ "mbid": "eea890f5-479b-4a0b-9943-eb6041f26448",
+ "added": "2026-12-27",
+ "releases": [
+  {
+   "title": "コンプリート・アルファ・イヤーズ",
+   "kind": "Album",
+   "date": "2005-09-21",
+   "links": []
+  },
+  {
+   "title": "JIN",
+   "kind": "Album",
+   "date": "1983-10-21",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://jinkirigaya.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/jinkirigaya"
+  }
+ ],
+ "updated": "2026-12-27",
+ "apple_tried": "2026-12-27"
+}

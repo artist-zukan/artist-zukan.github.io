@@ -1,0 +1,67 @@
+{
+ "id": 656,
+ "name": "竹本孝之",
+ "kana": null,
+ "roma": "Takemoto Takayuki",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q11599154",
+ "mbid": "c81aea0f-7176-4296-a7bc-ca1ca4ef55f4",
+ "added": "2026-12-27",
+ "releases": [
+  {
+   "title": "UTAKATA",
+   "kind": "Album",
+   "date": "2013-12-24",
+   "links": []
+  },
+  {
+   "title": "For you…",
+   "kind": "Album",
+   "date": "2012-07-21",
+   "links": []
+  },
+  {
+   "title": "風花",
+   "kind": "Single",
+   "date": "2011-11-11",
+   "links": []
+  },
+  {
+   "title": "GENESIS",
+   "kind": "Album",
+   "date": "2011-01-11",
+   "links": []
+  },
+  {
+   "title": "ゴールデン☆ベスト 竹本孝之",
+   "kind": "Album",
+   "date": "2008-01-23",
+   "links": []
+  },
+  {
+   "title": "ゴールデン・Jポップ〜ザ・ベスト",
+   "kind": "Album",
+   "date": "1999-09-22",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.takemoto-t.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/takemotobox"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/takayuki.takemoto"
+  }
+ ],
+ "updated": "2026-12-27",
+ "apple_tried": "2026-12-27"
+}

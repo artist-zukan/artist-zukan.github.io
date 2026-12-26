@@ -1,0 +1,35 @@
+{
+ "id": 652,
+ "name": "吉田政美",
+ "kana": "よしだ まさみ",
+ "roma": "Masami Yoshida",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "新潟県",
+ "qid": "Q11413836",
+ "mbid": "90be1bcf-0893-4361-bf3f-6ca3b41120c7",
+ "added": "2026-12-27",
+ "releases": [
+  {
+   "title": "My tune My turn",
+   "kind": "Album",
+   "date": "1980",
+   "links": []
+  },
+  {
+   "title": "Tree of Life",
+   "kind": "Album",
+   "date": "1976-12",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%90%89%E7%94%B0%E6%94%BF%E7%BE%8E"
+  }
+ ],
+ "updated": "2026-12-27",
+ "apple_tried": "2026-12-27"
+}

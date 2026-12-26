@@ -1,0 +1,57 @@
+{
+ "id": 653,
+ "name": "宮原学",
+ "kana": null,
+ "roma": "Miyahara Manabu",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q11453389",
+ "mbid": "66b51633-ccda-410b-8270-8047366b524f",
+ "added": "2026-12-27",
+ "releases": [
+  {
+   "title": "JAPAN",
+   "kind": "Single",
+   "date": "2012-06-06",
+   "links": []
+  },
+  {
+   "title": "Manabu Miyahara〜The Double Clash!",
+   "kind": "Album",
+   "date": "2010-11-24",
+   "links": []
+  },
+  {
+   "title": "MIYAHARA MANABU",
+   "kind": "Album",
+   "date": "1999-01-25",
+   "links": []
+  },
+  {
+   "title": "フラッシュ・バック",
+   "kind": "Album",
+   "date": "1989-05-03",
+   "links": []
+  },
+  {
+   "title": "Rain Step",
+   "kind": "Single",
+   "date": "",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.manabu-miyahara.com/"
+  },
+  {
+   "type": "blog",
+   "url": "http://manabie.jugem.jp/"
+  }
+ ],
+ "updated": "2026-12-27",
+ "apple_tried": "2026-12-27"
+}

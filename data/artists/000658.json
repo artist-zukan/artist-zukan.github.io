@@ -1,0 +1,146 @@
+{
+ "id": 658,
+ "name": "峠恵子",
+ "kana": null,
+ "roma": "Tōge Keiko",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q11476056",
+ "mbid": "6cb7fa13-8acf-4ae0-adc8-4c06927a5899",
+ "added": "2026-12-27",
+ "releases": [
+  {
+   "title": "GOLDEN☆BEST Limited Singles & More",
+   "kind": "Album",
+   "date": "2018-09-27",
+   "links": []
+  },
+  {
+   "title": "鉄道・絶景の旅II",
+   "kind": "EP",
+   "date": "2010-10-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%89%84%E9%81%93-%E7%B5%B6%E6%99%AF%E3%81%AE%E6%97%85ii-ep/396067398"
+    }
+   ]
+  },
+  {
+   "title": "鉄道・絶景の旅",
+   "kind": "EP",
+   "date": "2009-11-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%89%84%E9%81%93-%E7%B5%B6%E6%99%AF%E3%81%AE%E6%97%85-ep/336575772"
+    }
+   ]
+  },
+  {
+   "title": "Something Doing",
+   "kind": "Album",
+   "date": "1994-01-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1mWVUCkOgYrlMpF7rP9AXh"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1537206079"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/151845632"
+    }
+   ]
+  },
+  {
+   "title": "風をとらえて",
+   "kind": "Album",
+   "date": "1992-01-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0slPylzxcSPMhbp8N7TUS0"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1537205792"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/151883292"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0274dfed71c0fc156f400de3d4",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.togekeiko.com/"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/411QOynNXJsc7avCf55Ccx"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/336575799"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/4351866"
+  }
+ ],
+ "updated": "2026-12-27",
+ "tracks": {
+  "396067398": [
+   "旅物語",
+   "君だけの指定席",
+   "大地のうた"
+  ],
+  "336575772": [
+   "主人公",
+   "主人公 (アコースティック)",
+   "あずさ2号 (アコースティック)"
+  ],
+  "1537206079": [
+   "Happy Holiday",
+   "ひとさじの勇気",
+   "二度と来ないで",
+   "騙されてあげたの",
+   "雨の中に夏がいる",
+   "48億分の1のあなた〜あすなろ白書〜",
+   "Goodbye ハリケーン",
+   "恋はHave a nice day",
+   "いつか見たサンセット",
+   "私があなたに出来る事",
+   "街は10 miles away",
+   "明るい街角"
+  ],
+  "1537205792": [
+   "両手にイマジネイション",
+   "優しい風",
+   "You're Everything",
+   "あの虹を守りたくて",
+   "Starlight in your eyes",
+   "ジェット気流",
+   "接吻",
+   "今の私、今のあなた",
+   "心配しないで",
+   "真夏のドライブ",
+   "遥かな大地の果てで〜Won't you take my heart〜"
+  ]
+ },
+ "album_names": {
+  "396067398": "鉄道・絶景の旅II",
+  "336575772": "鉄道・絶景の旅",
+  "1537206079": "",
+  "1537205792": "風をとらえて"
+ }
+}
