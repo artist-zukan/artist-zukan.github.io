@@ -1,0 +1,586 @@
+{
+ "id": 697,
+ "name": "竹内アンナ",
+ "kana": null,
+ "roma": "Anna Takeuchi",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q68185273",
+ "mbid": "cecd726d-3760-41f8-a994-7f3b1d756d11",
+ "added": "2026-12-27",
+ "releases": [
+  {
+   "title": "MIXTAPE",
+   "kind": "Album",
+   "date": "2026-08-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mixtape/6791136717"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/1029666652"
+    }
+   ]
+  },
+  {
+   "title": "adabana midnight",
+   "kind": "Single",
+   "date": "2026-02-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/adabana-midnight-single/1870861702"
+    }
+   ]
+  },
+  {
+   "title": "P.S. I LOVE YOU",
+   "kind": "Single",
+   "date": "2025-11-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/p-s-i-love-you-single/1850623033"
+    }
+   ]
+  },
+  {
+   "title": "真昼のランデヴー",
+   "kind": "Single",
+   "date": "2025-07-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%9C%9F%E6%98%BC%E3%81%AE%E3%83%A9%E3%83%B3%E3%83%87%E3%83%B4%E3%83%BC-single/1821598851"
+    }
+   ]
+  },
+  {
+   "title": "デコレーション",
+   "kind": "Single",
+   "date": "2024-11-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1CB2ggYfXU20hjf2usKGC4"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1779193523"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000010/4988004177477/"
+    }
+   ]
+  },
+  {
+   "title": "DRAMAS",
+   "kind": "Album",
+   "date": "2024-03-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1z48j7VLXraAx764gX46gq"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1734420866"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_lmNW0hDkUMmLIvb-aMZ3BIo1G8hAqJjYM"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0CX8LJDSP"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb0000000003719844"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/d950a1acd39f1df29b21"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A1034298481/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000010/4988004174049/"
+    }
+   ]
+  },
+  {
+   "title": "たぶん、きっと、ぜったい",
+   "kind": "Single",
+   "date": "2023-08-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3CwENF30PIMJt42GnY9sY7"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1699701016"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_mNLS_znZE5V2ko8IuVRnnAZsIvhjy7F8w"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0CD1KZSW6"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb0000000002f9ff49"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/950a768f9b2fe8540379"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A1028695697/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000010/4988004171802/"
+    }
+   ]
+  },
+  {
+   "title": "at FIVE",
+   "kind": "EP",
+   "date": "2023-02-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3AlHjPKoS19K8tEGwrR5aS"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1670039547"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000010/4988004167799/"
+    }
+   ]
+  },
+  {
+   "title": "サヨナラ",
+   "kind": "Single",
+   "date": "2022-11-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1Va1TvNOwTbU3n5yeWW8qP"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1653049991"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000010/4988004168277/"
+    }
+   ]
+  },
+  {
+   "title": "made my day (feat. 黒田卓也 & Mercus D)",
+   "kind": "Single",
+   "date": "2022-10-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/made-my-day-feat-%E9%BB%92%E7%94%B0%E5%8D%93%E4%B9%9F-mercus-d-single/1874784418"
+    }
+   ]
+  },
+  {
+   "title": "made my day",
+   "kind": "Single",
+   "date": "2022-10-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6MxRGKcSWjnBdn1ywHfu7Y"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1649261115"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000010/4988004167928/"
+    }
+   ]
+  },
+  {
+   "title": "あいたいわ",
+   "kind": "Single",
+   "date": "2022-09-28",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/29hrW061sEYxEqFdSxmUkv"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1644279406"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000010/4988004167430/"
+    }
+   ]
+  },
+  {
+   "title": "泡沫SUMMER",
+   "kind": "Single",
+   "date": "2022-07-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/23x4kD170pNzrSvjgX8brP"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1629350072"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_m4_v7V_AZ6pL4xPTNWmnFV3bFsrOrhDNo"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0B3WS38WR"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/96b2c86d60e0684f3644"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A1022204919/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000010/4988004166495/"
+    }
+   ]
+  },
+  {
+   "title": "Hand in Hand",
+   "kind": "Single",
+   "date": "2022-04-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/774S9VpGeBiH66NwMxlrzN"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1621456254"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000010/4988004166006/"
+    }
+   ]
+  },
+  {
+   "title": "TICKETS",
+   "kind": "Album",
+   "date": "2022-03-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4Rt5bFyqY0uE8wdXJMID9z"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1608129340"
+    }
+   ]
+  },
+  {
+   "title": "Now For Ever (with AFRO PARKER)",
+   "kind": "Single",
+   "date": "2021-11-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/now-for-ever-with-afro-parker-single/1862900378"
+    }
+   ]
+  },
+  {
+   "title": "Now For Ever",
+   "kind": "Single",
+   "date": "2021-11-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2OegblezfBKlHhD0U0QoAG"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1591449614"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000010/4988004163616/"
+    }
+   ]
+  },
+  {
+   "title": "ICE CREAM.",
+   "kind": "Single",
+   "date": "2021-08-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ice-cream-single/1862897357"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000010/4988004162497_F/"
+    }
+   ]
+  },
+  {
+   "title": "Love Your Love –Acoustic Motion–",
+   "kind": "Single",
+   "date": "2021-07-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2wi5KiLfZ8aFZo3mFruopT"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1574834043"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000010/4988004162350/"
+    }
+   ]
+  },
+  {
+   "title": "SUNKISSed GIRL –Acoustic Vacation–",
+   "kind": "Single",
+   "date": "2021-07-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/317yed4q2E9b6xJG8mdyyA"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1574452319"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000010/4988004162343/"
+    }
+   ]
+  },
+  {
+   "title": "ALRIGHT –Acoustic Session–",
+   "kind": "Single",
+   "date": "2021-06-26",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/23AabxqOVCCCZZBBkY50IK"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1572773719"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000010/4988004162008/"
+    }
+   ]
+  },
+  {
+   "title": "Free! Free! Free! – From THE FIRST TAKE",
+   "kind": "Single",
+   "date": "2020-12-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5tXV2bipxnaKwgCVtBCRiv"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1544423808"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000010/4988004160257/"
+    }
+   ]
+  },
+  {
+   "title": "at FOUR",
+   "kind": "EP",
+   "date": "2020-10-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/at-four-ep/1864940116"
+    }
+   ]
+  },
+  {
+   "title": "MATOUSIC",
+   "kind": "Album",
+   "date": "2020-03-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5rdF0hrZ2g00WSK2TMXRkC"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1498897508"
+    }
+   ]
+  },
+  {
+   "title": "B.M.B",
+   "kind": "Single",
+   "date": "2019-11-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4qQHQ8jfMf53Nqiv6Tigds"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1488562619"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000010/4988004156250/"
+    }
+   ]
+  },
+  {
+   "title": "at THREE",
+   "kind": "EP",
+   "date": "2019-06-26",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6BrOayxchyWmrufGnLJKLP"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1466570917"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000010/4988004153457/"
+    }
+   ]
+  },
+  {
+   "title": "at TWO",
+   "kind": "EP",
+   "date": "2019-01-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/at-two-ep/1864938243"
+    }
+   ]
+  },
+  {
+   "title": "at ONE",
+   "kind": "EP",
+   "date": "2018-08-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/at-one-ep/1864937431"
+    }
+   ]
+  },
+  {
+   "title": "alright",
+   "kind": "Single",
+   "date": "2018-04-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1383588806"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000010/C123/"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174c75a0877e847c94fa1405dfb",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://takeuchianna.com"
+  },
+  {
+   "type": "official",
+   "url": "http://sma.co.jp/english/annatakeuchi/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/AnnaSingGuitar"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/at_information"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/annasingguitar/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@at_information"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCIDa-QS3JhEmDzItroA59PA"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/7JbJSRUH6Wu2RtDfn8rbzw"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1383588813"
+  },
+  {
+   "type": "soundcloud",
+   "url": "https://soundcloud.com/annasingguitar"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E7%AB%B9%E5%86%85%E3%82%A2%E3%83%B3%E3%83%8A"
+  }
+ ],
+ "updated": "2026-12-27"
+}

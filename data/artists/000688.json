@@ -1,0 +1,29 @@
+{
+ "id": 688,
+ "name": "音羽信",
+ "kana": null,
+ "roma": "Otowa Shin",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": null,
+ "mbid": "7a86ff72-80a7-48b4-a6cf-f0f9f72edfb6",
+ "added": "2026-12-27",
+ "releases": [
+  {
+   "title": "OTOWA SHIN 2",
+   "kind": "Album",
+   "date": "2010-12-15",
+   "links": []
+  },
+  {
+   "title": "わすれがたみ",
+   "kind": "Album",
+   "date": "1974",
+   "links": []
+  }
+ ],
+ "links": [],
+ "updated": "2026-12-27"
+}

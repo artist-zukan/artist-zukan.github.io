@@ -1,0 +1,445 @@
+{
+ "id": 700,
+ "name": "Karin.",
+ "kana": null,
+ "roma": "Karin.",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "茨城県",
+ "qid": "Q90865317",
+ "mbid": "28a0882d-4486-40ea-9192-1ce07d28566a",
+ "added": "2026-12-27",
+ "releases": [
+  {
+   "title": "硝子の海",
+   "kind": "Single",
+   "date": "2026-08-12",
+   "links": []
+  },
+  {
+   "title": "Garasunoumi",
+   "kind": "Single",
+   "date": "2026-08-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/garasunoumi-single/6793912563"
+    }
+   ]
+  },
+  {
+   "title": "水葬",
+   "kind": "Single",
+   "date": "2025-11-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6AL8SABko3E1cpmLqdMKgT"
+    }
+   ]
+  },
+  {
+   "title": "Burial Sea",
+   "kind": "Single",
+   "date": "2025-11-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/burial-sea-single/1851529402"
+    }
+   ]
+  },
+  {
+   "title": "言わなきゃ良かった",
+   "kind": "Single",
+   "date": "2025-06-18",
+   "links": []
+  },
+  {
+   "title": "I Wish I Hadn't Said That.",
+   "kind": "Single",
+   "date": "2025-06-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-wish-i-hadnt-said-that-single/1820165410"
+    }
+   ]
+  },
+  {
+   "title": "嘘が甘いから",
+   "kind": "EP",
+   "date": "2025-02-26",
+   "links": []
+  },
+  {
+   "title": "Usogaamaikara",
+   "kind": "Single",
+   "date": "2025-02-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/usogaamaikara-single/1796180861"
+    }
+   ]
+  },
+  {
+   "title": "タワマン文学",
+   "kind": "Single",
+   "date": "2024-08-28",
+   "links": []
+  },
+  {
+   "title": "Tawaman Bungaku",
+   "kind": "Single",
+   "date": "2024-08-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tawaman-bungaku-single/1763482597"
+    }
+   ]
+  },
+  {
+   "title": "僕だけの戦争",
+   "kind": "Single",
+   "date": "2024-01-31",
+   "links": []
+  },
+  {
+   "title": "My Own War",
+   "kind": "Single",
+   "date": "2024-01-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/my-own-war-single/1727544057"
+    }
+   ]
+  },
+  {
+   "title": "私達の幸せは",
+   "kind": "Album",
+   "date": "2023-03-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1670026743"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602455249265/"
+    }
+   ]
+  },
+  {
+   "title": "KuuhakunoIbasho",
+   "kind": "Single",
+   "date": "2022-10-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kuuhakunoibasho-single/1647757865"
+    }
+   ]
+  },
+  {
+   "title": "Anataniaitainoni",
+   "kind": "Single",
+   "date": "2022-08-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/anataniaitainoni-single/1639018761"
+    }
+   ]
+  },
+  {
+   "title": "星屑ドライブ",
+   "kind": "EP",
+   "date": "2022-06-08",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3xYJlfLMWIPVlaa4We5XkB"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1616428403"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602445615124/"
+    }
+   ]
+  },
+  {
+   "title": "Hoshikuzu Drive - ep",
+   "kind": "Album",
+   "date": "2022-06-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hoshikuzu-drive-ep/1616428403"
+    }
+   ]
+  },
+  {
+   "title": "二人なら",
+   "kind": "EP",
+   "date": "2021-10-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0eHaOjwejD2VOHIOqybwvX"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1587691669"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_m7k1iMcoWio0GUFB2-EgbxS_MgJt_3CYw"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B09H8ZBSZR"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb0000000002411b2d"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/bc1593781ef14b4ce886"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602438863419/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/266770222"
+    }
+   ]
+  },
+  {
+   "title": "Futarinara - ep",
+   "kind": "Album",
+   "date": "2021-10-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/futarinara-ep/1587691669"
+    }
+   ]
+  },
+  {
+   "title": "solitude minority",
+   "kind": "EP",
+   "date": "2021-05-12",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4B71EzEsRtx9R3e0IgbwkO"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1559472570"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602435825724/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/227842182"
+    }
+   ]
+  },
+  {
+   "title": "solitude ability",
+   "kind": "Album",
+   "date": "2021-03-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6mTr8f4Rmt5Ez1KwyRDywi"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1550751784"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602435754031/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/211801392"
+    }
+   ]
+  },
+  {
+   "title": "この感情にはまだ名前がない",
+   "kind": "EP",
+   "date": "2020-12-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1537039034"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602435366760/"
+    }
+   ]
+  },
+  {
+   "title": "Konokanjoniha Madanamaeganai",
+   "kind": "EP",
+   "date": "2020-12-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/konokanjoniha-madanamaeganai-ep/1537039034"
+    }
+   ]
+  },
+  {
+   "title": "知らない言葉を愛せない",
+   "kind": "EP",
+   "date": "2020-08-21",
+   "links": []
+  },
+  {
+   "title": "Shiranaikotobawo Aisenai - ep",
+   "kind": "Album",
+   "date": "2020-08-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shiranaikotobawo-aisenai-ep/1522641519"
+    }
+   ]
+  },
+  {
+   "title": "君が生きる街",
+   "kind": "EP",
+   "date": "2020-05-22",
+   "links": []
+  },
+  {
+   "title": "Kimiga Ikirumachi - ep",
+   "kind": "Album",
+   "date": "2020-05-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kimiga-ikirumachi-ep/1508154466"
+    }
+   ]
+  },
+  {
+   "title": "メランコリックモラトリアム",
+   "kind": "Album",
+   "date": "2020-02-12",
+   "links": []
+  },
+  {
+   "title": "Melancholic Moratorium",
+   "kind": "Album",
+   "date": "2020-02-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/melancholic-moratorium/1496884142"
+    }
+   ]
+  },
+  {
+   "title": "Inochino Tsukaikata",
+   "kind": "Single",
+   "date": "2019-12-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/inochino-tsukaikata-single/1488551060"
+    }
+   ]
+  },
+  {
+   "title": "アイデンティティクライシス",
+   "kind": "Album",
+   "date": "2019-08-07",
+   "links": []
+  },
+  {
+   "title": "Identity Crisis",
+   "kind": "Album",
+   "date": "2019-08-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/identity-crisis/1464097599"
+    }
+   ]
+  },
+  {
+   "title": "愛を叫んでみた",
+   "kind": "Single",
+   "date": "2019-06-08",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6VAEY6XkRtT4lraXj8P7Ov"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051741e332b3df4d7821c20c2741c",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://karin-official.com/"
+  },
+  {
+   "type": "official",
+   "url": "https://www.universal-music.co.jp/karin/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/_Karin_official"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/_Karin_info"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/_karin_official/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@_karin_official"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCB6Dl5at1tt6DE3CiUMehqQ"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/0PZn9J0BdIbkiYVvfzP0eg"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1465844177"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/Karin."
+  }
+ ],
+ "updated": "2026-12-27"
+}

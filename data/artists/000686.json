@@ -1,0 +1,49 @@
+{
+ "id": 686,
+ "name": "伊豆田洋之",
+ "kana": null,
+ "roma": "Izuta Hiroyuki",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q11380588",
+ "mbid": "16d75a3f-d159-40dc-bdef-ded4fc6a31cf",
+ "added": "2026-12-27",
+ "releases": [
+  {
+   "title": "幸せの扉",
+   "kind": "Album",
+   "date": "2011-10-05",
+   "links": []
+  },
+  {
+   "title": "In Your Eyes",
+   "kind": "Album",
+   "date": "1990-07-21",
+   "links": []
+  },
+  {
+   "title": "CLUB TRAMPS",
+   "kind": "Album",
+   "date": "1989-11-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5T5lueRwPF3gShl25imWAI"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1537206549"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://homepage1.nifty.com/izuta/"
+  }
+ ],
+ "updated": "2026-12-27"
+}

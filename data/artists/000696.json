@@ -1,0 +1,1014 @@
+{
+ "id": 696,
+ "name": "Mega Shinnosuke",
+ "kana": null,
+ "roma": "Mega Shinnosuke",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "東京都",
+ "qid": "Q88449432",
+ "mbid": "3af93304-773b-4826-bced-f05119c56159",
+ "added": "2026-12-27",
+ "releases": [
+  {
+   "title": "Oh My Friend",
+   "kind": "Single",
+   "date": "2026-12-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/oh-my-friend-single/6844391302"
+    }
+   ]
+  },
+  {
+   "title": "Skirt",
+   "kind": "EP",
+   "date": "2026-10-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/skirt-ep/6818026116"
+    }
+   ]
+  },
+  {
+   "title": "Unmei No Kimi (Sped Up Ver.)",
+   "kind": "Single",
+   "date": "2026-08-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/unmei-no-kimi-sped-up-ver-single/6793432101"
+    }
+   ]
+  },
+  {
+   "title": "運命の君",
+   "kind": "Single",
+   "date": "2026-07-08",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0EU29QyzTMEl8brlDIIMzC"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/6783704597"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_lT-hPIuI2hoDZwz5N9hBwUz4S8vhJCQQg"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.com/albums/B0H6JN7B9K"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/1018509611"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/538956242"
+    }
+   ]
+  },
+  {
+   "title": "Unmei No Kimi",
+   "kind": "Single",
+   "date": "2026-07-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/unmei-no-kimi-single/6783704597"
+    }
+   ]
+  },
+  {
+   "title": "天使様†",
+   "kind": "Album",
+   "date": "2025-11-19",
+   "links": []
+  },
+  {
+   "title": "Tenshisama",
+   "kind": "Album",
+   "date": "2025-11-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tenshisama/1851917342"
+    }
+   ]
+  },
+  {
+   "title": "ごはん食べヨ",
+   "kind": "Single",
+   "date": "2025-10-08",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/17bQKpu8llYwwTefRro2UL"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1843292477"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_n9dFZfAT_F-S_TtgQY154GD4rPTDKw4C8"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/04573630213462/"
+    }
+   ]
+  },
+  {
+   "title": "Let's eat food",
+   "kind": "Single",
+   "date": "2025-10-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lets-eat-food-single/1843292477"
+    }
+   ]
+  },
+  {
+   "title": "禁断少女10",
+   "kind": "Single",
+   "date": "2025-09-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4EN3MKi16lNqNccgIe70h1"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1837400484"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_kyiBW4ZWe7N5TYXlRZKANoQIFhMdiNWiQ"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0FPMHT93K"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A1043715945/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/04573630213301/"
+    }
+   ]
+  },
+  {
+   "title": "Kindanshoujo10",
+   "kind": "Single",
+   "date": "2025-09-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kindanshoujo10-single/1840358618"
+    }
+   ]
+  },
+  {
+   "title": "Seisyun Gokko",
+   "kind": "Single",
+   "date": "2025-08-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/seisyun-gokko-single/1840358218"
+    }
+   ]
+  },
+  {
+   "title": "Nerd and Angel",
+   "kind": "Single",
+   "date": "2025-07-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nerd-and-angel-single/1840358011"
+    }
+   ]
+  },
+  {
+   "title": "White Grave",
+   "kind": "Single",
+   "date": "2025-06-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/white-grave-single/1840358332"
+    }
+   ]
+  },
+  {
+   "title": "Meloiyume",
+   "kind": "EP",
+   "date": "2025-04-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/meloiyume-ep/1839481585"
+    }
+   ]
+  },
+  {
+   "title": "Motto Kimi Ni Motetai!!",
+   "kind": "Album",
+   "date": "2024-10-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/motto-kimi-ni-motetai/1839482027"
+    }
+   ]
+  },
+  {
+   "title": "君にモテたいっ!!",
+   "kind": "Album",
+   "date": "2024-09-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5OflzoOWZV8mZyAQLhBdfx"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1761770975"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_l0l2sWZOT1pQ95hODePHlzNbCI7jCDZzI"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/634414141"
+    }
+   ]
+  },
+  {
+   "title": "Kimi Ni Motetai!!",
+   "kind": "Album",
+   "date": "2024-09-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kimi-ni-motetai/1839482553"
+    }
+   ]
+  },
+  {
+   "title": "Futari No Eiga",
+   "kind": "Single",
+   "date": "2024-09-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/futari-no-eiga-single/1842292564"
+    }
+   ]
+  },
+  {
+   "title": "Anoko To Dance (feat. chelmico)",
+   "kind": "Single",
+   "date": "2024-08-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/anoko-to-dance-feat-chelmico-single/1842293009"
+    }
+   ]
+  },
+  {
+   "title": "18sai No Natsuyasumi",
+   "kind": "Single",
+   "date": "2024-07-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/18sai-no-natsuyasumi-single/1840121200"
+    }
+   ]
+  },
+  {
+   "title": "Ai To U",
+   "kind": "Single",
+   "date": "2024-06-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ai-to-u-single/1840121844"
+    }
+   ]
+  },
+  {
+   "title": "hello.wav",
+   "kind": "EP",
+   "date": "2024-03-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hello-wav-ep/1839481749"
+    }
+   ]
+  },
+  {
+   "title": "iPhone (feat. Skaai)",
+   "kind": "Single",
+   "date": "2024-03-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/iphone-feat-skaai-single/1840121581"
+    }
+   ]
+  },
+  {
+   "title": "iPhone",
+   "kind": "Single",
+   "date": "2024-03-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4TVblZTOgvpzp9f5WAEwmM"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1731805973"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_nB3KgtWDUdPQ1tvsBU3e-lVgyg9wNIgNg"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0CVXFYSHV"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb000000000367ed10"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/b5bc4f778bb9f280a916"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1022839783/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000026/4570192934668/"
+    }
+   ]
+  },
+  {
+   "title": "ロックはか゛わ゛い゛い゛",
+   "kind": "Album",
+   "date": "2023-11-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2q9ug8Pt4cCbO4PLLXygXq"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1712294209"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_k5X-X0fR5SZP4iQiMCp9_WiclHZOqI4hA"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0CL7KFYLD"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A1030100523/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000026/4570192931384/"
+    }
+   ]
+  },
+  {
+   "title": "Rock Wa Gawaii",
+   "kind": "Album",
+   "date": "2023-11-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rock-wa-gawaii/1839481704"
+    }
+   ]
+  },
+  {
+   "title": "アイシテル人生",
+   "kind": "Single",
+   "date": "2023-10-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5EPM4kgvrJ02xGxVEYZmiB"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1709637205"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_nJwEEil0SN1_I4Q7OqnValRRzIBkOvsmo"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0CK7R2X98"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A1029780325/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000026/4570192930721/"
+    }
+   ]
+  },
+  {
+   "title": "Aishiterujinsei (feat. Hatsune Miku)",
+   "kind": "Single",
+   "date": "2023-10-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/aishiterujinsei-feat-hatsune-miku-single/1840119684"
+    }
+   ]
+  },
+  {
+   "title": "TOKYO VIDEO",
+   "kind": "Single",
+   "date": "2023-08-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5y3r7YUyVEVVD7jwnknNj1"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1701382893"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_lN4fqPRHQ-OifU-xXH2NNCq-I-IyQ5B-c"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0CDWL5WL7"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb0000000002fcbad7"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/9beb1e2aa3dd813e8382"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A1028778289/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000026/4570192930455/"
+    }
+   ]
+  },
+  {
+   "title": "一生このまま",
+   "kind": "Single",
+   "date": "2023-05-31",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/59dpWHuyHaj4thgbTdD14U"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1687625367"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_nv0DVbhULHm_JFs5DYr14N9YdhGuUq46w"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0C5P8HR1J"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A1027110777/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000026/4582623249234/"
+    }
+   ]
+  },
+  {
+   "title": "Isshoukonomama",
+   "kind": "Single",
+   "date": "2023-05-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/isshoukonomama-single/1840123391"
+    }
+   ]
+  },
+  {
+   "title": "Nisenhyakunen",
+   "kind": "Album",
+   "date": "2023-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nisenhyakunen/1839482485"
+    }
+   ]
+  },
+  {
+   "title": "2100年",
+   "kind": "Album",
+   "date": "2023-01-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2CnyO0qAA0Cw2Otdtk0J2n"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1659800948"
+    }
+   ]
+  },
+  {
+   "title": "Eien No Shonen",
+   "kind": "Single",
+   "date": "2022-12-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/eien-no-shonen-single/1840122116"
+    }
+   ]
+  },
+  {
+   "title": "Sarabauchuu, Kanatamirai",
+   "kind": "Single",
+   "date": "2022-11-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sarabauchuu-kanatamirai-single/1840123667"
+    }
+   ]
+  },
+  {
+   "title": "Itoshiihibi.",
+   "kind": "Single",
+   "date": "2022-10-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/itoshiihibi-single/1840121238"
+    }
+   ]
+  },
+  {
+   "title": "Togenkyo To Taxi (Yohji Igarashi Remix)",
+   "kind": "Single",
+   "date": "2022-09-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/togenkyo-to-taxi-yohji-igarashi-remix-single/1840121454"
+    }
+   ]
+  },
+  {
+   "title": "Handsome Na Dance DX",
+   "kind": "Album",
+   "date": "2022-08-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/handsome-na-dance-dx/1839171044"
+    }
+   ]
+  },
+  {
+   "title": "Handsome Na Dance",
+   "kind": "EP",
+   "date": "2022-07-13",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7wuYyZjzy4m5671FOzHo3g"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1632394721"
+    }
+   ]
+  },
+  {
+   "title": "Ichimankai No L.O.V.E.",
+   "kind": "Single",
+   "date": "2022-06-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ichimankai-no-l-o-v-e-single/1840121796"
+    }
+   ]
+  },
+  {
+   "title": "10000回のL.O.V.E. <3",
+   "kind": "Single",
+   "date": "2022-06-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3Na0PrQ0J4tMJzRLrLcnaS"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1630865919"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_mYoVjGFeEN63r8uGTcmA3h8JguNhH-KA8"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0B4P9L7S5"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A1022334988/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000026/4582623243997/"
+    }
+   ]
+  },
+  {
+   "title": "未来時代",
+   "kind": "Single",
+   "date": "2022-05-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1VCSBg9Vf3jNgRZfgFVwTS"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1622028589"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/454556495"
+    }
+   ]
+  },
+  {
+   "title": "Future Era",
+   "kind": "Single",
+   "date": "2022-05-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/future-era-single/1840122742"
+    }
+   ]
+  },
+  {
+   "title": "OMC",
+   "kind": "EP",
+   "date": "2021-12-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/omc-ep/1838983466"
+    }
+   ]
+  },
+  {
+   "title": "CULTURE DOG",
+   "kind": "Album",
+   "date": "2021-09-08",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5a1bxguVm8EXhv8Mo1DePm"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1583000838"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000026/4580684128499/"
+    }
+   ]
+  },
+  {
+   "title": "Koshukaido Wo Tobashite",
+   "kind": "Single",
+   "date": "2021-08-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/koshukaido-wo-tobashite-single/1839041890"
+    }
+   ]
+  },
+  {
+   "title": "Brother (feat. Kubotakai)",
+   "kind": "Single",
+   "date": "2021-07-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/brother-feat-kubotakai-single/1839041891"
+    }
+   ]
+  },
+  {
+   "title": "Thinking Boyz!!!",
+   "kind": "Single",
+   "date": "2021-06-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/thinking-boyz-single/1839042641"
+    }
+   ]
+  },
+  {
+   "title": "Sweet Dream (feat. Jinmenusagi)",
+   "kind": "Single",
+   "date": "2021-02-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sweet-dream-feat-jinmenusagi-single/1839042219"
+    }
+   ]
+  },
+  {
+   "title": "Midnight Routine",
+   "kind": "Single",
+   "date": "2020-10-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/690L52XKIvXxCuSuRrr2Ul"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1535009808"
+    }
+   ]
+  },
+  {
+   "title": "Cutie girl",
+   "kind": "Single",
+   "date": "2020-07-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6MvXtMgSmhFo3jOKk4PiiB"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1522657380"
+    }
+   ]
+  },
+  {
+   "title": "Sports",
+   "kind": "Single",
+   "date": "2020-05-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sports-single/1839039111"
+    }
+   ]
+  },
+  {
+   "title": "Japan",
+   "kind": "Single",
+   "date": "2020-01-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2I0JFohofBPeGsSycUW1Uf"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1493739708"
+    }
+   ]
+  },
+  {
+   "title": "東京熱帯雨林気候",
+   "kind": "EP",
+   "date": "2019-12-14",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1977g88h1v2BzmCpdgQqbM"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1488077786"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000026/4580684122602/"
+    }
+   ]
+  },
+  {
+   "title": "Tokyo Nettai Urin Kiko",
+   "kind": "EP",
+   "date": "2019-12-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tokyo-nettai-urin-kiko-ep/1838981143"
+    }
+   ]
+  },
+  {
+   "title": "Amattarui Kokyu",
+   "kind": "Single",
+   "date": "2019-11-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/amattarui-kokyu-single/1839040200"
+    }
+   ]
+  },
+  {
+   "title": "Asumo Konoyoha Mawarukara",
+   "kind": "Single",
+   "date": "2019-11-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/asumo-konoyoha-mawarukara-single/1838981732"
+    }
+   ]
+  },
+  {
+   "title": "Tokyo Nettai Urin Kiko (Yokokuhen)",
+   "kind": "Single",
+   "date": "2019-10-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tokyo-nettai-urin-kiko-yokokuhen-single/1839040694"
+    }
+   ]
+  },
+  {
+   "title": "Togenkyo To Taxi",
+   "kind": "Single",
+   "date": "2019-06-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0wMKEnFDYYhhP9wN7jBXX9"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/togenkyo-to-taxi-single/1838980201"
+    }
+   ]
+  },
+  {
+   "title": "Semai Uchuu, Hiroi Kono Hoshi",
+   "kind": "Single",
+   "date": "2019-06-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/semai-uchuu-hiroi-kono-hoshi-single/1839039180"
+    }
+   ]
+  },
+  {
+   "title": "HONNE",
+   "kind": "EP",
+   "date": "2019-05-31",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4BwV4tWbifQuhQ14iLESm4"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1464876898"
+    }
+   ]
+  },
+  {
+   "title": "O.W.A.",
+   "kind": "Single",
+   "date": "2019-05-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/o-w-a-single/1838982795"
+    }
+   ]
+  },
+  {
+   "title": "メロい夢",
+   "kind": "EP",
+   "date": "",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/playlist?list=OLAK5uy_nUy9Y3BIAoevWum6JptZE3u4gZEE5D8Is"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab6761610000517436af522373ff0801c4681067",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://megashinnosuke.com"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/megashinnosuke"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/megashinnosuke8"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/megashinnosuke/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@megashinnosuke"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCxO9YksWfTANICZoP0RVjOA"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/72owWXEwmyfKq3ajrajPAN"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1439039177"
+  },
+  {
+   "type": "ytmusic",
+   "url": "https://music.youtube.com/channel/UCz3WrhUL022J3PILUmOTE7Q"
+  },
+  {
+   "type": "tidal",
+   "url": "https://tidal.com/artist/15147724"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/Mega_Shinnosuke"
+  }
+ ],
+ "updated": "2026-12-27"
+}

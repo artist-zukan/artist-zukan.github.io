@@ -59,16 +59,7 @@
    "title": "Break The Chain",
    "kind": "Single",
    "date": "2021-04-25",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/1562623614"
-    },
-    {
-     "type": "mora",
-     "url": "https://mora.jp/package/43000013/COKM-43149/"
-    }
-   ]
+   "links": []
   },
   {
    "title": "ドラゴンボールヒーローズ 10th Anniversary テーマソングアルティメットコレクション",
@@ -76,16 +67,8 @@
    "date": "2020-12-16",
    "links": [
     {
-     "type": "spotify",
-     "url": "https://open.spotify.com/album/1TINi5Qbt1zrKoMmoSdGR2"
-    },
-    {
      "type": "apple",
-     "url": "https://itunes.apple.com/jp/album/id1543658411"
-    },
-    {
-     "type": "ytmusic",
-     "url": "https://music.youtube.com/playlist?list=OLAK5uy_lIVimRuxBx-VV_HtGMCSXVcUO9sIBm_Z4"
+     "url": "https://music.apple.com/jp/album/%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%AB%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC%E3%82%BA-10th-anniversary-%E3%83%86%E3%83%BC%E3%83%9E%E3%82%BD%E3%83%B3%E3%82%B0%E3%82%A2%E3%83%AB%E3%83%86%E3%82%A3%E3%83%A1%E3%83%83%E3%83%88%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3/1543658411"
     }
    ]
   },
@@ -106,20 +89,8 @@
    "date": "2020-08-19",
    "links": [
     {
-     "type": "spotify",
-     "url": "https://open.spotify.com/album/42kO3CZ6mx7iFkTOEvVM29"
-    },
-    {
      "type": "apple",
-     "url": "https://music.apple.com/jp/album/1527207620"
-    },
-    {
-     "type": "ytmusic",
-     "url": "https://music.youtube.com/playlist?list=OLAK5uy_nCo68zsUGjBJCCF0y_YxcH9GLvRWGjA-s"
-    },
-    {
-     "type": "mora",
-     "url": "https://mora.jp/package/43000013/COKM-42914/"
+     "url": "https://music.apple.com/jp/album/career-along/1527207620"
     }
    ]
   },
@@ -127,20 +98,7 @@
    "title": "未確認飛行船",
    "kind": "Single",
    "date": "2020-04-06",
-   "links": [
-    {
-     "type": "spotify",
-     "url": "https://open.spotify.com/album/34WEqA0i5gvazJLQhURiZy"
-    },
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/1505439375"
-    },
-    {
-     "type": "deezer",
-     "url": "https://www.deezer.com/album/511948991"
-    }
-   ]
+   "links": []
   },
   {
    "title": "Mikakunin Hikousen (TV Size) [Digimon Adventure: Opening Theme]",
@@ -267,7 +225,7 @@
    "links": []
   }
  ],
- "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174fca7da8784b8c29f0a1f254a",
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174fca7da8784b8c29f0a1f254a",
  "links": [
   {
    "type": "official",
@@ -314,7 +272,7 @@
    "url": "https://ja.wikipedia.org/wiki/%E8%B0%B7%E6%9C%AC%E8%B2%B4%E7%BE%A9"
   }
  ],
- "updated": "2026-12-20",
+ "updated": "2026-12-27",
  "deezer_tried": "2026-12-16",
  "deezer_id": 1384006,
  "jp_titles": {},

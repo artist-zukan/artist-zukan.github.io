@@ -1,0 +1,60 @@
+{
+ "id": 689,
+ "name": "大葉るか",
+ "kana": "おおば るか",
+ "roma": "Ruka Ōba",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "福岡県",
+ "qid": "Q11438695",
+ "mbid": "d1232ead-90f3-4af6-bf32-b9b09912b01a",
+ "added": "2026-12-27",
+ "releases": [
+  {
+   "title": "東京",
+   "kind": "Single",
+   "date": "2001-03-07",
+   "links": []
+  },
+  {
+   "title": "センチメンタル・レッド・ソーダ",
+   "kind": "Album",
+   "date": "2000-06-21",
+   "links": []
+  },
+  {
+   "title": "センチメンタル・アナーキー",
+   "kind": "Single",
+   "date": "2000-05-24",
+   "links": []
+  },
+  {
+   "title": "Edge of Innocence",
+   "kind": "Single",
+   "date": "1999-12-03",
+   "links": []
+  },
+  {
+   "title": "Edge of Innocence",
+   "kind": "Album",
+   "date": "1999-09-22",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.being.co.jp/ruka"
+  },
+  {
+   "type": "official",
+   "url": "https://web.archive.org/web/20060330032032/http://www.being.co.jp/ruka"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E8%91%89%E3%82%8B%E3%81%8B"
+  }
+ ],
+ "updated": "2026-12-27"
+}

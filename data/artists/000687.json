@@ -1,0 +1,112 @@
+{
+ "id": 687,
+ "name": "大森洋平",
+ "kana": "おおもり ようへい",
+ "roma": "Yōhei Ōmori",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "石川県",
+ "qid": "Q11436382",
+ "mbid": "1cdc165c-dbaf-4d3f-96e5-be010f5b3cde",
+ "added": "2026-12-27",
+ "releases": [
+  {
+   "title": "グライダー",
+   "kind": "Single",
+   "date": "2004-10-06",
+   "links": []
+  },
+  {
+   "title": "キセキ",
+   "kind": "Single",
+   "date": "2004-06-23",
+   "links": []
+  },
+  {
+   "title": "deja vu",
+   "kind": "Album",
+   "date": "2004-02-04",
+   "links": []
+  },
+  {
+   "title": "Replace",
+   "kind": "Album",
+   "date": "2003-10-22",
+   "links": []
+  },
+  {
+   "title": "グライダー",
+   "kind": "Album",
+   "date": "1999-09-08",
+   "links": []
+  },
+  {
+   "title": "US",
+   "kind": "Single",
+   "date": "1999-08-21",
+   "links": []
+  },
+  {
+   "title": "DAY",
+   "kind": "Album",
+   "date": "1998-05-30",
+   "links": []
+  },
+  {
+   "title": "KOKORO",
+   "kind": "Single",
+   "date": "1998-05-21",
+   "links": []
+  },
+  {
+   "title": "アイノウタ",
+   "kind": "Single",
+   "date": "1998-02-01",
+   "links": []
+  },
+  {
+   "title": "MIND NUMBER 9",
+   "kind": "Single",
+   "date": "1997-09-21",
+   "links": []
+  },
+  {
+   "title": "20R.P.M.",
+   "kind": "Album",
+   "date": "1997-04-21",
+   "links": []
+  },
+  {
+   "title": "誰のためでもなくて",
+   "kind": "Single",
+   "date": "1997-01-22",
+   "links": []
+  },
+  {
+   "title": "彼女",
+   "kind": "Single",
+   "date": "1996-09-21",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.sonymusic.co.jp/Music/Arch/SMER/YouheiOomori/"
+  },
+  {
+   "type": "official",
+   "url": "http://www.yohei-ohmori.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/ohmoriyohei"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A3%AE%E6%B4%8B%E5%B9%B3"
+  }
+ ],
+ "updated": "2026-12-27"
+}

@@ -1,0 +1,118 @@
+{
+ "id": 695,
+ "name": "JQ",
+ "kana": null,
+ "roma": "JQ",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q85865807",
+ "mbid": "8f363e78-d487-447d-9831-bc98991d7f65",
+ "added": "2026-12-27",
+ "releases": [
+  {
+   "title": "僕らの事にさせて",
+   "kind": "Single",
+   "date": "2026-11-04",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1Mjrfn6qqRAAJM6OTjxnaz"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/6811042006"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/1076552452"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/560368739"
+    }
+   ]
+  },
+  {
+   "title": "ポップス",
+   "kind": "Single",
+   "date": "2026-09-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5x8cPZ8du0Q4H5RIHRmlbT"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/6811041769"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000011/4580789786860_HD/"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/560367085"
+    }
+   ]
+  },
+  {
+   "title": "UP TO THE MINUTE MIXTAPE",
+   "kind": "EP",
+   "date": "2026-02-11",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6s6Pqnd88fCGpFrgpEr9Gg"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1870227727"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/900352982"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/490729195"
+    }
+   ]
+  },
+  {
+   "title": "Relapse",
+   "kind": "Single",
+   "date": "2025-11-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1AHEZh8SyRQzT2AAFMMZoS"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1847682522"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/841716812"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/468351951"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/mrjeremyquartus/"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/Jeremy_Quartus"
+  }
+ ],
+ "updated": "2026-12-27"
+}

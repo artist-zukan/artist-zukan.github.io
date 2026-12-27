@@ -1,0 +1,660 @@
+{
+ "id": 699,
+ "name": "崎谷健次郎",
+ "kana": "さきや けんじろう",
+ "roma": "Kenjirō Sakiya",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "広島県",
+ "qid": "Q11477142",
+ "mbid": "7a48384e-fa99-40b5-a2f1-60208d633225",
+ "added": "2026-12-27",
+ "releases": [
+  {
+   "title": "Umakuikusa ~You Can Make It~",
+   "kind": "Single",
+   "date": "2026-11-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/umakuikusa-you-can-make-it-single/6810996103"
+    }
+   ]
+  },
+  {
+   "title": "VISION",
+   "kind": "Album",
+   "date": "2022-10-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/vision/1649445037"
+    }
+   ]
+  },
+  {
+   "title": "風を抱きしめて",
+   "kind": "Single",
+   "date": "2021-08-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%A2%A8%E3%82%92%E6%8A%B1%E3%81%8D%E3%81%97%E3%82%81%E3%81%A6-single/1592417842"
+    }
+   ]
+  },
+  {
+   "title": "抱きしめたい",
+   "kind": "Single",
+   "date": "2021-08-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%8A%B1%E3%81%8D%E3%81%97%E3%82%81%E3%81%9F%E3%81%84-single/1599925465"
+    }
+   ]
+  },
+  {
+   "title": "MY GRAFFITI",
+   "kind": "Album",
+   "date": "2021-08-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/my-graffiti/1592113175"
+    }
+   ]
+  },
+  {
+   "title": "HEAVENLY SKY",
+   "kind": "Single",
+   "date": "2021-08-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/heavenly-sky-single/1592416528"
+    }
+   ]
+  },
+  {
+   "title": "孤独(さみしさ)の標的",
+   "kind": "Single",
+   "date": "2021-07-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%AD%A4%E7%8B%AC-%E3%81%95%E3%81%BF%E3%81%97%E3%81%95-%E3%81%AE%E6%A8%99%E7%9A%84-single/1592430127"
+    }
+   ]
+  },
+  {
+   "title": "きみのために僕がいる",
+   "kind": "Single",
+   "date": "2021-07-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%8D%E3%81%BF%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AB%E5%83%95%E3%81%8C%E3%81%84%E3%82%8B-single/1592432516"
+    }
+   ]
+  },
+  {
+   "title": "Aiga Kureru Mono",
+   "kind": "Single",
+   "date": "2019-04-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/aiga-kureru-mono-single/1457775349"
+    }
+   ]
+  },
+  {
+   "title": "ただ一度だけの永遠 (2018Remaster)",
+   "kind": "Album",
+   "date": "2018-05-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%9F%E3%81%A0%E4%B8%80%E5%BA%A6%E3%81%A0%E3%81%91%E3%81%AE%E6%B0%B8%E9%81%A0-2018remaster/1377567758"
+    }
+   ]
+  },
+  {
+   "title": "delicate (2018Remaster)",
+   "kind": "Album",
+   "date": "2018-05-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/delicate-2018remaster/1377598313"
+    }
+   ]
+  },
+  {
+   "title": "ambivalence (2018Remaster)",
+   "kind": "Album",
+   "date": "2018-05-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1377558294"
+    }
+   ]
+  },
+  {
+   "title": "Realism (2018Remaster)",
+   "kind": "Album",
+   "date": "2018-05-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/realism-2018remaster/1377580643"
+    }
+   ]
+  },
+  {
+   "title": "KISS OF LIFE (2018Remaster)",
+   "kind": "Album",
+   "date": "2018-05-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kiss-of-life-2018remaster/1377586040"
+    }
+   ]
+  },
+  {
+   "title": "HOLIDAYS (2018Remaster)",
+   "kind": "Album",
+   "date": "2018-05-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/holidays-2018remaster/1377588455"
+    }
+   ]
+  },
+  {
+   "title": "BOTANY OF LOVE (2018Remaster)",
+   "kind": "Album",
+   "date": "2018-05-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/botany-of-love-2018remaster/1377570334"
+    }
+   ]
+  },
+  {
+   "title": "DIFFERENCE (2018Remaster)",
+   "kind": "Album",
+   "date": "2018-04-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/difference-2018remaster/1369812340"
+    }
+   ]
+  },
+  {
+   "title": "Signs",
+   "kind": "Album",
+   "date": "2017-09-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/signs/1442257358"
+    }
+   ]
+  },
+  {
+   "title": "BS Nittere Kataoka Ainosuke no Kaimei! Rekishi Sousa Original Soundtrack",
+   "kind": "Album",
+   "date": "2015-08-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bs-nittere-kataoka-ainosuke-no-kaimei-rekishi-sousa/1031144147"
+    }
+   ]
+  },
+  {
+   "title": "プラチナムベスト 崎谷健次郎~メロウ・グルーヴ・コレクション",
+   "kind": "Album",
+   "date": "2015-06-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%97%E3%83%A9%E3%83%81%E3%83%8A%E3%83%A0%E3%83%99%E3%82%B9%E3%83%88-%E5%B4%8E%E8%B0%B7%E5%81%A5%E6%AC%A1%E9%83%8E-%E3%83%A1%E3%83%AD%E3%82%A6-%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%B4-%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3/1001415479"
+    }
+   ]
+  },
+  {
+   "title": "Itsumademo - Life In the Universe",
+   "kind": "EP",
+   "date": "2014-10-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/itsumademo-life-in-the-universe-ep/1444396260"
+    }
+   ]
+  },
+  {
+   "title": "五線譜のメッセージ",
+   "kind": "Album",
+   "date": "2013-10-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6Y4i99flNomJiRBqwVZbqo"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1443292992"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/221305142"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/198999731"
+    }
+   ]
+  },
+  {
+   "title": "Gosenfuno Message",
+   "kind": "Album",
+   "date": "2013-10-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/gosenfuno-message/1443292992"
+    }
+   ]
+  },
+  {
+   "title": "Starting Point",
+   "kind": "EP",
+   "date": "2012-12-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/starting-point-ep/1443261710"
+    }
+   ]
+  },
+  {
+   "title": "Subete Hitotsu No Ai Ni",
+   "kind": "Single",
+   "date": "2011-05-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/subete-hitotsu-no-ai-ni-single/1444874320"
+    }
+   ]
+  },
+  {
+   "title": "The Christmas Song",
+   "kind": "Album",
+   "date": "2011-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-christmas-song/1442966273"
+    }
+   ]
+  },
+  {
+   "title": "Christmas Day (Deluxe Edition)",
+   "kind": "EP",
+   "date": "2010-12-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/christmas-day-deluxe-edition-ep/1442980848"
+    }
+   ]
+  },
+  {
+   "title": "Piece of Dreams",
+   "kind": "Album",
+   "date": "2010-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/piece-of-dreams/1444194115"
+    }
+   ]
+  },
+  {
+   "title": "崎谷健次郎 ベスト・コレクション",
+   "kind": "Album",
+   "date": "2009-11-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%B4%8E%E8%B0%B7%E5%81%A5%E6%AC%A1%E9%83%8E-%E3%83%99%E3%82%B9%E3%83%88-%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3/338890575"
+    }
+   ]
+  },
+  {
+   "title": "KENJIRO SAKIYA COMPLETE BEST LOVE BALLADS",
+   "kind": "Album",
+   "date": "2003-03-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kenjiro-sakiya-complete-best-love-ballads/1599920030"
+    }
+   ]
+  },
+  {
+   "title": "GET STARTED",
+   "kind": "EP",
+   "date": "1997-08-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/get-started-ep/1592416998"
+    }
+   ]
+  },
+  {
+   "title": "Domani(ドマーニ)",
+   "kind": "EP",
+   "date": "1997-04-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/domani-%E3%83%89%E3%83%9E%E3%83%BC%E3%83%8B-ep/1704640465"
+    }
+   ]
+  },
+  {
+   "title": "delicate",
+   "kind": "Album",
+   "date": "1994-11-02",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-02372_F/"
+    }
+   ]
+  },
+  {
+   "title": "遅すぎると僕は思えない",
+   "kind": "Single",
+   "date": "1994-10-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%81%85%E3%81%99%E3%81%8E%E3%82%8B%E3%81%A8%E5%83%95%E3%81%AF%E6%80%9D%E3%81%88%E3%81%AA%E3%81%84-single/1704615204"
+    }
+   ]
+  },
+  {
+   "title": "ROOMS",
+   "kind": "Single",
+   "date": "1994-05-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rooms-single/1704607140"
+    }
+   ]
+  },
+  {
+   "title": "HOLIDAYS",
+   "kind": "Album",
+   "date": "1993-09-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5CYrwJzxJsXewIYXT4dsCA"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1377588455"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-02371/"
+    }
+   ]
+  },
+  {
+   "title": "泣かなくてもいい",
+   "kind": "Single",
+   "date": "1993-07-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B3%A3%E3%81%8B%E3%81%AA%E3%81%8F%E3%81%A6%E3%82%82%E3%81%84%E3%81%84-single/1704642577"
+    }
+   ]
+  },
+  {
+   "title": "CHEERS! TOKYO",
+   "kind": "Single",
+   "date": "1992-10-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cheers-tokyo-single/1592418830"
+    }
+   ]
+  },
+  {
+   "title": "Botany of Love",
+   "kind": "Album",
+   "date": "1992-01-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5avbuWZ7l03WxJEqI7Nk06"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1377570334"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-02370/"
+    }
+   ]
+  },
+  {
+   "title": "涙が君を忘れない",
+   "kind": "Single",
+   "date": "1991-11-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B6%99%E3%81%8C%E5%90%9B%E3%82%92%E5%BF%98%E3%82%8C%E3%81%AA%E3%81%84-single/1704603488"
+    }
+   ]
+  },
+  {
+   "title": "SAKIYA REMIXED WORKS Vol. 1 夏",
+   "kind": "Album",
+   "date": "1991-07-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sakiya-remixed-works-vol-1-%E5%A4%8F/1599918690"
+    }
+   ]
+  },
+  {
+   "title": "ONE THOUSAND KISSES",
+   "kind": "Single",
+   "date": "1991-06-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/one-thousand-kisses-single/1704604454"
+    }
+   ]
+  },
+  {
+   "title": "ただ一度だけの永遠",
+   "kind": "Album",
+   "date": "1990-04-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0UjcF5Vk5pAPKXsQSFluDA"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1377567758"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-02368/"
+    }
+   ]
+  },
+  {
+   "title": "さよならも言わずに",
+   "kind": "Single",
+   "date": "1990-03-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%95%E3%82%88%E3%81%AA%E3%82%89%E3%82%82%E8%A8%80%E3%82%8F%E3%81%9A%E3%81%AB-single/1704604501"
+    }
+   ]
+  },
+  {
+   "title": "Because Of Love",
+   "kind": "Single",
+   "date": "1989-11-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/because-of-love-single/1592116762"
+    }
+   ]
+  },
+  {
+   "title": "KISS OF LIFE",
+   "kind": "Album",
+   "date": "1989-04-21",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-02367_F/"
+    }
+   ]
+  },
+  {
+   "title": "I Wanna Dance",
+   "kind": "Single",
+   "date": "1989-04-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-wanna-dance-single/1704640115"
+    }
+   ]
+  },
+  {
+   "title": "THIS TIME (extended scratch mix)",
+   "kind": "Single",
+   "date": "1988-07-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/this-time-extended-scratch-mix-single/1599920217"
+    }
+   ]
+  },
+  {
+   "title": "Realism",
+   "kind": "Album",
+   "date": "1988-03-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3Ng8V6elHejnmH1pdVxwQE"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1377580643"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-02366/"
+    }
+   ]
+  },
+  {
+   "title": "もう一度夜を止めて",
+   "kind": "Single",
+   "date": "1987-12-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%82%E3%81%86%E4%B8%80%E5%BA%A6%E5%A4%9C%E3%82%92%E6%AD%A2%E3%82%81%E3%81%A6-single/1704759270"
+    }
+   ]
+  },
+  {
+   "title": "DIFFERENCE",
+   "kind": "Album",
+   "date": "1987-06-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3fiTA02H6PVJX3EZcl7NDx"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1369812340"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-02365/"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0244eb4bbba20a4fc75996e7e6",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://kenjirosakiya.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/sakiyakenjiro"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/kenjirosakiya/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/kenjiro.sakiya.7"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/14tdomXFf9cDR8ms2xVN03"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/77833040"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B4%8E%E8%B0%B7%E5%81%A5%E6%AC%A1%E9%83%8E"
+  }
+ ],
+ "updated": "2026-12-27"
+}
