@@ -1,5 +1,5 @@
 import { useContext, useEffect, useMemo, useRef, useState } from 'react'
-import { getIndex, indexNow } from './router.js'
+import { BASE, getIndex, indexNow } from './router.js'
 import { played } from './count.js'
 import qrcode from 'qrcode-generator'
 import { Avatar, Icon, ICON, Link, Nav, Out, Photo, Sheet, morph, toggleFav, useFavs } from './ui.jsx'
@@ -305,6 +305,7 @@ export function Home({ data, hydrating }) {
         {data.gigs?.length > 0 && <section><div className="head"><h2>これからのライブ</h2><span className="count">{data.gigs.length}件</span></div>
           <ul className="list">{data.gigs.slice(0, gigs ? 60 : 4).map((g) => <Gig key={g.i + g.d + g.t} g={g} who />)}</ul>
           {!gigs && data.gigs.length > 4 && <button type="button" className="btn wide" onClick={() => setGigs(true)}>ほかのライブも見る</button>}</section>}
+        <section className="card join"><div className="grow"><h2>ライブハウス図鑑（デモ）</h2><p>歌が生まれる場所も、写真でのぞいてみませんか。</p></div><a href={BASE + 'livehouse/'} className="btn main">ライブハウスを見る</a></section>
         {site.form && <section className="card join"><div className="grow"><h2>歌を作っている方へ</h2><p>有名かどうかは関係ありません。名前とリンクを送るだけで、無料で載せられます。グッズや通販のページ、ライブの予定もどうぞ。</p></div><Apply>掲載を申し込む</Apply></section>}
         {data.decs?.length > 0 && <section><div className="head"><h2>年代でさがす</h2><span className="count">あの年の歌から</span></div>
           <div className="wraps">{data.decs.map((d) => <Link key={d} to={`years/${d}/`} className="chip">{d}年代</Link>)}</div></section>}

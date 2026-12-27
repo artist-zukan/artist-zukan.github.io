@@ -61,7 +61,7 @@ export default function App({ first }) {
           <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.500" fill="none" stroke="currentColor" strokeWidth="2" /><path d="M12 3.500a8.500 8.500 0 0 1 0 17z" fill="currentColor" /></svg></button>
       </header>
       <Page key={view.n} data={data} hydrating={view.n === 0} />
-      <footer><p>データ: Wikidata、MusicBrainz、Apple Music</p></footer>
+      <footer><p>ほかの図鑑: <a href={BASE + 'livehouse/'}>ライブハウス図鑑（デモ）</a></p><p>データ: Wikidata、MusicBrainz、Apple Music</p></footer>
       <nav className="tabs" aria-label="メイン">{TABS.map(([p, to, icon, label]) => (
         <Link key={p} to={to} aria-current={route.page === p ? 'page' : undefined}><Icon name={icon} size={22} fill={p === 'heart' && route.page === p} /><span>{label}</span></Link>))}</nav>
     </Nav.Provider>
