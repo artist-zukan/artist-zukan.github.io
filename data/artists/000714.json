@@ -1,0 +1,218 @@
+{
+ "id": 714,
+ "name": "草野華余子",
+ "kana": "くさの かよこ",
+ "roma": "Kayoko Kusano",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "大阪府",
+ "qid": "Q77810783",
+ "mbid": "91490a39-cae7-4388-982c-f194d2379b2e",
+ "added": "2026-12-28",
+ "releases": [
+  {
+   "title": "タマシイドライブ",
+   "kind": "Single",
+   "date": "2026-03-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1UcAgpiTsp1VZkXRJ0MKrS"
+    }
+   ]
+  },
+  {
+   "title": "Rising Fish",
+   "kind": "Single",
+   "date": "2025-11-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5MTwWgKH03aIYCkFYG8p5z"
+    }
+   ]
+  },
+  {
+   "title": "Tumbling Dice",
+   "kind": "Single",
+   "date": "2025-01-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1785107311"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/683272811"
+    }
+   ]
+  },
+  {
+   "title": "産地直送vol.1",
+   "kind": "Album",
+   "date": "2023-12-20",
+   "links": []
+  },
+  {
+   "title": "Life is like a rolling stone",
+   "kind": "Album",
+   "date": "2021-01-27",
+   "links": []
+  },
+  {
+   "title": "僕ら死ぬまで旅の途中",
+   "kind": "Single",
+   "date": "2018-09-30",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1rIzEIpUpH9XtvuZ8Mdwm9"
+    }
+   ]
+  },
+  {
+   "title": "カリスマティカ",
+   "kind": "EP",
+   "date": "2012-06-20",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174a60d628d4f4091e3c9da5550",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://kusanokayoko.com/"
+  },
+  {
+   "type": "official",
+   "url": "https://smpj.jp/songwriters/kayokokusano/"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/kayokobeya/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/kayoko225"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/kayoko_staff"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/kayoko_ssw/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/kayoko225"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCoXrzxVONdB4iqEZ0cMJAZQ"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/6X9mX9u8tgpvwgCbY5eQps"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1484239690"
+  },
+  {
+   "type": "recochoku",
+   "url": "https://recochoku.jp/artist/2001406097/"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/1192638/"
+  },
+  {
+   "type": "tidal",
+   "url": "https://tidal.com/artist/15949628"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E8%8D%89%E9%87%8E%E8%8F%AF%E4%BD%99%E5%AD%90"
+  }
+ ],
+ "updated": "2026-12-28",
+ "tracks": {
+  "1785107311": [
+   "Tumbling Dice",
+   "Tumbling Dice (TV edit.)",
+   "Tumbling Dice (instrumental)"
+  ]
+ },
+ "album_names": {
+  "1785107311": ""
+ },
+ "bands": [
+  {
+   "name": "ONSEN PROJECT",
+   "mbid": "ed58d46a-3d28-46bf-a9bf-e578996ba4df",
+   "member": true,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {},
+  "songs": {
+   "幻想に咲いた花gamesize": {
+    "作詞": [
+     "岸田"
+    ]
+   },
+   "nightflightbeliever": {
+    "編曲": [
+     "伊藤翼",
+     "草野華余子"
+    ],
+    "作詞": [
+     "草野華余子"
+    ]
+   },
+   "幻想に咲いた花": {
+    "編曲": [
+     "岸田",
+     "草野華余子"
+    ],
+    "作詞": [
+     "岸田"
+    ]
+   },
+   "nightflightbelievergamesize": {
+    "編曲": [
+     "伊藤翼",
+     "草野華余子"
+    ],
+    "作詞": [
+     "草野華余子"
+    ]
+   },
+   "悲しくてlulululuoriginalver": {
+    "編曲": [
+     "安谷屋光生"
+    ],
+    "作曲": [
+     "西田圭稀"
+    ],
+    "作詞": [
+     "赤坂アカ",
+     "くまのきよみ"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "岸田": "749c3e34-540e-4937-923c-06cbd9af3011",
+  "伊藤翼": "9ca00b36-9d9b-49fe-bfa7-190fab5b3611",
+  "草野華余子": "91490a39-cae7-4388-982c-f194d2379b2e",
+  "安谷屋光生": "1603ca71-e0e3-4f16-823f-379954900d68",
+  "西田圭稀": "a61ddc09-8150-4b95-804f-750290e4d6eb",
+  "赤坂アカ": "d4318d78-6498-4f6b-94fd-20c349e180dd",
+  "くまのきよみ": "cf19a10f-ff71-4b49-8d10-4744a4631b80"
+ },
+ "credits_tried": "2026-12-28"
+}

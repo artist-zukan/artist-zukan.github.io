@@ -1,0 +1,71 @@
+{
+ "id": 705,
+ "name": "滝沢洋一",
+ "kana": null,
+ "roma": "Takizawa Yōichi",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q109322030",
+ "mbid": "ce4380d9-d568-42f8-a684-9596c7a0ffe0",
+ "added": "2026-12-28",
+ "releases": [
+  {
+   "title": "Sunday Park",
+   "kind": "Single",
+   "date": "1982-06-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sunday-park-single/1570795713"
+    }
+   ]
+  },
+  {
+   "title": "レオニズの彼方に",
+   "kind": "Album",
+   "date": "1978-10-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%AC%E3%82%AA%E3%83%8B%E3%82%BA%E3%81%AE%E5%BD%BC%E6%96%B9%E3%81%AB/1537150654"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/254339303"
+  }
+ ],
+ "updated": "2026-12-28",
+ "apple_tried": "2026-12-28",
+ "apple_ids": [
+  254339303
+ ],
+ "tracks": {
+  "1570795713": [
+   "サンデーパーク",
+   "シティーバード"
+  ],
+  "1537150654": [
+   "最終バス",
+   "HIGH UP TO THE SKY",
+   "メモランダム",
+   "レオニズの彼方に",
+   "白い時の流れに",
+   "優しい朝のために",
+   "ラスト・ストーリー",
+   "潮風のララバイ",
+   "ニュー・カレドニア",
+   "マリーナ・ハイウェイ"
+  ]
+ },
+ "album_names": {
+  "1570795713": "サンデーパーク",
+  "1537150654": "レオニズの彼方に"
+ },
+ "passed": true
+}

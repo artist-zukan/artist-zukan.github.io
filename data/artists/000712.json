@@ -1,0 +1,353 @@
+{
+ "id": 712,
+ "name": "ロイ-RöE-",
+ "kana": "ろい",
+ "roma": "RöE",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q65247648",
+ "mbid": "b47a23aa-1527-4a92-b951-e371ff791fe0",
+ "added": "2026-12-28",
+ "releases": [
+  {
+   "title": "Life with love",
+   "kind": "Single",
+   "date": "2022-11-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/life-with-love-single/1650522641"
+    }
+   ]
+  },
+  {
+   "title": "ほにゃらら",
+   "kind": "Single",
+   "date": "2022-03-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%BB%E3%81%AB%E3%82%83%E3%82%89%E3%82%89-single/1612458666"
+    }
+   ]
+  },
+  {
+   "title": "ニードル",
+   "kind": "Single",
+   "date": "2022-01-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%8B%E3%83%BC%E3%83%89%E3%83%AB-single/1602165320"
+    }
+   ]
+  },
+  {
+   "title": "ワルサ",
+   "kind": "EP",
+   "date": "2021-09-15",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/190296465215/"
+    }
+   ]
+  },
+  {
+   "title": "Warusa",
+   "kind": "EP",
+   "date": "2021-09-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/warusa-ep/1583957940"
+    }
+   ]
+  },
+  {
+   "title": "YY",
+   "kind": "Single",
+   "date": "2021-07-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6X0hz4izgplinnRZ1DV63S"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1575427860"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/242300692"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/190055364"
+    }
+   ]
+  },
+  {
+   "title": "Floral Girl",
+   "kind": "Single",
+   "date": "2021-04-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/floral-girl-single/1562344312"
+    }
+   ]
+  },
+  {
+   "title": "Fighters",
+   "kind": "Single",
+   "date": "2021-03-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fighters-single/1558483893"
+    }
+   ]
+  },
+  {
+   "title": "Girl B / China Advice",
+   "kind": "Single",
+   "date": "2020-09-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/girl-b-china-advice-single/1531005000"
+    }
+   ]
+  },
+  {
+   "title": "チャイナアドバイス",
+   "kind": "Single",
+   "date": "2020-09-18",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/190295142285/"
+    }
+   ]
+  },
+  {
+   "title": "China Advice",
+   "kind": "Single",
+   "date": "2020-09-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/china-advice-single/1530947908"
+    }
+   ]
+  },
+  {
+   "title": "61Filter",
+   "kind": "EP",
+   "date": "2020-08-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/61filter-ep/1528336070"
+    }
+   ]
+  },
+  {
+   "title": "Lum's Love Song",
+   "kind": "Single",
+   "date": "2020-02-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lums-love-song-single/1496944192"
+    }
+   ]
+  },
+  {
+   "title": "癒えないキスをして*",
+   "kind": "Single",
+   "date": "2019-11-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1ZnrfnNFKNOBUxHkfAGzTz"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1483103957"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/116821902"
+    }
+   ]
+  },
+  {
+   "title": "Ienai Kiss Wo Shite*",
+   "kind": "Single",
+   "date": "2019-11-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ienai-kiss-wo-shite-single/1483103957"
+    }
+   ]
+  },
+  {
+   "title": "VIOLATION*",
+   "kind": "Single",
+   "date": "2019-05-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2zQlCcZ5gfG5VEtVD62t3A"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1458937500"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/97409862"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/108948531"
+    }
+   ]
+  },
+  {
+   "title": "ウカ*",
+   "kind": "Single",
+   "date": "2018-10-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5zxRRfm8J2jaiKVHDeAt2i"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1438237959"
+    }
+   ]
+  },
+  {
+   "title": "Uka*",
+   "kind": "Single",
+   "date": "2018-10-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/uka-single/1438237959"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174ea4d174c81f279e2839b6175",
+ "links": [
+  {
+   "type": "x",
+   "url": "https://x.com/RoEstaff"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/_roeworld_/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@roe_noraqra"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCxcfDKIKN5Q4kLbD3QONi6g"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/6usmKMApacFmV6iZbnsMw6"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1016172853"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%AD%E3%82%A4-R%C3%B6E-"
+  }
+ ],
+ "updated": "2026-12-28",
+ "tracks": {
+  "1650522641": [
+   "Life with love"
+  ],
+  "1612458666": [
+   "ほにゃらら"
+  ],
+  "1602165320": [
+   "ニードル"
+  ],
+  "1583957940": [
+   "YY",
+   "ファボリテ",
+   "少女B",
+   "VIOLATION",
+   "そぼふる",
+   "おまえはパラダイス"
+  ],
+  "1575427860": [
+   "YY"
+  ],
+  "1562344312": [
+   "フローラルガール"
+  ],
+  "1558483893": [
+   "Fighters"
+  ],
+  "1531005000": [
+   "少女B*",
+   "チャイナアドバイス"
+  ],
+  "1530947908": [
+   "チャイナアドバイス"
+  ],
+  "1528336070": [
+   "ラムのラブソング",
+   "学園天国",
+   "私の世界",
+   "ひみつのアッコちゃん",
+   "雨"
+  ],
+  "1496944192": [
+   "ラムのラブソング"
+  ],
+  "1483103957": [
+   "癒えないキスをして*"
+  ],
+  "1458937500": [
+   "VIOLATION*"
+  ],
+  "1438237959": [
+   "泡と鎖*",
+   "Heart Beat*",
+   "そそらるる*"
+  ]
+ },
+ "album_names": {
+  "1650522641": "",
+  "1612458666": "ほにゃらら",
+  "1602165320": "ニードル",
+  "1583957940": "ワルサ",
+  "1575427860": "",
+  "1562344312": "フローラルガール",
+  "1558483893": "",
+  "1531005000": "少女B* / チャイナアドバイス",
+  "1530947908": "チャイナアドバイス",
+  "1528336070": "",
+  "1496944192": "ラムのラブソング",
+  "1483103957": "癒えないキスをして*",
+  "1458937500": "",
+  "1438237959": "ウカ*"
+ }
+}

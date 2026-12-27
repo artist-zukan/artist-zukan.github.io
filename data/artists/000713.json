@@ -1,0 +1,500 @@
+{
+ "id": 713,
+ "name": "KAHOH",
+ "kana": null,
+ "roma": "KAHOH",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "和歌山県",
+ "qid": "Q92923979",
+ "mbid": "58c43ffe-8964-4db9-a572-8be1f23b68f1",
+ "added": "2026-12-28",
+ "releases": [
+  {
+   "title": "Spaceship",
+   "kind": "Single",
+   "date": "2025-09-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/spaceship-single/1833423185"
+    }
+   ]
+  },
+  {
+   "title": "end love",
+   "kind": "Single",
+   "date": "2025-06-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0WUIKudyv240iuajZfMBoP"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1817756217"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/765322391"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/439269331"
+    }
+   ]
+  },
+  {
+   "title": "ミラーボールダンシング",
+   "kind": "Single",
+   "date": "2025-03-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5RrBjjB5sdsAlBXcx4QsLw"
+    }
+   ]
+  },
+  {
+   "title": "Mirror Ball Dancing",
+   "kind": "Single",
+   "date": "2025-03-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mirror-ball-dancing-single/1800134839"
+    }
+   ]
+  },
+  {
+   "title": "Boyfriend",
+   "kind": "Single",
+   "date": "2025-01-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1lQtr20IwUff8J7gj1aGuV"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/boyfriend-single/1789260740"
+    }
+   ]
+  },
+  {
+   "title": "Say My Name",
+   "kind": "Single",
+   "date": "2024-11-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5aZT7EbyCawuAVqNa6FY8v"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/say-my-name-single/1777760502"
+    }
+   ]
+  },
+  {
+   "title": "Starlight",
+   "kind": "Single",
+   "date": "2024-11-13",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4FeYGnqHAbR7vStd86i0nq"
+    }
+   ]
+  },
+  {
+   "title": "TOKYO",
+   "kind": "Single",
+   "date": "2023-03-31",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6BUyNXZTwnRjZegXer4Snt"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1677080590"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/584393442"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/281920226"
+    }
+   ]
+  },
+  {
+   "title": "my type",
+   "kind": "Single",
+   "date": "2023-01-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/18DWlqJy1jajGB6sWCoFO7"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1661628342"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/584390242"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/270683671"
+    }
+   ]
+  },
+  {
+   "title": "Ice Cream",
+   "kind": "EP",
+   "date": "2022-08-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ice-cream-ep/1640450555"
+    }
+   ]
+  },
+  {
+   "title": "Sorry Not Sorry",
+   "kind": "Single",
+   "date": "2022-06-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sorry-not-sorry-single/1628464633"
+    }
+   ]
+  },
+  {
+   "title": "Luv Password",
+   "kind": "Single",
+   "date": "2022-05-13",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1Bu6J4yGvoz3Mwij71ZQ0C"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1620496242"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/584356762"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/226174420"
+    }
+   ]
+  },
+  {
+   "title": "Rendezvous (MATZ House Remix)",
+   "kind": "Single",
+   "date": "2021-08-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rendezvous-matz-house-remix-single/1580718098"
+    }
+   ]
+  },
+  {
+   "title": "Everything Is Over",
+   "kind": "Single",
+   "date": "2021-06-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/everything-is-over-single/1568996215"
+    }
+   ]
+  },
+  {
+   "title": "Roller Coaster (feat. Novel Core)",
+   "kind": "Single",
+   "date": "2021-03-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/roller-coaster-feat-novel-core-single/1556357323"
+    }
+   ]
+  },
+  {
+   "title": "Rendezvous",
+   "kind": "Single",
+   "date": "2020-12-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7JgpW7Ks8a5Xx8PkXLtvfI"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1542744416"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/584366122"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/164401011"
+    }
+   ]
+  },
+  {
+   "title": "Summer Time (feat. Kenya)",
+   "kind": "Single",
+   "date": "2020-08-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/summer-time-feat-kenya-single/1526413987"
+    }
+   ]
+  },
+  {
+   "title": "Summer Time",
+   "kind": "Single",
+   "date": "2020-08-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0NA3gahvE5GgzUNv1VqTf1"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1526413987"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/584357962"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/150905097"
+    }
+   ]
+  },
+  {
+   "title": "GIRLS TALK",
+   "kind": "Single",
+   "date": "2020-04-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2I6wZPiicmYAAwsP0AxC0u"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1503443080"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/584358422"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/135338980"
+    }
+   ]
+  },
+  {
+   "title": "CHERRY",
+   "kind": "Single",
+   "date": "2020-01-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7bN7QuLbL82QlRPdGencZQ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1492853400"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/584345682"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/127531305"
+    }
+   ]
+  },
+  {
+   "title": "CHO VERY GOOD!",
+   "kind": "Single",
+   "date": "2019-09-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cho-very-good-single/1477792135"
+    }
+   ]
+  },
+  {
+   "title": "ONLY SEVENTEEN",
+   "kind": "EP",
+   "date": "2019-06-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5XTochcMMcTacPSMa6ftl9"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1464881528"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/584345702"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/109924347"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051746d01e0176014a15cbc6835c7",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://kahoh-official.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/KAHOH_OFFICIAL"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/kahoh_official/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCpiRmZrfm75MYy7Ji44Zh3w"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/1rknkKzJEuqVordsoo3B3I"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1464881529"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/66141572"
+  },
+  {
+   "type": "tidal",
+   "url": "https://tidal.com/artist/15847874"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/KAHOH"
+  }
+ ],
+ "updated": "2026-12-28",
+ "tracks": {
+  "1833423185": [
+   "spaceship"
+  ],
+  "1817756217": [
+   "end love"
+  ],
+  "1800134839": [
+   "ミラーボールダンシング"
+  ],
+  "1789260740": [
+   "Boyfriend"
+  ],
+  "1777760502": [
+   "Say My Name"
+  ],
+  "1677080590": [
+   "TOKYO"
+  ],
+  "1661628342": [
+   "my type"
+  ],
+  "1640450555": [
+   "Ice Cream",
+   "Luv Password (Remaster Ver.)",
+   "Sorry Not Sorry (Remaster Ver.)",
+   "4U",
+   "Summer Time (feat. KENYA) [Acoustic Live Ver.]"
+  ],
+  "1628464633": [
+   "Sorry Not Sorry"
+  ],
+  "1620496242": [
+   "Luv Password"
+  ],
+  "1580718098": [
+   "Rendezvous (MATZ House Remix)"
+  ],
+  "1568996215": [
+   "Everything is over"
+  ],
+  "1556357323": [
+   "Roller Coaster (feat. Novel Core)"
+  ],
+  "1542744416": [
+   "Rendezvous"
+  ],
+  "1526413987": [
+   "Summer Time (feat. KENYA)"
+  ],
+  "1503443080": [
+   "GIRLS TALK"
+  ],
+  "1492853400": [
+   "CHERRY"
+  ],
+  "1477792135": [
+   "CHO VERY GOOD!"
+  ],
+  "1464881528": [
+   "ONLY SEVENTEEN",
+   "HERE WE ARE",
+   "君がいるから",
+   "ONLY SEVENTEEN (MATZ REMIX)"
+  ]
+ },
+ "album_names": {
+  "1833423185": "",
+  "1817756217": "",
+  "1800134839": "ミラーボールダンシング",
+  "1789260740": "",
+  "1777760502": "",
+  "1677080590": "",
+  "1661628342": "",
+  "1640450555": "",
+  "1628464633": "",
+  "1620496242": "",
+  "1580718098": "",
+  "1568996215": "",
+  "1556357323": "",
+  "1542744416": "",
+  "1526413987": "",
+  "1503443080": "",
+  "1492853400": "",
+  "1477792135": "",
+  "1464881528": ""
+ }
+}

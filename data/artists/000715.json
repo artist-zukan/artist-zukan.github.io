@@ -1,0 +1,374 @@
+{
+ "id": 715,
+ "name": "近石涼",
+ "kana": null,
+ "roma": "Ryō Chikaishi",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q79815663",
+ "mbid": "d32effc2-24c4-4858-bc17-1d268f403c02",
+ "added": "2026-12-28",
+ "releases": [
+  {
+   "title": "Footprint",
+   "kind": "Single",
+   "date": "2026-08-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/footprint-single/6800556523"
+    }
+   ]
+  },
+  {
+   "title": "Daitai",
+   "kind": "Single",
+   "date": "2026-06-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/daitai-single/6773566580"
+    }
+   ]
+  },
+  {
+   "title": "猫のしわざ",
+   "kind": "Single",
+   "date": "2025-09-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1834105959"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/807094741"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/454973567"
+    }
+   ]
+  },
+  {
+   "title": "Nekono Shiwaza",
+   "kind": "Single",
+   "date": "2025-09-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nekono-shiwaza-single/1834105959"
+    }
+   ]
+  },
+  {
+   "title": "Finale",
+   "kind": "Single",
+   "date": "2025-06-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/finale-single/1814986513"
+    }
+   ]
+  },
+  {
+   "title": "Hajimarino Uta",
+   "kind": "Single",
+   "date": "2024-03-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hajimarino-uta-single/1734530893"
+    }
+   ]
+  },
+  {
+   "title": "Tombo Dama",
+   "kind": "Single",
+   "date": "2023-06-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tombo-dama-single/1776967805"
+    }
+   ]
+  },
+  {
+   "title": "Baka Na Onna",
+   "kind": "Single",
+   "date": "2022-11-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/baka-na-onna-single/1777184177"
+    }
+   ]
+  },
+  {
+   "title": "ラベンダー",
+   "kind": "Single",
+   "date": "2022-06-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%A9%E3%83%99%E3%83%B3%E3%83%80%E3%83%BC-single/1629004800"
+    }
+   ]
+  },
+  {
+   "title": "自分らしさなんて捨てられれば",
+   "kind": "Single",
+   "date": "2022-04-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%87%AA%E5%88%86%E3%82%89%E3%81%97%E3%81%95%E3%81%AA%E3%82%93%E3%81%A6%E6%8D%A8%E3%81%A6%E3%82%89%E3%82%8C%E3%82%8C%E3%81%B0-single/1618777131"
+    }
+   ]
+  },
+  {
+   "title": "Chameleon",
+   "kind": "Album",
+   "date": "2021-12-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/chameleon/1596411878"
+    }
+   ]
+  },
+  {
+   "title": "最低条件",
+   "kind": "Single",
+   "date": "2021-11-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%9C%80%E4%BD%8E%E6%9D%A1%E4%BB%B6-single/1592256115"
+    }
+   ]
+  },
+  {
+   "title": "ハンドクラフトラジオ",
+   "kind": "Single",
+   "date": "2021-10-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%8F%E3%83%B3%E3%83%89%E3%82%AF%E3%83%A9%E3%83%95%E3%83%88%E3%83%A9%E3%82%B8%E3%82%AA-single/1586959724"
+    }
+   ]
+  },
+  {
+   "title": "兄弟 II",
+   "kind": "Single",
+   "date": "2021-09-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%85%84%E5%BC%9F-ii-single/1582608622"
+    }
+   ]
+  },
+  {
+   "title": "ライブハウスブレイバー",
+   "kind": "Single",
+   "date": "2021-08-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%A9%E3%82%A4%E3%83%96%E3%83%8F%E3%82%A6%E3%82%B9%E3%83%96%E3%83%AC%E3%82%A4%E3%83%90%E3%83%BC-single/1577062891"
+    }
+   ]
+  },
+  {
+   "title": "もし僕が100日後に死んでも",
+   "kind": "Single",
+   "date": "2021-04-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%82%E3%81%97%E5%83%95%E3%81%8C100%E6%97%A5%E5%BE%8C%E3%81%AB%E6%AD%BB%E3%82%93%E3%81%A7%E3%82%82-single/1558737247"
+    }
+   ]
+  },
+  {
+   "title": "お守りの唄",
+   "kind": "Single",
+   "date": "2020-12-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%8A%E5%AE%88%E3%82%8A%E3%81%AE%E5%94%84-single/1542787876"
+    }
+   ]
+  },
+  {
+   "title": "ランナースカイ",
+   "kind": "Single",
+   "date": "2020-09-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%A9%E3%83%B3%E3%83%8A%E3%83%BC%E3%82%B9%E3%82%AB%E3%82%A4-single/1527843519"
+    }
+   ]
+  },
+  {
+   "title": "あの人に会いたい夏",
+   "kind": "Single",
+   "date": "2020-09-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%81%AE%E4%BA%BA%E3%81%AB%E4%BC%9A%E3%81%84%E3%81%9F%E3%81%84%E5%A4%8F-single/1530535246"
+    }
+   ]
+  },
+  {
+   "title": "寂しさは夜のせい(歯型)",
+   "kind": "Single",
+   "date": "2019-10-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%AF%82%E3%81%97%E3%81%95%E3%81%AF%E5%A4%9C%E3%81%AE%E3%81%9B%E3%81%84-%E6%AD%AF%E5%9E%8B-single/1484299203"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051747bf5de533b7a818e17cbf03d",
+ "links": [
+  {
+   "type": "x",
+   "url": "https://x.com/ryo_chikaishi"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/ryo_chikaishi_official/"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/ryo_chikaishi/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@ryo_chikaishi"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCW_LeiXG92fZhp2iGSzz3Ug"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/0ZjetwSL2QOrWNJmMhl6AV"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1484299340"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E8%BF%91%E7%9F%B3%E6%B6%BC"
+  }
+ ],
+ "updated": "2026-12-28",
+ "tracks": {
+  "6800556523": [
+   "足跡"
+  ],
+  "6773566580": [
+   "だいたい"
+  ],
+  "1834105959": [
+   "猫のしわざ"
+  ],
+  "1814986513": [
+   "フィナーレ",
+   "フィナーレ (Instrumental)"
+  ],
+  "1734530893": [
+   "はじまりのうた"
+  ],
+  "1776967805": [
+   "とんぼ玉。"
+  ],
+  "1777184177": [
+   "馬鹿な女"
+  ],
+  "1629004800": [
+   "ラベンダー"
+  ],
+  "1618777131": [
+   "自分らしさなんて捨てられれば"
+  ],
+  "1596411878": [
+   "兄弟 II",
+   "最低条件",
+   "ハンドクラフトラジオ",
+   "room 501",
+   "ノスタルジークラムジー",
+   "寂しさは夜のせい",
+   "ライブハウスブレイバー",
+   "生まれて死ぬまでの間に"
+  ],
+  "1592256115": [
+   "最低条件"
+  ],
+  "1586959724": [
+   "ハンドクラフトラジオ"
+  ],
+  "1582608622": [
+   "兄弟 II"
+  ],
+  "1577062891": [
+   "ライブハウスブレイバー"
+  ],
+  "1558737247": [
+   "もし僕が100日後に死んでも"
+  ],
+  "1542787876": [
+   "お守りの唄"
+  ],
+  "1527843519": [
+   "ランナースカイ"
+  ],
+  "1530535246": [
+   "あの人に会いたい夏"
+  ],
+  "1484299203": [
+   "寂しさは夜のせい(歯型)"
+  ]
+ },
+ "album_names": {
+  "6800556523": "足跡",
+  "6773566580": "だいたい",
+  "1834105959": "猫のしわざ",
+  "1814986513": "フィナーレ",
+  "1734530893": "はじまりのうた",
+  "1776967805": "とんぼ玉。",
+  "1777184177": "馬鹿な女",
+  "1629004800": "ラベンダー",
+  "1618777131": "自分らしさなんて捨てられれば",
+  "1596411878": "",
+  "1592256115": "最低条件",
+  "1586959724": "ハンドクラフトラジオ",
+  "1582608622": "兄弟 II",
+  "1577062891": "ライブハウスブレイバー",
+  "1558737247": "もし僕が100日後に死んでも",
+  "1542787876": "お守りの唄",
+  "1527843519": "ランナースカイ",
+  "1530535246": "あの人に会いたい夏",
+  "1484299203": "寂しさは夜のせい(歯型)"
+ },
+ "bands": [],
+ "credits": {
+  "works": {},
+  "songs": {}
+ },
+ "credit_ids": {},
+ "credits_tried": "2026-12-28"
+}

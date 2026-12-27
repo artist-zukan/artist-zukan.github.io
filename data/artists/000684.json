@@ -262,5 +262,175 @@
  "deezer_tried": "2026-12-27",
  "deezer_id": 16667381,
  "jp_titles": {},
- "icon": "https://cdn-images.dzcdn.net/images/artist/f55d60c2aea16bdd829a5ffa806db5d8/250x250-000000-80-0-0.jpg"
+ "icon": "https://cdn-images.dzcdn.net/images/artist/f55d60c2aea16bdd829a5ffa806db5d8/250x250-000000-80-0-0.jpg",
+ "bands": [
+  {
+   "name": "Fixional Cities",
+   "mbid": "2a0bedca-ab80-47de-a4ed-6d475ba78275",
+   "member": true,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {},
+  "songs": {
+   "君のそばに": {
+    "作曲": [
+     "和田昌哉"
+    ],
+    "作詞": [
+     "和田昌哉"
+    ]
+   },
+   "gone": {
+    "作曲": [
+     "和田昌哉"
+    ],
+    "作詞": [
+     "和田昌哉"
+    ]
+   },
+   "laislabonita": {
+    "作詞・作曲": [
+     "Bruce Gaitsch",
+     "Patrick Leonard",
+     "Madonna"
+    ]
+   },
+   "laislabonitaalternateversion": {
+    "作詞・作曲": [
+     "Bruce Gaitsch",
+     "Patrick Leonard",
+     "Madonna"
+    ]
+   },
+   "crazy": {
+    "作曲": [
+     "Brian Burton"
+    ],
+    "作詞": [
+     "CeeLo Green"
+    ],
+    "作詞・作曲": [
+     "Gian Franco Reverberi",
+     "Gian Piero Reverberi"
+    ]
+   },
+   "nowandforever": {
+    "作曲": [
+     "Richard Marx"
+    ],
+    "作詞": [
+     "Richard Marx"
+    ]
+   },
+   "youraisemeup": {
+    "作曲": [
+     "Rolf Løvland"
+    ],
+    "作詞": [
+     "Brendan Graham"
+    ]
+   },
+   "beforeyouwalkoutofmylife": {
+    "作詞・作曲": [
+     "Kenneth Karlin",
+     "Andrea Martin",
+     "Soulshock"
+    ]
+   },
+   "anytime": {
+    "作曲": [
+     "和田昌哉"
+    ],
+    "作詞": [
+     "和田昌哉"
+    ]
+   },
+   "withoutyou": {
+    "作詞・作曲": [
+     "Tom Evans",
+     "Pete Ham"
+    ]
+   },
+   "ahouseisnotahome": {
+    "作曲": [
+     "Burt Bacharach"
+    ],
+    "作詞": [
+     "Hal David"
+    ]
+   },
+   "baby": {
+    "作曲": [
+     "Keith Crouch"
+    ],
+    "作詞": [
+     "Kipper Jones",
+     "Rahsaan Patterson"
+    ]
+   },
+   "サヨナラ": {
+    "作曲": [
+     "階一喜"
+    ],
+    "作詞": [
+     "GAO"
+    ]
+   },
+   "gethere": {
+    "作曲": [
+     "Brenda Russell"
+    ],
+    "作詞": [
+     "Brenda Russell"
+    ]
+   },
+   "naturallyours": {
+    "作曲": [
+     "和田昌哉"
+    ],
+    "作詞": [
+     "浅田信一"
+    ]
+   },
+   "faith": {
+    "作曲": [
+     "George Michael"
+    ],
+    "作詞": [
+     "George Michael"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "和田昌哉": "87f84260-ae39-4a15-a1ba-50b5873608ee",
+  "Bruce Gaitsch": "45d08549-0e24-44a5-819d-2e58710da562",
+  "Patrick Leonard": "47f1c600-2372-45f9-a228-3e9bcf64a083",
+  "Madonna": "79239441-bfd5-4981-a70c-55c3f15c1287",
+  "Brian Burton": "eb9075cd-0440-414a-b309-5da6ecc50911",
+  "CeeLo Green": "2c69465c-0f76-45ce-90a2-1ed0fdacc997",
+  "Gian Franco Reverberi": "4e9c684f-03ba-4859-93a2-7614237dcf1b",
+  "Gian Piero Reverberi": "1fa5e1d5-5daa-4226-ad9e-b50dd34f5425",
+  "Richard Marx": "e33c460f-011a-469a-b934-08932a3729c4",
+  "Rolf Løvland": "e0f286ff-c6e8-4d43-ab55-dad7d9ec739d",
+  "Brendan Graham": "062d3033-b5ba-4f2b-aca9-fb6e81c518ce",
+  "Kenneth Karlin": "722182f3-4af6-49cc-ad2b-0e8dc88ca8bd",
+  "Andrea Martin": "53610e70-3026-4157-8a4c-fca096054b8e",
+  "Soulshock": "b59889f2-7552-40b5-98c6-0ff592df5422",
+  "Tom Evans": "619df971-930d-4ae8-b7ae-f5e00dea97cc",
+  "Pete Ham": "56afb708-1f0f-4629-a5fc-0c4b4ee6f50c",
+  "Burt Bacharach": "2882ffa3-dec9-4055-a842-a950728bcb02",
+  "Hal David": "41f5d2cd-672b-460e-8ab6-e29db2f1e088",
+  "Keith Crouch": "f1b21b58-4b43-47bc-b36e-97085445053d",
+  "Kipper Jones": "e1739c3f-98fd-4eff-be16-e979325a69ba",
+  "Rahsaan Patterson": "53d71597-8de8-4cdc-bc55-10ac91bac4e3",
+  "階一喜": "5b08f41c-70d4-47e3-b92a-c29d964b3b17",
+  "GAO": "e420e26e-20ec-43b1-9840-aacf1d46b4a4",
+  "Brenda Russell": "47ab22b9-95cb-4920-aa54-7756113e69f7",
+  "浅田信一": "60b59e33-9587-4c5f-8307-708e612b2d5d",
+  "George Michael": "ccb8f30e-4d71-40c4-8b1d-846dafe73e2c"
+ },
+ "credits_tried": "2026-12-28"
 }

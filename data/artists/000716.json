@@ -1,0 +1,568 @@
+{
+ "id": 716,
+ "name": "ももすももす",
+ "kana": "ももすももす",
+ "roma": "Momosu Momosu",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q79843673",
+ "mbid": "a5f4e25e-8e21-414f-85ef-24f2a0023e73",
+ "added": "2026-12-28",
+ "releases": [
+  {
+   "title": "Messi Houko",
+   "kind": "Album",
+   "date": "2026-12-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/messi-houko/6844508577"
+    }
+   ]
+  },
+  {
+   "title": "トニートニートニーチョッパー",
+   "kind": "Single",
+   "date": "2025-12-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/193OwPXXPn04OgoEgJq05T"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1859898455"
+    }
+   ]
+  },
+  {
+   "title": "宅録女優",
+   "kind": "Album",
+   "date": "2025-09-28",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/72OBMAFrKUkrwkFraMDMvb"
+    }
+   ]
+  },
+  {
+   "title": "Home Recording Actress",
+   "kind": "Album",
+   "date": "2025-09-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/home-recording-actress/1839106100"
+    }
+   ]
+  },
+  {
+   "title": "白猫浪漫",
+   "kind": "Album",
+   "date": "2023-11-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1D1BXIlQJAO0GgWeamC69E"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1714599869"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/ESCL05888B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "猫とメリケンサック",
+   "kind": "Single",
+   "date": "2023-11-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3dfg7Ya5hUGTLUauguxl7e"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1714789526"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/ESXX02817B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "6を撫でる",
+   "kind": "Single",
+   "date": "2023-10-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0XwsUFo91VTzQDNc2WSIOw"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1712055384"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0CL49KVDN"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb0000000003219a03"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2003824226/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/ESXX02808B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/500764391"
+    }
+   ]
+  },
+  {
+   "title": "まともじゃないのがちょうどいいの",
+   "kind": "Single",
+   "date": "2023-04-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6cnTyCx1sutYGfUpunK9gF"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1679920340"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/423703977"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/286944764"
+    }
+   ]
+  },
+  {
+   "title": "エソア",
+   "kind": "Single",
+   "date": "2023-01-14",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3hZzkUyGJ3s7sngXGLDOo5"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1658682214"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_kC4gqMiDFlhE6CckRiomwDovHc4yf5laE"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0BPLHL1SH"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/ESXX02712B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/401887967"
+    }
+   ]
+  },
+  {
+   "title": "宵待花",
+   "kind": "Single",
+   "date": "2022-12-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%AE%B5%E5%BE%85%E8%8A%B1-single/1658539882"
+    }
+   ]
+  },
+  {
+   "title": "にゃごにゃご飛行船",
+   "kind": "Single",
+   "date": "2021-12-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%AB%E3%82%83%E3%81%94%E3%81%AB%E3%82%83%E3%81%94%E9%A3%9B%E8%A1%8C%E8%88%B9-single/1598142638"
+    }
+   ]
+  },
+  {
+   "title": "Thermocline",
+   "kind": "Single",
+   "date": "2021-10-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/thermocline-single/1588203634"
+    }
+   ]
+  },
+  {
+   "title": "Anecdote (Persian Cat Piano Ver.) [Live on Feb. 26th, 2021]",
+   "kind": "Single",
+   "date": "2021-03-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/anecdote-persian-cat-piano-ver-live-on-feb-26th-2021-single/1558420624"
+    }
+   ]
+  },
+  {
+   "title": "Nennekonenne",
+   "kind": "Single",
+   "date": "2021-02-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nennekonenne-single/1552313781"
+    }
+   ]
+  },
+  {
+   "title": "Prussian Blue (Hirotta Kaigara Ver.)",
+   "kind": "Single",
+   "date": "2020-06-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/prussian-blue-hirotta-kaigara-ver-single/1517764197"
+    }
+   ]
+  },
+  {
+   "title": "Kasei Yo, Konnichiwa (Psychokinesis Ver.)",
+   "kind": "Single",
+   "date": "2020-06-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kasei-yo-konnichiwa-psychokinesis-ver-single/1517764416"
+    }
+   ]
+  },
+  {
+   "title": "彗星吟遊",
+   "kind": "Album",
+   "date": "2020-03-03",
+   "links": []
+  },
+  {
+   "title": "Suisei Ginyu",
+   "kind": "Album",
+   "date": "2020-03-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/suisei-ginyu/1497080514"
+    }
+   ]
+  },
+  {
+   "title": "アネクドット",
+   "kind": "Single",
+   "date": "2019-11-06",
+   "links": []
+  },
+  {
+   "title": "Anecdote",
+   "kind": "Single",
+   "date": "2019-11-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/anecdote-single/1485192598"
+    }
+   ]
+  },
+  {
+   "title": "プルシアンブルー",
+   "kind": "Single",
+   "date": "2019-10-03",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7iUYXGtaACu0HOLtTOswna"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1480810723"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000013/COKM-42478/"
+    }
+   ]
+  },
+  {
+   "title": "Prussian Blue",
+   "kind": "Single",
+   "date": "2019-10-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/prussian-blue-single/1480810723"
+    }
+   ]
+  },
+  {
+   "title": "Anecdote (TV Size Ver.)",
+   "kind": "Single",
+   "date": "2019-10-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/anecdote-tv-size-ver-single/1481172647"
+    }
+   ]
+  },
+  {
+   "title": "木馬",
+   "kind": "Single",
+   "date": "2019-02-13",
+   "links": []
+  },
+  {
+   "title": "Mokuba",
+   "kind": "EP",
+   "date": "2019-02-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mokuba-ep/1450768824"
+    }
+   ]
+  },
+  {
+   "title": "Confession",
+   "kind": "Single",
+   "date": "2018-12-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/confession-single/1445376006"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab6761610000517403e42486c9beb2fec1429680",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://www.sonymusic.co.jp/artist/momosu/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/momo_shara"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/mo_mosu/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCzdwpmchb7Nnl_hkstXkKVg"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/09xFgYi2WMH18mnuipigzN"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1445123858"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/151757512"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%82%E3%82%82%E3%81%99%E3%82%82%E3%82%82%E3%81%99"
+  }
+ ],
+ "updated": "2026-12-28",
+ "tracks": {
+  "6844508577": [
+   "新しいダーリン",
+   "幽体離脱",
+   "Doubt Doubt Doubt",
+   "命のレプリカ",
+   "シュトラウスは笑わない",
+   "人間以下",
+   "ウェディングドレス破いて",
+   "筆舌"
+  ],
+  "1859898455": [
+   "トニートニートニーチョッパー"
+  ],
+  "1839106100": [
+   "堕天使体操",
+   "セーラー服が脱げないの",
+   "猫耳パンドラ",
+   "にゃごにゃご飛行船",
+   "海と傷口",
+   "無",
+   "夏至のツンドラ",
+   "ベルガモットとドラゴンアイ",
+   "一生道化師宣言",
+   "右脳も左脳も壊れてます",
+   "新人魚姫",
+   "鯛焼きレボリューション",
+   "化け猫コンプレックス",
+   "アンダーカレント"
+  ],
+  "1714599869": [
+   "十二単と猫と宇宙。",
+   "エソア",
+   "6を撫でる",
+   "猫とメリケンサック",
+   "まともじゃないのがちょうどいいの",
+   "怪傑ヒロイン☆",
+   "僕のなかの悲しみ",
+   "宵待花",
+   "UKINE",
+   "曖昧模糊",
+   "犬飼いたい",
+   "植物戦争"
+  ],
+  "1714789526": [
+   "猫とメリケンサック"
+  ],
+  "1712055384": [
+   "6を撫でる",
+   "UKINE",
+   "6を撫でる (Karaoke)",
+   "UKINE (Karaoke)",
+   "6を撫でる (TV Edit)",
+   "6を撫でる (English ver.)"
+  ],
+  "1679920340": [
+   "まともじゃないのがちょうどいいの"
+  ],
+  "1658682214": [
+   "エソア",
+   "宵待花",
+   "犬飼いたい",
+   "エソア (Karaoke)",
+   "宵待花 (Karaoke)",
+   "犬飼いたい (Karaoke)",
+   "エソア (TV Edit)"
+  ],
+  "1658539882": [
+   "宵待花"
+  ],
+  "1598142638": [
+   "にゃごにゃご飛行船"
+  ],
+  "1588203634": [
+   "サーモクライン"
+  ],
+  "1558420624": [
+   "アネクドット (ペルシャ猫ピアノ ver.) [2021.2.26 LIVE]"
+  ],
+  "1552313781": [
+   "ねんねこねんね"
+  ],
+  "1517764197": [
+   "プルシアンブルー (拾った貝殻 ver.)"
+  ],
+  "1517764416": [
+   "火星よ、こんにちは (サイコキネシス ver.)"
+  ],
+  "1497080514": [
+   "火星よ、こんにちは",
+   "アネクドット",
+   "木馬",
+   "saboten",
+   "桜の刺繍",
+   "シャボン",
+   "隕石",
+   "Confession",
+   "シクラメン",
+   "プルシアンブルー",
+   "うさぎの耳",
+   "ハネムーン"
+  ],
+  "1485192598": [
+   "アネクドット"
+  ],
+  "1480810723": [
+   "プルシアンブルー"
+  ],
+  "1481172647": [
+   "アネクドット (TV size ver.) [TVアニメ「旗揚! けものみち」エンディング・テーマ]"
+  ],
+  "1450768824": [
+   "木馬",
+   "Confession",
+   "木馬 (Instrumental)",
+   "Confession (Instrumental)"
+  ],
+  "1445376006": []
+ },
+ "album_names": {
+  "6844508577": "滅私奉公",
+  "1859898455": "トニートニートニーチョッパー",
+  "1839106100": "宅録女優",
+  "1714599869": "白猫浪漫",
+  "1714789526": "猫とメリケンサック",
+  "1712055384": "6を撫でる",
+  "1679920340": "まともじゃないのがちょうどいいの",
+  "1658682214": "エソア",
+  "1658539882": "宵待花",
+  "1598142638": "にゃごにゃご飛行船",
+  "1588203634": "サーモクライン",
+  "1558420624": "アネクドット (ペルシャ猫ピアノ ver.) [2021.2.26 LIVE]",
+  "1552313781": "ねんねこねんね",
+  "1517764197": "プルシアンブルー (拾った貝殻 ver.)",
+  "1517764416": "火星よ、こんにちは (サイコキネシス ver.)",
+  "1497080514": "彗星吟遊",
+  "1485192598": "アネクドット",
+  "1480810723": "プルシアンブルー",
+  "1481172647": "アネクドット (TV size ver.) [TVアニメ「旗揚! けものみち」エンディング・テーマ]",
+  "1450768824": "木馬",
+  "1445376006": ""
+ },
+ "bands": [],
+ "credits": {
+  "works": {},
+  "songs": {
+   "まともじゃないのがちょうどいいの": {
+    "作曲": [
+     "真部脩一",
+     "ももすももす"
+    ],
+    "作詞": [
+     "ももすももす"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "真部脩一": "d2ca2698-420d-42d6-9fc8-858c473c0f0b",
+  "ももすももす": "a5f4e25e-8e21-414f-85ef-24f2a0023e73"
+ },
+ "credits_tried": "2026-12-28"
+}

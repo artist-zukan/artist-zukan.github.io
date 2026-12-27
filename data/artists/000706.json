@@ -1,0 +1,85 @@
+{
+ "id": 706,
+ "name": "天方直実",
+ "kana": "あまがた なおみ",
+ "roma": "Naomi Amagata",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "東京都",
+ "qid": "Q11442670",
+ "mbid": "74803c4e-0f18-4183-9c97-433ef40e0049",
+ "added": "2026-12-28",
+ "releases": [
+  {
+   "title": "Re:(レスポンス) -アノトキイマヲミツメテタ-",
+   "kind": "Album",
+   "date": "2003-09-25",
+   "links": []
+  },
+  {
+   "title": "be alright",
+   "kind": "Single",
+   "date": "1999-09-08",
+   "links": []
+  },
+  {
+   "title": "With Your Love",
+   "kind": "Single",
+   "date": "1998-06-24",
+   "links": []
+  },
+  {
+   "title": "POWER",
+   "kind": "Single",
+   "date": "1997-09-10",
+   "links": []
+  },
+  {
+   "title": "ZUTTO ZUuTTO",
+   "kind": "Single",
+   "date": "1997-05-14",
+   "links": []
+  },
+  {
+   "title": "・・・・tears",
+   "kind": "Single",
+   "date": "1996-12-25",
+   "links": []
+  },
+  {
+   "title": "STEP UP・1997",
+   "kind": "Single",
+   "date": "1996-12-02",
+   "links": []
+  },
+  {
+   "title": "can’T",
+   "kind": "Single",
+   "date": "1996-08-21",
+   "links": []
+  },
+  {
+   "title": "逢いたい君がいない",
+   "kind": "Single",
+   "date": "1996-05-15",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "https://amagata.net/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/naomi_amagata"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E6%96%B9%E7%9B%B4%E5%AE%9F"
+  }
+ ],
+ "updated": "2026-12-28",
+ "apple_tried": "2026-12-28"
+}

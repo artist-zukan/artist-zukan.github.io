@@ -199,7 +199,7 @@
     },
     {
      "type": "apple",
-     "url": "https://music.apple.com/jp/album/1863631186"
+     "url": "https://music.apple.com/us/music-video/1871261848"
     },
     {
      "type": "amazon",
@@ -207,7 +207,7 @@
     },
     {
      "type": "mora",
-     "url": "https://mora.jp/package/43000087/SEXX03093B00Z/"
+     "url": "https://mora.jp/package/43000087/SEXY04708200Z/"
     },
     {
      "type": "deezer",
@@ -215,7 +215,7 @@
     },
     {
      "type": "tidal",
-     "url": "https://tidal.com/album/484318290"
+     "url": "https://tidal.com/video/492834918"
     }
    ]
   },
@@ -1023,7 +1023,7 @@
    "links": [
     {
      "type": "apple",
-     "url": "https://music.apple.com/jp/album/eyes/1538265322"
+     "url": "https://music.apple.com/jp/album/1538265322"
     },
     {
      "type": "mora",
@@ -1075,11 +1075,22 @@
   {
    "title": "us",
    "kind": "EP",
+   "date": "2019-08-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1544029149"
+    }
+   ]
+  },
+  {
+   "title": "us",
+   "kind": "Single",
    "date": "2019-07-31",
    "links": [
     {
      "type": "apple",
-     "url": "https://music.apple.com/jp/album/us-ep/1544029149"
+     "url": "https://music.apple.com/jp/album/1537278370"
     }
    ]
   },
@@ -1128,7 +1139,7 @@
    "links": [
     {
      "type": "apple",
-     "url": "https://music.apple.com/jp/album/inside-you-ep/1538261020"
+     "url": "https://music.apple.com/jp/album/1538261020"
     }
    ]
   }
@@ -1188,7 +1199,7 @@
    "url": "https://ja.wikipedia.org/wiki/Milet"
   }
  ],
- "updated": "2026-12-20",
+ "updated": "2026-12-28",
  "tracks": {
   "6828291702": [
    "My Voice, My Life",
@@ -1459,6 +1470,10 @@
    "My Voice, My Life",
    "Christmas Eve - Xmas Ver.",
    "Trace - Xmas Ver."
+  ],
+  "1871261848": [],
+  "1537278370": [
+   "us"
   ]
  },
  "album_names": {
@@ -1504,7 +1519,9 @@
   "1544028406": "",
   "1476081445": "",
   "1538261020": "",
-  "6839592893": ""
+  "6839592893": "",
+  "1871261848": "",
+  "1537278370": ""
  },
  "bands": [],
  "credits": {

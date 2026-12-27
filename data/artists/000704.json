@@ -1,0 +1,30 @@
+{
+ "id": 704,
+ "name": "山本コウタロー",
+ "kana": "やまもと こうたろう",
+ "roma": "Yamamoto Koutarou",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q11468787",
+ "mbid": "6c065a39-3e11-4802-b0e9-97f68437549b",
+ "added": "2026-12-28",
+ "releases": [
+  {
+   "title": "卒業記念",
+   "kind": "Album",
+   "date": "2006-12-20",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://prophet1982.moon.bindcloud.jp/"
+  }
+ ],
+ "updated": "2026-12-28",
+ "apple_tried": "2026-12-28",
+ "passed": true
+}

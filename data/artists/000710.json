@@ -1,0 +1,39 @@
+{
+ "id": 710,
+ "name": "小松康伸",
+ "kana": "こまつ やすのぶ",
+ "roma": "Yasunobu Komatsu",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "東京都",
+ "qid": "Q11461163",
+ "mbid": "177d00be-ff47-4b4b-a99b-c528a82e7ae4",
+ "added": "2026-12-28",
+ "releases": [
+  {
+   "title": "Feel so Good",
+   "kind": "Album",
+   "date": "1987-09-30",
+   "links": []
+  },
+  {
+   "title": "First Blood",
+   "kind": "Album",
+   "date": "1986-10-22",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.geocities.jp/yasunobukomatsu/"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%9D%BE%E5%BA%B7%E4%BC%B8"
+  }
+ ],
+ "updated": "2026-12-28",
+ "apple_tried": "2026-12-28"
+}

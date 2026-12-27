@@ -1,0 +1,262 @@
+{
+ "id": 707,
+ "name": "奥村愛子",
+ "kana": "おくむら あいこ",
+ "roma": "Aiko Okumura",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "埼玉県",
+ "qid": "Q11445876",
+ "mbid": "6f09a4ac-9195-4a20-8ae8-60d78a16ba9d",
+ "added": "2026-12-28",
+ "releases": [
+  {
+   "title": "ショッキングブルー",
+   "kind": "Album",
+   "date": "2013-02-20",
+   "links": []
+  },
+  {
+   "title": "鍵",
+   "kind": "Album",
+   "date": "2012-01-18",
+   "links": []
+  },
+  {
+   "title": "ラヴマッチ",
+   "kind": "Album",
+   "date": "2008-02-06",
+   "links": []
+  },
+  {
+   "title": "ラヴマッチ",
+   "kind": "Single",
+   "date": "2007-08-28",
+   "links": []
+  },
+  {
+   "title": "虹色ナミダ",
+   "kind": "Album",
+   "date": "2006-02-15",
+   "links": []
+  },
+  {
+   "title": "Nijiiro Namida",
+   "kind": "Album",
+   "date": "2006-02-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nijiiro-namida/1443397010"
+    }
+   ]
+  },
+  {
+   "title": "くちびるセクシー",
+   "kind": "Single",
+   "date": "2005-11-16",
+   "links": []
+  },
+  {
+   "title": "Kuchibiru Sexy",
+   "kind": "Single",
+   "date": "2005-11-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kuchibiru-sexy-single/1445129477"
+    }
+   ]
+  },
+  {
+   "title": "Koi Shitai Heart",
+   "kind": "EP",
+   "date": "2005-09-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/koi-shitai-heart-ep/1445128497"
+    }
+   ]
+  },
+  {
+   "title": "万華鏡",
+   "kind": "Album",
+   "date": "2005-02-23",
+   "links": []
+  },
+  {
+   "title": "Mangekyou",
+   "kind": "Album",
+   "date": "2005-02-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mangekyou/1443399007"
+    }
+   ]
+  },
+  {
+   "title": "冬の光",
+   "kind": "Single",
+   "date": "2005-01-26",
+   "links": []
+  },
+  {
+   "title": "Fuyu No Hikari",
+   "kind": "EP",
+   "date": "2005-01-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fuyu-no-hikari-ep/1443369905"
+    }
+   ]
+  },
+  {
+   "title": "蝶",
+   "kind": "EP",
+   "date": "2004-06-23",
+   "links": []
+  },
+  {
+   "title": "Chou",
+   "kind": "EP",
+   "date": "2004-06-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/chou-ep/1443381037"
+    }
+   ]
+  },
+  {
+   "title": "いっさいがっさい",
+   "kind": "EP",
+   "date": "2004-01-21",
+   "links": []
+  },
+  {
+   "title": "Issai Gassai",
+   "kind": "EP",
+   "date": "2004-01-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/issai-gassai-ep/1443317334"
+    }
+   ]
+  },
+  {
+   "title": "いっさいがっさい",
+   "kind": "Single",
+   "date": "2003-10-22",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://okumuraaiko.com/"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/okumuraaiko/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/okumuraaiko"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/okumuraaiko/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/okumuraaiko"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/364212620"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A5%A5%E6%9D%91%E6%84%9B%E5%AD%90"
+  }
+ ],
+ "updated": "2026-12-28",
+ "tracks": {
+  "1443397010": [
+   "恋の嵐",
+   "虹色ナミダ",
+   "くちびるセクシー",
+   "もう一度マリンブルー",
+   "Nice Nice",
+   "恋はここから",
+   "恋したいハート",
+   "Lovephobia",
+   "銀色の雨",
+   "あなたのピラフ",
+   "ベランダの向こう側",
+   "恋したいハート (Brassless Version)"
+  ],
+  "1445129477": [
+   "くちびるセクシー",
+   "TEA FOR TWO"
+  ],
+  "1445128497": [
+   "恋したいハート",
+   "14番目の月",
+   "恋したいハート (Inst.)",
+   "14番目の月 (Inst.)"
+  ],
+  "1443399007": [
+   "いっさいがっさい (密命ヴァージョン)",
+   "万華鏡",
+   "冬の光",
+   "宝石",
+   "フリージア",
+   "蝶",
+   "いろのない日記帳",
+   "捨てられ上手 (穏やかMix)",
+   "わたしはずるい (爽やかMix)",
+   "東京から",
+   "紙の舟",
+   "明日からふたりは"
+  ],
+  "1443369905": [
+   "冬の光",
+   "キスしてさよなら",
+   "たそがれマイ・ラブ",
+   "冬の光 (Instrumental)",
+   "キスしてさよなら (Instrumental)",
+   "たそがれマイ・ラブ (Instrumental)"
+  ],
+  "1443381037": [
+   "蝶",
+   "今日からふたりで",
+   "ダンスフロアでもう一度",
+   "波と風と月と星と",
+   "As Time Goes By",
+   "サンクスフォー"
+  ],
+  "1443317334": [
+   "いっさいがっさい (密命ヴァージョン)",
+   "いろのない日記帳",
+   "わたしはずるい",
+   "ドドンパ",
+   "メトロノーム",
+   "他人の関係"
+  ]
+ },
+ "album_names": {
+  "1443397010": "虹色ナミダ",
+  "1445129477": "くちびるセクシー",
+  "1445128497": "恋したいハート",
+  "1443399007": "万華鏡",
+  "1443369905": "冬の光",
+  "1443381037": "蝶",
+  "1443317334": "いっさいがっさい"
+ }
+}

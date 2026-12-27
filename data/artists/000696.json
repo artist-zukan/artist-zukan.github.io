@@ -1285,5 +1285,180 @@
   "1839039180": "狭い宇宙、広いこの星",
   "1464876898": "",
   "1838982795": ""
- }
+ },
+ "bands": [],
+ "credits": {
+  "works": {},
+  "songs": {
+   "lofibeachwithü": {
+    "編曲": [
+     "Mega Shinnosuke"
+    ],
+    "作曲": [
+     "Mega Shinnosuke"
+    ],
+    "作詞": [
+     "Mega Shinnosuke"
+    ]
+   },
+   "tokyovideo": {
+    "編曲": [
+     "Mega Shinnosuke"
+    ],
+    "作曲": [
+     "Mega Shinnosuke"
+    ],
+    "作詞": [
+     "Mega Shinnosuke"
+    ]
+   },
+   "酒を飲んでも神には成れない": {
+    "編曲": [
+     "Mega Shinnosuke",
+     "Kohei Shimizu"
+    ],
+    "作曲": [
+     "Mega Shinnosuke"
+    ],
+    "作詞": [
+     "Mega Shinnosuke"
+    ]
+   },
+   "運命の君": {
+    "編曲": [
+     "Mega Shinnosuke"
+    ],
+    "作曲": [
+     "Mega Shinnosuke"
+    ],
+    "作詞": [
+     "Mega Shinnosuke"
+    ]
+   },
+   "10000回のlove3": {
+    "編曲": [
+     "Mega Shinnosuke"
+    ],
+    "作曲": [
+     "Mega Shinnosuke"
+    ],
+    "作詞": [
+     "Mega Shinnosuke"
+    ]
+   },
+   "一生このままforevermix": {
+    "作曲": [
+     "Mega Shinnosuke"
+    ],
+    "作詞": [
+     "Mega Shinnosuke"
+    ]
+   },
+   "アイシテル人生": {
+    "編曲": [
+     "Mega Shinnosuke",
+     "Kohei Shimizu"
+    ],
+    "作曲": [
+     "Mega Shinnosuke"
+    ],
+    "作詞": [
+     "Mega Shinnosuke"
+    ]
+   },
+   "迷子なblue": {
+    "編曲": [
+     "Mega Shinnosuke"
+    ],
+    "作曲": [
+     "Mega Shinnosuke"
+    ],
+    "作詞": [
+     "Mega Shinnosuke"
+    ]
+   },
+   "一生このまま": {
+    "編曲": [
+     "Mega Shinnosuke"
+    ],
+    "作曲": [
+     "Mega Shinnosuke"
+    ],
+    "作詞": [
+     "Mega Shinnosuke"
+    ]
+   },
+   "iphone": {
+    "編曲": [
+     "Kohei Shimizu"
+    ],
+    "プロデュース": [
+     "Mega Shinnosuke"
+    ],
+    "作曲": [
+     "Mega Shinnosuke",
+     "Skaai"
+    ],
+    "作詞": [
+     "Mega Shinnosuke",
+     "Skaai"
+    ]
+   },
+   "桃源郷とタクシー": {
+    "編曲": [
+     "Mega Shinnosuke"
+    ],
+    "作曲": [
+     "Mega Shinnosuke"
+    ],
+    "作詞": [
+     "Mega Shinnosuke"
+    ]
+   },
+   "東京キライ": {
+    "編曲": [
+     "Mega Shinnosuke"
+    ],
+    "作曲": [
+     "Mega Shinnosuke"
+    ],
+    "作詞": [
+     "Mega Shinnosuke"
+    ]
+   },
+   "aishiterunomention": {
+    "編曲": [
+     "Mega Shinnosuke"
+    ],
+    "作曲": [
+     "Mega Shinnosuke"
+    ],
+    "作詞": [
+     "Mega Shinnosuke"
+    ]
+   },
+   "超怒猫仔": {
+    "作曲": [
+     "4s4ki",
+     "Gigandect",
+     "Mega Shinnosuke",
+     "なかむらみなみ"
+    ],
+    "作詞": [
+     "4s4ki",
+     "Mega Shinnosuke",
+     "なかむらみなみ"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "Mega Shinnosuke": "3af93304-773b-4826-bced-f05119c56159",
+  "Kohei Shimizu": "3514f37b-8970-44af-9aaf-b4b577ebeed7",
+  "Skaai": "1cd72b4d-aa15-465b-aa2c-be7e562dcc52",
+  "4s4ki": "e6c5a910-6255-4d49-bb87-8c3982d3e5fe",
+  "Gigandect": "a7b2ee95-5d65-4876-985a-95122d42cafd",
+  "なかむらみなみ": "d8c944e2-5e4e-49e1-b140-f6e7be160a1a"
+ },
+ "credits_tried": "2026-12-28"
 }

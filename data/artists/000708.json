@@ -1,0 +1,177 @@
+{
+ "id": 708,
+ "name": "宇井かおり",
+ "kana": "うい かおり",
+ "roma": "Kaori Ui",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "愛知県",
+ "qid": "Q11449023",
+ "mbid": "fb4169b5-af4d-4579-9ad4-c69da920b359",
+ "added": "2026-12-28",
+ "releases": [
+  {
+   "title": "Let it Flow",
+   "kind": "Album",
+   "date": "2020-05-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/let-it-flow/1516014107"
+    }
+   ]
+  },
+  {
+   "title": "GRACE",
+   "kind": "Album",
+   "date": "2006-10-25",
+   "links": []
+  },
+  {
+   "title": "RONDO",
+   "kind": "Album",
+   "date": "2002-04-21",
+   "links": []
+  },
+  {
+   "title": "Pharm.",
+   "kind": "Album",
+   "date": "2000-01-24",
+   "links": []
+  },
+  {
+   "title": "デスティーノ",
+   "kind": "Album",
+   "date": "1997-06-04",
+   "links": []
+  },
+  {
+   "title": "Destino",
+   "kind": "Album",
+   "date": "1997-06-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/destino/81602671"
+    }
+   ]
+  },
+  {
+   "title": "ありがとうではじめよう",
+   "kind": "Single",
+   "date": "1997-05-02",
+   "links": []
+  },
+  {
+   "title": "悲しみにまけないで",
+   "kind": "Single",
+   "date": "1997-02-05",
+   "links": []
+  },
+  {
+   "title": "DOOR",
+   "kind": "Album",
+   "date": "1995-10-01",
+   "links": []
+  },
+  {
+   "title": "さよならが言いだせない",
+   "kind": "Single",
+   "date": "1995-04-26",
+   "links": []
+  },
+  {
+   "title": "写真～new version～",
+   "kind": "Single",
+   "date": "1994-07-20",
+   "links": []
+  },
+  {
+   "title": "JUST SIGHS",
+   "kind": "Album",
+   "date": "1994-03-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/just-sighs/81602121"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028cf6af847e8b831fbaf8f8de",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://www.uikaori.com"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/singerfromjapan"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCp-_LNw0bbBATcoHFX2AKFA"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/3yUOb8yjmNcAXuJJubu2zQ"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/81601903"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E4%BA%95%E3%81%8B%E3%81%8A%E3%82%8A"
+  }
+ ],
+ "updated": "2026-12-28",
+ "tracks": {
+  "1516014107": [
+   "introduction",
+   "Why is it so hard to say Goodbye?",
+   "想いのカケラ",
+   "世界で一番孤独な時に",
+   "orange sky",
+   "4分の3の手紙",
+   "さんま",
+   "brunch",
+   "a hand in chaos",
+   "それは、光を知るための闇でした。",
+   "私のともしび",
+   "Intinian",
+   "Amazing Grace ~AQUA~"
+  ],
+  "81602671": [
+   "SLEEPLESS",
+   "君が淋しいというのなら",
+   "Destino",
+   "失恋記念日",
+   "エンドマーク",
+   "POWDER LOVE",
+   "ドラセナ~真実の木~",
+   "しゃぼん玉",
+   "悲しみにまけないで",
+   "ありがとうではじめよう"
+  ],
+  "81602121": [
+   "Prologue",
+   "木枯しの便り",
+   "Just Sighs",
+   "MORE THAN WORDS",
+   "Last Dinner",
+   "これほどにせつない夜があるなんて",
+   "写真",
+   "それだけの夜",
+   "約束の月",
+   "二人の行方",
+   "Just You and I"
+  ]
+ },
+ "album_names": {
+  "1516014107": "",
+  "81602671": "",
+  "81602121": ""
+ }
+}

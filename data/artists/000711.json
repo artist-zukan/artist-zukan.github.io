@@ -1,0 +1,404 @@
+{
+ "id": 711,
+ "name": "小林建樹",
+ "kana": "こばやし たてき",
+ "roma": "Tateki Kobayashi",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "兵庫県",
+ "qid": "Q11461588",
+ "mbid": "296dc19e-2fbe-4936-b07c-4f8accc877fe",
+ "added": "2026-12-28",
+ "releases": [
+  {
+   "title": "ゴールデン☆ベスト",
+   "kind": "Album",
+   "date": "2006-07-05",
+   "links": []
+  },
+  {
+   "title": "Golden Best: Kobayashi Tateki",
+   "kind": "Album",
+   "date": "2006-07-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/golden-best-kobayashi-tateki/1442792882"
+    }
+   ]
+  },
+  {
+   "title": "Blue Notes-THE BEST OF TATEKI KOBAYASHI-",
+   "kind": "Album",
+   "date": "2002-10-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/blue-notes-the-best-of-tateki-kobayashi/1767970418"
+    }
+   ]
+  },
+  {
+   "title": "REPLAY",
+   "kind": "Single",
+   "date": "2002-09-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/replay-single/1445020016"
+    }
+   ]
+  },
+  {
+   "title": "リバース〜Private Covers〜",
+   "kind": "Album",
+   "date": "2002-03-27",
+   "links": []
+  },
+  {
+   "title": "リバース",
+   "kind": "Album",
+   "date": "2002-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%AA%E3%83%90%E3%83%BC%E3%82%B9-private-covers/1442970629"
+    }
+   ]
+  },
+  {
+   "title": "Music Man",
+   "kind": "Album",
+   "date": "2001-09-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/music-man/1443618872"
+    }
+   ]
+  },
+  {
+   "title": "ヘキサムーン",
+   "kind": "Single",
+   "date": "2001-07-18",
+   "links": []
+  },
+  {
+   "title": "Hexamoon",
+   "kind": "EP",
+   "date": "2001-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hexamoon-ep/1444999713"
+    }
+   ]
+  },
+  {
+   "title": "イノセント/コスモス",
+   "kind": "Single",
+   "date": "2000-11-22",
+   "links": []
+  },
+  {
+   "title": "レアー",
+   "kind": "Album",
+   "date": "2000-07-05",
+   "links": []
+  },
+  {
+   "title": "SPooN",
+   "kind": "Single",
+   "date": "2000-05-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/spoon-ep/1445034379"
+    }
+   ]
+  },
+  {
+   "title": "祈り",
+   "kind": "Single",
+   "date": "2000-02-09",
+   "links": []
+  },
+  {
+   "title": "Rare",
+   "kind": "Album",
+   "date": "2000-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rare/1443588924"
+    }
+   ]
+  },
+  {
+   "title": "Inori",
+   "kind": "Single",
+   "date": "2000-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/inori-single/1444848483"
+    }
+   ]
+  },
+  {
+   "title": "Innocent / Cosmos",
+   "kind": "EP",
+   "date": "2000-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/innocent-cosmos-ep/1445007399"
+    }
+   ]
+  },
+  {
+   "title": "青空",
+   "kind": "Single",
+   "date": "1999-11-10",
+   "links": []
+  },
+  {
+   "title": "曖昧な引力",
+   "kind": "Album",
+   "date": "1999-07-14",
+   "links": []
+  },
+  {
+   "title": "満月",
+   "kind": "Album",
+   "date": "1999-05-12",
+   "links": []
+  },
+  {
+   "title": "スウィート・ランデヴー",
+   "kind": "Album",
+   "date": "1999-02-17",
+   "links": []
+  },
+  {
+   "title": "Sweet Rendez-Vous",
+   "kind": "EP",
+   "date": "1999-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sweet-rendez-vous-ep/1444891471"
+    }
+   ]
+  },
+  {
+   "title": "Mangetsu",
+   "kind": "Single",
+   "date": "1999-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mangetsu-single/1444602512"
+    }
+   ]
+  },
+  {
+   "title": "Aozora",
+   "kind": "EP",
+   "date": "1999-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/aozora-ep/1444856636"
+    }
+   ]
+  },
+  {
+   "title": "Aimaina Inryoku",
+   "kind": "Album",
+   "date": "1999-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/aimaina-inryoku/1443633770"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.tateki.net/"
+  },
+  {
+   "type": "official",
+   "url": "http://www.universal-music.co.jp/kobayashi-takeki"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/TatekiKobayashi"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/76027017"
+  },
+  {
+   "type": "soundcloud",
+   "url": "https://soundcloud.com/tateki-kobayashi"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%9E%97%E5%BB%BA%E6%A8%B9"
+  }
+ ],
+ "updated": "2026-12-28",
+ "apple_tried": "2026-12-28",
+ "apple_ids": [
+  76027017
+ ],
+ "tracks": {
+  "1442792882": [
+   "満月",
+   "SPooN",
+   "Sweet Rendez-Vous",
+   "パレット",
+   "ノバラ",
+   "Sound Glider",
+   "花 (Anniversary take)",
+   "斜陽",
+   "夏の予感",
+   "目の前",
+   "進化",
+   "歳ヲとること",
+   "それは愛ではありません",
+   "イノセント",
+   "祈り",
+   "誓い"
+  ],
+  "1767970418": [
+   "REPLAY",
+   "イノセント",
+   "SPooN",
+   "ヘキサムーン",
+   "満月",
+   "斜陽",
+   "Boo Doo Loo",
+   "Nervous Colors",
+   "コスモス",
+   "Sweet Rendez-Vous",
+   "それは愛ではありません",
+   "トリガー",
+   "祈り",
+   "歳ヲとること",
+   "青空",
+   "最初のメロディー"
+  ],
+  "1445020016": [
+   "REPLAY",
+   "ノバラ",
+   "REPLAY(Instrumental) [Instrumental]"
+  ],
+  "1442970629": [
+   "Ride On Time",
+   "祈り(Private Live Version) [Private Live Version]",
+   "そして僕は途方に暮れる",
+   "歳ヲとること(Private Live Version) [Private Live Version]",
+   "Oh!クラウディア",
+   "すばらしい日々"
+  ],
+  "1443618872": [
+   "それは愛ではありません",
+   "ピカレスク",
+   "ヘキサムーン",
+   "イノセント",
+   "Silence",
+   "目覚め",
+   "コスモス",
+   "夏の予感",
+   "ある場所にて",
+   "斜陽",
+   "ミモザ"
+  ],
+  "1444999713": [
+   "ヘキサムーン",
+   "夏の予感",
+   "Sound Glider",
+   "ヘキサムーン(Instrumental) [Instrumental]"
+  ],
+  "1445034379": [
+   "SPooN",
+   "ジョニー・クローム",
+   "SPooN(Instrumental)"
+  ],
+  "1443588924": [
+   "Rare",
+   "SPooN",
+   "不思議な夜",
+   "祈り",
+   "Cube°2",
+   "Antonio",
+   "進化",
+   "トリガー",
+   "目の前",
+   "青空",
+   "Tuning"
+  ],
+  "1444848483": [
+   "祈り",
+   "メッセージ",
+   "祈り(Instrumental) [Instrumental]"
+  ],
+  "1445007399": [
+   "イノセント",
+   "コスモス",
+   "イノセント(Instrumental) [Instrumental]",
+   "コスモス(Instrumental) [Instrumental]"
+  ],
+  "1444891471": [
+   "Sweet Rendez-Vous",
+   "歳ヲとること",
+   "Prism",
+   "Sweet Rendez-Vous(Instrumental)"
+  ],
+  "1444602512": [
+   "満月",
+   "Junk",
+   "満月 (Instrumental)"
+  ],
+  "1444856636": [
+   "青空",
+   "花(Anniversary take) [Anniversary Take]",
+   "COLONY",
+   "青空(Instrumental) [Instrumental]"
+  ],
+  "1443633770": [
+   "絵になる大人",
+   "満月",
+   "迷信",
+   "Sweet Rendez-Vous",
+   "Nervous Colors",
+   "Boo Doo Loo",
+   "Loop",
+   "パレット",
+   "歳ヲとること",
+   "String"
+  ]
+ },
+ "album_names": {
+  "1442792882": "ゴールデン☆ベスト: 小林建樹",
+  "1767970418": "",
+  "1445020016": "",
+  "1442970629": "リバース~Private Covers~",
+  "1443618872": "",
+  "1444999713": "ヘキサムーン",
+  "1445034379": "",
+  "1443588924": "",
+  "1444848483": "祈り",
+  "1445007399": "イノセント/コスモス",
+  "1444891471": "",
+  "1444602512": "満月",
+  "1444856636": "青空",
+  "1443633770": "曖昧な引力"
+ }
+}

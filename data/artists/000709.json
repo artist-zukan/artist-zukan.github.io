@@ -1,0 +1,286 @@
+{
+ "id": 709,
+ "name": "安藤秀樹",
+ "kana": "あんどう ひでき",
+ "roma": "Hideki Andō",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "東京都",
+ "qid": "Q11451377",
+ "mbid": "07f091d8-a322-4797-848b-e694b7ed993f",
+ "added": "2026-12-28",
+ "releases": [
+  {
+   "title": "アルバム未収録音源",
+   "kind": "Album",
+   "date": "2021-10-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0%E6%9C%AA%E5%8F%8E%E9%8C%B2%E9%9F%B3%E6%BA%90/1585602914"
+    }
+   ]
+  },
+  {
+   "title": "Can't you hear me",
+   "kind": "Album",
+   "date": "2021-07-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cant-you-hear-me/1585603105"
+    }
+   ]
+  },
+  {
+   "title": "GOLDEN☆BEST Limited 安藤秀樹 ～ダウンタウンからの贈り物",
+   "kind": "Album",
+   "date": "2016-10-03",
+   "links": []
+  },
+  {
+   "title": "With",
+   "kind": "Album",
+   "date": "1992-11-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/with/1585602938"
+    }
+   ]
+  },
+  {
+   "title": "君への想い",
+   "kind": "Single",
+   "date": "1992-10-01",
+   "links": []
+  },
+  {
+   "title": "Heart Break Pierrot",
+   "kind": "Album",
+   "date": "1991-09-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/heart-break-pierrot/1585603206"
+    }
+   ]
+  },
+  {
+   "title": "笑いとばせ泣きまくれ",
+   "kind": "Single",
+   "date": "1991-04-18",
+   "links": []
+  },
+  {
+   "title": "青空に会いたい",
+   "kind": "Album",
+   "date": "1990-05-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%9D%92%E7%A9%BA%E3%81%AB%E4%BC%9A%E3%81%84%E3%81%9F%E3%81%84/1585602735"
+    }
+   ]
+  },
+  {
+   "title": "Rich (君は君のために)",
+   "kind": "Single",
+   "date": "1990-03-01",
+   "links": []
+  },
+  {
+   "title": "ダウンタウンヒーロー",
+   "kind": "Album",
+   "date": "1989-05-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%80%E3%82%A6%E3%83%B3%E3%82%BF%E3%82%A6%E3%83%B3%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC/1585602889"
+    }
+   ]
+  },
+  {
+   "title": "Downtown Hero",
+   "kind": "Album",
+   "date": "1989-05-21",
+   "links": []
+  },
+  {
+   "title": "Camp",
+   "kind": "Album",
+   "date": "1988-07-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/camp/1585603090"
+    }
+   ]
+  },
+  {
+   "title": "Mario",
+   "kind": "Album",
+   "date": "1987-09-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mario/1585603006"
+    }
+   ]
+  },
+  {
+   "title": "Zoo Picnic",
+   "kind": "Album",
+   "date": "1986-10-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/zoo-picnic/1585603146"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://id9.fm-p.jp/35/aozora369/"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/193508846"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%AE%89%E8%97%A4%E7%A7%80%E6%A8%B9"
+  }
+ ],
+ "updated": "2026-12-28",
+ "apple_tried": "2026-12-28",
+ "apple_ids": [
+  193508846
+ ],
+ "tracks": {
+  "1585602914": [
+   "A DAY GOOD NIGHT",
+   "涙も輝くから",
+   "わからずやのSoul",
+   "海辺のEcho",
+   "彼女と過ごした日",
+   "Tell me (Radio Edit～Short Version)",
+   "さよならいとしの Baby Blues (Live Version)",
+   "愛のうた",
+   "HOPE",
+   "絆",
+   "MOON LIGHT ～想いは波のように～"
+  ],
+  "1585603105": [
+   "月に踊って",
+   "愛しいよ",
+   "夜明けの中で",
+   "好きだよ",
+   "愛を探して",
+   "聞こえるかい",
+   "交差点",
+   "笑顔(ほほえみ)にBANZAI",
+   "百万の言葉より",
+   "街の灯 ～Dream Light～",
+   "Tell me"
+  ],
+  "1585602938": [
+   "はじまりの予感 -あなたを見てるから-",
+   "君がいれば 人生のエンターティナー",
+   "忘れじの Rainy Day",
+   "想いは波のように",
+   "せつなく I Love You",
+   "もしもかなうものなら",
+   "君への想い",
+   "地上の楽園",
+   "雨上がりの Rainbow",
+   "願いよ届け",
+   "今 元気でいるか"
+  ],
+  "1585603206": [
+   "おどれ おどれ",
+   "さよならいとしの Baby Blues",
+   "今でも君がそこにいるような",
+   "出稼ぎ Lonely City",
+   "いざゆかん",
+   "With Love",
+   "はじめ ジョークの恋に泣く",
+   "Heart Break Pierrot",
+   "どなんの光",
+   "Flower"
+  ],
+  "1585602735": [
+   "Rich ―君は君のために―",
+   "青空に会いたい",
+   "めちゃくちゃに愛して",
+   "嘘つき小僧の見えぬ涙",
+   "君はともだち",
+   "情けなくても I Love You",
+   "Happy Birthday 僕とチークを踊ろうよ",
+   "君の瞳の中で",
+   "墓場までの逆襲",
+   "屋根の上からアッカンベー",
+   "Rain Drive (90's version)"
+  ],
+  "1585602889": [
+   "せいいっぱい",
+   "かわいた街角 (NO RAIN)",
+   "秘密にしようよ",
+   "星のない夜",
+   "むかしの恋人",
+   "荒けずりのジャブから",
+   "くよくよしてるよ",
+   "いかさまのプライド",
+   "約束 ～5つの指切り～",
+   "ダウンタウンヒーロー"
+  ],
+  "1585603090": [
+   "イエロー・ハミングバード",
+   "Annie's Cafe",
+   "失いたくない",
+   "びしょぬれの木馬",
+   "言葉",
+   "君を呼んでいる",
+   "BIG Shadow",
+   "貝殻と恋人",
+   "CAMP"
+  ],
+  "1585603006": [
+   "Sensitive",
+   "Shiny Dew (輝く日々)",
+   "Some River Some Bridge",
+   "雨を聴いた夜",
+   "泣いた日笑った日",
+   "冬・路上の炎で",
+   "Mario",
+   "木の影・月の影・彼女の影",
+   "それぞれの午後のために",
+   "高い壁の向こうに"
+  ],
+  "1585603146": [
+   "遊牧の風",
+   "Foolish Game",
+   "見えないフェイス",
+   "Crush on Blue",
+   "Girl with Hat",
+   "Zoo Picnic",
+   "旅人",
+   "Rain Drive",
+   "Human Pain (爪の痛み)"
+  ]
+ },
+ "album_names": {
+  "1585602914": "アルバム未収録音源",
+  "1585603105": "",
+  "1585602938": "",
+  "1585603206": "",
+  "1585602735": "青空に会いたい",
+  "1585602889": "ダウンタウンヒーロー",
+  "1585603090": "",
+  "1585603006": "",
+  "1585603146": ""
+ }
+}
