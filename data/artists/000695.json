@@ -114,5 +114,98 @@
    "url": "https://ja.wikipedia.org/wiki/Jeremy_Quartus"
   }
  ],
- "updated": "2026-12-27"
+ "updated": "2026-12-27",
+ "apple_tried": "2026-12-27",
+ "tracks": {
+  "6811042006": [
+   "僕らの事にさせて (Prod. Vaundy)"
+  ],
+  "6811041769": [
+   "ポップス (Prod. n-buna from ヨルシカ)"
+  ],
+  "1870227727": [
+   "Knife & Fork",
+   "BADASS",
+   "Deep End",
+   "HOLY",
+   "BIG BUG BEAR",
+   "Warmer and Fluffier"
+  ],
+  "1847682522": [
+   "Relapse"
+  ]
+ },
+ "album_names": {
+  "6811042006": "僕らの事にさせて (Prod. Vaundy)",
+  "6811041769": "ポップス (Prod. n-buna from ヨルシカ)",
+  "1870227727": "",
+  "1847682522": ""
+ },
+ "bands": [
+  {
+   "name": "Nulbarich",
+   "mbid": "e015c3d2-d67e-4b48-abab-595dc3856dea",
+   "member": true,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {},
+  "songs": {
+   "僕らの事にさせて": {
+    "ミックス": [
+     "照内紀雄"
+    ],
+    "プロデュース": [
+     "Vaundy"
+    ],
+    "録音": [
+     "照内紀雄"
+    ],
+    "作曲": [
+     "Vaundy"
+    ],
+    "作詞": [
+     "Vaundy"
+    ]
+   },
+   "openthewindow": {
+    "プロデュース": [
+     "JQ"
+    ]
+   },
+   "ポップス": {
+    "編曲": [
+     "n-buna"
+    ],
+    "ミックス": [
+     "奥田泰次"
+    ],
+    "プロデュース": [
+     "n-buna"
+    ],
+    "録音": [
+     "飯村大貴",
+     "奥田泰次"
+    ],
+    "作曲": [
+     "n-buna",
+     "Vaundy"
+    ],
+    "作詞": [
+     "n-buna"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "照内紀雄": "83e73628-0f01-462a-a594-1146d390c6c5",
+  "Vaundy": "114b26ff-a1fe-41f3-9df8-5c093afe9c56",
+  "JQ": "8f363e78-d487-447d-9831-bc98991d7f65",
+  "n-buna": "e963b252-7f3e-450e-b3d8-85bb495e96c1",
+  "奥田泰次": "f03d8284-20d4-435d-87cf-58be61438b37",
+  "飯村大貴": "802a4d44-eaf4-4e90-a3dd-8445590056d1"
+ },
+ "credits_tried": "2026-12-27",
+ "deezer_tried": "2026-12-27"
 }

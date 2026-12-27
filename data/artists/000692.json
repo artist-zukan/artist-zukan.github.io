@@ -15,25 +15,45 @@
    "title": "Garden",
    "kind": "Album",
    "date": "2021-04-21",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/garden/1557613537"
+    }
+   ]
   },
   {
    "title": "Simple Life",
    "kind": "Album",
    "date": "2013-12-04",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/simple-life/1535534536"
+    }
+   ]
   },
   {
    "title": "Our Generation𝄞",
    "kind": "Album",
    "date": "2008-03-26",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/our-generation/1535501570"
+    }
+   ]
   },
   {
    "title": "C’est beau la vie",
    "kind": "Album",
    "date": "2004-10-27",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cest-beau-la-vie/1535487056"
+    }
+   ]
   },
   {
    "title": "星月夜",
@@ -63,7 +83,12 @@
    "title": "Dear…あなたへ",
    "kind": "Single",
    "date": "1997-10-22",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dear-%E3%81%82%E3%81%AA%E3%81%9F%E3%81%B8/720289856"
+    }
+   ]
   },
   {
    "title": "愛しい人よ",
@@ -144,9 +169,97 @@
    "url": "https://www.facebook.com/100064133043054"
   },
   {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/74562791"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/7865574"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E9%83%BD%E7%BE%8E%E6%85%B6%E5%AD%90"
   }
  ],
- "updated": "2026-12-27"
+ "updated": "2026-12-27",
+ "apple_tried": "2026-12-27",
+ "apple_ids": [
+  74562791
+ ],
+ "tracks": {
+  "1557613537": [
+   "僕らのタタカイ",
+   "ブロッコリー",
+   "Beautiful Women",
+   "Oh ! you got a friend",
+   "言葉じゃなくて",
+   "恋のget in summer",
+   "もし貴方が私を忘れても",
+   "銀河の坂道",
+   "Don't stop music",
+   "一輪の花"
+  ],
+  "1535534536": [
+   "Simple Life",
+   "Never Give Up",
+   "BEST FRIEND",
+   "ピースサイン",
+   "BeauMic",
+   "ランナー",
+   "Sha la la",
+   "50歳のウェディングドレス",
+   "生まれてきてくれて",
+   "Sweet Mam 〜ブログ日記〜",
+   "NEW YORK CITY",
+   "そばにいるよ"
+  ],
+  "1535501570": [
+   "I'll be there〜虹の架け橋〜",
+   "Snow Scenery",
+   "黄昏",
+   "潮騒",
+   "さくら散る、東京タワー",
+   "WAN LOVE_(犬の足跡マーク)",
+   "太陽とサングラス",
+   "賞味期限ギリギリの女",
+   "パフューム",
+   "PIANO"
+  ],
+  "1535487056": [
+   "TRIP & TRICK",
+   "あいたくて",
+   "Lost in Love",
+   "If",
+   "優しい笑顔が見たくて",
+   "テラスでシャンパンブランチ",
+   "HANA",
+   "Summer Time CAFE",
+   "ブルマンストリート",
+   "C'mon C'mon",
+   "何も変わらずに..."
+  ],
+  "720289856": [
+   "パズル",
+   "Passion Blue",
+   "ひまわり",
+   "lover",
+   "Smile~上手に笑えたら~",
+   "冬が来るたび",
+   "Dear・・・あなたへ",
+   "約束",
+   "もう一度笑ってみよう",
+   "夜明けを待っても"
+  ]
+ },
+ "album_names": {
+  "1557613537": "",
+  "1535534536": "",
+  "1535501570": "",
+  "1535487056": "",
+  "720289856": "Dear・・・あなたへ"
+ },
+ "deezer_tried": "2026-12-27",
+ "deezer_id": 7865574,
+ "jp_titles": {},
+ "icon": "https://cdn-images.dzcdn.net/images/artist/0335925b9dde8e80fe03e413c3c746d4/250x250-000000-80-0-0.jpg"
 }

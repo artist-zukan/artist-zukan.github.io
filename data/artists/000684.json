@@ -12,36 +12,255 @@
  "added": "2026-12-27",
  "releases": [
   {
+   "title": "where's the love? (feat. Sho Kamijo)",
+   "kind": "Single",
+   "date": "2025-07-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/wheres-the-love-feat-sho-kamijo-single/1825024044"
+    }
+   ]
+  },
+  {
+   "title": "Different Beat (feat. MANABOON)",
+   "kind": "Single",
+   "date": "2024-06-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/different-beat-feat-manaboon-single/1747673614"
+    }
+   ]
+  },
+  {
    "title": "My Flavor-Dinner for the Soul-",
    "kind": "Album",
    "date": "2007-10-24",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/my-flavor-dinner-for-the-soul/266261814"
+    }
+   ]
+  },
+  {
+   "title": "君のそばに",
+   "kind": "Single",
+   "date": "2007-05-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%90%9B%E3%81%AE%E3%81%9D%E3%81%B0%E3%81%AB-single/254546940"
+    }
+   ]
   },
   {
    "title": "New Beginning",
    "kind": "Album",
    "date": "2006-08-30",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/new-beginning/183065899"
+    }
+   ]
+  },
+  {
+   "title": "New Beginning Part IV",
+   "kind": "EP",
+   "date": "2006-08-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/new-beginning-part-iv-ep/175848419"
+    }
+   ]
+  },
+  {
+   "title": "New Beginning Part III",
+   "kind": "EP",
+   "date": "2006-08-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/new-beginning-part-iii-ep/170188447"
+    }
+   ]
+  },
+  {
+   "title": "New Beginning Part II",
+   "kind": "EP",
+   "date": "2006-07-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/new-beginning-part-ii-ep/166364359"
+    }
+   ]
+  },
+  {
+   "title": "New Beginning Part I",
+   "kind": "EP",
+   "date": "2006-07-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/new-beginning-part-i-ep/161599632"
+    }
+   ]
   },
   {
    "title": "Hand In Hand",
    "kind": "Single",
    "date": "2006-01-25",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hand-in-hand-ep/118235001"
+    }
+   ]
   },
   {
    "title": "Find A Way",
    "kind": "Single",
    "date": "2005-09-21",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/find-a-way/1474055833"
+    }
+   ]
   },
   {
    "title": "Turn The Page",
    "kind": "Single",
    "date": "2005-04-13",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/turn-the-page-ep/1474055448"
+    }
+   ]
   }
  ],
- "links": [],
- "updated": "2026-12-27"
+ "links": [
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1478022187"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/16667381"
+  }
+ ],
+ "updated": "2026-12-27",
+ "apple_tried": "2026-12-27",
+ "apple_ids": [
+  1478022187
+ ],
+ "tracks": {
+  "1825024044": [
+   "where's the love? (feat. Sho Kamijo)"
+  ],
+  "1747673614": [
+   "Different Beat (feat. MANABOON)",
+   "Different Beat (Karaoke Ver.) [feat. MANABOON]"
+  ],
+  "266261814": [
+   "Naturally Ours",
+   "You Raise Me Up",
+   "Gone",
+   "Crazy",
+   "La Isla Bonita",
+   "Without You",
+   "Anytime (ライヴ ヴァージョン)",
+   "サヨナラ",
+   "Faith",
+   "Now And Forever",
+   "君のそばに (ライヴ ヴァージョン)",
+   "La Isla Bonita (オルタネート ヴァージョン)"
+  ],
+  "254546940": [
+   "君のそばに"
+  ],
+  "183065899": [
+   "Magnetic",
+   "Turn The Page",
+   "Goodbye",
+   "Hand In Hand",
+   "Down With U",
+   "The Way U Make Me Feel (パートⅡ)",
+   "Because Of You",
+   "Back To You",
+   "No One's Gonna Love You",
+   "They Say",
+   "Get Here",
+   "Find A Way (アルバム ミックス)",
+   "Anytime",
+   "Touch You (Exclusive)"
+  ],
+  "175848419": [
+   "Goodbye",
+   "Turn the Page",
+   "Hand In Hand (Eye To Eye)",
+   "They Say"
+  ],
+  "170188447": [
+   "The Way U Make Me Feel (Part II)",
+   "Back To You",
+   "Find A Way (Album Mix)"
+  ],
+  "166364359": [
+   "Because Of You",
+   "Get Here",
+   "No One's Gonna Love You"
+  ],
+  "161599632": [
+   "Magnetic",
+   "Anytime",
+   "Hand In Hand",
+   "Down With U"
+  ],
+  "118235001": [
+   "Hand In Hand",
+   "Because Of You",
+   "Here We Are (Hand In Hand English Version)",
+   "Baby"
+  ],
+  "1474055833": [
+   "Find A Way",
+   "Someday",
+   "A House Is Not A Home",
+   "Find A Way R&B Mix / English Version",
+   "Find A Way Instrumental",
+   "Someday Instrumental"
+  ],
+  "1474055448": [
+   "Turn The Page",
+   "The Way U Make Me Feel",
+   "Still/Turn The Page English Version",
+   "Before You Walk Out Of My Life",
+   "Turn The Page Instrumental",
+   "The Way U Make Me Feel Instrumental"
+  ]
+ },
+ "album_names": {
+  "1825024044": "",
+  "1747673614": "",
+  "266261814": "",
+  "254546940": "君のそばに",
+  "183065899": "",
+  "175848419": "",
+  "170188447": "",
+  "166364359": "",
+  "161599632": "",
+  "118235001": "",
+  "1474055833": "",
+  "1474055448": ""
+ },
+ "deezer_tried": "2026-12-27",
+ "deezer_id": 16667381,
+ "jp_titles": {},
+ "icon": "https://cdn-images.dzcdn.net/images/artist/f55d60c2aea16bdd829a5ffa806db5d8/250x250-000000-80-0-0.jpg"
 }

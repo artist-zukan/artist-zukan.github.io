@@ -233,7 +233,7 @@
   },
   {
    "type": "spotify",
-   "url": "https://open.spotify.com/artist/0QrEIr0EX8tNerGQZ5hWZJ"
+   "url": "https://open.spotify.com/artist/3vAjwa9eXZO7fUv6cVar6U"
   },
   {
    "type": "deezer",
@@ -249,7 +249,7 @@
  "jp_titles": {
   "1978-08-15": "俺の裡で鳴り止まない詩～中原中也作品集"
  },
- "icon": "",
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0220d42e41e78798451e2f3417",
  "apple_tried": "2026-12-17",
  "bands": [],
  "credits": {
@@ -262,7 +262,7 @@
  "submitted_links": [
   {
    "type": "spotify",
-   "url": "https://open.spotify.com/artist/0QrEIr0EX8tNerGQZ5hWZJ"
+   "url": "https://open.spotify.com/artist/3vAjwa9eXZO7fUv6cVar6U"
   }
  ],
  "fixed": {

@@ -333,5 +333,19 @@
  },
  "deezer_tried": "2026-12-27",
  "deezer_id": 49001441,
- "jp_titles": {}
+ "jp_titles": {},
+ "bands": [
+  {
+   "name": "HAPPY♡ANNIVERSARY",
+   "mbid": "55f7e286-b21c-449f-b643-611ecc8a3912",
+   "member": true,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {},
+  "songs": {}
+ },
+ "credit_ids": {},
+ "credits_tried": "2026-12-27"
 }

@@ -12,6 +12,171 @@
  "added": "2026-12-27",
  "releases": [
   {
+   "title": "Bokuranomachi EP.",
+   "kind": "Album",
+   "date": "2020-02-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bokuranomachi-ep/1496738305"
+    }
+   ]
+  },
+  {
+   "title": "Kyoretsuna Happyend",
+   "kind": "Album",
+   "date": "2018-04-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kyoretsuna-happyend/1372621280"
+    }
+   ]
+  },
+  {
+   "title": "Honey",
+   "kind": "Single",
+   "date": "2018-04-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/honey-single/6823510161"
+    }
+   ]
+  },
+  {
+   "title": "LOVE MAN!",
+   "kind": "Single",
+   "date": "2015-09-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-man-single/1033052638"
+    }
+   ]
+  },
+  {
+   "title": "あなたを連れていく",
+   "kind": "Single",
+   "date": "2014-05-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%81%AA%E3%81%9F%E3%82%92%E9%80%A3%E3%82%8C%E3%81%A6%E3%81%84%E3%81%8F-single/862225785"
+    }
+   ]
+  },
+  {
+   "title": "Hikarininaritai",
+   "kind": "Single",
+   "date": "2013-07-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hikarininaritai-single/672047156"
+    }
+   ]
+  },
+  {
+   "title": "Garden",
+   "kind": "Album",
+   "date": "2012-05-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/garden/1893536915"
+    }
+   ]
+  },
+  {
+   "title": "花",
+   "kind": "Single",
+   "date": "2012-03-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%8A%B1-single/503451345"
+    }
+   ]
+  },
+  {
+   "title": "G.A.P",
+   "kind": "Single",
+   "date": "2012-02-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/g-a-p-single/499761619"
+    }
+   ]
+  },
+  {
+   "title": "満月のあとに",
+   "kind": "Single",
+   "date": "2012-01-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%BA%80%E6%9C%88%E3%81%AE%E3%81%82%E3%81%A8%E3%81%AB-single/491628258"
+    }
+   ]
+  },
+  {
+   "title": "ふたり",
+   "kind": "Single",
+   "date": "2011-12-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%B5%E3%81%9F%E3%82%8A-single/484372208"
+    }
+   ]
+  },
+  {
+   "title": "唇",
+   "kind": "Single",
+   "date": "2011-11-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%94%87-single/479448745"
+    }
+   ]
+  },
+  {
+   "title": "GREATEST WOODS",
+   "kind": "Album",
+   "date": "2011-07-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/greatest-woods/6799835059"
+    }
+   ]
+  },
+  {
+   "title": "ドラマチック",
+   "kind": "Album",
+   "date": "2009-04-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%89%E3%83%A9%E3%83%9E%E3%83%81%E3%83%83%E3%82%AF/317054669"
+    }
+   ]
+  },
+  {
+   "title": "ガールフレンド",
+   "kind": "Single",
+   "date": "2008-06-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AC%E3%83%BC%E3%83%AB%E3%83%95%E3%83%AC%E3%83%B3%E3%83%89-single/1893537225"
+    }
+   ]
+  },
+  {
    "title": "グライダー",
    "kind": "Single",
    "date": "2004-10-06",
@@ -21,73 +186,144 @@
    "title": "キセキ",
    "kind": "Single",
    "date": "2004-06-23",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AD%E3%82%BB%E3%82%AD-single/6796407517"
+    }
+   ]
   },
   {
    "title": "deja vu",
    "kind": "Album",
    "date": "2004-02-04",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/deja-vu/6796544922"
+    }
+   ]
   },
   {
    "title": "Replace",
    "kind": "Album",
    "date": "2003-10-22",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/replace/1537230205"
+    }
+   ]
   },
   {
    "title": "グライダー",
    "kind": "Album",
    "date": "1999-09-08",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B0%E3%83%A9%E3%82%A4%E3%83%80%E3%83%BC-single/6796407134"
+    }
+   ]
   },
   {
    "title": "US",
    "kind": "Single",
    "date": "1999-08-21",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/us-single/6796406920"
+    }
+   ]
   },
   {
    "title": "DAY",
    "kind": "Album",
    "date": "1998-05-30",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/day/6796407436"
+    }
+   ]
   },
   {
    "title": "KOKORO",
    "kind": "Single",
    "date": "1998-05-21",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kokoro-single/6799834308"
+    }
+   ]
   },
   {
    "title": "アイノウタ",
    "kind": "Single",
    "date": "1998-02-01",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A2%E3%82%A4%E3%83%8E%E3%82%A6%E3%82%BF-single/6796407368"
+    }
+   ]
   },
   {
    "title": "MIND NUMBER 9",
    "kind": "Single",
    "date": "1997-09-21",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mind-number-9-single/6796407478"
+    }
+   ]
   },
   {
    "title": "20R.P.M.",
    "kind": "Album",
    "date": "1997-04-21",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/20r-p-m/6796407997"
+    }
+   ]
+  },
+  {
+   "title": "NO REACTION",
+   "kind": "Single",
+   "date": "1997-03-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/no-reaction-single/6796407090"
+    }
+   ]
   },
   {
    "title": "誰のためでもなくて",
    "kind": "Single",
    "date": "1997-01-22",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%AA%B0%E3%81%AE%E3%81%9F%E3%82%81%E3%81%A7%E3%82%82%E3%81%AA%E3%81%8F%E3%81%A6-single/6796407174"
+    }
+   ]
   },
   {
    "title": "彼女",
    "kind": "Single",
    "date": "1996-09-21",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%BD%BC%E5%A5%B3-single/6799834186"
+    }
+   ]
   }
  ],
  "links": [
@@ -104,9 +340,217 @@
    "url": "https://x.com/ohmoriyohei"
   },
   {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/170275092"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A3%AE%E6%B4%8B%E5%B9%B3"
   }
  ],
- "updated": "2026-12-27"
+ "updated": "2026-12-27",
+ "apple_tried": "2026-12-27",
+ "apple_ids": [
+  170275092
+ ],
+ "tracks": {
+  "1496738305": [
+   "僕らの街",
+   "茜色",
+   "恋をしようぜ",
+   "僕らの街( AOKIフレッシャーズ2019CM ver.)"
+  ],
+  "1372621280": [
+   "バイバイBabyまたさよならだ",
+   "強烈なハッピーエンド",
+   "ハルカ",
+   "Story",
+   "夜明け前~ケモノ達の歌~",
+   "Kiss",
+   "ONE"
+  ],
+  "6823510161": [
+   "Honey (Rock Version)"
+  ],
+  "1033052638": [
+   "LOVE MAN!"
+  ],
+  "862225785": [
+   "あなたを連れていく"
+  ],
+  "672047156": [
+   "光になりたい"
+  ],
+  "1893536915": [
+   "ガーデン",
+   "花",
+   "G.A.P",
+   "サーチライト",
+   "ためいき",
+   "唇",
+   "満月のあとに",
+   "マニマニ",
+   "ふたり"
+  ],
+  "503451345": [
+   "花",
+   "花 (Instrumental)"
+  ],
+  "499761619": [
+   "G.A.P",
+   "G.A.P (Instrumental)"
+  ],
+  "491628258": [
+   "満月のあとに",
+   "満月のあとに (Instrumental)"
+  ],
+  "484372208": [
+   "ふたり"
+  ],
+  "479448745": [
+   "唇"
+  ],
+  "6799835059": [
+   "グライダー",
+   "NO REACTION",
+   "彼女",
+   "傷つきながら",
+   "アイノウタ(DAY mix)",
+   "MIND NUMBER 9",
+   "天使の詩",
+   "US",
+   "ラブレター",
+   "バタフライ",
+   "ファイナルアンサー(street version)",
+   "Lost in Love",
+   "キリン",
+   "逆光",
+   "芝生",
+   "スイレン(naked shell version)"
+  ],
+  "317054669": [
+   "ドラマチック",
+   "恒星",
+   "君に願いを",
+   "鏡",
+   "坂の上の雲",
+   "ノスタルジア",
+   "ラフスケッチ"
+  ],
+  "1893537225": [
+   "ガールフレンド",
+   "橋",
+   "31"
+  ],
+  "6796407517": [
+   "キセキ",
+   "逆光",
+   "LOVE WAY(LIVE@THE NIGHT)"
+  ],
+  "6796544922": [
+   "スイレン(naked shell version)",
+   "シェルタリング デイズ",
+   "ファイナルアンサー(street version)",
+   "ビフォーアフター(street version)",
+   "猫(street version)",
+   "ニワカアメ(street version)",
+   "おやすみ(street version)"
+  ],
+  "1537230205": [
+   "Lost in Love",
+   "スイレン",
+   "キリン",
+   "ビフォーアフター",
+   "WORDS OF LOVE",
+   "PLACE",
+   "LIFE"
+  ],
+  "6796407134": [
+   "グライダー",
+   "おやすみ"
+  ],
+  "6796406920": [
+   "US",
+   "Forward!"
+  ],
+  "6796407436": [
+   "I.D",
+   "KOKORO",
+   "YOU",
+   "あした",
+   "Stay or Go",
+   "君のぬくもりにサヨナラ",
+   "アイノウタ(DAY mix)",
+   "MIND NUMBER 9",
+   "天使の詩",
+   "DAY"
+  ],
+  "6799834308": [
+   "KOKORO",
+   "High Time"
+  ],
+  "6796407368": [
+   "アイノウタ",
+   "天使の詩"
+  ],
+  "6796407478": [
+   "MIND NUMBER 9",
+   "きっと二人で"
+  ],
+  "6796407997": [
+   "TO ZERO",
+   "LONELY DAY",
+   "NO REACTION",
+   "I'M JUST ME",
+   "誰のためでもなくて",
+   "彼女",
+   "MERRY-GO-ROUND ('n ROUND)",
+   "傷つきながら",
+   "走り続けたい",
+   "風の吹く谷"
+  ],
+  "6796407090": [
+   "NO REACTION",
+   "風の吹く谷"
+  ],
+  "6796407174": [
+   "誰のためでもなくて",
+   "芝生"
+  ],
+  "6799834186": [
+   "彼女",
+   "Smile Blue Bird"
+  ]
+ },
+ "album_names": {
+  "1496738305": "僕らの街ep.",
+  "1372621280": "強烈なハッピーエンド",
+  "6823510161": "",
+  "1033052638": "",
+  "862225785": "あなたを連れていく",
+  "672047156": "光になりたい",
+  "1893536915": "",
+  "503451345": "花",
+  "499761619": "",
+  "491628258": "満月のあとに",
+  "484372208": "ふたり",
+  "479448745": "唇",
+  "6799835059": "",
+  "317054669": "ドラマチック",
+  "1893537225": "ガールフレンド",
+  "6796407517": "キセキ",
+  "6796544922": "",
+  "1537230205": "",
+  "6796407134": "グライダー",
+  "6796406920": "",
+  "6796407436": "",
+  "6799834308": "",
+  "6796407368": "アイノウタ",
+  "6796407478": "",
+  "6796407997": "",
+  "6796407090": "",
+  "6796407174": "誰のためでもなくて",
+  "6799834186": "彼女"
+ },
+ "deezer_tried": "2026-12-27"
 }

@@ -18,10 +18,48 @@
    "links": []
   },
   {
+   "title": "君を想うとき・・・",
+   "kind": "EP",
+   "date": "1993-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%90%9B%E3%82%92%E6%83%B3%E3%81%86%E3%81%A8%E3%81%8D-ep/1537206628"
+    }
+   ]
+  },
+  {
+   "title": "DREAMS",
+   "kind": "Album",
+   "date": "1992-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dreams/1537206545"
+    }
+   ]
+  },
+  {
+   "title": "LOVE LIFE",
+   "kind": "Album",
+   "date": "1991-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-life/1537206594"
+    }
+   ]
+  },
+  {
    "title": "In Your Eyes",
    "kind": "Album",
    "date": "1990-07-21",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/in-your-eyes/1537206245"
+    }
+   ]
   },
   {
    "title": "CLUB TRAMPS",
@@ -37,13 +75,142 @@
      "url": "https://music.apple.com/jp/album/1537206549"
     }
    ]
+  },
+  {
+   "title": "Bless You",
+   "kind": "Album",
+   "date": "1987-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bless-you/1537206196"
+    }
+   ]
+  },
+  {
+   "title": "I wanna Pain (A)",
+   "kind": "Album",
+   "date": "1986-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-wanna-pain-a/1537205937"
+    }
+   ]
   }
  ],
  "links": [
   {
    "type": "official",
    "url": "http://homepage1.nifty.com/izuta/"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/257213510"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/4940344"
   }
  ],
- "updated": "2026-12-27"
+ "updated": "2026-12-27",
+ "apple_tried": "2026-12-27",
+ "apple_ids": [
+  257213510
+ ],
+ "tracks": {
+  "1537206628": [
+   "By My Side",
+   "笑顔ひとつぶん",
+   "彼女のダイアリー",
+   "SAVE ME",
+   "いつの日か君がいる",
+   "愛は彼方へ"
+  ],
+  "1537206545": [
+   "ALGO",
+   "IN MY LIFE",
+   "JUST ONE KISS",
+   "夢のふるさと",
+   "FOR YOU",
+   "LOVE LIFE",
+   "IN YOUR EYES",
+   "GRADUATION",
+   "ON THE HORIZON",
+   "迷路",
+   "MAYBE MY LOVE"
+  ],
+  "1537206594": [
+   "GRADUATION",
+   "SWEET BURNISH",
+   "彼女は夜つくられる",
+   "MAYBE MY LOVE",
+   "真夜中の未来",
+   "Care Killed The Cat",
+   "LOVE LIFE",
+   "HAPPY BIRTHDAY",
+   "STOP IT NOW",
+   "君が行く街 (IN THE RAIN)"
+  ],
+  "1537206245": [
+   "IN YOUR EYES",
+   "SHE'S ALRIGHT",
+   "IN MY LIFE",
+   "LADY'S IN THE SKY",
+   "SILENT FACE",
+   "NOVEMBER",
+   "迷路",
+   "LAST SEASON",
+   "ON THE ROAD",
+   "HOLD ME TIGHT"
+  ],
+  "1537206549": [
+   "DISTINY (朝を待っている)",
+   "ALGO",
+   "TRAMP DOWNTOWN",
+   "ON THE HORIZON",
+   "風の中で",
+   "CLUB TRAMPS",
+   "MIDNIGHT RUN",
+   "EVERY LITTLE DAYS",
+   "終らない夜 (TELL ME THE CODE NUMBER)",
+   "JUST ONE KISS"
+  ],
+  "1537206196": [
+   "LADY'S IN THE SKY",
+   "Victim of Love",
+   "SILENT FACE",
+   "君に送るサイレンス",
+   "鼓動のディスタンス",
+   "NOVEMBER",
+   "Time's",
+   "For You",
+   "M",
+   "I'm alright"
+  ],
+  "1537205937": [
+   "笑顔にダーツ",
+   "Next Door Girl",
+   "Wall In Love",
+   "Trouble",
+   "Blue Whisper",
+   "I Wanna Pain",
+   "Tightなままで",
+   "迷路",
+   "She has..."
+  ]
+ },
+ "album_names": {
+  "1537206628": "君を想うとき・・・",
+  "1537206545": "",
+  "1537206594": "",
+  "1537206245": "",
+  "1537206549": "",
+  "1537206196": "",
+  "1537205937": ""
+ },
+ "deezer_tried": "2026-12-27",
+ "deezer_id": 4940344,
+ "jp_titles": {},
+ "icon": "https://cdn-images.dzcdn.net/images/artist/748f1dff7fcada3bcf9333d51ca38155/250x250-000000-80-0-0.jpg"
 }
