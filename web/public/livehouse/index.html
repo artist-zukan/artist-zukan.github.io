@@ -61,6 +61,7 @@ button{font:inherit;color:inherit;border:0;cursor:pointer}.chip{min-height:44px;
 .gal{position:relative;min-height:0}.gal ul{display:flex;flex-wrap:nowrap;gap:0;margin:0;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.gal ul::-webkit-scrollbar{display:none}.dh .gal li{flex:0 0 100%;padding:0;border-radius:0;background:none;scroll-snap-align:start}.dh>.gal{padding:0;align-self:stretch}
 .gal p{position:absolute;left:0;right:0;bottom:0;padding:30px 20px 12px;font-size:14px;background:linear-gradient(transparent,rgb(18 10 6/.85));pointer-events:none}.gal button{position:absolute;top:calc(50% - 22px);width:44px;height:44px;border-radius:50%;background:rgb(18 10 6/.65);color:#fff;font-size:20px}.gal .pv{left:10px}.gal .nx{right:10px}
 .sum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:var(--moon);color:#2a1712}.sum div{padding:14px 12px;text-align:center;font-size:13px}.sum b{display:block;font-size:17px;line-height:1.35;word-break:auto-phrase}.sum div+div{border-left:1px solid #d9ab10}
+.who{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:4px;margin-top:20px;margin-bottom:12px;border-radius:18px;background:var(--soft);max-width:560px}.who button{min-height:52px;border-radius:14px;background:none;font-weight:700;font-size:15px}.who [aria-selected=true]{background:var(--field);color:#fff}
 .jump{position:sticky;top:0;z-index:3;background:var(--bg);border-bottom:1px solid var(--line)}.jump div{display:flex;overflow-x:auto;scrollbar-width:none}.jump button{flex:none;min-height:50px;padding:0 16px;background:none;font-weight:700;font-size:15px;color:var(--brick)}.two section{scroll-margin-top:66px}
 .act{position:fixed;z-index:4;inset:auto 0 0;background:var(--bg);border-top:1px solid var(--line);padding:8px 0 calc(8px + env(safe-area-inset-bottom))}.act .w{display:flex;gap:8px;align-items:center}.act button,.act a{min-height:50px;border-radius:14px;font-size:14px;font-weight:700}.act button{flex:1;background:var(--soft);padding:0 6px}.act button[aria-pressed=true]{background:var(--moon);color:#2a1712}.act a{flex:1.6;display:grid;place-items:center;background:var(--field);color:#fff;text-decoration:none}footer{padding-bottom:110px}
 .say{position:fixed;z-index:5;left:50%;translate:-50%;bottom:92px;padding:12px 20px;border-radius:14px;background:var(--ink);color:var(--bg);font-size:14px;width:max-content;max-width:90vw}.q{color:var(--sub)}
@@ -103,20 +104,28 @@ $('q').oninput=cards
 $('cards').onclick=e=>{const b=e.target.closest('.keep');if(!b)return;flip('save',b.dataset.id);cards();$('cards').querySelector(`[data-id="${b.dataset.id}"]`)?.focus()}
 $('sizes').innerHTML=H.map(h=>`<div class="sz"><div>${h.name}<b>約${h.cap}人</b></div><div class="dots" role="img" aria-label="約${h.cap}人">${'<i></i>'.repeat(h.cap/5)}</div></div>`).join('')
 const map=h=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(h.name+' '+h.address)
-const TAB=[['s-look','どんなところ'],['s-before','行く前に'],['s-way','行きかた'],['s-info','お店の情報'],['s-who','歌った人'],['s-play','出演したい方へ']]
+const TAB=[['s-look','どんなところ'],['s-before','行く前に'],['s-way','行きかた'],['s-info','お店の情報'],['s-who','歌った人']]
 const detail=h=>`<section class="dh"><div class="gal"><ul tabindex="0" aria-label="写真">${h.photos.map(p=>`<li>${img(p)}</li>`).join('')}</ul><p id="cap"></p><button class="pv" type="button" aria-label="前の写真">‹</button><button class="nx" type="button" aria-label="次の写真">›</button></div><div><span class="area">${h.area}（${h.pref}）</span><h1>${h.name}</h1><p>${h.kana}</p><p class="cat">${h.catch}</p><ul>${h.tags.map(t=>`<li>${t}</li>`).join('')}</ul></div></section>
 <div class="sum"><div>駅から<b>${h.walk.replace(/^.*徒歩/,'徒歩')}</b></div><div>広さ<b>約${h.cap}人</b></div><div>飲みもの<b>${h.price.replace(/^\S+ /,'')}</b></div></div>
-<nav class="jump" aria-label="このページの中"><div class="w">${TAB.map(([i,t])=>`<button type="button" data-go="${i}">${t}</button>`).join('')}</div></nav>
+<div class="w"><div class="who" role="tablist" aria-label="どちらの方ですか"><button type="button" role="tab" id="t-see" aria-controls="see">見に行く方</button><button type="button" role="tab" id="t-play" aria-controls="play">出演したい方</button></div></div>
+<div id="see" role="tabpanel" aria-labelledby="t-see"><nav class="jump" aria-label="このページの中"><div class="w">${TAB.map(([i,t])=>`<button type="button" data-go="${i}">${t}</button>`).join('')}</div></nav>
 <div class="w"><a class="back" href="#top">← 一覧へ戻る</a><div class="two" style="padding-bottom:44px">
 <section id="s-look"><h2>どんなところ</h2><p>${h.look}</p><h2 style="margin-top:28px">編集部の推しのひとこと</h2><p class="wait">準備中です。行った人の感想がここに入ります。</p></section>
 <section id="s-before"><h2>行く前に</h2>${dl([...h.before,['広さ',`約${h.cap}人（${h.capNote}）`]])}</section>
 <section id="s-way"><h2>行きかた</h2>${dl([['最寄り駅',h.walk],['道順',h.way],['住所',h.address]])}<div class="btns"><a class="go" href="${map(h)}">地図を開く</a></div></section>
 <section id="s-info"><h2>お店の情報</h2>${dl([['電話',h.tel],...h.info])}<div class="btns">${h.links.map(([n,u])=>`<a href="${u}">${n}</a>`).join('')}</div><p class="cred" style="margin-top:14px">2026年12月27日に調べた内容です。確かめ直すところ：${h.todo.join('、')}</p></section>
 <section id="s-who"><h2>ここで歌った人</h2>${h.ties.map(t=>`<a class="tie" href="${t.url}">${t.date}<b>${t.name}</b>${t.title}<br>アーティスト図鑑で見る →</a>`).join('')||'<p class="wait">準備中です。アーティスト図鑑の人とつながります。</p>'}</section>
-<section id="s-play"><h2>出演したい方へ</h2>${dl([...h.play,['電話',h.tel]])}</section>
+</div></div></div>
+<div id="play" role="tabpanel" aria-labelledby="t-play" class="w"><a class="back" href="#top">← 一覧へ戻る</a><div class="two" style="padding-bottom:44px">
+<section><h2>申し込みと設備</h2>${dl([...h.play.slice(0,-1),['電話',h.tel],h.play.at(-1)])}</section>
+<section><h2>問い合わせの前に</h2><p>料金、チケットの条件、持ち込みの機材は、日によって変わることがあります。お店に直接お確かめください。</p><div class="btns"><a class="go" href="${h.gear}">公式サイトで確かめる</a></div><p class="cred" style="margin-top:14px">2026年12月27日に調べた内容です。確かめ直すところ：${h.todo.join('、')}</p></section>
 </div></div>
 <div class="act"><div class="w"><button type="button" data-k="went"></button><button type="button" data-k="save"></button><button type="button" id="copy">コピー</button><a href="${h.plan[1]}">${h.plan[0]}</a></div></div>`
 const wire=h=>{
+  const swap=(k,push)=>{for(const x of['see','play']){$(x).hidden=x!==k;$('t-'+x).setAttribute('aria-selected',x===k);$('t-'+x).tabIndex=x===k?0:-1}
+    if(push)history.replaceState(null,'','#'+h.id+(k==='play'?'-play':''))}
+  for(const x of['see','play']){$('t-'+x).onclick=()=>swap(x,1);$('t-'+x).onkeydown=e=>{if(/Arrow(Left|Right)/.test(e.key)){const o=x==='see'?'play':'see';swap(o,1);$('t-'+o).focus()}}}
+  swap(location.hash.endsWith('-play')?'play':'see')
   const D=$('detail'),ul=D.querySelector('.gal ul'),n=h.photos.length,at=()=>Math.round(ul.scrollLeft/ul.clientWidth)
   const cap=()=>{const i=at();$('cap').textContent=`${i+1}/${n}　${h.photos[i][1]}　${CR}`;D.querySelector('.pv').hidden=i===0;D.querySelector('.nx').hidden=i===n-1}
   const go=d=>ul.scrollTo({left:(at()+d)*ul.clientWidth,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})
@@ -127,7 +136,7 @@ const wire=h=>{
   D.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{flip(b.dataset.k,h.id);paint()});paint()
   $('copy').onclick=async()=>{try{await navigator.clipboard.writeText(`${h.name}（${h.area}）\n${h.address}\n${map(h)}`);say('店名、住所、地図をコピーしました')}catch(e){say('コピーできませんでした。住所を長押しして選んでください')}}
 }
-const show=()=>{const h=H.find(x=>'#'+x.id===location.hash),was=!$('home').hidden
+const show=()=>{const h=H.find(x=>'#'+x.id===location.hash.replace(/-play$/,'')),was=!$('home').hidden
   if(h&&was)y=scrollY
   $('home').hidden=!!h;$('detail').hidden=!h;$('detail').innerHTML=h?detail(h):'';document.body.classList.toggle('open',!!h)
   if(h)wire(h);else cards()
