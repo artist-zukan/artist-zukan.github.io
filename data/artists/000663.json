@@ -1,0 +1,41 @@
+{
+ "id": 663,
+ "name": "菊地朋貴",
+ "kana": null,
+ "roma": "Kikuchi Tomoki",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q111569901",
+ "mbid": "efea51a6-e9ed-4783-a1a0-cadc58630d33",
+ "added": "2026-12-27",
+ "releases": [
+  {
+   "title": "7 Weathers",
+   "kind": "Album",
+   "date": "2001-11-02",
+   "links": []
+  },
+  {
+   "title": "SELFISH",
+   "kind": "Album",
+   "date": "1988-09-01",
+   "links": []
+  },
+  {
+   "title": "Get wet in the rain",
+   "kind": "Single",
+   "date": "1988-09-01",
+   "links": []
+  },
+  {
+   "title": "とんだBirthday Time",
+   "kind": "Single",
+   "date": "1988-04-21",
+   "links": []
+  }
+ ],
+ "links": [],
+ "updated": "2026-12-27"
+}

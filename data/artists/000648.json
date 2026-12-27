@@ -91,8 +91,12 @@
    "links": []
   }
  ],
- "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174116f164c0876d234be4432ad",
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174116f164c0876d234be4432ad",
  "links": [
+  {
+   "type": "official",
+   "url": "https://hanokaho.tokyo/"
+  },
   {
    "type": "official",
    "url": "https://www.cahopon.com/"
@@ -111,7 +115,7 @@
   },
   {
    "type": "youtube",
-   "url": "https://www.youtube.com/@caho1004"
+   "url": "https://www.youtube.com/channel/UCqmFPJ5s08Nb1Bj8Y5q1eQQ"
   },
   {
    "type": "spotify",
@@ -120,9 +124,13 @@
   {
    "type": "apple",
    "url": "https://music.apple.com/jp/artist/1450163776"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E6%9E%9C%E6%AD%A9_%28%E3%82%B7%E3%83%B3%E3%82%AC%E3%83%BC%E3%82%BD%E3%83%B3%E3%82%B0%E3%83%A9%E3%82%A4%E3%82%BF%E3%83%BC%29"
   }
  ],
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "tracks": {
   "1840092107": [
    "魔法"
@@ -159,5 +167,18 @@
  "credit_ids": {
   "果歩": "ef5216b7-40e9-45f3-9ff4-02afd489c216"
  },
- "credits_tried": "2026-12-26"
+ "credits_tried": "2026-12-26",
+ "submitted_links": [
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCqmFPJ5s08Nb1Bj8Y5q1eQQ"
+  },
+  {
+   "type": "official",
+   "url": "https://hanokaho.tokyo/"
+  }
+ ],
+ "fixed": {
+  "name": "果歩"
+ }
 }

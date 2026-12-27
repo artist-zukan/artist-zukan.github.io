@@ -1,0 +1,54 @@
+{
+ "id": 668,
+ "name": "大石理乃",
+ "kana": "おおいし りの",
+ "roma": "Rino Oishi",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q54292630",
+ "mbid": "bb9379ae-bb97-4ff6-bb02-7f8993878666",
+ "added": "2026-12-27",
+ "releases": [
+  {
+   "title": "大石元年",
+   "kind": "Album",
+   "date": "2019-04-24",
+   "links": []
+  },
+  {
+   "title": "またたびセンチメンタル",
+   "kind": "Album",
+   "date": "2016-02-03",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "https://tasotokyor.wixsite.com/oishirino"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/mahousyoujorinotaso/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/tasotokyo"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/rinotasotokyo/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/@tasotokyo"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E7%9F%B3%E7%90%86%E4%B9%83"
+  }
+ ],
+ "updated": "2026-12-27"
+}

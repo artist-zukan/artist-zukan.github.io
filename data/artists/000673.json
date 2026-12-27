@@ -1,0 +1,408 @@
+{
+ "id": 673,
+ "name": "東京真中",
+ "kana": null,
+ "roma": "Manaka Tokyo",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q138521083",
+ "mbid": "43f59b24-b355-4c59-ad34-b0044289bf27",
+ "added": "2026-12-27",
+ "releases": [
+  {
+   "title": "プアプア",
+   "kind": "Single",
+   "date": "2026-11-25",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=x5jKEm6OqRU"
+    },
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1MZvCQe6Xz4lUiDAjMUpER"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/6831489568"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_lR5OyT4i1vxidbPii11PKM-wGjcUGF7kQ"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/1149656291"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/580186766"
+    }
+   ]
+  },
+  {
+   "title": "メモリ",
+   "kind": "Single",
+   "date": "2026-11-11",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=B4l7d_KiwIE"
+    },
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0t2XQpElr6IydLzXnLaDHy"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/6828710387"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/1134459161"
+    }
+   ]
+  },
+  {
+   "title": "フォーモ",
+   "kind": "Single",
+   "date": "2026-08-26",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7HclLdzkh7w0xoLUvtqJh8"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/6800298749"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/1051464952"
+    }
+   ]
+  },
+  {
+   "title": "ポッペンキュート",
+   "kind": "Single",
+   "date": "2026-08-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6XPZ2ZuS07LFLHgNoJS1hU"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/6791877830"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_ngwRkQBwyNZToWYEoKMGJkUOjk-fRtMII"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/1033262912"
+    }
+   ]
+  },
+  {
+   "title": "ブレインロット",
+   "kind": "Single",
+   "date": "2026-02-25",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=UsjsYMo3O1Q"
+    },
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1JLclTNvD2eXpJ0BiJXmpy"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1875880765"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000107/4525853794297_F/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/914946861"
+    }
+   ]
+  },
+  {
+   "title": "ムーンライト",
+   "kind": "Single",
+   "date": "2026-02-11",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=Vb9bfaOAS7g"
+    },
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0IA3KMm0cd1J9TMFRIrtcT"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1872581311"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/906586742"
+    }
+   ]
+  },
+  {
+   "title": "ドゥーマー",
+   "kind": "Single",
+   "date": "2025-08-27",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=YcO-MxPf_Vg"
+    },
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2McjenionZeifekHO1uxch"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/fr/album/1833855062"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_knVKSs4EzBu4Y8zLriZvU7e3QPgfAYJzQ"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb00000000049c7dd1"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/ca5949e118dabf7eb259"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A1043455711/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0001460538/"
+    }
+   ]
+  },
+  {
+   "title": "快啖ノススメ",
+   "kind": "Single",
+   "date": "2025-08-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4AUdQHKSV4jaA3skx6eZMo"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1828359889"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_nVnnMHT9xls_sig7EiIgKHPx2FafH9zl8"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.com/albums/B0FJLK2JSS"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000107/4525853713090/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/792698141"
+    },
+    {
+     "type": "soundcloud",
+     "url": "https://soundcloud.com/charliewashere-923858505/feat-9lana-tokyo-manaka-kaitan"
+    }
+   ]
+  },
+  {
+   "title": "レムニスケート",
+   "kind": "Single",
+   "date": "2025-05-28",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=cZYYwtnUarU"
+    },
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5Mg0UuWD4VTjJpTYlWWE2a"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1814058219"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/755959061"
+    }
+   ]
+  },
+  {
+   "title": "パラノイア",
+   "kind": "Single",
+   "date": "2025-01-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2nytMYpALbhMF1iRhHcZiY"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1783104182"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/678803681"
+    }
+   ]
+  },
+  {
+   "title": "十二月病",
+   "kind": "Single",
+   "date": "2024-11-20",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=3mIIQh2CQlw"
+    },
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0IEh92EqqjihiTLqGFH9CB"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1778001210"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/666165331"
+    }
+   ]
+  },
+  {
+   "title": "電海遊泳",
+   "kind": "Single",
+   "date": "2024-09-04",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=4e3I9tJVil8"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1763841160"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/631972511"
+    }
+   ]
+  },
+  {
+   "title": "ナイトグロウ",
+   "kind": "Single",
+   "date": "2024-07-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/01WDWI6A3odzuBk7ClUUdQ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1756053754"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/612375772"
+    }
+   ]
+  },
+  {
+   "title": "ハイパーメルト",
+   "kind": "Single",
+   "date": "2024-05-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/570wFV10N30k9bZvL5VOYd"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1743990562"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/580162511"
+    }
+   ]
+  },
+  {
+   "title": "海へ行こうよ",
+   "kind": "Single",
+   "date": "2024-05-01",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=E7PhBejmFwk"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1740506829"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/572221661"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174075662b22ac0a0b912df34cd",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://blue066769.studio.site/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/tokyomanaka"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/tokyomanaka_sub"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCppX_ySn7U3ervHuayE0EVw"
+  },
+  {
+   "type": "niconico",
+   "url": "https://www.nicovideo.jp/user/132125786"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/1XpZKw5ml9resg2tXiAk7K"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/261727721"
+  }
+ ],
+ "updated": "2026-12-27"
+}

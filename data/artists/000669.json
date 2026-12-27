@@ -1,0 +1,69 @@
+{
+ "id": 669,
+ "name": "増田太郎",
+ "kana": "ますだ たろう",
+ "roma": "Tarō Masuda",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q11429307",
+ "mbid": "27fd98df-d2fb-4e2e-abc1-1f674b58a83c",
+ "added": "2026-12-27",
+ "releases": [
+  {
+   "title": "TVアニメ『痛いのは嫌なので防御力に極振りしたいと思います。2』SOUNDTRACK",
+   "kind": "Album",
+   "date": "2023-02-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1667483637"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000033/PA00112660-0-1/"
+    }
+   ]
+  },
+  {
+   "title": "TVアニメ『痛いのは嫌なので防御力に極振りしたいと思います。』SoundTrack",
+   "kind": "Album",
+   "date": "2020-03-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0tjc3RPpTbqHXOHqGEMtX2"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1502523688"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000033/A83104/"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028514b258d762cfe0f4be0c70",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://tarowave.com/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/taromasuda.official"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/30p1qHZdIxaiGB0ZmPG27h"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A2%97%E7%94%B0%E5%A4%AA%E9%83%8E"
+  }
+ ],
+ "updated": "2026-12-27"
+}

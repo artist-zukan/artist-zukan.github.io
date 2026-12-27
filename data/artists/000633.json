@@ -71,14 +71,23 @@
   },
   {
    "type": "youtube",
-   "url": "https://www.youtube.com/user/tomochika890"
+   "url": "https://www.youtube.com/channel/UC_afR2QDX3DDlB7fQ7DAx9g"
   },
   {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E5%8F%8B%E8%BF%91890"
   }
  ],
- "updated": "2026-12-25",
+ "updated": "2026-12-27",
  "apple_tried": "2026-12-25",
- "deezer_tried": "2026-12-26"
+ "deezer_tried": "2026-12-26",
+ "submitted_links": [
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UC_afR2QDX3DDlB7fQ7DAx9g"
+  }
+ ],
+ "fixed": {
+  "name": "友近890"
+ }
 }

@@ -1,0 +1,656 @@
+{
+ "id": 675,
+ "name": "7co",
+ "kana": null,
+ "roma": "7co",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": null,
+ "mbid": "9f824dc1-eede-408f-96bf-fbc04aa58be9",
+ "added": "2026-12-27",
+ "releases": [
+  {
+   "title": "エクレアボーイ",
+   "kind": "Single",
+   "date": "2026-11-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A8%E3%82%AF%E3%83%AC%E3%82%A2%E3%83%9C%E3%83%BC%E3%82%A4-single/6828668151"
+    }
+   ]
+  },
+  {
+   "title": "sayonara radio",
+   "kind": "Single",
+   "date": "2026-09-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sayonara-radio-single/6809361022"
+    }
+   ]
+  },
+  {
+   "title": "猫じゃらし (Anime ver.)",
+   "kind": "Single",
+   "date": "2026-08-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%8C%AB%E3%81%98%E3%82%83%E3%82%89%E3%81%97-anime-ver-single/6800687381"
+    }
+   ]
+  },
+  {
+   "title": "猫じゃらし",
+   "kind": "Single",
+   "date": "2026-07-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2uYPJOuresrTw80IwTTuwr"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/6781555396"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_nc6oPQwiEv3y2ON_paYMHn7-Da9Fas64s"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.com/albums/B0H5VQNWC2"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/BVXX02230B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/1008604311"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/534489759"
+    }
+   ]
+  },
+  {
+   "title": "真夏のパンクリアス",
+   "kind": "Single",
+   "date": "2026-05-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%9C%9F%E5%A4%8F%E3%81%AE%E3%83%91%E3%83%B3%E3%82%AF%E3%83%AA%E3%82%A2%E3%82%B9-single/1895223633"
+    }
+   ]
+  },
+  {
+   "title": "さつきちゃん",
+   "kind": "Single",
+   "date": "2026-03-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%95%E3%81%A4%E3%81%8D%E3%81%A1%E3%82%83%E3%82%93-single/1884244653"
+    }
+   ]
+  },
+  {
+   "title": "ZIDANDA",
+   "kind": "Single",
+   "date": "2025-12-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/zidanda-single/1856525824"
+    }
+   ]
+  },
+  {
+   "title": "ちょうどいい (feels just right)",
+   "kind": "Single",
+   "date": "2025-10-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%A1%E3%82%87%E3%81%86%E3%81%A9%E3%81%84%E3%81%84-feels-just-right-single/1846576474"
+    }
+   ]
+  },
+  {
+   "title": "貴方観測日和",
+   "kind": "Single",
+   "date": "2025-08-29",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=6rjDmwYideE"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%B2%B4%E6%96%B9%E8%A6%B3%E6%B8%AC%E6%97%A5%E5%92%8C-single/1833215232"
+    }
+   ]
+  },
+  {
+   "title": "あっちゅうま",
+   "kind": "Single",
+   "date": "2025-06-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5YCPpXUx6kVMB6ModSMDN3"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1820166959"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/771502421"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/441678528"
+    }
+   ]
+  },
+  {
+   "title": "Lonely in Gorgeous",
+   "kind": "Single",
+   "date": "2025-05-30",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0WSozCLhgdTtqgB6207YSv"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1814535340"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/757097401"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/436104172"
+    }
+   ]
+  },
+  {
+   "title": "ヨロヨロ",
+   "kind": "Single",
+   "date": "2025-05-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7KGimry3yj96A6Jd4z4eNk"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1813164270"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/VVXX01792B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/753823011"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/434691222"
+    }
+   ]
+  },
+  {
+   "title": "恋愛後遺症",
+   "kind": "Single",
+   "date": "2025-03-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5IA4woiYpbC0sFN79fU8vr"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1797302198"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/715491111"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/418892956"
+    }
+   ]
+  },
+  {
+   "title": "0.0000%",
+   "kind": "Single",
+   "date": "2025-02-14",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/50W2oJUz1cLctFly2NyYVd"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1793333976"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/704905571"
+    }
+   ]
+  },
+  {
+   "title": "Date with You (X'mas & Sped Up Version)",
+   "kind": "Single",
+   "date": "2024-12-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/date-with-you-xmas-sped-up-version-single/1783302849"
+    }
+   ]
+  },
+  {
+   "title": "Date with You",
+   "kind": "Single",
+   "date": "2024-11-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/date-with-you-single/1778011892"
+    }
+   ]
+  },
+  {
+   "title": "Wabisabi",
+   "kind": "Single",
+   "date": "2024-09-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/wabisabi-single/1766051977"
+    }
+   ]
+  },
+  {
+   "title": "piece of cake",
+   "kind": "Single",
+   "date": "2024-08-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/piece-of-cake-single/1762863176"
+    }
+   ]
+  },
+  {
+   "title": "hi cheese",
+   "kind": "Single",
+   "date": "2024-06-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hi-cheese-single/1750202930"
+    }
+   ]
+  },
+  {
+   "title": "マニマニ",
+   "kind": "Single",
+   "date": "2024-05-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/75z3f76IhJjL2QgaOMmGg0"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1746706300"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000188/XSXX00582B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/587557172"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/363528340"
+    }
+   ]
+  },
+  {
+   "title": "Beautiful Days",
+   "kind": "Single",
+   "date": "2024-04-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0sxo4N0m8NZOfge4xZ0STq"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1738858913"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/584404852"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/354688360"
+    }
+   ]
+  },
+  {
+   "title": "stay tune",
+   "kind": "Single",
+   "date": "2024-02-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0NFlXSACdR4nZXapj6ZHFI"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1728217761"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_ngx94gRA9OiYdpiWipabtAmX6MeVJvJ1o"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/album/mb00000000035c8859"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1022226000/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0001130697/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/540972722"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/342478888"
+    }
+   ]
+  },
+  {
+   "title": "Yellow.",
+   "kind": "Single",
+   "date": "2023-12-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yellow-single/1718493542"
+    }
+   ]
+  },
+  {
+   "title": "Shoganai",
+   "kind": "Single",
+   "date": "2023-10-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shoganai-single/1711172316"
+    }
+   ]
+  },
+  {
+   "title": "Unmellow",
+   "kind": "Single",
+   "date": "2023-08-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3BaxIQ05k9jCiYsks7kLqZ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1701734524"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/584403062"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/309706791"
+    }
+   ]
+  },
+  {
+   "title": "TOMATO",
+   "kind": "Single",
+   "date": "2023-07-07",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=e7gsV3z2fTE"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tomato-single/1693198524"
+    }
+   ]
+  },
+  {
+   "title": "lonely night",
+   "kind": "Single",
+   "date": "2023-04-28",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0stQuNmMAxDmrffku01ZZ0"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1681552077"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/584401592"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/288467249"
+    }
+   ]
+  },
+  {
+   "title": "Soup",
+   "kind": "Single",
+   "date": "2023-02-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/soup-single/1670092940"
+    }
+   ]
+  },
+  {
+   "title": "ハツコイノウタ",
+   "kind": "Single",
+   "date": "2022-12-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4VtLZNRYHHAe7esWR5eD93"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1656651345"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/383500027"
+    }
+   ]
+  },
+  {
+   "title": "First Love",
+   "kind": "Single",
+   "date": "2022-12-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/first-love-single/1656651345"
+    }
+   ]
+  },
+  {
+   "title": "Popcorn Nights",
+   "kind": "Single",
+   "date": "2022-10-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/popcorn-nights-single/1649294426"
+    }
+   ]
+  },
+  {
+   "title": "Late summer waves",
+   "kind": "Single",
+   "date": "2022-09-09",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1uOlgoXblcCIlAAMdR63GU"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1641214957"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/349649647"
+    }
+   ]
+  },
+  {
+   "title": "SORRY",
+   "kind": "Single",
+   "date": "2022-06-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/132r0hb898SctsdWxKXOXd"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1627215293"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/323696477"
+    }
+   ]
+  },
+  {
+   "title": "SCAREDY CAT",
+   "kind": "Single",
+   "date": "2022-04-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/06VzazzXroEYHnA9LgoUpm"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1618420654"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/310515827"
+    }
+   ]
+  },
+  {
+   "title": "Apple Pie",
+   "kind": "Single",
+   "date": "2022-03-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/apple-pie-single/1612017718"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174cd91ac884544579964cdeddd",
+ "links": [
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/iam_7co/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@iam_7co"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UC1rcYBsdCr0HI_4fvUBZXQA"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/6NufSYYINeynKg28cGEB2p"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1612297442"
+  },
+  {
+   "type": "ytmusic",
+   "url": "https://music.youtube.com/channel/UCvFaaaJzFp1M-5ssh3rU99w"
+  },
+  {
+   "type": "amazon",
+   "url": "https://music.amazon.co.jp/artists/B07H7WKPLD"
+  },
+  {
+   "type": "line",
+   "url": "https://music.line.me/artist/mi00000000188946f8"
+  },
+  {
+   "type": "awa",
+   "url": "https://s.awa.fm/artist/611727ae1606367e8c89"
+  },
+  {
+   "type": "recochoku",
+   "url": "https://recochoku.jp/artist/2001966691/"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/14502407"
+  },
+  {
+   "type": "tidal",
+   "url": "https://tidal.com/artist/15142729"
+  }
+ ],
+ "updated": "2026-12-27"
+}

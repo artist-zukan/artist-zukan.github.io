@@ -1,0 +1,77 @@
+{
+ "id": 681,
+ "name": "JULIA",
+ "kana": null,
+ "roma": "JULIA",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q140007243",
+ "mbid": "6db0eaec-b073-433a-9214-f79421499b4c",
+ "added": "2026-12-27",
+ "releases": [
+  {
+   "title": "或る毒王妃の肖像",
+   "kind": "Single",
+   "date": "2026-05-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2bzwCQpl2HPBrRHZCNRf4D"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/ca/album/6768194324"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_lU2CSMrjVC6q0fMXePggfRUppSTNp7B6s"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0001758238_hires/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/980093071"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "https://linkbio.co/juliajapan"
+  },
+  {
+   "type": "official",
+   "url": "https://www.tunecore.co.jp/artists/julia_japan"
+  },
+  {
+   "type": "shop",
+   "url": "https://julia-japan.stores.jp/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/921dears"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/julia.vocal/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@julia_hiroshima"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UC1mmd2wyRtRfjYlEit1oVig"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/1267110/"
+  }
+ ],
+ "updated": "2026-12-27"
+}

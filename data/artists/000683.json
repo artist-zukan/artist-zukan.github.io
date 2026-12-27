@@ -1,0 +1,372 @@
+{
+ "id": 683,
+ "name": "にゃんぞぬデシ",
+ "kana": "にゃんぞぬデシ",
+ "roma": "Nyanzonudeshi",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q65095802",
+ "mbid": "cc49f350-943a-4712-901e-eac07982bc91",
+ "added": "2026-12-27",
+ "releases": [
+  {
+   "title": "それが踊ったことになる",
+   "kind": "Single",
+   "date": "2026-12-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%9D%E3%82%8C%E3%81%8C%E8%B8%8A%E3%81%A3%E3%81%9F%E3%81%93%E3%81%A8%E3%81%AB%E3%81%AA%E3%82%8B-single/6839100015"
+    }
+   ]
+  },
+  {
+   "title": "Laugh you, Love all.",
+   "kind": "Single",
+   "date": "2026-10-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/laugh-you-love-all-single/6814694600"
+    }
+   ]
+  },
+  {
+   "title": "Moonlight Theory",
+   "kind": "Single",
+   "date": "2026-08-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/moonlight-theory-single/6786136675"
+    }
+   ]
+  },
+  {
+   "title": "沿線旅行",
+   "kind": "Single",
+   "date": "2025-11-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/41ozZExCJR2kfPJukCab2h"
+    }
+   ]
+  },
+  {
+   "title": "Ensen Ryokou (feat. Neko Sanmyaku)",
+   "kind": "Single",
+   "date": "2025-11-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ensen-ryokou-feat-neko-sanmyaku-single/1850668354"
+    }
+   ]
+  },
+  {
+   "title": "Good Evening Good Evening (feat. Creator's Camp)",
+   "kind": "Single",
+   "date": "2025-09-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/good-evening-good-evening-feat-creators-camp-single/1841581754"
+    }
+   ]
+  },
+  {
+   "title": "猫十色",
+   "kind": "Album",
+   "date": "2025-01-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1g8raKV1DgiHmW9zKPoTFC"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1787331361"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000033/PA00174732-0-1/"
+    }
+   ]
+  },
+  {
+   "title": "人生は一度きりらしい",
+   "kind": "Single",
+   "date": "2023-04-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0NdPB3JwKiRUJ3CU6jnGLI"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1680361372"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000004/PCSP-05018/"
+    }
+   ]
+  },
+  {
+   "title": "All Night Fall in Love",
+   "kind": "Single",
+   "date": "2022-05-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0xXWv2RzxQJc1qssTPJ9Zl"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/all-night-fall-in-love-single/1620180091"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000895731/"
+    }
+   ]
+  },
+  {
+   "title": "君のことを歌おう",
+   "kind": "Single",
+   "date": "2022-01-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1yCEIyQYUSApVOA53oIkSq"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%90%9B%E3%81%AE%E3%81%93%E3%81%A8%E3%82%92%E6%AD%8C%E3%81%8A%E3%81%86-single/1600892031"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000861400/"
+    }
+   ]
+  },
+  {
+   "title": "まぼろし",
+   "kind": "Single",
+   "date": "2021-10-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6x3dcUijP9smui7faeOLLE"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%BE%E3%81%BC%E3%82%8D%E3%81%97-single/1587448150"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000834455/"
+    }
+   ]
+  },
+  {
+   "title": "涙バスルーム",
+   "kind": "Single",
+   "date": "2021-08-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4eTN3b6lTVAg1FKSRYHCQm"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B6%99%E3%83%90%E3%82%B9%E3%83%AB%E3%83%BC%E3%83%A0-single/1577811644"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000812978/"
+    }
+   ]
+  },
+  {
+   "title": "雨はきらい。",
+   "kind": "Single",
+   "date": "2021-06-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5uEl54tT9fk8lLGxvxtth2"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%9B%A8%E3%81%AF%E3%81%8D%E3%82%89%E3%81%84-single/1569265101"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000791022/"
+    }
+   ]
+  },
+  {
+   "title": "風とイルカと恋",
+   "kind": "Single",
+   "date": "2021-05-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5Uhxkk6lpYUvkNhAnL3YIL"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%A2%A8%E3%81%A8%E3%82%A4%E3%83%AB%E3%82%AB%E3%81%A8%E6%81%8B-single/1564429344"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000777565/"
+    }
+   ]
+  },
+  {
+   "title": "勘違い心拍数",
+   "kind": "Single",
+   "date": "2019-08-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0k8HbL1OWh3rIQyJjNrAqf"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1471097455"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/190295386320/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/106701072"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/113168903"
+    }
+   ]
+  },
+  {
+   "title": "Kanchigaishinpakusu",
+   "kind": "Single",
+   "date": "2019-08-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kanchigaishinpakusu-single/1471097455"
+    }
+   ]
+  },
+  {
+   "title": "泣く子も笑う",
+   "kind": "Single",
+   "date": "2018-10-26",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0XBklDFzl0rjUMtG6U3b9o"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1439092214"
+    }
+   ]
+  },
+  {
+   "title": "Nakukomowarau",
+   "kind": "Single",
+   "date": "2018-10-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nakukomowarau-single/1439092214"
+    }
+   ]
+  },
+  {
+   "title": "魔法が使えたみたいだった",
+   "kind": "EP",
+   "date": "2018-07-25",
+   "links": []
+  },
+  {
+   "title": "Mahouga Tsukaetamitaidatta",
+   "kind": "EP",
+   "date": "2018-07-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mahouga-tsukaetamitaidatta-ep/1411402980"
+    }
+   ]
+  },
+  {
+   "title": "はじめまして。17歳です。ハッピーエンド建設中。(ボーナス・トラック・バージョン)",
+   "kind": "Album",
+   "date": "2016-09-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%AF%E3%81%98%E3%82%81%E3%81%BE%E3%81%97%E3%81%A6-17%E6%AD%B3%E3%81%A7%E3%81%99-%E3%83%8F%E3%83%83%E3%83%94%E3%83%BC%E3%82%A8%E3%83%B3%E3%83%89%E5%BB%BA%E8%A8%AD%E4%B8%AD-%E3%83%9C%E3%83%BC%E3%83%8A%E3%82%B9-%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF-%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3/1817357945"
+    }
+   ]
+  },
+  {
+   "title": "はじめまして。17歳です。ハッピーエンド建設中。",
+   "kind": "Single",
+   "date": "2016-09-14",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2FG37pybBmsAZVLI6qsM9T"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051744726a7d86f392dc44094feaa",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://nyanzonudeshi.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/nyanzoudeshi"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/nyanzonudeshi/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCNA0NXw2Tq1LKvxRSvv5NEQ"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/1SvVh1zDPdsm49YyhmsqTX"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1135706433"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/1032004/"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%81%AB%E3%82%83%E3%82%93%E3%81%9E%E3%81%AC%E3%83%87%E3%82%B7"
+  }
+ ],
+ "updated": "2026-12-27"
+}

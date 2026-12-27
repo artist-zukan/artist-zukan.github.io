@@ -1,0 +1,460 @@
+{
+ "id": 679,
+ "name": "tonun",
+ "kana": "とぬん",
+ "roma": "tonun",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q118696524",
+ "mbid": "4f47cb47-1b5b-46ec-b2a7-1e357e8dd622",
+ "added": "2026-12-27",
+ "releases": [
+  {
+   "title": "yokaze",
+   "kind": "Single",
+   "date": "2026-11-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yokaze-single/6831015225"
+    }
+   ]
+  },
+  {
+   "title": "I'm",
+   "kind": "Single",
+   "date": "2026-05-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/im-single/6769367997"
+    }
+   ]
+  },
+  {
+   "title": "bouquet",
+   "kind": "Single",
+   "date": "2026-04-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bouquet-single/1893893139"
+    }
+   ]
+  },
+  {
+   "title": "Blue Spring (Re-recorded)",
+   "kind": "Single",
+   "date": "2026-02-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/blue-spring-re-recorded-single/1873341261"
+    }
+   ]
+  },
+  {
+   "title": "turn right, turn left",
+   "kind": "Single",
+   "date": "2025-11-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/turn-right-turn-left-single/1850665072"
+    }
+   ]
+  },
+  {
+   "title": "last summer",
+   "kind": "Single",
+   "date": "2025-08-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/last-summer-single/1834066363"
+    }
+   ]
+  },
+  {
+   "title": "bubble summer",
+   "kind": "Single",
+   "date": "2025-07-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bubble-summer-single/1826676936"
+    }
+   ]
+  },
+  {
+   "title": "l wanna feel you (EP)",
+   "kind": "EP",
+   "date": "2025-06-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/l-wanna-feel-you-ep-ep/1820127486"
+    }
+   ]
+  },
+  {
+   "title": "l wanna feel you",
+   "kind": "Single",
+   "date": "2025-05-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/l-wanna-feel-you-single/1812799821"
+    }
+   ]
+  },
+  {
+   "title": "Stylish melody",
+   "kind": "Single",
+   "date": "2025-02-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/stylish-melody-single/1795363873"
+    }
+   ]
+  },
+  {
+   "title": "Chillin’",
+   "kind": "Single",
+   "date": "2024-10-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/chillin-single/1775191366"
+    }
+   ]
+  },
+  {
+   "title": "Numarasenaide",
+   "kind": "Single",
+   "date": "2024-07-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/numarasenaide-single/1757613781"
+    }
+   ]
+  },
+  {
+   "title": "Your eyes, Your voice",
+   "kind": "Single",
+   "date": "2024-01-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/your-eyes-your-voice-single/1725229271"
+    }
+   ]
+  },
+  {
+   "title": "snow love",
+   "kind": "Single",
+   "date": "2023-11-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/snow-love-single/1714569129"
+    }
+   ]
+  },
+  {
+   "title": "Intro",
+   "kind": "Album",
+   "date": "2023-06-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/intro/1684395712"
+    }
+   ]
+  },
+  {
+   "title": "merry‐go‐round",
+   "kind": "Single",
+   "date": "2023-05-03",
+   "links": []
+  },
+  {
+   "title": "thread of feelings",
+   "kind": "Single",
+   "date": "2023-04-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/thread-of-feelings-single/1678484223"
+    }
+   ]
+  },
+  {
+   "title": "Friday Night",
+   "kind": "Single",
+   "date": "2023-02-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/friday-night-single/1669123485"
+    }
+   ]
+  },
+  {
+   "title": "Sugar Magic",
+   "kind": "Single",
+   "date": "2022-10-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sugar-magic-single/1650555930"
+    }
+   ]
+  },
+  {
+   "title": "Midsummer Love",
+   "kind": "Single",
+   "date": "2022-08-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/midsummer-love-single/1636583271"
+    }
+   ]
+  },
+  {
+   "title": "Feigned Sleep",
+   "kind": "Single",
+   "date": "2022-06-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/feigned-sleep-single/1627684426"
+    }
+   ]
+  },
+  {
+   "title": "tonun Studio Live Session",
+   "kind": "Album",
+   "date": "2022-04-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tonun-studio-live-session/1613877520"
+    }
+   ]
+  },
+  {
+   "title": "いつか",
+   "kind": "Single",
+   "date": "2022-03-30",
+   "links": []
+  },
+  {
+   "title": "Tonun 3",
+   "kind": "EP",
+   "date": "2021-12-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tonun-3-ep/1852642220"
+    }
+   ]
+  },
+  {
+   "title": "Luv Key",
+   "kind": "Single",
+   "date": "2021-11-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/luv-key-single/1852642143"
+    }
+   ]
+  },
+  {
+   "title": "D.s.m",
+   "kind": "Single",
+   "date": "2021-10-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/d-s-m-single/1852642171"
+    }
+   ]
+  },
+  {
+   "title": "Your Season",
+   "kind": "Single",
+   "date": "2021-09-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/your-season-single/1852642158"
+    }
+   ]
+  },
+  {
+   "title": "東京cruisin’",
+   "kind": "Single",
+   "date": "2021-08-04",
+   "links": []
+  },
+  {
+   "title": "Tokyo Cruisin'",
+   "kind": "Single",
+   "date": "2021-08-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tokyo-cruisin-single/1852642322"
+    }
+   ]
+  },
+  {
+   "title": "tonun 2",
+   "kind": "EP",
+   "date": "2021-07-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tonun-2-ep/1572084635"
+    }
+   ]
+  },
+  {
+   "title": "微睡",
+   "kind": "Single",
+   "date": "2021-06-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%BE%AE%E7%9D%A1-single/1567757009"
+    }
+   ]
+  },
+  {
+   "title": "Sweet My Lady",
+   "kind": "Single",
+   "date": "2021-05-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sweet-my-lady-single/1562486286"
+    }
+   ]
+  },
+  {
+   "title": "バージンヘア",
+   "kind": "Single",
+   "date": "2021-04-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%90%E3%83%BC%E3%82%B8%E3%83%B3%E3%83%98%E3%82%A2-single/1558835078"
+    }
+   ]
+  },
+  {
+   "title": "青い春に",
+   "kind": "Single",
+   "date": "2021-03-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%9D%92%E3%81%84%E6%98%A5%E3%81%AB-single/1554873557"
+    }
+   ]
+  },
+  {
+   "title": "Lonely Lonely day",
+   "kind": "Single",
+   "date": "2021-02-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lonely-lonely-day-single/1553651293"
+    }
+   ]
+  },
+  {
+   "title": "tonun",
+   "kind": "EP",
+   "date": "2021-01-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tonun-ep/1545325692"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051742309971ff29ff3fe809a465c",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://tonun.jp/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/tonun_official"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/tonun_official/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@tonun_official"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/100064370006931"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCw5V-20eRV2DaYLPVEAtfAA"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/4eF1tYcUa9voNDX7xVTrZG"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1545320266"
+  },
+  {
+   "type": "ytmusic",
+   "url": "https://music.youtube.com/channel/UC9XSYahwHXgJnG_7opHAdmQ"
+  },
+  {
+   "type": "line",
+   "url": "https://music.line.me/webapp/artist/mi0000000019a53f2b"
+  },
+  {
+   "type": "recochoku",
+   "url": "https://recochoku.jp/artist/2002081923/"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/1339358/"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/117145182"
+  },
+  {
+   "type": "tidal",
+   "url": "https://tidal.com/artist/26817313"
+  },
+  {
+   "type": "soundcloud",
+   "url": "https://soundcloud.com/tonun"
+  }
+ ],
+ "updated": "2026-12-27"
+}

@@ -1,0 +1,49 @@
+{
+ "id": 664,
+ "name": "吉村瞳",
+ "kana": "よしむら ひとみ",
+ "roma": "Hitomi Yoshimura",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q48781013",
+ "mbid": "0f6ed8e1-411b-451f-8c1a-26e621cff660",
+ "added": "2026-12-27",
+ "releases": [
+  {
+   "title": "stories",
+   "kind": "Album",
+   "date": "2020-08-31",
+   "links": []
+  }
+ ],
+ "icon": null,
+ "links": [
+  {
+   "type": "official",
+   "url": "https://goodanddusty.wixsite.com/yoshimura-hitomi"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/singinslidin"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/yoshimurahitomi.singinslidin"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCvpPBU9_v-bLxRL_xlamB_A"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/3zR5TDCJIR9KqqLhCQdTQT"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%90%89%E6%9D%91%E7%9E%B3"
+  }
+ ],
+ "updated": "2026-12-27"
+}

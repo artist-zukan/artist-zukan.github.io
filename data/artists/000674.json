@@ -1,0 +1,183 @@
+{
+ "id": 674,
+ "name": "Kiyoshi",
+ "kana": null,
+ "roma": "Kiyoshi",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": null,
+ "mbid": "ec2a9f40-9769-4261-8b97-bc3a48609e9e",
+ "added": "2026-12-27",
+ "releases": [
+  {
+   "title": "7",
+   "kind": "Album",
+   "date": "2024-11-30",
+   "links": [
+    {
+     "type": "bandcamp",
+     "url": "https://kiyoshi1031.bandcamp.com/album/7"
+    }
+   ]
+  },
+  {
+   "title": "KIYOSHI6",
+   "kind": "Album",
+   "date": "2021-12-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4YdUr3qpiEZkZ7CcLttCPE"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/us/album/id1598957244"
+    },
+    {
+     "type": "bandcamp",
+     "url": "https://kiyoshi1031.bandcamp.com/album/kiyoshi6"
+    }
+   ]
+  },
+  {
+   "title": "KIYOSHI5",
+   "kind": "Album",
+   "date": "2020-10-31",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2JwtlVrm7WqeL0pzFTVEqj"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/us/album/id1535012376"
+    },
+    {
+     "type": "bandcamp",
+     "url": "https://kiyoshi1031.bandcamp.com/album/kiyoshi5"
+    }
+   ]
+  },
+  {
+   "title": "Dance Darling Dance",
+   "kind": "Single",
+   "date": "2020-10-31",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/50OzVNbMsGLq834SDDpXNy"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/us/album/id1552701515"
+    }
+   ]
+  },
+  {
+   "title": "KIYOSHI4",
+   "kind": "Album",
+   "date": "2019-10-31",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5lXgNTtUlTqqxc75ETwlwO"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/us/album/id1484526801"
+    },
+    {
+     "type": "bandcamp",
+     "url": "https://kiyoshi1031.bandcamp.com/album/kiyoshi4"
+    }
+   ]
+  },
+  {
+   "title": "KIYOSHI3",
+   "kind": "Album",
+   "date": "2018-09-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7ps2n02ZAh7tYJsMOpf3YS"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/us/album/id1488834699"
+    },
+    {
+     "type": "bandcamp",
+     "url": "https://kiyoshi1031.bandcamp.com/album/kiyoshi3"
+    }
+   ]
+  },
+  {
+   "title": "KIYOSHI2",
+   "kind": "Album",
+   "date": "2017-10-31",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2feMuEz4IH366x2xjkpBS6"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/us/album/id1488372180"
+    },
+    {
+     "type": "bandcamp",
+     "url": "https://kiyoshi1031.bandcamp.com/album/kiyoshi2"
+    }
+   ]
+  },
+  {
+   "title": "KIYOSHI",
+   "kind": "Album",
+   "date": "2016-09-17",
+   "links": [
+    {
+     "type": "bandcamp",
+     "url": "https://kiyoshi1031.bandcamp.com/album/kiyoshi-remastered"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab6761610000517440c27c8a32cd66c07623a47e",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://www.kiyoshi1031.com/"
+  },
+  {
+   "type": "note",
+   "url": "https://note.com/kiyoshi_1031/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/kiyoshi_1031"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/kiyoshi_1031/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/KiyoshiOfficial"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/@kiyoshi1031"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/1Jc3qKmL6dFnTDTPVtmMNz"
+  },
+  {
+   "type": "bandcamp",
+   "url": "https://kiyoshi1031.bandcamp.com/"
+  }
+ ],
+ "updated": "2026-12-27"
+}

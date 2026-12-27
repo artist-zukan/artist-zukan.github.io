@@ -1,0 +1,29 @@
+{
+ "id": 670,
+ "name": "大塚博堂",
+ "kana": "おおつか はくどう",
+ "roma": "Hakudō Ōtsuka",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "大分県",
+ "qid": "Q11433980",
+ "mbid": "540a195b-abc6-4633-b5e6-a2ca65f5b2cc",
+ "added": "2026-12-27",
+ "passed": true,
+ "releases": [
+  {
+   "title": "NEW BEST",
+   "kind": "Album",
+   "date": "1993-05-26",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%A1%9A%E5%8D%9A%E5%A0%82"
+  }
+ ],
+ "updated": "2026-12-27"
+}

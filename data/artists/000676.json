@@ -1,0 +1,219 @@
+{
+ "id": 676,
+ "name": "宮﨑薫",
+ "kana": "みやざき かおる",
+ "roma": "Kaoru Miyazaki",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "東京都",
+ "qid": "Q11454593",
+ "mbid": "33dacb46-95d2-4673-80e1-c4dc673aaffe",
+ "added": "2026-12-27",
+ "releases": [
+  {
+   "title": "Garden",
+   "kind": "Album",
+   "date": "2026-10-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/garden/6820881709"
+    }
+   ]
+  },
+  {
+   "title": "A Timeless Christmas",
+   "kind": "EP",
+   "date": "2024-11-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/a-timeless-christmas-ep/1780263808"
+    }
+   ]
+  },
+  {
+   "title": "優しさにふれるたびに",
+   "kind": "Single",
+   "date": "2024-09-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%84%AA%E3%81%97%E3%81%95%E3%81%AB%E3%81%B5%E3%82%8C%E3%82%8B%E3%81%9F%E3%81%B3%E3%81%AB-single/1803997617"
+    }
+   ]
+  },
+  {
+   "title": "Cry",
+   "kind": "Single",
+   "date": "2024-08-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cry-single/1803998029"
+    }
+   ]
+  },
+  {
+   "title": "Gimme Your Love (Re-Recording)",
+   "kind": "Single",
+   "date": "2024-07-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/gimme-your-love-re-recording-single/1803997677"
+    }
+   ]
+  },
+  {
+   "title": "Beautiful",
+   "kind": "EP",
+   "date": "2023-12-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/beautiful-ep/1804009694"
+    }
+   ]
+  },
+  {
+   "title": "Winter Dream",
+   "kind": "Single",
+   "date": "2023-12-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/winter-dream-single/1803997791"
+    }
+   ]
+  },
+  {
+   "title": "For Christmas ~Santa Please!~",
+   "kind": "Single",
+   "date": "2022-12-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/for-christmas-santa-please-single/1803998011"
+    }
+   ]
+  },
+  {
+   "title": "君と空 (2022ver.)",
+   "kind": "Single",
+   "date": "2022-10-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%90%9B%E3%81%A8%E7%A9%BA-2022ver-single/1804009689"
+    }
+   ]
+  },
+  {
+   "title": "Karma",
+   "kind": "Single",
+   "date": "2022-03-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/karma-single/1800612862"
+    }
+   ]
+  },
+  {
+   "title": "Very Merry Christmas",
+   "kind": "Single",
+   "date": "2020-11-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/very-merry-christmas-single/1803997970"
+    }
+   ]
+  },
+  {
+   "title": "The Light",
+   "kind": "EP",
+   "date": "2019-12-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-light-ep/1804010758"
+    }
+   ]
+  },
+  {
+   "title": "Feel like It’s Christmas (feat. Kat McDowell)",
+   "kind": "Single",
+   "date": "2019-11-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/feel-like-its-christmas-feat-kat-mcdowell-single/1803997362"
+    }
+   ]
+  },
+  {
+   "title": "From Here",
+   "kind": "Album",
+   "date": "2017-03-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/from-here/1803997259"
+    }
+   ]
+  },
+  {
+   "title": "9 STORIES",
+   "kind": "Album",
+   "date": "2012-10-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/9-stories/564716377"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "https://www.kaorumiyazaki.com/"
+  },
+  {
+   "type": "official",
+   "url": "http://miyazakikaoru.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/kaoru_miyazaki_"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/kaorumiyazaki_official/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@kaoru_miyazaki"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/KaoruMiyazakiOfficial"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UC7TeIzB4ujwFKbU_9JLd9sQ"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/564716379"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%EF%A8%91%E8%96%AB"
+  }
+ ],
+ "updated": "2026-12-27"
+}

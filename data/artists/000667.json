@@ -1,0 +1,108 @@
+{
+ "id": 667,
+ "name": "Kate Sikora",
+ "kana": null,
+ "roma": "Sikora Kate",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q6375782",
+ "mbid": "26b5c2da-28db-45b7-912b-69c1519e0ad3",
+ "added": "2026-12-27",
+ "releases": [
+  {
+   "title": "The Days We Hold On To",
+   "kind": "Album",
+   "date": "2018-11-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-days-we-hold-on-to/1440043563"
+    },
+    {
+     "type": "bandcamp",
+     "url": "https://katesikora.bandcamp.com/album/the-days-we-hold-on-to"
+    }
+   ]
+  },
+  {
+   "title": "Just Enough Space",
+   "kind": "Album",
+   "date": "2012-11-11",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7wOm4iIJqSV6kMG6VkfIf6"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1438535088"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/75193822"
+    },
+    {
+     "type": "bandcamp",
+     "url": "https://katesikora.bandcamp.com/album/just-enough-space"
+    }
+   ]
+  },
+  {
+   "title": "Grace in Rotation",
+   "kind": "Album",
+   "date": "2005-01-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/50WsVNOXtdAADD90hHNPma"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/76891443"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/845614"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174f3e06435562552ba04c56833",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.katesikora.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/katesikora"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/katesikoramusic"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/4NCKi9VqO6ErSYUDV1VVuJ"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/76891198"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/795773"
+  },
+  {
+   "type": "soundcloud",
+   "url": "https://soundcloud.com/katesikora"
+  },
+  {
+   "type": "bandcamp",
+   "url": "https://katesikora.bandcamp.com/"
+  }
+ ],
+ "updated": "2026-12-27"
+}

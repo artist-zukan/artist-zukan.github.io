@@ -1,0 +1,60 @@
+{
+ "id": 672,
+ "name": "大柴広己",
+ "kana": "おおしば ひろき",
+ "roma": "Hiroki Ōshiba",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "大阪府",
+ "qid": "Q11436236",
+ "mbid": "e85c085f-9904-44d2-b298-ebb0bad99e26",
+ "added": "2026-12-27",
+ "releases": [
+  {
+   "title": "BANK",
+   "kind": "Album",
+   "date": "2013-06-19",
+   "links": []
+  },
+  {
+   "title": "ソングトラベル",
+   "kind": "Album",
+   "date": "2012-05-09",
+   "links": []
+  },
+  {
+   "title": "ミニスカート",
+   "kind": "Album",
+   "date": "2006-05-24",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://oshibahiroki.com"
+  },
+  {
+   "type": "official",
+   "url": "https://oshibab.wixsite.com/oshibahiroki"
+  },
+  {
+   "type": "blog",
+   "url": "https://oshibahiroki.blogspot.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/oshibahiroki"
+  },
+  {
+   "type": "niconico",
+   "url": "https://www.nicovideo.jp/user/952029"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%9F%B4%E5%BA%83%E5%B7%B1"
+  }
+ ],
+ "updated": "2026-12-27"
+}

@@ -1,0 +1,65 @@
+{
+ "id": 682,
+ "name": "牧野憲人",
+ "kana": "まきの けんと",
+ "roma": "Kento Makino",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q60988485",
+ "mbid": null,
+ "added": "2026-12-27",
+ "releases": [
+  {
+   "title": "Log Book",
+   "kind": "Album",
+   "date": "2026-10-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/log-book/6820882896"
+    }
+   ]
+  },
+  {
+   "title": "Blue Chocolate",
+   "kind": "Single",
+   "date": "2026-10-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/blue-chocolate-single/6820908495"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02213e477f9d4902e315a55b48",
+ "links": [
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/kentomakino/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@kentomakino"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/kento.makino"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/1nxXKyoXrrL7JEJY6EfGnw"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1842271014"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E7%89%A7%E9%87%8E%E6%86%B2%E4%BA%BA"
+  }
+ ],
+ "updated": "2026-12-27"
+}

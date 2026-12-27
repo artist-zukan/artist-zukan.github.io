@@ -1,0 +1,44 @@
+{
+ "id": 671,
+ "name": "大山裕",
+ "kana": "おおやま ゆたか",
+ "roma": "Yutaka Ōyama",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q11434694",
+ "mbid": "294ace94-663c-4c0a-b180-ac034cd112c9",
+ "added": "2026-12-27",
+ "releases": [
+  {
+   "title": "希望の光",
+   "kind": "Album",
+   "date": "2012-06-30",
+   "links": []
+  },
+  {
+   "title": "幸せになろう",
+   "kind": "Album",
+   "date": "2010-05-07",
+   "links": []
+  },
+  {
+   "title": "一期一会",
+   "kind": "Album",
+   "date": "2007-12-25",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.yutakamusic.com/"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B1%B1%E8%A3%95"
+  }
+ ],
+ "updated": "2026-12-27"
+}
