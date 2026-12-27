@@ -25,9 +25,10 @@ h2{font-size:26px}p{margin:0}ul{list-style:none;margin:0;padding:0}img{display:b
 <style>
 .bar{background:var(--field);color:#fff}.bar .w{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px}
 .bar a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:44px}.brand{font-size:19px}
+.rt{display:flex;align-items:center;gap:8px}#theme{flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:rgb(255 255 255/.18);color:#fff}@media(max-width:420px){.brand{font-size:16px}.bar .sis{padding:0 12px!important;font-size:13px!important}.bar .w{padding:0 14px;gap:8px}}
 .bar .sis{font-size:14px;font-weight:700;padding:0 16px;border-radius:99px;background:var(--moon);color:#2a1712;white-space:nowrap}
 </style>
-<header class="bar"><div class="w"><a class="brand" href="#top">ライブハウス図鑑</a><a class="sis" href="https://artist-zukan.github.io/">アーティスト図鑑へ</a></div></header>
+<header class="bar"><div class="w"><a class="brand" href="#top">ライブハウス図鑑</a><span class="rt"><a class="sis" href="https://artist-zukan.github.io/">アーティスト図鑑へ</a><button type="button" id="theme" aria-label="明るい画面と暗い画面を切り替える"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.500" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3.500a8.500 8.500 0 0 1 0 17z" fill="currentColor"/></svg></button></span></div></header>
 <main id="home">
 <style>
 .hero{position:relative;background:#120c08}.hero img{height:min(46vh,440px);object-position:50% 55%}
@@ -70,7 +71,7 @@ button{font:inherit;color:inherit;border:0;cursor:pointer}.chip{min-height:44px;
 dl{margin:0}dl div{display:grid;grid-template-columns:7em minmax(0,1fr);gap:12px;padding:11px 0;border-top:1px solid var(--line)}dt{font-weight:700;color:var(--brick);font-size:14px;line-height:28px}dd{margin:0;overflow-wrap:anywhere}
 .btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.btns a{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:99px;background:var(--soft);font-weight:700;font-size:14px;text-decoration:none}.btns a.go{background:var(--field);color:#fff}
 .ph{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}.ph img{aspect-ratio:1;border-radius:16px}.ph figure{margin:0}figcaption{font-size:14px;margin-top:6px}
-.tie{display:block;padding:18px 20px;border-radius:18px;background:var(--moon);color:#2a1712;text-decoration:none}.tie b{display:block;font:900 24px/1.4 "Zen Maru Gothic",sans-serif}.wait{padding:18px 20px;border-radius:18px;border:2px dashed var(--line);color:var(--sub)}
+.tie{display:block;padding:18px 20px;border-radius:18px;background:var(--moon);color:#2a1712;text-decoration:none}.tie b{display:block;font:900 24px/1.4 "Zen Maru Gothic",sans-serif}blockquote{margin:0 0 12px;padding:18px 20px;border-radius:18px;background:var(--soft)}cite{display:block;margin-top:8px;font-style:normal;font-size:14px;color:var(--sub)}.wait b{color:var(--ink)}.wait{padding:18px 20px;border-radius:18px;border:2px dashed var(--line);color:var(--sub)}
 @media(max-width:760px){.dh{grid-template-columns:minmax(0,1fr)}.dh img{min-height:0;aspect-ratio:4/3}}
 footer{border-top:1px solid var(--line);padding:24px 0 110px;font-size:14px;color:var(--sub)}
 </style>
@@ -87,6 +88,8 @@ const dl=r=>`<dl>${r.map(([a,b])=>`<div><dt>${a}</dt><dd>${b||'<span class="q">�
 const mine={save:[],went:[]}
 for(const k in mine)try{const v=JSON.parse(localStorage.getItem('livehouse-'+k));if(Array.isArray(v))mine[k]=v}catch(e){}
 const flip=(k,id)=>{mine[k]=mine[k].includes(id)?mine[k].filter(x=>x!==id):[...mine[k],id];try{localStorage.setItem('livehouse-'+k,JSON.stringify(mine[k]))}catch(e){}}
+// 明るさの設定は、アーティスト図鑑と同じ場所（theme）に残すので、行き来しても変わらない
+$('theme').onclick=()=>{const d=document.documentElement,now=d.dataset.theme||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'),t=now==='dark'?'light':'dark';d.dataset.theme=t;try{localStorage.setItem('theme',t)}catch(e){}}
 let timer;const say=t=>{$('say').textContent=t;$('say').hidden=false;clearTimeout(timer);timer=setTimeout(()=>$('say').hidden=true,2600)}
 let pick='',y=0
 const tags=[...new Set(H.flatMap(h=>h.tags))],own={'保存した':'save','行った':'went'}
@@ -104,13 +107,16 @@ $('q').oninput=cards
 $('cards').onclick=e=>{const b=e.target.closest('.keep');if(!b)return;flip('save',b.dataset.id);cards();$('cards').querySelector(`[data-id="${b.dataset.id}"]`)?.focus()}
 $('sizes').innerHTML=H.map(h=>`<div class="sz"><div>${h.name}<b>約${h.cap}人</b></div><div class="dots" role="img" aria-label="約${h.cap}人">${'<i></i>'.repeat(h.cap/5)}</div></div>`).join('')
 const map=h=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(h.name+' '+h.address)
-const TAB=[['s-look','どんなところ'],['s-before','行く前に'],['s-way','行きかた'],['s-info','お店の情報'],['s-who','歌った人']]
+// 声は、編集部が内容と掲載の了承を確かめたものだけ halls.js に足す（seeVoices / playVoices: [{ by, date, text }]）
+const voice=(v,ask)=>v?.length?v.map(x=>`<blockquote>${x.text}<cite>${x.by}　${x.date}</cite></blockquote>`).join(''):`<p class="wait">準備中です。こんなことを聞いて、ここに載せていきます。<br><b>${ask}</b></p>`
+const TAB=[['s-look','どんなところ'],['s-voice','行った人の声'],['s-before','行く前に'],['s-way','行きかた'],['s-info','お店の情報'],['s-who','歌った人']]
 const detail=h=>`<section class="dh"><div class="gal"><ul tabindex="0" aria-label="写真">${h.photos.map(p=>`<li>${img(p)}</li>`).join('')}</ul><p id="cap"></p><button class="pv" type="button" aria-label="前の写真">‹</button><button class="nx" type="button" aria-label="次の写真">›</button></div><div><span class="area">${h.area}（${h.pref}）</span><h1>${h.name}</h1><p>${h.kana}</p><p class="cat">${h.catch}</p><ul>${h.tags.map(t=>`<li>${t}</li>`).join('')}</ul></div></section>
 <div class="sum"><div>駅から<b>${h.walk.replace(/^.*徒歩/,'徒歩')}</b></div><div>広さ<b>約${h.cap}人</b></div><div>飲みもの<b>${h.price.replace(/^\S+ /,'')}</b></div></div>
 <div class="w"><div class="who" role="tablist" aria-label="どちらの方ですか"><button type="button" role="tab" id="t-see" aria-controls="see">見に行く方</button><button type="button" role="tab" id="t-play" aria-controls="play">出演したい方</button></div></div>
 <div id="see" role="tabpanel" aria-labelledby="t-see"><nav class="jump" aria-label="このページの中"><div class="w">${TAB.map(([i,t])=>`<button type="button" data-go="${i}">${t}</button>`).join('')}</div></nav>
 <div class="w"><a class="back" href="#top">← 一覧へ戻る</a><div class="two" style="padding-bottom:44px">
 <section id="s-look"><h2>どんなところ</h2><p>${h.look}</p><h2 style="margin-top:28px">編集部の推しのひとこと</h2><p class="wait">準備中です。行った人の感想がここに入ります。</p></section>
+<section id="s-voice"><h2>行った人の声</h2>${voice(h.seeVoices,"ステージの見え方、音の聞こえ方、ひとりでの入りやすさ、開演までの過ごし方")}</section>
 <section id="s-before"><h2>行く前に</h2>${dl([...h.before,['広さ',`約${h.cap}人（${h.capNote}）`]])}</section>
 <section id="s-way"><h2>行きかた</h2>${dl([['最寄り駅',h.walk],['道順',h.way],['住所',h.address]])}<div class="btns"><a class="go" href="${map(h)}">地図を開く</a></div></section>
 <section id="s-info"><h2>お店の情報</h2>${dl([['電話',h.tel],...h.info])}<div class="btns">${h.links.map(([n,u])=>`<a href="${u}">${n}</a>`).join('')}</div><p class="cred" style="margin-top:14px">2026年12月27日に調べた内容です。確かめ直すところ：${h.todo.join('、')}</p></section>
@@ -118,6 +124,7 @@ const detail=h=>`<section class="dh"><div class="gal"><ul tabindex="0" aria-labe
 </div></div></div>
 <div id="play" role="tabpanel" aria-labelledby="t-play" class="w"><a class="back" href="#top">← 一覧へ戻る</a><div class="two" style="padding-bottom:44px">
 <section><h2>申し込みと設備</h2>${dl([...h.play.slice(0,-1),['電話',h.tel],h.play.at(-1)])}</section>
+<section><h2>出演した人の声</h2>${voice(h.playVoices,'持ち時間とリハーサル、音の返り、物販の場所、搬入のしやすさ、お店の人の対応')}</section>
 <section><h2>問い合わせの前に</h2><p>料金、チケットの条件、持ち込みの機材は、日によって変わることがあります。お店に直接お確かめください。</p><div class="btns"><a class="go" href="${h.gear}">公式サイトで確かめる</a></div><p class="cred" style="margin-top:14px">2026年12月27日に調べた内容です。確かめ直すところ：${h.todo.join('、')}</p></section>
 </div></div>
 <div class="act"><div class="w"><button type="button" data-k="went"></button><button type="button" data-k="save"></button><button type="button" id="copy">コピー</button><a href="${h.plan[1]}">${h.plan[0]}</a></div></div>`
