@@ -217,6 +217,9 @@ export function Years({ data, hydrating }) {
   )
 }
 
+// ライブハウス図鑑とのつながり。番号ごとに、歌ったお店（hall は livehouse/halls.js の id）
+const STAGES = { 100: [{ hall: 'koenji-high', name: '高円寺HIGH', date: '2026年12月23日', title: 'ワンマンライブ「uta no yukue」' }] }
+
 export function Home({ data, hydrating }) {
   const { site } = useContext(Nav)
   const [loaded, failed] = useIndex()
@@ -305,7 +308,6 @@ export function Home({ data, hydrating }) {
         {data.gigs?.length > 0 && <section><div className="head"><h2>これからのライブ</h2><span className="count">{data.gigs.length}件</span></div>
           <ul className="list">{data.gigs.slice(0, gigs ? 60 : 4).map((g) => <Gig key={g.i + g.d + g.t} g={g} who />)}</ul>
           {!gigs && data.gigs.length > 4 && <button type="button" className="btn wide" onClick={() => setGigs(true)}>ほかのライブも見る</button>}</section>}
-        <section className="card join"><div className="grow"><h2>ライブハウス図鑑（デモ）</h2><p>歌が生まれる場所も、写真でのぞいてみませんか。</p></div><a href={BASE + 'livehouse/'} className="btn main">ライブハウスを見る</a></section>
         {site.form && <section className="card join"><div className="grow"><h2>歌を作っている方へ</h2><p>有名かどうかは関係ありません。名前とリンクを送るだけで、無料で載せられます。グッズや通販のページ、ライブの予定もどうぞ。</p></div><Apply>掲載を申し込む</Apply></section>}
         {data.decs?.length > 0 && <section><div className="head"><h2>年代でさがす</h2><span className="count">あの年の歌から</span></div>
           <div className="wraps">{data.decs.map((d) => <Link key={d} to={`years/${d}/`} className="chip">{d}年代</Link>)}</div></section>}
@@ -476,6 +478,8 @@ export function Artist({ data: a }) {
         {a.note && <div className="card voice"><p>{a.note}</p><p className="note">編集部のひとこと</p></div>}
         {a.arts?.map((x) => <Out key={x.u} href={x.u} className="card row"><Icon name="book" /><span className="grow"><b>{x.t}</b><small>{[x.m, x.y && `${x.y}年`].filter(Boolean).join(' ・ ')}</small></span><Icon name="next" /></Out>)}
       </div></section>}
+      {STAGES[a.id] && <section><h2>歌った場所</h2><div className="stack">{STAGES[a.id].map((x) => (
+        <a key={x.hall + x.date} href={`${BASE}livehouse/#${x.hall}`} className="card row"><Icon name="pin" /><span className="grow"><b>{x.name}</b><small>{x.date}　{x.title}</small></span><Icon name="next" /></a>))}</div></section>}
       {a.units?.length > 0 && <section><h2>つながり</h2><div className="stack">{(ties ? a.units : a.units.slice(0, 6)).map((u) => (u.p && !u.l.length
         ? <Link key={u.n} to={`artist/${u.p}/`} className="card row" onOpen={morph}><Avatar id={u.p} name={u.n} icon="" size="s" /><span className="grow"><b>{u.n}</b><small>{u.d}</small></span><Icon name="next" /></Link>
         : <div key={u.n} className="card voice"><p><b>{u.n}</b></p>{u.d && <p>{u.d}</p>}

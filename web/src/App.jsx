@@ -60,6 +60,7 @@ export default function App({ first }) {
         <button type="button" className="round" aria-label="明るい画面と暗い画面を切り替える" onClick={flip}>
           <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.500" fill="none" stroke="currentColor" strokeWidth="2" /><path d="M12 3.500a8.500 8.500 0 0 1 0 17z" fill="currentColor" /></svg></button>
       </header>
+      {route.page === 'home' && <nav className="books" aria-label="図鑑を選ぶ"><span aria-current="page"><Icon name="note" />アーティスト</span><a href={BASE + 'livehouse/'}><Icon name="pin" />ライブハウス</a></nav>}
       <Page key={view.n} data={data} hydrating={view.n === 0} />
       <footer><p>ほかの図鑑: <a href={BASE + 'livehouse/'}>ライブハウス図鑑（デモ）</a></p><p>データ: Wikidata、MusicBrainz、Apple Music</p></footer>
       <nav className="tabs" aria-label="メイン">{TABS.map(([p, to, icon, label]) => (

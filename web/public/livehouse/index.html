@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>ライブハウス図鑑（デモ）</title>
-<meta name="claude:search" content="日本のライブハウスを写真で紹介する図鑑のデモページ。一覧から1軒を選ぶと、道順、広さ、行く前に知りたいこと、出演したい人向けの情報、出演した人へのリンクが見られる。音楽会場のガイド、ライブハウスの案内サイト。">
+<meta name="claude:search" content="日本のライブハウスを写真で紹介する図鑑のデモページ。駅名や特徴で探し、行きたいお店や行ったお店を残せる。1軒を選ぶと、道順、広さ、行く前に知りたいこと、出演したい人向けの情報、出演した人へのリンクが見られる。音楽会場のガイド、ライブハウスの案内サイト。">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
 <meta name="description" content="足を運んで撮った写真で見る、ライブハウスの図鑑。">
@@ -30,20 +30,23 @@ h2{font-size:26px}p{margin:0}ul{list-style:none;margin:0;padding:0}img{display:b
 <header class="bar"><div class="w"><a class="brand" href="#top">ライブハウス図鑑</a><a class="sis" href="https://artist-zukan.github.io/">アーティスト図鑑へ</a></div></header>
 <main id="home">
 <style>
-.hero{position:relative;background:#120c08}.hero img{height:min(62vh,560px);object-position:50% 55%}
+.hero{position:relative;background:#120c08}.hero img{height:min(46vh,440px);object-position:50% 55%}
 .hero div{position:absolute;inset:auto 0 0;padding:110px 0 26px;background:linear-gradient(transparent,rgb(18 10 6/.88));color:#fff}
 .hero h1 span{display:inline-block}.hero h1{font-size:clamp(32px,6vw,52px)}.hero p{margin-top:8px;max-width:36em}.cred{font-size:13px;color:var(--sub)}.hero .cred{color:#e9d8cf;margin-top:10px}
 </style>
-<section class="hero"><img src="img/gm-stage.jpg" alt="塗り壁に光るパネルが並ぶ、GRAPEFRUIT MOONのステージ"><div><section class="w"><h1><span>扉の向こうを、</span><span>のぞいてみる。</span></h1><p>足を運んで撮った写真で見る、ライブハウスの図鑑です。はじめての一軒を、入口の様子から知ってください。</p><p class="cred">GRAPEFRUIT MOON（三軒茶屋）　撮影：ライブハウス図鑑 編集部</p></section></div></section>
+<section class="hero"><img src="img/gm-stage.jpg" alt="塗り壁に光るパネルが並ぶ、GRAPEFRUIT MOONのステージ"><div><section class="w"><h1><span>扉の向こうを、</span><span>のぞいてみる。</span></h1><p>足を運んで撮った写真で見る、ライブハウスの図鑑です。</p><p class="cred">GRAPEFRUIT MOON（三軒茶屋）　撮影：ライブハウス図鑑 編集部</p></section></div></section>
 <style>
 .sec{padding-block:40px}.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 22px}
 button{font:inherit;color:inherit;border:0;cursor:pointer}.chip{min-height:44px;padding:0 18px;border-radius:99px;background:var(--soft);font-size:14px;font-weight:700}.chip[aria-pressed=true]{background:var(--field);color:#fff}
+.find{display:block;margin-top:14px;font-size:14px;font-weight:700}.find input{display:block;width:100%;min-height:54px;margin-top:6px;padding:0 20px;border:2px solid var(--brick);border-radius:99px;background:var(--bg);color:var(--ink);font:16px "Noto Sans JP",sans-serif}
+.strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px}.hall .strip img{aspect-ratio:1}.hall .strip{padding:0}.keep{position:absolute;right:12px;top:12px;min-height:44px;padding:0 16px;border-radius:99px;background:var(--moon);color:#2a1712;font-size:14px;font-weight:700}.card{position:relative}.card .hall{height:100%}.none{padding:28px 0}.hall .ttl{padding:16px 110px 12px 20px}.num{display:flex;flex-wrap:wrap;gap:2px 18px;margin-top:8px;color:var(--brick);font-size:18px}
+.foot{position:fixed;z-index:4;inset:auto 0 0;background:var(--bg);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}.foot div{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));max-width:640px;margin:0 auto}.foot button,.foot a{display:grid;place-items:center;align-content:center;gap:2px;min-height:60px;background:none;color:var(--sub);font-size:12px;font-weight:700;text-decoration:none}.foot svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.foot [aria-current=true]{color:var(--brick)}.open .foot{display:none}
 .cards{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
-.hall{display:block;color:inherit;text-decoration:none;background:var(--soft);border-radius:20px;overflow:hidden}.hall img{aspect-ratio:3/2}
+.hall{display:block;color:inherit;text-decoration:none;background:var(--soft);border-radius:20px;overflow:hidden}
 .hall div{padding:18px 20px 22px}.hall h3{font-size:24px;margin:2px 0 8px}.area{color:var(--brick);font-weight:700;font-size:14px}.hall small{display:block;font-size:14px;color:var(--sub);margin-top:10px}
-@media(hover:hover){.hall img{transition:scale .4s}.hall:hover img{scale:1.03}}
+@media(hover:hover){.hall img{transition:scale .4s}.hall:hover h3{text-decoration:underline}}
 </style>
-<section class="sec w"><h2>どんなお店に行きますか</h2><div class="chips" id="chips" role="group" aria-label="絞り込み"></div><div class="cards" id="cards"></div></section>
+<section class="sec w"><h2 id="ttl">お店をさがす</h2><label class="find">駅、店名、したいこと<input id="q" type="search" placeholder="例：三軒茶屋、着席" autocomplete="off"></label><div class="chips" id="chips" role="group" aria-label="絞り込み"></div><div class="cards" id="cards" aria-live="polite"></div></section>
 <style>
 .size{background:var(--moon);color:#2a1712}.rows{display:grid;gap:22px;margin-top:20px}.sz{display:grid;gap:8px 24px;grid-template-columns:minmax(0,220px) minmax(0,1fr);align-items:center}
 .sz b{font-size:30px;font-family:"Zen Maru Gothic",sans-serif;line-height:1.1;display:block}.dots{display:flex;flex-wrap:wrap;gap:6px;max-width:660px}.dots i{width:16px;height:16px;border-radius:50% 50% 5px 5px;background:#a73400}
@@ -55,6 +58,12 @@ button{font:inherit;color:inherit;border:0;cursor:pointer}.chip{min-height:44px;
 <style>
 .dh{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);background:var(--field);color:#fff}.dh img{height:100%;min-height:320px;max-height:560px}.dh>div{padding:32px clamp(20px,4vw,48px);align-self:center}
 .dh h1{font-size:clamp(32px,4.4vw,46px);overflow-wrap:anywhere}.dh .area{color:var(--moon)}.dh .cat{font-weight:700;font-size:18px;margin-top:16px;word-break:auto-phrase}.dh ul{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.dh li{font-size:13px;font-weight:700;padding:4px 14px;border-radius:99px;background:rgb(255 255 255/.18)}
+.gal{position:relative;min-height:0}.gal ul{display:flex;flex-wrap:nowrap;gap:0;margin:0;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.gal ul::-webkit-scrollbar{display:none}.dh .gal li{flex:0 0 100%;padding:0;border-radius:0;background:none;scroll-snap-align:start}.dh>.gal{padding:0;align-self:stretch}
+.gal p{position:absolute;left:0;right:0;bottom:0;padding:30px 20px 12px;font-size:14px;background:linear-gradient(transparent,rgb(18 10 6/.85));pointer-events:none}.gal button{position:absolute;top:calc(50% - 22px);width:44px;height:44px;border-radius:50%;background:rgb(18 10 6/.65);color:#fff;font-size:20px}.gal .pv{left:10px}.gal .nx{right:10px}
+.sum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:var(--moon);color:#2a1712}.sum div{padding:14px 12px;text-align:center;font-size:13px}.sum b{display:block;font-size:17px;line-height:1.35;word-break:auto-phrase}.sum div+div{border-left:1px solid #d9ab10}
+.jump{position:sticky;top:0;z-index:3;background:var(--bg);border-bottom:1px solid var(--line)}.jump div{display:flex;overflow-x:auto;scrollbar-width:none}.jump button{flex:none;min-height:50px;padding:0 16px;background:none;font-weight:700;font-size:15px;color:var(--brick)}.two section{scroll-margin-top:66px}
+.act{position:fixed;z-index:4;inset:auto 0 0;background:var(--bg);border-top:1px solid var(--line);padding:8px 0 calc(8px + env(safe-area-inset-bottom))}.act .w{display:flex;gap:8px;align-items:center}.act button,.act a{min-height:50px;border-radius:14px;font-size:14px;font-weight:700}.act button{flex:1;background:var(--soft);padding:0 6px}.act button[aria-pressed=true]{background:var(--moon);color:#2a1712}.act a{flex:1.6;display:grid;place-items:center;background:var(--field);color:#fff;text-decoration:none}footer{padding-bottom:110px}
+.say{position:fixed;z-index:5;left:50%;translate:-50%;bottom:92px;padding:12px 20px;border-radius:14px;background:var(--ink);color:var(--bg);font-size:14px;width:max-content;max-width:90vw}.q{color:var(--sub)}
 .back{display:inline-flex;align-items:center;min-height:44px;margin:10px 0;font-weight:700;text-decoration:none}
 .two{display:grid;gap:36px 48px;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr))}.two h2{font-size:21px;margin-bottom:10px}
 dl{margin:0}dl div{display:grid;grid-template-columns:7em minmax(0,1fr);gap:12px;padding:11px 0;border-top:1px solid var(--line)}dt{font-weight:700;color:var(--brick);font-size:14px;line-height:28px}dd{margin:0;overflow-wrap:anywhere}
@@ -62,37 +71,68 @@ dl{margin:0}dl div{display:grid;grid-template-columns:7em minmax(0,1fr);gap:12px
 .ph{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}.ph img{aspect-ratio:1;border-radius:16px}.ph figure{margin:0}figcaption{font-size:14px;margin-top:6px}
 .tie{display:block;padding:18px 20px;border-radius:18px;background:var(--moon);color:#2a1712;text-decoration:none}.tie b{display:block;font:900 24px/1.4 "Zen Maru Gothic",sans-serif}.wait{padding:18px 20px;border-radius:18px;border:2px dashed var(--line);color:var(--sub)}
 @media(max-width:760px){.dh{grid-template-columns:minmax(0,1fr)}.dh img{min-height:0;aspect-ratio:4/3}}
-footer{border-top:1px solid var(--line);padding:24px 0 40px;font-size:14px;color:var(--sub)}
+footer{border-top:1px solid var(--line);padding:24px 0 110px;font-size:14px;color:var(--sub)}
 </style>
-<footer><div class="w"><p>デモ版です。お店の情報は2026年12月時点の目安で、公開前に確かめ直します。お出かけの前に、お店の公式サイトをご覧ください。</p><p>写真　撮影：ライブハウス図鑑 編集部</p></div></footer>
+<footer><div class="w"><p>デモ版です。「保存」と「行った」は、この端末にだけ残ります。お店の情報は2026年12月時点の目安で、公開前に確かめ直します。お出かけの前に、お店の公式サイトをご覧ください。</p><p>写真　撮影：ライブハウス図鑑 編集部</p></div></footer>
+<nav class="foot" aria-label="メニュー"><div><button type="button" data-p=""><svg viewBox="0 0 24 24"><path d="M11 4a7 7 0 1 1 0 14 7 7 0 0 1 0-14m5 12 4.500 4.500"/></svg>さがす</button><button type="button" data-p="保存した"><svg viewBox="0 0 24 24"><path d="M6 4h12v16l-6-4-6 4z"/></svg>保存</button><button type="button" data-p="行った"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.200 7-11.500a7 7 0 0 0-14 0C5 14.800 12 21 12 21M9 9.500l2.200 2.200L15 8"/></svg>行った</button><a href="https://artist-zukan.github.io/"><svg viewBox="0 0 24 24"><path d="M9 18V6l10-2v12M9 18a2.500 2.500 0 1 1-5 0 2.500 2.500 0 0 1 5 0m10-2a2.500 2.500 0 1 1-5 0 2.500 2.500 0 0 1 5 0"/></svg>アーティスト</a></div></nav>
+<div class="say" id="say" role="status" hidden></div>
 <script src="halls.js"></script>
 <script>
 {
-const $=i=>document.getElementById(i),H=window.HALLS,img=(p,l)=>`<img src="img/${p[0]}.jpg" alt="${p[1]}"${l?' loading="lazy"':''}>`
-const dl=r=>`<dl>${r.map(([a,b])=>`<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl>`
+const $=i=>document.getElementById(i),H=window.HALLS,CR='撮影：ライブハウス図鑑 編集部'
+const img=(p,l)=>`<img src="img/${p[0]}.jpg" alt="${p[1]}"${l?' loading="lazy"':''}>`
+const dl=r=>`<dl>${r.map(([a,b])=>`<div><dt>${a}</dt><dd>${b||'<span class="q">確認中</span>'}</dd></div>`).join('')}</dl>`
+// 保存と「行った」は、この端末のブラウザにだけ残る
+const mine={save:[],went:[]}
+for(const k in mine)try{const v=JSON.parse(localStorage.getItem('livehouse-'+k));if(Array.isArray(v))mine[k]=v}catch(e){}
+const flip=(k,id)=>{mine[k]=mine[k].includes(id)?mine[k].filter(x=>x!==id):[...mine[k],id];try{localStorage.setItem('livehouse-'+k,JSON.stringify(mine[k]))}catch(e){}}
+let timer;const say=t=>{$('say').textContent=t;$('say').hidden=false;clearTimeout(timer);timer=setTimeout(()=>$('say').hidden=true,2600)}
 let pick='',y=0
-const tags=[...new Set(H.flatMap(h=>h.tags))]
-const list=()=>{
-  $('chips').innerHTML=['',...tags].map(t=>`<button class="chip" type="button" data-t="${t}" aria-pressed="${t===pick}">${t||'すべて'}</button>`).join('')
-  $('cards').innerHTML=H.filter(h=>!pick||h.tags.includes(pick)).map(h=>`<a class="hall" href="#${h.id}">${img(h.photos[h.id==='grapefruit-moon'?1:0])}<div><span class="area">${h.area}（${h.pref}）</span><h3>${h.name}</h3><p>${h.catch}</p><small>${h.walk}</small></div></a>`).join('')
+const tags=[...new Set(H.flatMap(h=>h.tags))],own={'保存した':'save','行った':'went'}
+const norm=t=>t.normalize('NFKC').toLowerCase().replace(/[\u3041-\u3096]/g,c=>String.fromCharCode(c.charCodeAt(0)+96)).replace(/[\s・]/g,'')
+const text=h=>norm([h.name,h.kana,h.area,h.pref,h.address,h.walk,h.look,h.capNote,...h.tags,...h.info.flat(),...h.ties.map(t=>t.name)].join('|'))
+const cards=()=>{
+  const words=$('q').value.split(/\s+/).map(norm).filter(Boolean)
+  const list=H.filter(h=>(!pick||(own[pick]?mine[own[pick]].includes(h.id):h.tags.includes(pick)))&&words.every(w=>text(h).includes(w)))
+  $('cards').innerHTML=list.map(h=>{const on=mine.save.includes(h.id);return `<div class="card"><a class="hall" href="#${h.id}"><div class="ttl"><h3>${h.name}</h3><span class="area">${h.walk}</span></div><div class="strip">${h.photos.map(p=>img(p)).join('')}</div><div><p>${h.catch}</p><p class="num"><b>約${h.cap}人</b><b>${h.price}</b></p><small>${h.tags.join('　')}</small></div></a><button class="keep" type="button" data-id="${h.id}" aria-pressed="${on}" aria-label="${h.name}を保存">${on?'保存済み':'保存'}</button></div>`}).join('')||`<p class="none">${own[pick]&&!words.length?`「${pick}」お店はまだありません。お店のページの下のボタンで残せます。`:'見つかりませんでした。駅名や、ひらがなでも探せます。'}</p>`
 }
-$('chips').onclick=e=>{const b=e.target.closest('button');if(!b)return;pick=b.dataset.t;list();$('chips').querySelector('[aria-pressed=true]').focus()}
+const chips=()=>{$('chips').innerHTML=['',...tags].map(t=>`<button class="chip" type="button" data-t="${t}" aria-pressed="${t===pick}">${t||'すべて'}</button>`).join('');document.querySelectorAll('.foot button').forEach(b=>b.setAttribute('aria-current',(own[pick]?pick:'')===b.dataset.p));$('ttl').textContent=own[pick]?pick+'お店':'お店をさがす'}
+$('chips').onclick=e=>{const b=e.target.closest('button');if(!b)return;pick=b.dataset.t;chips();cards();$('chips').querySelector('[aria-pressed=true]').focus()}
+document.querySelectorAll('.foot button').forEach(b=>b.onclick=()=>{pick=b.dataset.p;$('q').value='';chips();cards();$('ttl').scrollIntoView()})
+$('q').oninput=cards
+$('cards').onclick=e=>{const b=e.target.closest('.keep');if(!b)return;flip('save',b.dataset.id);cards();$('cards').querySelector(`[data-id="${b.dataset.id}"]`)?.focus()}
 $('sizes').innerHTML=H.map(h=>`<div class="sz"><div>${h.name}<b>約${h.cap}人</b></div><div class="dots" role="img" aria-label="約${h.cap}人">${'<i></i>'.repeat(h.cap/5)}</div></div>`).join('')
-const detail=h=>`<section class="dh">${img(h.photos[0])}<div><span class="area">${h.area}（${h.pref}）</span><h1>${h.name}</h1><p>${h.kana}</p><p class="cat">${h.catch}</p><ul>${h.tags.map(t=>`<li>${t}</li>`).join('')}</ul></div></section>
+const map=h=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(h.name+' '+h.address)
+const TAB=[['s-look','どんなところ'],['s-before','行く前に'],['s-way','行きかた'],['s-info','お店の情報'],['s-who','歌った人'],['s-play','出演したい方へ']]
+const detail=h=>`<section class="dh"><div class="gal"><ul tabindex="0" aria-label="写真">${h.photos.map(p=>`<li>${img(p)}</li>`).join('')}</ul><p id="cap"></p><button class="pv" type="button" aria-label="前の写真">‹</button><button class="nx" type="button" aria-label="次の写真">›</button></div><div><span class="area">${h.area}（${h.pref}）</span><h1>${h.name}</h1><p>${h.kana}</p><p class="cat">${h.catch}</p><ul>${h.tags.map(t=>`<li>${t}</li>`).join('')}</ul></div></section>
+<div class="sum"><div>駅から<b>${h.walk.replace(/^.*徒歩/,'徒歩')}</b></div><div>広さ<b>約${h.cap}人</b></div><div>飲みもの<b>${h.price.replace(/^\S+ /,'')}</b></div></div>
+<nav class="jump" aria-label="このページの中"><div class="w">${TAB.map(([i,t])=>`<button type="button" data-go="${i}">${t}</button>`).join('')}</div></nav>
 <div class="w"><a class="back" href="#top">← 一覧へ戻る</a><div class="two" style="padding-bottom:44px">
-<section><h2>どんなところ</h2><p>${h.look}</p><div class="btns">${h.links.map(([n,u],i)=>`<a${i?'':' class="go"'} href="${u}">${n}</a>`).join('')}</div></section>
-<section><h2>行きかた</h2>${dl([['最寄り駅',h.walk],['道順',h.way],['住所',h.address]])}<div class="btns"><a class="go" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(h.name+' '+h.address)}">地図を開く</a></div></section>
-<section><h2>行く前に</h2>${dl([...h.before,['広さ',`約${h.cap}人（${h.capNote}）`],['開店',h.since]])}</section>
-<section><h2>出演したい方へ</h2>${dl([...h.play,['電話',h.tel]])}</section>
-<section><h2>写真で見る</h2><div class="ph">${h.photos.slice(1).map(p=>`<figure>${img(p,1)}<figcaption>${p[1]}</figcaption></figure>`).join('')}</div><p class="cred" style="margin-top:8px">撮影：ライブハウス図鑑 編集部</p></section>
-<section><h2>ここで歌った人</h2>${h.ties.map(t=>`<a class="tie" href="${t.url}">${t.date}<b>${t.name}</b>${t.title}<br>アーティスト図鑑で見る →</a>`).join('')||'<p class="wait">準備中です。アーティスト図鑑の人とつながります。</p>'}
-<h2 style="margin-top:32px">編集部の推しのひとこと</h2><p class="wait">準備中です。行った人の感想がここに入ります。</p><p class="cred" style="margin-top:14px">確かめているところ：${h.todo.join('、')}</p></section>
-</div></div>`
+<section id="s-look"><h2>どんなところ</h2><p>${h.look}</p><h2 style="margin-top:28px">編集部の推しのひとこと</h2><p class="wait">準備中です。行った人の感想がここに入ります。</p></section>
+<section id="s-before"><h2>行く前に</h2>${dl([...h.before,['広さ',`約${h.cap}人（${h.capNote}）`]])}</section>
+<section id="s-way"><h2>行きかた</h2>${dl([['最寄り駅',h.walk],['道順',h.way],['住所',h.address]])}<div class="btns"><a class="go" href="${map(h)}">地図を開く</a></div></section>
+<section id="s-info"><h2>お店の情報</h2>${dl([['電話',h.tel],...h.info])}<div class="btns">${h.links.map(([n,u])=>`<a href="${u}">${n}</a>`).join('')}</div><p class="cred" style="margin-top:14px">2026年12月27日に調べた内容です。確かめ直すところ：${h.todo.join('、')}</p></section>
+<section id="s-who"><h2>ここで歌った人</h2>${h.ties.map(t=>`<a class="tie" href="${t.url}">${t.date}<b>${t.name}</b>${t.title}<br>アーティスト図鑑で見る →</a>`).join('')||'<p class="wait">準備中です。アーティスト図鑑の人とつながります。</p>'}</section>
+<section id="s-play"><h2>出演したい方へ</h2>${dl([...h.play,['電話',h.tel]])}</section>
+</div></div>
+<div class="act"><div class="w"><button type="button" data-k="went"></button><button type="button" data-k="save"></button><button type="button" id="copy">コピー</button><a href="${h.plan[1]}">${h.plan[0]}</a></div></div>`
+const wire=h=>{
+  const D=$('detail'),ul=D.querySelector('.gal ul'),n=h.photos.length,at=()=>Math.round(ul.scrollLeft/ul.clientWidth)
+  const cap=()=>{const i=at();$('cap').textContent=`${i+1}/${n}　${h.photos[i][1]}　${CR}`;D.querySelector('.pv').hidden=i===0;D.querySelector('.nx').hidden=i===n-1}
+  const go=d=>ul.scrollTo({left:(at()+d)*ul.clientWidth,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})
+  ul.onscroll=cap;D.querySelector('.pv').onclick=()=>go(-1);D.querySelector('.nx').onclick=()=>go(1)
+  ul.onkeydown=e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(d){e.preventDefault();go(d)}};cap()
+  D.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>$(b.dataset.go).scrollIntoView())
+  const paint=()=>D.querySelectorAll('[data-k]').forEach(b=>{const on=mine[b.dataset.k].includes(h.id);b.setAttribute('aria-pressed',on);b.textContent={went:on?'行った ✓':'行った',save:on?'保存済み':'保存'}[b.dataset.k]})
+  D.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{flip(b.dataset.k,h.id);paint()});paint()
+  $('copy').onclick=async()=>{try{await navigator.clipboard.writeText(`${h.name}（${h.area}）\n${h.address}\n${map(h)}`);say('店名、住所、地図をコピーしました')}catch(e){say('コピーできませんでした。住所を長押しして選んでください')}}
+}
 const show=()=>{const h=H.find(x=>'#'+x.id===location.hash),was=!$('home').hidden
   if(h&&was)y=scrollY
-  $('home').hidden=!!h;$('detail').hidden=!h;$('detail').innerHTML=h?detail(h):''
+  $('home').hidden=!!h;$('detail').hidden=!h;$('detail').innerHTML=h?detail(h):'';document.body.classList.toggle('open',!!h)
+  if(h)wire(h);else cards()
   document.title=(h?h.name+' | ':'')+'ライブハウス図鑑（デモ）';scrollTo(0,h?0:was?0:y)}
-list();addEventListener('hashchange',show);show()
+chips();cards();addEventListener('hashchange',show);show()
 }
 </script>
 </body>
