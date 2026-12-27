@@ -104,5 +104,49 @@
    "url": "https://katesikora.bandcamp.com/"
   }
  ],
- "updated": "2026-12-27"
+ "updated": "2026-12-27",
+ "tracks": {
+  "1440043563": [
+   "The Hundreds",
+   "Ice Fishing",
+   "Asphalt Ghost",
+   "雪の下 (Under the Snow)",
+   "Broken Horse",
+   "Cloud",
+   "Never Be Sung",
+   "Out to Sea",
+   "Figure",
+   "The New Year"
+  ],
+  "1438535088": [
+   "Time Machine",
+   "Dusty Tables",
+   "Stuck",
+   "Satosan",
+   "Boy With a Bird Leg",
+   "Mountains",
+   "Small Bones",
+   "Cocoon",
+   "Sailboat",
+   "Birthday Card",
+   "Circle in a Rectangle"
+  ],
+  "76891443": [
+   "10 Hours",
+   "Usually",
+   "Down",
+   "Swallowed By the Ocean",
+   "The Parade",
+   "Leaving Shore",
+   "Queen Anne",
+   "Venus",
+   "Wonderful Princess",
+   "Window Reflection"
+  ]
+ },
+ "album_names": {
+  "1440043563": "",
+  "1438535088": "",
+  "76891443": ""
+ }
 }

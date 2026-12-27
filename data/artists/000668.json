@@ -12,16 +12,59 @@
  "added": "2026-12-27",
  "releases": [
   {
+   "title": "中央快速ハミングバード(ケンカイヨシのエーイ↑ReMix)",
+   "kind": "Single",
+   "date": "2020-03-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%B8%AD%E5%A4%AE%E5%BF%AB%E9%80%9F%E3%83%8F%E3%83%9F%E3%83%B3%E3%82%B0%E3%83%90%E3%83%BC%E3%83%89-%E3%82%B1%E3%83%B3%E3%82%AB%E3%82%A4%E3%83%A8%E3%82%B7%E3%81%AE%E3%82%A8%E3%83%BC%E3%82%A4-remix-single/1502661360"
+    }
+   ]
+  },
+  {
    "title": "大石元年",
    "kind": "Album",
    "date": "2019-04-24",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%A7%E7%9F%B3%E5%85%83%E5%B9%B4/1458681837"
+    }
+   ]
+  },
+  {
+   "title": "東京LOvE STORY",
+   "kind": "Single",
+   "date": "2017-07-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%9D%B1%E4%BA%AClove-story-single/1255386585"
+    }
+   ]
   },
   {
    "title": "またたびセンチメンタル",
    "kind": "Album",
    "date": "2016-02-03",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%BE%E3%81%9F%E3%81%9F%E3%81%B3%E3%82%BB%E3%83%B3%E3%83%81%E3%83%A1%E3%83%B3%E3%82%BF%E3%83%AB/1077226171"
+    }
+   ]
+  },
+  {
+   "title": "魔法少女りのタソ☆彡",
+   "kind": "EP",
+   "date": "2014-11-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%AD%94%E6%B3%95%E5%B0%91%E5%A5%B3%E3%82%8A%E3%81%AE%E3%82%BF%E3%82%BD-%E5%BD%A1-ep/945355764"
+    }
+   ]
   }
  ],
  "links": [
@@ -46,9 +89,70 @@
    "url": "https://www.youtube.com/@tasotokyo"
   },
   {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/945355766"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E7%9F%B3%E7%90%86%E4%B9%83"
   }
  ],
- "updated": "2026-12-27"
+ "updated": "2026-12-27",
+ "apple_tried": "2026-12-27",
+ "apple_ids": [
+  945355766
+ ],
+ "tracks": {
+  "1502661360": [
+   "中央快速ハミングバード(ケンカイヨシのエーイ↑ReMix)"
+  ],
+  "1458681837": [
+   "無音から。",
+   "中央快速ハミングバード〜元祖〜",
+   "夢追いかけろ!旅",
+   "桃どんぶりー",
+   "淡い夢ロディ",
+   "プロ奢ラレヤー",
+   "仮想人生",
+   "ミカヅキ",
+   "バンドマンの女",
+   "サクラ〜ウクレレ弾き語り〜",
+   "今夜はHearty Party"
+  ],
+  "1255386585": [
+   "東京LOvE STORY",
+   "マイケル一族の数奇な人生",
+   "桜並木"
+  ],
+  "1077226171": [
+   "北海道のキャバクラ",
+   "にゃんにゃん",
+   "チャイム",
+   "ドーテイスーサイド",
+   "yummy!",
+   "大森海岸",
+   "魔王",
+   "ハイウェイキャッツ",
+   "センチメンタルじゃあね",
+   "yesの3択",
+   "marry",
+   "アイム・ロスト・サーバー"
+  ],
+  "945355764": [
+   "中央快速ハミングバード",
+   "男子禁制ラブレター",
+   "CHUKAMAN",
+   "マリコの不条理",
+   "やさしさ",
+   "魔法使いあたし。"
+  ]
+ },
+ "album_names": {
+  "1502661360": "中央快速ハミングバード(ケンカイヨシのエーイ↑ReMix)",
+  "1458681837": "大石元年",
+  "1255386585": "東京LOvE STORY",
+  "1077226171": "またたびセンチメンタル",
+  "945355764": "魔法少女りのタソ☆彡"
+ },
+ "deezer_tried": "2026-12-27"
 }

@@ -40,8 +40,16 @@
   {
    "type": "x",
    "url": "https://x.com/masaki_nomiyama"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/1709907"
   }
  ],
  "updated": "2026-12-27",
- "apple_tried": "2026-12-27"
+ "apple_tried": "2026-12-27",
+ "deezer_tried": "2026-12-27",
+ "deezer_id": 1709907,
+ "jp_titles": {},
+ "icon": ""
 }

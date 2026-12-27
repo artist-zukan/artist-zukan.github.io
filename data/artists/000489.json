@@ -26,7 +26,74 @@
  "name": "北村瞳",
  "kana": "きたむら ひとみ",
  "pref": "富山県",
- "releases": [],
+ "releases": [
+  {
+   "title": "Ubugoe",
+   "kind": "EP",
+   "date": "2025-12-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ubugoe-ep/1863857799"
+    }
+   ]
+  },
+  {
+   "title": "The Way Home for You and Me",
+   "kind": "EP",
+   "date": "2025-12-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-way-home-for-you-and-me-ep/1863908275"
+    }
+   ]
+  },
+  {
+   "title": "kitchen",
+   "kind": "EP",
+   "date": "2016-10-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kitchen-ep/1164746152"
+    }
+   ]
+  },
+  {
+   "title": "Evergreen",
+   "kind": "EP",
+   "date": "2016-10-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/evergreen-ep/1164752760"
+    }
+   ]
+  },
+  {
+   "title": "第2ボタン",
+   "kind": "Single",
+   "date": "2015-03-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%AC%AC2%E3%83%9C%E3%82%BF%E3%83%B3-single/967856794"
+    }
+   ]
+  },
+  {
+   "title": "Meet You",
+   "kind": "EP",
+   "date": "2013-12-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/meet-you-ep/770590243"
+    }
+   ]
+  }
+ ],
  "links": [
   {
    "type": "official",
@@ -39,8 +106,73 @@
   {
    "type": "youtube",
    "url": "https://www.youtube.com/channel/UCsqQxu5tS9phNPgw9W-Eymw"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/770590253"
   }
  ],
- "updated": "2026-12-23",
- "deezer_tried": "2026-12-18"
+ "updated": "2026-12-27",
+ "deezer_tried": "2026-12-18",
+ "works": [
+  "産声",
+  "あなたと私の帰り道",
+  "Evergreen",
+  "Meet You"
+ ],
+ "apple_ids": [
+  770590253
+ ],
+ "tracks": {
+  "1863857799": [
+   "パステル",
+   "デオドラントサマー",
+   "巻き爪",
+   "かわいそうな私",
+   "妄想カフェテラス",
+   "産声"
+  ],
+  "1863908275": [
+   "あたらしいうた",
+   "優しい未来",
+   "類は友を呼ぶ",
+   "大きな窓",
+   "一番星"
+  ],
+  "1164746152": [
+   "2017",
+   "オレンジ",
+   "キッチン",
+   "こんぷれっくす",
+   "じゃがいも",
+   "本当に私のことが好きなら"
+  ],
+  "1164752760": [
+   "奇跡の日",
+   "くつずれ",
+   "七つの星",
+   "モクレン",
+   "Yes!!",
+   "エバーグリーン"
+  ],
+  "967856794": [
+   "第2ボタン"
+  ],
+  "770590243": [
+   "Side B",
+   "すいはんきのうた",
+   "ネムレナイヨル",
+   "コインランドリー",
+   "泡と消えた夏",
+   "home"
+  ]
+ },
+ "album_names": {
+  "1863857799": "産声",
+  "1863908275": "あなたと私の帰り道",
+  "1164746152": "",
+  "1164752760": "",
+  "967856794": "第2ボタン",
+  "770590243": ""
+ }
 }

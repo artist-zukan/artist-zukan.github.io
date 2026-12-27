@@ -36,6 +36,16 @@
    "links": []
   }
  ],
- "links": [],
- "updated": "2026-12-27"
+ "links": [
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/2529451"
+  }
+ ],
+ "updated": "2026-12-27",
+ "apple_tried": "2026-12-27",
+ "deezer_tried": "2026-12-27",
+ "deezer_id": 2529451,
+ "jp_titles": {},
+ "icon": "https://cdn-images.dzcdn.net/images/artist/197dbe719132a198f1cb37e9f41e37ee/250x250-000000-80-0-0.jpg"
 }

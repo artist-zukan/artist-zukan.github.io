@@ -26,10 +26,18 @@
  ],
  "links": [
   {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/5173333"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E5%90%89%E7%94%B0%E6%94%BF%E7%BE%8E"
   }
  ],
  "updated": "2026-12-27",
- "apple_tried": "2026-12-27"
+ "apple_tried": "2026-12-27",
+ "deezer_tried": "2026-12-27",
+ "deezer_id": 5173333,
+ "jp_titles": {},
+ "icon": "https://cdn-images.dzcdn.net/images/artist/80a640a687db5650efe9e5d6fb6e75d6/250x250-000000-80-0-0.jpg"
 }

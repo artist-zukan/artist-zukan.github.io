@@ -232,6 +232,10 @@
    "url": "http://www.interq.or.jp/www-user/kurenai/"
   },
   {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/0QrEIr0EX8tNerGQZ5hWZJ"
+  },
+  {
    "type": "deezer",
    "url": "https://www.deezer.com/artist/69402302"
   },
@@ -240,7 +244,7 @@
    "url": "https://ja.wikipedia.org/wiki/%E5%8F%8B%E5%B7%9D%E3%82%AB%E3%82%BA%E3%82%AD"
   }
  ],
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "deezer_id": 69402302,
  "jp_titles": {
   "1978-08-15": "俺の裡で鳴り止まない詩～中原中也作品集"
@@ -254,5 +258,14 @@
  },
  "credit_ids": {},
  "credits_tried": "2026-12-17",
- "deezer_tried": "2026-12-17"
+ "deezer_tried": "2026-12-17",
+ "submitted_links": [
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/0QrEIr0EX8tNerGQZ5hWZJ"
+  }
+ ],
+ "fixed": {
+  "name": "友川カズキ"
+ }
 }

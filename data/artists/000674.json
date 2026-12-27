@@ -19,6 +19,21 @@
     {
      "type": "bandcamp",
      "url": "https://kiyoshi1031.bandcamp.com/album/7"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/7/1846520265"
+    }
+   ]
+  },
+  {
+   "title": "Seitansai \"Oretachino Kiyoshi\"",
+   "kind": "Album",
+   "date": "2024-06-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/seitansai-oretachino-kiyoshi/1846521007"
     }
    ]
   },
@@ -133,6 +148,17 @@
    ]
   },
   {
+   "title": "Kiyoshi (2018 Remastered)",
+   "kind": "Album",
+   "date": "2016-09-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kiyoshi-2018-remastered/1846771940"
+    }
+   ]
+  },
+  {
    "title": "KIYOSHI",
    "kind": "Album",
    "date": "2016-09-17",
@@ -175,9 +201,75 @@
    "url": "https://open.spotify.com/artist/1Jc3qKmL6dFnTDTPVtmMNz"
   },
   {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1438462384"
+  },
+  {
    "type": "bandcamp",
    "url": "https://kiyoshi1031.bandcamp.com/"
   }
  ],
- "updated": "2026-12-27"
+ "updated": "2026-12-27",
+ "apple_tried": "2026-12-27",
+ "apple_ids": [
+  1438462384
+ ],
+ "tracks": {
+  "1846520265": [
+   "Alright",
+   "Ta Ta Ta Ra Ta",
+   "Crossroad",
+   "Merry-Go-Round",
+   "Here We Go Again",
+   "If",
+   "F.Y.B."
+  ],
+  "1846521007": [
+   "Hero (Live)",
+   "Dance Darling Dance (Live)",
+   "Celebrate? (Live)",
+   "Nasty (Live)",
+   "Sign (Live)",
+   "Frustration (Live)",
+   "Mirror (Live)",
+   "The Sun (Live)",
+   "Pride (Live)",
+   "Go For It (Live)",
+   "Gone (Live)",
+   "Hi-Ho (Live)",
+   "Glorious Days (Live)",
+   "Eye (Live)",
+   "Little King (Live)",
+   "A Whole New World (Live)"
+  ],
+  "1598957244": [],
+  "1535012376": [],
+  "1552701515": [],
+  "1484526801": [],
+  "1488834699": [],
+  "1488372180": [],
+  "1846771940": [
+   "SOLO (2018 Remastered)",
+   "Knock It Off (2018 Remastered)",
+   "Celebrate? (2018 Remastered)",
+   "Time Machine (2018 Remastered)",
+   "NETA (2018 Remastered)",
+   "The Sun (2018 Remastered)",
+   "A Whole New World (2018 Remastered)",
+   "Call My Name (2018 Remastered)",
+   "JAM (2018 Remastered)",
+   "Dizzy Day (2018 Remastered)"
+  ]
+ },
+ "album_names": {
+  "1846520265": "",
+  "1846521007": "",
+  "1598957244": "",
+  "1535012376": "",
+  "1552701515": "",
+  "1484526801": "",
+  "1488834699": "",
+  "1488372180": "",
+  "1846771940": ""
+ }
 }

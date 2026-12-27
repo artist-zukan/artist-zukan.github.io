@@ -12,10 +12,136 @@
  "added": "2026-12-27",
  "releases": [
   {
+   "title": "In the End",
+   "kind": "Single",
+   "date": "2023-03-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/in-the-end-single/1670726311"
+    }
+   ]
+  },
+  {
+   "title": "風の街",
+   "kind": "Single",
+   "date": "2021-07-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%A2%A8%E3%81%AE%E8%A1%97-single/1575373786"
+    }
+   ]
+  },
+  {
+   "title": "答え合わせ",
+   "kind": "Single",
+   "date": "2021-06-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%AD%94%E3%81%88%E5%90%88%E3%82%8F%E3%81%9B-single/1571876779"
+    }
+   ]
+  },
+  {
+   "title": "Colors of Life",
+   "kind": "EP",
+   "date": "2007-12-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/colors-of-life-ep/269442890"
+    }
+   ]
+  },
+  {
+   "title": "Day By Day",
+   "kind": "Single",
+   "date": "2006-02-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/day-by-day-single/273748760"
+    }
+   ]
+  },
+  {
+   "title": "far away",
+   "kind": "EP",
+   "date": "2004-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/far-away-ep/273824288"
+    }
+   ]
+  },
+  {
+   "title": "believe",
+   "kind": "Single",
+   "date": "2004-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/believe-single/273748741"
+    }
+   ]
+  },
+  {
+   "title": "INDEPENDENT",
+   "kind": "Album",
+   "date": "2004-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/independent/273824379"
+    }
+   ]
+  },
+  {
    "title": "Inside My Heart",
    "kind": "Album",
    "date": "2003-07-02",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/inside-my-heart/273748401"
+    }
+   ]
+  },
+  {
+   "title": "君が好きだから...",
+   "kind": "EP",
+   "date": "2003-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%90%9B%E3%81%8C%E5%A5%BD%E3%81%8D%E3%81%A0%E3%81%8B%E3%82%89-ep/272994363"
+    }
+   ]
+  },
+  {
+   "title": "いつか君が",
+   "kind": "EP",
+   "date": "2003-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%84%E3%81%A4%E3%81%8B%E5%90%9B%E3%81%8C-ep/272993679"
+    }
+   ]
+  },
+  {
+   "title": "Always",
+   "kind": "EP",
+   "date": "2003-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/always-ep/272994826"
+    }
+   ]
   }
  ],
  "links": [
@@ -26,7 +152,111 @@
   {
    "type": "facebook",
    "url": "https://www.facebook.com/bayfmpbm"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/254656428"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/1392854"
   }
  ],
- "updated": "2026-12-27"
+ "updated": "2026-12-27",
+ "apple_tried": "2026-12-27",
+ "apple_ids": [
+  254656428
+ ],
+ "tracks": {
+  "1670726311": [
+   "なんだかんだ",
+   "追憶"
+  ],
+  "1575373786": [
+   "風の街"
+  ],
+  "1571876779": [
+   "答え合わせ"
+  ],
+  "269442890": [
+   "Believe In Love",
+   "Key of Love",
+   "Magic",
+   "Addiction",
+   "ワンダフルデイズ"
+  ],
+  "273748760": [
+   "Day By Day",
+   "Over"
+  ],
+  "273824288": [
+   "far away",
+   "風",
+   "circle of Love"
+  ],
+  "273748741": [
+   "believe",
+   "小さな手"
+  ],
+  "273824379": [
+   "風",
+   "believe",
+   "満ちてく月",
+   "Shinin'days",
+   "このまま遠くへ",
+   "Silence",
+   "far away",
+   "Interlude ~and the Birds Start Singing~",
+   "君が好きだから...",
+   "beyond",
+   "My Dear",
+   "far Away(NS BATUCADA VOCAL MIX)"
+  ],
+  "273748401": [
+   "Timeless",
+   "Always",
+   "記憶",
+   "Wonder",
+   "小さな世界",
+   "Joy",
+   "Eternal",
+   "blow up",
+   "いつか君が",
+   "寄り添うように...",
+   "Always(piano mix)"
+  ],
+  "272994363": [
+   "君が好きだから・・・",
+   "Joy -a Closer Mix-",
+   "Silence"
+  ],
+  "272993679": [
+   "いつか君が",
+   "小さな世界",
+   "Re-wind"
+  ],
+  "272994826": [
+   "Always",
+   "Close to You",
+   "Always(sweet mix)"
+  ]
+ },
+ "album_names": {
+  "1670726311": "なんだかんだ",
+  "1575373786": "風の街",
+  "1571876779": "答え合わせ",
+  "269442890": "",
+  "273748760": "",
+  "273824288": "",
+  "273748741": "",
+  "273824379": "",
+  "273748401": "",
+  "272994363": "君が好きだから...",
+  "272993679": "いつか君が",
+  "272994826": ""
+ },
+ "deezer_tried": "2026-12-27",
+ "deezer_id": 1392854,
+ "jp_titles": {},
+ "icon": "https://cdn-images.dzcdn.net/images/artist/6148f9ce1549b4536c271d21a433355c/250x250-000000-80-0-0.jpg"
 }
