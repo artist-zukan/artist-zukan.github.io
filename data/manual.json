@@ -2654,7 +2654,8 @@
   ],
   "links": [
    "https://x.com/suzuhensin",
-   "https://twitcasting.tv/suzuhensin"
+   "https://twitcasting.tv/suzuhensin",
+   "https://music.apple.com/jp/artist/1436398242"
   ],
   "works": []
  },
@@ -2844,7 +2845,15 @@
   "id": 148,
   "name": "菅井えり",
   "links": [
-   "https://open.spotify.com/artist/5TW9ul8knLPybOPOX1o0NS"
+   "https://open.spotify.com/artist/5TW9ul8knLPybOPOX1o0NS",
+   "https://open.spotify.com/artist/0ZT9Q3a7okZeJm22Dlyc8m"
+  ]
+ },
+ {
+  "id": 165,
+  "name": "桜井和寿",
+  "links": [
+   "https://open.spotify.com/artist/4zDHk92mbBkXMT6QIisUvN"
   ]
  }
 ]
