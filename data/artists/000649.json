@@ -12,6 +12,10 @@
   {
    "type": "linkfire",
    "url": "https://lnk.to/UtawaNamidadeDekiteiru_irihiakane"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/277586968"
   }
  ],
  "fixed": {
@@ -20,7 +24,151 @@
  },
  "name": "入日茜",
  "kana": "いりひ あかね",
- "releases": [],
+ "releases": [
+  {
+   "title": "Everyone Is an Artist!",
+   "kind": "Single",
+   "date": "2023-12-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/everyone-is-an-artist-single/1720911192"
+    }
+   ]
+  },
+  {
+   "title": "Uta wa Namida de Dekiteiru",
+   "kind": "Album",
+   "date": "2023-01-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/uta-wa-namida-de-dekiteiru/1673669278"
+    }
+   ]
+  },
+  {
+   "title": "Hoshizora no Christmas",
+   "kind": "Single",
+   "date": "2022-12-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hoshizora-no-christmas-single/1658253421"
+    }
+   ]
+  },
+  {
+   "title": "花火",
+   "kind": "Single",
+   "date": "2021-08-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%8A%B1%E7%81%AB-single/1581709195"
+    }
+   ]
+  },
+  {
+   "title": "福の咲くまち",
+   "kind": "Single",
+   "date": "2021-05-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%A6%8F%E3%81%AE%E5%92%B2%E3%81%8F%E3%81%BE%E3%81%A1-single/1569034978"
+    }
+   ]
+  },
+  {
+   "title": "蒼い残像",
+   "kind": "Single",
+   "date": "2020-08-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%92%BC%E3%81%84%E6%AE%8B%E5%83%8F-single/1526929751"
+    }
+   ]
+  },
+  {
+   "title": "晩夏",
+   "kind": "Single",
+   "date": "2020-08-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%99%A9%E5%A4%8F-single/1526116605"
+    }
+   ]
+  },
+  {
+   "title": "赤い傘",
+   "kind": "Single",
+   "date": "2019-06-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%B5%A4%E3%81%84%E5%82%98-single/1466672509"
+    }
+   ]
+  },
+  {
+   "title": "best scenes",
+   "kind": "EP",
+   "date": "2018-05-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/best-scenes-ep/1375425247"
+    }
+   ]
+  },
+  {
+   "title": "Soshite.kono Tobira wo Akeru no ha Watashi",
+   "kind": "Album",
+   "date": "2014-05-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/soshite-kono-tobira-wo-akeru-no-ha-watashi/1560129263"
+    }
+   ]
+  },
+  {
+   "title": "ANO SORA NI AITAI",
+   "kind": "Album",
+   "date": "2008-03-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ano-sora-ni-aitai/1560129798"
+    }
+   ]
+  },
+  {
+   "title": "魂のうた",
+   "kind": "Album",
+   "date": "2004-09-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%AD%82%E3%81%AE%E3%81%86%E3%81%9F/190148483"
+    }
+   ]
+  },
+  {
+   "title": "Cocktail / 入日茜",
+   "kind": "EP",
+   "date": "2002-12-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cocktail-%E5%85%A5%E6%97%A5%E8%8C%9C-ep/6808119298"
+    }
+   ]
+  }
+ ],
  "links": [
   {
    "type": "linkfire",
@@ -29,8 +177,126 @@
   {
    "type": "x",
    "url": "https://x.com/irihiakane"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/277586968"
   }
  ],
- "updated": "2026-12-26",
- "deezer_tried": "2026-12-26"
+ "updated": "2026-12-28",
+ "deezer_tried": "2026-12-26",
+ "works": [
+  "魂のうた",
+  "マクトゥーブ～風のうた～",
+  "星空のクリスマス",
+  "スタートライン"
+ ],
+ "tracks": {
+  "1720911192": [
+   "誰もがアーティスト!"
+  ],
+  "1673669278": [
+   "星空を見上げて",
+   "マクトゥーブ～風のうた～",
+   "月と恋文",
+   "霜月",
+   "星空のクリスマス",
+   "エピローグ",
+   "家族記念日",
+   "Little Wing",
+   "仮面男(Ballad ver.)",
+   "星空を見上げて(Piano Instrumental ver.)"
+  ],
+  "1658253421": [
+   "星空のクリスマス"
+  ],
+  "1581709195": [
+   "花火"
+  ],
+  "1569034978": [
+   "福の咲くまち"
+  ],
+  "1526929751": [
+   "蒼い残像"
+  ],
+  "1526116605": [
+   "晩夏"
+  ],
+  "1466672509": [
+   "赤い傘"
+  ],
+  "1375425247": [
+   "斜陽",
+   "二十歳の憧憬 (Album ver.)",
+   "私らしく笑って",
+   "エンジェルロード (Complete ver.)",
+   "ありがとう (A cappella ver.)"
+  ],
+  "1560129263": [
+   "あなたの夢をきかせて",
+   "スタートライン",
+   "時のほとり",
+   "rain",
+   "エルピスの涙",
+   "ママの背中",
+   "もっと言葉で",
+   "さよならクリスマス",
+   "ナイナイナイ!",
+   "夜のワルツ",
+   "ありがとう"
+  ],
+  "1560129798": [
+   "清廉の空",
+   "レクイエムが聴こえる",
+   "仮面男",
+   "手紙",
+   "大人になったら",
+   "骨なしヴァランタン",
+   "幸せのようなもの",
+   "春待ち列車",
+   "Tears on Earth",
+   "光射す家",
+   "紗幕",
+   "エピローグ～春～",
+   "ロンドン"
+  ],
+  "190148483": [
+   "魂のうた",
+   "僕のヒーロー",
+   "シルエット",
+   "哀しみのピアノフォルテ",
+   "真夜中の猫",
+   "檸檬",
+   "雨の日は",
+   "痛み",
+   "凪の季節",
+   "イルカのテーマ 〜動〜",
+   "イルカのテーマ 〜静〜",
+   "テーマ 〜故郷〜",
+   "すれ違い",
+   "テーマ 〜母〜",
+   "悠久の海へ"
+  ],
+  "6808119298": [
+   "白い部屋",
+   "別れの情景",
+   "羽",
+   "リリィ"
+  ]
+ },
+ "album_names": {
+  "1720911192": "誰もがアーティスト!",
+  "1673669278": "歌は涙でできている",
+  "1658253421": "星空のクリスマス",
+  "1581709195": "花火",
+  "1569034978": "福の咲くまち",
+  "1526929751": "蒼い残像",
+  "1526116605": "晩夏",
+  "1466672509": "赤い傘",
+  "1375425247": "",
+  "1560129263": "そして、この扉をあけるのは私",
+  "1560129798": "あの空に会いたい",
+  "190148483": "魂のうた",
+  "6808119298": "Cocktail / 入日茜"
+ }
 }

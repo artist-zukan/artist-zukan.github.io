@@ -12,16 +12,104 @@
  "added": "2026-12-16",
  "releases": [
   {
+   "title": "FREE-UKES (14 tracks)",
+   "kind": "Album",
+   "date": "2022-08-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/free-ukes-14-tracks/1635465443"
+    }
+   ]
+  },
+  {
    "title": "101曲桃鉄大行進 ～桃太郎電鉄オリジナル・サウンドトラック～",
    "kind": "Album",
    "date": "2010-01-20",
    "links": []
   },
   {
+   "title": "Kuchibue to Ukulele 2(feat. Naoto Takenaka & Kimiko Wakiyama)",
+   "kind": "Album",
+   "date": "2008-04-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kuchibue-to-ukulele-2-feat-naoto-takenaka-kimiko-wakiyama/1490536927"
+    }
+   ]
+  },
+  {
+   "title": "Watashi no Aozora~My Blue Heaven~ (feat. Konishiki)",
+   "kind": "EP",
+   "date": "2002-07-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/watashi-no-aozora-my-blue-heaven-feat-konishiki-ep/1490523953"
+    }
+   ]
+  },
+  {
+   "title": "World Hits!? of Southern All Stars",
+   "kind": "Album",
+   "date": "2001-10-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/world-hits-of-southern-all-stars/1490523195"
+    }
+   ]
+  },
+  {
+   "title": "Hotel Pacific (Meets Takuji Aoyagi feat. Leyona)",
+   "kind": "EP",
+   "date": "2001-10-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hotel-pacific-meets-takuji-aoyagi-feat-leyona-ep/1490524098"
+    }
+   ]
+  },
+  {
+   "title": "Kuchibue To Ukulele (feat. Naoto Takenaka)",
+   "kind": "EP",
+   "date": "2000-11-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kuchibue-to-ukulele-feat-naoto-takenaka-ep/1490523074"
+    }
+   ]
+  },
+  {
    "title": "桃太郎電鉄～SOKOZIKARA～",
    "kind": "Album",
    "date": "1999-12-08",
    "links": []
+  },
+  {
+   "title": "Ukulele Calendar",
+   "kind": "Album",
+   "date": "1997-06-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ukulele-calendar/1490523009"
+    }
+   ]
+  },
+  {
+   "title": "Sakin",
+   "kind": "Album",
+   "date": "1986-02-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sakin/1490522668"
+    }
+   ]
   },
   {
    "title": "砂金",
@@ -36,11 +124,19 @@
    "url": "http://www.nofofon.com/yunomi/"
   },
   {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/6Jk7TwtrWd07Hc8Gj41F8n"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/274633250"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E9%96%A2%E5%8F%A3%E5%92%8C%E4%B9%8B"
   }
  ],
- "updated": "2026-12-20",
+ "updated": "2026-12-28",
  "deezer_tried": "2026-12-16",
  "apple_tried": "2026-12-17",
  "bands": [
@@ -408,5 +504,119 @@
   "関口和之": "127c08fc-f134-4e95-a982-79ffb87e54da",
   "篠原ともえ": "91237381-dc3a-45dc-9248-5a84d8dac081"
  },
- "credits_tried": "2026-12-18"
+ "credits_tried": "2026-12-18",
+ "submitted_links": [
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/6Jk7TwtrWd07Hc8Gj41F8n"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/274633250"
+  }
+ ],
+ "fixed": {
+  "name": "関口和之"
+ },
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051744a39d2cb0fe29a6c4799c86c",
+ "tracks": {
+  "1635465443": [
+   "宝船来航",
+   "パパの手 feat. 高木ブー",
+   "恋する第三京浜",
+   "空の下、星の上 feat. 荻野目洋子",
+   "LOVE AFFAIR～秘密のデート～",
+   "<June> 悲しき雨音 (Rhythm Of The Rain)",
+   "BITTERSWEET SAMBA feat. 竹中直人",
+   "LOVE feat. 竹中直人",
+   "涙のキッス",
+   "HOTEL PACIFIC",
+   "海へ行こう～ukulele picnic～ feat. KONISHIKI",
+   "THERE MUST BE AN ANGEL (PLAYING WITH MY HEART)",
+   "幸せの黄色いリボン feat. 竹中直人 & 分山貴美子",
+   "TAHITI"
+  ],
+  "1490536927": [
+   "アズ・ティアーズ・ゴー・バイ(feat. 竹中直人 & 分山貴美子)",
+   "ヴィーナス",
+   "幸せの黄色いリボン",
+   "夏の日の恋",
+   "ぼくの伯父さん",
+   "蘇州夜曲",
+   "カーマは気まぐれ",
+   "アズ・ティアーズ・ゴー・バイ",
+   "La Mer(feat. 竹中直人 & 分山貴美子)"
+  ],
+  "1490523953": [
+   "私の青空~MY BLUE HEAVEN~ (feat. KONISHIKI)",
+   "海へ行こう~ukulele picnic~ (feat. KONISHIKI)",
+   "MY BLUE HEAVEN (NOFOFON VILLAGE DUB <KAMA AINA MIX>)",
+   "BRAZIL(live in SHIBUYA-AX 2001.11.27)",
+   "MY BLUE HEAVEN (still echo) [feat. KONISHIKI]"
+  ],
+  "1490523195": [
+   "<Overture> 涙のキッス(a cappella)",
+   "ミス・ブランニュー・デイ(MISS BRAND",
+   "Ya Ya(あの時代を忘れない)",
+   "HOTEL PACIFIC(meets 青柳拓次 feat. 玲葉奈)",
+   "愛の言霊 ~Spiritual Message~",
+   "涙のキッス",
+   "みんなのうた",
+   "希望の轍",
+   "南たいへいよ音頭(Caribbean version)",
+   "Big Star Blues(ビッグスターの悲劇)",
+   "真夏の果実",
+   "クリスマス・ラブ(涙のあとには白い雪が降る)",
+   "忘れられた Big Wave~Outro",
+   "TSUNAMI(souvenir)"
+  ],
+  "1490524098": [
+   "HOTEL PACIFIC(meets 青柳拓次 feat. 玲葉奈)",
+   "Ya Ya(あの時代を忘れない)",
+   "HOTEL PACIFIC~electric havana mood~(meets 青柳拓次 featuring 玲葉奈)",
+   "愛の言霊 ~Spiritual Message~"
+  ],
+  "1490523074": [
+   "BITTERSWEET SAMBA(feat. 竹中直人)",
+   "雨にぬれても(feat. 竹中直人)",
+   "MOON RIVER(feat. 竹中直人)",
+   "LOVE(feat. 竹中直人)",
+   "私の青空(feat. 竹中直人)",
+   "慕情(feat. 竹中直人)"
+  ],
+  "1490523009": [
+   "<July>ウクレレ ブラザー(feat. 小倉博和)",
+   "<August>WALK DON'T RUN(feat. 渡辺香津美)",
+   "<September>スターダスト音頭~STARDUST(メドレー) (feat. 高田梅三郎 & めいなCo.)",
+   "<October>ひき潮(EBB TIDE) (feat. HERB OHTA)",
+   "<November>モスクワ郊外の夕べ(feat. TiTi松村)",
+   "<December>ウクレレ クリスマス(feat. ペティブーカ)",
+   "<January>ウクレレ春の海(短編) (feat. ウクレレ カフェ カルテット)",
+   "<February>ウクレレ バレンタイン(feat. 山口岩男)",
+   "<March>SAYONARA(feat. HERB OHTA)",
+   "<April>さっちゃんのおつかい(feat. めいなCo.)",
+   "<May>フニクリ フニクラ(feat. ウクレレ カフェ カルテット)",
+   "<June>悲しき雨音(Rhythm Of The Rain) (feat. ペティブーカ & 高木ブー)",
+   "<おまけ>前略ウクレレ"
+  ],
+  "1490522668": [
+   "絵の中のクレーア",
+   "LE MARCHE(マルシェ)",
+   "砂金",
+   "フトンへようこそ",
+   "エスケイプ",
+   "アンクル・ピーターの羽",
+   "付録:人気なんかラララ(We're the 二次会)"
+  ]
+ },
+ "album_names": {
+  "1635465443": "",
+  "1490536927": "口笛とウクレレ2(feat. 竹中直人 & 分山貴美子)",
+  "1490523953": "私の青空~MY BLUE HEAVEN~ (feat. KONISHIKI)",
+  "1490523195": "",
+  "1490524098": "HOTEL PACIFIC(meets 青柳拓次 feat. 玲葉奈)",
+  "1490523074": "口笛とウクレレ(feat. 竹中直人)",
+  "1490523009": "",
+  "1490522668": "砂金"
+ }
 }

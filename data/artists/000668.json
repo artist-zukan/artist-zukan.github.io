@@ -25,7 +25,7 @@
   {
    "title": "大石元年",
    "kind": "Album",
-   "date": "2019-04-24",
+   "date": "2019-04-17",
    "links": [
     {
      "type": "apple",
@@ -86,7 +86,7 @@
   },
   {
    "type": "youtube",
-   "url": "https://www.youtube.com/@tasotokyo"
+   "url": "https://www.youtube.com/channel/UC4BOfu-FWUhPA8NB0Kk6BOw"
   },
   {
    "type": "apple",
@@ -97,7 +97,7 @@
    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E7%9F%B3%E7%90%86%E4%B9%83"
   }
  ],
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "apple_tried": "2026-12-27",
  "apple_ids": [
   945355766
@@ -154,5 +154,14 @@
   "1077226171": "またたびセンチメンタル",
   "945355764": "魔法少女りのタソ☆彡"
  },
- "deezer_tried": "2026-12-27"
+ "deezer_tried": "2026-12-27",
+ "submitted_links": [
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UC4BOfu-FWUhPA8NB0Kk6BOw"
+  }
+ ],
+ "fixed": {
+  "name": "大石理乃"
+ }
 }

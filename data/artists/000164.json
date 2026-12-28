@@ -11,6 +11,10 @@
   {
    "type": "instagram",
    "url": "https://www.instagram.com/cjlimusic/"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/4633942"
   }
  ],
  "fixed": {
@@ -142,9 +146,13 @@
   {
    "type": "apple",
    "url": "https://music.apple.com/jp/artist/160888413"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/4633942"
   }
  ],
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "deezer_tried": "2026-12-16",
  "tracks": {
   "1711312790": [

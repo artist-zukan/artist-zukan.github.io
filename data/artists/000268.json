@@ -80,11 +80,15 @@
  ],
  "links": [
   {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/1vX6vlYL30SSMorHpT0xkN"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E3%81%A8%E3%81%BF%E3%81%9F%E3%82%86%E3%81%86%E5%AD%90"
   }
  ],
- "updated": "2026-12-20",
+ "updated": "2026-12-28",
  "deezer_tried": "2026-12-16",
  "apple_tried": "2026-12-17",
  "bands": [],
@@ -115,5 +119,15 @@
   "前田義秀": "7c4bc278-e729-4358-bc54-479e43a87a9d",
   "前田未来": "28fdca5b-4d73-4235-8ae4-891fdb88a4ec"
  },
- "credits_tried": "2026-12-18"
+ "credits_tried": "2026-12-18",
+ "submitted_links": [
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/1vX6vlYL30SSMorHpT0xkN"
+  }
+ ],
+ "fixed": {
+  "name": "とみたゆう子"
+ },
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174aaf7c1ec8067d898166db48b"
 }

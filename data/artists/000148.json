@@ -101,6 +101,10 @@
    "url": "https://www.facebook.com/eri.sugai"
   },
   {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/5TW9ul8knLPybOPOX1o0NS"
+  },
+  {
    "type": "deezer",
    "url": "https://www.deezer.com/artist/63307"
   },
@@ -109,9 +113,9 @@
    "url": "https://ja.wikipedia.org/wiki/%E8%8F%85%E4%BA%95%E3%81%88%E3%82%8A"
   }
  ],
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "deezer_id": 63307,
- "icon": "",
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02d65d4757315ce4a20bf0d822",
  "jp_titles": {},
  "apple_tried": "2026-12-17",
  "tracks": {
@@ -229,5 +233,14 @@
   "小路隆": "5bf747c3-2f4f-4765-8021-fbad407123ef",
   "平塚文子": "fe04ebed-c3a1-41e0-a9cd-68f4d4c95f76"
  },
- "credits_tried": "2026-12-17"
+ "credits_tried": "2026-12-17",
+ "submitted_links": [
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/5TW9ul8knLPybOPOX1o0NS"
+  }
+ ],
+ "fixed": {
+  "name": "菅井えり"
+ }
 }

@@ -244,6 +244,10 @@
    "url": "https://music.apple.com/jp/artist/76027017"
   },
   {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/13772235"
+  },
+  {
    "type": "soundcloud",
    "url": "https://soundcloud.com/tateki-kobayashi"
   },
@@ -400,5 +404,9 @@
   "1444602512": "満月",
   "1444856636": "青空",
   "1443633770": "曖昧な引力"
- }
+ },
+ "deezer_tried": "2026-12-28",
+ "deezer_id": 13772235,
+ "jp_titles": {},
+ "icon": "https://cdn-images.dzcdn.net/images/artist/04955708e32aee0fba511683207a0506/250x250-000000-80-0-0.jpg"
 }

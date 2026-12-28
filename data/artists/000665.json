@@ -258,5 +258,37 @@
  "deezer_tried": "2026-12-27",
  "deezer_id": 1392854,
  "jp_titles": {},
- "icon": "https://cdn-images.dzcdn.net/images/artist/6148f9ce1549b4536c271d21a433355c/250x250-000000-80-0-0.jpg"
+ "icon": "https://cdn-images.dzcdn.net/images/artist/6148f9ce1549b4536c271d21a433355c/250x250-000000-80-0-0.jpg",
+ "bands": [],
+ "credits": {
+  "works": {},
+  "songs": {
+   "サヨナラは言わなかった": {
+    "作曲": [
+     "三宅光幸"
+    ],
+    "作詞": [
+     "hiroko",
+     "光永亮太",
+     "三宅光幸"
+    ]
+   },
+   "changetheworld": {
+    "作詞・作曲": [
+     "Gordon Kennedy",
+     "Wayne Kirkpatrick",
+     "Tommy Sims"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "三宅光幸": "3a9e37b6-e59b-465b-8d63-0fc1a4b1a1b5",
+  "hiroko": "475a3122-1ab1-4f46-895a-30cadc11b940",
+  "光永亮太": "f425cc8f-17de-4648-ad0a-e4ebc318ed98",
+  "Gordon Kennedy": "03807efb-e82c-4480-98f7-ca1e392cb81f",
+  "Wayne Kirkpatrick": "77912d77-eae4-4fc6-bf68-b1e709d77374",
+  "Tommy Sims": "919bc11f-4fdd-41fd-8570-11acbd4cc03f"
+ },
+ "credits_tried": "2026-12-28"
 }

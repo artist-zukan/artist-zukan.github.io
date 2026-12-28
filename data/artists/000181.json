@@ -23,6 +23,18 @@
    ]
   },
   {
+   "title": "ロックン・ロール〜Beat, Groove and Alternate〜",
+   "kind": "Album",
+   "date": "2024-03-06",
+   "links": []
+  },
+  {
+   "title": "田舎へ行こう！ Going Up To The Country",
+   "kind": "Single",
+   "date": "2023-07-05",
+   "links": []
+  },
+  {
    "title": "ジグソーパズル",
    "kind": "Single",
    "date": "2021-11-03",
@@ -93,6 +105,12 @@
    ]
   },
   {
+   "title": "少年マルス",
+   "kind": "Single",
+   "date": "2014-10-15",
+   "links": []
+  },
+  {
    "title": "sings soul ballads",
    "kind": "Album",
    "date": "2011-11-23",
@@ -119,6 +137,33 @@
     {
      "type": "apple",
      "url": "https://music.apple.com/jp/album/baby-1/1443308468"
+    }
+   ]
+  },
+  {
+   "title": "走れ何処までも",
+   "kind": "Single",
+   "date": "2009-01-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4OusC5cAvWswmO4xTNDgZx"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1445144206"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00044003868366/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/134102522"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/132103034"
     }
    ]
   },
@@ -202,17 +247,6 @@
    "links": []
   },
   {
-   "title": "HAPPY HEADS",
-   "kind": "Album",
-   "date": "2006-01-25",
-   "links": [
-    {
-     "type": "spotify",
-     "url": "https://open.spotify.com/album/4VVfAlDqdLOC1GTa4lZm6Q"
-    }
-   ]
-  },
-  {
    "title": "仕草",
    "kind": "Single",
    "date": "2005-12-07",
@@ -241,6 +275,12 @@
    ]
   },
   {
+   "title": "愛を謳おう",
+   "kind": "Single",
+   "date": "2005-07-27",
+   "links": []
+  },
+  {
    "title": "Jump",
    "kind": "EP",
    "date": "2005-07-01",
@@ -263,9 +303,21 @@
    ]
   },
   {
+   "title": "雨あがりの夜空に 35",
+   "kind": "Single",
+   "date": "2005-02-09",
+   "links": []
+  },
+  {
    "title": "JUMP",
    "kind": "Single",
    "date": "2004-11-26",
+   "links": []
+  },
+  {
+   "title": "ONABE",
+   "kind": "Single",
+   "date": "2004-11-10",
    "links": []
   },
   {
@@ -307,6 +359,12 @@
    ]
   },
   {
+   "title": "ガンバレ日本",
+   "kind": "Single",
+   "date": "2002-06-12",
+   "links": []
+  },
+  {
    "title": "ブーアの森へ",
    "kind": "Single",
    "date": "2002-04-24",
@@ -340,6 +398,12 @@
      "url": "https://tidal.com/album/132660255"
     }
    ]
+  },
+  {
+   "title": "QTU",
+   "kind": "Single",
+   "date": "1999-07-28",
+   "links": []
   },
   {
    "title": "GOODBYE EMI",
@@ -403,9 +467,33 @@
    ]
   },
   {
+   "title": "Hospital",
+   "kind": "Album",
+   "date": "1997-03-03",
+   "links": []
+  },
+  {
    "title": "パーティーをぬけだそう!",
    "kind": "Single",
    "date": "1996-11-25",
+   "links": []
+  },
+  {
+   "title": "世界中の人に自慢したいよ",
+   "kind": "Single",
+   "date": "1996-04-24",
+   "links": []
+  },
+  {
+   "title": "Good Lovin’",
+   "kind": "Single",
+   "date": "1996-01-31",
+   "links": []
+  },
+  {
+   "title": "君にだけわかる言葉",
+   "kind": "Single",
+   "date": "1995-11-01",
    "links": []
   },
   {
@@ -429,6 +517,12 @@
    "title": "MAGIC",
    "kind": "Album",
    "date": "1994-09-16",
+   "links": []
+  },
+  {
+   "title": "サラリーマン",
+   "kind": "Single",
+   "date": "1994-05-11",
    "links": []
   },
   {
@@ -471,6 +565,35 @@
    ]
   },
   {
+   "title": "世間知らず",
+   "kind": "Single",
+   "date": "1992-02-12",
+   "links": []
+  },
+  {
+   "title": "パパの歌",
+   "kind": "Single",
+   "date": "1991-05-02",
+   "links": []
+  },
+  {
+   "title": "E‐JAN",
+   "kind": "Single",
+   "date": "1987-09-05",
+   "links": []
+  },
+  {
+   "title": "HAPPY HEADS",
+   "kind": "Album",
+   "date": "1987-06-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4VVfAlDqdLOC1GTa4lZm6Q"
+    }
+   ]
+  },
+  {
    "title": "RAZOR SHARP",
    "kind": "Album",
    "date": "1987-02-25",
@@ -480,6 +603,24 @@
      "url": "https://music.apple.com/jp/album/razor-sharp/1443370689"
     }
    ]
+  },
+  {
+   "title": "AROUND THE CORNER 曲がり角のところで",
+   "kind": "Single",
+   "date": "1987-02-04",
+   "links": []
+  },
+  {
+   "title": "S.F",
+   "kind": "Single",
+   "date": "1986-03-21",
+   "links": []
+  },
+  {
+   "title": "DANGER",
+   "kind": "Album",
+   "date": "1982-11-25",
+   "links": []
   },
   {
    "title": "い・け・な・いルージュマジック",
@@ -523,7 +664,7 @@
    "url": "https://ja.wikipedia.org/wiki/%E5%BF%8C%E9%87%8E%E6%B8%85%E5%BF%97%E9%83%8E"
   }
  ],
- "updated": "2026-12-20",
+ "updated": "2026-12-28",
  "deezer_tried": "2026-12-16",
  "deezer_id": 4896428,
  "jp_titles": {},

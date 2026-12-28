@@ -161,6 +161,10 @@
  ],
  "links": [
   {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/5xaXgoNnSp4P1kk0s0kldy"
+  },
+  {
    "type": "apple",
    "url": "https://music.apple.com/jp/artist/722746675"
   },
@@ -175,7 +179,7 @@
  ],
  "updated": "2026-12-28",
  "deezer_id": 51557862,
- "icon": "",
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020d7c4156b00a977037c6cb55",
  "jp_titles": {},
  "apple_tried": "2026-12-17",
  "apple_ids": [
@@ -1098,5 +1102,14 @@
   "村岡健": "d9e29a7c-390d-4aea-ae4a-c320b6994f27"
  },
  "credits_tried": "2026-12-17",
- "deezer_tried": "2026-12-17"
+ "deezer_tried": "2026-12-17",
+ "submitted_links": [
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/5xaXgoNnSp4P1kk0s0kldy"
+  }
+ ],
+ "fixed": {
+  "name": "麗美"
+ }
 }

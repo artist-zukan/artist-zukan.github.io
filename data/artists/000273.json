@@ -48,11 +48,15 @@
    "url": "https://music.apple.com/jp/artist/193510728"
   },
   {
+   "type": "deezer",
+   "url": "https://www.deezer.com/us/artist/117877502"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E9%81%BC%E8%8A%B1_%28%E6%AD%8C%E6%89%8B%29"
   }
  ],
- "updated": "2026-12-20",
+ "updated": "2026-12-28",
  "deezer_tried": "2026-12-16",
  "apple_tried": "2026-12-17",
  "apple_ids": [
@@ -112,5 +116,14 @@
   "菅野よう子": "5ffb73c0-b739-4231-ba22-f8d361be1d45",
   "岩里祐穂": "4b13ad82-e526-4cae-9c36-9db2a70352a1"
  },
- "credits_tried": "2026-12-18"
+ "credits_tried": "2026-12-18",
+ "submitted_links": [
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/us/artist/117877502"
+  }
+ ],
+ "fixed": {
+  "name": "遼花"
+ }
 }

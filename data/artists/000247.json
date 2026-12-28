@@ -226,7 +226,7 @@
   },
   {
    "type": "spotify",
-   "url": "https://open.spotify.com/artist/5HdqP1WIZd73cGIiPZiC4H"
+   "url": "https://open.spotify.com/artist/1Ru8Icc6omHlBogkOfKEiH"
   },
   {
    "type": "apple",
@@ -237,7 +237,7 @@
    "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E6%9C%A8%E9%BA%BB%E6%97%A9"
   }
  ],
- "updated": "2026-12-20",
+ "updated": "2026-12-28",
  "deezer_tried": "2026-12-16",
  "apple_tried": "2026-12-17",
  "apple_ids": [
@@ -408,7 +408,7 @@
   "75718781": "高木麻早",
   "261127257": "ひとりぼっちの部屋"
  },
- "icon": null,
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0201b1e7bac3e17106a0b60262",
  "bands": [],
  "credits": {
   "works": {},
@@ -492,5 +492,14 @@
   "鈴木キサブロー": "fff5a3ec-2c3e-46d6-9453-28ea68169b22",
   "木戸泰弘": "c06ca32c-7d8b-4812-b7bd-b702314935f9"
  },
- "credits_tried": "2026-12-17"
+ "credits_tried": "2026-12-17",
+ "submitted_links": [
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/1Ru8Icc6omHlBogkOfKEiH"
+  }
+ ],
+ "fixed": {
+  "name": "高木麻早"
+ }
 }
