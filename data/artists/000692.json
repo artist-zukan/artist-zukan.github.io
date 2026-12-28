@@ -261,5 +261,40 @@
  "deezer_tried": "2026-12-27",
  "deezer_id": 7865574,
  "jp_titles": {},
- "icon": "https://cdn-images.dzcdn.net/images/artist/0335925b9dde8e80fe03e413c3c746d4/250x250-000000-80-0-0.jpg"
+ "icon": "https://cdn-images.dzcdn.net/images/artist/0335925b9dde8e80fe03e413c3c746d4/250x250-000000-80-0-0.jpg",
+ "bands": [],
+ "credits": {
+  "works": {},
+  "songs": {
+   "あきらめないで": {
+    "作曲": [
+     "羽場仁志"
+    ],
+    "作詞": [
+     "宇都美慶子"
+    ]
+   },
+   "illusionの都会まち": {
+    "作曲": [
+     "羽場仁志"
+    ],
+    "作詞": [
+     "宇都美慶子"
+    ]
+   },
+   "逢いたいよ": {
+    "作曲": [
+     "羽場仁志"
+    ],
+    "作詞": [
+     "宇都美慶子"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "羽場仁志": "06d3a870-dd1e-4daa-863b-24cabb934288",
+  "宇都美慶子": "637629cb-1ef2-448a-883d-51fca517abc3"
+ },
+ "credits_tried": "2026-12-28"
 }

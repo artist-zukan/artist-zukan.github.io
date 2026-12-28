@@ -62,7 +62,7 @@
   {
    "title": "ヒット全曲集 スーパー・ベスト",
    "kind": "Album",
-   "date": "2009-04-10",
+   "date": "2009",
    "links": []
   },
   {
@@ -156,13 +156,19 @@
    "links": []
   },
   {
+   "title": "恋文",
+   "kind": "Album",
+   "date": "1988-10-21",
+   "links": []
+  },
+  {
    "title": "陽だまり",
    "kind": "Single",
    "date": "1987-09-21",
    "links": []
   },
   {
-   "title": "歌人—ソングコレクション—",
+   "title": "歌人―ソングコレクション―",
    "kind": "Album",
    "date": "1984-11-21",
    "links": []
@@ -191,6 +197,10 @@
     {
      "type": "apple",
      "url": "https://music.apple.com/gb/album/1536094556"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/CSCL01277B00Z/"
     },
     {
      "type": "deezer",
@@ -234,7 +244,7 @@
    "url": "https://ja.wikipedia.org/wiki/%E6%9D%91%E4%B8%8B%E5%AD%9D%E8%94%B5"
   }
  ],
- "updated": "2026-12-20",
+ "updated": "2026-12-28",
  "tracks": {
   "1536094556": [
    "初恋 (アルバム・ヴァージョン)",

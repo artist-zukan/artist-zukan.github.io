@@ -12,6 +12,10 @@
   {
    "type": "twitcasting",
    "url": "https://twitcasting.tv/suzuhensin"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1436398242"
   }
  ],
  "fixed": {
@@ -20,7 +24,30 @@
  },
  "name": "すずきまい",
  "kana": "すずき まい",
- "releases": [],
+ "releases": [
+  {
+   "title": "つくるうた",
+   "kind": "EP",
+   "date": "2021-11-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%A4%E3%81%8F%E3%82%8B%E3%81%86%E3%81%9F-ep/1596389866"
+    }
+   ]
+  },
+  {
+   "title": "これからは君がいる",
+   "kind": "Single",
+   "date": "2021-05-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%93%E3%82%8C%E3%81%8B%E3%82%89%E3%81%AF%E5%90%9B%E3%81%8C%E3%81%84%E3%82%8B-single/1568700223"
+    }
+   ]
+  }
+ ],
  "links": [
   {
    "type": "x",
@@ -29,8 +56,29 @@
   {
    "type": "twitcasting",
    "url": "https://twitcasting.tv/suzuhensin"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1436398242"
   }
  ],
- "updated": "2026-12-24",
- "deezer_tried": "2026-12-24"
+ "updated": "2026-12-28",
+ "deezer_tried": "2026-12-24",
+ "tracks": {
+  "1596389866": [
+   "ダイブマン",
+   "FERRIS Wheel",
+   "オオスカシバ",
+   "地球とねむる",
+   "きれいなおと",
+   "SN1572"
+  ],
+  "1568700223": [
+   "これからは君がいる"
+  ]
+ },
+ "album_names": {
+  "1596389866": "つくるうた",
+  "1568700223": "これからは君がいる"
+ }
 }
