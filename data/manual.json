@@ -390,7 +390,8 @@
   "id": 164,
   "name": "CJ Li",
   "links": [
-   "https://www.instagram.com/cjlimusic/"
+   "https://www.instagram.com/cjlimusic/",
+   "https://www.deezer.com/artist/4633942"
   ]
  },
  {
@@ -2697,7 +2698,14 @@
   ],
   "links": [
    "https://x.com/irihiakane",
-   "https://lnk.to/UtawaNamidadeDekiteiru_irihiakane"
+   "https://lnk.to/UtawaNamidadeDekiteiru_irihiakane",
+   "https://music.apple.com/jp/artist/277586968"
+  ],
+  "works": [
+   "魂のうた",
+   "マクトゥーブ～風のうた～",
+   "星空のクリスマス",
+   "スタートライン"
   ]
  },
  {
@@ -2787,6 +2795,56 @@
   "name": "大石理乃",
   "links": [
    "https://www.youtube.com/channel/UC4BOfu-FWUhPA8NB0Kk6BOw"
+  ]
+ },
+ {
+  "id": 247,
+  "name": "高木麻早",
+  "links": [
+   "https://open.spotify.com/artist/1Ru8Icc6omHlBogkOfKEiH"
+  ]
+ },
+ {
+  "id": 268,
+  "name": "とみたゆう子",
+  "links": [
+   "https://open.spotify.com/artist/1vX6vlYL30SSMorHpT0xkN"
+  ]
+ },
+ {
+  "id": 273,
+  "name": "遼花",
+  "links": [
+   "https://www.deezer.com/us/artist/117877502"
+  ]
+ },
+ {
+  "id": 278,
+  "name": "岡林信康",
+  "links": [
+   "https://open.spotify.com/artist/6b1fBiFxGTDvkW5G3uH9PF"
+  ]
+ },
+ {
+  "id": 283,
+  "name": "関口和之",
+  "links": [
+   "https://open.spotify.com/artist/6Jk7TwtrWd07Hc8Gj41F8n",
+   "https://music.apple.com/jp/artist/274633250"
+  ]
+ },
+ {
+  "id": 170,
+  "name": "麗美",
+  "links": [
+   "https://open.spotify.com/artist/5xaXgoNnSp4P1kk0s0kldy"
+  ]
+ },
+ {
+  "id": 148,
+  "name": "菅井えり",
+  "links": [
+   "https://open.spotify.com/artist/5TW9ul8knLPybOPOX1o0NS"
   ]
  }
 ]
