@@ -1,0 +1,105 @@
+{
+ "id": 721,
+ "name": "宮本浩次",
+ "kana": "みやもと こうじ",
+ "roma": "Kōji Miyamoto",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q11454878",
+ "mbid": "1e8ef6ca-523c-4777-81b2-7811f2b485ae",
+ "added": "2026-12-29",
+ "releases": [
+  {
+   "title": "憂鬱なMonday",
+   "kind": "Single",
+   "date": "1998-08-21",
+   "links": []
+  },
+  {
+   "title": "silent kiss ~現代における集団主義に対する否定的賛成論~",
+   "kind": "Single",
+   "date": "1998-05-21",
+   "links": []
+  },
+  {
+   "title": "Sunny Days",
+   "kind": "Single",
+   "date": "1997-06-21",
+   "links": []
+  },
+  {
+   "title": "A～ha under the moon",
+   "kind": "Single",
+   "date": "1996-08-01",
+   "links": []
+  },
+  {
+   "title": "タイトでキュートなヒップがシュールなジョークとムードでテレフォンナンバー",
+   "kind": "Single",
+   "date": "1996-01-21",
+   "links": []
+  },
+  {
+   "title": "Personal notes",
+   "kind": "Album",
+   "date": "",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/16AgXPufVli5zyWUTe4U74"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1536212265"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/151829692"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/144538784"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://miyamotokohji.com/"
+  },
+  {
+   "type": "blog",
+   "url": "http://miyamoto-hot.tea-nifty.com/blog/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/miyamotokohji"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E6%9C%AC%E6%B5%A9%E6%AC%A1_%28%E3%82%B7%E3%83%B3%E3%82%AC%E3%83%BC%E3%82%BD%E3%83%B3%E3%82%B0%E3%83%A9%E3%82%A4%E3%82%BF%E3%83%BC%29"
+  }
+ ],
+ "updated": "2026-12-29",
+ "apple_tried": "2026-12-29",
+ "tracks": {
+  "1536212265": [
+   "絶対負けない男のノート",
+   "No.2 〜Cotton time〜",
+   "パパになる",
+   "もったいないぜ",
+   "釣れたっスカ?",
+   "バニラクレープ",
+   "I know・・・",
+   "憂鬱なMonday",
+   "Time",
+   "深夜TV (shinya"
+  ]
+ },
+ "album_names": {
+  "1536212265": ""
+ }
+}

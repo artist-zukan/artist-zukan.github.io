@@ -1,0 +1,1153 @@
+{
+ "id": 730,
+ "name": "SIRUP",
+ "kana": null,
+ "roma": "SIRUP",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q97186962",
+ "mbid": "efa09363-f8d3-4e79-b5b7-349dc2c7acf8",
+ "added": "2026-12-29",
+ "releases": [
+  {
+   "title": "Whereabouts?",
+   "kind": "Album",
+   "date": "2026-12-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/6833781978"
+    }
+   ]
+  },
+  {
+   "title": "PEACE feat. WILYWNKA",
+   "kind": "Single",
+   "date": "2026-10-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/peace-feat-wilywnka-single/6819573547"
+    }
+   ]
+  },
+  {
+   "title": "TIRED",
+   "kind": "Single",
+   "date": "2026-07-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tired-single/6784079353"
+    }
+   ]
+  },
+  {
+   "title": "Not AI",
+   "kind": "Single",
+   "date": "2026-05-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/not-ai-single/1895271143"
+    }
+   ]
+  },
+  {
+   "title": "OWARI DIARY",
+   "kind": "Album",
+   "date": "2025-09-03",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0MLxNB6bjESj8Ag3v24Rfm"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1833823920"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2005609767/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/ANTCD-A0000017636_F/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/801671181"
+    }
+   ]
+  },
+  {
+   "title": "OUR HEAVEN (feat. Daichi Yamamoto)",
+   "kind": "Single",
+   "date": "2025-07-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/our-heaven-feat-daichi-yamamoto-single/1822209732"
+    }
+   ]
+  },
+  {
+   "title": "OUR HEAVEN",
+   "kind": "Single",
+   "date": "2025-07-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4SRNt4p7OQGGE2x6bNsZgu"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1822209732"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/779090491"
+    }
+   ]
+  },
+  {
+   "title": "UNDERCOVER  feat. Ayumu Imazu",
+   "kind": "Single",
+   "date": "2025-06-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/undercover-feat-ayumu-imazu-single/1816705068"
+    }
+   ]
+  },
+  {
+   "title": "UNDERCOVER",
+   "kind": "Single",
+   "date": "2025-06-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7BILgDToMWjowQ6K9q0xz7"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1816705068"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/764869221"
+    }
+   ]
+  },
+  {
+   "title": "RENDEZVOUS feat. hard life",
+   "kind": "Single",
+   "date": "2025-05-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rendezvous-feat-hard-life-single/1809730684"
+    }
+   ]
+  },
+  {
+   "title": "CHEESE CAKE (feat. Zion.T)",
+   "kind": "Single",
+   "date": "2024-12-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cheese-cake-feat-zion-t-single/1782062251"
+    }
+   ]
+  },
+  {
+   "title": "CHEESE CAKE",
+   "kind": "Single",
+   "date": "2024-12-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5bCs6T5NIVD23cUC7tKiPg"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1782062251"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/676031241"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/402193095"
+    }
+   ]
+  },
+  {
+   "title": "GAME OVER",
+   "kind": "Single",
+   "date": "2024-11-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/game-over-single/1775712558"
+    }
+   ]
+  },
+  {
+   "title": "Roller Coaster",
+   "kind": "Single",
+   "date": "2024-04-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/roller-coaster-single/1738594153"
+    }
+   ]
+  },
+  {
+   "title": "Your Note",
+   "kind": "Single",
+   "date": "2024-03-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/your-note-single/1733426671"
+    }
+   ]
+  },
+  {
+   "title": "I’m Blessed",
+   "kind": "Single",
+   "date": "2024-02-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5EWpB07ahlO57i3zRRaIsK"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1726310756"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/536373242"
+    }
+   ]
+  },
+  {
+   "title": "GO!!",
+   "kind": "Single",
+   "date": "2024-01-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/go-single/1726062012"
+    }
+   ]
+  },
+  {
+   "title": "2MANYTIMES",
+   "kind": "Single",
+   "date": "2023-11-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5v0whhzr6ryjzu2Ds5V5Cc"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1715240005"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/509300641"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/327253248"
+    }
+   ]
+  },
+  {
+   "title": "UMAMI",
+   "kind": "Single",
+   "date": "2023-10-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1Ja6sE2nTmSFRUWJKuo48g"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1711244303"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb00000000031f2431"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/498606931"
+    }
+   ]
+  },
+  {
+   "title": "After Summer Remixes",
+   "kind": "Single",
+   "date": "2023-09-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/after-summer-remixes-single/1707373497"
+    }
+   ]
+  },
+  {
+   "title": "umi tsuki (feat. iri)",
+   "kind": "Single",
+   "date": "2023-08-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/umi-tsuki-feat-iri-single/1700418527"
+    }
+   ]
+  },
+  {
+   "title": "sad girl",
+   "kind": "Single",
+   "date": "2023-07-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/38q4VehB1wdiNUPOoO7JfN"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1694274048"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/457621015"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/301705480"
+    }
+   ]
+  },
+  {
+   "title": "BLUE BLUR",
+   "kind": "EP",
+   "date": "2023-04-26",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1jwZEeaa1iIiiZBu4wnApv"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1680651179"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/425445227"
+    }
+   ]
+  },
+  {
+   "title": "FINE LINE (feat. Skaai)",
+   "kind": "Single",
+   "date": "2023-03-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fine-line-feat-skaai-single/1676213684"
+    }
+   ]
+  },
+  {
+   "title": "FINE LINE",
+   "kind": "Single",
+   "date": "2023-03-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6YJVSyedYS0JQhntp53G4P"
+    }
+   ]
+  },
+  {
+   "title": "スピード上げて (Prod. Chaki Zulu)",
+   "kind": "Single",
+   "date": "2023-02-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B9%E3%83%94%E3%83%BC%E3%83%89%E4%B8%8A%E3%81%92%E3%81%A6-prod-chaki-zulu-single/1669147259"
+    }
+   ]
+  },
+  {
+   "title": "スピード上げて",
+   "kind": "Single",
+   "date": "2023-02-22",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=HTr7Yz5Y8gQ"
+    },
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0s5YEX9wcWOR6CxNxywvBk"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1670270365"
+    }
+   ]
+  },
+  {
+   "title": "BE THE GROOVE",
+   "kind": "Single",
+   "date": "2022-10-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/be-the-groove-single/1646401930"
+    }
+   ]
+  },
+  {
+   "title": "Breakthrough",
+   "kind": "Single",
+   "date": "2022-09-12",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7vLtnkheg9udjZyXGYeZAx"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1642360142"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/351185877"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/245545837"
+    }
+   ]
+  },
+  {
+   "title": "Superpower (KM Remix)",
+   "kind": "Single",
+   "date": "2022-07-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/superpower-km-remix-single/1632618050"
+    }
+   ]
+  },
+  {
+   "title": "FOREVER",
+   "kind": "Single",
+   "date": "2022-04-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/forever-single/1616822095"
+    }
+   ]
+  },
+  {
+   "title": "Superpower",
+   "kind": "Single",
+   "date": "2022-03-09",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0ARB46NXMft2bVDQkOsgKp"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1609904738"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/295415582"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/216595491"
+    }
+   ]
+  },
+  {
+   "title": "Starstruck (SIRUP remix)",
+   "kind": "Single",
+   "date": "2022-02-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4iMlNNlVHYARdzZkSwAb7m"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1608103226"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/294150302"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/215909289"
+    }
+   ]
+  },
+  {
+   "title": "Change",
+   "kind": "Single",
+   "date": "2021-09-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/change-single/1585749352"
+    }
+   ]
+  },
+  {
+   "title": "ENDLESS",
+   "kind": "Single",
+   "date": "2021-09-08",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/55xOZubxg74VSlSF3Ni94q"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/255686952"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/196022133"
+    }
+   ]
+  },
+  {
+   "title": "Apple Music Home Session: SIRUP",
+   "kind": "Album",
+   "date": "2021-07-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/apple-music-home-session-sirup/1576362307"
+    }
+   ]
+  },
+  {
+   "title": "Keep Dancing",
+   "kind": "Single",
+   "date": "2021-03-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2tfAMSvAOqpOjQkkL2XrvD"
+    }
+   ]
+  },
+  {
+   "title": "cure",
+   "kind": "Album",
+   "date": "2021-02-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0rczckrcajbB2EOgcMBADk"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1553832332"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/ANTCD-A0000003564/"
+    }
+   ]
+  },
+  {
+   "title": "Thinkin about us",
+   "kind": "Single",
+   "date": "2020-12-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/thinkin-about-us-single/1543354547"
+    }
+   ]
+  },
+  {
+   "title": "Online feat. ROMderful",
+   "kind": "Single",
+   "date": "2020-07-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/online-feat-romderful-single/1522670268"
+    }
+   ]
+  },
+  {
+   "title": "HOPELESS ROMANTIC",
+   "kind": "Single",
+   "date": "2020-05-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hopeless-romantic-single/1512970960"
+    }
+   ]
+  },
+  {
+   "title": "CIY",
+   "kind": "Album",
+   "date": "2020-03-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ciy/1500387747"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/ANTCD-A0000001271_F/"
+    }
+   ]
+  },
+  {
+   "title": "Light",
+   "kind": "Single",
+   "date": "2019-11-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/light-single/1486339982"
+    }
+   ]
+  },
+  {
+   "title": "FEEL GOOD",
+   "kind": "Album",
+   "date": "2019-05-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/feel-good/1459412495"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/ANTCD-31758_F/"
+    }
+   ]
+  },
+  {
+   "title": "SIRUP EP2",
+   "kind": "EP",
+   "date": "2018-08-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5sNvS2IkCuDWs8VKqmRVy8"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1409480058"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000011/4538182763476/"
+    }
+   ]
+  },
+  {
+   "title": "Do Well",
+   "kind": "Single",
+   "date": "2018-07-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/do-well-single/1404663666"
+    }
+   ]
+  },
+  {
+   "title": "Mirror (選択)",
+   "kind": "Single",
+   "date": "2018-07-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4uMqS1s7fLaYW3CcHgqHzV"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1478611829"
+    }
+   ]
+  },
+  {
+   "title": "LOOP",
+   "kind": "Single",
+   "date": "2018-05-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1sl8U3DiDd6fjzvlWJfQQO"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/loop-single/1378512636"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/277563612"
+    }
+   ]
+  },
+  {
+   "title": "SIRUP EP",
+   "kind": "EP",
+   "date": "2017-11-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5yJxidANdfMKvmPM2A76IN"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sirup-ep/1297823476"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000011/4538182720035/"
+    }
+   ]
+  },
+  {
+   "title": "Synapse",
+   "kind": "Single",
+   "date": "2017-09-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/synapse-single/1281420374"
+    }
+   ]
+  },
+  {
+   "title": "ROOM",
+   "kind": "EP",
+   "date": "2016-10-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1160083316"
+    }
+   ]
+  },
+  {
+   "title": "DANCER",
+   "kind": "Single",
+   "date": "2015-07-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1018728678"
+    }
+   ]
+  },
+  {
+   "title": "Be alright",
+   "kind": "Single",
+   "date": "2014-09-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/908668257"
+    }
+   ]
+  },
+  {
+   "title": "HEARTBEAT",
+   "kind": "EP",
+   "date": "2012-05-06",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/playlist?list=OLAK5uy_mclHLyyp84TN0F7Po2feiRWilcHnl3hIs"
+    },
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6cRqwMXmGhBo8zryCeQ1n3"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1649976725"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_nXRwmmM1xt67KWUFFABfCHWIhGWA7Cixs"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174203d12eb433920a10a224afa",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://sirup.online/wp/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/IamSIRUP"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/SIRUP_STAFF"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/sirup_insta/"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/sirup_staff/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/SIRUPFB"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCSCXGTw1EvH3dkOKvWFuWdQ"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/1HzcHe0WFm4koBalCEOkVh"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1281420386"
+  },
+  {
+   "type": "ytmusic",
+   "url": "https://music.youtube.com/channel/UCNOawli2PNwt-9L_mqjCxUA"
+  },
+  {
+   "type": "amazon",
+   "url": "https://music.amazon.com/artists/B01ATFE4T8"
+  },
+  {
+   "type": "line",
+   "url": "https://music.line.me/artist/mi00000000109642ea"
+  },
+  {
+   "type": "awa",
+   "url": "https://s.awa.fm/artist/c541b96e738d9216d265"
+  },
+  {
+   "type": "recochoku",
+   "url": "https://recochoku.jp/artist/2000893574/"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/919577/"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/9708004"
+  },
+  {
+   "type": "tidal",
+   "url": "https://tidal.com/artist/9121846"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/SIRUP"
+  }
+ ],
+ "updated": "2026-12-29",
+ "tracks": {
+  "6833781978": [
+   "Not AI",
+   "One feat. eill",
+   "Can you hear me",
+   "TIRED",
+   "space",
+   "PEACE feat. WILYWNKA",
+   "Alone"
+  ],
+  "6819573547": [
+   "PEACE feat. WILYWNKA"
+  ],
+  "6784079353": [
+   "TIRED"
+  ],
+  "1895271143": [
+   "Not AI"
+  ],
+  "1833823920": [
+   "UNDERCOVER feat. Ayumu Imazu",
+   "LOCATION",
+   "KIRA KIRA",
+   "GAME OVER",
+   "INTO YOU",
+   "CHEESE CAKE feat. Zion.T",
+   "PARADISE",
+   "OUR HEAVEN feat. Daichi Yamamoto",
+   "RENDEZVOUS feat. hard life",
+   "TOMORROW",
+   "今夜"
+  ],
+  "1822209732": [
+   "OUR HEAVEN (feat. Daichi Yamamoto)"
+  ],
+  "1816705068": [
+   "UNDERCOVER feat. Ayumu Imazu"
+  ],
+  "1809730684": [
+   "RENDEZVOUS feat. hard life"
+  ],
+  "1782062251": [
+   "CHEESE CAKE (feat. Zion.T)"
+  ],
+  "1775712558": [
+   "GAME OVER"
+  ],
+  "1738594153": [
+   "Roller Coaster"
+  ],
+  "1733426671": [
+   "Your Note"
+  ],
+  "1726310756": [
+   "I'm Blessed"
+  ],
+  "1726062012": [
+   "GO!!"
+  ],
+  "1715240005": [
+   "2MANYTIMES"
+  ],
+  "1711244303": [
+   "UMAMI"
+  ],
+  "1707373497": [
+   "umi tsuki feat. iri (Taka Perry Remix)",
+   "FINE LINE feat. Skaai (Sam is Ohm Remix)"
+  ],
+  "1700418527": [
+   "umi tsuki (feat. iri)"
+  ],
+  "1694274048": [
+   "sad girl"
+  ],
+  "1680651179": [
+   "スピード上げて",
+   "BE THE GROOVE",
+   "FINE LINE (feat. Skaai)",
+   "もったいない",
+   "MY BAD",
+   "See You Again"
+  ],
+  "1676213684": [
+   "FINE LINE (feat. Skaai)"
+  ],
+  "1669147259": [
+   "スピード上げて (Prod. Chaki Zulu)"
+  ],
+  "1670270365": [],
+  "1646401930": [
+   "BE THE GROOVE"
+  ],
+  "1642360142": [
+   "BREAKTHROUGH"
+  ],
+  "1632618050": [
+   "Superpower (KM Remix)"
+  ],
+  "1616822095": [
+   "FOREVER"
+  ],
+  "1609904738": [
+   "Superpower"
+  ],
+  "1608103226": [
+   "Starstruck (SIRUP Remix)"
+  ],
+  "1585749352": [
+   "Change"
+  ],
+  "1576362307": [],
+  "1553832332": [
+   "R&W",
+   "Overnight",
+   "Keep Dancing (feat. Full Crate)",
+   "HOPELESS ROMANTIC",
+   "I won't be",
+   "Online (feat. ROMderful)",
+   "Keep In Touch (feat. SUMIN)",
+   "Journey",
+   "Trigger",
+   "Runaway",
+   "Sunshine",
+   "Thinkin about us",
+   "Ready For You (Slom Remix)"
+  ],
+  "1543354547": [
+   "Thinkin about us"
+  ],
+  "1522670268": [
+   "Online feat.ROMderful"
+  ],
+  "1512970960": [
+   "HOPELESS ROMANTIC"
+  ],
+  "1500387747": [
+   "Need You Bad",
+   "MAIGO (feat. Joe Hertz)",
+   "Why Can't",
+   "Light",
+   "Your Love",
+   "Ready For You",
+   "Pool (Tepppei Edit)"
+  ],
+  "1486339982": [
+   "Light"
+  ],
+  "1459412495": [
+   "Pool",
+   "Do Well",
+   "Why",
+   "Rain",
+   "Evergreen",
+   "Slow Dance (feat. BIM)",
+   "Synapse",
+   "CRAZY",
+   "PRAYER",
+   "SWIM",
+   "PLAY (feat. TENDRE)",
+   "LOOP"
+  ],
+  "1409480058": [
+   "Do Well",
+   "Maybe",
+   "Rain",
+   "LOOP",
+   "No Stress",
+   "Last Dance",
+   "One Day"
+  ],
+  "1404663666": [
+   "Do Well"
+  ],
+  "1478611829": [
+   "Mirror (選択)"
+  ],
+  "1378512636": [
+   "LOOP"
+  ],
+  "1297823476": [
+   "Synapse",
+   "LMN",
+   "Last Lover",
+   "一瞬",
+   "バンドエイド",
+   "SWIM",
+   "Synapse (Chocoholic Remix)"
+  ],
+  "1281420374": [
+   "Synapse"
+  ],
+  "1160083316": [
+   "You & I",
+   "My Little Summer",
+   "Goodbye",
+   "Thinking Out Loud",
+   "逢える日まで",
+   "パレード"
+  ],
+  "1018728678": [
+   "DANCER"
+  ],
+  "908668257": [
+   "Be alright"
+  ],
+  "1649976725": [
+   "So High",
+   "Supasta",
+   "Free",
+   "Heartbeat",
+   "Next Stage"
+  ]
+ },
+ "album_names": {
+  "6833781978": "",
+  "6819573547": "",
+  "6784079353": "",
+  "1895271143": "",
+  "1833823920": "",
+  "1822209732": "",
+  "1816705068": "",
+  "1809730684": "",
+  "1782062251": "",
+  "1775712558": "",
+  "1738594153": "",
+  "1733426671": "",
+  "1726310756": "",
+  "1726062012": "",
+  "1715240005": "",
+  "1711244303": "",
+  "1707373497": "",
+  "1700418527": "",
+  "1694274048": "",
+  "1680651179": "",
+  "1676213684": "",
+  "1669147259": "スピード上げて (Prod. Chaki Zulu)",
+  "1670270365": "",
+  "1646401930": "",
+  "1642360142": "",
+  "1632618050": "",
+  "1616822095": "",
+  "1609904738": "",
+  "1608103226": "",
+  "1585749352": "",
+  "1576362307": "",
+  "1553832332": "",
+  "1543354547": "",
+  "1522670268": "",
+  "1512970960": "",
+  "1500387747": "",
+  "1486339982": "",
+  "1459412495": "",
+  "1409480058": "",
+  "1404663666": "",
+  "1478611829": "Mirror (選択)",
+  "1378512636": "",
+  "1297823476": "",
+  "1281420374": "",
+  "1160083316": "",
+  "1018728678": "",
+  "908668257": "",
+  "1649976725": ""
+ }
+}

@@ -1,0 +1,619 @@
+{
+ "id": 731,
+ "name": "まつり",
+ "kana": "まつり",
+ "roma": "Matsuri",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q104012739",
+ "mbid": "66b007fe-75b8-4b10-b572-2c0b3c93a8a2",
+ "added": "2026-12-29",
+ "releases": [
+  {
+   "title": "Saigo Ni Shinaide",
+   "kind": "Single",
+   "date": "2026-09-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/saigo-ni-shinaide-single/6810466659"
+    }
+   ]
+  },
+  {
+   "title": "もういいや",
+   "kind": "Single",
+   "date": "2026-05-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1yvYtvGbVnv1W0cITBKwI7"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1894981478"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/965954301"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/517785079"
+    }
+   ]
+  },
+  {
+   "title": "いつの日か、生活の一部になった。",
+   "kind": "Single",
+   "date": "2025-01-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3AFiBrPZ2h4t0D0ISITWlz"
+    }
+   ]
+  },
+  {
+   "title": "One Day, It Became a Part of My Daily Life.",
+   "kind": "Single",
+   "date": "2025-01-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/one-day-it-became-a-part-of-my-daily-life-single/1791464958"
+    }
+   ]
+  },
+  {
+   "title": "243",
+   "kind": "Single",
+   "date": "2024-06-12",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5icSPu6dcdty4pGt8WN30k"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/243-single/1751004096"
+    }
+   ]
+  },
+  {
+   "title": "元恋人よ",
+   "kind": "Single",
+   "date": "2024-03-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/42IWbMZcJUODsUMeOqGrzV"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/558051842"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/350041663"
+    }
+   ]
+  },
+  {
+   "title": "Ex-Lover",
+   "kind": "Single",
+   "date": "2024-03-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ex-lover-single/1735112349"
+    }
+   ]
+  },
+  {
+   "title": "最愛だったひと",
+   "kind": "Single",
+   "date": "2023-11-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2PMBt75dQt13u6SpmYm7GW"
+    }
+   ]
+  },
+  {
+   "title": "One I Loved",
+   "kind": "Single",
+   "date": "2023-11-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/one-i-loved-single/1714561747"
+    }
+   ]
+  },
+  {
+   "title": "なんとなくね",
+   "kind": "Single",
+   "date": "2023-08-09",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3dv9aOs0MWQsKYxu10sJhW"
+    }
+   ]
+  },
+  {
+   "title": "Somehow I...",
+   "kind": "Single",
+   "date": "2023-08-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/somehow-i-single/1698267602"
+    }
+   ]
+  },
+  {
+   "title": "演技で染めた二人の日々に。",
+   "kind": "Single",
+   "date": "2023-03-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0qo2wQZdNBUjOQimnEmhl9"
+    }
+   ]
+  },
+  {
+   "title": "Days Painted With Lies",
+   "kind": "Single",
+   "date": "2023-03-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/days-painted-with-lies-single/1671696868"
+    }
+   ]
+  },
+  {
+   "title": "だーりん。 (2022)",
+   "kind": "Single",
+   "date": "2022-11-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7aFSDc1bqGoHpmWM1JKVkG"
+    }
+   ]
+  },
+  {
+   "title": "Darling (2022)",
+   "kind": "Single",
+   "date": "2022-11-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/darling-2022-single/1653783209"
+    }
+   ]
+  },
+  {
+   "title": "恋仲花火 (feat. enu)",
+   "kind": "Single",
+   "date": "2022-08-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%81%8B%E4%BB%B2%E8%8A%B1%E7%81%AB-feat-enu-single/1640219132"
+    }
+   ]
+  },
+  {
+   "title": "恋仲花火",
+   "kind": "Single",
+   "date": "2022-08-31",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6aDTZGJq3P8pGDeRXqFo3J"
+    }
+   ]
+  },
+  {
+   "title": "依存、やめた。 / 縋った恋に、サヨナラを。",
+   "kind": "EP",
+   "date": "2022-07-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1NXwxIJrMgKUGTsCX9ywdg"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%BE%9D%E5%AD%98-%E3%82%84%E3%82%81%E3%81%9F-%E7%B8%8B%E3%81%A3%E3%81%9F%E6%81%8B%E3%81%AB-%E3%82%B5%E3%83%A8%E3%83%8A%E3%83%A9%E3%82%92-ep/1630508647"
+    }
+   ]
+  },
+  {
+   "title": "縋った恋に、サヨナラを。",
+   "kind": "Single",
+   "date": "2022-06-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%B8%8B%E3%81%A3%E3%81%9F%E6%81%8B%E3%81%AB-%E3%82%B5%E3%83%A8%E3%83%8A%E3%83%A9%E3%82%92-single/1624701552"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000900995_hires/"
+    }
+   ]
+  },
+  {
+   "title": "自惚れ。",
+   "kind": "Single",
+   "date": "2022-03-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5z9QmlAeoX3KjMGnPXlxHj"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%87%AA%E6%83%9A%E3%82%8C-single/1611557586"
+    }
+   ]
+  },
+  {
+   "title": "夜明かし。",
+   "kind": "Single",
+   "date": "2021-10-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/27Q9vhIfcAH3XBwf1iPoVv"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1589910666"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/265012932"
+    }
+   ]
+  },
+  {
+   "title": "なついろ。",
+   "kind": "Single",
+   "date": "2021-08-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4g1VX9LuKJyyNepOuZvKJV"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%AA%E3%81%A4%E3%81%84%E3%82%8D-single/1578770025"
+    }
+   ]
+  },
+  {
+   "title": "貴方がいなくても。",
+   "kind": "Single",
+   "date": "2021-06-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2V3BRMYBMN2GnidEIRoOz5"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%B2%B4%E6%96%B9%E3%81%8C%E3%81%84%E3%81%AA%E3%81%8F%E3%81%A6%E3%82%82-single/1569777207"
+    }
+   ]
+  },
+  {
+   "title": "春風",
+   "kind": "Single",
+   "date": "2021-04-14",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/72388Uw22T86uemAhuF9KV"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1560889086"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/218762842"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/247623302"
+    }
+   ]
+  },
+  {
+   "title": "藍花",
+   "kind": "Single",
+   "date": "2021-03-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6ugPTIhqHSZde6LRqy19Ni"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%97%8D%E8%8A%B1-single/1557673953"
+    }
+   ]
+  },
+  {
+   "title": "きみの隣に。",
+   "kind": "Single",
+   "date": "2021-02-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6cRr6aZ03eos7XDVuH8vt3"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%8D%E3%81%BF%E3%81%AE%E9%9A%A3%E3%81%AB-single/1552897849"
+    }
+   ]
+  },
+  {
+   "title": "ありのままを楽しもう。",
+   "kind": "Single",
+   "date": "2020-12-11",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6fi8NJgelFPgYT7tKNhp2C"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%82%E3%82%8A%E3%81%AE%E3%81%BE%E3%81%BE%E3%82%92%E6%A5%BD%E3%81%97%E3%82%82%E3%81%86-single/1541785959"
+    }
+   ]
+  },
+  {
+   "title": "依存、やめた。",
+   "kind": "Single",
+   "date": "2020-10-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7eU5lcHVUQiHJmdTahtIQ8"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%BE%9D%E5%AD%98-%E3%82%84%E3%82%81%E3%81%9F-single/1531863633"
+    }
+   ]
+  },
+  {
+   "title": "また明日。",
+   "kind": "Single",
+   "date": "2020-07-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1TZhDfAYHEtsPvDs4ourQ1"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%BE%E3%81%9F%E6%98%8E%E6%97%A5-single/1523439215"
+    }
+   ]
+  },
+  {
+   "title": "インディーズ",
+   "kind": "Single",
+   "date": "2020-07-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A4%E3%83%B3%E3%83%87%E3%82%A3%E3%83%BC%E3%82%BA-single/1518914043"
+    }
+   ]
+  },
+  {
+   "title": "Indies",
+   "kind": "Single",
+   "date": "2020-07-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6XqVUDFrC61fbqXkH3NfJp"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1518914043"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/155162272"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/247196875"
+    }
+   ]
+  },
+  {
+   "title": "だーりん。",
+   "kind": "Single",
+   "date": "2020-05-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%A0%E3%83%BC%E3%82%8A%E3%82%93-single/1510550601"
+    }
+   ]
+  },
+  {
+   "title": "Darling",
+   "kind": "Single",
+   "date": "2020-05-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0NSfUrox1vjnxvCgo4fVOc"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1510550601"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/144999572"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/247105658"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051744d125b7eda9780fbbdc11c64",
+ "links": [
+  {
+   "type": "x",
+   "url": "https://x.com/matsuri_song"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@matsuri_song"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/@matsuri_song"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/3gzzyz8FmSOGRVrYW8GubK"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1434237143"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%81%BE%E3%81%A4%E3%82%8A_%28%E3%82%B7%E3%83%B3%E3%82%AC%E3%83%BC%E3%82%BD%E3%83%B3%E3%82%B0%E3%83%A9%E3%82%A4%E3%82%BF%E3%83%BC%29"
+  }
+ ],
+ "updated": "2026-12-29",
+ "tracks": {
+  "6810466659": [
+   "最後にしないで"
+  ],
+  "1894981478": [
+   "もういいや"
+  ],
+  "1791464958": [
+   "いつの日か、生活の一部になった。"
+  ],
+  "1751004096": [
+   "243"
+  ],
+  "1735112349": [
+   "元恋人よ"
+  ],
+  "1714561747": [
+   "最愛だったひと"
+  ],
+  "1698267602": [
+   "なんとなくね"
+  ],
+  "1671696868": [
+   "演技で染めた二人の日々に。"
+  ],
+  "1653783209": [
+   "だーりん。 (2022)"
+  ],
+  "1640219132": [
+   "恋仲花火 (feat. enu)"
+  ],
+  "1630508647": [
+   "依存、やめた。 (Piano Ver.)",
+   "縋った恋に、サヨナラを。",
+   "依存、やめた。",
+   "依存、やめた。 (Piano Ver.) [Instrumental]",
+   "縋った恋に、サヨナラを。 (Instrumental)",
+   "依存、やめた。 (Instrumental)"
+  ],
+  "1624701552": [
+   "縋った恋に、サヨナラを。"
+  ],
+  "1611557586": [
+   "自惚れ。"
+  ],
+  "1589910666": [
+   "夜明かし。"
+  ],
+  "1578770025": [
+   "なついろ。"
+  ],
+  "1569777207": [
+   "貴方がいなくても。"
+  ],
+  "1560889086": [
+   "春風"
+  ],
+  "1557673953": [
+   "藍花"
+  ],
+  "1552897849": [
+   "きみの隣に。"
+  ],
+  "1541785959": [
+   "ありのままを楽しもう。"
+  ],
+  "1531863633": [
+   "依存、やめた。"
+  ],
+  "1523439215": [
+   "また明日。"
+  ],
+  "1518914043": [
+   "インディーズ"
+  ],
+  "1510550601": [
+   "だーりん。"
+  ]
+ },
+ "album_names": {
+  "6810466659": "最後にしないで",
+  "1894981478": "もういいや",
+  "1791464958": "いつの日か、生活の一部になった。",
+  "1751004096": "",
+  "1735112349": "元恋人よ",
+  "1714561747": "最愛だったひと",
+  "1698267602": "なんとなくね",
+  "1671696868": "演技で染めた二人の日々に。",
+  "1653783209": "だーりん。 (2022)",
+  "1640219132": "恋仲花火 (feat. enu)",
+  "1630508647": "依存、やめた。 / 縋った恋に、サヨナラを。",
+  "1624701552": "縋った恋に、サヨナラを。",
+  "1611557586": "自惚れ。",
+  "1589910666": "夜明かし。",
+  "1578770025": "なついろ。",
+  "1569777207": "貴方がいなくても。",
+  "1560889086": "春風",
+  "1557673953": "藍花",
+  "1552897849": "きみの隣に。",
+  "1541785959": "ありのままを楽しもう。",
+  "1531863633": "依存、やめた。",
+  "1523439215": "また明日。",
+  "1518914043": "インディーズ",
+  "1510550601": "だーりん。"
+ }
+}

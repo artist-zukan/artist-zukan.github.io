@@ -1,0 +1,413 @@
+{
+ "id": 728,
+ "name": "アマイワナ",
+ "kana": "アマイワナ",
+ "roma": "Amaiwana",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "京都府",
+ "qid": "Q97170924",
+ "mbid": "56f05b4d-9918-4e7d-affa-9d56f9853b93",
+ "added": "2026-12-29",
+ "releases": [
+  {
+   "title": "Buffet",
+   "kind": "Album",
+   "date": "2026-11-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/buffet/6823065739"
+    }
+   ]
+  },
+  {
+   "title": "Hong Kong Love",
+   "kind": "Single",
+   "date": "2026-08-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hong-kong-love-single/6796213497"
+    }
+   ]
+  },
+  {
+   "title": "Sleepless Night",
+   "kind": "Single",
+   "date": "2026-06-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sleepless-night-single/6773234038"
+    }
+   ]
+  },
+  {
+   "title": "New Shibuya / New Wave",
+   "kind": "EP",
+   "date": "2024-10-02",
+   "links": []
+  },
+  {
+   "title": "NEW WAVE",
+   "kind": "EP",
+   "date": "2024-10-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/24vBe1kKQBlvDtrhGCCfJY"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1766637176"
+    }
+   ]
+  },
+  {
+   "title": "NEW SHIBUYA",
+   "kind": "EP",
+   "date": "2024-10-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/78MejmIQ9yRpDOiDOvGGPS"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1767781679"
+    }
+   ]
+  },
+  {
+   "title": "Shanghai Girl",
+   "kind": "Single",
+   "date": "2024-08-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shanghai-girl-single/1759490553"
+    }
+   ]
+  },
+  {
+   "title": "SWEET SWEET SWEET",
+   "kind": "Album",
+   "date": "2023-10-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0VjCerbJhrjLB2KXHBQ3zY"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1709255599"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/498545311"
+    }
+   ]
+  },
+  {
+   "title": "Shanghai Rendezvous",
+   "kind": "Single",
+   "date": "2023-05-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shanghai-rendezvous-single/1688146451"
+    }
+   ]
+  },
+  {
+   "title": "Love Robber",
+   "kind": "Single",
+   "date": "2023-03-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-robber-single/1672503171"
+    }
+   ]
+  },
+  {
+   "title": "ベイビィ・ベッドルーム・パンク",
+   "kind": "Album",
+   "date": "2022-10-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3W23YvRkjCaoJycK3mD71W"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1645486945"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/514561592"
+    }
+   ]
+  },
+  {
+   "title": "Baby Bedroom Punk",
+   "kind": "Album",
+   "date": "2022-10-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/baby-bedroom-punk/1645486945"
+    }
+   ]
+  },
+  {
+   "title": "The Tale of Moon",
+   "kind": "Single",
+   "date": "2022-08-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-tale-of-moon-single/1636831096"
+    }
+   ]
+  },
+  {
+   "title": "Yu A Mi",
+   "kind": "Single",
+   "date": "2022-06-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yu-a-mi-single/1627678232"
+    }
+   ]
+  },
+  {
+   "title": "恋せよ惑星",
+   "kind": "Album",
+   "date": "2020-12-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3mh9VYhI6G8brZYYTCTqHo"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1543402800"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/190966822"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/164858076"
+    }
+   ]
+  },
+  {
+   "title": "正しい乙女",
+   "kind": "Single",
+   "date": "2020-11-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%AD%A3%E3%81%97%E3%81%84%E4%B9%99%E5%A5%B3-single/1538735209"
+    }
+   ]
+  },
+  {
+   "title": "待ち合わせは渋谷ハチ公前",
+   "kind": "Single",
+   "date": "2020-11-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%BE%85%E3%81%A1%E5%90%88%E3%82%8F%E3%81%9B%E3%81%AF%E6%B8%8B%E8%B0%B7%E3%83%8F%E3%83%81%E5%85%AC%E5%89%8D-single/1537785516"
+    }
+   ]
+  },
+  {
+   "title": "欲望ちゃん",
+   "kind": "Single",
+   "date": "2020-07-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%AC%B2%E6%9C%9B%E3%81%A1%E3%82%83%E3%82%93-single/1522694317"
+    }
+   ]
+  },
+  {
+   "title": "新生活",
+   "kind": "Single",
+   "date": "2020-07-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%96%B0%E7%94%9F%E6%B4%BB-single/1519367734"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174d8bb5d1c80eb15d9b8262bf1",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://www.amaiwana.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/amaiwana_JP"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/amaiwana_jp/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCotc-OH7qODrvFIuAr9Jhlw"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/78khO3LkYjAc4VSpHOJjrH"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1519367735"
+  },
+  {
+   "type": "ytmusic",
+   "url": "https://music.youtube.com/channel/UCALWUzK4EBSib74ls4dapZw"
+  },
+  {
+   "type": "amazon",
+   "url": "https://music.amazon.co.jp/artists/B08CS5GFYM"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/111132992"
+  },
+  {
+   "type": "tidal",
+   "url": "https://tidal.com/artist/21902347"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%9E%E3%82%A4%E3%83%AF%E3%83%8A"
+  }
+ ],
+ "updated": "2026-12-29",
+ "tracks": {
+  "6823065739": [
+   "403",
+   "未完成の部屋",
+   "まつげちゃん",
+   "意地悪電波",
+   "どっちでも良くない",
+   "香港初戀",
+   "PEOPLE",
+   "水玉のメロディ♪(電波少女テルミンのEDテーマ)"
+  ],
+  "6796213497": [
+   "香港初戀"
+  ],
+  "6773234038": [
+   "未完成の部屋"
+  ],
+  "1766637176": [
+   "無期限のビオラ",
+   "台湾少女",
+   "ヴァーチャルデート",
+   "LOVELY BOY"
+  ],
+  "1767781679": [
+   "不機嫌なピーチ",
+   "上海少女",
+   "ファーストデート",
+   "COVER GIRLS (feat. 野宮真貴)"
+  ],
+  "1759490553": [
+   "上海少女"
+  ],
+  "1709255599": [
+   "恋泥棒",
+   "チョコレートレモネード",
+   "Jane",
+   "シャイニーガール",
+   "上海逢引",
+   "Sweet Trap",
+   "メッセージ・ソング"
+  ],
+  "1688146451": [
+   "上海逢引"
+  ],
+  "1672503171": [
+   "恋泥棒"
+  ],
+  "1645486945": [
+   "Chu!",
+   "Now Back",
+   "The tale of moon (Album ver.)",
+   "I'm CRAZY",
+   "YU・A・MI",
+   "コリックガール",
+   "愛と自由とロックンロール"
+  ],
+  "1636831096": [
+   "The tale of moon"
+  ],
+  "1627678232": [
+   "YU・A・MI"
+  ],
+  "1543402800": [
+   "待ち合わせは渋谷ハチ公前",
+   "欲望ちゃん",
+   "新生活",
+   "正しい乙女",
+   "上海惑星",
+   "夜の虹",
+   "elephant in the room"
+  ],
+  "1538735209": [
+   "正しい乙女"
+  ],
+  "1537785516": [
+   "待ち合わせは渋谷ハチ公前"
+  ],
+  "1522694317": [
+   "欲望ちゃん"
+  ],
+  "1519367734": [
+   "新生活"
+  ]
+ },
+ "album_names": {
+  "6823065739": "",
+  "6796213497": "香港初戀",
+  "6773234038": "未完成の部屋",
+  "1766637176": "新電波",
+  "1767781679": "新渋谷",
+  "1759490553": "上海少女",
+  "1709255599": "",
+  "1688146451": "上海逢引",
+  "1672503171": "恋泥棒",
+  "1645486945": "ベイビィ・ベッドルーム・パンク",
+  "1636831096": "",
+  "1627678232": "",
+  "1543402800": "恋せよ惑星",
+  "1538735209": "正しい乙女",
+  "1537785516": "待ち合わせは渋谷ハチ公前",
+  "1522694317": "欲望ちゃん",
+  "1519367734": "新生活"
+ },
+ "bands": [],
+ "credits": {
+  "works": {},
+  "songs": {}
+ },
+ "credit_ids": {},
+ "credits_tried": "2026-12-29"
+}

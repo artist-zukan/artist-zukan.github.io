@@ -1,0 +1,116 @@
+{
+ "id": 722,
+ "name": "小室みつ子",
+ "kana": "こむろ みつこ",
+ "roma": "Mitsuko Komuro",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "茨城県",
+ "qid": "Q11459637",
+ "mbid": "1fe17ab6-72fe-4f44-ad7f-1803ae033425",
+ "added": "2026-12-29",
+ "releases": [
+  {
+   "title": "見知らぬ恋人",
+   "kind": "Album",
+   "date": "2009-04-20",
+   "links": []
+  },
+  {
+   "title": "甘い予感",
+   "kind": "Album",
+   "date": "2009-04-20",
+   "links": []
+  },
+  {
+   "title": "あざやかな出逢い",
+   "kind": "Album",
+   "date": "2009-04-20",
+   "links": []
+  },
+  {
+   "title": "Actually As Always",
+   "kind": "Album",
+   "date": "2005-07-21",
+   "links": []
+  },
+  {
+   "title": "甘い予感",
+   "kind": "Album",
+   "date": "2001-10-21",
+   "links": []
+  },
+  {
+   "title": "AS ALWAYS",
+   "kind": "Album",
+   "date": "2001-08-08",
+   "links": []
+  },
+  {
+   "title": "SIMPLE DREAMS",
+   "kind": "Album",
+   "date": "1994",
+   "links": []
+  },
+  {
+   "title": "見知らぬ恋人",
+   "kind": "Album",
+   "date": "1991-02-21",
+   "links": [
+    {
+     "type": "bandcamp",
+     "url": "https://feenieisafan.bandcamp.com/album/mishiranu-koibito"
+    }
+   ]
+  },
+  {
+   "title": "あざやかな出逢い",
+   "kind": "Album",
+   "date": "1991-02-21",
+   "links": []
+  },
+  {
+   "title": "Say You Want Me",
+   "kind": "Album",
+   "date": "1990-10-25",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02860eb34c58069e70aaeafedb",
+ "links": [
+  {
+   "type": "official",
+   "url": "http://miccos.com/"
+  },
+  {
+   "type": "blog",
+   "url": "https://miccok.hatenablog.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/miccorina"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/mitsuko.komuro"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UC3V7GxFhZR4oidNeH3lJP4Q"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/4a36Q8MlEFwaF5Jlbnz82Z"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/372909801"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%AE%A4%E3%81%BF%E3%81%A4%E5%AD%90"
+  }
+ ],
+ "updated": "2026-12-29"
+}

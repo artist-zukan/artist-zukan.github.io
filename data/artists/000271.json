@@ -302,7 +302,7 @@
   {
    "title": "ROOM 802",
    "kind": "Album",
-   "date": "1998-01-01",
+   "date": "1998-05-21",
    "links": [
     {
      "type": "apple",
@@ -340,21 +340,21 @@
    "links": []
   },
   {
-   "title": "きみを求め続けるかぎり",
-   "kind": "Single",
-   "date": "1994-02-21",
-   "links": []
-  },
-  {
    "title": "Giant Steps",
    "kind": "Album",
-   "date": "1994-01-01",
+   "date": "1994-02-28",
    "links": [
     {
      "type": "apple",
      "url": "https://music.apple.com/jp/album/giant-steps/1537091522"
     }
    ]
+  },
+  {
+   "title": "きみを求め続けるかぎり",
+   "kind": "Single",
+   "date": "1994-02-21",
+   "links": []
   },
   {
    "title": "雪の別れ",
@@ -369,21 +369,9 @@
    "links": []
   },
   {
-   "title": "ありがとう",
-   "kind": "Single",
-   "date": "1992-11-06",
-   "links": []
-  },
-  {
-   "title": "HONEST",
-   "kind": "Single",
-   "date": "1992-07-22",
-   "links": []
-  },
-  {
    "title": "六甲おろしふいた",
    "kind": "Album",
-   "date": "1992-01-01",
+   "date": "1992-12-02",
    "links": [
     {
      "type": "spotify",
@@ -400,15 +388,21 @@
    ]
   },
   {
-   "title": "格好悪いふられ方／COWBOY BLUES",
+   "title": "ありがとう",
    "kind": "Single",
-   "date": "1991-07-18",
+   "date": "1992-11-06",
+   "links": []
+  },
+  {
+   "title": "HONEST",
+   "kind": "Single",
+   "date": "1992-07-22",
    "links": []
   },
   {
    "title": "HOMME",
    "kind": "Album",
-   "date": "1991-01-01",
+   "date": "1991-09-26",
    "links": [
     {
      "type": "apple",
@@ -417,10 +411,27 @@
    ]
   },
   {
+   "title": "格好悪いふられ方／COWBOY BLUES",
+   "kind": "Single",
+   "date": "1991-07-18",
+   "links": []
+  },
+  {
    "title": "あいたい",
    "kind": "Single",
    "date": "1990-12-01",
    "links": []
+  },
+  {
+   "title": "APOLLO",
+   "kind": "Album",
+   "date": "1990-09-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/apollo/1537093657"
+    }
+   ]
   },
   {
    "title": "APOLLO",
@@ -439,17 +450,6 @@
    "kind": "Single",
    "date": "1990-04-21",
    "links": []
-  },
-  {
-   "title": "APOLLO",
-   "kind": "Album",
-   "date": "1990-01-01",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/apollo/1537093657"
-    }
-   ]
   },
   {
    "title": "WE ARE TRAVELLIN' BAND",
@@ -610,7 +610,7 @@
    ]
   }
  ],
- "icon": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051741957659b2756ca62a51286be",
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051741957659b2756ca62a51286be",
  "links": [
   {
    "type": "official",
@@ -665,7 +665,7 @@
    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B1%9F%E5%8D%83%E9%87%8C_%28%E3%82%A2%E3%83%BC%E3%83%86%E3%82%A3%E3%82%B9%E3%83%88%29"
   }
  ],
- "updated": "2026-12-20",
+ "updated": "2026-12-29",
  "deezer_tried": "2026-12-16",
  "deezer_id": 3210881,
  "jp_titles": {},

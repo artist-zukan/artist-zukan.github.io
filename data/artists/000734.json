@@ -1,0 +1,458 @@
+{
+ "id": 734,
+ "name": "ermhoi",
+ "kana": "エルムホイ",
+ "roma": "ermhoi",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "山梨県",
+ "qid": "Q105703934",
+ "mbid": "3551437a-9b62-4230-96b4-e4eb04c52c19",
+ "added": "2026-12-29",
+ "releases": [
+  {
+   "title": "IN-BETWEEN",
+   "kind": "Album",
+   "date": "2026-12-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/6818531689"
+    }
+   ]
+  },
+  {
+   "title": "Mugen no Kuni",
+   "kind": "Single",
+   "date": "2026-05-08",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4k6WucL6xqIr1GIPmWdpjf"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1896042271"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/973796771"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/520838066"
+    }
+   ]
+  },
+  {
+   "title": "collaborate#2",
+   "kind": "Single",
+   "date": "2026-05-05",
+   "links": []
+  },
+  {
+   "title": "Seagull and Bear (feat. Black Boboi, Eddna & Rosa Anschütz)",
+   "kind": "Single",
+   "date": "2026-03-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/seagull-and-bear-feat-black-boboi-eddna-rosa-ansch%C3%BCtz/1886391758"
+    }
+   ]
+  },
+  {
+   "title": "Yoake",
+   "kind": "Single",
+   "date": "2026-02-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yoake-single/1877067342"
+    }
+   ]
+  },
+  {
+   "title": "Lights Out",
+   "kind": "Single",
+   "date": "2026-01-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lights-out-single/1870825711"
+    }
+   ]
+  },
+  {
+   "title": "Later",
+   "kind": "Single",
+   "date": "2025-07-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/later-single/1823611758"
+    }
+   ]
+  },
+  {
+   "title": "Mado",
+   "kind": "Album",
+   "date": "2025-03-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mado/1800438958"
+    }
+   ]
+  },
+  {
+   "title": "Monkey",
+   "kind": "Single",
+   "date": "2025-02-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/monkey-single/1790384225"
+    }
+   ]
+  },
+  {
+   "title": "Bothering / Daiji Rushing",
+   "kind": "Single",
+   "date": "2024-12-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bothering-daiji-rushing-single/1783278197"
+    }
+   ]
+  },
+  {
+   "title": "Ginger Island",
+   "kind": "Single",
+   "date": "2024-11-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ginger-island-single/1779236427"
+    }
+   ]
+  },
+  {
+   "title": "Junebug Rhapsody",
+   "kind": "Album",
+   "date": "2023-06-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/junebug-rhapsody/1688222525"
+    }
+   ]
+  },
+  {
+   "title": "DREAM LAND",
+   "kind": "Album",
+   "date": "2021-12-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1OEGQXLpOEGx7i01ktPb51"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1592254637"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000011/4571597257314/"
+    }
+   ]
+  },
+  {
+   "title": "埋立地",
+   "kind": "Single",
+   "date": "2021-10-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%9F%8B%E7%AB%8B%E5%9C%B0-single/1588063767"
+    }
+   ]
+  },
+  {
+   "title": "HOMUNCULUS Original Motion Picture Soundtrack",
+   "kind": "Album",
+   "date": "2021-08-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/homunculus-original-motion-picture-soundtrack/1582207574"
+    }
+   ]
+  },
+  {
+   "title": "Mountain Song",
+   "kind": "Single",
+   "date": "2021-08-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mountain-song-single/1580877161"
+    }
+   ]
+  },
+  {
+   "title": "GRWM",
+   "kind": "Single",
+   "date": "2021-07-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/40AYAz4pJsBZ4TQq8s0TwX"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1574349185"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/241087932"
+    }
+   ]
+  },
+  {
+   "title": "Thunder",
+   "kind": "Single",
+   "date": "2021-03-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/thunder-single/1551790933"
+    }
+   ]
+  },
+  {
+   "title": "E",
+   "kind": "EP",
+   "date": "2021-02-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/e-ep/1551783296"
+    }
+   ]
+  },
+  {
+   "title": "E & Amphitrite",
+   "kind": "Single",
+   "date": "2020-06-09",
+   "links": [
+    {
+     "type": "bandcamp",
+     "url": "https://ermhoi.bandcamp.com/album/e-amphitrite-2"
+    }
+   ]
+  },
+  {
+   "title": "Oh Men",
+   "kind": "Single",
+   "date": "2018-07-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/oh-men-single/1407577212"
+    }
+   ]
+  },
+  {
+   "title": "Junior Refugee",
+   "kind": "Album",
+   "date": "2015-12-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/junior-refugee/1137404901"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051748333b11393eaf77f5ac5786b",
+ "links": [
+  {
+   "type": "x",
+   "url": "https://x.com/Dooonermhoi"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/ermhoi/"
+  },
+  {
+   "type": "threads",
+   "url": "https://www.threads.com/@ermhoi"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/ermhoi"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCnTursU4pPJcsxMv3jT9gGw"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/3kabIShRaQYKg8afAZ1kIc"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/875665160"
+  },
+  {
+   "type": "amazon",
+   "url": "https://music.amazon.co.jp/artists/B01IYN2Y3A"
+  },
+  {
+   "type": "line",
+   "url": "https://music.line.me/artist/mi0000000015031703"
+  },
+  {
+   "type": "bandcamp",
+   "url": "https://ermhoi.bandcamp.com/"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/Ermhoi"
+  }
+ ],
+ "updated": "2026-12-29",
+ "tracks": {
+  "6818531689": [
+   "Paradise ?",
+   "Outside",
+   "Why do humans occupy land?",
+   "Paradise Renovated",
+   "Enclosure/Gaps",
+   "Inside",
+   "Rotation",
+   "In-Between",
+   "Highway Radio ver 6"
+  ],
+  "1896042271": [],
+  "1886391758": [
+   "Seagull and Bear (feat. Black Boboi, Eddna & Rosa Anschütz)"
+  ],
+  "1877067342": [
+   "Yoake"
+  ],
+  "1870825711": [
+   "Lights Out"
+  ],
+  "1823611758": [
+   "Later"
+  ],
+  "1800438958": [
+   "木炭",
+   "That is a big creature",
+   "Frozen Tendency",
+   "After all that talking",
+   "My words can be hard and soft",
+   "Smooth Grains",
+   "NIKAWA bounce",
+   "Bullfrog",
+   "East end"
+  ],
+  "1790384225": [
+   "Monkey"
+  ],
+  "1783278197": [
+   "Bothering",
+   "Daiji Rushing"
+  ],
+  "1779236427": [
+   "Ginger Island"
+  ],
+  "1688222525": [
+   "Fall Mouth So Far",
+   "Misunderstood",
+   "Strenuous Blur",
+   "Pie",
+   "Nile River",
+   "Feats",
+   "The Bird's Lie"
+  ],
+  "1592254637": [
+   "Introduction",
+   "埋立地",
+   "Dream Land Song",
+   "Beautiful",
+   "Softly Sinking",
+   "Kani",
+   "Learn while you sleep",
+   "Pine Tree",
+   "House",
+   "Mountain Song"
+  ],
+  "1588063767": [
+   "埋立地"
+  ],
+  "1582207574": [
+   "Trepanation remix",
+   "Surgeon",
+   "Homunculus",
+   "Lust and Sand",
+   "Reminiscence",
+   "Realization",
+   "Bleary",
+   "Nightmare Queen",
+   "Your wound swimming in fish bowl"
+  ],
+  "1580877161": [
+   "Mountain Song"
+  ],
+  "1574349185": [],
+  "1551790933": [
+   "Thunder",
+   "Better Stay There"
+  ],
+  "1551783296": [
+   "E",
+   "Amphitrite",
+   "E -Daigo Sakuragi Remix-",
+   "Amphitrite -Marty Hicks Remix-"
+  ],
+  "1407577212": [
+   "Oh Men"
+  ],
+  "1137404901": [
+   "Call South Shofar",
+   "Second Thought",
+   "Glamorous R",
+   "Why?",
+   "I'll Never",
+   "Deets",
+   "The Third Eye"
+  ]
+ },
+ "album_names": {
+  "6818531689": "",
+  "1896042271": "",
+  "1886391758": "",
+  "1877067342": "",
+  "1870825711": "",
+  "1823611758": "",
+  "1800438958": "",
+  "1790384225": "",
+  "1783278197": "",
+  "1779236427": "",
+  "1688222525": "",
+  "1592254637": "",
+  "1588063767": "埋立地",
+  "1582207574": "",
+  "1580877161": "",
+  "1574349185": "",
+  "1551790933": "",
+  "1551783296": "",
+  "1407577212": "",
+  "1137404901": ""
+ }
+}

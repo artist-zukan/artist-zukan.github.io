@@ -1,0 +1,450 @@
+{
+ "id": 729,
+ "name": "Kiki vivi lily",
+ "kana": null,
+ "roma": "Kiki vivi lily",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "福岡県",
+ "qid": "Q97177207",
+ "mbid": "07d1be5b-fb59-4e02-a3ea-447c8996ee6d",
+ "added": "2026-12-29",
+ "releases": [
+  {
+   "title": "TOU.",
+   "kind": "EP",
+   "date": "2026-09-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/6807254388"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000005/VEAHD-13551_F/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/1069725901"
+    }
+   ]
+  },
+  {
+   "title": "Typhoon No.18",
+   "kind": "Single",
+   "date": "2026-07-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/typhoon-no-18-single/6780345916"
+    }
+   ]
+  },
+  {
+   "title": "WARUIYUME",
+   "kind": "Single",
+   "date": "2025-11-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/waruiyume-single/1848766811"
+    }
+   ]
+  },
+  {
+   "title": "Ms.Sunshine (feat. Sweet William)",
+   "kind": "Single",
+   "date": "2025-07-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ms-sunshine-feat-sweet-william-single/1825075066"
+    }
+   ]
+  },
+  {
+   "title": "Ms.Sunshine",
+   "kind": "Single",
+   "date": "2025-07-23",
+   "links": []
+  },
+  {
+   "title": "illusion",
+   "kind": "Single",
+   "date": "2024-10-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/illusion-single/1770362306"
+    }
+   ]
+  },
+  {
+   "title": "Blossom",
+   "kind": "EP",
+   "date": "2023-05-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4uvGUceoRnjw0y9LpbyBiz"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/blossom-ep/1680849649"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000013/COKM-44384/"
+    }
+   ]
+  },
+  {
+   "title": "39 Minutes",
+   "kind": "Single",
+   "date": "2023-03-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1bwGXlt6FsF40k0LzSTJbf"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/39-minutes-single/1675220910"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_kjmOuJBjTfvZhnDyM8L0HDiEZ03Ib8lWs"
+    }
+   ]
+  },
+  {
+   "title": "Romance",
+   "kind": "Single",
+   "date": "2022-10-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/romance-single/1649276418"
+    }
+   ]
+  },
+  {
+   "title": "Up to You (feat. SIRUP)",
+   "kind": "Single",
+   "date": "2021-12-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/up-to-you-feat-sirup-single/6796193736"
+    }
+   ]
+  },
+  {
+   "title": "Tasty",
+   "kind": "Album",
+   "date": "2021-10-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5Lo3gHY145xNnpdLRumiGo"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tasty/1583185255"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000013/COKM-43443/"
+    }
+   ]
+  },
+  {
+   "title": "License of Love",
+   "kind": "Single",
+   "date": "2021-07-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/license-of-love-single/1576279662"
+    }
+   ]
+  },
+  {
+   "title": "Good Luck Charm",
+   "kind": "EP",
+   "date": "2020-12-11",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5WmRjSsyuBGorAS6zLL5jZ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1543105537"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000013/COKM-43040/"
+    }
+   ]
+  },
+  {
+   "title": "夏は終わらない",
+   "kind": "Single",
+   "date": "2020-09-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1528826509"
+    }
+   ]
+  },
+  {
+   "title": "melty melty",
+   "kind": "Single",
+   "date": "2020-08-22",
+   "links": [
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/166040412"
+    }
+   ]
+  },
+  {
+   "title": "Over the Rainbow",
+   "kind": "Album",
+   "date": "2019-12-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/550OQP4Yq1H4UQCW2WrLk0"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/over-the-rainbow/1490338293"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_mgh3DDIjsAyLm2GVZQqtbKPPO1OzOcrRs"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/122997732"
+    }
+   ]
+  },
+  {
+   "title": "vivid",
+   "kind": "Album",
+   "date": "2019-06-26",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0zzJw6iyhzOghtD1GQTsxE"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1461083469"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000033/A74389/"
+    }
+   ]
+  },
+  {
+   "title": "Rainbow Town",
+   "kind": "Single",
+   "date": "2019-05-14",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=zOBkRlmUE_M"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/rainbow-town-single/1463377437"
+    }
+   ]
+  },
+  {
+   "title": "Blue in Green",
+   "kind": "Single",
+   "date": "2019-02-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/blue-in-green-single/1454352073"
+    }
+   ]
+  },
+  {
+   "title": "LOVIN’ YOU",
+   "kind": "EP",
+   "date": "2016-09-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lovin-you-ep/1161300704"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174fe3b6188abc328838969e7c5",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://kikivivilily.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/ki_vi_ly"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/kiki_vivi_lily/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UC2qqLtG-gC_2MHj_-t_F13w"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/5D21ZneiMBeuS22kVg2sxE"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1161300827"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/Kiki_vivi_lily"
+  }
+ ],
+ "updated": "2026-12-29",
+ "tracks": {
+  "6807254388": [
+   "Love Affair",
+   "Ms.Sunshine",
+   "恋がリピート feat. Bose",
+   "台風18号",
+   "West Coast",
+   "WARUIYUME"
+  ],
+  "6780345916": [
+   "台風18号"
+  ],
+  "1848766811": [
+   "WARUIYUME"
+  ],
+  "1825075066": [
+   "Ms.Sunshine (feat. Sweet William)"
+  ],
+  "1770362306": [
+   "illusion"
+  ],
+  "1680849649": [
+   "The Day",
+   "39 Minutes",
+   "Paper Drive",
+   "Invisible",
+   "星喫茶店"
+  ],
+  "1675220910": [
+   "39 Minutes"
+  ],
+  "1649276418": [
+   "ロマンス"
+  ],
+  "6796193736": [
+   "Up to You (feat. SIRUP)"
+  ],
+  "1583185255": [
+   "Intro : wip",
+   "Lazy",
+   "手を触れたら",
+   "Yum Yum (feat. Shin Sakiura & Itto)",
+   "Whiskey",
+   "Interlude : Tasty",
+   "You Were Mine",
+   "New Day (feat. Sweet William)",
+   "Onion Soup"
+  ],
+  "1576279662": [
+   "License of Love"
+  ],
+  "1543105537": [
+   "Radio (Intro)",
+   "ひめごと",
+   "ココロオドル (with nobodyknows+)",
+   "The Libertines",
+   "Touring",
+   "See you in Montauk"
+  ],
+  "1528826509": [
+   "夏は終わらない",
+   "夏は終わらない (Instrumental)",
+   "夏は終わらない (Vocal)"
+  ],
+  "1490338293": [
+   "Departure",
+   "Rainbow Town",
+   "The Summer Storm Is Coming",
+   "Blue in Green",
+   "Falling Asleep",
+   "Pink Jewelry Dream",
+   "Winter Stroll",
+   "Gray Spring",
+   "Destination",
+   "Rainbow Town (tofubeats remix)"
+  ],
+  "1461083469": [
+   "So much",
+   "Brand New",
+   "Why",
+   "80denier",
+   "AM0:52 (Sweet William Remix)",
+   "Waste No Time",
+   "カフェイン中毒",
+   "Copenhagen",
+   "K.V.L.F",
+   "Asian Resort",
+   "At last"
+  ],
+  "1463377437": [
+   "Rainbow Town"
+  ],
+  "1454352073": [
+   "Blue in Green"
+  ],
+  "1161300704": [
+   "LOVIN' YOU",
+   "Goes All Right",
+   "CRAZY TOWN",
+   "Mysterious Kiss",
+   "AM0:52",
+   "Stay My Boy"
+  ]
+ },
+ "album_names": {
+  "6807254388": "",
+  "6780345916": "台風18号",
+  "1848766811": "",
+  "1825075066": "",
+  "1770362306": "",
+  "1680849649": "",
+  "1675220910": "",
+  "1649276418": "ロマンス",
+  "6796193736": "",
+  "1583185255": "",
+  "1576279662": "",
+  "1543105537": "",
+  "1528826509": "夏は終わらない",
+  "1490338293": "",
+  "1461083469": "",
+  "1463377437": "",
+  "1454352073": "",
+  "1161300704": ""
+ }
+}

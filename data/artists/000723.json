@@ -1,0 +1,254 @@
+{
+ "id": 723,
+ "name": "わかないづみ",
+ "kana": "わかな いづみ",
+ "roma": "Izumi Wakana",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "静岡県",
+ "qid": "Q67498336",
+ "mbid": "24ef0711-cf76-4877-8f43-ba23edb2b6c7",
+ "added": "2026-12-29",
+ "releases": [
+  {
+   "title": "I want U (Remixed by Handsome Hanzi)",
+   "kind": "Single",
+   "date": "2025-10-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-want-u-remixed-by-handsome-hanzi-single/1848047174"
+    }
+   ]
+  },
+  {
+   "title": "アイスは一日1つまで",
+   "kind": "Single",
+   "date": "2025-10-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A2%E3%82%A4%E3%82%B9%E3%81%AF%E4%B8%80%E6%97%A51%E3%81%A4%E3%81%BE%E3%81%A7-single/1842250006"
+    }
+   ]
+  },
+  {
+   "title": "Nereid",
+   "kind": "Single",
+   "date": "2025-10-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nereid-single/1840324387"
+    }
+   ]
+  },
+  {
+   "title": "All I have left",
+   "kind": "Single",
+   "date": "2025-09-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/all-i-have-left-single/1839357963"
+    }
+   ]
+  },
+  {
+   "title": "継なぐ",
+   "kind": "Single",
+   "date": "2023-03-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%B6%99%E3%81%AA%E3%81%90-single/1674499151"
+    }
+   ]
+  },
+  {
+   "title": "本を贈る",
+   "kind": "Single",
+   "date": "2022-05-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%9C%AC%E3%82%92%E8%B4%88%E3%82%8B-single/1619942259"
+    }
+   ]
+  },
+  {
+   "title": "褪せゆく青に赤を足して",
+   "kind": "Album",
+   "date": "2019-10-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5LKcgQFIUYvJjqriWy8VBA"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1479821560"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000033/A76779/"
+    }
+   ]
+  },
+  {
+   "title": "無題 / エレベーター",
+   "kind": "Album",
+   "date": "2019-09-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%84%A1%E9%A1%8C-%E3%82%A8%E3%83%AC%E3%83%99%E3%83%BC%E3%82%BF%E3%83%BC/1477473415"
+    }
+   ]
+  },
+  {
+   "title": "far from here",
+   "kind": "Album",
+   "date": "2018-11-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/far-from-here/1440966901"
+    }
+   ]
+  },
+  {
+   "title": "僕の名前",
+   "kind": "EP",
+   "date": "2018-09-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%83%95%E3%81%AE%E5%90%8D%E5%89%8D-ep/1420931453"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "https://wakanaizumi.jimdofree.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/izm_ukulele"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/wakanaizm"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/wakana.izumi/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/wakanaukulele"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/@wakanaIzumi"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1420931695"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%82%8F%E3%81%8B%E3%81%AA%E3%81%84%E3%81%A5%E3%81%BF"
+  }
+ ],
+ "updated": "2026-12-29",
+ "apple_tried": "2026-12-29",
+ "apple_ids": [
+  1420931695
+ ],
+ "tracks": {
+  "1848047174": [
+   "I want U (Remixed by Handsome Hanzi)"
+  ],
+  "1842250006": [
+   "アイスは一日1つまで"
+  ],
+  "1840324387": [
+   "Nereid"
+  ],
+  "1839357963": [
+   "All I have left"
+  ],
+  "1674499151": [
+   "継なぐ",
+   "継なぐ (Instrumental)"
+  ],
+  "1619942259": [
+   "本を贈る",
+   "本を贈る (Instrumental)"
+  ],
+  "1479821560": [
+   "紫",
+   "Beautiful things around me",
+   "光る石ころ",
+   "猫とひなたぼっこ",
+   "いつか終わる日まで",
+   "月光の下で",
+   "君が眠る頃",
+   "紫(Acoustic Ver.)",
+   "Raining",
+   "無題(Album Ver.)",
+   "together through life",
+   "Tom's Diner",
+   "エレベーター(Album Ver.)",
+   "sing for…"
+  ],
+  "1477473415": [
+   "無題",
+   "エレベーター",
+   "くじら",
+   "僕の名前(Live)",
+   "Still we live(Live)",
+   "どうでもいい世界(Live)",
+   "砂の時計(Live)"
+  ],
+  "1440966901": [
+   "Shape of You",
+   "I Really Like You",
+   "Stay With Me",
+   "That's What I Like",
+   "We Are Never Ever Getting Back Together",
+   "Hello",
+   "Love Yourself",
+   "Candyman",
+   "Fight Song",
+   "Blank Space",
+   "Rude",
+   "I don't know my name",
+   "Lovin'you"
+  ],
+  "1420931453": [
+   "僕の名前",
+   "Still we live",
+   "わたしをつなぎとめたもの",
+   "砂の時計",
+   "You May Dream",
+   "どうでもいい世界"
+  ]
+ },
+ "album_names": {
+  "1848047174": "",
+  "1842250006": "アイスは一日1つまで",
+  "1840324387": "",
+  "1839357963": "",
+  "1674499151": "継なぐ",
+  "1619942259": "本を贈る",
+  "1479821560": "褪せゆく青に赤を足して",
+  "1477473415": "無題 / エレベーター",
+  "1440966901": "",
+  "1420931453": "僕の名前"
+ }
+}

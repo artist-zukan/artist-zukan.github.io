@@ -1,0 +1,119 @@
+{
+ "id": 727,
+ "name": "川村ゆうこ",
+ "kana": "かわむら ゆうこ",
+ "roma": "Yūko Kawamura",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "青森県",
+ "qid": "Q11478731",
+ "mbid": "4f58a75e-a182-4a96-82f4-42816e35948e",
+ "added": "2026-12-29",
+ "releases": [
+  {
+   "title": "愛は君に姿を変えて",
+   "kind": "Album",
+   "date": "2011-03-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%84%9B%E3%81%AF%E5%90%9B%E3%81%AB%E5%A7%BF%E3%82%92%E5%A4%89%E3%81%88%E3%81%A6/424393139"
+    }
+   ]
+  },
+  {
+   "title": "こんなに空が青くては",
+   "kind": "Album",
+   "date": "2010-09-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%93%E3%82%93%E3%81%AA%E3%81%AB%E7%A9%BA%E3%81%8C%E9%9D%92%E3%81%8F%E3%81%A6%E3%81%AF/393079729"
+    }
+   ]
+  },
+  {
+   "title": "アジアの片隅で",
+   "kind": "EP",
+   "date": "2009-09-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A2%E3%82%B8%E3%82%A2%E3%81%AE%E7%89%87%E9%9A%85%E3%81%A7-ep/330629562"
+    }
+   ]
+  },
+  {
+   "title": "風になりたい〜Keep On Going",
+   "kind": "Album",
+   "date": "",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02fce11250b173766177430370",
+ "links": [
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/kawamurayuko/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/Banako.KawamuraYuko"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/3VqsOtSpVte4XG59REjbmo"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/313618706"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E6%9D%91%E3%82%86%E3%81%86%E3%81%93"
+  }
+ ],
+ "updated": "2026-12-29",
+ "tracks": {
+  "424393139": [
+   "星になる涙",
+   "キラキラ",
+   "あの歌をもう一度",
+   "Keep on going",
+   "Lonely Summer Again",
+   "遠い雨",
+   "匂い起こせよ恋の花",
+   "輝きの瞬間",
+   "Mission of Life",
+   "愛は君に姿を変えて"
+  ],
+  "393079729": [
+   "大晦日",
+   "南の街の少年へ",
+   "孤独なランナー",
+   "おはなし",
+   "スター",
+   "風になりたい",
+   "ディスク・ブルー",
+   "雨は降っているけれど",
+   "ロンサム通り",
+   "錆びたスプーン",
+   "花の季節",
+   "こんなに空が青くては",
+   "風になりたい (<2010 Acoustic Version>)",
+   "輝きの瞬間"
+  ],
+  "330629562": [
+   "アジアの片隅で",
+   "どうしてこんなに悲しいんだろう",
+   "花酔曲",
+   "風になりたい"
+  ]
+ },
+ "album_names": {
+  "424393139": "愛は君に姿を変えて",
+  "393079729": "こんなに空が青くては",
+  "330629562": "アジアの片隅で"
+ }
+}

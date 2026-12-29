@@ -1,0 +1,69 @@
+{
+ "id": 725,
+ "name": "小林直",
+ "kana": "こばやし なお",
+ "roma": "Nao Kobayashi",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "北海道",
+ "qid": "Q11461751",
+ "mbid": "50b1874c-8cec-418a-8e37-fe1057e54728",
+ "added": "2026-12-29",
+ "releases": [
+  {
+   "title": "drop of water",
+   "kind": "Album",
+   "date": "2003-05-21",
+   "links": []
+  },
+  {
+   "title": "あたしのかけら/ザ・ラブソング",
+   "kind": "Single",
+   "date": "2001-10-24",
+   "links": []
+  },
+  {
+   "title": "アサガオ",
+   "kind": "Single",
+   "date": "2001-07-04",
+   "links": []
+  },
+  {
+   "title": "ネイビー",
+   "kind": "Album",
+   "date": "2001-02-21",
+   "links": []
+  },
+  {
+   "title": "泣けるカラダ",
+   "kind": "Album",
+   "date": "2001-01-24",
+   "links": []
+  },
+  {
+   "title": "涙の温度",
+   "kind": "Single",
+   "date": "2000-09-20",
+   "links": []
+  },
+  {
+   "title": "たくさんのキス",
+   "kind": "Single",
+   "date": "2000-05-24",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "x",
+   "url": "https://x.com/nao__kobayashi"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%9E%97%E7%9B%B4"
+  }
+ ],
+ "updated": "2026-12-29",
+ "apple_tried": "2026-12-29"
+}

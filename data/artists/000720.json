@@ -1,0 +1,131 @@
+{
+ "id": 720,
+ "name": "小原明子",
+ "kana": "こはら あきこ",
+ "roma": "Akiko Kohara",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "埼玉県",
+ "qid": "Q11459240",
+ "mbid": "efbdd9fc-7a55-4c67-88f0-0356e0fc6757",
+ "added": "2026-12-29",
+ "releases": [
+  {
+   "title": "AK-Note",
+   "kind": "Album",
+   "date": "2003-03-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ak-note/1703176096"
+    }
+   ]
+  },
+  {
+   "title": "PARTY DRIVE",
+   "kind": "Album",
+   "date": "2002-09-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/party-drive/1703174514"
+    }
+   ]
+  },
+  {
+   "title": "虹色タイムマシーン",
+   "kind": "Single",
+   "date": "2002-07-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%99%B9%E8%89%B2%E3%82%BF%E3%82%A4%E3%83%A0%E3%83%9E%E3%82%B7%E3%83%BC%E3%83%B3-ep/309009053"
+    }
+   ]
+  },
+  {
+   "title": "ためいきの降る夜に",
+   "kind": "Single",
+   "date": "2002-01-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%9F%E3%82%81%E3%81%84%E3%81%8D%E3%81%AE%E9%99%8D%E3%82%8B%E5%A4%9C%E3%81%AB-ep/309003895"
+    }
+   ]
+  },
+  {
+   "title": "MERMAID",
+   "kind": "Single",
+   "date": "2001-11-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mermaid-ep/309001043"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/309001044"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%8E%9F%E6%98%8E%E5%AD%90"
+  }
+ ],
+ "updated": "2026-12-29",
+ "apple_tried": "2026-12-29",
+ "apple_ids": [
+  309001044
+ ],
+ "tracks": {
+  "1703176096": [
+   "奇跡のスタースクレイパー (feat. Makoto Kuriya)",
+   "Torn (feat. Toko Furuuchi)",
+   "Something Four (feat. Smooth Ace & 小沼ようすけ) [Jazz Orchestra Session]",
+   "5th moon (feat. dorlis)",
+   "虹色タイムマシーン (Jazztronik Session)"
+  ],
+  "1703174514": [
+   "虹色タイムマシーン",
+   "雪のスターシップ",
+   "Mermaid",
+   "Prankish Miracle",
+   "ためいきの降る夜に (Lady Drive Remix)",
+   "ニコティアナ",
+   "ガラスの地図",
+   "遠い夜明け",
+   "Look My Way (Bluey's London Vibes Remix)",
+   "Share My Moon",
+   "Party Drive",
+   "In My Spell",
+   "Something Four"
+  ],
+  "309009053": [
+   "虹色タイムマシーン",
+   "眠れる森",
+   "ためいきの降る夜に <Organic Bossa Mix>"
+  ],
+  "309003895": [
+   "ためいきの降る夜に",
+   "Look My Way",
+   "MERMAID ~Fish Market Version~"
+  ],
+  "309001043": [
+   "MERMAID",
+   "フィギア",
+   "Cinderella~ Acoustic Version ~"
+  ]
+ },
+ "album_names": {
+  "1703176096": "",
+  "1703174514": "",
+  "309009053": "虹色タイムマシーン",
+  "309003895": "ためいきの降る夜に",
+  "309001043": ""
+ }
+}

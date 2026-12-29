@@ -1,0 +1,857 @@
+{
+ "id": 733,
+ "name": "meiyo",
+ "kana": null,
+ "roma": "Meiyo",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q105258258",
+ "mbid": "ef85439b-b983-4a4a-b0df-0933893c5309",
+ "added": "2026-12-29",
+ "releases": [
+  {
+   "title": "AI Saved the Perfect Star (feat. Kocchi No Kento)",
+   "kind": "Single",
+   "date": "2026-09-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ai-saved-the-perfect-star-feat-kocchi-no-kento-single/6810901201"
+    }
+   ]
+  },
+  {
+   "title": "Question (Sped Up)",
+   "kind": "Single",
+   "date": "2026-05-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/question-sped-up-single/6770872083"
+    }
+   ]
+  },
+  {
+   "title": "なっていく。",
+   "kind": "Single",
+   "date": "2026-03-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/09CLpyq9BflMMCMx5Y5Jsg"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1886381168"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/943159791"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/508364996"
+    }
+   ]
+  },
+  {
+   "title": "アイエナラエ",
+   "kind": "Single",
+   "date": "2026-01-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1867391850"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_mxdt-EO2UMJElOezlCy70rwouMFE8ZlXA"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/35607d0651df0276e238"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00199957277068/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/893849592"
+    }
+   ]
+  },
+  {
+   "title": "Aienarae (feat. 詩羽)",
+   "kind": "Single",
+   "date": "2026-01-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/aienarae-feat-%E8%A9%A9%E7%BE%BD-single/1867391850"
+    }
+   ]
+  },
+  {
+   "title": "A little bit (feat. Takeshi Tsuruno)",
+   "kind": "Single",
+   "date": "2025-04-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/a-little-bit-feat-takeshi-tsuruno-single/1806985168"
+    }
+   ]
+  },
+  {
+   "title": "それはそれとして。",
+   "kind": "Single",
+   "date": "2024-06-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3B0gRFeFIFLMMffYHUdvhz"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000011/4580789644269/"
+    }
+   ]
+  },
+  {
+   "title": "HOPE!HOPE!HOPE!",
+   "kind": "Single",
+   "date": "2024-04-14",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0KgdfTqID2fIAiy6Dj8SEG"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1739001881"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0D128C7YL"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1023478329/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602465597882/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/570305701"
+    }
+   ]
+  },
+  {
+   "title": "STICKER!!!",
+   "kind": "Single",
+   "date": "2024-01-26",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5I85gUapqe2CTiwuvYy1uI"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1727050758"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1021966337/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/538395212"
+    }
+   ]
+  },
+  {
+   "title": "POP SOS",
+   "kind": "Album",
+   "date": "2023-12-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/53DEKI09t8UCjxruRofSzx"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1716283619"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_lL3ggWAsSyA7rIBtqaPPh-LM6u13QzUWs"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0CN6FJ6YS"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2003911413/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602458822229/"
+    }
+   ]
+  },
+  {
+   "title": "KANPAI FUNK",
+   "kind": "Single",
+   "date": "2023-11-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2DRH6H1Ux7IfCDJRkOmHSG"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1716283619"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.com/albums/B0CN6GH6P3"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb00000000033605e2"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/b20fec9498bb08335652"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1020648243/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602458873627/"
+    }
+   ]
+  },
+  {
+   "title": "やんなっちゃうよな",
+   "kind": "Single",
+   "date": "2023-09-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0v6jXwJVbIIOjSts1E1w4c"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1707114414"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_kRhY-bpiv6he2opXvNOotvILdjwm1MRHg"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/43bc00d00c98d27cd040"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1019959061/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602458477917/"
+    }
+   ]
+  },
+  {
+   "title": "4696",
+   "kind": "Single",
+   "date": "2023-09-03",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2I4Rsbt7IewZqdFwzz6L9x"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1703609327"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_lrDztp1aWX8SLMc7GZ64-409381dMMHmM"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0CG5K2P5G"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/cda8461ef1b6f89a1f91"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/bigup13665916/"
+    }
+   ]
+  },
+  {
+   "title": "Dream Sequel",
+   "kind": "Single",
+   "date": "2023-03-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dream-sequel-single/1675812631"
+    }
+   ]
+  },
+  {
+   "title": "ココロ、オドルほうで。",
+   "kind": "Single",
+   "date": "2023-01-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5ISBD7UVkovU4Hssok3i82"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1659798881"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/cdab401af6b7fe9a1f91"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1016750401/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602455022066/"
+    }
+   ]
+  },
+  {
+   "title": "Kokoro Odoruhoude",
+   "kind": "Single",
+   "date": "2023-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kokoro-odoruhoude-single/1659798881"
+    }
+   ]
+  },
+  {
+   "title": "infinite",
+   "kind": "Single",
+   "date": "2022-12-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7mu30DLJheyS31WvgkxyMJ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1658226650"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000100/SRXX04525B00Z_96/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/383823897"
+    }
+   ]
+  },
+  {
+   "title": "未完成レゾナンス",
+   "kind": "Single",
+   "date": "2022-12-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1656861486"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602448957627/"
+    }
+   ]
+  },
+  {
+   "title": "Unfinished Resonance",
+   "kind": "Single",
+   "date": "2022-12-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/unfinished-resonance-single/1656861486"
+    }
+   ]
+  },
+  {
+   "title": "Neiyona",
+   "kind": "Single",
+   "date": "2022-09-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/neiyona-single/1644859191"
+    }
+   ]
+  },
+  {
+   "title": "Karekore No Korekara",
+   "kind": "Single",
+   "date": "2022-08-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/karekore-no-korekara-single/1639449356"
+    }
+   ]
+  },
+  {
+   "title": "間一発",
+   "kind": "EP",
+   "date": "2022-05-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1OmxRf8VOCmablACDWI6vF"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1617572762"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602445608430/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/314660017"
+    }
+   ]
+  },
+  {
+   "title": "Kanippatsu",
+   "kind": "EP",
+   "date": "2022-05-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kanippatsu-ep/1617572762"
+    }
+   ]
+  },
+  {
+   "title": "Chinese Blue",
+   "kind": "Single",
+   "date": "2022-02-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/chinese-blue-single/1609524724"
+    }
+   ]
+  },
+  {
+   "title": "Nothing's Working Out (feat. Asmi)",
+   "kind": "Single",
+   "date": "2022-01-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nothings-working-out-feat-asmi-single/1601782228"
+    }
+   ]
+  },
+  {
+   "title": "なにやってもうまくいかない",
+   "kind": "Single",
+   "date": "2022-01-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1601782228"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602445196081/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/284157992"
+    }
+   ]
+  },
+  {
+   "title": "クエスチョン",
+   "kind": "Single",
+   "date": "2021-12-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%81%E3%83%A7%E3%83%B3-single/1597677802"
+    }
+   ]
+  },
+  {
+   "title": "ラリー、ラリー",
+   "kind": "Single",
+   "date": "2021-11-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6NBNe7n3iMb1q86rTl2LKU"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1593511053"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000100/SRXX04205B00Z_96/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/271144692"
+    }
+   ]
+  },
+  {
+   "title": "なにやってもうまくいかない",
+   "kind": "Single",
+   "date": "2021-09-26",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0L3CTv09dL9iJL35WNzGXv"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1585523683"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602438828692/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/259806082"
+    }
+   ]
+  },
+  {
+   "title": "Nothing's Working Out",
+   "kind": "Single",
+   "date": "2021-09-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nothings-working-out-single/1585523683"
+    }
+   ]
+  },
+  {
+   "title": "↑↑↓↓←→←→BA",
+   "kind": "Single",
+   "date": "2021-04-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1562058796"
+    }
+   ]
+  },
+  {
+   "title": "机上の空論",
+   "kind": "Single",
+   "date": "2020-12-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%9C%BA%E4%B8%8A%E3%81%AE%E7%A9%BA%E8%AB%96-single/1541998412"
+    }
+   ]
+  },
+  {
+   "title": "うろちょろ",
+   "kind": "Single",
+   "date": "2020-10-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%86%E3%82%8D%E3%81%A1%E3%82%87%E3%82%8D-single/1535612745"
+    }
+   ]
+  },
+  {
+   "title": "ヒルナンデス",
+   "kind": "Single",
+   "date": "2020-10-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%92%E3%83%AB%E3%83%8A%E3%83%B3%E3%83%87%E3%82%B9-brand-new-break-time-single/1533768870"
+    }
+   ]
+  },
+  {
+   "title": "KonichiwaTempraSushiNatto(Solo Edition)",
+   "kind": "Single",
+   "date": "2020-04-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/konichiwatemprasushinatto-solo-edition-single/1506700553"
+    }
+   ]
+  },
+  {
+   "title": "溶ける青春(Solo Edition)",
+   "kind": "Single",
+   "date": "2020-02-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%BA%B6%E3%81%91%E3%82%8B%E9%9D%92%E6%98%A5-solo-edition-single/1496726672"
+    }
+   ]
+  },
+  {
+   "title": "madeal",
+   "kind": "Single",
+   "date": "2019-10-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/madeal-single/1482598725"
+    }
+   ]
+  },
+  {
+   "title": "羊の皮をかぶった山羊",
+   "kind": "Album",
+   "date": "2018-10-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%BE%8A%E3%81%AE%E7%9A%AE%E3%82%92%E3%81%8B%E3%81%B6%E3%81%A3%E3%81%9F%E5%B1%B1%E7%BE%8A/1438342874"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051746c5a4dbd427e276f220ef2fc",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://www.universal-music.co.jp/meiyo"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/meiyo_music"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@meiyo_music"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/takashiwatanabemusic"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCxYgMAULRMCUDV1GZDTDFNw"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/6ggtLFRSvZsS61lbxLujd9"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1437985941"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/1458039/"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/52328252"
+  },
+  {
+   "type": "tidal",
+   "url": "https://tidal.com/artist/16556117"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/Meiyo"
+  }
+ ],
+ "updated": "2026-12-29",
+ "tracks": {
+  "6810901201": [
+   "パーフェクト・スターの喜劇 (feat. こっちのけんと)"
+  ],
+  "6770872083": [
+   "クエスチョン (Sped Up)"
+  ],
+  "1886381168": [
+   "なっていく。"
+  ],
+  "1867391850": [
+   "アイエナラエ (feat. 詩羽)"
+  ],
+  "1806985168": [
+   "ちょっとだけ (feat. つるの剛士)"
+  ],
+  "1739001881": [
+   "HOPE!HOPE!HOPE!"
+  ],
+  "1727050758": [
+   "STICKER!!!"
+  ],
+  "1716283619": [
+   "KonichiwaTempraSushiNatto (POP SOS Ver.)",
+   "なにやってもうまくいかない",
+   "クエスチョン",
+   "PAKU",
+   "ねぇよな",
+   "未完成レゾナンス",
+   "ビートDEトーヒ",
+   "ココロ、オドルほうで。",
+   "KANPAI FUNK (feat. フレデリック)",
+   "Cat Scat",
+   "っすか?",
+   "希望の唄",
+   "魔法の呪文 (POP SOS Ver.)",
+   "いつまであるか (POP SOS Ver.)"
+  ],
+  "1707114414": [
+   "やんなっちゃうよな(with meiyo)"
+  ],
+  "1703609327": [
+   "4696 (feat. meiyo)"
+  ],
+  "1675812631": [
+   "夢の続きを"
+  ],
+  "1659798881": [
+   "ココロ、オドルほうで。"
+  ],
+  "1658226650": [
+   "infinite (feat. 空音 & meiyo)"
+  ],
+  "1656861486": [
+   "未完成レゾナンス"
+  ],
+  "1644859191": [
+   "ねぇよな"
+  ],
+  "1639449356": [
+   "彼此のコレカラ"
+  ],
+  "1617572762": [
+   "なにやってもうまくいかない",
+   "レインボー!",
+   "チャイニーズブルー",
+   "クエスチョン",
+   "あとがき"
+  ],
+  "1609524724": [
+   "チャイニーズブルー"
+  ],
+  "1601782228": [
+   "なにやってもうまくいかない (feat. asmi)"
+  ],
+  "1597677802": [
+   "クエスチョン"
+  ],
+  "1593511053": [
+   "ラリー、ラリー (feat. Pii & meiyo)"
+  ],
+  "1585523683": [
+   "なにやってもうまくいかない"
+  ],
+  "1562058796": [
+   "↑↑↓↓←→←→BA"
+  ],
+  "1541998412": [
+   "机上の空論"
+  ],
+  "1535612745": [
+   "うろちょろ"
+  ],
+  "1533768870": [
+   "ヒルナンデス"
+  ],
+  "1506700553": [
+   "KonichiwaTempraSushiNatto(Solo Edition)"
+  ],
+  "1496726672": [
+   "溶ける青春(Solo Edition)"
+  ],
+  "1482598725": [
+   "いつまであるか",
+   "君のせい",
+   "たりない"
+  ],
+  "1438342874": [
+   "魔法の呪文",
+   "ロードムービー",
+   "シトラス",
+   "日々のこと",
+   "あてのない",
+   "ゆったりと",
+   "I'm Alone",
+   "スーパースター",
+   "サースティ",
+   "数字は嘘をつかない"
+  ]
+ },
+ "album_names": {
+  "6810901201": "パーフェクト・スターの喜劇 (feat. こっちのけんと)",
+  "6770872083": "クエスチョン (Sped Up)",
+  "1886381168": "なっていく。",
+  "1867391850": "アイエナラエ (feat. 詩羽)",
+  "1806985168": "ちょっとだけ (feat. つるの剛士)",
+  "1739001881": "",
+  "1727050758": "",
+  "1716283619": "",
+  "1707114414": "やんなっちゃうよな(with meiyo)",
+  "1703609327": "",
+  "1675812631": "夢の続きを",
+  "1659798881": "ココロ、オドルほうで。",
+  "1658226650": "infinite (feat. 空音 & meiyo)",
+  "1656861486": "未完成レゾナンス",
+  "1644859191": "ねぇよな",
+  "1639449356": "彼此のコレカラ",
+  "1617572762": "間一発",
+  "1609524724": "チャイニーズブルー",
+  "1601782228": "なにやってもうまくいかない (feat. asmi)",
+  "1597677802": "クエスチョン",
+  "1593511053": "ラリー、ラリー (feat. Pii & meiyo)",
+  "1585523683": "なにやってもうまくいかない",
+  "1562058796": "",
+  "1541998412": "机上の空論",
+  "1535612745": "うろちょろ",
+  "1533768870": "ヒルナンデス",
+  "1506700553": "",
+  "1496726672": "溶ける青春(Solo Edition)",
+  "1482598725": "",
+  "1438342874": "羊の皮をかぶった山羊"
+ }
+}

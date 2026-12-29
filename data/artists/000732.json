@@ -1,0 +1,696 @@
+{
+ "id": 732,
+ "name": "小田桐仁義",
+ "kana": "おだぎり じんぎ",
+ "roma": "Jingi Odagiri",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q104013041",
+ "mbid": "7dee4a2a-f86a-4e55-b6dd-d7cc49362a14",
+ "added": "2026-12-29",
+ "releases": [
+  {
+   "title": "Howdy Remedy",
+   "kind": "Single",
+   "date": "2026-12-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/howdy-remedy-single/6848609810"
+    }
+   ]
+  },
+  {
+   "title": "Livep01 (Live)",
+   "kind": "EP",
+   "date": "2026-09-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/livep01-live-ep/6812622105"
+    }
+   ]
+  },
+  {
+   "title": "Days for You",
+   "kind": "Single",
+   "date": "2026-06-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/days-for-you-single/6784893844"
+    }
+   ]
+  },
+  {
+   "title": "Odajin Annex",
+   "kind": "Album",
+   "date": "2026-05-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/odajin-annex/6772157008"
+    }
+   ]
+  },
+  {
+   "title": "BACK TO THE LIGHT",
+   "kind": "Album",
+   "date": "2026-03-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4IidFSvmIM5tpJ5OpQgLda"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/back-to-the-light/1885287790"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0001691201/"
+    }
+   ]
+  },
+  {
+   "title": "Mellow Ride (2026 Ver.)",
+   "kind": "Single",
+   "date": "2026-01-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mellow-ride-2026-ver-single/1866304625"
+    }
+   ]
+  },
+  {
+   "title": "Starter Kit Ai",
+   "kind": "Album",
+   "date": "2025-11-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/starter-kit-ai/1853410629"
+    }
+   ]
+  },
+  {
+   "title": "Toumei",
+   "kind": "Single",
+   "date": "2025-08-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/toumei-single/1829669405"
+    }
+   ]
+  },
+  {
+   "title": "Electric Sheep and Morning Star",
+   "kind": "Single",
+   "date": "2025-06-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/electric-sheep-and-morning-star-single/1822112857"
+    }
+   ]
+  },
+  {
+   "title": "Nomad",
+   "kind": "Single",
+   "date": "2025-04-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nomad-single/1805410919"
+    }
+   ]
+  },
+  {
+   "title": "Fuyu-Shogun",
+   "kind": "Single",
+   "date": "2025-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fuyu-shogun-single/1785489404"
+    }
+   ]
+  },
+  {
+   "title": "Papertown",
+   "kind": "Single",
+   "date": "2024-05-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/papertown-single/1753939065"
+    }
+   ]
+  },
+  {
+   "title": "ベストオブコウイチTV",
+   "kind": "Album",
+   "date": "2024-03-01",
+   "links": []
+  },
+  {
+   "title": "Best of Kouichitv",
+   "kind": "Album",
+   "date": "2024-03-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/best-of-kouichitv/1796330336"
+    }
+   ]
+  },
+  {
+   "title": "Getting Better",
+   "kind": "EP",
+   "date": "2023-12-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1UKZyjbAkpilFo1PdsGxvp"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/getting-better-ep/1725618758"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0001125829/"
+    }
+   ]
+  },
+  {
+   "title": "OUTLET",
+   "kind": "Album",
+   "date": "2023-09-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/outlet/1706722519"
+    }
+   ]
+  },
+  {
+   "title": "Odajin Music",
+   "kind": "Album",
+   "date": "2023-05-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/odajin-music/1697459701"
+    }
+   ]
+  },
+  {
+   "title": "Early 5 Highlights",
+   "kind": "EP",
+   "date": "2022-10-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/early-5-highlights-ep/1649983129"
+    }
+   ]
+  },
+  {
+   "title": "ユウナ",
+   "kind": "Single",
+   "date": "2022-05-25",
+   "links": []
+  },
+  {
+   "title": "STARTER KIT 2",
+   "kind": "Album",
+   "date": "2021-12-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1jZv5kKZxE8UNGPYcWOrOs"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1607036682"
+    }
+   ]
+  },
+  {
+   "title": "しゃにむに",
+   "kind": "Single",
+   "date": "2021-11-03",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2zX8V5orrAoJ0ZqADmSAqt"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1593139111"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B09KV392NW"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb0000000002454225"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1012827566/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000846200/"
+    }
+   ]
+  },
+  {
+   "title": "meme",
+   "kind": "Single",
+   "date": "2020-05-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5XPRGIuvHPvvJMUEtfe9cG"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1511210829"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/b8e3ea8a47d1bd844567"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2001724039/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000624045/"
+    }
+   ]
+  },
+  {
+   "title": "ワイハブルー (2020 Remix)",
+   "kind": "Single",
+   "date": "2020-04-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1509456902"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000618403/"
+    }
+   ]
+  },
+  {
+   "title": "Tutti Frutti",
+   "kind": "Album",
+   "date": "2020-01-08",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3IWGGW1S1XQETu9iFBuDs4"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tutti-frutti/1492993849"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B08374R644"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000579741/"
+    }
+   ]
+  },
+  {
+   "title": "パラレラーズ",
+   "kind": "Single",
+   "date": "2019-04-10",
+   "links": []
+  },
+  {
+   "title": "STARTER KIT",
+   "kind": "Album",
+   "date": "2018-10-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3aFVA5KuImiXoEoDMFXNEM"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1442478799"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B07KKLC1MZ"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/e7b5243e7dbfc726c858"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2001368479/"
+    }
+   ]
+  },
+  {
+   "title": "Maple Fudge",
+   "kind": "Album",
+   "date": "2017-12-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/maple-fudge/1797473588"
+    }
+   ]
+  },
+  {
+   "title": "Filmy Eyes",
+   "kind": "EP",
+   "date": "2017-01-30",
+   "links": []
+  },
+  {
+   "title": "黒糖くるみ",
+   "kind": "Album",
+   "date": "2016-03-20",
+   "links": []
+  },
+  {
+   "title": "Brown Sugar Walnut",
+   "kind": "Album",
+   "date": "2016-03-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/brown-sugar-walnut/1797473374"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02d2f1409e468a8ada124bbf6a",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://www.jingiodagiri.com/"
+  },
+  {
+   "type": "fanclub",
+   "url": "https://odajin.bitfan.id/"
+  },
+  {
+   "type": "shop",
+   "url": "https://jingiodagiri.stores.jp/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/odasoul2015"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/odasoul2015/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCEUQ3-QCs3HrTaQwIKF_n3Q"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/3qevn4uouOI4WYaorRVIDv"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/611677896"
+  },
+  {
+   "type": "amazon",
+   "url": "https://music.amazon.co.jp/artists/B00BNV2EKO"
+  },
+  {
+   "type": "line",
+   "url": "https://music.line.me/artist/mi000000000aa07723"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/426917/"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E7%94%B0%E6%A1%90%E4%BB%81%E7%BE%A9"
+  }
+ ],
+ "updated": "2026-12-29",
+ "tracks": {
+  "6848609810": [
+   "Howdy Remedy"
+  ],
+  "6812622105": [
+   "トーキョーゾンビ (Live at Osaka, 2025)",
+   "ぶっとばす (Live at Osaka, 2025)",
+   "nomad (Live at Tokyo, 2025)",
+   "The Sun Loves Her (Live at Tokyo, 2026)",
+   "Tutti Frutti (Live at Tokyo, 2026)",
+   "Days For You (Live at Tokyo, 2026)"
+  ],
+  "6784893844": [
+   "Days For You"
+  ],
+  "6772157008": [
+   "季節はただ僕らを連れて (2026 Remaster)",
+   "春雨スープ (feat. RIKU) [2026 Remaster]",
+   "ユウナ X",
+   "White Mirage (2024 ver.)",
+   "Birthday (ANNEX ver.)",
+   "寒空のサンダル (2026 Remix)",
+   "My Favorite Streets (2026 Remaster)",
+   "Touch Me (2026 Remaster)",
+   "Guiding Light (無添ver.)",
+   "くるりを塗って (無添ver.)",
+   "薄明光線 (2026 Remaster)",
+   "Plastic Sun (Acoustic ver.)",
+   "風と共に去りぬ (2026 Remaster)",
+   "季節はただ僕らを連れて (2023 Demo)"
+  ],
+  "1885287790": [
+   "キメラ (BTTL ver.)",
+   "ヘドロダンサー",
+   "冬将軍 (BTTL ver.)",
+   "Rug Pull",
+   "ぶっとばす (BTTL ver.)",
+   "I WANT YOU BACK",
+   "nomad (2026 mix)",
+   "晴れた日の車窓にて",
+   "PAPERTOWN (2026 mix)",
+   "フレンズ (BTTL ver.)",
+   "透明 (BTTL ver.)"
+  ],
+  "1866304625": [
+   "Mellow Ride (2026 ver.)"
+  ],
+  "1853410629": [
+   "Warm Again (ver.AI)",
+   "桜の城下町 (ver.AI)",
+   "クエスト (ver.AI)",
+   "浴衣と金魚 (ver.AI)",
+   "White Mirage (ver.AI)",
+   "宇宙の海はホログラム (ver.AI)",
+   "陽気な春さん (ver.AI)",
+   "Fools (ver.AI)",
+   "サマーダンス (ver.AI)",
+   "トーキョーゾンビ (ver.AI)",
+   "ラムネ (ver.AI)",
+   "かぜまち (ver.AI)",
+   "キャラバン (ver.AI)",
+   "Filmy Eyes (ver.AI)",
+   "Same As Yesterday (ver.AI)"
+  ],
+  "1829669405": [
+   "透明"
+  ],
+  "1822112857": [
+   "電気羊とモーニングスター"
+  ],
+  "1805410919": [
+   "nomad"
+  ],
+  "1785489404": [
+   "冬将軍"
+  ],
+  "1753939065": [
+   "PAPERTOWN",
+   "Bookmark",
+   "ぶっとばす"
+  ],
+  "1796330336": [
+   "バイバイ (2024 Remix)",
+   "桜の城下町",
+   "Warm Again",
+   "かぜまち",
+   "トーキョーゾンビ",
+   "クエスト",
+   "パラレラーズ",
+   "meme",
+   "数秘術",
+   "ユウナ",
+   "勘弁して!"
+  ],
+  "1725618758": [
+   "It's Getting Better All The Time",
+   "幸せの予感",
+   "Don't You Remember",
+   "Fly Away With Me",
+   "Home"
+  ],
+  "1706722519": [
+   "COLOR GIRL (OUTLET ver.)",
+   "ペトリコール",
+   "Lucky Dance",
+   "ワイハブルー (feat. わたこう)",
+   "パレード (OUTLET ver.)",
+   "くるりを塗って",
+   "でこぼこワルツ",
+   "渚めぐり",
+   "Good Times Roll",
+   "風と共に去りぬ (OUTLET ver.)"
+  ],
+  "1697459701": [
+   "Good Music",
+   "勘弁して!",
+   "どうしようもない",
+   "Waterslider",
+   "タイムマシンはいらない",
+   "陽だまりの公園",
+   "ユウナ",
+   "今宵はジルバで踊らせて",
+   "無法者",
+   "Miss Your Sunshine (Album Version)",
+   "そして僕らは旅に出る"
+  ],
+  "1649983129": [
+   "たそがれは涙色",
+   "夏の旅人",
+   "サマーレイン",
+   "The Sun Loves Her",
+   "Just Stay By My Side"
+  ],
+  "1607036682": [
+   "しゃにむに",
+   "meme (2022 mix)",
+   "数秘術",
+   "Tutti Frutti (ver.2)",
+   "ティールな街角 (2022 mix)",
+   "パラレラーズ",
+   "街を歩けば",
+   "Sunflower",
+   "おとぎ話をもう一度",
+   "Mellow Ride (2022 mix)",
+   "太陽帆",
+   "素敵じゃないか",
+   "ランプバス",
+   "ペトリコール (Acoustic ver.)",
+   "クエスト (Acoustic ver.)"
+  ],
+  "1593139111": [],
+  "1511210829": [],
+  "1509456902": [],
+  "1492993849": [
+   "Winter Hour",
+   "パラレラーズ",
+   "Tutti Frutti",
+   "カタヌキ",
+   "Mellow Ride (Remaster ver.)",
+   "白い迷宮",
+   "Flower in the Dark",
+   "ティールな街角 (Remaster ver.)",
+   "Plastic Sun",
+   "素敵じゃないか",
+   "Guiding Light",
+   "クエスト (Remaster ver.)"
+  ],
+  "1442478799": [
+   "Warm Again",
+   "桜の城下町",
+   "クエスト",
+   "浴衣と金魚",
+   "White Mirage",
+   "宇宙の海はホログラム",
+   "陽気な春さん",
+   "Fools",
+   "サマーダンス",
+   "トーキョーゾンビ",
+   "ラムネ",
+   "かぜまち",
+   "キャラバン",
+   "Filmy Eyes",
+   "Same As Yesterday"
+  ],
+  "1797473588": [
+   "宇宙の海はホログラム",
+   "トーキョーゾンビ",
+   "Fools",
+   "Warm Again",
+   "Filmy Eyes",
+   "Lonely Walk",
+   "ランドスケープ",
+   "青い潮風",
+   "かぜまち (Album ver.)",
+   "White Mirage"
+  ],
+  "1797473374": [
+   "Sunny Sunday",
+   "カーストワールド",
+   "Hello, Something!",
+   "桜の城下町",
+   "さよならブランコ",
+   "ヒエログリフ",
+   "Back In Your Arms",
+   "渚めぐり",
+   "I Know You'll Find Love Again",
+   "Same As Yesterday"
+  ]
+ },
+ "album_names": {
+  "6848609810": "",
+  "6812622105": "",
+  "6784893844": "",
+  "6772157008": "",
+  "1885287790": "",
+  "1866304625": "",
+  "1853410629": "",
+  "1829669405": "透明",
+  "1822112857": "電気羊とモーニングスター",
+  "1805410919": "",
+  "1785489404": "冬将軍",
+  "1753939065": "",
+  "1796330336": "ベストオブコウイチTV",
+  "1725618758": "",
+  "1706722519": "",
+  "1697459701": "",
+  "1649983129": "",
+  "1607036682": "",
+  "1593139111": "",
+  "1511210829": "",
+  "1509456902": "",
+  "1492993849": "",
+  "1442478799": "",
+  "1797473588": "",
+  "1797473374": "黒糖くるみ"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "id": 726,
+ "name": "小森田実",
+ "kana": "こもりた みのる",
+ "roma": "Minoru Komorita",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "大分県",
+ "qid": "Q11462089",
+ "mbid": "bb504ca7-baf3-4032-ba0b-b90a7747cf45",
+ "added": "2026-12-29",
+ "releases": [
+  {
+   "title": "ゴールデン☆ベスト",
+   "kind": "Album",
+   "date": "2006-05-24",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.comorita.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/Comorita"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/minoru_comorita/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/minoru.comorita"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%A3%AE%E7%94%B0%E5%AE%9F"
+  }
+ ],
+ "updated": "2026-12-29",
+ "apple_tried": "2026-12-29"
+}

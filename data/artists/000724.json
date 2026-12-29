@@ -1,0 +1,66 @@
+{
+ "id": 724,
+ "name": "山平和彦",
+ "kana": "やまひら かずひこ",
+ "roma": "Kazuhiko Yamahira",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "秋田県",
+ "qid": "Q11468333",
+ "mbid": "49fd6b4b-c282-4ba6-8bc2-b38139b186cc",
+ "added": "2026-12-29",
+ "passed": true,
+ "releases": [
+  {
+   "title": "星の灯台",
+   "kind": "Album",
+   "date": "2013-08-07",
+   "links": []
+  },
+  {
+   "title": "風景",
+   "kind": "Album",
+   "date": "2012-10-03",
+   "links": []
+  },
+  {
+   "title": "ラスト・ライヴ",
+   "kind": "Album",
+   "date": "2012-04-25",
+   "links": []
+  },
+  {
+   "title": "「氷河期」レア・ライヴ",
+   "kind": "Album",
+   "date": "2012-04-25",
+   "links": []
+  },
+  {
+   "title": "山平和彦BOX",
+   "kind": "Album",
+   "date": "2004-06-30",
+   "links": []
+  },
+  {
+   "title": "ライヴ!",
+   "kind": "Album",
+   "date": "1991-09-21",
+   "links": []
+  },
+  {
+   "title": "放送禁止歌",
+   "kind": "Album",
+   "date": "1991-07-21",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%B9%B3%E5%92%8C%E5%BD%A6"
+  }
+ ],
+ "updated": "2026-12-29",
+ "apple_tried": "2026-12-29"
+}
