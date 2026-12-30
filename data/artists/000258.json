@@ -12,6 +12,17 @@
  "added": "2026-12-16",
  "releases": [
   {
+   "title": "Sunshine",
+   "kind": "Single",
+   "date": "2026-12-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sunshine-single/6852055271"
+    }
+   ]
+  },
+  {
    "title": "20th Anniversary",
    "kind": "Album",
    "date": "2025-09-05",
@@ -468,6 +479,11 @@
    "Cruel",
    "WARNING",
    "片思いパラダイス"
+  ],
+  "6852055271": [
+   "Sunshine",
+   "タカラモノ",
+   "Calling Me"
   ]
  },
  "album_names": {
@@ -493,7 +509,8 @@
   "1704089092": "",
   "1704088793": "",
   "1703977716": "",
-  "1704772191": ""
+  "1704772191": "",
+  "6852055271": ""
  },
  "bands": [],
  "credits": {

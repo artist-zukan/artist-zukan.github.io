@@ -1,0 +1,36 @@
+{
+ "id": 735,
+ "name": "岩井宏",
+ "kana": "いわい ひろし",
+ "roma": "Hiroshi Iwai",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q11474046",
+ "mbid": "38869f46-b5d9-428e-9826-78d8b07fffab",
+ "added": "2026-12-30",
+ "passed": true,
+ "releases": [
+  {
+   "title": "30才",
+   "kind": "Album",
+   "date": "2012-10-03",
+   "links": []
+  },
+  {
+   "title": "30才",
+   "kind": "Album",
+   "date": "2004-07-28",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E4%BA%95%E5%AE%8F"
+  }
+ ],
+ "updated": "2026-12-30",
+ "apple_tried": "2026-12-30"
+}

@@ -1,0 +1,808 @@
+{
+ "id": 745,
+ "name": "川崎鷹也",
+ "kana": "かわさき たかや",
+ "roma": "Takaya Kawasaki",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "栃木県",
+ "qid": "Q105704184",
+ "mbid": "0df0dbf5-2549-4f85-9ea3-517e5df3bf06",
+ "added": "2026-12-30",
+ "releases": [
+  {
+   "title": "Nantene",
+   "kind": "Single",
+   "date": "2026-12-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nantene-single/6840002272"
+    }
+   ]
+  },
+  {
+   "title": "Namaoto -Vol.3- (Live2026@Nippon Budokan)",
+   "kind": "Album",
+   "date": "2026-11-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/namaoto-vol-3-live2026-nippon-budokan/6836656051"
+    }
+   ]
+  },
+  {
+   "title": "Olive",
+   "kind": "Single",
+   "date": "2026-04-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/olive-single/1885790956"
+    }
+   ]
+  },
+  {
+   "title": "Every day, Every Moment (Takaya Kawasaki X Lulu-lala Friends) [Takaya Kawasaki Ver.]",
+   "kind": "Single",
+   "date": "2025-09-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/every-day-every-moment-takaya-kawasaki-x-lulu-lala/1839414669"
+    }
+   ]
+  },
+  {
+   "title": "Namaoto -Vol.2- (Live2025@PACIFICO Yokohama)",
+   "kind": "EP",
+   "date": "2025-07-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/namaoto-vol-2-live2025-pacifico-yokohama-ep/1825833759"
+    }
+   ]
+  },
+  {
+   "title": "曖昧Blue",
+   "kind": "Album",
+   "date": "2025-05-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2H5ktCz16HxQerEnydNIhO"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1799980075"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/A10302B0011439605S/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/747194411"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/431924945"
+    }
+   ]
+  },
+  {
+   "title": "Aimai Blue",
+   "kind": "Album",
+   "date": "2025-05-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/aimai-blue/1799980075"
+    }
+   ]
+  },
+  {
+   "title": "曖昧Blue",
+   "kind": "Single",
+   "date": "2025-03-14",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3jbh9OxCaU1UeuX1XmmWkm"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/A10302B00114143061/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/722013221"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/421785047"
+    }
+   ]
+  },
+  {
+   "title": "Saikaika",
+   "kind": "Single",
+   "date": "2024-08-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/saikaika-single/1761590677"
+    }
+   ]
+  },
+  {
+   "title": "Yuuhinoue",
+   "kind": "Single",
+   "date": "2024-07-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yuuhinoue-single/1752172877"
+    }
+   ]
+  },
+  {
+   "title": "Managokoro",
+   "kind": "Single",
+   "date": "2024-05-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/managokoro-single/1742776134"
+    }
+   ]
+  },
+  {
+   "title": "Akogare",
+   "kind": "Single",
+   "date": "2024-05-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/akogare-single/1742776370"
+    }
+   ]
+  },
+  {
+   "title": "Stardust Memory",
+   "kind": "Single",
+   "date": "2024-04-03",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/69GGDQfXCATix3I6s7bNYo"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1735516488"
+    }
+   ]
+  },
+  {
+   "title": "Namaoto -Vol.1- (Live2023@Zepp Haneda)",
+   "kind": "EP",
+   "date": "2023-11-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/namaoto-vol-1-live2023-zepp-haneda-ep/1716011836"
+    }
+   ]
+  },
+  {
+   "title": "Megane no Uta",
+   "kind": "Single",
+   "date": "2023-10-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/megane-no-uta-single/1711202885"
+    }
+   ]
+  },
+  {
+   "title": "ぬくもり",
+   "kind": "Album",
+   "date": "2023-06-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1685275312"
+    }
+   ]
+  },
+  {
+   "title": "Nukumori",
+   "kind": "Album",
+   "date": "2023-06-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nukumori/1685275312"
+    }
+   ]
+  },
+  {
+   "title": "Ainouta",
+   "kind": "Single",
+   "date": "2023-03-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ainouta-single/1676445185"
+    }
+   ]
+  },
+  {
+   "title": "4.11",
+   "kind": "Single",
+   "date": "2023-03-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/4-11-single/1676064663"
+    }
+   ]
+  },
+  {
+   "title": "白",
+   "kind": "EP",
+   "date": "2022-09-14",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3XV0J61HKEJ4dvGT4EUQVI"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/A10302B00078891232/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/351119987"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/245535544"
+    }
+   ]
+  },
+  {
+   "title": "Shiro",
+   "kind": "EP",
+   "date": "2022-09-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shiro-ep/1642346013"
+    }
+   ]
+  },
+  {
+   "title": "Genki wo Dashite",
+   "kind": "Single",
+   "date": "2022-09-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/genki-wo-dashite-single/1642344293"
+    }
+   ]
+  },
+  {
+   "title": "Kanashimino Hate",
+   "kind": "Single",
+   "date": "2022-09-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kanashimino-hate-single/1641226457"
+    }
+   ]
+  },
+  {
+   "title": "Sanbyakurokujurokunichi",
+   "kind": "Single",
+   "date": "2022-08-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sanbyakurokujurokunichi-single/1637581426"
+    }
+   ]
+  },
+  {
+   "title": "Melody",
+   "kind": "Single",
+   "date": "2022-07-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/melody-single/1634574839"
+    }
+   ]
+  },
+  {
+   "title": "Aisansan",
+   "kind": "Single",
+   "date": "2022-07-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/aisansan-single/1631993343"
+    }
+   ]
+  },
+  {
+   "title": "FLY HIGH",
+   "kind": "Single",
+   "date": "2022-06-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fly-high-single/1627420223"
+    }
+   ]
+  },
+  {
+   "title": "Ainohi",
+   "kind": "Single",
+   "date": "2022-05-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ainohi-single/1619934928"
+    }
+   ]
+  },
+  {
+   "title": "Answer (2022)",
+   "kind": "Single",
+   "date": "2022-04-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/answer-2022-single/1619209635"
+    }
+   ]
+  },
+  {
+   "title": "Be yourself",
+   "kind": "Single",
+   "date": "2022-01-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/be-yourself-single/1604591143"
+    }
+   ]
+  },
+  {
+   "title": "カレンダー",
+   "kind": "Album",
+   "date": "2021-12-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1T18qFuxU67pmxaZWQRY3f"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1587909153"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/190296422454/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/276845902"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/207361760"
+    }
+   ]
+  },
+  {
+   "title": "Calendar",
+   "kind": "Album",
+   "date": "2021-12-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/calendar/1587909153"
+    }
+   ]
+  },
+  {
+   "title": "ひとりの戦士",
+   "kind": "Single",
+   "date": "2021-06-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%B2%E3%81%A8%E3%82%8A%E3%81%AE%E6%88%A6%E5%A3%AB-single/1568119999"
+    }
+   ]
+  },
+  {
+   "title": "ひとりの戦士 (カラオケ)",
+   "kind": "Single",
+   "date": "2021-05-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%B2%E3%81%A8%E3%82%8A%E3%81%AE%E6%88%A6%E5%A3%AB-%E3%82%AB%E3%83%A9%E3%82%AA%E3%82%B1-single/1570092444"
+    }
+   ]
+  },
+  {
+   "title": "Answer",
+   "kind": "Single",
+   "date": "2021-03-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/answer-single/1557238124"
+    }
+   ]
+  },
+  {
+   "title": "Sakura Rabbit",
+   "kind": "Single",
+   "date": "2021-01-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sakura-rabbit-single/1546887848"
+    }
+   ]
+  },
+  {
+   "title": "Christmas Tonight",
+   "kind": "Single",
+   "date": "2020-11-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/christmas-tonight-single/1573769377"
+    }
+   ]
+  },
+  {
+   "title": "Magic",
+   "kind": "EP",
+   "date": "2020-10-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5rGqcRGkmsRNEBEBqczTdn"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/magic-ep/1573769482"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/190296597411/"
+    }
+   ]
+  },
+  {
+   "title": "Brighter Tomorrow",
+   "kind": "Single",
+   "date": "2018-10-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/brighter-tomorrow-single/1573787996"
+    }
+   ]
+  },
+  {
+   "title": "またね、ヒーロー",
+   "kind": "Single",
+   "date": "2018-07-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%BE%E3%81%9F%E3%81%AD-%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC-single/1404786521"
+    }
+   ]
+  },
+  {
+   "title": "Matane Hero",
+   "kind": "Single",
+   "date": "2018-07-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/matane-hero-single/1573799568"
+    }
+   ]
+  },
+  {
+   "title": "I believe in you",
+   "kind": "Album",
+   "date": "2018-03-14",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/57MaahzIW7aiwZMCiveDsL"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-believe-in-you/1573810332"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/190296596384/"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051742b939b3cb8b1c2f4048be777",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://kawasaki-takaya.com/"
+  },
+  {
+   "type": "note",
+   "url": "https://note.com/kawasaki_takaya/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/kawasaki_takaya"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/kawasaki_takaya/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/takaya.official"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCZwXiIKBc9ok5QsOqXk5kiw"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/3BjFX1nExMNHvSaoLd1I1k"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1404786529"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/1347031/"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E5%B4%8E%E9%B7%B9%E4%B9%9F"
+  }
+ ],
+ "updated": "2026-12-30",
+ "tracks": {
+  "6840002272": [
+   "なんてね"
+  ],
+  "6836656051": [
+   "君の為のキミノウタ (Live2026@Nippon Budokan)",
+   "ぬくもり (Live2026@Nippon Budokan)",
+   "曖昧Blue (Live2026@Nippon Budokan)",
+   "オリーブ (Live2026@Nippon Budokan)",
+   "90℃ (Live2026@Nippon Budokan)",
+   "魔法の絨毯 (Live2026@Nippon Budokan)",
+   "ほろ酔いラブソング (Live2026@Nippon Budokan)",
+   "素晴らしき日々を (Live2026@Nippon Budokan)"
+  ],
+  "1885790956": [
+   "オリーブ",
+   "90℃"
+  ],
+  "1839414669": [
+   "Every day, Every Moment (Takaya Kawasaki Ver.)",
+   "Every day, Every Moment (Takaya Kawasaki Ver.) [Inst.]"
+  ],
+  "1825833759": [
+   "Stardust Memory (Live)",
+   "エンドロール (Live)",
+   "愛心 (Live)",
+   "僕と僕 (Live)",
+   "またね、ヒーロー (Live)"
+  ],
+  "1799980075": [
+   "曖昧Blue",
+   "愛心",
+   "あこがれ",
+   "Stardust Memory",
+   "マイレディ",
+   "夕陽の上",
+   "夢の中",
+   "再会歌",
+   "またね、ヒーロー (Re",
+   "素晴らしき日々を"
+  ],
+  "1761590677": [
+   "再会歌"
+  ],
+  "1752172877": [
+   "夕陽の上"
+  ],
+  "1742776134": [
+   "愛心"
+  ],
+  "1742776370": [
+   "あこがれ"
+  ],
+  "1735516488": [
+   "Stardust Memory"
+  ],
+  "1716011836": [
+   "オレンジ (Live)",
+   "愛の歌 (Live)",
+   "カレンダー (Live)",
+   "魔法の絨毯 (Live)",
+   "君の為のキミノウタ (Live)",
+   "ほろ酔いラブソング (Live)"
+  ],
+  "1711202885": [
+   "メガネのうた"
+  ],
+  "1685275312": [
+   "オレンジ",
+   "愛の歌",
+   "ぬくもり",
+   "エンドロール (2023)",
+   "君の為のキミノウタ (2023)",
+   "4.11",
+   "サクラウサギ (2023)",
+   "春がくる",
+   "This is 人生"
+  ],
+  "1676445185": [
+   "愛の歌"
+  ],
+  "1676064663": [
+   "4.11"
+  ],
+  "1642346013": [
+   "愛燦燦",
+   "悲しみの果て",
+   "元気を出して",
+   "366日",
+   "メロディー"
+  ],
+  "1642344293": [
+   "元気を出して"
+  ],
+  "1641226457": [
+   "悲しみの果て"
+  ],
+  "1637581426": [
+   "366日"
+  ],
+  "1634574839": [
+   "メロディー"
+  ],
+  "1631993343": [
+   "愛燦燦"
+  ],
+  "1627420223": [
+   "FLY HIGH"
+  ],
+  "1619934928": [
+   "愛の灯"
+  ],
+  "1619209635": [
+   "Answer (2022)"
+  ],
+  "1604591143": [
+   "Be yourself"
+  ],
+  "1587909153": [
+   "カレンダー",
+   "僕と僕",
+   "Young Song",
+   "ヘイコウセカイ",
+   "あなたへ",
+   "ありがとう、ありがとう",
+   "明日未来",
+   "ぼくのきもち",
+   "道しるべ"
+  ],
+  "1568119999": [
+   "ひとりの戦士"
+  ],
+  "1570092444": [
+   "ひとりの戦士 (カラオケ) [ソロバージョン]",
+   "ひとりの戦士 (カラオケ) [TEAM ATHLETEバージョン]"
+  ],
+  "1557238124": [
+   "Answer"
+  ],
+  "1546887848": [
+   "サクラウサギ"
+  ],
+  "1573769377": [
+   "今夜のクリスマス"
+  ],
+  "1573769482": [
+   "Let Me Know",
+   "光さす",
+   "エンドロール",
+   "ほろ酔いラブソング"
+  ],
+  "1573787996": [
+   "輝く明日へ"
+  ],
+  "1404786521": [
+   "またね、ヒーロー"
+  ],
+  "1573799568": [
+   "またね、ヒーロー"
+  ],
+  "1573810332": [
+   "Luv Letter",
+   "ベルが鳴る前に",
+   "魔法の絨毯",
+   "幸せあれ",
+   "きのこハンバーグ",
+   "君の為のキミノウタ",
+   "拝啓、ひまわり",
+   "大切な人",
+   "I believe in you"
+  ]
+ },
+ "album_names": {
+  "6840002272": "なんてね",
+  "6836656051": "生音",
+  "1885790956": "オリーブ",
+  "1839414669": "",
+  "1825833759": "生音",
+  "1799980075": "曖昧Blue",
+  "1761590677": "再会歌",
+  "1752172877": "夕陽の上",
+  "1742776134": "愛心",
+  "1742776370": "あこがれ",
+  "1735516488": "",
+  "1716011836": "生音",
+  "1711202885": "メガネのうた",
+  "1685275312": "ぬくもり",
+  "1676445185": "愛の歌",
+  "1676064663": "",
+  "1642346013": "白",
+  "1642344293": "元気を出して",
+  "1641226457": "悲しみの果て",
+  "1637581426": "366日",
+  "1634574839": "メロディー",
+  "1631993343": "愛燦燦",
+  "1627420223": "",
+  "1619934928": "愛の灯",
+  "1619209635": "",
+  "1604591143": "",
+  "1587909153": "カレンダー",
+  "1568119999": "ひとりの戦士",
+  "1570092444": "ひとりの戦士 (カラオケ)",
+  "1557238124": "",
+  "1546887848": "サクラウサギ",
+  "1573769377": "今夜のクリスマス",
+  "1573769482": "",
+  "1573787996": "輝く明日へ",
+  "1404786521": "またね、ヒーロー",
+  "1573799568": "またね、ヒーロー",
+  "1573810332": ""
+ }
+}

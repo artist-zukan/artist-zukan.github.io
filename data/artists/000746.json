@@ -1,0 +1,117 @@
+{
+ "id": 746,
+ "name": "Julia Shortreed",
+ "kana": null,
+ "roma": "Julia Shortreed",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q105741179",
+ "mbid": "5ac3e578-94d8-4603-a97f-5283743aad8a",
+ "added": "2026-12-30",
+ "releases": [
+  {
+   "title": "Mars (feat. Claudia Stoeckli & Daigos)",
+   "kind": "Single",
+   "date": "2026-06-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mars-feat-claudia-stoeckli-daigos-single/6781515619"
+    }
+   ]
+  },
+  {
+   "title": "Violet Sun",
+   "kind": "Album",
+   "date": "2021-01-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/violet-sun/1544420716"
+    }
+   ]
+  },
+  {
+   "title": "Calling you",
+   "kind": "Single",
+   "date": "2018-07-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/calling-you-single/1407577131"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab6761610000517402f5c139a25aa3e0c371d5ba",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://juliashortreed.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/Julia_Shortreed"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/juliashortreed/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/8julia"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCt4hOJR8Kjcv6rBbU-D2wdw"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/6Swtf1UAGASXEJXnhDRjoc"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/719483560"
+  },
+  {
+   "type": "line",
+   "url": "https://music.line.me/artist/mi0000000014603a36"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/1032704/"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/Julia_Shortreed"
+  }
+ ],
+ "updated": "2026-12-30",
+ "tracks": {
+  "6781515619": [
+   "MARS (feat. Claudia Stoeckli & Daigos)"
+  ],
+  "1544420716": [
+   "Hideen lake",
+   "Taste",
+   "Calling you",
+   "Wild Rose",
+   "Come close to me",
+   "Just for you",
+   "Sol",
+   "She saw",
+   "In my hand",
+   "Deep blue night"
+  ],
+  "1407577131": [
+   "Calling you"
+  ]
+ },
+ "album_names": {
+  "6781515619": "",
+  "1544420716": "",
+  "1407577131": ""
+ }
+}

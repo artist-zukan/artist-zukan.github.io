@@ -1,0 +1,43 @@
+{
+ "id": 738,
+ "name": "山本英美",
+ "kana": "やまもと ひでみ",
+ "roma": "Hidemi Yamamoto",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "埼玉県",
+ "qid": "Q11469335",
+ "mbid": "80fdbe31-d0df-409e-b4e3-5e34961e08c9",
+ "added": "2026-12-30",
+ "releases": [
+  {
+   "title": "Boy‐issue〜恋をしようよ〜",
+   "kind": "Album",
+   "date": "1992-04-25",
+   "links": []
+  },
+  {
+   "title": "The Best of Hidemi Yamamoto [1987-1990]",
+   "kind": "Album",
+   "date": "1992-02-04",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "x",
+   "url": "https://x.com/yamamotohidemi"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/hidemi.yamamoto.399"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E6%9C%AC%E8%8B%B1%E7%BE%8E"
+  }
+ ],
+ "updated": "2026-12-30",
+ "apple_tried": "2026-12-30"
+}

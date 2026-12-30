@@ -1,0 +1,37 @@
+{
+ "id": 743,
+ "name": "彬子",
+ "kana": null,
+ "roma": "Akiko",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "東京都",
+ "qid": "Q11488049",
+ "mbid": "52b6e893-3dbc-42f4-a08f-21e98ce35b36",
+ "added": "2026-12-30",
+ "releases": [
+  {
+   "title": "鎖り",
+   "kind": "Single",
+   "date": "2006-06-07",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "x",
+   "url": "https://x.com/akiranochikara"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/akiko_vocal/"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%BD%AC%E5%AD%90_%28%E3%82%B7%E3%83%B3%E3%82%AC%E3%83%BC%E3%82%BD%E3%83%B3%E3%82%B0%E3%83%A9%E3%82%A4%E3%82%BF%E3%83%BC%29"
+  }
+ ],
+ "updated": "2026-12-30",
+ "apple_tried": "2026-12-30"
+}

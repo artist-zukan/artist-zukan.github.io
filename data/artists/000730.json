@@ -1149,5 +1149,149 @@
   "1018728678": "",
   "908668257": "",
   "1649976725": ""
- }
+ },
+ "bands": [
+  {
+   "name": "Soulflex",
+   "mbid": "4dd26171-2f08-4b13-a63c-586d087fcf9e",
+   "member": true,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {
+   "owaridiary": {
+    "アートディレクション": [
+     "Masaki Watanabe"
+    ],
+    "デザイン": [
+     "Masaki Watanabe"
+    ]
+   }
+  },
+  "songs": {
+   "kirakira": {
+    "プロデュース": [
+     "Taka Perry"
+    ]
+   },
+   "location": {
+    "プロデュース": [
+     "Taka Perry"
+    ]
+   },
+   "intoyou": {
+    "プロデュース": [
+     "me-mai"
+    ]
+   },
+   "maybe": {
+    "作曲": [
+     "KYOtaro",
+     "松澤友和"
+    ],
+    "作詞": [
+     "KYOtaro"
+    ]
+   },
+   "ourheaven": {
+    "プロデュース": [
+     "KM"
+    ]
+   },
+   "fineline": {
+    "プロデュース": [
+     "uin"
+    ]
+   },
+   "paradise": {
+    "プロデュース": [
+     "Taka Perry"
+    ]
+   },
+   "gameover": {
+    "プロデュース": [
+     "Taka Perry"
+    ]
+   },
+   "cheesecake": {
+    "プロデュース": [
+     "A.G.O"
+    ]
+   },
+   "rendezvous": {
+    "プロデュース": [
+     "Taka Perry"
+    ]
+   },
+   "tomorrow": {
+    "プロデュース": [
+     "Taka Perry"
+    ]
+   },
+   "sadgirl": {
+    "作詞": [
+     "竹田ダニエル"
+    ],
+    "作詞・作曲": [
+     "Mohamad Auzaie Mohamad Khanafi Bin",
+     "Marc Lian",
+     "SIRUP",
+     "Clarence Liew Xian-Yi"
+    ]
+   },
+   "umami": {
+    "プロデュース": [
+     "whoosh"
+    ]
+   },
+   "undercover": {
+    "プロデュース": [
+     "Taka Perry"
+    ]
+   },
+   "今夜": {
+    "プロデュース": [
+     "Yaffle"
+    ]
+   },
+   "starstrucksirupremix": {
+    "作詞・作曲": [
+     "Olly Alexander",
+     "Clarence Coffee Jr.",
+     "Nathaniel Ledwidge",
+     "Mark Ralph"
+    ]
+   },
+   "rollercoaster": {
+    "プロデュース": [
+     "A.G.O",
+     "SUMIN"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "Masaki Watanabe": "42456f01-f89f-447d-bff5-f8017dccf319",
+  "Taka Perry": "4fcecaac-41e3-4280-96fd-a8d3af88e382",
+  "me-mai": "b7b61aba-84d4-4295-889a-c6baf7069a61",
+  "KYOtaro": "7dec6299-64c5-4439-9d59-daaebc79d5be",
+  "松澤友和": "43109cd3-13c1-4cf0-9e3d-533770012958",
+  "KM": "ebd864f1-1345-4d91-b4c1-1a579836c239",
+  "uin": "03aa9f84-a9f5-4cce-9d43-51b706fac1d1",
+  "A.G.O": "4c1e8eb2-12ab-4abf-9d24-548a459dc376",
+  "竹田ダニエル": "4c0f2f85-776a-4f26-8b75-9eb29c418f99",
+  "Mohamad Auzaie Mohamad Khanafi Bin": "870f43be-c401-4a09-acca-016b3de8e481",
+  "Marc Lian": "0140d56c-7752-46e1-920e-eab8b1f5da25",
+  "SIRUP": "efa09363-f8d3-4e79-b5b7-349dc2c7acf8",
+  "Clarence Liew Xian-Yi": "13816932-e75d-4bec-a842-90a447bc586f",
+  "whoosh": "a1cb864f-0b18-4cc1-a91b-44de33cfc7fb",
+  "Yaffle": "8e8786a3-c0ed-48ff-aca7-dda62b307db8",
+  "Olly Alexander": "e9581624-d443-4dad-86f0-4f489283507c",
+  "Clarence Coffee Jr.": "95527485-5816-4299-9884-f956db2a8ea9",
+  "Nathaniel Ledwidge": "dcbe602e-ad5e-44ad-80d0-adaf6fd5cd70",
+  "Mark Ralph": "e7d191e4-fd86-42d9-9d84-7643633868a2",
+  "SUMIN": "16f456c9-e23b-4675-ab6a-fd295712c256"
+ },
+ "credits_tried": "2026-12-30"
 }

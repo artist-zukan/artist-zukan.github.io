@@ -1,0 +1,489 @@
+{
+ "id": 739,
+ "name": "山根康広",
+ "kana": "やまね やすひろ",
+ "roma": "Yasuhiro Yamane",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "大阪府",
+ "qid": "Q11469553",
+ "mbid": "f5f13277-4179-4223-86be-dce6d0c48db1",
+ "added": "2026-12-30",
+ "releases": [
+  {
+   "title": "PIECE OF LIFE～30TH ANNIVERSARY BEST ALBUM～",
+   "kind": "Album",
+   "date": "2023-12-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/piece-of-life-30th-anniversary-best-album/1717353574"
+    }
+   ]
+  },
+  {
+   "title": "I AM",
+   "kind": "Album",
+   "date": "2023-12-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-am/1717552196"
+    }
+   ]
+  },
+  {
+   "title": "GUARDIAN",
+   "kind": "Single",
+   "date": "2019-06-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/guardian-single/1478116548"
+    }
+   ]
+  },
+  {
+   "title": "栄光の季節",
+   "kind": "Single",
+   "date": "2015-08-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%A0%84%E5%85%89%E3%81%AE%E5%AD%A3%E7%AF%80-single/1029853681"
+    }
+   ]
+  },
+  {
+   "title": "IN THE MIRROR",
+   "kind": "EP",
+   "date": "2015-07-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/in-the-mirror-ep/1004971865"
+    }
+   ]
+  },
+  {
+   "title": "DESTINY-夢をおいかけて-",
+   "kind": "Album",
+   "date": "2013-08-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/destiny-%E5%A4%A2%E3%82%92%E3%81%8A%E3%81%84%E3%81%8B%E3%81%91%E3%81%A6/1717360722"
+    }
+   ]
+  },
+  {
+   "title": "MUSICMAN (-TYPE B-)",
+   "kind": "Album",
+   "date": "2013-06-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/musicman-type-b/663690348"
+    }
+   ]
+  },
+  {
+   "title": "MUSICMAN (-TYPE A-)",
+   "kind": "Album",
+   "date": "2013-06-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/musicman-type-a/663590832"
+    }
+   ]
+  },
+  {
+   "title": "CLOUD 9 [初回盤]",
+   "kind": "EP",
+   "date": "2012-07-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cloud-9-%E5%88%9D%E5%9B%9E%E7%9B%A4-ep/548196652"
+    }
+   ]
+  },
+  {
+   "title": "CLOUD 9",
+   "kind": "EP",
+   "date": "2012-07-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cloud-9-ep/547884749"
+    }
+   ]
+  },
+  {
+   "title": "林檎の木",
+   "kind": "EP",
+   "date": "2010-11-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%9E%97%E6%AA%8E%E3%81%AE%E6%9C%A8-ep/399396448"
+    }
+   ]
+  },
+  {
+   "title": "愛しのマリア",
+   "kind": "EP",
+   "date": "2009-07-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%84%9B%E3%81%97%E3%81%AE%E3%83%9E%E3%83%AA%E3%82%A2-ep/319924473"
+    }
+   ]
+  },
+  {
+   "title": "“HELLO BABY!”1993-2007",
+   "kind": "Album",
+   "date": "2008-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hello-baby-1993-2007/552243471"
+    }
+   ]
+  },
+  {
+   "title": "HEAVEN & EARTH",
+   "kind": "Album",
+   "date": "2004-04-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/heaven-earth/1717355480"
+    }
+   ]
+  },
+  {
+   "title": "STARS.",
+   "kind": "Album",
+   "date": "2002-04-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/stars/1717358427"
+    }
+   ]
+  },
+  {
+   "title": "Mr.FRIENDS",
+   "kind": "Album",
+   "date": "1997-06-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mr-friends/1717362631"
+    }
+   ]
+  },
+  {
+   "title": "Born in 66",
+   "kind": "Album",
+   "date": "1995-09-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/born-in-66/1717363039"
+    }
+   ]
+  },
+  {
+   "title": "恋という名の翼",
+   "kind": "Single",
+   "date": "1995-05-17",
+   "links": []
+  },
+  {
+   "title": "Everyone",
+   "kind": "Single",
+   "date": "1995-02-22",
+   "links": []
+  },
+  {
+   "title": "Yellを君に",
+   "kind": "Single",
+   "date": "1994-09-21",
+   "links": []
+  },
+  {
+   "title": "BACK TO THE TIME",
+   "kind": "Album",
+   "date": "1993-11-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/back-to-the-time/1717354166"
+    }
+   ]
+  },
+  {
+   "title": "Get Along Together—愛を贈りたいから—",
+   "kind": "Single",
+   "date": "1993-09-06",
+   "links": []
+  },
+  {
+   "title": "Get Along Together",
+   "kind": "Single",
+   "date": "1993-01-21",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://y2-66.com/"
+  },
+  {
+   "type": "official",
+   "url": "http://www.tsubasa-records.co.jp/yamane/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/user/MIKILANDpro"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/74584312"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E6%A0%B9%E5%BA%B7%E5%BA%83"
+  }
+ ],
+ "updated": "2026-12-30",
+ "apple_tried": "2026-12-30",
+ "apple_ids": [
+  74584312
+ ],
+ "tracks": {
+  "1717353574": [
+   "Get Along Together -愛を贈りたいから-",
+   "GOOD-BYE LOVE ROAD",
+   "YELLを君に",
+   "恋人よ",
+   "永遠の約束",
+   "恋という名の翼",
+   "FINAL CHANCE",
+   "Everyone",
+   "ALWAYS -いつまでも変わらない-",
+   "STAGE -Born in 66-",
+   "She's my Lady",
+   "Mr.FRIENDS",
+   "ALWAYS Ⅱ",
+   "少年",
+   "SIDE BY ME ずっと伝えたくて・・・",
+   "この愛をかけて",
+   "SINCERELY",
+   "夜間飛行",
+   "八月の詩"
+  ],
+  "1717552196": [
+   "夕立",
+   "WITHOUT U",
+   "1984",
+   "THE ANTHEM -魂の応援歌-",
+   "WALKERS",
+   "IN THE MIRROR",
+   "DIAMOND SIGN"
+  ],
+  "1478116548": [
+   "GUARDIAN",
+   "破れかけた僕らの愛は"
+  ],
+  "1029853681": [
+   "栄光の季節",
+   "VELVET MOON RIDER"
+  ],
+  "1004971865": [
+   "IN THE MIRROR",
+   "WALKERS",
+   "IN THE MIRROR (Instrumental)",
+   "WALKERS (Instrumental)"
+  ],
+  "1717360722": [
+   "「さよなら」を言い出せないまま",
+   "あの時のように",
+   "恋人よ",
+   "YELLを君に (アルバム・バージョン)",
+   "KISHIMU想い",
+   "彼女と映た夏",
+   "LAST SCENE",
+   "BUS STOP",
+   "一粒の想い出",
+   "永遠の約束",
+   "YELLを君に(Orchestra ver.)",
+   "BUS STOP(LIVE ver.)"
+  ],
+  "663690348": [
+   "MUSICMAN",
+   "唇よ愛をさけべ",
+   "愛しのマリア",
+   "IT'S ALL RIGHT",
+   "ROCK'N ROLL NIGHT",
+   "CLOUD 9",
+   "蒼い風",
+   "オーロラ",
+   "GRAND DAYS",
+   "LOVE GUN",
+   "TODAY",
+   "林檎の木",
+   "The Theme Of MUSICMAN#2"
+  ],
+  "663590832": [
+   "MUSICMAN",
+   "唇よ愛をさけべ",
+   "愛しのマリア",
+   "IT'S ALL RIGHT",
+   "ROCK'N ROLL NIGHT",
+   "CLOUD 9",
+   "蒼い風",
+   "オーロラ",
+   "GRAND DAYS",
+   "LOVE GUN",
+   "TODAY",
+   "林檎の木",
+   "The Theme Of MUSICMAN#1"
+  ],
+  "548196652": [
+   "CLOUD 9",
+   "唇よ愛をさけべ",
+   "CLOUD 9 instrumental",
+   "唇よ愛をさけべ instrumental"
+  ],
+  "547884749": [
+   "CLOUD 9",
+   "オーロラ",
+   "CLOUD 9 instrumental",
+   "オーロラ instrumental"
+  ],
+  "399396448": [
+   "林檎の木",
+   "GRAND DAYS",
+   "林檎の木 \"Instrumental\"",
+   "GRAND DAYS \"Instrumental\""
+  ],
+  "319924473": [
+   "愛しのマリア",
+   "IT'S ALL RIGHT",
+   "愛しのマリア \"Instrumental\"",
+   "IT'S ALL RIGHT \"Instrumental\""
+  ],
+  "552243471": [
+   "Get Along Together -愛を贈りたいから",
+   "GOOD-BYE LOVE ROAD",
+   "「さよなら」を言い出せないまま",
+   "恋人よ",
+   "YELLを君に",
+   "永遠の約束",
+   "FINAL CHANCE",
+   "恋という名の翼",
+   "Everyone",
+   "STAGE -Born in 66-",
+   "ALWAYS Ⅰ-いつまでも変わらない-",
+   "ALWAYS Ⅱ",
+   "She's my Lady",
+   "REACH FOR THE STAR",
+   "少年",
+   "WALK WITH YOU",
+   "Mr.FRIENDS",
+   "be-ALIVE",
+   "この愛をかけて",
+   "BLUE BIRD",
+   "HEART",
+   "夜間飛行",
+   "八月の詩"
+  ],
+  "1717355480": [
+   "CRIMSON SKY",
+   "この愛をかけて",
+   "君よ輝け!",
+   "BLUE BIRD",
+   "風の中の少年",
+   "HEART",
+   "夢の途中",
+   "DEAR",
+   "BORDER LINE",
+   "I'M NOT ALONE"
+  ],
+  "1717358427": [
+   "SUPER STAR",
+   "be-ALIVE",
+   "愛の絆",
+   "TELL ME",
+   "黄昏",
+   "Route 66",
+   "青い果実",
+   "NO RETURN",
+   "SIDE BY ME",
+   "LOOKING FOR YOU",
+   "SAY GOOD BYE"
+  ],
+  "1717362631": [
+   "Mr.FRIENDS",
+   "少年",
+   "ALWAYSⅡ",
+   "今日は雨",
+   "She's my Lady",
+   "REACH FOR THE STAR",
+   "WALK WITH YOU"
+  ],
+  "1717363039": [
+   "Lover",
+   "銀の指環",
+   "恋という名の翼",
+   "Final Chance",
+   "哀しき風の中に",
+   "ALWAYSーいつまでも変わらないー",
+   "Stay With Me",
+   "Everyone",
+   "a tear's waltz",
+   "STAGE-Born in 66-"
+  ],
+  "1717354166": [
+   "BACK TO THE TIME",
+   "GOOD-BYE LOVE ROAD",
+   "Get Along Together-愛を贈りたいから-",
+   "お元気ですか?",
+   "おちこぼれのMERRY X'MAS",
+   "聞かないで",
+   "夏の日の中",
+   "君がいるから",
+   "抱きしめて",
+   "時の河を越えて",
+   "Get Along Together 2008 ver.",
+   "時の河を越えて(Orchestra ver.)"
+  ]
+ },
+ "album_names": {
+  "1717353574": "",
+  "1717552196": "",
+  "1478116548": "",
+  "1029853681": "栄光の季節",
+  "1004971865": "",
+  "1717360722": "DESTINY-夢をおいかけて-",
+  "663690348": "",
+  "663590832": "",
+  "548196652": "CLOUD 9 [初回盤]",
+  "547884749": "",
+  "399396448": "林檎の木",
+  "319924473": "愛しのマリア",
+  "552243471": "",
+  "1717355480": "",
+  "1717358427": "",
+  "1717362631": "",
+  "1717363039": "",
+  "1717354166": ""
+ }
+}

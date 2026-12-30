@@ -1,0 +1,63 @@
+{
+ "id": 737,
+ "name": "山本美絵",
+ "kana": "やまもと みえ",
+ "roma": "Mie Yamamoto",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "東京都",
+ "qid": "Q11469299",
+ "mbid": "868cf231-2ad8-4f0e-97d3-8e202c410e91",
+ "added": "2026-12-30",
+ "releases": [
+  {
+   "title": "ジオラマチ",
+   "kind": "Album",
+   "date": "2001-11-28",
+   "links": []
+  },
+  {
+   "title": "カゲロフ",
+   "kind": "Single",
+   "date": "2001-05-17",
+   "links": []
+  },
+  {
+   "title": "オナモミ",
+   "kind": "Album",
+   "date": "2001-03-23",
+   "links": []
+  },
+  {
+   "title": "猫",
+   "kind": "Single",
+   "date": "2001-01-31",
+   "links": []
+  },
+  {
+   "title": "「○○ゴッコ。」",
+   "kind": "Single",
+   "date": "2000-10-18",
+   "links": []
+  },
+  {
+   "title": "カーネル",
+   "kind": "Single",
+   "date": "2000-08-23",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/ShanBenMeiHui"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E6%9C%AC%E7%BE%8E%E7%B5%B5"
+  }
+ ],
+ "updated": "2026-12-30",
+ "apple_tried": "2026-12-30"
+}

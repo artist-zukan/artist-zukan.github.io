@@ -17,20 +17,8 @@
    "date": "2026-07-08",
    "links": [
     {
-     "type": "spotify",
-     "url": "https://open.spotify.com/album/2bQ4lbdeKYxnfe05Y6UcPy"
-    },
-    {
      "type": "apple",
-     "url": "https://music.apple.com/jp/album/6802150916"
-    },
-    {
-     "type": "deezer",
-     "url": "https://www.deezer.com/album/1055834202"
-    },
-    {
-     "type": "tidal",
-     "url": "https://tidal.com/album/552980269"
+     "url": "https://music.apple.com/jp/album/%E5%A4%8F%E8%9D%89-single/6784147802"
     }
    ]
   },
@@ -47,20 +35,12 @@
   },
   {
    "title": "小さな歌",
-   "kind": "EP",
+   "kind": "Single",
    "date": "2025-07-07",
    "links": [
     {
-     "type": "spotify",
-     "url": "https://open.spotify.com/album/3HkSW9YrKFDeGxz0mTg3nu"
-    },
-    {
      "type": "apple",
-     "url": "https://music.apple.com/jp/album/1836140309"
-    },
-    {
-     "type": "mora",
-     "url": "https://mora.jp/package/43000087/AIXX02805B00Z/"
+     "url": "https://music.apple.com/jp/album/%E5%B0%8F%E3%81%95%E3%81%AA%E6%AD%8C-single/1821824548"
     }
    ]
   },
@@ -70,20 +50,8 @@
    "date": "2025-03-05",
    "links": [
     {
-     "type": "spotify",
-     "url": "https://open.spotify.com/album/1PDOiHUsOrzAyHUXlcubC0"
-    },
-    {
      "type": "apple",
-     "url": "https://music.apple.com/jp/album/1794508529"
-    },
-    {
-     "type": "deezer",
-     "url": "https://www.deezer.com/album/708195161"
-    },
-    {
-     "type": "tidal",
-     "url": "https://tidal.com/album/418367754"
+     "url": "https://music.apple.com/jp/album/the-water/1794508529"
     }
    ]
   },
@@ -93,35 +61,19 @@
    "date": "2024-02-08",
    "links": [
     {
-     "type": "spotify",
-     "url": "https://open.spotify.com/album/0VsRjTG2DKvsJLXi95tB6X"
-    },
-    {
      "type": "apple",
-     "url": "https://music.apple.com/jp/album/1732221021"
-    },
-    {
-     "type": "mora",
-     "url": "https://mora.jp/package/43000087/AICL04535B00Z/"
+     "url": "https://music.apple.com/jp/album/%E4%B8%80%E7%B7%9A-single/1727517484"
     }
    ]
   },
   {
-   "title": "スナックJUJU 〜夜のRequest〜 『帰ってきたママ』",
+   "title": "スナックJUJU ～夜のRequest～ 『帰ってきたママ』",
    "kind": "Album",
    "date": "2023-11-01",
    "links": [
     {
-     "type": "spotify",
-     "url": "https://open.spotify.com/album/1TRaceQ2OvqtBD79bEwkmt"
-    },
-    {
      "type": "apple",
-     "url": "https://music.apple.com/jp/album/1712615988"
-    },
-    {
-     "type": "mora",
-     "url": "https://mora.jp/package/43000087/AICL04453B00Z/"
+     "url": "https://music.apple.com/jp/album/%E3%82%B9%E3%83%8A%E3%83%83%E3%82%AFjuju-%E5%A4%9C%E3%81%AErequest-%E5%B8%B0%E3%81%A3%E3%81%A6%E3%81%8D%E3%81%9F%E3%83%9E%E3%83%9E/1712615988"
     }
    ]
   },
@@ -138,20 +90,12 @@
   },
   {
    "title": "Bet On Me",
-   "kind": "Single",
+   "kind": "EP",
    "date": "2023-03-15",
    "links": [
     {
-     "type": "spotify",
-     "url": "https://open.spotify.com/album/0rTpb9TTasG9osavRMEFD3"
-    },
-    {
      "type": "apple",
-     "url": "https://music.apple.com/jp/album/1669681176"
-    },
-    {
-     "type": "mora",
-     "url": "https://mora.jp/package/43000087/AICL04345B00Z/"
+     "url": "https://music.apple.com/jp/album/bet-on-me-ep/1669681176"
     }
    ]
   },
@@ -168,20 +112,12 @@
   },
   {
    "title": "花",
-   "kind": "Single",
+   "kind": "EP",
    "date": "2022-11-23",
    "links": [
     {
-     "type": "spotify",
-     "url": "https://open.spotify.com/album/3sho9cirh8faBkktavxD18"
-    },
-    {
      "type": "apple",
-     "url": "https://music.apple.com/jp/album/1652475339"
-    },
-    {
-     "type": "mora",
-     "url": "https://mora.jp/package/43000087/AICL04306B00Z/"
+     "url": "https://music.apple.com/jp/album/%E8%8A%B1-ep/1652475339"
     }
    ]
   },
@@ -191,61 +127,19 @@
    "date": "2022-03-16",
    "links": [
     {
-     "type": "spotify",
-     "url": "https://open.spotify.com/album/2aRbON07j7h5IrDNp7TPiu"
-    },
-    {
      "type": "apple",
-     "url": "https://music.apple.com/jp/album/1609051975"
-    },
-    {
-     "type": "mora",
-     "url": "https://mora.jp/package/43000087/AICL04203B00Z/"
-    }
-   ]
-  },
-  {
-   "title": "やさしさで溢れるように",
-   "kind": "Single",
-   "date": "2021-11-10",
-   "links": [
-    {
-     "type": "youtube",
-     "url": "https://www.youtube.com/watch?v=sRk67P8IfgE"
-    },
-    {
-     "type": "spotify",
-     "url": "https://open.spotify.com/album/5HZnxDuvzWtmP0kfHNuAbB"
+     "url": "https://music.apple.com/jp/album/%E3%83%A6%E3%83%BC%E3%83%9F%E3%83%B3%E3%82%92%E3%82%81%E3%81%90%E3%82%8B%E7%89%A9%E8%AA%9E/1609051975"
     }
    ]
   },
   {
    "title": "こたえあわせ",
-   "kind": "Single",
+   "kind": "EP",
    "date": "2021-11-10",
    "links": [
     {
-     "type": "spotify",
-     "url": "https://open.spotify.com/album/4iYBCDFCs5GehjMOrIKJ8A"
-    },
-    {
      "type": "apple",
-     "url": "https://music.apple.com/jp/album/1587004481"
-    },
-    {
-     "type": "mora",
-     "url": "https://mora.jp/package/43000087/AICL04132B00Z/"
-    }
-   ]
-  },
-  {
-   "title": "赤い果実",
-   "kind": "Single",
-   "date": "2021-02-10",
-   "links": [
-    {
-     "type": "mora",
-     "url": "https://mora.jp/package/43000100/AIXX01956B00Z_48/"
+     "url": "https://music.apple.com/jp/album/%E3%81%93%E3%81%9F%E3%81%88%E3%81%82%E3%82%8F%E3%81%9B-ep/1587004481"
     }
    ]
   },
@@ -255,27 +149,8 @@
    "date": "2021-01-20",
    "links": [
     {
-     "type": "youtube",
-     "url": "https://www.youtube.com/watch?v=tzugFJc_Lkg"
-    },
-    {
-     "type": "spotify",
-     "url": "https://open.spotify.com/album/4sfkhUnyAChUrcZOpXcBrt"
-    },
-    {
      "type": "apple",
      "url": "https://music.apple.com/jp/album/%E3%81%93%E3%81%AE%E5%A4%9C%E3%82%92%E6%AD%A2%E3%82%81%E3%81%A6%E3%82%88-from-the-first-take-single/1592147893"
-    }
-   ]
-  },
-  {
-   "title": "奇跡を望むなら... (ソウルフル・ワールドver.)",
-   "kind": "Single",
-   "date": "2020-11-27",
-   "links": [
-    {
-     "type": "mora",
-     "url": "https://mora.jp/package/43000006/00050087479954/"
     }
    ]
   },
@@ -291,17 +166,6 @@
    ]
   },
   {
-   "title": "俺のRequest",
-   "kind": "Album",
-   "date": "2020-10-21",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/1534621227"
-    }
-   ]
-  },
-  {
    "title": "Oreno Request",
    "kind": "Album",
    "date": "2020-10-21",
@@ -309,25 +173,6 @@
     {
      "type": "apple",
      "url": "https://music.apple.com/jp/album/oreno-request/1534621227"
-    }
-   ]
-  },
-  {
-   "title": "奏(かなで) / LA・LA・LA LOVE SONG",
-   "kind": "Single",
-   "date": "2020-09-30",
-   "links": [
-    {
-     "type": "spotify",
-     "url": "https://open.spotify.com/album/6brerqQm1w409RuE3DxyMf"
-    },
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/1531754503"
-    },
-    {
-     "type": "deezer",
-     "url": "https://www.deezer.com/album/173287722"
     }
    ]
   },
@@ -355,13 +200,9 @@
   },
   {
    "title": "STAYIN' ALIVE",
-   "kind": "Single",
+   "kind": "EP",
    "date": "2020-02-26",
    "links": [
-    {
-     "type": "spotify",
-     "url": "https://open.spotify.com/album/4TxSfOcHOdvzRCGNNRuJGg"
-    },
     {
      "type": "apple",
      "url": "https://music.apple.com/jp/album/stayin-alive-ep/1538109878"
@@ -375,41 +216,29 @@
    "links": [
     {
      "type": "apple",
-     "url": "https://music.apple.com/jp/album/1535631262"
-    },
-    {
-     "type": "mora",
-     "url": "https://mora.jp/package/43000087/AIXX01627B00Z/"
+     "url": "https://music.apple.com/jp/album/woman-in-love-single/1535631262"
     }
    ]
   },
   {
    "title": "ミライ",
-   "kind": "Single",
+   "kind": "EP",
    "date": "2019-03-06",
    "links": [
     {
-     "type": "spotify",
-     "url": "https://open.spotify.com/album/54CWHzlP1NU78f14JLpGjb"
-    },
-    {
      "type": "apple",
-     "url": "https://music.apple.com/jp/album/1538107342"
-    },
-    {
-     "type": "deezer",
-     "url": "https://www.deezer.com/album/151801812"
+     "url": "https://music.apple.com/jp/album/%E3%83%9F%E3%83%A9%E3%82%A4-ep/1538107342"
     }
    ]
   },
   {
-   "title": "DELICIOUS ~JUJU's JAZZ 3rd Dish~",
+   "title": "DELICIOUS 〜JUJU's JAZZ 3rd Dish〜",
    "kind": "Album",
    "date": "2018-12-05",
    "links": [
     {
      "type": "apple",
-     "url": "https://itunes.apple.com/jp/album/id1437592842"
+     "url": "https://music.apple.com/jp/album/delicious-jujus-jazz-3rd-dish/1538102771"
     }
    ]
   },
@@ -442,7 +271,7 @@
    "links": [
     {
      "type": "apple",
-     "url": "https://itunes.apple.com/jp/album/id1360118759"
+     "url": "https://music.apple.com/jp/album/juju-big-band-jazz-live-so-delicious-so-good/1538101889"
     }
    ]
   },
@@ -454,14 +283,6 @@
     {
      "type": "apple",
      "url": "https://music.apple.com/jp/album/i/1538101912"
-    },
-    {
-     "type": "recochoku",
-     "url": "https://recochoku.jp/album/A2001168519/"
-    },
-    {
-     "type": "mora",
-     "url": "https://mora.jp/package/43000001/4547366350319/"
     }
    ]
   },
@@ -478,7 +299,7 @@
   },
   {
    "title": "東京",
-   "kind": "Single",
+   "kind": "EP",
    "date": "2018-01-24",
    "links": [
     {
@@ -489,20 +310,12 @@
   },
   {
    "title": "いいわけ",
-   "kind": "Single",
+   "kind": "EP",
    "date": "2017-10-11",
    "links": [
     {
-     "type": "spotify",
-     "url": "https://open.spotify.com/album/2GUMqfgKJsCNHQPFSAv6bE"
-    },
-    {
      "type": "apple",
-     "url": "https://music.apple.com/jp/album/1538101484"
-    },
-    {
-     "type": "mora",
-     "url": "https://mora.jp/package/43000087/AICL03418B00Z/"
+     "url": "https://music.apple.com/jp/album/%E3%81%84%E3%81%84%E3%82%8F%E3%81%91-ep/1538101484"
     }
    ]
   },
@@ -524,11 +337,7 @@
    "links": [
     {
      "type": "apple",
-     "url": "https://itunes.apple.com/jp/album/id1173738666"
-    },
-    {
-     "type": "mora",
-     "url": "https://mora.jp/package/43000001/4547366287592/"
+     "url": "https://music.apple.com/jp/album/believe-believe-%E3%81%82%E3%81%AA%E3%81%9F%E4%BB%A5%E5%A4%96%E8%AA%B0%E3%82%82%E6%84%9B%E3%81%9B%E3%81%AA%E3%81%84-single/1538100185"
     }
    ]
   },
@@ -539,11 +348,7 @@
    "links": [
     {
      "type": "apple",
-     "url": "https://itunes.apple.com/jp/album/id1158813367"
-    },
-    {
-     "type": "mora",
-     "url": "https://mora.jp/package/43000001/4547366279146/"
+     "url": "https://music.apple.com/jp/album/%E3%82%B9%E3%83%8A%E3%83%83%E3%82%AFjuju-%E5%A4%9C%E3%81%AErequest/1538100205"
     }
    ]
   },
@@ -565,48 +370,18 @@
    "links": [
     {
      "type": "apple",
-     "url": "https://itunes.apple.com/jp/album/id1087313509"
-    },
-    {
-     "type": "mora",
-     "url": "https://mora.jp/package/43000001/4547403043822/"
+     "url": "https://music.apple.com/jp/album/timeless/1535542849"
     }
    ]
   },
   {
    "title": "WHAT YOU WANT",
    "kind": "Album",
-   "date": "2015-12-08",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/what-you-want/1061855631?uo=4"
-    }
-   ]
-  },
-  {
-   "title": "What You Want",
-   "kind": "Single",
    "date": "2015-11-18",
    "links": [
     {
      "type": "apple",
-     "url": "https://itunes.apple.com/jp/album/id1054849743"
-    },
-    {
-     "type": "mora",
-     "url": "https://mora.jp/package/43000001/4547403042245/"
-    }
-   ]
-  },
-  {
-   "title": "What You Want",
-   "kind": "EP",
-   "date": "2015-11-18",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/what-you-want-ep/1535541117"
+     "url": "https://music.apple.com/jp/album/what-you-want/1535542226"
     }
    ]
   },
@@ -623,7 +398,7 @@
   },
   {
    "title": "WITH YOU",
-   "kind": "Single",
+   "kind": "EP",
    "date": "2015-09-23",
    "links": [
     {
@@ -645,7 +420,7 @@
   },
   {
    "title": "PLAYBACK",
-   "kind": "Single",
+   "kind": "EP",
    "date": "2015-07-08",
    "links": [
     {
@@ -656,7 +431,7 @@
   },
   {
    "title": "Hold me, Hold you / 始まりはいつも突然に",
-   "kind": "Single",
+   "kind": "EP",
    "date": "2015-02-11",
    "links": [
     {
@@ -678,7 +453,7 @@
   },
   {
    "title": "ラストシーン",
-   "kind": "Single",
+   "kind": "EP",
    "date": "2014-09-17",
    "links": [
     {
@@ -699,24 +474,24 @@
    ]
   },
   {
-   "title": "Door/Hot Stuff",
-   "kind": "Single",
+   "title": "DOOR",
+   "kind": "Album",
+   "date": "2014-03-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/door/1538103812"
+    }
+   ]
+  },
+  {
+   "title": "Door / Hot Stuff",
+   "kind": "EP",
    "date": "2014-02-19",
    "links": [
     {
      "type": "apple",
      "url": "https://music.apple.com/jp/album/door-hot-stuff-ep/1535534744"
-    }
-   ]
-  },
-  {
-   "title": "DOOR",
-   "kind": "Album",
-   "date": "2014-02-19",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/door/1538103812"
     }
    ]
   },
@@ -739,16 +514,12 @@
     {
      "type": "apple",
      "url": "https://music.apple.com/jp/album/gift/1538097691"
-    },
-    {
-     "type": "mora",
-     "url": "https://mora.jp/package/43000001/4547403025316/"
     }
    ]
   },
   {
    "title": "守ってあげたい",
-   "kind": "Single",
+   "kind": "EP",
    "date": "2013-11-20",
    "links": [
     {
@@ -759,12 +530,23 @@
   },
   {
    "title": "Distance",
-   "kind": "Single",
+   "kind": "EP",
    "date": "2013-09-18",
    "links": [
     {
      "type": "apple",
      "url": "https://music.apple.com/jp/album/distance-ep/1535533163"
+    }
+   ]
+  },
+  {
+   "title": "DELICIOUS 〜JUJU's JAZZ 2nd Dish〜",
+   "kind": "Album",
+   "date": "2013-06-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/delicious-jujus-jazz-2nd-dish/1538097189"
     }
    ]
   },
@@ -791,17 +573,6 @@
    ]
   },
   {
-   "title": "DELICIOUS~JUJU's JAZZ 2nd Dish~",
-   "kind": "Album",
-   "date": "2013-03-26",
-   "links": [
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/delicious-jujus-jazz-2nd-dish/1538097189"
-    }
-   ]
-  },
-  {
    "title": "Dreamer",
    "kind": "Single",
    "date": "2013-02-27",
@@ -813,7 +584,7 @@
    ]
   },
   {
-   "title": "BEST STORY ～Love stories～",
+   "title": "BEST STORY 〜Love stories〜",
    "kind": "Album",
    "date": "2012-11-07",
    "links": [
@@ -824,7 +595,7 @@
    ]
   },
   {
-   "title": "BEST STORY ～Life stories～",
+   "title": "BEST STORY 〜Life stories〜",
    "kind": "Album",
    "date": "2012-11-07",
    "links": [
@@ -835,19 +606,8 @@
    ]
   },
   {
-   "title": "Opastaja",
-   "kind": "Single",
-   "date": "2012-10-12",
-   "links": [
-    {
-     "type": "deezer",
-     "url": "https://www.deezer.com/album/6002938"
-    }
-   ]
-  },
-  {
    "title": "ありがとう",
-   "kind": "Single",
+   "kind": "EP",
    "date": "2012-10-10",
    "links": [
     {
@@ -868,14 +628,8 @@
    ]
   },
   {
-   "title": "MTV UNPLUGGED JUJU",
-   "kind": "Album",
-   "date": "2012-08-01",
-   "links": []
-  },
-  {
    "title": "ただいま",
-   "kind": "Single",
+   "kind": "EP",
    "date": "2012-06-13",
    "links": [
     {
@@ -886,7 +640,7 @@
   },
   {
    "title": "sign",
-   "kind": "Single",
+   "kind": "EP",
    "date": "2012-01-25",
    "links": [
     {
@@ -919,7 +673,7 @@
   },
   {
    "title": "YOU / BELOVED",
-   "kind": "Single",
+   "kind": "EP",
    "date": "2011-08-31",
    "links": [
     {
@@ -929,7 +683,7 @@
    ]
   },
   {
-   "title": "YOU",
+   "title": "You",
    "kind": "Album",
    "date": "2011-07-13",
    "links": [
@@ -941,7 +695,7 @@
   },
   {
    "title": "また明日...",
-   "kind": "Single",
+   "kind": "EP",
    "date": "2011-06-01",
    "links": [
     {
@@ -952,7 +706,7 @@
   },
   {
    "title": "さよならの代わりに / 願い",
-   "kind": "Single",
+   "kind": "EP",
    "date": "2011-04-06",
    "links": [
     {
@@ -960,12 +714,6 @@
      "url": "https://music.apple.com/jp/album/%E3%81%95%E3%82%88%E3%81%AA%E3%82%89%E3%81%AE%E4%BB%A3%E3%82%8F%E3%82%8A%E3%81%AB-%E9%A1%98%E3%81%84-ep/1535519607"
     }
    ]
-  },
-  {
-   "title": "この夜を止めてよ",
-   "kind": "Single",
-   "date": "2010-11-17",
-   "links": []
   },
   {
    "title": "この夜を止めてよ",
@@ -990,8 +738,8 @@
    ]
   },
   {
-   "title": "Hello, Again~昔からある場所~",
-   "kind": "Single",
+   "title": "Hello, Again〜昔からある場所〜",
+   "kind": "EP",
    "date": "2010-07-28",
    "links": [
     {
@@ -1002,7 +750,7 @@
   },
   {
    "title": "Trust In You",
-   "kind": "Single",
+   "kind": "EP",
    "date": "2010-05-26",
    "links": [
     {
@@ -1035,7 +783,7 @@
   },
   {
    "title": "桜雨 / READY FOR LOVE / S.H.E. / Last Kiss",
-   "kind": "Single",
+   "kind": "EP",
    "date": "2010-02-24",
    "links": [
     {
@@ -1046,7 +794,7 @@
   },
   {
    "title": "PRESENT",
-   "kind": "Single",
+   "kind": "EP",
    "date": "2009-11-25",
    "links": [
     {
@@ -1057,7 +805,7 @@
   },
   {
    "title": "明日がくるなら",
-   "kind": "Single",
+   "kind": "EP",
    "date": "2009-04-29",
    "links": [
     {
@@ -1100,12 +848,6 @@
    ]
   },
   {
-   "title": "素直になれたら / I can be free",
-   "kind": "Single",
-   "date": "2008-11-26",
-   "links": []
-  },
-  {
    "title": "空",
    "kind": "Single",
    "date": "2008-10-08",
@@ -1117,14 +859,8 @@
    ]
   },
   {
-   "title": "君のすべてに",
-   "kind": "Single",
-   "date": "2008-08-13",
-   "links": []
-  },
-  {
-   "title": "MY LIFE",
-   "kind": "EP",
+   "title": "My Life",
+   "kind": "Album",
    "date": "2008-06-11",
    "links": [
     {
@@ -1134,8 +870,8 @@
    ]
   },
   {
-   "title": "どんなに遠くても…",
-   "kind": "Single",
+   "title": "どんなに遠くても...",
+   "kind": "EP",
    "date": "2008-04-23",
    "links": [
     {
@@ -1146,7 +882,7 @@
   },
   {
    "title": "Wish for snow / 奇跡を望むなら...Xmas story",
-   "kind": "Single",
+   "kind": "EP",
    "date": "2007-12-12",
    "links": [
     {
@@ -1168,7 +904,7 @@
   },
   {
    "title": "ナツノハナ",
-   "kind": "Single",
+   "kind": "EP",
    "date": "2007-08-08",
    "links": [
     {
@@ -1178,8 +914,8 @@
    ]
   },
   {
-   "title": "Open Your Heart ～素顔のままで～",
-   "kind": "EP",
+   "title": "Open Your Heart〜素顔のままで〜",
+   "kind": "Album",
    "date": "2007-06-06",
    "links": [
     {
@@ -1189,9 +925,9 @@
    ]
   },
   {
-   "title": "奇跡を望むなら…",
+   "title": "奇跡を望むなら...",
    "kind": "Single",
-   "date": "2006-11-21",
+   "date": "2006-11-22",
    "links": [
     {
      "type": "apple",
@@ -1277,7 +1013,7 @@
    "url": "https://ja.wikipedia.org/wiki/JUJU"
   }
  ],
- "updated": "2026-12-20",
+ "updated": "2026-12-30",
  "deezer_tried": "2026-12-16",
  "deezer_id": 13961165,
  "jp_titles": {},
@@ -2001,6 +1737,99 @@
    "光の中へ",
    "INFATUATION -stoically wet version-",
    "LET'S WAIT AWHILE"
+  ],
+  "6784147802": [
+   "夏蝉"
+  ],
+  "1821824548": [
+   "小さな歌"
+  ],
+  "1727517484": [
+   "一線"
+  ],
+  "1538102771": [
+   "Remember (The Good Times)",
+   "New York New York",
+   "Englishman In New York  (Duet) [with Toshinobu Kubota]",
+   "Fly Me To The Moon",
+   "I Didn't Know What Time It Was",
+   "Stolen Moments",
+   "Walk On By",
+   "Black Coffee",
+   "Besame Mucho",
+   "Smile",
+   "What A Wonderful World",
+   "Walk Between Raindrops",
+   "My Favorite Things",
+   "メトロ"
+  ],
+  "1538101889": [
+   "The Lady Is A Tramp (BIG BAND JAZZ LIVE ver.)",
+   "It's A Jazz Thing!! (BIG BAND JAZZ LIVE ver.)",
+   "Night And Day (BIG BAND JAZZ LIVE Ver.)",
+   "We Are In Love (BIG BAND JAZZ LIVE Ver.)",
+   "Take Five (BIG BAND JAZZ LIVE Ver.)",
+   "Fever (BIG BAND JAZZ LIVE Ver.)",
+   "The Look Of Love (BIG BAND JAZZ LIVE Ver.)",
+   "Sway (Quien Sera) (BIG BAND JAZZ LIVE Ver.)",
+   "What Are You Doing The Rest Of Your Life (BIG BAND JAZZ LIVEVer.)",
+   "Guess Who I Saw Today (BIG BAND JAZZ LIVE Ver.)",
+   "Cry Me A River (BIG BAND JAZZ LIVE Ver.)",
+   "Lullaby Of Birdland (BIG BAND JAZZ LIVE Ver.)",
+   "A Woman Needs Jazz (BIG BAND JAZZ LIVE Ver.)",
+   "It Don't Mean A Thing (BIG BAND JAZZ LIVE Ver.)"
+  ],
+  "1538100185": [
+   "believe believe",
+   "believe believe (feat. Yugo Akabe)",
+   "あなた以外誰も愛せない"
+  ],
+  "1538100205": [
+   "六本木心中",
+   "ロンリー・チャップリン (with Masayuki Suzuki)",
+   "夏をあきらめて",
+   "まちぶせ",
+   "桃色吐息",
+   "駅",
+   "二人でお酒を",
+   "DESIRE -情熱-",
+   "恋におちて",
+   "夢の途中",
+   "シルエット・ロマンス",
+   "つぐない",
+   "ラヴ・イズ・オーヴァー",
+   "恋人よ",
+   "GOODBYE DAY"
+  ],
+  "1535542849": [
+   "The Rose",
+   "You've Got A Friend",
+   "DON'T KNOW WHY",
+   "Saving All My Love For You",
+   "Beautiful",
+   "New York State Of Mind",
+   "NEVER STOP",
+   "I like it",
+   "Viva La Vida",
+   "Can't Take My Eyes Off Of You",
+   "There Must Be An Angel (Playing With My Heart)",
+   "夢見るシャンソン人形",
+   "Someday My Prince Will Come (いつか王子様が)"
+  ],
+  "1535542226": [
+   "ラストシーン",
+   "甜い罠",
+   "PLAYBACK",
+   "The One (I Want)",
+   "君がついた嘘なら",
+   "予感",
+   "始まりはいつも突然に",
+   "Eternally",
+   "Brand New Days Will Love You",
+   "Unsatisfied",
+   "What You Want",
+   "Hold me, Hold you",
+   "WITH YOU"
   ]
  },
  "album_names": {
@@ -2091,7 +1920,16 @@
   "1535495115": "Open Your Heart〜素顔のままで〜",
   "1535493610": "奇跡を望むなら...",
   "1535484679": "",
-  "1535491055": "光の中へ"
+  "1535491055": "光の中へ",
+  "6784147802": "夏蝉",
+  "1821824548": "小さな歌",
+  "1727517484": "一線",
+  "1538102771": "",
+  "1538101889": "",
+  "1538100185": "believe believe / あなた以外誰も愛せない",
+  "1538100205": "スナックJUJU 〜夜のRequest〜",
+  "1535542849": "",
+  "1535542226": ""
  },
  "bands": [
   {

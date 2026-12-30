@@ -446,5 +446,89 @@
   "1463377437": "",
   "1454352073": "",
   "1161300704": ""
- }
+ },
+ "bands": [],
+ "credits": {
+  "works": {},
+  "songs": {
+   "farewellinstrumental": {
+    "プロデュース": [
+     "DJ HASEBE"
+    ],
+    "作曲": [
+     "DJ HASEBE"
+    ],
+    "作詞": [
+     "kiki vivi lily",
+     "空音"
+    ]
+   },
+   "39minutes": {
+    "作曲": [
+     "kiki vivi lily",
+     "小川翔",
+     "山本連"
+    ],
+    "作詞": [
+     "kiki vivi lily"
+    ]
+   },
+   "touring": {
+    "プロデュース": [
+     "Kan Sano"
+    ]
+   },
+   "farewelldjmixedversion": {
+    "作曲": [
+     "DJ HASEBE"
+    ],
+    "作詞": [
+     "kiki vivi lily",
+     "空音"
+    ]
+   },
+   "farewell": {
+    "プロデュース": [
+     "DJ HASEBE"
+    ],
+    "作曲": [
+     "DJ HASEBE"
+    ],
+    "作詞": [
+     "kiki vivi lily",
+     "空音"
+    ]
+   },
+   "ロマンス": {
+    "作曲": [
+     "Ulf Turesson"
+    ],
+    "作詞": [
+     "原田知世"
+    ]
+   },
+   "seeyouinmontauk": {
+    "作曲": [
+     "荒田洸",
+     "kiki vivi lily",
+     "小川翔"
+    ],
+    "作詞": [
+     "kiki vivi lily"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "DJ HASEBE": "a40e4f43-6671-4d0e-b079-103a1e237d7f",
+  "kiki vivi lily": "07d1be5b-fb59-4e02-a3ea-447c8996ee6d",
+  "空音": "70483839-d5df-45cc-ac3a-7fc8cb457c4a",
+  "小川翔": "2a25b031-2e35-40cd-84cc-3abd0c79a416",
+  "山本連": "b49bf2d5-0708-460f-a19d-fa4c92cfd811",
+  "Kan Sano": "ab3e9c05-3bb8-4f08-9a8d-ee5601ed9ab6",
+  "Ulf Turesson": "0b61d9f4-1880-4fdc-9c1b-ffd7122db20e",
+  "原田知世": "664711df-2fb0-4ee5-aaf6-a8d1a6e8a2b9",
+  "荒田洸": "6792fa0e-43c0-4254-85e9-de0215f4eddc"
+ },
+ "credits_tried": "2026-12-30"
 }

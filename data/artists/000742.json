@@ -1,0 +1,39 @@
+{
+ "id": 742,
+ "name": "彩月",
+ "kana": "さつき",
+ "roma": "Satsuki",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "神奈川県",
+ "qid": "Q11488004",
+ "mbid": "6636a3ba-db62-4303-b940-b5c940ad270f",
+ "added": "2026-12-30",
+ "releases": [
+  {
+   "title": "レクイエム/鳥になる時",
+   "kind": "Single",
+   "date": "2000-05-10",
+   "links": []
+  },
+  {
+   "title": "ねむの木",
+   "kind": "Single",
+   "date": "1999-10-27",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "x",
+   "url": "https://x.com/s_t_king"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%BD%A9%E6%9C%88"
+  }
+ ],
+ "updated": "2026-12-30",
+ "apple_tried": "2026-12-30"
+}
