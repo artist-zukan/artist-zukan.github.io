@@ -1,0 +1,62 @@
+{
+ "id": 750,
+ "name": "Okkaaa",
+ "kana": null,
+ "roma": "Okkaaa",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "東京都",
+ "qid": "Q106478412",
+ "mbid": "a7faadab-e752-4d94-b0a0-a5ed4d4abb06",
+ "added": "2026-12-31",
+ "releases": [
+  {
+   "title": "awake/asleep",
+   "kind": "Single",
+   "date": "2020-04-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0V1NJDpsLZuxDC0dC06HbR"
+    },
+    {
+     "type": "soundcloud",
+     "url": "https://soundcloud.com/djokkaaa/sets/awakeasleep-ep"
+    },
+    {
+     "type": "bandcamp",
+     "url": "https://okkaaa.bandcamp.com/album/awake-asleep-single"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174da20ecc32cca5eafd2be9775",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://www.okkaaa.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/okkaaa_1109"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/@okkaaa1109"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/0XKKphL5aa8LY6Fn5hXjCF"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/14740567"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/Okkaaa"
+  }
+ ],
+ "updated": "2026-12-31"
+}

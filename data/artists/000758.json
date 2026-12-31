@@ -1,0 +1,744 @@
+{
+ "id": 758,
+ "name": "さとうもか",
+ "kana": "さとうもか",
+ "roma": "satomoka",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "岡山県",
+ "qid": "Q108109354",
+ "mbid": "1c73716c-9645-4ec8-b6b1-6ec74cd69709",
+ "added": "2026-12-31",
+ "releases": [
+  {
+   "title": "shilly shally",
+   "kind": "Album",
+   "date": "2026-09-30",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5rjmNzq5XSaQn5Ud3g2gUU"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/6793505090"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/1035295662"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/559676898"
+    }
+   ]
+  },
+  {
+   "title": "Chinese Lunch",
+   "kind": "Single",
+   "date": "2026-05-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/chinese-lunch-single/1895103232"
+    }
+   ]
+  },
+  {
+   "title": "喫茶ドエル",
+   "kind": "Single",
+   "date": "2026-02-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/75J0VDy8yNgc00CbsiRzv1"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1874854583"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/A10302B0013294914T/"
+    }
+   ]
+  },
+  {
+   "title": "DOELL",
+   "kind": "Single",
+   "date": "2026-02-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/doell-single/1874854583"
+    }
+   ]
+  },
+  {
+   "title": "今を抱きしめて",
+   "kind": "Single",
+   "date": "2025-11-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5Pna8aXR0HdRtjqrevSumt"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1847812166"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/A10302B0012742553C/"
+    }
+   ]
+  },
+  {
+   "title": "Ima wo Dakishimete",
+   "kind": "Single",
+   "date": "2025-11-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ima-wo-dakishimete-single/1847812166"
+    }
+   ]
+  },
+  {
+   "title": "愛は罠",
+   "kind": "Single",
+   "date": "2025-04-09",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2im9tKQhqcjG8jefWqPQJo"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1804888269"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/A10302B0011556794D/"
+    }
+   ]
+  },
+  {
+   "title": "Ai wa Wana",
+   "kind": "Single",
+   "date": "2025-04-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ai-wa-wana-single/1804888269"
+    }
+   ]
+  },
+  {
+   "title": "ERA",
+   "kind": "Album",
+   "date": "2024-10-09",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4AST7oNUUabMN3eclBIBHz"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/era/1771690278"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/A10302B00107433450/"
+    }
+   ]
+  },
+  {
+   "title": "チェーン・オブ・ユース",
+   "kind": "Single",
+   "date": "2024-07-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0dHBhUXpJUdzWcWBJypGBZ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1756047601"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/A10302B0010356258K/"
+    }
+   ]
+  },
+  {
+   "title": "CHAIN OF YOUTH",
+   "kind": "Single",
+   "date": "2024-07-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/chain-of-youth-single/1756047601"
+    }
+   ]
+  },
+  {
+   "title": "Peach Perfect",
+   "kind": "Single",
+   "date": "2024-05-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1xVn2xmewfPWuDGzoUCVtj"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1743427128"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/A10302B00100852148/"
+    }
+   ]
+  },
+  {
+   "title": "Everyday",
+   "kind": "Single",
+   "date": "2024-03-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6ixXVAnvxRiOpufVVZc6wb"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1734816868"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_n5wzVpZ87Zowb7gjuuuDU_24MirKFkdnU"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0CXDSND11"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/bd73bb698ea791823e31"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1023221035/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/A10302B0009898769F/"
+    }
+   ]
+  },
+  {
+   "title": "予定",
+   "kind": "Single",
+   "date": "2024-01-31",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1aG43xnhN7F9hRw2QB0rPp"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1725710442"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2004081462/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0001125782/"
+    }
+   ]
+  },
+  {
+   "title": "Yotei",
+   "kind": "Single",
+   "date": "2024-01-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yotei-single/1767977777"
+    }
+   ]
+  },
+  {
+   "title": "ルビー",
+   "kind": "Single",
+   "date": "2023-11-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4DQs9gBjb5jIJDZu8VrCmq"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0001144785/"
+    }
+   ]
+  },
+  {
+   "title": "Ruby",
+   "kind": "Single",
+   "date": "2023-11-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ruby-single/1788163651"
+    }
+   ]
+  },
+  {
+   "title": "魔法",
+   "kind": "Single",
+   "date": "2022-07-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3vcoq8uYCBi7tTkDTVfSuj"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1632922895"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602448177834/"
+    }
+   ]
+  },
+  {
+   "title": "舟",
+   "kind": "Single",
+   "date": "2022-03-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2Tk1eZ18JkT3AnSz12RYSJ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1610231862"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602445487714/"
+    }
+   ]
+  },
+  {
+   "title": "愛はもう",
+   "kind": "Single",
+   "date": "2022-03-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5xyPLgqYuuDIuKr5hpB9bi"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1610231139"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602445416806/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/297800252"
+    }
+   ]
+  },
+  {
+   "title": "WOOLLY",
+   "kind": "Album",
+   "date": "2021-09-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/40GMabuvjGSXCKwUPmNPy8"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1586069631"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602438884551/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/263650752"
+    }
+   ]
+  },
+  {
+   "title": "Cupid’s arrow",
+   "kind": "Single",
+   "date": "2021-08-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0zS9SF8iQf5tgOEbyknar5"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1580651635"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602438695676/"
+    }
+   ]
+  },
+  {
+   "title": "boring drama",
+   "kind": "Single",
+   "date": "2021-07-30",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2yvsB9USrcoCn1BZjbjgV1"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/boring-drama-single/1578593657"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000814568/"
+    }
+   ]
+  },
+  {
+   "title": "Love Buds",
+   "kind": "Single",
+   "date": "2021-04-28",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5ZOKF7KQuViEoP79p4swwQ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1567145324"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602438203758/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/231121002"
+    }
+   ]
+  },
+  {
+   "title": "For ten minutes, for a hundred yen",
+   "kind": "Single",
+   "date": "2021-03-03",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2TzyvL1uqprPSyG8LBehrf"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1554037653"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/208359612"
+    }
+   ]
+  },
+  {
+   "title": "L.A.Z.Y.",
+   "kind": "Single",
+   "date": "2021-02-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6o6C2RZKz1tlcURFjvDkEY"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000742586/"
+    }
+   ]
+  },
+  {
+   "title": "GLINTS",
+   "kind": "Album",
+   "date": "2020-07-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2AaJdkuyuwCz5RTztFhRzJ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1521810557"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000107/4522197135496/"
+    }
+   ]
+  },
+  {
+   "title": "Empty Dream (Instrumental)",
+   "kind": "Single",
+   "date": "2020-04-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/empty-dream-instrumental-single/1506321767"
+    }
+   ]
+  },
+  {
+   "title": "empty dream",
+   "kind": "Single",
+   "date": "2020-03-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6iHnE5cyE4GCo5vGmax5Ch"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/empty-dream-single/1503955930"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000601382/"
+    }
+   ]
+  },
+  {
+   "title": "melt bitter",
+   "kind": "EP",
+   "date": "2020-01-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6HtIYzXgZyoTc5QczqYZiI"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1490118580"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000107/4522197134413/"
+    }
+   ]
+  },
+  {
+   "title": "Merry go round",
+   "kind": "Album",
+   "date": "2019-03-13",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1g6otgiyPrXpy9iRBdKxio"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1454799395"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000011/4538182810958/"
+    }
+   ]
+  },
+  {
+   "title": "スキップ",
+   "kind": "Single",
+   "date": "2019-02-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7E69INHrrzOIvPXUQowc6m"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000011/4538182806890/"
+    }
+   ]
+  },
+  {
+   "title": "SKIP with Hatsune Miku / SKIP with Moka Sato",
+   "kind": "Single",
+   "date": "2019-02-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/skip-with-hatsune-miku-skip-with-moka-sato-single/1451304814"
+    }
+   ]
+  },
+  {
+   "title": "般若心経",
+   "kind": "Single",
+   "date": "2018-12-28",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0VAyO7puL3n9sRneiKqJqO"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%88%AC%E8%8B%A5%E5%BF%83%E7%B5%8C-single/1445652180"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000494393/"
+    }
+   ]
+  },
+  {
+   "title": "melt summer / 友達",
+   "kind": "Single",
+   "date": "2018-08-08",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4lw364xHLblk1Tes8e0FM3"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000011/4538182772850/"
+    }
+   ]
+  },
+  {
+   "title": "melt summer / tomodachi",
+   "kind": "Single",
+   "date": "2018-08-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/melt-summer-tomodachi-single/1414900003"
+    }
+   ]
+  },
+  {
+   "title": "おかし",
+   "kind": "Single",
+   "date": "2018-06-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6PN74LV2amsz02387EkGwN"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%8A%E3%81%8B%E3%81%97-single/1398762833"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000033/A65479/"
+    }
+   ]
+  },
+  {
+   "title": "Lukewarm",
+   "kind": "Album",
+   "date": "2018-03-14",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/16uiJ9U33rAHRiWlbToud3"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1350333876"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000011/4538182744468/"
+    }
+   ]
+  },
+  {
+   "title": "THE WONDERFUL VOYAGE",
+   "kind": "Album",
+   "date": "2015-12-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1KzkyLLKPiVr3nuFGL4Lk9"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1727062231"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000011/4997184960373/"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174e64d65a1d06daa92a35b3269",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://www.satomoka.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/rrw6sv"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/uribinn0ecnad"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/_satomoka_/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@_satomoka_"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCWmkw9mnpGO6TWuDSLctSfA"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/0yFTQM79Y12E6J6aOPRoZg"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1018793703"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/1910381/"
+  },
+  {
+   "type": "soundcloud",
+   "url": "https://soundcloud.com/satomoka"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%81%95%E3%81%A8%E3%81%86%E3%82%82%E3%81%8B"
+  }
+ ],
+ "updated": "2026-12-31"
+}

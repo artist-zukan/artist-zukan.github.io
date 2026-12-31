@@ -1,0 +1,88 @@
+{
+ "id": 753,
+ "name": "工藤慎太郎",
+ "kana": "くどう しんたろう",
+ "roma": "Shintarō Kudō",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "埼玉県",
+ "qid": "Q11479579",
+ "mbid": "ca36c458-d2d6-409b-a6b8-e7db3a38ae8d",
+ "added": "2026-12-31",
+ "releases": [
+  {
+   "title": "手",
+   "kind": "Album",
+   "date": "2013-09-18",
+   "links": []
+  },
+  {
+   "title": "薔薇の日々",
+   "kind": "Single",
+   "date": "2010-11-17",
+   "links": []
+  },
+  {
+   "title": "ふたつでひとつ",
+   "kind": "Album",
+   "date": "2010-04-21",
+   "links": []
+  },
+  {
+   "title": "2つで1つ",
+   "kind": "Single",
+   "date": "2009-05-20",
+   "links": []
+  },
+  {
+   "title": "愛でいこうぜ!/Message〜「光州5・18」によせて〜",
+   "kind": "Single",
+   "date": "2008-06-18",
+   "links": []
+  },
+  {
+   "title": "願い/君を想う",
+   "kind": "Single",
+   "date": "2007-12-05",
+   "links": []
+  },
+  {
+   "title": "愛でいこうぜ!",
+   "kind": "Album",
+   "date": "2007-09-19",
+   "links": []
+  },
+  {
+   "title": "声をなくしても",
+   "kind": "Single",
+   "date": "2007-01-10",
+   "links": []
+  },
+  {
+   "title": "シェフ/Message",
+   "kind": "Single",
+   "date": "2006-01-25",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.kudoshintaro.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/kudoshintaro"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/kudo_shintaro/"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B7%A5%E8%97%A4%E6%85%8E%E5%A4%AA%E9%83%8E"
+  }
+ ],
+ "updated": "2026-12-31"
+}

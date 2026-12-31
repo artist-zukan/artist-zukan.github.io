@@ -1,0 +1,36 @@
+{
+ "id": 754,
+ "name": "干場かなえ",
+ "kana": "ほしば かなえ",
+ "roma": "Kanae Hoshiba",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "北海道",
+ "qid": "Q11481891",
+ "mbid": "d003cadb-9c3c-4c76-ae7b-0725017899fc",
+ "added": "2026-12-31",
+ "releases": [
+  {
+   "title": "アズキイロ",
+   "kind": "Single",
+   "date": "2008-07-16",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.hoshibakanae.com/"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/kanae-hoshiba/"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B9%B2%E5%A0%B4%E3%81%8B%E3%81%AA%E3%81%88"
+  }
+ ],
+ "updated": "2026-12-31"
+}

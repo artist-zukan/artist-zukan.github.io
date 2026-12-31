@@ -1,0 +1,154 @@
+{
+ "id": 764,
+ "name": "辻村有記",
+ "kana": "つじむら ゆうき",
+ "roma": "Yūki Tsujimura",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q108110442",
+ "mbid": "99ad9526-a277-4944-930a-755f5ddcab0b",
+ "added": "2026-12-31",
+ "releases": [
+  {
+   "title": "Otogibanashi (feat. Isumi Kominato)",
+   "kind": "Single",
+   "date": "2021-10-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/otogibanashi-feat-isumi-kominato-single/1586745119"
+    }
+   ]
+  },
+  {
+   "title": "Head-Bang",
+   "kind": "Single",
+   "date": "2021-06-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/head-bang-single/1567858548"
+    }
+   ]
+  },
+  {
+   "title": "Snowflakes",
+   "kind": "EP",
+   "date": "2018-12-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/snowflakes-ep/1445818673"
+    }
+   ]
+  },
+  {
+   "title": "それを強さと呼びたい ～2018ver.～",
+   "kind": "Single",
+   "date": "2018-06-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7mN3ozNgT1nyL2WrKvUL5m"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000029/4943566171080/"
+    }
+   ]
+  },
+  {
+   "title": "Pop",
+   "kind": "EP",
+   "date": "2018-01-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/pop-ep/1442957465"
+    }
+   ]
+  },
+  {
+   "title": "Actions Over Words",
+   "kind": "Single",
+   "date": "2018-01-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/actions-over-words-single/1445303213"
+    }
+   ]
+  },
+  {
+   "title": "Light (feat. Takatugu Matsumura)",
+   "kind": "Single",
+   "date": "2018-01-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/light-feat-takatugu-matsumura-single/1444321235"
+    }
+   ]
+  },
+  {
+   "title": "Light",
+   "kind": "Single",
+   "date": "2017-08-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/light-single/1444855565"
+    }
+   ]
+  },
+  {
+   "title": "Ame Dance",
+   "kind": "Single",
+   "date": "2017-07-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ame-dance-single/1444325468"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174c3b8ffa91825091754189fea",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://tsujimurayuki.com/"
+  },
+  {
+   "type": "official",
+   "url": "https://www.amuse.co.jp/artist/A8854/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/t_yuki_staff"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/yoru_yuki_asa/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/tsujimurayuki.official"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/2usd39DBTQFC0bzU8vVlAA"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/564400828"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E8%BE%BB%E6%9D%91%E6%9C%89%E8%A8%98"
+  }
+ ],
+ "updated": "2026-12-31"
+}

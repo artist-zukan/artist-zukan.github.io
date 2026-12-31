@@ -251,7 +251,7 @@
   },
   {
    "type": "youtube",
-   "url": "https://www.youtube.com/user/MIKILANDpro"
+   "url": "https://www.youtube.com/channel/UCwKyh_gDO5cdP7yd7NSzcAg"
   },
   {
    "type": "apple",
@@ -262,7 +262,7 @@
    "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E6%A0%B9%E5%BA%B7%E5%BA%83"
   }
  ],
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "apple_tried": "2026-12-30",
  "apple_ids": [
   74584312
@@ -485,5 +485,14 @@
   "1717362631": "",
   "1717363039": "",
   "1717354166": ""
+ },
+ "submitted_links": [
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCwKyh_gDO5cdP7yd7NSzcAg"
+  }
+ ],
+ "fixed": {
+  "name": "山根康広"
  }
 }

@@ -1,0 +1,113 @@
+{
+ "id": 751,
+ "name": "川江美奈子",
+ "kana": "かわえ みなこ",
+ "roma": "Minako Kawae",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "東京都",
+ "qid": "Q11478875",
+ "mbid": "febcbf13-8576-48bc-99ef-09eb129d4b74",
+ "added": "2026-12-31",
+ "releases": [
+  {
+   "title": "太陽と月",
+   "kind": "Single",
+   "date": "2023-09-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0njCrkZzenktji4QuCJy85"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1705205016"
+    }
+   ]
+  },
+  {
+   "title": "letters2〜愛に帰ろう〜",
+   "kind": "Album",
+   "date": "2011-06-15",
+   "links": []
+  },
+  {
+   "title": "LIFE375",
+   "kind": "Album",
+   "date": "2009-11-11",
+   "links": []
+  },
+  {
+   "title": "letters",
+   "kind": "Album",
+   "date": "2008-09-10",
+   "links": []
+  },
+  {
+   "title": "ピアノ",
+   "kind": "Single",
+   "date": "2007-10-10",
+   "links": []
+  },
+  {
+   "title": "「星の王子さま」サウンドストーリー",
+   "kind": "Album",
+   "date": "2006-07-26",
+   "links": []
+  },
+  {
+   "title": "この星の鼓動",
+   "kind": "Album",
+   "date": "2006-05-31",
+   "links": []
+  },
+  {
+   "title": "君の唄",
+   "kind": "Single",
+   "date": "2006-03-22",
+   "links": []
+  },
+  {
+   "title": "ぬくもり",
+   "kind": "Single",
+   "date": "2005-11-30",
+   "links": []
+  },
+  {
+   "title": "しあわせ",
+   "kind": "Single",
+   "date": "2005-09-07",
+   "links": []
+  },
+  {
+   "title": "時の自画像",
+   "kind": "Album",
+   "date": "2005-04-20",
+   "links": []
+  },
+  {
+   "title": "宿り木",
+   "kind": "Single",
+   "date": "2005-03-02",
+   "links": []
+  },
+  {
+   "title": "願い唄",
+   "kind": "Single",
+   "date": "2004-10-20",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.minakokawae.com/"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E6%B1%9F%E7%BE%8E%E5%A5%88%E5%AD%90"
+  }
+ ],
+ "updated": "2026-12-31"
+}

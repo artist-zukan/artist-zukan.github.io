@@ -1,0 +1,322 @@
+{
+ "id": 756,
+ "name": "SARM",
+ "kana": null,
+ "roma": "SARM",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q108109330",
+ "mbid": "071aef5a-397f-4073-b955-a5e9668e2e71",
+ "added": "2026-12-31",
+ "releases": [
+  {
+   "title": "Check for Pulse",
+   "kind": "Single",
+   "date": "2026-08-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/check-for-pulse-single/6790000226"
+    }
+   ]
+  },
+  {
+   "title": "Error State",
+   "kind": "Single",
+   "date": "2025-12-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/error-state-single/1851508414"
+    }
+   ]
+  },
+  {
+   "title": "Khabar",
+   "kind": "Single",
+   "date": "2025-07-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/khabar-single/1821160908"
+    }
+   ]
+  },
+  {
+   "title": "あなたと最後",
+   "kind": "Single",
+   "date": "2024-10-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7xvi7YFhng5BdsgdVEHT17"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1773879827"
+    }
+   ]
+  },
+  {
+   "title": "anata to saigo",
+   "kind": "Single",
+   "date": "2024-10-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/anata-to-saigo-single/1773879827"
+    }
+   ]
+  },
+  {
+   "title": "Schadenfreude",
+   "kind": "Single",
+   "date": "2024-09-20",
+   "links": []
+  },
+  {
+   "title": "IRiS",
+   "kind": "Single",
+   "date": "2024-06-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5BhRz8c9yZHYLrMWwyeYM3"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1752444743"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000029/4943566186626/"
+    }
+   ]
+  },
+  {
+   "title": "Tefu Tefu",
+   "kind": "Single",
+   "date": "2024-04-26",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1z9aZbZS6qfxf8DUd0G1y8"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1739739337"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000029/4943566185339/"
+    }
+   ]
+  },
+  {
+   "title": "AI ga shitaino",
+   "kind": "Single",
+   "date": "2023-11-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3B5ZfYrLZidnOy5M9L8pxE"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1712070114"
+    }
+   ]
+  },
+  {
+   "title": "D♡ve Queen",
+   "kind": "Single",
+   "date": "2023-08-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/d-ve-queen-single/1699199915"
+    }
+   ]
+  },
+  {
+   "title": "Bonbon GiRL (Instrumental)",
+   "kind": "Single",
+   "date": "2022-05-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bonbon-girl-instrumental-single/1624404790"
+    }
+   ]
+  },
+  {
+   "title": "Persona Ladies",
+   "kind": "Single",
+   "date": "2022-01-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3k0vPasFvZZ3SuZOYv54zI"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/persona-ladies-single/1603201924"
+    }
+   ]
+  },
+  {
+   "title": "BONBON GiRL",
+   "kind": "Single",
+   "date": "2020-10-11",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4QxnCKt8Ots5UFrQCEFedh"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bon-bon-girl-single/1533078461"
+    }
+   ]
+  },
+  {
+   "title": "I don't wanna do",
+   "kind": "EP",
+   "date": "2020-01-12",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/52IEbPXDyvlT0uzbLdcsrK"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1493121383"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000580816/"
+    }
+   ]
+  },
+  {
+   "title": "Muscari",
+   "kind": "Single",
+   "date": "2019-08-28",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3KV0007oP0sOwXgV5Q42o4"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1476400595"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb000000000195eeb8"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/31aecb2ec028648caa11"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1008285668/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000547729/"
+    }
+   ]
+  },
+  {
+   "title": "I still got it",
+   "kind": "Single",
+   "date": "2019-07-14",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3z2FKyw2oVMvYA1lzB3s1h"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1470905557"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1008176398/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000537024/"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174b8ce35e274c18dde344d0d7a",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://www.sarm.jp/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/xxSARM"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/xxsarm/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@xxsarm"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCFjmEqKVGqWv_WG-ctnb8zA"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/53pyDdbX1I71Wcyr8ZPJAP"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1470902317"
+  },
+  {
+   "type": "ytmusic",
+   "url": "https://music.youtube.com/channel/UCGQRsZTrZFLBDKTVHy2sM4w"
+  },
+  {
+   "type": "amazon",
+   "url": "https://music.amazon.co.jp/artists/B0042OMLIO"
+  },
+  {
+   "type": "line",
+   "url": "https://music.line.me/webapp/artist/mi000000000e2cfc0b"
+  },
+  {
+   "type": "awa",
+   "url": "https://s.awa.fm/artist/2ccad7f51123324bda46"
+  },
+  {
+   "type": "recochoku",
+   "url": "https://recochoku.jp/artist/2000921063/"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/1790912/"
+  },
+  {
+   "type": "tidal",
+   "url": "https://tidal.com/artist/5567449"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/SARM_%28%E9%9F%B3%E6%A5%BD%E5%AE%B6%29"
+  }
+ ],
+ "updated": "2026-12-31"
+}

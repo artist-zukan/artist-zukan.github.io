@@ -1,0 +1,58 @@
+{
+ "id": 748,
+ "name": "水本夏絵",
+ "kana": "みずもと なつえ",
+ "roma": "Mizumoto Natsue",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "熊本県",
+ "qid": "Q104764542",
+ "mbid": "b5f5bfe3-0a19-4e3d-b54f-06a7b96add03",
+ "added": "2026-12-31",
+ "releases": [
+  {
+   "title": "転校生",
+   "kind": "Album",
+   "date": "2012-05-02",
+   "links": []
+  },
+  {
+   "title": "Re:転校生",
+   "kind": "Single",
+   "date": "2012-04-27",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://tenkousei.info/"
+  },
+  {
+   "type": "blog",
+   "url": "https://osousiki.tumblr.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/__tengoku__"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/tenkousei1059/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/user/nakamahazure"
+  },
+  {
+   "type": "soundcloud",
+   "url": "https://soundcloud.com/mizumoto-natsue"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E6%9C%AC%E5%A4%8F%E7%B5%B5"
+  }
+ ],
+ "updated": "2026-12-31"
+}

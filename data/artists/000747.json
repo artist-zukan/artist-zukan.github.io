@@ -1,0 +1,70 @@
+{
+ "id": 747,
+ "name": "扇愛奈",
+ "kana": "おうぎ あいな",
+ "roma": "Aina Ōgi",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "神奈川県",
+ "qid": "Q11496841",
+ "mbid": "f45861cc-af67-4ab9-8fc4-219e1cae4b9d",
+ "added": "2026-12-31",
+ "releases": [
+  {
+   "title": "海鳴りライダー",
+   "kind": "EP",
+   "date": "2007-06-20",
+   "links": []
+  },
+  {
+   "title": "レベルアップ",
+   "kind": "Single",
+   "date": "2006-09-21",
+   "links": []
+  },
+  {
+   "title": "ニッポンの150cm",
+   "kind": "Album",
+   "date": "2006-03-08",
+   "links": []
+  },
+  {
+   "title": "レトルト",
+   "kind": "Single",
+   "date": "2006-02-01",
+   "links": []
+  },
+  {
+   "title": "輪廻",
+   "kind": "Single",
+   "date": "2006-01-01",
+   "links": []
+  },
+  {
+   "title": "扇愛奈入ります!",
+   "kind": "EP",
+   "date": "2005-08-24",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.ougiaina.jp"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/AinaOugi"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/ougiaina"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E6%89%87%E6%84%9B%E5%A5%88"
+  }
+ ],
+ "updated": "2026-12-31"
+}

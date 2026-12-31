@@ -1,0 +1,122 @@
+{
+ "id": 757,
+ "name": "Uuna",
+ "kana": null,
+ "roma": "Uuna",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q108109341",
+ "mbid": "c37e9da3-0674-45fa-adc7-d26a0b773bb2",
+ "added": "2026-12-31",
+ "releases": [
+  {
+   "title": "Hello",
+   "kind": "Single",
+   "date": "2025-12-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4PUczVoGEPYwEncRNCPNSM"
+    }
+   ]
+  },
+  {
+   "title": "ROYGBIV",
+   "kind": "EP",
+   "date": "2025-04-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6K6Du3rNTH8AD28UZ7c2Ie"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/roygbiv-ep/1804554859"
+    }
+   ]
+  },
+  {
+   "title": "Uclimb",
+   "kind": "Album",
+   "date": "2024-07-13",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3oMZx0o9QwmkWYQLCK85BY"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0001205138/"
+    }
+   ]
+  },
+  {
+   "title": "星々LYSER",
+   "kind": "Album",
+   "date": "2023-10-13",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7e0OXJnA27lTDA0qvPucAw"
+    }
+   ]
+  },
+  {
+   "title": "スーパーヒーロー",
+   "kind": "Album",
+   "date": "2022-03-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4f6I1QsK9Ei5EGzbjcnt31"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0001264661/"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e9899900be360ce52d0c108b",
+ "links": [
+  {
+   "type": "fanclub",
+   "url": "https://uuna.bitfan.id/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/uuna_OKINAWA"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/uuna_okinawa/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@uuna_okinawa"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCd4D0bYDj8nlAgW-5GWorOQ"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/3MihblWVMgVo6U32z4Jd2m"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1446524756"
+  },
+  {
+   "type": "eggs",
+   "url": "https://eggs.mu/artist/uuna"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/Uuna"
+  }
+ ],
+ "updated": "2026-12-31"
+}

@@ -1,0 +1,73 @@
+{
+ "id": 763,
+ "name": "藤原聡",
+ "kana": "ふじはら さとし",
+ "roma": "Satoshi Fujihara",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "鳥取県",
+ "qid": "Q108110385",
+ "mbid": "a1cdb603-3cbe-456b-b160-38c1f6bf46ee",
+ "added": "2026-12-31",
+ "releases": [
+  {
+   "title": "STRANGER THAN HEAVEN",
+   "kind": "Single",
+   "date": "2026-12-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5UDCUG3ADIithNd84M96sn"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/6844227281"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_kPXNWjDUE37-uEwRh-I-BYcZ7_rklqkPs"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.com/albums/B0HV5Q2CHH"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/075679541529/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/1164588912"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/585880816"
+    },
+    {
+     "type": "soundcloud",
+     "url": "https://soundcloud.com/snoopdogg/stranger-than-heaven"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "x",
+   "url": "https://x.com/satoshi_higedan"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/satoshi_higedan/"
+  },
+  {
+   "type": "tidal",
+   "url": "https://tidal.com/artist/14344140"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E8%97%A4%E5%8E%9F%E8%81%A1"
+  }
+ ],
+ "updated": "2026-12-31"
+}

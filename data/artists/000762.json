@@ -1,0 +1,535 @@
+{
+ "id": 762,
+ "name": "日食なつこ",
+ "kana": "にっしょく なつこ",
+ "roma": "Natsuko Nisshoku",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "岩手県",
+ "qid": "Q11510769",
+ "mbid": "0bf4d434-1d71-44cb-b528-1dc8542ff9ae",
+ "added": "2026-12-31",
+ "releases": [
+  {
+   "title": "畦",
+   "kind": "Single",
+   "date": "2026-08-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%95%A6-single/6793113444"
+    }
+   ]
+  },
+  {
+   "title": "煙と水晶",
+   "kind": "Single",
+   "date": "2026-04-08",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5mmfX7bw90nGdsoiontB2Z"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1884855869"
+    }
+   ]
+  },
+  {
+   "title": "銀化",
+   "kind": "Album",
+   "date": "2025-05-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%8A%80%E5%8C%96/1801564705"
+    }
+   ]
+  },
+  {
+   "title": "風、花、ノイズ、街",
+   "kind": "Single",
+   "date": "2025-02-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%A2%A8-%E8%8A%B1-%E3%83%8E%E3%82%A4%E3%82%BA-%E8%A1%97-single/1790574811"
+    }
+   ]
+  },
+  {
+   "title": "日食なつこ 15th Anniversary BEST –Fly‐by2024–",
+   "kind": "Album",
+   "date": "2024-09-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6lwPfr7rrCtMkCFnFmHiWd"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1760101002"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000033/PA00161172-0-1/"
+    }
+   ]
+  },
+  {
+   "title": "日食なつこ 15th Anniversary BEST",
+   "kind": "Album",
+   "date": "2024-09-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%97%A5%E9%A3%9F%E3%81%AA%E3%81%A4%E3%81%93-15th-anniversary-best-fly-by2024/1760101002"
+    }
+   ]
+  },
+  {
+   "title": "appetite",
+   "kind": "Single",
+   "date": "2024-03-08",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4uDuW63BjHYTelTLPvQTpb"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1730634188"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000033/PA00136768-0-1/"
+    }
+   ]
+  },
+  {
+   "title": "はなよど",
+   "kind": "EP",
+   "date": "2023-04-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2Qst0y6od2QlYCrHFLxOD8"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1671154977"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000033/PA00113806-0-1/"
+    }
+   ]
+  },
+  {
+   "title": "ミメーシス",
+   "kind": "Album",
+   "date": "2022-03-30",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6Hmg8fviJ3BmaYjHMIhOTY"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1608693789"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000033/PA00097325-0-1/"
+    }
+   ]
+  },
+  {
+   "title": "うつろぶね",
+   "kind": "Single",
+   "date": "2022-01-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1601782529"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000033/PA00094289-0-1/"
+    }
+   ]
+  },
+  {
+   "title": "hunch_A",
+   "kind": "Single",
+   "date": "2021-12-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hunch-a-single/1598337529"
+    }
+   ]
+  },
+  {
+   "title": "悪魔狩り",
+   "kind": "Single",
+   "date": "2021-11-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%82%AA%E9%AD%94%E7%8B%A9%E3%82%8A-single/1588995103"
+    }
+   ]
+  },
+  {
+   "title": "アンチ・フリーズ",
+   "kind": "Album",
+   "date": "2021-08-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A2%E3%83%B3%E3%83%81-%E3%83%95%E3%83%AA%E3%83%BC%E3%82%BA/1572693185"
+    }
+   ]
+  },
+  {
+   "title": "真夏のダイナソー",
+   "kind": "Single",
+   "date": "2021-06-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%9C%9F%E5%A4%8F%E3%81%AE%E3%83%80%E3%82%A4%E3%83%8A%E3%82%BD%E3%83%BC-single/1570410324"
+    }
+   ]
+  },
+  {
+   "title": "音楽のすゝめ",
+   "kind": "Single",
+   "date": "2021-03-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%9F%B3%E6%A5%BD%E3%81%AE%E3%81%99%E3%82%9D%E3%82%81-single/1554090722"
+    }
+   ]
+  },
+  {
+   "title": "#日食なつこが歌わせてみた",
+   "kind": "Album",
+   "date": "2020-10-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%97%A5%E9%A3%9F%E3%81%AA%E3%81%A4%E3%81%93%E3%81%8C%E6%AD%8C%E3%82%8F%E3%81%9B%E3%81%A6%E3%81%BF%E3%81%9F/1564484667"
+    }
+   ]
+  },
+  {
+   "title": "四十路",
+   "kind": "Single",
+   "date": "2020-06-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%9B%9B%E5%8D%81%E8%B7%AF-single/1564484712"
+    }
+   ]
+  },
+  {
+   "title": "百万里",
+   "kind": "Single",
+   "date": "2020-04-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%99%BE%E4%B8%87%E9%87%8C-single/1564484549"
+    }
+   ]
+  },
+  {
+   "title": "perennial",
+   "kind": "Single",
+   "date": "2019-08-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/perennial-single/1564484149"
+    }
+   ]
+  },
+  {
+   "title": "2018/12/16渋谷LOFTHEAVENライブ音源",
+   "kind": "Single",
+   "date": "2019-01-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/2018-12-16%E6%B8%8B%E8%B0%B7loftheaven%E3%83%A9%E3%82%A4%E3%83%96%E9%9F%B3%E6%BA%90-single/1564484284"
+    }
+   ]
+  },
+  {
+   "title": "永久凍土",
+   "kind": "Album",
+   "date": "2019-01-09",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3FuJ94pvWIacWy08fJLNJd"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1564490387"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000033/A69146/"
+    }
+   ]
+  },
+  {
+   "title": "致死量の自由",
+   "kind": "EP",
+   "date": "2018-10-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%87%B4%E6%AD%BB%E9%87%8F%E3%81%AE%E8%87%AA%E7%94%B1-ep/1564484685"
+    }
+   ]
+  },
+  {
+   "title": "空中裁判",
+   "kind": "EP",
+   "date": "2018-05-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%A9%BA%E4%B8%AD%E8%A3%81%E5%88%A4-ep/1564484832"
+    }
+   ]
+  },
+  {
+   "title": "鸚鵡",
+   "kind": "EP",
+   "date": "2017-09-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1rCjUHPq3ZD5xRIWljTBZk"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%B8%9A%E9%B5%A1/1564491402"
+    }
+   ]
+  },
+  {
+   "title": "逆鱗マニア",
+   "kind": "EP",
+   "date": "2017-01-11",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7m6AZfihbc0bmnMqdJqTT1"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%80%86%E9%B1%97%E3%83%9E%E3%83%8B%E3%82%A2/1564449309"
+    }
+   ]
+  },
+  {
+   "title": "逆光で見えない",
+   "kind": "Album",
+   "date": "2015-12-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%80%86%E5%85%89%E3%81%A7%E8%A6%8B%E3%81%88%E3%81%AA%E3%81%84/1564444595"
+    }
+   ]
+  },
+  {
+   "title": "ヒーロー失踪",
+   "kind": "Single",
+   "date": "2015-09-16",
+   "links": []
+  },
+  {
+   "title": "瞼瞼",
+   "kind": "EP",
+   "date": "2014-08-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0ftcf8nkCf8Hlxo6LvJ5GT"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1564453979"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000033/A36348/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/225174592"
+    }
+   ]
+  },
+  {
+   "title": "オオカミの二言",
+   "kind": "EP",
+   "date": "2013-01-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AA%E3%82%AA%E3%82%AB%E3%83%9F%E3%81%AE%E4%BA%8C%E8%A8%80/1564448731"
+    }
+   ]
+  },
+  {
+   "title": "ビッグバード",
+   "kind": "Single",
+   "date": "2012-08-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/546346733"
+    }
+   ]
+  },
+  {
+   "title": "異常透明",
+   "kind": "EP",
+   "date": "2012-06-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%95%B0%E5%B8%B8%E9%80%8F%E6%98%8E/1564748978"
+    }
+   ]
+  },
+  {
+   "title": "FESTOON",
+   "kind": "EP",
+   "date": "2011-12-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/58vusMJtjLtSStn93EaGPB"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/483063411"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000027/4560249823151/"
+    }
+   ]
+  },
+  {
+   "title": "天井のない部屋",
+   "kind": "Single",
+   "date": "2011-03-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A4%A9%E4%BA%95%E3%81%AE%E3%81%AA%E3%81%84%E9%83%A8%E5%B1%8B-single/421786640"
+    }
+   ]
+  },
+  {
+   "title": "ヒューマン",
+   "kind": "Single",
+   "date": "2011-02-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%92%E3%83%A5%E3%83%BC%E3%83%9E%E3%83%B3-single/416788043"
+    }
+   ]
+  },
+  {
+   "title": "LAGOON",
+   "kind": "EP",
+   "date": "2010-07-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0oC430UlFjpmXzOTdxZVna"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/381038352"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000027/4560249821942/"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174f6dc1ce599e5f6e67baeefc0",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://nisshoku-natsuko.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/NSN58"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/nisshokunatsuko_official/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/natsuko.nisshoku"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UC2aowd8rVdATPOruRonOVnw"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/4GnFg9D7Ds99UI0r5t9PZK"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/380600485"
+  },
+  {
+   "type": "ytmusic",
+   "url": "https://music.youtube.com/channel/UChaCZ6LVOHeIGOP6-oHjCvg"
+  },
+  {
+   "type": "amazon",
+   "url": "https://music.amazon.co.jp/artists/B00AD4ULG6"
+  },
+  {
+   "type": "line",
+   "url": "https://music.line.me/webapp/artist/mi0000000015457c17"
+  },
+  {
+   "type": "awa",
+   "url": "https://s.awa.fm/artist/2a7e7da5f0e86362f704"
+  },
+  {
+   "type": "recochoku",
+   "url": "https://recochoku.jp/artist/2000101351/"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E9%A3%9F%E3%81%AA%E3%81%A4%E3%81%93"
+  }
+ ],
+ "updated": "2026-12-31"
+}

@@ -1,0 +1,29 @@
+{
+ "id": 761,
+ "name": "日詰昭一郎",
+ "kana": "ひづめ しょういちろう",
+ "roma": "Shōichirō Hizume",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q11510456",
+ "mbid": "e412b298-a723-4ac2-8954-9ed70eca9c40",
+ "added": "2026-12-31",
+ "passed": true,
+ "releases": [
+  {
+   "title": "ロマン 神経酔弱",
+   "kind": "Album",
+   "date": "1988-10-19",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E8%A9%B0%E6%98%AD%E4%B8%80%E9%83%8E"
+  }
+ ],
+ "updated": "2026-12-31"
+}

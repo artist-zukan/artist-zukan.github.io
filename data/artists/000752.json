@@ -1,0 +1,534 @@
+{
+ "id": 752,
+ "name": "MHRJ",
+ "kana": "まはらーじゃん",
+ "roma": "MHRJ",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q106994239",
+ "mbid": "b2a6d3e7-f0fe-4dca-bad9-c6d844e39c7a",
+ "added": "2026-12-31",
+ "releases": [
+  {
+   "title": "さよなら肩パッド (feat. 浜野謙太)",
+   "kind": "Single",
+   "date": "2026-09-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%95%E3%82%88%E3%81%AA%E3%82%89%E8%82%A9%E3%83%91%E3%83%83%E3%83%89-feat-%E6%B5%9C%E9%87%8E%E8%AC%99%E5%A4%AA-single/6803399834"
+    }
+   ]
+  },
+  {
+   "title": "さよなら肩パッド",
+   "kind": "Single",
+   "date": "2026-09-02",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000188/SEXX03302B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "僕らは何と戦ってるんだろう",
+   "kind": "Single",
+   "date": "2026-07-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%83%95%E3%82%89%E3%81%AF%E4%BD%95%E3%81%A8%E6%88%A6%E3%81%A3%E3%81%A6%E3%82%8B%E3%82%93%E3%81%A0%E3%82%8D%E3%81%86-single/6781661873"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000100/SEXX03216B00Z_48/"
+    }
+   ]
+  },
+  {
+   "title": "全裸",
+   "kind": "Single",
+   "date": "2026-01-11",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6iiX3fHOwjHYKBdd6ettSP"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1858544547"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/870197232"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/481691650"
+    }
+   ]
+  },
+  {
+   "title": "勝手に決めんなよ",
+   "kind": "Single",
+   "date": "2025-12-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/28Kt37XvLWoPDYv45OGynM"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1858562236"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/870249392"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/478878034"
+    }
+   ]
+  },
+  {
+   "title": "球根",
+   "kind": "Single",
+   "date": "2025-11-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%90%83%E6%A0%B9-single/1852519427"
+    }
+   ]
+  },
+  {
+   "title": "無敵すぎてZERO",
+   "kind": "Single",
+   "date": "2025-10-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%84%A1%E6%95%B5%E3%81%99%E3%81%8E%E3%81%A6zero-single/1814624432"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000188/SEXX02884B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "栞",
+   "kind": "Single",
+   "date": "2025-09-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%A0%9E-single/1838714533"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000188/SEXX03061B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "君の変",
+   "kind": "Single",
+   "date": "2024-10-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%90%9B%E3%81%AE%E5%A4%89-single/1770715855"
+    }
+   ]
+  },
+  {
+   "title": "ベスト・オブ・マハラージャン",
+   "kind": "Album",
+   "date": "2024-09-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%99%E3%82%B9%E3%83%88-%E3%82%AA%E3%83%96-%E3%83%9E%E3%83%8F%E3%83%A9%E3%83%BC%E3%82%B8%E3%83%A3%E3%83%B3/1768207042"
+    }
+   ]
+  },
+  {
+   "title": "ミーンミーンミーン☆ゾーンゾーンゾーン",
+   "kind": "Album",
+   "date": "2024-02-07",
+   "links": []
+  },
+  {
+   "title": "ゾーンに入ってます。",
+   "kind": "EP",
+   "date": "2024-02-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/65tRwgSrUjZ52S2gRlfJVe"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1726309396"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0CSYKK2X3"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/ab317906ef5a8159a869"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A1032611338/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SEXX02594B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "ラジオネーム オフトゥン大好き",
+   "kind": "Single",
+   "date": "2024-01-31",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1cML3PWxFJxOkjnmBbt9Hg"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1726309396"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0CSMYM6P6"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1021816794/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SEXX02595B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "蝉ダンスフロア",
+   "kind": "EP",
+   "date": "2023-07-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%9D%89%E3%83%80%E3%83%B3%E3%82%B9%E3%83%95%E3%83%AD%E3%82%A2-ep/1687263984"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000100/SEXX02507B00Z_96/"
+    }
+   ]
+  },
+  {
+   "title": "くらえ!テレパシー",
+   "kind": "Single",
+   "date": "2023-01-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5QPurrlpbc5HWphTwfCG4i"
+    },
+    {
+     "type": "apple",
+     "url": "https://itunes.apple.com/jp/album/id1658528061"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_n1XdywqnMm5h3pVsVD41KV0p6CtyMXbeI&src=Linkfire&lId=049febd6-12f5-4f19-8714-16a35869146e&cId=d3d58fd7-4c47-11e6-9fd0-066c3e7a8751"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0BPSDDGTR"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/launch?target=album&item=mb0000000002adf0e7&cc=JP&v=1"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/462e63ffbde74d94a580?t=1671008470&lf=b90ed9c4ca8c92006073e9f1408c9305"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A1024593807/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SEXX02457B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/385764847"
+    }
+   ]
+  },
+  {
+   "title": "正気じゃいられない",
+   "kind": "Album",
+   "date": "2022-07-06",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/playlist?list=OLAK5uy_l2HXMrFO5FfNgzfb9uhxATzOhBuz31_JU"
+    },
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7hfEPKUFkjncrAtE8Ga8KI"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/us/album/1628230634"
+    }
+   ]
+  },
+  {
+   "title": "持たざる者",
+   "kind": "Single",
+   "date": "2022-03-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%8C%81%E3%81%9F%E3%81%96%E3%82%8B%E8%80%85-single/1613475387"
+    }
+   ]
+  },
+  {
+   "title": "比べてもしょうがない",
+   "kind": "Single",
+   "date": "2022-02-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%AF%94%E3%81%B9%E3%81%A6%E3%82%82%E3%81%97%E3%82%87%E3%81%86%E3%81%8C%E3%81%AA%E3%81%84-single/1608138089"
+    }
+   ]
+  },
+  {
+   "title": "先に言って欲しかった",
+   "kind": "Single",
+   "date": "2022-01-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%85%88%E3%81%AB%E8%A8%80%E3%81%A3%E3%81%A6%E6%AC%B2%E3%81%97%E3%81%8B%E3%81%A3%E3%81%9F-single/1599452930"
+    }
+   ]
+  },
+  {
+   "title": "セーラ☆ムン太郎",
+   "kind": "Single",
+   "date": "2021-11-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0CR3N2gZ7JBY8M6KkIPvyh"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1592221851"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SEXX02279B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/268339812"
+    }
+   ]
+  },
+  {
+   "title": "eden - From THE FIRST TAKE",
+   "kind": "Single",
+   "date": "2021-11-16",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=_eziHHAmumw"
+    },
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4nn6Gpzzi4inYy8uK2Pe3X"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/eden-from-the-first-take-single/1592221455"
+    }
+   ]
+  },
+  {
+   "title": "セーラ☆ムン太郎 ( KERENMI Remix )",
+   "kind": "Single",
+   "date": "2021-10-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7l2IcXHY26rNx7OyVHOiot"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1590131903"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SEXX02271B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "僕のスピな☆ムン太郎",
+   "kind": "Album",
+   "date": "2021-07-21",
+   "links": []
+  },
+  {
+   "title": "僕のスピな人",
+   "kind": "EP",
+   "date": "2021-04-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5ODChMMInOvHj1QV0jTBpK"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1573696158"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/240409642"
+    }
+   ]
+  },
+  {
+   "title": "セーラ☆ムン太郎",
+   "kind": "EP",
+   "date": "2021-03-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2RD13HMqROHAbDKSAZktIA"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%BB%E3%83%BC%E3%83%A9-%E3%83%A0%E3%83%B3%E5%A4%AA%E9%83%8E-ep/1557611064"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SEXX02186B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "ちがう",
+   "kind": "EP",
+   "date": "2020-04-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%A1%E3%81%8C%E3%81%86-ep/1537279752"
+    }
+   ]
+  },
+  {
+   "title": "いいことがしたい",
+   "kind": "EP",
+   "date": "2019-11-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1lzKSIF3p934FvC2BC5xA9"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%84%E3%81%84%E3%81%93%E3%81%A8%E3%81%8C%E3%81%97%E3%81%9F%E3%81%84-ep/1537279180"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SEXX01909B00Z/"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051745708868ed7fbd42332114d65",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://mhrj.net/"
+  },
+  {
+   "type": "official",
+   "url": "https://maharajan.love"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/MHRJ_official"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/maharajan_staff"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/mhrj_official/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@mhrj_official"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCSNaYAKRdsg6VaR6rI0lp2A"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/5N22lbGgYS8PIR9or5LIIF"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/20626970"
+  },
+  {
+   "type": "amazon",
+   "url": "https://music.amazon.co.jp/artists/B0042EI4PI"
+  },
+  {
+   "type": "recochoku",
+   "url": "https://recochoku.jp/artist/2001209744/"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/2011840/"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/149580822"
+  },
+  {
+   "type": "tidal",
+   "url": "https://tidal.com/artist/50711417"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/MHRJ"
+  }
+ ],
+ "updated": "2026-12-31"
+}

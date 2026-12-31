@@ -1,0 +1,388 @@
+{
+ "id": 759,
+ "name": "ぬゆり",
+ "kana": "ぬゆり",
+ "roma": "Nulut",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q108109362",
+ "mbid": "75df92de-30c3-4523-b607-b730a48cb713",
+ "added": "2026-12-31",
+ "releases": [
+  {
+   "title": "NORMAL END",
+   "kind": "Album",
+   "date": "2026-09-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/6786199722"
+    }
+   ]
+  },
+  {
+   "title": "さいはてに花",
+   "kind": "Single",
+   "date": "2026-07-17",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=fHo-AbSEZyc"
+    }
+   ]
+  },
+  {
+   "title": "つづく闘争",
+   "kind": "Single",
+   "date": "2026-05-26",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/20GyVpVj1S09XZvBhHi53s"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/6771216529"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/986933631"
+    }
+   ]
+  },
+  {
+   "title": "Life Will Change",
+   "kind": "Single",
+   "date": "2025-08-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0pdbmaIVmzOQUQvsQ0biHO"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1830139681"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_khugeOXXGToosXpocjkAjVt3Oa7FDH2uc"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0FKGNM2B2"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb000000000492acb6"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/b8e0e98649d7bb844567"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000018/KRHS-61042/"
+    }
+   ]
+  },
+  {
+   "title": "アイリッド",
+   "kind": "Single",
+   "date": "2025-07-14",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6nuilobyf5MZozklg6qmcK"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1824576803"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/782676561"
+    }
+   ]
+  },
+  {
+   "title": "ACT7",
+   "kind": "Album",
+   "date": "2024-09-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1FOghCa18qkgXnsH8gGRw8"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1758247626"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0D9PV74YX"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000018/KRHS-60295/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/625930141"
+    }
+   ]
+  },
+  {
+   "title": "ULTRAPANIC2",
+   "kind": "Album",
+   "date": "2023-03-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1zg4XTpXBFeAltnyQPSDbV"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1671143408"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb0000000002bebdfb"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/62fb4d6dd14829c74862?t=1678374001"
+    }
+   ]
+  },
+  {
+   "title": "No title - Seaside Remix",
+   "kind": "Single",
+   "date": "2022-08-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/09ZfLnBpF3nmeLqFr8avZg"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1637055338"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_ketiW9YoIAqMgviWksD7REzmP3wku-d-4"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SEXX02397B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/340716587"
+    }
+   ]
+  },
+  {
+   "title": "ミザン",
+   "kind": "Single",
+   "date": "2022-06-01",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=dA3LyKztYI0"
+    },
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6Cmc25jM8sZl381IwDKuTq"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1623906721"
+    }
+   ]
+  },
+  {
+   "title": "愛です。嫌いです。",
+   "kind": "Single",
+   "date": "2022-05-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6xEqO6NMUvW6ztz0KmluJ0"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000900575/"
+    }
+   ]
+  },
+  {
+   "title": "ロウワー",
+   "kind": "Single",
+   "date": "2021-11-09",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=3sEptl-psU0"
+    },
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0NEXeWlwwR6b4zfHF4bvgk"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1592499102"
+    }
+   ]
+  },
+  {
+   "title": "Outer Sample",
+   "kind": "Album",
+   "date": "2018-12-12",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0726rHCFgn6fDyvFfVvSBy"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1447218286"
+    }
+   ]
+  },
+  {
+   "title": "plotoplan",
+   "kind": "Album",
+   "date": "2017-12-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5GhRicRw19hWj6PeZJQfW9"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1329476432"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_kL9j1fZwJlLREb5uWavQLcYxTVCRq9YFk"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B07GZDD6RD"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb000000000167dddc"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/db987b90303cce73f542"
+    }
+   ]
+  },
+  {
+   "title": "プロトディスコ",
+   "kind": "Single",
+   "date": "2017-11-08",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=rkkZYzXsxPA"
+    }
+   ]
+  },
+  {
+   "title": "arty dirty",
+   "kind": "Album",
+   "date": "2017-07-19",
+   "links": [
+    {
+     "type": "bandcamp",
+     "url": "https://nulut.bandcamp.com/album/arty-dirty"
+    }
+   ]
+  },
+  {
+   "title": "フィクサー",
+   "kind": "Single",
+   "date": "2017-03-22",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=srH34Tjjo9U"
+    }
+   ]
+  },
+  {
+   "title": "フラジール",
+   "kind": "Single",
+   "date": "2016-09-10",
+   "links": [
+    {
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=a_rrj1Xh5LI"
+    }
+   ]
+  },
+  {
+   "title": "有象偶像",
+   "kind": "Album",
+   "date": "2016-08-14",
+   "links": []
+  },
+  {
+   "title": "日刊：遺書",
+   "kind": "Album",
+   "date": "2014-11-15",
+   "links": []
+  },
+  {
+   "title": "水底に怠惰",
+   "kind": "Album",
+   "date": "2013-11-17",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f5bd7fd12b07e89c335933db",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://nuluth.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/nulut"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/nulut/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@nulut_lanndo"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCTpvP62LES9r-5xyxZBsUWg"
+  },
+  {
+   "type": "niconico",
+   "url": "https://www.nicovideo.jp/user/10917285"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/1NWep4Y5u3meUn7TcsHVm9"
+  },
+  {
+   "type": "soundcloud",
+   "url": "https://soundcloud.com/nulut"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%81%AC%E3%82%86%E3%82%8A"
+  }
+ ],
+ "updated": "2026-12-31"
+}
