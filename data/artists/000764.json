@@ -150,5 +150,50 @@
    "url": "https://ja.wikipedia.org/wiki/%E8%BE%BB%E6%9D%91%E6%9C%89%E8%A8%98"
   }
  ],
- "updated": "2026-12-31"
+ "updated": "2026-12-31",
+ "tracks": {
+  "1586745119": [
+   "おとぎ話 feat.小湊伊純"
+  ],
+  "1567858548": [
+   "head-bang"
+  ],
+  "1445818673": [
+   "Snowflakes (feat. Rin Oikawa)",
+   "Everything is Alright",
+   "Snow White Castle",
+   "Sweet Sweet (feat. Rin Oikawa)"
+  ],
+  "1442957465": [
+   "Let Me Go",
+   "Ame Dance",
+   "Actions Over Words",
+   "How Are You",
+   "Light feat. 村松崇継",
+   "I Won't Forget"
+  ],
+  "1445303213": [
+   "Actions Over Words"
+  ],
+  "1444321235": [
+   "Light feat. 村松崇継"
+  ],
+  "1444855565": [
+   "Light"
+  ],
+  "1444325468": [
+   "Ame Dance"
+  ]
+ },
+ "album_names": {
+  "1586745119": "おとぎ話 feat.小湊伊純",
+  "1567858548": "",
+  "1445818673": "",
+  "1442957465": "",
+  "1445303213": "",
+  "1444321235": "Light feat. 村松崇継",
+  "1444855565": "",
+  "1444325468": ""
+ },
+ "deezer_tried": "2026-12-31"
 }

@@ -452,6 +452,10 @@
    "url": "https://mora.jp/artist/426917/"
   },
   {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/54212702"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E7%94%B0%E6%A1%90%E4%BB%81%E7%BE%A9"
   }
@@ -692,5 +696,15 @@
   "1442478799": "",
   "1797473588": "",
   "1797473374": "黒糖くるみ"
- }
+ },
+ "bands": [],
+ "credits": {
+  "works": {},
+  "songs": {}
+ },
+ "credit_ids": {},
+ "credits_tried": "2026-12-31",
+ "deezer_tried": "2026-12-31",
+ "deezer_id": 54212702,
+ "jp_titles": {}
 }

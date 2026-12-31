@@ -6,6 +6,30 @@
  ],
  "submitted_links": [
   {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/024gnk0JlCWO6UA78scHsG"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/yurikayurika84"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCOrziMa6KmtwdK-odZOxJVA"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/yurippe0804/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@yurippe0804_"
+  },
+  {
+   "type": "official",
+   "url": "https://www.tunecore.co.jp/artists/Yurippe"
+  },
+  {
    "type": "apple",
    "url": "https://music.apple.com/jp/artist/1420937536"
   }
@@ -53,11 +77,35 @@
  ],
  "links": [
   {
+   "type": "official",
+   "url": "https://www.tunecore.co.jp/artists/Yurippe"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/yurikayurika84"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/yurippe0804/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@yurippe0804_"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCOrziMa6KmtwdK-odZOxJVA"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/024gnk0JlCWO6UA78scHsG"
+  },
+  {
    "type": "apple",
    "url": "https://music.apple.com/jp/artist/1420937536"
   }
  ],
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "tracks": {
   "1852180954": [
    "STEP"
@@ -74,5 +122,6 @@
   "1707643328": "どんどん",
   "1702003269": "嘘みたいな"
  },
- "deezer_tried": "2026-12-17"
+ "deezer_tried": "2026-12-17",
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b8b8190fd37ebecef404f4b3"
 }

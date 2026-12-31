@@ -211,6 +211,10 @@
    "url": "https://music.apple.com/jp/artist/429173973"
   },
   {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/1627147"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%8D%97%E6%B3%B0%E8%91%89"
   }
@@ -315,5 +319,9 @@
   "710524509": "勧毒懲悪",
   "720483211": "藁人形売りの少女",
   "377851107": ""
- }
+ },
+ "deezer_tried": "2026-12-31",
+ "deezer_id": 1627147,
+ "jp_titles": {},
+ "icon": "https://cdn-images.dzcdn.net/images/artist/42277fa4a8224acf4802d1ab91b15b5b/250x250-000000-80-0-0.jpg"
 }

@@ -57,10 +57,22 @@
  ],
  "links": [
   {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/4866426"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%B9%B3%E5%92%8C%E5%BD%A6"
   }
  ],
  "updated": "2026-12-29",
- "apple_tried": "2026-12-29"
+ "apple_tried": "2026-12-29",
+ "deezer_tried": "2026-12-31",
+ "deezer_id": 4866426,
+ "jp_titles": {
+  "1977-07-21": "ライブ!山平和彦",
+  "1973-07-25": "風景",
+  "1972-04-25": "放送禁止歌"
+ },
+ "icon": "https://cdn-images.dzcdn.net/images/artist/f27352dfd585a35146f7c551be53478c/250x250-000000-80-0-0.jpg"
 }

@@ -30,25 +30,45 @@
    "title": "letters2〜愛に帰ろう〜",
    "kind": "Album",
    "date": "2011-06-15",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/letters-2-%E6%84%9B%E3%81%AB%E5%B8%B0%E3%82%8D%E3%81%86/441488170"
+    }
+   ]
   },
   {
    "title": "LIFE375",
    "kind": "Album",
    "date": "2009-11-11",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/life375/337502958"
+    }
+   ]
   },
   {
    "title": "letters",
    "kind": "Album",
    "date": "2008-09-10",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/letters/289674971"
+    }
+   ]
   },
   {
    "title": "ピアノ",
    "kind": "Single",
    "date": "2007-10-10",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%94%E3%82%A2%E3%83%8E-single/264803431"
+    }
+   ]
   },
   {
    "title": "「星の王子さま」サウンドストーリー",
@@ -60,13 +80,34 @@
    "title": "この星の鼓動",
    "kind": "Album",
    "date": "2006-05-31",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%93%E3%81%AE%E6%98%9F%E3%81%AE%E9%BC%93%E5%8B%95/156840258"
+    }
+   ]
   },
   {
    "title": "君の唄",
    "kind": "Single",
    "date": "2006-03-22",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%90%9B%E3%81%AE%E5%94%84-single/122185040"
+    }
+   ]
+  },
+  {
+   "title": "ぬくもり / いついつまでも",
+   "kind": "Single",
+   "date": "2005-11-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%AC%E3%81%8F%E3%82%82%E3%82%8A-%E3%81%84%E3%81%A4%E3%81%84%E3%81%A4%E3%81%BE%E3%81%A7%E3%82%82-single/95497634"
+    }
+   ]
   },
   {
    "title": "ぬくもり",
@@ -78,25 +119,45 @@
    "title": "しあわせ",
    "kind": "Single",
    "date": "2005-09-07",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%97%E3%81%82%E3%82%8F%E3%81%9B-ep/79187016"
+    }
+   ]
   },
   {
    "title": "時の自画像",
    "kind": "Album",
    "date": "2005-04-20",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%99%82%E3%81%AE%E8%87%AA%E7%94%BB%E5%83%8F/95495867"
+    }
+   ]
   },
   {
    "title": "宿り木",
    "kind": "Single",
    "date": "2005-03-02",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%AE%BF%E3%82%8A%E6%9C%A8-single/95492559"
+    }
+   ]
   },
   {
    "title": "願い唄",
    "kind": "Single",
    "date": "2004-10-20",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%A1%98%E3%81%84%E5%94%84-single/95491721"
+    }
+   ]
   }
  ],
  "links": [
@@ -105,9 +166,124 @@
    "url": "http://www.minakokawae.com/"
   },
   {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/79186756"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E6%B1%9F%E7%BE%8E%E5%A5%88%E5%AD%90"
   }
  ],
- "updated": "2026-12-31"
+ "updated": "2026-12-31",
+ "apple_tried": "2026-12-31",
+ "apple_ids": [
+  79186756
+ ],
+ "tracks": {
+  "1705205016": [
+   "太陽と月"
+  ],
+  "441488170": [
+   "愛してる",
+   "受け入れて",
+   "candy",
+   "雨のあと",
+   "生きて夢見て",
+   "piece",
+   "千枚の手のひらを~pray for green ver.",
+   "ララバイ",
+   "Somebody's someone"
+  ],
+  "337502958": [
+   "春待月夜",
+   "Rainy story",
+   "孤高の君へ",
+   "ピアノ",
+   "真実",
+   "いつも通り",
+   "旋律",
+   "三年目",
+   "I love you",
+   "プレゼント",
+   "LIFE"
+  ],
+  "289674971": [
+   "つないで手",
+   "孤独の向こう",
+   "滴",
+   "桜色舞うころ",
+   "足跡",
+   "夢暦",
+   "ありのままでそばにいて",
+   "ピアノ"
+  ],
+  "264803431": [
+   "ピアノ",
+   "旋律"
+  ],
+  "156840258": [
+   "誰かが誰かを",
+   "relationship",
+   "君の唄",
+   "三月生まれ",
+   "それから",
+   "夢うつつ",
+   "ぬくもり",
+   "あなただらけ",
+   "いついつまでも",
+   "かざうた",
+   "しあわせ",
+   "桜色舞うころ"
+  ],
+  "122185040": [
+   "君の唄",
+   "それから"
+  ],
+  "95497634": [
+   "ぬくもり",
+   "いついつまでも"
+  ],
+  "79187016": [
+   "しあわせ",
+   "しあわせ (Acoustic Version)",
+   "最終電車 (Studio Live Version)"
+  ],
+  "95495867": [
+   "時のテーマ",
+   "そのとき",
+   "最終電車",
+   "tuner fork",
+   "恋",
+   "時のテーマ <残像>",
+   "青写真",
+   "ななくせ",
+   "宿り木",
+   "たとえうた",
+   "願い唄",
+   "ずっとはるかあなたと"
+  ],
+  "95492559": [
+   "宿り木",
+   "ずっとはるかあなたと"
+  ],
+  "95491721": [
+   "願い唄",
+   "恋"
+  ]
+ },
+ "album_names": {
+  "1705205016": "太陽と月",
+  "441488170": "letters 2~愛に帰ろう~",
+  "337502958": "",
+  "289674971": "",
+  "264803431": "ピアノ",
+  "156840258": "この星の鼓動",
+  "122185040": "君の唄",
+  "95497634": "ぬくもり / いついつまでも",
+  "79187016": "しあわせ",
+  "95495867": "時の自画像",
+  "95492559": "宿り木",
+  "95491721": "願い唄"
+ },
+ "deezer_tried": "2026-12-31"
 }

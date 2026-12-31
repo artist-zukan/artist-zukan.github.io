@@ -61,6 +61,10 @@
    "url": "https://www.instagram.com/satoshi_higedan/"
   },
   {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/14990091"
+  },
+  {
    "type": "tidal",
    "url": "https://tidal.com/artist/14344140"
   },
@@ -69,5 +73,18 @@
    "url": "https://ja.wikipedia.org/wiki/%E8%97%A4%E5%8E%9F%E8%81%A1"
   }
  ],
- "updated": "2026-12-31"
+ "updated": "2026-12-31",
+ "apple_tried": "2026-12-31",
+ "tracks": {
+  "6844227281": [
+   "STRANGER THAN HEAVEN"
+  ]
+ },
+ "album_names": {
+  "6844227281": ""
+ },
+ "deezer_tried": "2026-12-31",
+ "deezer_id": 14990091,
+ "jp_titles": {},
+ "icon": "https://cdn-images.dzcdn.net/images/artist/5c322883b6de4fa119b25450cbd7057a/250x250-000000-80-0-0.jpg"
 }

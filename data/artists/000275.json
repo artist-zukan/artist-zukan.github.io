@@ -689,6 +689,17 @@
      "url": "https://www.deezer.com/album/347636467"
     }
    ]
+  },
+  {
+   "title": "Fantasies",
+   "kind": "Single",
+   "date": "2022-08-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fantasies-single/6854154714"
+    }
+   ]
   }
  ],
  "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174494cf503cef48c0439f9907b",
@@ -877,6 +888,9 @@
   ],
   "6852366494": [
    "WYA?"
+  ],
+  "6854154714": [
+   "Fantasies"
   ]
  },
  "album_names": {
@@ -908,7 +922,8 @@
   "1661624342": "猿芝居",
   "1640410312": "",
   "6852366331": "",
-  "6852366494": ""
+  "6852366494": "",
+  "6854154714": ""
  },
  "bands": [],
  "credits": {

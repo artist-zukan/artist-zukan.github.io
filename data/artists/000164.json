@@ -15,6 +15,10 @@
   {
    "type": "deezer",
    "url": "https://www.deezer.com/artist/4633942"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/30T6SH2DYaRDg4I2T3pCx7"
   }
  ],
  "fixed": {
@@ -144,6 +148,10 @@
    "url": "https://www.instagram.com/cjlimusic/"
   },
   {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/30T6SH2DYaRDg4I2T3pCx7"
+  },
+  {
    "type": "apple",
    "url": "https://music.apple.com/jp/artist/160888413"
   },
@@ -152,7 +160,7 @@
    "url": "https://www.deezer.com/artist/4633942"
   }
  ],
- "updated": "2026-12-28",
+ "updated": "2026-12-31",
  "deezer_tried": "2026-12-16",
  "tracks": {
   "1711312790": [
@@ -242,5 +250,6 @@
   "1301131918": "ありがとう",
   "1189600878": "",
   "991662398": ""
- }
+ },
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174158e9ae34319bb424f167146"
 }

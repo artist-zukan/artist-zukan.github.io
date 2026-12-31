@@ -210,7 +210,7 @@
    ]
   }
  ],
- "icon": "",
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b0d04fec0e03d7ed6f70048f",
  "links": [
   {
    "type": "official",
@@ -222,7 +222,7 @@
   },
   {
    "type": "spotify",
-   "url": "https://open.spotify.com/artist/2YYPKBNkSdhqI4DT5hzasg"
+   "url": "https://open.spotify.com/artist/1KZg4jiGFTQgKF8GIaUAEq"
   },
   {
    "type": "apple",
@@ -237,7 +237,7 @@
    "url": "https://ja.wikipedia.org/wiki/%E6%9D%89%E7%94%B0%E4%BA%8C%E9%83%8E"
   }
  ],
- "updated": "2026-12-20",
+ "updated": "2026-12-31",
  "tracks": {
   "1170425726": [
    "ジーンズとハーモニカ",
@@ -642,5 +642,14 @@
   "浜口庫之助": "ac0b19c1-e250-4083-9ce8-5c2faa945854",
   "国広正夫": "fbd3f0f7-aa28-43f5-a924-67e596b2b17e"
  },
- "credits_tried": "2026-12-17"
+ "credits_tried": "2026-12-17",
+ "submitted_links": [
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/1KZg4jiGFTQgKF8GIaUAEq"
+  }
+ ],
+ "fixed": {
+  "name": "杉田二郎"
+ }
 }

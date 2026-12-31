@@ -12,6 +12,17 @@
  "added": "2026-12-31",
  "releases": [
   {
+   "title": "Naze",
+   "kind": "Single",
+   "date": "2026-12-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/naze-single/6847472483"
+    }
+   ]
+  },
+  {
    "title": "NORMAL END",
    "kind": "Album",
    "date": "2026-09-02",
@@ -34,6 +45,17 @@
    ]
   },
   {
+   "title": "Lethal Act (feat. SHiNO from Ame Ni Maketemo)",
+   "kind": "Single",
+   "date": "2026-07-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lethal-act-feat-shino-from-ame-ni-maketemo-single/6788735631"
+    }
+   ]
+  },
+  {
    "title": "つづく闘争",
    "kind": "Single",
    "date": "2026-05-26",
@@ -49,6 +71,28 @@
     {
      "type": "deezer",
      "url": "https://www.deezer.com/album/986933631"
+    }
+   ]
+  },
+  {
+   "title": "Our Struggle",
+   "kind": "Single",
+   "date": "2026-05-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/our-struggle-single/6771216529"
+    }
+   ]
+  },
+  {
+   "title": "Closed Desire",
+   "kind": "Single",
+   "date": "2025-08-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/closed-desire-single/1829578379"
     }
    ]
   },
@@ -107,6 +151,17 @@
    ]
   },
   {
+   "title": "Eyelid",
+   "kind": "Single",
+   "date": "2025-07-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/eyelid-single/1824576803"
+    }
+   ]
+  },
+  {
    "title": "ACT7",
    "kind": "Album",
    "date": "2024-09-02",
@@ -134,6 +189,50 @@
    ]
   },
   {
+   "title": "ブリングミー",
+   "kind": "Single",
+   "date": "2024-02-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%96%E3%83%AA%E3%83%B3%E3%82%B0%E3%83%9F%E3%83%BC-single/1728584424"
+    }
+   ]
+  },
+  {
+   "title": "ヘイズ",
+   "kind": "Single",
+   "date": "2023-12-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%98%E3%82%A4%E3%82%BA-single/1719921378"
+    }
+   ]
+  },
+  {
+   "title": "万物流転",
+   "kind": "Single",
+   "date": "2023-08-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%B8%87%E7%89%A9%E6%B5%81%E8%BB%A2-single/1698141676"
+    }
+   ]
+  },
+  {
+   "title": "イリア",
+   "kind": "Single",
+   "date": "2023-07-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A4%E3%83%AA%E3%82%A2-single/1692142404"
+    }
+   ]
+  },
+  {
    "title": "ULTRAPANIC2",
    "kind": "Album",
    "date": "2023-03-10",
@@ -153,6 +252,17 @@
     {
      "type": "awa",
      "url": "https://s.awa.fm/album/62fb4d6dd14829c74862?t=1678374001"
+    }
+   ]
+  },
+  {
+   "title": "青く青く光る",
+   "kind": "Single",
+   "date": "2023-02-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%9D%92%E3%81%8F%E9%9D%92%E3%81%8F%E5%85%89%E3%82%8B-single/1664150279"
     }
    ]
   },
@@ -237,6 +347,39 @@
    ]
   },
   {
+   "title": "vivid a",
+   "kind": "Single",
+   "date": "2021-02-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/vivid-a-single/1550724584"
+    }
+   ]
+  },
+  {
+   "title": "Hollow Sleep",
+   "kind": "Single",
+   "date": "2020-11-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hollow-sleep-single/1542900448"
+    }
+   ]
+  },
+  {
+   "title": "サラダボウル",
+   "kind": "Single",
+   "date": "2020-08-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B5%E3%83%A9%E3%83%80%E3%83%9C%E3%82%A6%E3%83%AB-single/1524589108"
+    }
+   ]
+  },
+  {
    "title": "Outer Sample",
    "kind": "Album",
    "date": "2018-12-12",
@@ -290,6 +433,21 @@
     {
      "type": "youtube",
      "url": "https://www.youtube.com/watch?v=rkkZYzXsxPA"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%97%E3%83%AD%E3%83%88%E3%83%87%E3%82%A3%E3%82%B9%E3%82%B3-single/1315536766"
+    }
+   ]
+  },
+  {
+   "title": "命ばっかり",
+   "kind": "Single",
+   "date": "2017-08-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%91%BD%E3%81%B0%E3%81%A3%E3%81%8B%E3%82%8A-single/1280905493"
     }
    ]
   },
@@ -312,6 +470,21 @@
     {
      "type": "youtube",
      "url": "https://www.youtube.com/watch?v=srH34Tjjo9U"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%95%E3%82%A3%E3%82%AF%E3%82%B5%E3%83%BC-single/1240633290"
+    }
+   ]
+  },
+  {
+   "title": "フォログラフ",
+   "kind": "Single",
+   "date": "2016-12-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%95%E3%82%A9%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%95-single/1240634620"
     }
    ]
   },
@@ -323,6 +496,10 @@
     {
      "type": "youtube",
      "url": "https://www.youtube.com/watch?v=a_rrj1Xh5LI"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%95%E3%83%A9%E3%82%B8%E3%83%BC%E3%83%AB-single/1162557197"
     }
    ]
   },
@@ -376,6 +553,14 @@
    "url": "https://open.spotify.com/artist/1NWep4Y5u3meUn7TcsHVm9"
   },
   {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/809636144"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/50564512"
+  },
+  {
    "type": "soundcloud",
    "url": "https://soundcloud.com/nulut"
   },
@@ -384,5 +569,155 @@
    "url": "https://ja.wikipedia.org/wiki/%E3%81%AC%E3%82%86%E3%82%8A"
   }
  ],
- "updated": "2026-12-31"
+ "updated": "2026-12-31",
+ "apple_tried": "2026-12-31",
+ "apple_ids": [
+  809636144
+ ],
+ "tracks": {
+  "6847472483": [
+   "naze",
+   "naze -Instrumental-"
+  ],
+  "6786199722": [
+   "壁超え",
+   "アイリッド",
+   "nice dog",
+   "悲しくて嫌になった",
+   "悪意が垂る",
+   "生存界",
+   "ひかりと欲",
+   "逆浪",
+   "ノーマルエンド",
+   "つづく闘争",
+   "されど空転",
+   "たどる渇き",
+   "さいはてに花"
+  ],
+  "6788735631": [
+   "白昼熱演 (feat. SHiNO from 雨ニマケテモ)"
+  ],
+  "6771216529": [
+   "つづく闘争"
+  ],
+  "1829578379": [
+   "ひかりと欲"
+  ],
+  "1830139681": [
+   "Life Will Change"
+  ],
+  "1824576803": [
+   "アイリッド"
+  ],
+  "1758247626": [
+   "零迄",
+   "極々彩々",
+   "万物流転",
+   "イリア",
+   "アンチマネー",
+   "轍",
+   "堕ち戻り",
+   "ブリングミー",
+   "空白と夏",
+   "終末期",
+   "ヘイズ",
+   "スクレープ",
+   "面影と影法師",
+   "いのちが見たい"
+  ],
+  "1728584424": [
+   "ブリングミー"
+  ],
+  "1719921378": [
+   "ヘイズ"
+  ],
+  "1698141676": [
+   "万物流転"
+  ],
+  "1692142404": [
+   "イリア"
+  ],
+  "1671143408": [
+   "インクルージョン",
+   "クレイ",
+   "実行中毒",
+   "全部",
+   "トーキョーハウンド",
+   "青く青く光る",
+   "仇なす光",
+   "冬海",
+   "さいはて",
+   "ロウワー"
+  ],
+  "1664150279": [
+   "青く青く光る"
+  ],
+  "1637055338": [
+   "No title - Seaside Remix"
+  ],
+  "1623906721": [
+   "ミザン"
+  ],
+  "1592499102": [
+   "ロウワー"
+  ],
+  "1550724584": [
+   "vivid a"
+  ],
+  "1542900448": [
+   "Hollow Sleep"
+  ],
+  "1524589108": [
+   "サラダボウル"
+  ],
+  "1447218286": [],
+  "1329476432": [],
+  "1315536766": [
+   "プロトディスコ"
+  ],
+  "1280905493": [
+   "命ばっかり"
+  ],
+  "1240633290": [
+   "フィクサー"
+  ],
+  "1240634620": [
+   "フォログラフ"
+  ],
+  "1162557197": [
+   "フラジール"
+  ]
+ },
+ "album_names": {
+  "6847472483": "",
+  "6786199722": "",
+  "6788735631": "白昼熱演 (feat. SHiNO from 雨ニマケテモ)",
+  "6771216529": "つづく闘争",
+  "1829578379": "ひかりと欲",
+  "1830139681": "",
+  "1824576803": "アイリッド",
+  "1758247626": "",
+  "1728584424": "ブリングミー",
+  "1719921378": "ヘイズ",
+  "1698141676": "万物流転",
+  "1692142404": "イリア",
+  "1671143408": "",
+  "1664150279": "青く青く光る",
+  "1637055338": "",
+  "1623906721": "ミザン",
+  "1592499102": "ロウワー",
+  "1550724584": "",
+  "1542900448": "",
+  "1524589108": "サラダボウル",
+  "1447218286": "",
+  "1329476432": "",
+  "1315536766": "プロトディスコ",
+  "1280905493": "命ばっかり",
+  "1240633290": "フィクサー",
+  "1240634620": "フォログラフ",
+  "1162557197": "フラジール"
+ },
+ "deezer_tried": "2026-12-31",
+ "deezer_id": 50564512,
+ "jp_titles": {}
 }

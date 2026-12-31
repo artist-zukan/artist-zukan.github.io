@@ -76,11 +76,15 @@
    "url": "https://ameblo.jp/keiko-mizukoshi"
   },
   {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/7lSav5lxapRKaeAIB1SBWw"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E8%B6%8A%E3%81%91%E3%81%84%E3%81%93"
   }
  ],
- "updated": "2026-12-20",
+ "updated": "2026-12-31",
  "apple_tried": "2026-12-17",
  "deezer_tried": "2026-12-17",
  "bands": [],
@@ -125,5 +129,15 @@
   "川上了": "a0125cb4-04f1-4ae0-b787-0fa041e2ba6f",
   "松任谷由実": "0d27f48b-c8d7-464b-85e5-5a2b823436c9"
  },
- "credits_tried": "2026-12-18"
+ "credits_tried": "2026-12-18",
+ "submitted_links": [
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/7lSav5lxapRKaeAIB1SBWw"
+  }
+ ],
+ "fixed": {
+  "name": "水越けいこ"
+ },
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02419eea4f486605a94204c9f2"
 }

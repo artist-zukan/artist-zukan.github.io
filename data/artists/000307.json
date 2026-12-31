@@ -64,6 +64,10 @@
    "url": "http://www.bmgrock.com/aya/"
   },
   {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/5cbzRKwbjvsmIa0MHDZzIr"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E4%BA%9C%E7%9F%A2"
   }
@@ -77,5 +81,15 @@
   "songs": {}
  },
  "credit_ids": {},
- "credits_tried": "2026-12-18"
+ "credits_tried": "2026-12-18",
+ "submitted_links": [
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/5cbzRKwbjvsmIa0MHDZzIr"
+  }
+ ],
+ "fixed": {
+  "name": "亜矢"
+ },
+ "icon": null
 }

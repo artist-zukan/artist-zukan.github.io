@@ -12,6 +12,50 @@
  "added": "2026-12-31",
  "releases": [
   {
+   "title": "Tsukininaritai",
+   "kind": "Album",
+   "date": "2026-09-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tsukininaritai/6798957398"
+    }
+   ]
+  },
+  {
+   "title": "Pegasus in the Middle of the Night",
+   "kind": "Album",
+   "date": "2023-01-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/pegasus-in-the-middle-of-the-night/1660745793"
+    }
+   ]
+  },
+  {
+   "title": "工藤慎太郎 song collection 足跡に咲く花",
+   "kind": "Album",
+   "date": "2018-07-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%B7%A5%E8%97%A4%E6%85%8E%E5%A4%AA%E9%83%8E-song-collection-%E8%B6%B3%E8%B7%A1%E3%81%AB%E5%92%B2%E3%81%8F%E8%8A%B1/1410021289"
+    }
+   ]
+  },
+  {
+   "title": "ハッピーエンド",
+   "kind": "Single",
+   "date": "2018-07-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%8F%E3%83%83%E3%83%94%E3%83%BC%E3%82%A8%E3%83%B3%E3%83%89-single/1399361095"
+    }
+   ]
+  },
+  {
    "title": "手",
    "kind": "Album",
    "date": "2013-09-18",
@@ -21,49 +65,111 @@
    "title": "薔薇の日々",
    "kind": "Single",
    "date": "2010-11-17",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%96%94%E8%96%87%E3%81%AE%E6%97%A5%E3%80%85-ep/401808367"
+    }
+   ]
   },
   {
    "title": "ふたつでひとつ",
    "kind": "Album",
    "date": "2010-04-21",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%B5%E3%81%9F%E3%81%A4%E3%81%A7%E3%81%B2%E3%81%A8%E3%81%A4/366624249"
+    }
+   ]
+  },
+  {
+   "title": "涙ひとつぶ~新撰組 PEACE MAKER ver.~",
+   "kind": "Single",
+   "date": "2010-01-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B6%99%E3%81%B2%E3%81%A8%E3%81%A4%E3%81%B6-%E6%96%B0%E6%92%B0%E7%B5%84-peace-maker-ver-single/350523554"
+    }
+   ]
   },
   {
    "title": "2つで1つ",
    "kind": "Single",
    "date": "2009-05-20",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/2%E3%81%A4%E3%81%A71%E3%81%A4-ep/314335026"
+    }
+   ]
   },
   {
    "title": "愛でいこうぜ!/Message〜「光州5・18」によせて〜",
    "kind": "Single",
    "date": "2008-06-18",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%84%9B%E3%81%A7%E3%81%84%E3%81%93%E3%81%86%E3%81%9C-message-%E5%85%89%E5%B7%9E5-18-%E3%81%AB%E3%82%88%E3%81%9B%E3%81%A6-ep/282170029"
+    }
+   ]
+  },
+  {
+   "title": "「Message~『光州5・18』によせて~」(配信バージョン)",
+   "kind": "Single",
+   "date": "2008-04-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/message-%E5%85%89%E5%B7%9E5-18-%E3%81%AB%E3%82%88%E3%81%9B%E3%81%A6-%E9%85%8D%E4%BF%A1%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3-single/277705435"
+    }
+   ]
   },
   {
    "title": "願い/君を想う",
    "kind": "Single",
    "date": "2007-12-05",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%A1%98%E3%81%84-%E5%90%9B%E3%82%92%E6%83%B3%E3%81%86-ep/270006726"
+    }
+   ]
   },
   {
    "title": "愛でいこうぜ!",
    "kind": "Album",
    "date": "2007-09-19",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%84%9B%E3%81%A7%E3%81%84%E3%81%93%E3%81%86%E3%81%9C/263740480"
+    }
+   ]
   },
   {
    "title": "声をなくしても",
    "kind": "Single",
    "date": "2007-01-10",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%A3%B0%E3%82%92%E3%81%AA%E3%81%8F%E3%81%97%E3%81%A6%E3%82%82-ep/210145338"
+    }
+   ]
   },
   {
    "title": "シェフ/Message",
    "kind": "Single",
    "date": "2006-01-25",
-   "links": []
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B7%E3%82%A7%E3%83%95-message-ep/210144431"
+    }
+   ]
   }
  ],
  "links": [
@@ -80,9 +186,138 @@
    "url": "https://www.instagram.com/kudo_shintaro/"
   },
   {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/210144433"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E5%B7%A5%E8%97%A4%E6%85%8E%E5%A4%AA%E9%83%8E"
   }
  ],
- "updated": "2026-12-31"
+ "updated": "2026-12-31",
+ "apple_tried": "2026-12-31",
+ "apple_ids": [
+  210144433
+ ],
+ "tracks": {
+  "6798957398": [
+   "路地裏の紫陽花",
+   "恋する自転車",
+   "青春レモン",
+   "月になりたい",
+   "2人の散歩道",
+   "Good-bye Yesterday",
+   "Love&Freedom",
+   "愛の色彩"
+  ],
+  "1660745793": [
+   "君とバイトと片想い",
+   "真夜中のペガサス",
+   "StarLight～希望の光～",
+   "波に消えたラブストーリー",
+   "逃避行",
+   "涙をこえて",
+   "忘れないで",
+   "椿"
+  ],
+  "1410021289": [
+   "2つで1つ",
+   "愛でいこうぜ!",
+   "声をなくしても",
+   "Squall",
+   "Film",
+   "ウソツキ",
+   "空白の月",
+   "君を想う",
+   "眠りの森",
+   "桜予報",
+   "シェフ",
+   "願い",
+   "Message",
+   "旅の途上",
+   "遠い場所の君へ",
+   "涙ひとつぶ",
+   "Rhapsody In Summer",
+   "笑っておくれよ",
+   "薔薇の日々",
+   "エデン",
+   "Snowdrop",
+   "ハッピーエンド",
+   "木立の歌 〜川口市立高等学校 校歌〜"
+  ],
+  "1399361095": [
+   "ハッピーエンド",
+   "ハッピーエンド (オリジナル・カラオケ)"
+  ],
+  "401808367": [
+   "薔薇の日々",
+   "Snowdrop",
+   "終章",
+   "薔薇の日々(オリジナル・カラオケ)"
+  ],
+  "366624249": [
+   "愛でいこうぜ~Opening SE~",
+   "愛でいこうぜ!",
+   "涙ひとつぶ",
+   "笑っておくれよ",
+   "Rhapsody In Summer",
+   "眠りの森",
+   "エデン",
+   "Snowdrop",
+   "旅の途上",
+   "桜予報",
+   "2つで1つ",
+   "涙くんさよなら"
+  ],
+  "350523554": [
+   "涙ひとつぶ~新撰組 PEACE MAKER ver.~",
+   "涙ひとつぶ~新撰組 PEACE MAKER 弾き語りver.~"
+  ],
+  "314335026": [
+   "2つで1つ",
+   "涙くんさよなら featuring Aki Yashiro"
+  ],
+  "282170029": [
+   "愛でいこうぜ!",
+   "Message~『光州5・18』によせて~",
+   "愛でいこうぜ! (オリジナル・カラオケ)",
+   "Message~『光州5・18』によせて~ (オリジナル・カラオケ)"
+  ],
+  "277705435": [
+   "「Message~『光州5・18』によせて~」(配信バージョン)"
+  ],
+  "270006726": [
+   "願い"
+  ],
+  "263740480": [
+   "君を想う"
+  ],
+  "210145338": [
+   "声をなくしても"
+  ],
+  "210144431": [
+   "シェフ",
+   "Message",
+   "シェフ (オリジナル・カラオケ)",
+   "Message (オリジナル・カラオケ)",
+   "シェフ (弾き語り)"
+  ]
+ },
+ "album_names": {
+  "6798957398": "月になりたい",
+  "1660745793": "真夜中のペガサス",
+  "1410021289": "工藤慎太郎 song collection 足跡に咲く花",
+  "1399361095": "ハッピーエンド",
+  "401808367": "薔薇の日々",
+  "366624249": "ふたつでひとつ",
+  "350523554": "涙ひとつぶ~新撰組 PEACE MAKER ver.~",
+  "314335026": "2つで1つ",
+  "282170029": "愛でいこうぜ! / Message~「光州5・18」によせて",
+  "277705435": "「Message~『光州5・18』によせて~」(配信バージョン)",
+  "270006726": "願い/君を想う",
+  "263740480": "愛でいこうぜ!",
+  "210145338": "声をなくしても",
+  "210144431": "シェフ / Message"
+ },
+ "deezer_tried": "2026-12-31"
 }

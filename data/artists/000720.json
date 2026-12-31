@@ -73,6 +73,10 @@
    "url": "https://music.apple.com/jp/artist/309001044"
   },
   {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/13699631"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%8E%9F%E6%98%8E%E5%AD%90"
   }
@@ -127,5 +131,9 @@
   "309009053": "虹色タイムマシーン",
   "309003895": "ためいきの降る夜に",
   "309001043": ""
- }
+ },
+ "deezer_tried": "2026-12-31",
+ "deezer_id": 13699631,
+ "jp_titles": {},
+ "icon": "https://cdn-images.dzcdn.net/images/artist/38e1e93a812fa83bbd73b68f13f3bfd3/250x250-000000-80-0-0.jpg"
 }

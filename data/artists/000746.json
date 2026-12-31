@@ -113,5 +113,34 @@
   "6781515619": "",
   "1544420716": "",
   "1407577131": ""
- }
+ },
+ "bands": [
+  {
+   "name": "Black Boboi",
+   "mbid": "f02ac524-c9f5-4ca5-a9ce-fcb980fcc0db",
+   "member": true,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {},
+  "songs": {
+   "clockworkquickandlightningslowaspelltomakeallthingswell": {
+    "編曲": [
+     "大森りうと"
+    ],
+    "作曲": [
+     "大森りうと"
+    ],
+    "作詞": [
+     "Chris Mosdell"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "大森りうと": "defb77ac-a2ae-4216-befa-15632e6a724d",
+  "Chris Mosdell": "f04b7c54-0aa7-4b10-bb14-9b075d70b4df"
+ },
+ "credits_tried": "2026-12-31"
 }

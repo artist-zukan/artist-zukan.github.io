@@ -316,6 +316,10 @@
    "url": "https://music.line.me/artist/mi0000000015031703"
   },
   {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/14708105"
+  },
+  {
    "type": "bandcamp",
    "url": "https://ermhoi.bandcamp.com/"
   },
@@ -454,5 +458,67 @@
   "1551783296": "",
   "1407577212": "",
   "1137404901": ""
- }
+ },
+ "bands": [
+  {
+   "name": "Black Boboi",
+   "mbid": "f02ac524-c9f5-4ca5-a9ce-fcb980fcc0db",
+   "member": true,
+   "ended": false
+  },
+  {
+   "name": "MILLENNIUM PARADE",
+   "mbid": "ae120209-21b3-42a9-ac08-4c7de22607eb",
+   "member": true,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {},
+  "songs": {
+   "forgotten": {
+    "編曲": [
+     "大沢伸一"
+    ],
+    "作曲": [
+     "大沢伸一",
+     "大和田慧",
+     "RHYME"
+    ],
+    "作詞": [
+     "大沢伸一",
+     "RHYME"
+    ]
+   },
+   "bluntwords": {
+    "ミックス": [
+     "星野文男",
+     "佐藤宏明",
+     "田中章義"
+    ],
+    "編曲": [
+     "Ludvig Forssell"
+    ],
+    "作曲": [
+     "Ludvig Forssell"
+    ],
+    "作詞": [
+     "Ludvig Forssell"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "大沢伸一": "3b6abeff-85bc-4415-b1f6-928b22c2ca34",
+  "大和田慧": "4fd7e7b2-577b-4f54-8018-623121b61e74",
+  "RHYME": "82221aac-a3a0-4cbe-b23a-db0632cc8301",
+  "星野文男": "5c1481a4-7a9d-4958-8765-f71a2298cba0",
+  "佐藤宏明": "fbfc6379-fc9e-4faa-8810-ad4aafb23649",
+  "田中章義": "ef8d2ac1-6e74-4798-a116-9f1161736007",
+  "Ludvig Forssell": "492a7da1-1bfb-4009-9011-7ddd8a50c3fa"
+ },
+ "credits_tried": "2026-12-31",
+ "deezer_tried": "2026-12-31",
+ "deezer_id": 14708105,
+ "jp_titles": {}
 }

@@ -132,6 +132,10 @@
    "url": "https://music.apple.com/jp/artist/920061840"
   },
   {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/237161821"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E7%80%AC%E6%95%AC%E5%90%BE"
   }
@@ -195,5 +199,12 @@
   "1712050363": "",
   "1875815191": "",
   "1875813441": ""
- }
+ },
+ "deezer_tried": "2026-12-31",
+ "deezer_id": 237161821,
+ "jp_titles": {
+  "2006-11-22": "ノイズとため息",
+  "2007-03-05": "明日の出来事"
+ },
+ "icon": "https://cdn-images.dzcdn.net/images/artist/299f005325d64b3461524128b6c1a0fc/250x250-000000-80-0-0.jpg"
 }

@@ -589,6 +589,10 @@
    "url": "https://mora.jp/artist/1347031/"
   },
   {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/53834072"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E5%B4%8E%E9%B7%B9%E4%B9%9F"
   }
@@ -804,5 +808,40 @@
   "1404786521": "またね、ヒーロー",
   "1573799568": "またね、ヒーロー",
   "1573810332": ""
- }
+ },
+ "bands": [],
+ "credits": {
+  "works": {},
+  "songs": {
+   "2月14日": {
+    "編曲": [
+     "NAOKI-T"
+    ],
+    "作曲": [
+     "miwa"
+    ],
+    "作詞": [
+     "miwa"
+    ]
+   },
+   "君は天然色": {
+    "作曲": [
+     "大滝詠一"
+    ],
+    "作詞": [
+     "松本隆"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "NAOKI-T": "eae89b12-590f-4b87-a80f-121414978675",
+  "miwa": "a83e47fb-d486-4c15-9919-ed8351cc395c",
+  "大滝詠一": "e4aa4f0c-3d21-4ad2-ad2a-7d34da50373e",
+  "松本隆": "06a8c77c-9151-4be8-9968-7cce63dc634a"
+ },
+ "credits_tried": "2026-12-31",
+ "deezer_tried": "2026-12-31",
+ "deezer_id": 53834072,
+ "jp_titles": {}
 }
