@@ -403,5 +403,72 @@
   "style": "",
   "events": [],
   "checked": "2026-12-28"
+ },
+ "288": {
+  "name": "Anly",
+  "style": "",
+  "checked": "2026-12-31",
+  "events": [
+   {
+    "date": "2027-02-11",
+    "title": "Rihwa ライブ（Anlyがゲスト出演）",
+    "pref": "沖縄",
+    "venue": "Output",
+    "time": "16:30開場 / 17:00開演",
+    "url": "https://eplus.jp/sf/detail/0668360001"
+   }
+  ]
+ },
+ "289": {
+  "name": "Foi",
+  "style": "",
+  "checked": "2026-12-31",
+  "events": []
+ },
+ "290": {
+  "name": "小山卓治",
+  "style": "",
+  "checked": "2026-12-31",
+  "events": []
+ },
+ "291": {
+  "name": "ゆりっぺ",
+  "style": "",
+  "checked": "2026-12-31",
+  "events": []
+ },
+ "352": {
+  "name": "Zaien Lily",
+  "style": "",
+  "checked": "2026-12-31",
+  "events": []
+ },
+ "353": {
+  "name": "青い金魚",
+  "style": "",
+  "checked": "2026-12-31",
+  "events": []
+ },
+ "354": {
+  "name": "ノンブラリ",
+  "style": "",
+  "checked": "2026-12-31",
+  "events": []
+ },
+ "355": {
+  "name": "イルカ",
+  "style": "",
+  "checked": "2026-12-31",
+  "events": [
+   {
+    "date": "2027-01-29",
+    "title": "イルカ55周年 イルカのミュージックハーモニー35周年記念 青春のなごり雪コンサート",
+    "pref": "東京",
+    "venue": "東京国際フォーラム ホールA",
+    "address": "東京都千代田区丸の内3-5-1",
+    "venue_url": "https://www.t-i-forum.co.jp/",
+    "url": "https://l-tike.com/concert/mevent/?mid=796004"
+   }
+  ]
  }
 }
