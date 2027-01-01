@@ -1,0 +1,133 @@
+{
+ "id": 776,
+ "name": "林青空",
+ "kana": "はやし あおぞら",
+ "roma": "Aozora Hayashi",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q100453935",
+ "mbid": "82fda8c4-fa67-4daf-a8e2-e3d07353d667",
+ "added": "2027-01-01",
+ "releases": [
+  {
+   "title": "Pukapuka",
+   "kind": "Single",
+   "date": "2023-08-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/pukapuka-single/1704310708"
+    }
+   ]
+  },
+  {
+   "title": "Sour Lover",
+   "kind": "Single",
+   "date": "2023-06-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sour-lover-single/1694465816"
+    }
+   ]
+  },
+  {
+   "title": "Yukidoke",
+   "kind": "Single",
+   "date": "2022-02-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yukidoke-single/1610091711"
+    }
+   ]
+  },
+  {
+   "title": "Kogoeruyubisakinoatatamekatawoshitteru",
+   "kind": "Single",
+   "date": "2022-01-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kogoeruyubisakinoatatamekatawoshitteru-single/1600626212"
+    }
+   ]
+  },
+  {
+   "title": "ハイヒールシンデレラ",
+   "kind": "Single",
+   "date": "2020-08-19",
+   "links": []
+  },
+  {
+   "title": "High Heels Cinderella",
+   "kind": "Single",
+   "date": "2020-08-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/high-heels-cinderella-single/1523979148"
+    }
+   ]
+  },
+  {
+   "title": "出航日和",
+   "kind": "Album",
+   "date": "2020-02-26",
+   "links": []
+  },
+  {
+   "title": "Shukkoubiyori",
+   "kind": "Album",
+   "date": "2020-02-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/shukkoubiyori/1494248337"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174f823e1ac69e614ecbaabdb57",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://www.hayashi-aozora.com/"
+  },
+  {
+   "type": "official",
+   "url": "https://www.universal-music.co.jp/hayashi-aozora/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/hayashi884"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/Ofcl_H_aozora"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/aozora65/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCRM0T_CWwi62xfi01-9mt8g"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/1kfzM6uJoM7Mw4RtW0FFtO"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1494248338"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E6%9E%97%E9%9D%92%E7%A9%BA"
+  }
+ ],
+ "updated": "2027-01-01"
+}

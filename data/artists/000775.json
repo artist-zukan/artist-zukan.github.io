@@ -1,0 +1,60 @@
+{
+ "id": 775,
+ "name": "Ryoko",
+ "kana": null,
+ "roma": "Ryoko",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "大阪府",
+ "qid": "Q98758875",
+ "mbid": "9d3b4106-25fa-412b-be04-f65f3ad64a95",
+ "added": "2027-01-01",
+ "releases": [
+  {
+   "title": "Ambivalence",
+   "kind": "Single",
+   "date": "2022-11-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ambivalence-single/1653427705"
+    }
+   ]
+  },
+  {
+   "title": "Discord",
+   "kind": "Single",
+   "date": "2020-08-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/discord-single/1526115546"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "x",
+   "url": "https://x.com/ryoryo_music"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/ryoryo_music/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UC38Cc0nADTQ_ibeBdnLQ0ZA"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1528970755"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/Ryoko_%28%E3%82%B7%E3%83%B3%E3%82%AC%E3%83%BC%E3%82%BD%E3%83%B3%E3%82%B0%E3%83%A9%E3%82%A4%E3%82%BF%E3%83%BC%29"
+  }
+ ],
+ "updated": "2027-01-01"
+}

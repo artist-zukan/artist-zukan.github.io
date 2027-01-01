@@ -1,0 +1,476 @@
+{
+ "id": 782,
+ "name": "krage",
+ "kana": "くらげ",
+ "roma": "krage",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q118696538",
+ "mbid": "688f4055-df4c-49fd-9d23-20eda14ae26a",
+ "added": "2027-01-01",
+ "releases": [
+  {
+   "title": "Everlasting",
+   "kind": "Single",
+   "date": "2026-09-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1ZUwARtz1iKNKQNXVTeyzl"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/6823025456"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/AICL04985B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/1121998452"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/570043474"
+    }
+   ]
+  },
+  {
+   "title": "kagerou",
+   "kind": "Single",
+   "date": "2026-04-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2QI0CIBW5c5Z5hQch0foUs"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1892238508"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/AIXX02897B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/958389011"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/514729612"
+    }
+   ]
+  },
+  {
+   "title": "月蝕",
+   "kind": "EP",
+   "date": "2025-08-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1zn877EYpd7arZjxjNfiKV"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1829951497"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/AICL04783B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/796525721"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/452012772"
+    }
+   ]
+  },
+  {
+   "title": "月蝕",
+   "kind": "Single",
+   "date": "2025-07-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6bNFw6CsbTWoZB8yCeD6KC"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1821658253"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/AIXX02756B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/775133141"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/443135710"
+    }
+   ]
+  },
+  {
+   "title": "vortex",
+   "kind": "Single",
+   "date": "2025-04-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/vortex-single/1803214994"
+    }
+   ]
+  },
+  {
+   "title": "suisou",
+   "kind": "Single",
+   "date": "2024-09-13",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/suisou-single/1765479611"
+    }
+   ]
+  },
+  {
+   "title": "request (English Ver.)",
+   "kind": "Single",
+   "date": "2024-02-14",
+   "links": [
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/AIXX02512B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "request",
+   "kind": "Single",
+   "date": "2024-01-14",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2GypC7f25BPb9giJaF6BuL"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1728616421"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0CV8NVV9Z"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2004219416/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/AIXX02523B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/545502202"
+    }
+   ]
+  },
+  {
+   "title": "春想",
+   "kind": "Single",
+   "date": "2024-01-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%98%A5%E6%83%B3-single/1720093334"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/AIXX02487B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "Answer",
+   "kind": "Single",
+   "date": "2023-11-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6rPVR0guTcNguUZ6drAfWZ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1714726971"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/AIXX02462B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "Missing",
+   "kind": "Single",
+   "date": "2023-07-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/missing-single/1695881857"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/AIXX02375B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "東京Longing",
+   "kind": "Single",
+   "date": "2023-04-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/02cldtQCAmMVNjFhUhlW9A"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1681044376"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/AIXX02325B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "夏の雪 (Chinese ver.)",
+   "kind": "Single",
+   "date": "2023-01-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1eMNnHbXYRB3D3ZjjmaoNw"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1661541102"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0BR49XN29"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1016804448/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/AIXX02287B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/390418377"
+    }
+   ]
+  },
+  {
+   "title": "my blue",
+   "kind": "EP",
+   "date": "2022-12-14",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4f8YNLBFrI3Tg8ptKesKKV"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1653891560"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/album/A2003193130/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/AICL04278B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/380343777"
+    }
+   ]
+  },
+  {
+   "title": "ATTACHMENT",
+   "kind": "Single",
+   "date": "2022-11-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4FNLOSlXodDjYbrxrV3GEn"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1652304657"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/AIXX02249B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/368125547"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/255274767"
+    }
+   ]
+  },
+  {
+   "title": "夏の雪",
+   "kind": "Single",
+   "date": "2022-10-12",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2O7PwmRoBvdiC6o2VUN5tj"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1647153030"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0BGM4M452"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1016238786/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/AIXX02239B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/360741127"
+    }
+   ]
+  },
+  {
+   "title": "HIBANA",
+   "kind": "Single",
+   "date": "2022-04-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1kVrBxPR4BdJNRNsYq8ERo"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1618067190"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B09XBX367L"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1014410698/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/AIXX02179B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "FIX",
+   "kind": "Single",
+   "date": "2021-04-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fix-single/1558594795"
+    }
+   ]
+  },
+  {
+   "title": "vanity",
+   "kind": "Single",
+   "date": "2020-12-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/vanity-single/1542652673"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174e87b2da28bca7bc5280d65f6",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://www.krage-music.com/"
+  },
+  {
+   "type": "official",
+   "url": "https://www.sma.co.jp/s/sma/artist/607"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/krage_music"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/krage_music/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@krage_music"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UC7UM0-IrrzWhrKiv-kM1WgA"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/35jRIUtWCUITFLfjhYwkFx"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1542904221"
+  },
+  {
+   "type": "recochoku",
+   "url": "https://recochoku.jp/artist/2001389144/"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/1565464"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/163234327"
+  },
+  {
+   "type": "tidal",
+   "url": "https://tidal.com/artist/31108015"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/Krage"
+  }
+ ],
+ "updated": "2027-01-01"
+}

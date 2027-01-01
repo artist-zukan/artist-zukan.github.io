@@ -1,0 +1,53 @@
+{
+ "id": 769,
+ "name": "岡本朗",
+ "kana": "おかもと あきら",
+ "roma": "Akira Okamoto",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "広島県",
+ "qid": "Q11473145",
+ "mbid": "be034646-07a8-49e6-bdd7-fec2da03d3b7",
+ "added": "2027-01-01",
+ "releases": [
+  {
+   "title": "Moonlight Mystery",
+   "kind": "Album",
+   "date": "1980-04-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/moonlight-mystery/1543344594"
+    }
+   ]
+  },
+  {
+   "title": "Moonlight Singing",
+   "kind": "Album",
+   "date": "1978-07-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/moonlight-singing/1543341573"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ba3c6611b58123f9ecd005ff",
+ "links": [
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/6XlAF3wcqn9ycdAxEwJUt5"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/193509004"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B2%A1%E6%9C%AC%E6%9C%97"
+  }
+ ],
+ "updated": "2027-01-01"
+}

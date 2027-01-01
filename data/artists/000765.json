@@ -1,0 +1,66 @@
+{
+ "id": 765,
+ "name": "塩塚モエカ",
+ "kana": "しおつか もえか",
+ "roma": "Moeka Shiotsuka",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "茨城県",
+ "qid": "Q108339831",
+ "mbid": "0e7518c0-8a70-4ff3-bd49-4bf72db3b87c",
+ "added": "2027-01-01",
+ "releases": [
+  {
+   "title": "サーカスナイト",
+   "kind": "Single",
+   "date": "2020-06-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1V5fGFeG7PiQgvhRFtaQQR"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051746711032915a0c5a514816fac",
+ "links": [
+  {
+   "type": "x",
+   "url": "https://x.com/moekashiotsuka"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/hiz_s/"
+  },
+  {
+   "type": "threads",
+   "url": "https://www.threads.com/@hiz_s"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/3KrEIB3yHbysKWhWixKYSr"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1281384248"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/83595512"
+  },
+  {
+   "type": "tidal",
+   "url": "https://tidal.com/artist/20743129"
+  },
+  {
+   "type": "soundcloud",
+   "url": "https://soundcloud.com/hizshiotsuka"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%A1%A9%E5%A1%9A%E3%83%A2%E3%82%A8%E3%82%AB"
+  }
+ ],
+ "updated": "2027-01-01"
+}

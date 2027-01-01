@@ -1,0 +1,40 @@
+{
+ "id": 772,
+ "name": "木村真紀",
+ "kana": "きむら まき",
+ "roma": "Maki Kimura",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q11519024",
+ "mbid": "4b4f59a7-2bb5-4d64-93a5-130fe6fb6efe",
+ "added": "2027-01-01",
+ "releases": [
+  {
+   "title": "エンゲージ",
+   "kind": "Album",
+   "date": "1985-06-21",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.kimuramaki.com/"
+  },
+  {
+   "type": "blog",
+   "url": "http://moon.ap.teacup.com/sottovoce/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCeLP29YrvAJCi0iak7SRTGg"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E6%9C%A8%E6%9D%91%E7%9C%9F%E7%B4%80"
+  }
+ ],
+ "updated": "2027-01-01"
+}

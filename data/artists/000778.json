@@ -1,0 +1,63 @@
+{
+ "id": 778,
+ "name": "上野大樹",
+ "kana": "うえの だいき",
+ "roma": "Daiki Ueno",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "山口県",
+ "qid": "Q113565759",
+ "mbid": "a9c5933c-0996-49a6-b35a-212febc64cb3",
+ "added": "2027-01-01",
+ "releases": [
+  {
+   "title": "消えないで",
+   "kind": "Single",
+   "date": "2025-05-14",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/13XzHTtQCQV7f2GhaYhAKi"
+    }
+   ]
+  },
+  {
+   "title": "新緑",
+   "kind": "Album",
+   "date": "2023-04-05",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "https://uenodaiki.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/ueno_daiki"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/uenodaiki_stf"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/uenodaiki_/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@ueno_daiki"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCq1GFqbDYmEFHCjkJ_U0aXg"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E9%87%8E%E5%A4%A7%E6%A8%B9_%28%E3%82%B7%E3%83%B3%E3%82%AC%E3%83%BC%E3%82%BD%E3%83%B3%E3%82%B0%E3%83%A9%E3%82%A4%E3%82%BF%E3%83%BC%29"
+  }
+ ],
+ "updated": "2027-01-01"
+}

@@ -1,0 +1,74 @@
+{
+ "id": 773,
+ "name": "田中マイミ",
+ "kana": "たなか マイミ",
+ "roma": "Maimi Tanaka",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q112238303",
+ "mbid": "7853473f-b551-4618-8557-2531a22d7307",
+ "added": "2027-01-01",
+ "releases": [
+  {
+   "title": "Miracle Shopping",
+   "kind": "Single",
+   "date": "1999",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2fwqG7LN96pC7TIRsky3nJ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1258167971"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/album/mb00000000014583c7"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/track/62f9426ed24d2bc74862"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1005337188/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000386958/"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e028a6336f7e1d77c0803328c64",
+ "links": [
+  {
+   "type": "x",
+   "url": "https://x.com/mindmix8"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/maimiloops/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/miraihirogaru"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCTaQN97thCnF-H6YZECKEJQ"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/4tmjfAwf5L9Jhi2EdR8f70"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E4%B8%AD%E3%83%9E%E3%82%A4%E3%83%9F"
+  }
+ ],
+ "updated": "2027-01-01"
+}

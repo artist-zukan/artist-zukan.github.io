@@ -1,0 +1,29 @@
+{
+ "id": 770,
+ "name": "岡部東子",
+ "kana": "おかべ とうこ",
+ "roma": "Tōko Okabe",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q11473846",
+ "mbid": "95309524-5540-4cd3-9bc8-2a4a19d169f7",
+ "added": "2027-01-01",
+ "releases": [
+  {
+   "title": "STAY THE SUN",
+   "kind": "Album",
+   "date": "1989-10-21",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B2%A1%E9%83%A8%E6%9D%B1%E5%AD%90"
+  }
+ ],
+ "updated": "2027-01-01",
+ "apple_tried": "2027-01-01"
+}

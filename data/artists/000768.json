@@ -1,0 +1,147 @@
+{
+ "id": 768,
+ "name": "井上紗矢香",
+ "kana": "いのうえ さやか",
+ "roma": "Sayaka Inoue",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "福岡県",
+ "qid": "Q98757969",
+ "mbid": "22aa2320-36e0-46d6-9f89-78543e13d54d",
+ "added": "2027-01-01",
+ "releases": [
+  {
+   "title": "緣來 AIYAIYA!!!!! (手遊《陰陽師》SP緣結神·式神角色主題曲)",
+   "kind": "Single",
+   "date": "2023-07-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%B7%A3%E4%BE%86-aiyaiya-%E6%89%8B%E9%81%8A-%E9%99%B0%E9%99%BD%E5%B8%AB-sp%E7%B7%A3%E7%B5%90%E7%A5%9E-%E5%BC%8F%E7%A5%9E%E8%A7%92%E8%89%B2%E4%B8%BB%E9%A1%8C%E6%9B%B2-single/1698255120"
+    }
+   ]
+  },
+  {
+   "title": "旗印",
+   "kind": "Single",
+   "date": "2022-02-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1aLtNIeivwGvfkSkhwq98N"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1607946929"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/504292981"
+    }
+   ]
+  },
+  {
+   "title": "bloom",
+   "kind": "Single",
+   "date": "2021-01-13",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4BiNUcQIoWsOXeqjMXp5Yu"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1544897706"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000002/ANTCD-A0000003279/"
+    }
+   ]
+  },
+  {
+   "title": "Home",
+   "kind": "Single",
+   "date": "2020-12-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1PevQdp15xOyB21K2AsTDl"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1541287924"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/504398851"
+    }
+   ]
+  },
+  {
+   "title": "無重力飛行士",
+   "kind": "Single",
+   "date": "2020-07-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%84%A1%E9%87%8D%E5%8A%9B%E9%A3%9B%E8%A1%8C%E5%A3%AB-single/1523818377"
+    }
+   ]
+  },
+  {
+   "title": "各駅停車",
+   "kind": "Single",
+   "date": "2019-09-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%90%84%E9%A7%85%E5%81%9C%E8%BB%8A-single/1478221466"
+    }
+   ]
+  },
+  {
+   "title": "シンデレラ",
+   "kind": "Single",
+   "date": "2019-08-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B7%E3%83%B3%E3%83%87%E3%83%AC%E3%83%A9-single/1477440868"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "x",
+   "url": "https://x.com/inouesayaka0226"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/s_sweet.h/"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/shakaoo0?locale=ja_JP"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCam9iuq9w_PaS4VYg6IJLhQ"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1131131639"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E4%BA%95%E4%B8%8A%E7%B4%97%E7%9F%A2%E9%A6%99"
+  }
+ ],
+ "updated": "2027-01-01",
+ "apple_tried": "2027-01-01",
+ "apple_ids": [
+  1131131639
+ ]
+}

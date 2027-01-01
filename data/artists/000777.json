@@ -1,0 +1,182 @@
+{
+ "id": 777,
+ "name": "麗奈",
+ "kana": "れいな",
+ "roma": "Reina",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q113565676",
+ "mbid": "c08c6291-9e55-4a44-ab9b-666a127f2937",
+ "added": "2027-01-01",
+ "releases": [
+  {
+   "title": "ワンルーム",
+   "kind": "Single",
+   "date": "2023-06-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%AF%E3%83%B3%E3%83%AB%E3%83%BC%E3%83%A0-with-ensemble-single/1689400575"
+    }
+   ]
+  },
+  {
+   "title": "君とあなたと私と僕と、情熱と",
+   "kind": "Album",
+   "date": "2023-05-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3Gj0KT1FkijlvoTBorTHym"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1682448647"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SECL02870B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "うそつき",
+   "kind": "Single",
+   "date": "2023-03-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%86%E3%81%9D%E3%81%A4%E3%81%8D-single/1674995747"
+    }
+   ]
+  },
+  {
+   "title": "ワカレミ",
+   "kind": "Single",
+   "date": "2022-10-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%AF%E3%82%AB%E3%83%AC%E3%83%9F-single/1648644854"
+    }
+   ]
+  },
+  {
+   "title": "好いひと",
+   "kind": "Single",
+   "date": "2022-08-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/71YgVqJ5T8J779yyU7iCOG"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1637037855"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/340684037"
+    }
+   ]
+  },
+  {
+   "title": "キミをアイス",
+   "kind": "Single",
+   "date": "2022-07-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AD%E3%83%9F%E3%82%92%E3%82%A2%E3%82%A4%E3%82%B9-single/1634364077"
+    }
+   ]
+  },
+  {
+   "title": "ぼく",
+   "kind": "Single",
+   "date": "2022-03-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%BC%E3%81%8F-single/1612640330"
+    }
+   ]
+  },
+  {
+   "title": "僕らの明日",
+   "kind": "Single",
+   "date": "2022-01-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%83%95%E3%82%89%E3%81%AE%E6%98%8E%E6%97%A5-single/1599430464"
+    }
+   ]
+  },
+  {
+   "title": "僕だけを",
+   "kind": "Single",
+   "date": "2021-07-26",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5RMPVrFJmAalWvwzlImNLx"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1592148140"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/268339892"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174fba278183cfa3936a438f6e0",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://www.reina-web.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/0172Reina"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/0172reina/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@0172reina"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCtoWfTi6kZCS0v7su4qW3Tw"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/5DwNbc9qoOadKsP5btdj6O"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1576201133"
+  },
+  {
+   "type": "recochoku",
+   "url": "https://recochoku.jp/artist/2001688354/"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/1424246/"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E9%BA%97%E5%A5%88_%28%E3%82%A2%E3%83%BC%E3%83%86%E3%82%A3%E3%82%B9%E3%83%88%29"
+  }
+ ],
+ "updated": "2027-01-01"
+}

@@ -1,0 +1,451 @@
+{
+ "id": 774,
+ "name": "ツチヤカレン",
+ "kana": "ツチヤカレン",
+ "roma": "Karen Tsuchiya",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "埼玉県",
+ "qid": "Q112238697",
+ "mbid": "d742f89b-a943-4259-9f6f-4623fdc5753f",
+ "added": "2027-01-01",
+ "releases": [
+  {
+   "title": "BAD BIRTHDAY",
+   "kind": "Single",
+   "date": "2026-12-02",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bad-birthday-single/6833443072"
+    }
+   ]
+  },
+  {
+   "title": "秋の知らせ",
+   "kind": "Single",
+   "date": "2026-09-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%A7%8B%E3%81%AE%E7%9F%A5%E3%82%89%E3%81%9B-single/6803789008"
+    }
+   ]
+  },
+  {
+   "title": "ただ毎日",
+   "kind": "Single",
+   "date": "2026-07-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%9F%E3%81%A0%E6%AF%8E%E6%97%A5-single/6781684456"
+    }
+   ]
+  },
+  {
+   "title": "自慢のお父さん",
+   "kind": "Single",
+   "date": "2026-05-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%87%AA%E6%85%A2%E3%81%AE%E3%81%8A%E7%88%B6%E3%81%95%E3%82%93-single/6768516167"
+    }
+   ]
+  },
+  {
+   "title": "こどくトロイ",
+   "kind": "Single",
+   "date": "2026-03-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1UGbSH2v0sdmstXyF0xGHN"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1883720599"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/935749791"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/505508098"
+    }
+   ]
+  },
+  {
+   "title": "ユメノツヅキ",
+   "kind": "Single",
+   "date": "2025-11-26",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1787P45QVRk1YUpS5aCv9p"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1849886923"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/847773642"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/470692628"
+    }
+   ]
+  },
+  {
+   "title": "残響ラプソディ",
+   "kind": "Single",
+   "date": "2025-07-09",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7wefvDwwuahRAZucqEOIIk"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1821596238"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/774899431"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/444670462"
+    }
+   ]
+  },
+  {
+   "title": "普通の恋",
+   "kind": "Single",
+   "date": "2025-01-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5H2MIpgRrVhYh6ufSLRe2j"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1786077329"
+    }
+   ]
+  },
+  {
+   "title": "ガールズトーク",
+   "kind": "Single",
+   "date": "2024-11-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AC%E3%83%BC%E3%83%AB%E3%82%BA%E3%83%88%E3%83%BC%E3%82%AF-single/1877923034"
+    }
+   ]
+  },
+  {
+   "title": "I haven't given up yet",
+   "kind": "Single",
+   "date": "2024-09-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/i-havent-given-up-yet-single/1864967093"
+    }
+   ]
+  },
+  {
+   "title": "ノーサイドガール",
+   "kind": "Single",
+   "date": "2024-08-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%8E%E3%83%BC%E3%82%B5%E3%82%A4%E3%83%89%E3%82%AC%E3%83%BC%E3%83%AB-single/1864966972"
+    }
+   ]
+  },
+  {
+   "title": "メモリーレイン",
+   "kind": "Single",
+   "date": "2024-06-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%A1%E3%83%A2%E3%83%AA%E3%83%BC%E3%83%AC%E3%82%A4%E3%83%B3-single/1864055821"
+    }
+   ]
+  },
+  {
+   "title": "HORN CREAM",
+   "kind": "Album",
+   "date": "2024-02-14",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2IYy8lMUPeblpYmDguMLHy"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1728540151"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000010/4988004170614/"
+    }
+   ]
+  },
+  {
+   "title": "尺繋ぎボーイフレンド",
+   "kind": "Single",
+   "date": "2024-01-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7kOT98qVbu5yvFuRZCUPJj"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1719769353"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000010/4988004170591/"
+    }
+   ]
+  },
+  {
+   "title": "never be lonely",
+   "kind": "Single",
+   "date": "2023-11-08",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1yQKOgXfwnlx2h1plit4RQ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1712783523"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000010/4988004170584/"
+    }
+   ]
+  },
+  {
+   "title": "活字アレルギー",
+   "kind": "Single",
+   "date": "2023-09-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7sXcCne4XNh0s3RG6ejTJm"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1704107871"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000010/4988004171918/"
+    }
+   ]
+  },
+  {
+   "title": "メーデー",
+   "kind": "Single",
+   "date": "2023-07-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0G0mhCn6iXolG4z5WVd42p"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1693723964"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000010/4988004170560/"
+    }
+   ]
+  },
+  {
+   "title": "オキナワ",
+   "kind": "Single",
+   "date": "2023-05-31",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3K9rfuEaECubXrpxzoTix8"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1687222974"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000010/4988004170553/"
+    }
+   ]
+  },
+  {
+   "title": "夏の香り",
+   "kind": "Single",
+   "date": "2022-08-31",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4f3S2o4lN9ZVZ8JZmXpY2x"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1638073025"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000010/4988004167171/"
+    }
+   ]
+  },
+  {
+   "title": "ライフ",
+   "kind": "Single",
+   "date": "2022-06-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7GyYjGOQBlhiR1q9Mhqp3y"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1627680643"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000010/4988004166389/"
+    }
+   ]
+  },
+  {
+   "title": "ハミングバード",
+   "kind": "Single",
+   "date": "2022-04-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0mwSmwHNvx0fnnSWiiAInt"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1618413903"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000010/4988004165894/"
+    }
+   ]
+  },
+  {
+   "title": "純情通り",
+   "kind": "Single",
+   "date": "2022-02-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6DrgEq5qTaYldPWjj8rHZn"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1608453442"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000010/4988004164477/"
+    }
+   ]
+  },
+  {
+   "title": "優しさ",
+   "kind": "Single",
+   "date": "2021-08-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6TOdsJreHV3RFJGmgNpthL"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1608496465"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000010/4988004164583/"
+    }
+   ]
+  },
+  {
+   "title": "エンドロールロール",
+   "kind": "Single",
+   "date": "2021-06-01",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7lx2UL8nCInip33mj2fL45"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1608496723"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000010/4988004164576/"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051747a30e10de7229c2ee20feb7a",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://tsuchiya-karen.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/haregasuki278"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/haregasuki278/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@karen278.info"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UC5rASllF0WdMxpOV2cZ-ccg"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/7DOj2kPLFMCvSN1lgKYYzd"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1569753244"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%84%E3%83%81%E3%83%A4%E3%82%AB%E3%83%AC%E3%83%B3"
+  }
+ ],
+ "updated": "2027-01-01"
+}

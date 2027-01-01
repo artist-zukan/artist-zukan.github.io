@@ -1,0 +1,417 @@
+{
+ "id": 780,
+ "name": "idom",
+ "kana": null,
+ "roma": "idom",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q113566154",
+ "mbid": "c018052e-93b6-4ccc-aa8f-80d15d04c6b2",
+ "added": "2027-01-01",
+ "releases": [
+  {
+   "title": "時々",
+   "kind": "Single",
+   "date": "2026-12-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%99%82%E3%80%85-single/6839558034"
+    }
+   ]
+  },
+  {
+   "title": "Tell Me What",
+   "kind": "Single",
+   "date": "2026-08-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tell-me-what-single/6793993925"
+    }
+   ]
+  },
+  {
+   "title": "idom Deluxe Edition",
+   "kind": "Album",
+   "date": "2026-07-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/idom-deluxe-edition/6785734557"
+    }
+   ]
+  },
+  {
+   "title": "Live \"ONE LOVE, TWO HEARTS\" [Selected]",
+   "kind": "Album",
+   "date": "2026-06-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/live-one-love-two-hearts-selected/6771801794"
+    }
+   ]
+  },
+  {
+   "title": "ABC",
+   "kind": "Single",
+   "date": "2026-04-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/abc-single/1891996844"
+    }
+   ]
+  },
+  {
+   "title": "idom",
+   "kind": "Album",
+   "date": "2025-11-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/idom/1845252060"
+    }
+   ]
+  },
+  {
+   "title": "Buddy",
+   "kind": "Single",
+   "date": "2025-08-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/buddy-single/1828611896"
+    }
+   ]
+  },
+  {
+   "title": "No More",
+   "kind": "Single",
+   "date": "2025-06-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/no-more-single/1820262286"
+    }
+   ]
+  },
+  {
+   "title": "Baby.U",
+   "kind": "Single",
+   "date": "2025-02-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/baby-u-single/1796078776"
+    }
+   ]
+  },
+  {
+   "title": "B.M.S.",
+   "kind": "Single",
+   "date": "2024-07-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/b-m-s-single/1754102730"
+    }
+   ]
+  },
+  {
+   "title": "知らず知らず",
+   "kind": "Single",
+   "date": "2024-05-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%9F%A5%E3%82%89%E3%81%9A%E7%9F%A5%E3%82%89%E3%81%9A-single/1746651968"
+    }
+   ]
+  },
+  {
+   "title": "Ms. U",
+   "kind": "Single",
+   "date": "2024-03-13",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/78mbgmakgs35BkiafqFNSU"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1733249614"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0001143240_hires/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/553202432"
+    }
+   ]
+  },
+  {
+   "title": "アングラ",
+   "kind": "Single",
+   "date": "2024-01-26",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/08e91Lyc92KbEYz0BvVDZQ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1725293779"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/SEXX02588B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "Who?",
+   "kind": "EP",
+   "date": "2023-10-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/who-ep/1709274920"
+    }
+   ]
+  },
+  {
+   "title": "EDEN",
+   "kind": "EP",
+   "date": "2023-04-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/eden-ep/1674112986"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000100/SECL02857B00Z_96/"
+    }
+   ]
+  },
+  {
+   "title": "GLOW (English ver.)",
+   "kind": "Single",
+   "date": "2022-12-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/glow-english-ver-single/1658247499"
+    }
+   ]
+  },
+  {
+   "title": "GLOW",
+   "kind": "Single",
+   "date": "2022-08-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/glow-single/1635919961"
+    }
+   ]
+  },
+  {
+   "title": "帰り路 (MONJOE Remix)",
+   "kind": "Single",
+   "date": "2022-05-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%B8%B0%E3%82%8A%E8%B7%AF-monjoe-remix-single/1623756739"
+    }
+   ]
+  },
+  {
+   "title": "i's",
+   "kind": "Album",
+   "date": "2022-02-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/is/1605897788"
+    }
+   ]
+  },
+  {
+   "title": "Moment",
+   "kind": "Single",
+   "date": "2021-11-19",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/moment-single/1593531859"
+    }
+   ]
+  },
+  {
+   "title": "Freedom",
+   "kind": "Single",
+   "date": "2021-10-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/freedom-single/1590131814"
+    }
+   ]
+  },
+  {
+   "title": "Awake (Seiho Remix)",
+   "kind": "Single",
+   "date": "2021-08-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/awake-seiho-remix-single/1577315021"
+    }
+   ]
+  },
+  {
+   "title": "Awake (BACHLOGIC Remix)",
+   "kind": "Single",
+   "date": "2021-07-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/awake-bachlogic-remix-single/1575477019"
+    }
+   ]
+  },
+  {
+   "title": "Awake",
+   "kind": "Single",
+   "date": "2021-07-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/awake-single/1573683530"
+    }
+   ]
+  },
+  {
+   "title": "二人",
+   "kind": "Single",
+   "date": "2021-04-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%BA%8C%E4%BA%BA-single/1559755562"
+    }
+   ]
+  },
+  {
+   "title": "DOLL",
+   "kind": "Single",
+   "date": "2020-12-05",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/doll-single/1563784880"
+    }
+   ]
+  },
+  {
+   "title": "Secret (feat. yeong won)",
+   "kind": "Single",
+   "date": "2020-09-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/secret-feat-yeong-won-single/1563738890"
+    }
+   ]
+  },
+  {
+   "title": "Nige Rare Naiwa",
+   "kind": "Single",
+   "date": "2020-09-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/nige-rare-naiwa-single/1563739095"
+    }
+   ]
+  },
+  {
+   "title": "soap.",
+   "kind": "Single",
+   "date": "2020-07-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/soap-single/1563785019"
+    }
+   ]
+  },
+  {
+   "title": "neoki",
+   "kind": "Single",
+   "date": "2020-04-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/neoki-single/1563784782"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051744c1431769889475734885df9",
+ "links": [
+  {
+   "type": "x",
+   "url": "https://x.com/idom0318"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/idom._/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@idom._"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UC6CBEZRWyU2cIkTzBujnZCQ"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/2f1JDLogY8kLi804QEmMzx"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1461897956"
+  },
+  {
+   "type": "line",
+   "url": "https://music.line.me/artist/mi00000000166fd539"
+  },
+  {
+   "type": "awa",
+   "url": "https://s.awa.fm/artist/7c1bb7a5030bd6f7de96"
+  },
+  {
+   "type": "recochoku",
+   "url": "https://recochoku.jp/artist/2001547037/"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/1416177/"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/Idom"
+  }
+ ],
+ "updated": "2027-01-01"
+}
