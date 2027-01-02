@@ -86,5 +86,97 @@
  "deezer_tried": "2026-12-31",
  "deezer_id": 14990091,
  "jp_titles": {},
- "icon": "https://cdn-images.dzcdn.net/images/artist/5c322883b6de4fa119b25450cbd7057a/250x250-000000-80-0-0.jpg"
+ "icon": "https://cdn-images.dzcdn.net/images/artist/5c322883b6de4fa119b25450cbd7057a/250x250-000000-80-0-0.jpg",
+ "bands": [
+  {
+   "name": "Official髭男dism",
+   "mbid": "6dddd7a2-5583-49d0-a8b2-9ee46d04f27e",
+   "member": true,
+   "ended": false
+  },
+  {
+   "name": "Radio Darlings",
+   "mbid": "23c50eb0-d6c6-41c9-8ada-b869744d4c0b",
+   "member": true,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {},
+  "songs": {
+   "rooftops": {
+    "編曲": [
+     "KERENMI"
+    ],
+    "作曲": [
+     "KERENMI"
+    ],
+    "作詞": [
+     "藤原聡"
+    ]
+   },
+   "strangerthanheaven": {
+    "エンジニア": [
+     "Pete Nappi"
+    ],
+    "ミックス": [
+     "Derek Ali"
+    ],
+    "プロデュース": [
+     "JAMIL",
+     "Pete Nappi"
+    ],
+    "作曲": [
+     "藤原聡",
+     "JAMIL",
+     "Tori Kelly",
+     "Kiddo AI",
+     "Pete Nappi",
+     "Michael Pollack",
+     "SEGA Sound Team",
+     "Snoop Dogg"
+    ],
+    "作詞": [
+     "藤原聡",
+     "JAMIL",
+     "Tori Kelly",
+     "Kiddo AI",
+     "Pete Nappi",
+     "Michael Pollack",
+     "SEGA Sound Team",
+     "Snoop Dogg"
+    ]
+   },
+   "rooftopspianover": {
+    "作曲": [
+     "KERENMI"
+    ],
+    "作詞": [
+     "藤原聡"
+    ]
+   },
+   "メロンソーダ": {
+    "作曲": [
+     "aiko"
+    ],
+    "作詞": [
+     "aiko"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "KERENMI": "2000ac77-5baa-4d6c-a5f7-2332ae668d45",
+  "藤原聡": "a1cdb603-3cbe-456b-b160-38c1f6bf46ee",
+  "Pete Nappi": "f9b285a5-f672-4058-9b25-d153f60f404c",
+  "Derek Ali": "39a9fdf6-4db1-4748-9b39-0cf0e9f510a0",
+  "JAMIL": "6a63ef76-881f-4ff0-991d-d5aa4decef18",
+  "Tori Kelly": "e4b87494-a5eb-439d-b3bf-5f1b46d4dc6b",
+  "Kiddo AI": "45384a4a-81af-4f38-890c-2914af608b36",
+  "Michael Pollack": "76c5e552-688e-4e9d-afa0-36e77526495a",
+  "SEGA Sound Team": "3e63722f-f463-451f-9f77-bf1aa957fabf",
+  "Snoop Dogg": "f90e8b26-9e52-4669-a5c9-e28529c47894",
+  "aiko": "53e90c12-6ad0-4d1e-ad5b-f2e5d0059946"
+ },
+ "credits_tried": "2027-01-02"
 }

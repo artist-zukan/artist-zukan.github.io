@@ -10,7 +10,129 @@
  "qid": "Q270353",
  "mbid": "a11505a8-34a8-4c5b-ab90-2a890755d8ef",
  "added": "2026-12-16",
- "releases": [],
+ "releases": [
+  {
+   "title": "映画『小林さんちのメイドラゴン さみしがりやの竜』全曲集",
+   "kind": "Album",
+   "date": "2025-06-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%98%A0%E7%94%BB-%E5%B0%8F%E6%9E%97%E3%81%95%E3%82%93%E3%81%A1%E3%81%AE%E3%83%A1%E3%82%A4%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3-%E3%81%95%E3%81%BF%E3%81%97%E3%81%8C%E3%82%8A%E3%82%84%E3%81%AE%E7%AB%9C-%E5%85%A8%E6%9B%B2%E9%9B%86/1817125240"
+    }
+   ]
+  },
+  {
+   "title": "QUIET PRAYER",
+   "kind": "Album",
+   "date": "2022-08-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/quiet-prayer/1637578876"
+    }
+   ]
+  },
+  {
+   "title": "TVアニメ『小林さんちのメイドラゴン』オリジナルサウンドトラック「小林さんちのイシュカン・ミュージック」",
+   "kind": "Album",
+   "date": "2017-04-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/tv%E3%82%A2%E3%83%8B%E3%83%A1-%E5%B0%8F%E6%9E%97%E3%81%95%E3%82%93%E3%81%A1%E3%81%AE%E3%83%A1%E3%82%A4%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3-%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%8A%E3%83%AB%E3%82%B5%E3%82%A6%E3%83%B3%E3%83%89%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF-%E5%B0%8F%E6%9E%97%E3%81%95%E3%82%93%E3%81%A1%E3%81%AE%E3%82%A4%E3%82%B7%E3%83%A5%E3%82%AB%E3%83%B3-%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%83%83%E3%82%AF/1573884240"
+    }
+   ]
+  },
+  {
+   "title": "予感",
+   "kind": "Single",
+   "date": "2013-05-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%BA%88%E6%84%9F-single/640437082"
+    }
+   ]
+  },
+  {
+   "title": "Wonder Wonderful",
+   "kind": "Album",
+   "date": "2012-12-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/wonder-wonderful/585171399"
+    }
+   ]
+  },
+  {
+   "title": "ユメのなかノわたしのユメ",
+   "kind": "EP",
+   "date": "2012-08-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%A6%E3%83%A1%E3%81%AE%E3%81%AA%E3%81%8B%E3%83%8E%E3%82%8F%E3%81%9F%E3%81%97%E3%81%AE%E3%83%A6%E3%83%A1-ep/549755347"
+    }
+   ]
+  },
+  {
+   "title": "Heart of Magic Garden ~Lantis Artists Self Tribute Album~",
+   "kind": "Album",
+   "date": "2012-06-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/heart-of-magic-garden-lantis-artists-self-tribute-album/543115408"
+    }
+   ]
+  },
+  {
+   "title": "“文学少女”メモワール サウンドトラックIII-恋する乙女の狂想曲(ラプソディ-)",
+   "kind": "Album",
+   "date": "2011-01-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%96%87%E5%AD%A6%E5%B0%91%E5%A5%B3-%E3%83%A1%E3%83%A2%E3%83%AF%E3%83%BC%E3%83%AB-%E3%82%B5%E3%82%A6%E3%83%B3%E3%83%89%E3%83%88%E3%83%A9%E3%83%83%E3%82%AFiii-%E6%81%8B%E3%81%99%E3%82%8B%E4%B9%99%E5%A5%B3%E3%81%AE%E7%8B%82%E6%83%B3%E6%9B%B2-%E3%83%A9%E3%83%97%E3%82%BD%E3%83%87%E3%82%A3/416511078"
+    }
+   ]
+  },
+  {
+   "title": "“文学少女”メモワール サウンドトラックII-ソラ舞う天使の鎮魂歌(レクイエム)-",
+   "kind": "Album",
+   "date": "2010-10-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%96%87%E5%AD%A6%E5%B0%91%E5%A5%B3-%E3%83%A1%E3%83%A2%E3%83%AF%E3%83%BC%E3%83%AB-%E3%82%B5%E3%82%A6%E3%83%B3%E3%83%89%E3%83%88%E3%83%A9%E3%83%83%E3%82%AFii-%E3%82%BD%E3%83%A9%E8%88%9E%E3%81%86%E5%A4%A9%E4%BD%BF%E3%81%AE%E9%8E%AE%E9%AD%82%E6%AD%8C-%E3%83%AC%E3%82%AF%E3%82%A4%E3%82%A8%E3%83%A0/405422519"
+    }
+   ]
+  },
+  {
+   "title": "劇場版”文学少女”オリジナルサウンドトラック~”文学少女”の追想音楽(ミュージック・デュ・フィルム)",
+   "kind": "Album",
+   "date": "2010-05-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%8A%87%E5%A0%B4%E7%89%88-%E6%96%87%E5%AD%A6%E5%B0%91%E5%A5%B3-%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%8A%E3%83%AB%E3%82%B5%E3%82%A6%E3%83%B3%E3%83%89%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF-%E6%96%87%E5%AD%A6%E5%B0%91%E5%A5%B3-%E3%81%AE%E8%BF%BD%E6%83%B3%E9%9F%B3%E6%A5%BD-%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%83%83%E3%82%AF-%E3%83%87%E3%83%A5-%E3%83%95%E3%82%A3%E3%83%AB%E3%83%A0/371428031"
+    }
+   ]
+  },
+  {
+   "title": "透明な祈り",
+   "kind": "EP",
+   "date": "2009-08-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%80%8F%E6%98%8E%E3%81%AA%E7%A5%88%E3%82%8A-ep/333907926"
+    }
+   ]
+  }
+ ],
  "links": [
   {
    "type": "x",
@@ -21,11 +143,19 @@
    "url": "https://www.facebook.com/masumi.ito.3511"
   },
   {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/6UNm0csxSaIUhPfaHuFRQk"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/266651881"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E8%97%A4%E7%9C%9F%E6%BE%84"
   }
  ],
- "updated": "2026-12-25",
+ "updated": "2027-01-02",
  "deezer_tried": "2026-12-16",
  "bands": [],
  "credits": {
@@ -33,5 +163,188 @@
   "songs": {}
  },
  "credit_ids": {},
- "credits_tried": "2026-12-18"
+ "credits_tried": "2026-12-18",
+ "submitted_links": [
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/6UNm0csxSaIUhPfaHuFRQk"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/266651881"
+  }
+ ],
+ "fixed": {
+  "name": "伊藤真澄"
+ },
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e022ca3df75c09ed44d33c8dfde",
+ "tracks": {
+  "1817125240": [
+   "涙のパレード",
+   "カッコウの親子",
+   "子供たちの情景",
+   "予期せぬ異変",
+   "異世界からの来訪者",
+   "小林さんの啖呵",
+   "温かい場所",
+   "トールの考察",
+   "アーザードのトラウマ",
+   "アーザードの奸計",
+   "イルルvsアーザード",
+   "イルルの懸念",
+   "トールとファフニール",
+   "カンナの決意",
+   "小林さんの旅立ち",
+   "空中戦",
+   "トールの戦術",
+   "カンナの覚悟",
+   "疑心暗鬼",
+   "明かされる真実",
+   "操られたキムンカムイ",
+   "届かない声",
+   "小林さんの本気",
+   "敗残のアーザード",
+   "ねがいごと",
+   "ただいま",
+   "僕たちの日々",
+   "僕たちの日々 (カンナver.)"
+  ],
+  "1637578876": [
+   "Theme from \"Forrest Gump\"",
+   "なんでもないや",
+   "みちしるべ",
+   "海の幽霊",
+   "優しい忘却",
+   "世界のしずく",
+   "Small Light",
+   "かえりみち",
+   "ロビンソン",
+   "Hello Halo",
+   "Hope"
+  ],
+  "1573884240": [],
+  "640437082": [
+   "予感",
+   "初恋"
+  ],
+  "585171399": [
+   "はじまりのとびら",
+   "ユメのなかノわたしのユメ",
+   "Wonder Wonderful",
+   "宙時計",
+   "無限の旋律",
+   "空耳ケーキ (Wonderful ver.)",
+   "優しさに包まれるように",
+   "ねむねむ天使",
+   "すてきがそっと訪れる",
+   "Silent Milk",
+   "Kiso Birdeto",
+   "優しい忘却",
+   "世界のしずく"
+  ],
+  "549755347": [
+   "ユメのなかノわたしのユメ",
+   "星が降って困るから",
+   "ユメのなかノわたしのユメ~ピアノと唄ver~",
+   "ユメのなかノわたしのユメ~はたらく妖精さんver~",
+   "ユメのなかノわたしのユメ~クスノキの里ver~"
+  ],
+  "543115408": [
+   "芽生えドライブ(From Heart of Magic Garden)",
+   "カワルミライ(From Heart of Magic Garden)",
+   "ヒャダインのカカカタ☆カタオモイ",
+   "INTENTION(From Heart of Magic Garden)",
+   "翼はPleasure Line(From Heart of Magic Garden)",
+   "センティフォリア(From Heart of Magic Garden)",
+   "聖少女領域(From Heart of Magic Garden)",
+   "mind as Judgement(From Heart of Magic Garden)",
+   "リフレクティア(From Heart of Magic Garden)",
+   "Little Wing(From Heart of Magic Garden)",
+   "Blue flow(From Heart of Magic Garden)"
+  ],
+  "416511078": [
+   "陽だまり白書",
+   "恋舞メヌエット",
+   "サイアク",
+   "恋舞~出逢い~",
+   "友だち~調書~",
+   "恋する乙女~複雑~",
+   "恋する乙女~躊躇~",
+   "友だち~優しさ~",
+   "恋する乙女~自己嫌悪~",
+   "恋舞~想い出~",
+   "恋する乙女~Fight!!~",
+   "恋する乙女~空回り~",
+   "恋する乙女~素直~",
+   "恋する乙女~予感~",
+   "恋舞~始まり~"
+  ],
+  "405422519": [
+   "青空の向こう",
+   "リトス",
+   "鎮魂歌-レクイエム-",
+   "美羽~Solitude~",
+   "Girl’s pleasure",
+   "Pure Smile",
+   "美羽~hollow~",
+   "美羽~reverse~",
+   "Boy’s wish",
+   "美羽~despair~",
+   "美羽~ソラ舞う天使~"
+  ],
+  "371428031": [
+   "木蓮の下で~出逢い~",
+   "それぞれの朝",
+   "冬の文芸部",
+   "傷ついた鳥",
+   "すみれ色の先輩",
+   "ゆれる三つ編み",
+   "はねる三つ編み",
+   "悲恋歌",
+   "ただいま",
+   "遠子の推理",
+   "ミウからの手紙",
+   "コノハを呼ぶ声",
+   "美羽I",
+   "美羽II",
+   "美羽III",
+   "わからないだろうね",
+   "憧れの理由",
+   "心葉の告白",
+   "知らなければならない",
+   "カムパネルラの望み",
+   "つないだ手",
+   "ふたつの祈り",
+   "美羽IV",
+   "失踪",
+   "飛べない翼",
+   "遠子の声",
+   "書けない物語",
+   "慟哭の巡礼者",
+   "ほんとうの幸い",
+   "伝えたかったこと",
+   "すみれ色のブックマーク",
+   "二人の道",
+   "”文学少女”",
+   "終わらないメロディ"
+  ],
+  "333907926": [
+   "透明な祈り",
+   "星達の午後",
+   "透明な祈り~pure Prayer Version~"
+  ]
+ },
+ "album_names": {
+  "1817125240": "映画『小林さんちのメイドラゴン さみしがりやの竜』全曲集",
+  "1637578876": "",
+  "1573884240": "",
+  "640437082": "予感",
+  "585171399": "",
+  "549755347": "ユメのなかノわたしのユメ",
+  "543115408": "",
+  "416511078": "“文学少女”メモワール サウンドトラックIII-恋する乙女の狂想曲(ラプソディ-)",
+  "405422519": "“文学少女”メモワール サウンドトラックII-ソラ舞う天使の鎮魂歌(レクイエム)-",
+  "371428031": "劇場版”文学少女”オリジナルサウンドトラック~”文学少女”の追想音楽(ミュージック・デュ・フィルム)",
+  "333907926": "透明な祈り"
+ }
 }

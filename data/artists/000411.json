@@ -62,12 +62,6 @@
    ]
   },
   {
-   "title": "WARP TOUR FINAL",
-   "kind": "Album",
-   "date": "2003-11-19",
-   "links": []
-  },
-  {
    "title": "1992 JUDY AND MARY - BE AMBITIOUS + It's A Gaudy It's A Gross -",
    "kind": "EP",
    "date": "2001-09-19",
@@ -92,6 +86,12 @@
      "url": "https://mora.jp/package/43000001/4988010031534/"
     }
    ]
+  },
+  {
+   "title": "WARP TOUR FINAL",
+   "kind": "Album",
+   "date": "2001-05-09",
+   "links": []
   },
   {
    "title": "PEACE (strings version)",
@@ -462,7 +462,7 @@
    "links": []
   }
  ],
- "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02cf8805ce8411879bc7673fb6",
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02cf8805ce8411879bc7673fb6",
  "links": [
   {
    "type": "official",
@@ -497,7 +497,7 @@
    "url": "https://ja.wikipedia.org/wiki/JUDY_AND_MARY"
   }
  ],
- "updated": "2026-12-20",
+ "updated": "2027-01-02",
  "tracks": {
   "573931230": [],
   "1536308559": [

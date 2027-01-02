@@ -220,5 +220,25 @@
   "1450466527": "『ねぇ見て、今夜は星が綺麗だ。』",
   "1444317678": "月世界レター 〜Letter via the Moon〜",
   "1402598273": "Neat'sワンダープラネット"
- }
+ },
+ "bands": [
+  {
+   "name": "RYTHEM",
+   "mbid": "b5156164-d5ed-444a-9e8d-22d0e13fe972",
+   "member": true,
+   "ended": true
+  },
+  {
+   "name": "Neat’s",
+   "mbid": "257acd2c-d557-4cd6-b92c-5e100d5578fa",
+   "member": true,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {},
+  "songs": {}
+ },
+ "credit_ids": {},
+ "credits_tried": "2027-01-02"
 }

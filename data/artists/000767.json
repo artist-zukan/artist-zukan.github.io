@@ -879,5 +879,65 @@
  },
  "deezer_tried": "2027-01-02",
  "deezer_id": 132621322,
- "jp_titles": {}
+ "jp_titles": {},
+ "bands": [],
+ "credits": {
+  "works": {},
+  "songs": {
+   "howl": {
+    "編曲": [
+     "D&H",
+     "Ayumu Imazu"
+    ],
+    "作曲": [
+     "D&H",
+     "Ayumu Imazu"
+    ],
+    "作詞": [
+     "Ayumu Imazu"
+    ]
+   },
+   "obsessed": {
+    "編曲": [
+     "A.G.O",
+     "Ayumu Imazu"
+    ],
+    "プロデュース": [
+     "Ayumu Imazu"
+    ],
+    "作曲": [
+     "Ayumu Imazu"
+    ],
+    "作詞": [
+     "Ayumu Imazu"
+    ]
+   },
+   "undercover": {
+    "プロデュース": [
+     "Taka Perry"
+    ]
+   },
+   "bandage": {
+    "編曲": [
+     "今井了介",
+     "Yoshi"
+    ],
+    "作曲": [
+     "Ayumu Imazu"
+    ],
+    "作詞": [
+     "Ayumu Imazu"
+    ]
+   }
+  }
+ },
+ "credit_ids": {
+  "D&H": "a03bb4e2-848d-4327-8340-2760971d5292",
+  "Ayumu Imazu": "71204947-3cda-4c88-b4d2-e5ab23ae6417",
+  "A.G.O": "4c1e8eb2-12ab-4abf-9d24-548a459dc376",
+  "Taka Perry": "4fcecaac-41e3-4280-96fd-a8d3af88e382",
+  "今井了介": "00f8b153-0911-46b9-9bb9-9acb58cce234",
+  "Yoshi": "e8f8f15b-6a7a-42fb-882a-5dd0dea2812c"
+ },
+ "credits_tried": "2027-01-02"
 }

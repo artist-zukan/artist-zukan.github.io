@@ -16,6 +16,10 @@
   {
    "type": "youtube",
    "url": "https://www.youtube.com/channel/UCEZ5Owd9ke6zjBgQpk_dZOw"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1624721796"
   }
  ],
  "fixed": {
@@ -24,7 +28,63 @@
  },
  "name": "カキツバタニーナ",
  "kana": "かきつばた にーな",
- "releases": [],
+ "releases": [
+  {
+   "title": "Thank You As a Bouquet",
+   "kind": "Single",
+   "date": "2023-08-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/thank-you-as-a-bouquet-single/1704700500"
+    }
+   ]
+  },
+  {
+   "title": "The Days I Walked With a Single Flower in My Arms",
+   "kind": "EP",
+   "date": "2023-01-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-days-i-walked-with-a-single-flower-in-my-arms-ep/1661639256"
+    }
+   ]
+  },
+  {
+   "title": "明日世界が終わるとして",
+   "kind": "Single",
+   "date": "2022-01-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%98%8E%E6%97%A5%E4%B8%96%E7%95%8C%E3%81%8C%E7%B5%82%E3%82%8F%E3%82%8B%E3%81%A8%E3%81%97%E3%81%A6-single/1602782242"
+    }
+   ]
+  },
+  {
+   "title": "合鍵",
+   "kind": "Single",
+   "date": "2022-01-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%90%88%E9%8D%B5-single/1603206562"
+    }
+   ]
+  },
+  {
+   "title": "80's Yell",
+   "kind": "Single",
+   "date": "2021-12-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/80s-yell-single/1704757172"
+    }
+   ]
+  }
+ ],
  "links": [
   {
    "type": "x",
@@ -37,8 +97,45 @@
   {
    "type": "youtube",
    "url": "https://www.youtube.com/channel/UCEZ5Owd9ke6zjBgQpk_dZOw"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1624721796"
   }
  ],
- "updated": "2026-12-27",
- "deezer_tried": "2026-12-16"
+ "updated": "2027-01-02",
+ "deezer_tried": "2026-12-16",
+ "aka": [
+  "ニーナ"
+ ],
+ "tracks": {
+  "1704700500": [
+   "ありがとうをブーケにして",
+   "ありがとうをブーケにして (INSTRUMENTAL)"
+  ],
+  "1661639256": [
+   "薔薇二輪",
+   "憧憬",
+   "結",
+   "ENDROLL",
+   "東京メトロ"
+  ],
+  "1602782242": [
+   "明日世界が終わるとして"
+  ],
+  "1603206562": [
+   "合鍵"
+  ],
+  "1704757172": [
+   "80's YELL",
+   "80's YELL (INSTRUMENTAL)"
+  ]
+ },
+ "album_names": {
+  "1704700500": "ありがとうをブーケにして",
+  "1661639256": "一輪を抱えて歩いた日々",
+  "1602782242": "明日世界が終わるとして",
+  "1603206562": "合鍵",
+  "1704757172": ""
+ }
 }
