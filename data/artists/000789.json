@@ -1,0 +1,421 @@
+{
+ "id": 789,
+ "name": "あれくん",
+ "kana": "あれくん",
+ "roma": "Arekun",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q109599141",
+ "mbid": "e62492a9-52cf-423e-b507-4cbfa4e2074e",
+ "added": "2027-01-02",
+ "releases": [
+  {
+   "title": "さよならダーリン",
+   "kind": "Single",
+   "date": "2025-12-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4CHDpax1ngzPvnTfa5Jxb9"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1863364137"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/882664482"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/484052626"
+    }
+   ]
+  },
+  {
+   "title": "アドラー",
+   "kind": "Single",
+   "date": "2025-11-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1WcR5Mdcv3gzBS1H3PdRA6"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1853732596"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/858703322"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/474878956"
+    }
+   ]
+  },
+  {
+   "title": "トロイ",
+   "kind": "Single",
+   "date": "2025-10-28",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5O9zrO8mS1S1IAVSX58DbT"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1846069250"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/837723352"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/466833721"
+    }
+   ]
+  },
+  {
+   "title": "Darling you",
+   "kind": "Single",
+   "date": "2024-11-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3TxCETcQ6Al51t2kZF1NxF"
+    }
+   ]
+  },
+  {
+   "title": "群青",
+   "kind": "Single",
+   "date": "2024-11-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2QFaN8BQErxlES5rP3opuI"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1775661051"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/660829831"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/395129130"
+    }
+   ]
+  },
+  {
+   "title": "花明かり",
+   "kind": "Single",
+   "date": "2024-06-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4ZPnGHFGgW9VicriCdahGl"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1750394815"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/596997722"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/367432596"
+    }
+   ]
+  },
+  {
+   "title": "思わせぶりは重罪です！",
+   "kind": "Single",
+   "date": "2023-09-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3ecddrzvSove6CrX3PzCzQ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1703516996"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_m0uaro3ckcr5sUQwr0xibaZ_xKcdi1E74"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0CG5KKH4T"
+    },
+    {
+     "type": "line",
+     "url": "https://music.line.me/webapp/album/mb000000000303e9f2"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/a25f93632f4d6a3ed217"
+    }
+   ]
+  },
+  {
+   "title": "1/fゆらぎ",
+   "kind": "EP",
+   "date": "2023-08-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2UBwR2pNPVy80gvavJaZv8"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1698107312"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/465761355"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/305418108"
+    }
+   ]
+  },
+  {
+   "title": "それはまるで映画みたいな恋だった。",
+   "kind": "Single",
+   "date": "2023-02-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/42UJvpF23bGWbAY1xPSYEJ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1668968087"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/402332657"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/274258841"
+    }
+   ]
+  },
+  {
+   "title": "ねえ",
+   "kind": "Single",
+   "date": "2022-08-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0kkkFCfAeZsUnnHgCtcFqz"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/335779687"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/237818062"
+    }
+   ]
+  },
+  {
+   "title": "いつか",
+   "kind": "Single",
+   "date": "2022-06-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1HQoQxsEpMp46PzvBsCdHN"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1630915894"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/329184387"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/234598770"
+    }
+   ]
+  },
+  {
+   "title": "あのね。",
+   "kind": "Single",
+   "date": "2022-04-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4Nc7AgcxTEAwMEbdFaDP2L"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1619435107"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000006/00602445724291/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/312820977"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/225866472"
+    }
+   ]
+  },
+  {
+   "title": "Anone",
+   "kind": "Single",
+   "date": "2022-04-16",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4Nc7AgcxTEAwMEbdFaDP2L"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1619435107"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/312820977"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/225866472"
+    }
+   ]
+  },
+  {
+   "title": "呼吸",
+   "kind": "Album",
+   "date": "2021-09-29",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0ZGaYxBK9e7j2tkORYEChu"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1585970397"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/260478622"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/198473123"
+    }
+   ]
+  },
+  {
+   "title": "ホワイトノイズ",
+   "kind": "Single",
+   "date": "2021-02-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7DqWDbH0vtPTe5Su69MEL7"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1551886696"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/206779192"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/173072944"
+    }
+   ]
+  },
+  {
+   "title": "好きにさせた癖に",
+   "kind": "Single",
+   "date": "2020-09-04",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1vrVWKWx5fJvhmvbVVpHJo"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1564641777"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/225480152"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/181726123"
+    }
+   ]
+  },
+  {
+   "title": "ばーか。",
+   "kind": "Single",
+   "date": "2020-06-12",
+   "links": []
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174a5b37e972b7977f5c37ded04",
+ "links": [
+  {
+   "type": "x",
+   "url": "https://x.com/Alex3768ly"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/alex3768ly/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@arkn_gv"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCPkhvJShYNk2dJoIcne66BQ"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/7voEy17zvlQojgmQYUlKDK"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1447073014"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/97449582"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%81%82%E3%82%8C%E3%81%8F%E3%82%93"
+  }
+ ],
+ "updated": "2027-01-02"
+}

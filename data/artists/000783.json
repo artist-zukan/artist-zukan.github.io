@@ -1,0 +1,28 @@
+{
+ "id": 783,
+ "name": "友井久美子",
+ "kana": null,
+ "roma": "Kumiko Tomoi",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "大阪府",
+ "qid": "Q114795290",
+ "mbid": "0f31e069-ca06-43b1-b73d-8fe7f04d3dd3",
+ "added": "2027-01-02",
+ "releases": [
+  {
+   "title": "Kumiko Tomoi",
+   "kind": "Album",
+   "date": "1980-03-25",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%8F%8B%E4%BA%95%E4%B9%85%E7%BE%8E%E5%AD%90"
+  }
+ ],
+ "updated": "2027-01-02"
+}

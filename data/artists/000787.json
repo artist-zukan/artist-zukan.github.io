@@ -1,0 +1,84 @@
+{
+ "id": 787,
+ "name": "神谷志龍",
+ "kana": "かみや しりゅう",
+ "roma": "Shiryū Kamiya",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q109597166",
+ "mbid": "149c5510-49bd-40ad-a521-5e1cd362b00d",
+ "added": "2027-01-02",
+ "releases": [
+  {
+   "title": "孤独の遺伝子",
+   "kind": "Single",
+   "date": "2024-02-21",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1L6IijzRE33OMSOFpyd16M"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1729942903"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/545640742"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/344524377"
+    }
+   ]
+  },
+  {
+   "title": "e.p. 01",
+   "kind": "EP",
+   "date": "2021-03-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7v9OVDvUsxC4pVGuozDoKS"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1555393075"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/210357732"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/174921041"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "https://www.kamiyashiryu.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/kamiyashiryu"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@kamiya_shiryu"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCe00WtoLa31h4Vug_7XGPNQ"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E8%B0%B7%E5%BF%97%E9%BE%8D"
+  }
+ ],
+ "updated": "2027-01-02"
+}

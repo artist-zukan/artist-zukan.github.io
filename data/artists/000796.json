@@ -1,0 +1,56 @@
+{
+ "id": 796,
+ "name": "Toshitaro",
+ "kana": null,
+ "roma": "Toshitaro",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "埼玉県",
+ "qid": "Q118697237",
+ "mbid": "77c78403-04f2-4fe1-a080-c9dac1bad651",
+ "added": "2027-01-02",
+ "releases": [
+  {
+   "title": "Brigandine Original Sound Collection",
+   "kind": "Album",
+   "date": "1998-06-20",
+   "links": []
+  },
+  {
+   "title": "Fight Songs",
+   "kind": "Album",
+   "date": "1996-10-18",
+   "links": []
+  },
+  {
+   "title": "Opus",
+   "kind": "Album",
+   "date": "1993",
+   "links": []
+  },
+  {
+   "title": "PRAY FOR THE WORLD",
+   "kind": "Album",
+   "date": "1991-08-05",
+   "links": []
+  },
+  {
+   "title": "Chic",
+   "kind": "Album",
+   "date": "1986-07-31",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "http://www.studio-earth.com/Toshitaro/"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/Toshitaro"
+  }
+ ],
+ "updated": "2027-01-02"
+}

@@ -1,0 +1,436 @@
+{
+ "id": 791,
+ "name": "音羽-otoha-",
+ "kana": null,
+ "roma": "otoha",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q115937321",
+ "mbid": "779f1dee-35ca-4b75-8db5-9ae3ce3b16c8",
+ "added": "2027-01-02",
+ "releases": [
+  {
+   "title": "Dead Flutter",
+   "kind": "Single",
+   "date": "2026-09-14",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0wq8HAeRqaedtZpyos19Fr"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/6807077603"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/1066919401"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/557009949"
+    }
+   ]
+  },
+  {
+   "title": "しゅるれりら / PLAMO",
+   "kind": "EP",
+   "date": "2026-08-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%97%E3%82%85%E3%82%8B%E3%82%8C%E3%82%8A%E3%82%89-plamo-ep/6802150954"
+    }
+   ]
+  },
+  {
+   "title": "しゅるれりら",
+   "kind": "Single",
+   "date": "2026-07-10",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7p3gjRtWAHFXcEvHwnUMSz"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/6787012255"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/1020336521"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/539732756"
+    }
+   ]
+  },
+  {
+   "title": "PLAMO",
+   "kind": "Single",
+   "date": "2026-05-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/plamo-single/1896399117"
+    }
+   ]
+  },
+  {
+   "title": "LAST PLANET",
+   "kind": "Album",
+   "date": "2025-12-17",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4cHX7F9PXd9mFtUcfWBXFz"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1847805197"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/KSXX02813B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/842221002"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/473036420"
+    }
+   ]
+  },
+  {
+   "title": "イルシオン",
+   "kind": "Single",
+   "date": "2025-10-15",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3m98ZoquxCCnfBYL6JGZES"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1843380637"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/830693051"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/464197425"
+    }
+   ]
+  },
+  {
+   "title": "platinum anthem",
+   "kind": "EP",
+   "date": "2025-08-27",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5CoA3Fs0J6LK9bkiUWgoLV"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1833179073"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/804722261"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/454083570"
+    }
+   ]
+  },
+  {
+   "title": "no man's world",
+   "kind": "Single",
+   "date": "2025-07-11",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5WDwjIJ4FnIOpsOsoZnm12"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1824132475"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/781652591"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/445603894"
+    }
+   ]
+  },
+  {
+   "title": "sukimakaze",
+   "kind": "EP",
+   "date": "2025-05-28",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1mV9dzDn6GC7ydnSZAI9ZL"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1815186591"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/KSCL03587B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "pineapple tart",
+   "kind": "Single",
+   "date": "2025-03-31",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2ZSXZ3uQq96tFQW1lwRB0z"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1801908383"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/726767991"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/424359689"
+    }
+   ]
+  },
+  {
+   "title": "電光石火",
+   "kind": "Single",
+   "date": "2025-02-14",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6iV6cGMvpAuN3lLTL3mD6K"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1793301609"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/KSXX02725B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "Simulated Reality",
+   "kind": "EP",
+   "date": "2024-11-20",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7wnMlvKuAI5ynyS8suF2p1"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1770458497"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/KSXX02673B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "闇夜のダンサー",
+   "kind": "Single",
+   "date": "2024-10-06",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5Q12xPpI20esvWRr4hAskw"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1770454896"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/647933811"
+    }
+   ]
+  },
+  {
+   "title": "先生布告",
+   "kind": "Single",
+   "date": "2024-06-18",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3gEoONWwyui6cw8tXAsvP8"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1749437608"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/KSXX02634B00Z/"
+    }
+   ]
+  },
+  {
+   "title": "狂信者のパレード",
+   "kind": "Single",
+   "date": "2024-04-03",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4IXCqwMRHVNMPsz8RFpU1M"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1746673967"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/587474992"
+    }
+   ]
+  },
+  {
+   "title": "大生解 / ハッピー・エンド・ロール",
+   "kind": "Single",
+   "date": "2024-02-14",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2VMGF9VT53Se74Tdfa9xyb"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1728415423"
+    },
+    {
+     "type": "amazon",
+     "url": "https://music.amazon.co.jp/albums/B0CTMPDV84"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000087/KSXX02607B00Z/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/541930652"
+    }
+   ]
+  },
+  {
+   "title": "駆落",
+   "kind": "Single",
+   "date": "2023-10-09",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3iV0vTflDOZtpwAfjSMsDo"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1708619195"
+    }
+   ]
+  },
+  {
+   "title": "Unlockable",
+   "kind": "EP",
+   "date": "2023-04-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2s0Tt6lhGSq9udJdSwLjWB"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1679320158"
+    }
+   ]
+  },
+  {
+   "title": "PROLOGUE",
+   "kind": "EP",
+   "date": "2023-03-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1673621993"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab676161000051745d28ae88110ab02c2a089143",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://bokura.me/"
+  },
+  {
+   "type": "official",
+   "url": "https://otohaofficial.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/otoha_danso"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/_______0108"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/_.otoha._/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@otoha_danso"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCKY2bA32pWSarPK54mSbHZw"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/0FWjVS3rnr70HEuhNl0JjR"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1607448030"
+  },
+  {
+   "type": "mora",
+   "url": "https://mora.jp/artist/1885216/"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/194055247"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E9%9F%B3%E7%BE%BD-otoha-"
+  }
+ ],
+ "updated": "2027-01-02"
+}

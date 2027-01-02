@@ -1,0 +1,196 @@
+{
+ "id": 798,
+ "name": "Acherie",
+ "kana": null,
+ "roma": "Acherie",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q121354834",
+ "mbid": "66fd9870-b27a-438e-8ae7-7b199ce5e8bb",
+ "added": "2027-01-02",
+ "releases": [
+  {
+   "title": "Winter Lens",
+   "kind": "Single",
+   "date": "2024-12-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/winter-lens-single/1859500685"
+    }
+   ]
+  },
+  {
+   "title": "Flavor",
+   "kind": "EP",
+   "date": "2024-11-30",
+   "links": []
+  },
+  {
+   "title": "Summer Hug",
+   "kind": "Single",
+   "date": "2024-07-07",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/4d9DpWogorC6YXNiZE5VaQ"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0001229858/"
+    }
+   ]
+  },
+  {
+   "title": "Like Fireworks",
+   "kind": "Single",
+   "date": "2024-07-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/like-fireworks-single/1768183111"
+    }
+   ]
+  },
+  {
+   "title": "The Moment",
+   "kind": "Album",
+   "date": "2024-03-31",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/the-moment/1805811317"
+    }
+   ]
+  },
+  {
+   "title": "It’s You",
+   "kind": "EP",
+   "date": "2024-02-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/39phShtqhrZbnEnfDMd61M"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0001229884/"
+    }
+   ]
+  },
+  {
+   "title": "Cherry Bloom",
+   "kind": "Single",
+   "date": "2024-02-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cherry-bloom-single/1766463736"
+    }
+   ]
+  },
+  {
+   "title": "Palette",
+   "kind": "EP",
+   "date": "2023-12-16",
+   "links": []
+  },
+  {
+   "title": "Crystal",
+   "kind": "Single",
+   "date": "2023-11-11",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0j4PD6NWXdNHT7hLrruwAw"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/crystal-single/1718698578"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0001100330/"
+    }
+   ]
+  },
+  {
+   "title": "20 RERUN",
+   "kind": "EP",
+   "date": "2023-09-16",
+   "links": []
+  },
+  {
+   "title": "mellow",
+   "kind": "Album",
+   "date": "2022-12-04",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6xX0hXQ7xShuOM1u9We2YS"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mellow-single/1668628068"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000992039/"
+    }
+   ]
+  },
+  {
+   "title": "FLORALIES",
+   "kind": "EP",
+   "date": "2022-03-26",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7B04XbzrURltVw8Iuk5U4I"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/floralies-single/1611883962"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000876504/"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a383967ee4888f59784a5431",
+ "links": [
+  {
+   "type": "fanclub",
+   "url": "https://acherie.bitfan.id/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/Acherie_life"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/acherie_life/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UC6ln_9P1EEygXWDLA3mzf0g"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/4XHUwQkrLzHfxztZ6cZiGG"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1611878443"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/Acherie"
+  }
+ ],
+ "updated": "2027-01-02"
+}

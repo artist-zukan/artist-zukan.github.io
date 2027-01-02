@@ -1,0 +1,73 @@
+{
+ "id": 793,
+ "name": "Hideaki sasaoka",
+ "kana": null,
+ "roma": "Hideaki sasaoka",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "埼玉県",
+ "qid": "Q116936046",
+ "mbid": null,
+ "added": "2027-01-02",
+ "releases": [
+  {
+   "title": "Syurei",
+   "kind": "Single",
+   "date": "2026-10-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/syurei-single/6825678479"
+    }
+   ]
+  },
+  {
+   "title": "Draw",
+   "kind": "EP",
+   "date": "2026-07-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/draw-ep/6792459153"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02afaa3b748490e977cf28e639",
+ "links": [
+  {
+   "type": "x",
+   "url": "https://x.com/hideokasasaaki"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/hideokasasaaki/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@hideokasasaaki"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCkr9fU1WIhUhodaCpOYNsrg"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/56zNddkoh1TNAgofrir6DN"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1621212303"
+  },
+  {
+   "type": "soundcloud",
+   "url": "https://soundcloud.com/1og8psbcjsv3"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E7%AC%B9%E5%B2%A1%E7%A7%80%E6%97%AD"
+  }
+ ],
+ "updated": "2027-01-02"
+}

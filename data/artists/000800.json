@@ -1,0 +1,395 @@
+{
+ "id": 800,
+ "name": "前田有加里",
+ "kana": null,
+ "roma": "Yukari Maeda",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "埼玉県",
+ "qid": "Q121355308",
+ "mbid": "c8f50198-7abe-443f-8fcb-b91f0b3fb4b5",
+ "added": "2027-01-02",
+ "releases": [
+  {
+   "title": "Postscript.",
+   "kind": "EP",
+   "date": "2026-11-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/postscript-ep/6836695963"
+    }
+   ]
+  },
+  {
+   "title": "Kyou Wa Boku Janakatta Dake",
+   "kind": "Single",
+   "date": "2026-05-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kyou-wa-boku-janakatta-dake-single/6770387396"
+    }
+   ]
+  },
+  {
+   "title": "Gojuon No Relier",
+   "kind": "EP",
+   "date": "2025-11-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/gojuon-no-relier-ep/1858537013"
+    }
+   ]
+  },
+  {
+   "title": "Saigo No Tsubasa -The Last Wings-",
+   "kind": "Single",
+   "date": "2025-08-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/saigo-no-tsubasa-the-last-wings-single/1830632493"
+    }
+   ]
+  },
+  {
+   "title": "Emit!",
+   "kind": "Single",
+   "date": "2024-11-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3YJbH1troVLl15UVRliVZy"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/emit-ep/1782830137"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0001274857/"
+    }
+   ]
+  },
+  {
+   "title": "花恋慕 / 2shot",
+   "kind": "Single",
+   "date": "2024-03-09",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1km1ZKx2raBBmKUoEG3hqd"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0001140704/"
+    }
+   ]
+  },
+  {
+   "title": "Hanarenbo/Two Shot",
+   "kind": "Single",
+   "date": "2024-03-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/hanarenbo-two-shot-single/1733036848"
+    }
+   ]
+  },
+  {
+   "title": "Moshimoshimo",
+   "kind": "Single",
+   "date": "2024-01-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/moshimoshimo-single/1722099544"
+    }
+   ]
+  },
+  {
+   "title": "Koihajime",
+   "kind": "Single",
+   "date": "2024-01-01",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/koihajime-single/1721981297"
+    }
+   ]
+  },
+  {
+   "title": "10carat",
+   "kind": "Album",
+   "date": "2023-11-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2Q2NlY6fYTGSIkFsA0SxTS"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/10carat/1777561212"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0001232997/"
+    }
+   ]
+  },
+  {
+   "title": "もしもしも",
+   "kind": "Single",
+   "date": "2023-10-28",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3I3S5NcsjKE3WqS49QBk6w"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0001116458/"
+    }
+   ]
+  },
+  {
+   "title": "Don’t feel, Think",
+   "kind": "Single",
+   "date": "2023-09-23",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3qwTBb4qypfIRmI7ipcUB0"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dont-feel-think-single/1721970440"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0001115919/"
+    }
+   ]
+  },
+  {
+   "title": "恋はじめ",
+   "kind": "Single",
+   "date": "2023-08-26",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1qU87HslGvP9s98cWRwfdA"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0001115910/"
+    }
+   ]
+  },
+  {
+   "title": "魔法の写真館",
+   "kind": "Single",
+   "date": "2022-11-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0ExjbhJEMWIQm6Fe6lBDar"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0001169467/"
+    }
+   ]
+  },
+  {
+   "title": "Maho No Syashinkan",
+   "kind": "Single",
+   "date": "2022-11-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/maho-no-syashinkan-single/1743154616"
+    }
+   ]
+  },
+  {
+   "title": "MYSTERION",
+   "kind": "Single",
+   "date": "2020-10-28",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/6hIxGh1UImUTQbaZuXmo0l"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mysterion-single/1649372205"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000951963/"
+    }
+   ]
+  },
+  {
+   "title": "SINGLE COLLECTION UN",
+   "kind": "Album",
+   "date": "2020-05-03",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3AsCcssNrkeSjCP0n6Ruq9"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/single-collection-un/1775653632"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0001121514/"
+    }
+   ]
+  },
+  {
+   "title": "SINGLE COLLECTION DUEX",
+   "kind": "Album",
+   "date": "2020-05-03",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/546pAPON919xknPuVBB45e"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/single-collection-duex/1775599809"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0001255440/"
+    }
+   ]
+  },
+  {
+   "title": "積み木2747",
+   "kind": "Album",
+   "date": "2018-05-03",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1CFggr8YOQ5gXSjb3T7ixl"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%A9%8D%E3%81%BF%E6%9C%A82747/1505188413"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000607007/"
+    }
+   ]
+  },
+  {
+   "title": "紫陽花 / 夏がくれば…",
+   "kind": "Single",
+   "date": "2016-11-19",
+   "links": []
+  },
+  {
+   "title": "さいたまのうた–浦和–",
+   "kind": "Single",
+   "date": "2016-11-19",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/1purNnxB9mE5PzLNQj5iMu"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E3%81%AE%E3%81%86%E3%81%9F-%E6%B5%A6%E5%92%8C-single/1460142605"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000518576/"
+    }
+   ]
+  },
+  {
+   "title": "meotears",
+   "kind": "Album",
+   "date": "2014-11-22",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2631vlrsO2OTRiz2oppzmW"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/meotears/1500850011"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000598393/"
+    }
+   ]
+  },
+  {
+   "title": "ユメギフト",
+   "kind": "Album",
+   "date": "2013-11-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%A6%E3%83%A1%E3%82%AE%E3%83%95%E3%83%88/806790254"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab676161000051749728b5da6eb20625dfb1dd26",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://www.maedayukari.com/"
+  },
+  {
+   "type": "ameblo",
+   "url": "https://ameblo.jp/yukarimaeda/"
+  },
+  {
+   "type": "shop",
+   "url": "https://maedayukari.theshop.jp/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/yukarimaeda"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/pic_yukari/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@maetart"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UC59RhWWPdMGWCpjcDvtFeYg"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/6Cq89uG7ZjyuwGWfDHeIiE"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/806790262"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%89%8D%E7%94%B0%E6%9C%89%E5%8A%A0%E9%87%8C"
+  }
+ ],
+ "updated": "2027-01-02"
+}

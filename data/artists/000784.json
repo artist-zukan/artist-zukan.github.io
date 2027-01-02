@@ -1,0 +1,46 @@
+{
+ "id": 784,
+ "name": "永岡昌憲",
+ "kana": null,
+ "roma": "Masanori Nagaoka",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "兵庫県",
+ "qid": "Q118696792",
+ "mbid": "b924c537-a8b5-41c0-b96c-15e93c719eca",
+ "added": "2027-01-02",
+ "releases": [
+  {
+   "title": "情熱",
+   "kind": "Album",
+   "date": "1996-10-23",
+   "links": []
+  },
+  {
+   "title": "マンモス☆チャンス ～とびきりの恋～",
+   "kind": "Single",
+   "date": "1995-12-01",
+   "links": []
+  },
+  {
+   "title": "情熱男・灼熱女",
+   "kind": "Single",
+   "date": "1995-07-26",
+   "links": []
+  },
+  {
+   "title": "君がいれば ～あなたとなら～",
+   "kind": "Single",
+   "date": "1994-05-25",
+   "links": []
+  }
+ ],
+ "links": [
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E6%B0%B8%E5%B2%A1%E6%98%8C%E6%86%B2"
+  }
+ ],
+ "updated": "2027-01-02"
+}

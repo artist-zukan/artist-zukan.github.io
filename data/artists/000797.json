@@ -1,0 +1,121 @@
+{
+ "id": 797,
+ "name": "栢本ての",
+ "kana": null,
+ "roma": "Teno Kayamoto",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "東京都",
+ "qid": "Q121354677",
+ "mbid": "536a5a15-8a9a-4ae2-8c87-e42e94844caf",
+ "added": "2027-01-02",
+ "releases": [
+  {
+   "title": "藍",
+   "kind": "Single",
+   "date": "2025-05-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%97%8D-single/1813093868"
+    }
+   ]
+  },
+  {
+   "title": "風のしらせ",
+   "kind": "Single",
+   "date": "2025-03-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%A2%A8%E3%81%AE%E3%81%97%E3%82%89%E3%81%9B-single/1799901776"
+    }
+   ]
+  },
+  {
+   "title": "ゆりかご",
+   "kind": "Single",
+   "date": "2025-01-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%86%E3%82%8A%E3%81%8B%E3%81%94-single/1787091782"
+    }
+   ]
+  },
+  {
+   "title": "uni",
+   "kind": "EP",
+   "date": "2024-01-17",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1723030475"
+    }
+   ]
+  },
+  {
+   "title": "深層",
+   "kind": "Single",
+   "date": "2023-02-09",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%B7%B1%E5%B1%A4-single/1667810816"
+    }
+   ]
+  },
+  {
+   "title": "憧憬とロマンス",
+   "kind": "Single",
+   "date": "2021-12-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/5MG0JcyUeozZVb46RRrVhQ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1599054555"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174186567138097ccae47d757ed",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://tenokayamoto.ryzm.jp/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/TenoKayamoto"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/tenokayamoto/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCa7knJi0tFLPHdaIl8KM-AQ"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/3OlZOYziekMG8FbhtU1nTF"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1599054556"
+  },
+  {
+   "type": "ytmusic",
+   "url": "https://music.youtube.com/channel/UCNz7hvGJFXgmgEV9T1fXV3A"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E6%A0%A2%E6%9C%AC%E3%81%A6%E3%81%AE"
+  }
+ ],
+ "updated": "2027-01-02"
+}

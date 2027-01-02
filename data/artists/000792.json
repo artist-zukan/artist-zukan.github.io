@@ -1,0 +1,310 @@
+{
+ "id": 792,
+ "name": "甲田まひる",
+ "kana": null,
+ "roma": "Mahiru Coda",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "沖縄県",
+ "qid": "Q116859569",
+ "mbid": "8dbd503b-ea00-47ed-96e8-9e55a4a18628",
+ "added": "2027-01-02",
+ "releases": [
+  {
+   "title": "sweetest, me (Deluxe Edition)",
+   "kind": "Album",
+   "date": "2025-12-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sweetest-me-deluxe-edition/1852659204"
+    }
+   ]
+  },
+  {
+   "title": "sweetest, me",
+   "kind": "Album",
+   "date": "2025-10-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3vkQiQawimasdc3YC3uPjE"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/sweetest-me/1844573144"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/833789901"
+    },
+    {
+     "type": "tidal",
+     "url": "https://tidal.com/album/465388931"
+    }
+   ]
+  },
+  {
+   "title": "her",
+   "kind": "Single",
+   "date": "2025-07-25",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/3GOY8ldMEd2GVYD9vyfAFW"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/her-single/1825851020"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/785902781"
+    }
+   ]
+  },
+  {
+   "title": "Natsuloss",
+   "kind": "Single",
+   "date": "2025-06-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/natsuloss-single/1818353493"
+    }
+   ]
+  },
+  {
+   "title": "HOME PARTY",
+   "kind": "EP",
+   "date": "2025-05-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/home-party-ep/1808918848"
+    }
+   ]
+  },
+  {
+   "title": "STOP ME",
+   "kind": "Single",
+   "date": "2024-12-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/stop-me-single/1779262365"
+    }
+   ]
+  },
+  {
+   "title": "Honey:)",
+   "kind": "Single",
+   "date": "2024-10-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/honey-single/1770548706"
+    }
+   ]
+  },
+  {
+   "title": "Renai Pan",
+   "kind": "Single",
+   "date": "2024-05-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/renai-pan-single/1742980011"
+    }
+   ]
+  },
+  {
+   "title": "らぶじゅてーむ",
+   "kind": "Single",
+   "date": "2024-01-26",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/2TsUpJ4YDzsX9hBLllwMCa"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1726004275"
+    },
+    {
+     "type": "ytmusic",
+     "url": "https://music.youtube.com/playlist?list=OLAK5uy_n28Ft5oMeLGXg9BdNAdieLZUZ9UzDIsM4"
+    },
+    {
+     "type": "awa",
+     "url": "https://s.awa.fm/album/366fe41fcccb2f131547"
+    },
+    {
+     "type": "recochoku",
+     "url": "https://recochoku.jp/song/S1021731796/"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/A10302B0009675722X/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/535213762"
+    }
+   ]
+  },
+  {
+   "title": "LoveJetaime",
+   "kind": "Single",
+   "date": "2024-01-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/lovejetaime-single/1726004275"
+    }
+   ]
+  },
+  {
+   "title": "22 (Deluxe Edition)",
+   "kind": "Album",
+   "date": "2023-07-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/22-deluxe-edition/1705706707"
+    }
+   ]
+  },
+  {
+   "title": "22",
+   "kind": "Album",
+   "date": "2023-05-24",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/50rge1kVFFAutYociAWxuu"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1692344861"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/A10302B0008945215Q/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/459406245"
+    }
+   ]
+  },
+  {
+   "title": "Take my hands",
+   "kind": "Single",
+   "date": "2023-04-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/take-my-hands-single/1682443690"
+    }
+   ]
+  },
+  {
+   "title": "CHERRY PIE",
+   "kind": "Single",
+   "date": "2023-01-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/cherry-pie-single/1663291524"
+    }
+   ]
+  },
+  {
+   "title": "Snowdome",
+   "kind": "Single",
+   "date": "2022-12-23",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/snowdome-single/1654168461"
+    }
+   ]
+  },
+  {
+   "title": "Yume ooh la la",
+   "kind": "EP",
+   "date": "2022-09-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/yume-ooh-la-la-ep/1640086899"
+    }
+   ]
+  },
+  {
+   "title": "California",
+   "kind": "EP",
+   "date": "2021-11-05",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/7mlibcd5B2oLBbu31h6Smk"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1589100266"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000008/190296408656/"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/265623562"
+    }
+   ]
+  }
+ ],
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174dd74fff48392a08d19120495",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://mahirucoda.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/mahirucoda"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/mahirucoda/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@mahirucodasaid"
+  },
+  {
+   "type": "facebook",
+   "url": "https://www.facebook.com/mahirucoda"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCdxuCcds9xCd9vzHKr5cAsw"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/12jXKCFV7aE96Zt5792waP"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1364820182"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E7%94%B2%E7%94%B0%E3%81%BE%E3%81%B2%E3%82%8B"
+  }
+ ],
+ "updated": "2027-01-02"
+}

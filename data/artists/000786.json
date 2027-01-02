@@ -1,0 +1,138 @@
+{
+ "id": 786,
+ "name": "けいちゃん",
+ "kana": "けいちゃん",
+ "roma": "Keichan",
+ "genres": [
+  "ssw"
+ ],
+ "pref": null,
+ "qid": "Q109287889",
+ "mbid": "b23a394d-c32a-41cf-b390-1fa8c6a0cdf5",
+ "added": "2027-01-02",
+ "releases": [
+  {
+   "title": "Echoes",
+   "kind": "EP",
+   "date": "2025-01-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/echoes-ep/1790624397"
+    }
+   ]
+  },
+  {
+   "title": "円人",
+   "kind": "Album",
+   "date": "2023-12-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%86%86%E4%BA%BA/1714554953"
+    }
+   ]
+  },
+  {
+   "title": "馬の耳ドロップ feat. majiko",
+   "kind": "Single",
+   "date": "2023-09-06",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E9%A6%AC%E3%81%AE%E8%80%B3%E3%83%89%E3%83%AD%E3%83%83%E3%83%97-feat-majiko-single/1701912940"
+    }
+   ]
+  },
+  {
+   "title": "シンフォニア",
+   "kind": "Single",
+   "date": "2023-06-02",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/32f6L4utlS9ZDxKUwy4AXz"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1685819455"
+    }
+   ]
+  },
+  {
+   "title": "聴十戯画",
+   "kind": "Album",
+   "date": "2022-12-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%81%B4%E5%8D%81%E6%88%AF%E7%94%BB/1652431678"
+    }
+   ]
+  },
+  {
+   "title": "かげおくり",
+   "kind": "Single",
+   "date": "2022-10-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%81%8B%E3%81%92%E3%81%8A%E3%81%8F%E3%82%8A-single/1649451951"
+    }
+   ]
+  },
+  {
+   "title": "Zero Rhapsody",
+   "kind": "Single",
+   "date": "2022-09-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/zero-rhapsody-single/1638835535"
+    }
+   ]
+  },
+  {
+   "title": "殻落箱",
+   "kind": "Album",
+   "date": "2021-06-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%AE%BB%E8%90%BD%E7%AE%B1/1573709119"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "https://keichanpiano.com/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/KNOS_Key"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/keichan_info"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/keichan_piano/"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UC_DopZ9OANqNGho0wFwADqA"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1574457554"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E3%81%91%E3%81%84%E3%81%A1%E3%82%83%E3%82%93_%28%E3%83%94%E3%82%A2%E3%83%8B%E3%82%B9%E3%83%88%29"
+  }
+ ],
+ "updated": "2027-01-02"
+}

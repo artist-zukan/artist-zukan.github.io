@@ -1,0 +1,164 @@
+{
+ "id": 785,
+ "name": "山内総一郎",
+ "kana": "やまうち そういちろう",
+ "roma": "Souichirou Yamauchi",
+ "genres": [
+  "ssw"
+ ],
+ "pref": "大阪府",
+ "qid": "Q97168917",
+ "mbid": "95bc9739-9ffc-46ce-8ee4-54aba5cf8dce",
+ "added": "2027-01-02",
+ "releases": [
+  {
+   "title": "A",
+   "kind": "Album",
+   "date": "2026-07-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/a/6787821927"
+    }
+   ]
+  },
+  {
+   "title": "八月の匂い",
+   "kind": "Single",
+   "date": "2026-06-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%85%AB%E6%9C%88%E3%81%AE%E5%8C%82%E3%81%84-single/6768852937"
+    }
+   ]
+  },
+  {
+   "title": "BANBANZAI!!",
+   "kind": "Single",
+   "date": "2026-02-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/banbanzai-single/1877578114"
+    }
+   ]
+  },
+  {
+   "title": "彗星たちのカンタータ",
+   "kind": "Single",
+   "date": "2026-01-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%BD%97%E6%98%9F%E3%81%9F%E3%81%A1%E3%81%AE%E3%82%AB%E3%83%B3%E3%82%BF%E3%83%BC%E3%82%BF-single/1868887143"
+    }
+   ]
+  },
+  {
+   "title": "ソラネコ",
+   "kind": "Single",
+   "date": "2025-12-26",
+   "links": [
+    {
+     "type": "spotify",
+     "url": "https://open.spotify.com/album/0eWXvuDLRXCfsO9dPPTawQ"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/gb/album/1859871907"
+    },
+    {
+     "type": "deezer",
+     "url": "https://www.deezer.com/album/874255772"
+    }
+   ]
+  },
+  {
+   "title": "人間だし",
+   "kind": "Single",
+   "date": "2025-10-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%BA%BA%E9%96%93%E3%81%A0%E3%81%97-single/1846285882"
+    }
+   ]
+  },
+  {
+   "title": "旅にでる",
+   "kind": "Single",
+   "date": "2025-10-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%97%85%E3%81%AB%E3%81%A7%E3%82%8B-single/1846285619"
+    }
+   ]
+  },
+  {
+   "title": "GOOD FELLOWS",
+   "kind": "Single",
+   "date": "2025-10-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/good-fellows-single/1846285698"
+    }
+   ]
+  },
+  {
+   "title": "歌者",
+   "kind": "Album",
+   "date": "2022-03-16",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%AD%8C%E8%80%85-utamono/1612640514"
+    }
+   ]
+  },
+  {
+   "title": "白",
+   "kind": "Single",
+   "date": "2022-02-11",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%99%BD-single/1607074186"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "type": "official",
+   "url": "https://avex.jp/yamauchi/"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/ff_souichiro"
+  },
+  {
+   "type": "instagram",
+   "url": "https://www.instagram.com/souichiro_official/"
+  },
+  {
+   "type": "tiktok",
+   "url": "https://www.tiktok.com/@souichiro_official"
+  },
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UCl3g6FWLY8X_qp2rz-heQlQ"
+  },
+  {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/193509516"
+  },
+  {
+   "type": "wikipedia",
+   "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%86%85%E7%B7%8F%E4%B8%80%E9%83%8E"
+  }
+ ],
+ "updated": "2027-01-02"
+}
