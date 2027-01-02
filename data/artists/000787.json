@@ -12,6 +12,83 @@
  "added": "2027-01-02",
  "releases": [
   {
+   "title": "May This Happiness Come to an End",
+   "kind": "Single",
+   "date": "2026-12-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/may-this-happiness-come-to-an-end-single/6849550897"
+    }
+   ]
+  },
+  {
+   "title": "Mega Nega",
+   "kind": "Single",
+   "date": "2026-10-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/mega-nega-single/6825227589"
+    }
+   ]
+  },
+  {
+   "title": "God, Take Me to Hell!",
+   "kind": "Single",
+   "date": "2026-03-12",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/god-take-me-to-hell-single/6853940650"
+    }
+   ]
+  },
+  {
+   "title": "イン・ダクト",
+   "kind": "Single",
+   "date": "2025-01-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%A4%E3%83%B3-%E3%83%80%E3%82%AF%E3%83%88-single/1790853928"
+    }
+   ]
+  },
+  {
+   "title": "人か鬼か修羅か猫か",
+   "kind": "Single",
+   "date": "2024-10-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%BA%BA%E3%81%8B%E9%AC%BC%E3%81%8B%E4%BF%AE%E7%BE%85%E3%81%8B%E7%8C%AB%E3%81%8B-single/1774435646"
+    }
+   ]
+  },
+  {
+   "title": "何事もないよ",
+   "kind": "Single",
+   "date": "2024-08-07",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%BD%95%E4%BA%8B%E3%82%82%E3%81%AA%E3%81%84%E3%82%88-single/1759352441"
+    }
+   ]
+  },
+  {
+   "title": "誰のせいにすればいい",
+   "kind": "Single",
+   "date": "2024-05-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E8%AA%B0%E3%81%AE%E3%81%9B%E3%81%84%E3%81%AB%E3%81%99%E3%82%8C%E3%81%B0%E3%81%84%E3%81%84-single/1746862546"
+    }
+   ]
+  },
+  {
    "title": "孤独の遺伝子",
    "kind": "Single",
    "date": "2024-02-21",
@@ -31,6 +108,138 @@
     {
      "type": "tidal",
      "url": "https://tidal.com/album/344524377"
+    }
+   ]
+  },
+  {
+   "title": "愛なら捨てたはずだった",
+   "kind": "Single",
+   "date": "2023-12-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%84%9B%E3%81%AA%E3%82%89%E6%8D%A8%E3%81%A6%E3%81%9F%E3%81%AF%E3%81%9A%E3%81%A0%E3%81%A3%E3%81%9F-single/1719067967"
+    }
+   ]
+  },
+  {
+   "title": "コクーン (feat. 缶缶)",
+   "kind": "Single",
+   "date": "2023-10-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%B3%E3%82%AF%E3%83%BC%E3%83%B3-feat-%E7%BC%B6%E7%BC%B6-single/1710326641"
+    }
+   ]
+  },
+  {
+   "title": "急転直下サマー",
+   "kind": "Single",
+   "date": "2023-08-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%80%A5%E8%BB%A2%E7%9B%B4%E4%B8%8B%E3%82%B5%E3%83%9E%E3%83%BC-single/1702492352"
+    }
+   ]
+  },
+  {
+   "title": "半端者",
+   "kind": "Single",
+   "date": "2023-05-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%8D%8A%E7%AB%AF%E8%80%85-single/1687455338"
+    }
+   ]
+  },
+  {
+   "title": "(just) lein.",
+   "kind": "Single",
+   "date": "2023-03-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/just-lein-single/1675236018"
+    }
+   ]
+  },
+  {
+   "title": "空洞サイボーグ",
+   "kind": "Single",
+   "date": "2022-12-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%A9%BA%E6%B4%9E%E3%82%B5%E3%82%A4%E3%83%9C%E3%83%BC%E3%82%B0-single/1657319072"
+    }
+   ]
+  },
+  {
+   "title": "GHOST AID",
+   "kind": "Album",
+   "date": "2021-11-24",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/ghost-aid/1592427422"
+    }
+   ]
+  },
+  {
+   "title": "嘘ツキノウタ",
+   "kind": "Single",
+   "date": "2021-08-25",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%98%98%E3%83%84%E3%82%AD%E3%83%8E%E3%82%A6%E3%82%BF-single/1580703895"
+    }
+   ]
+  },
+  {
+   "title": "正気じゃいられない",
+   "kind": "Single",
+   "date": "2021-06-30",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%AD%A3%E6%B0%97%E3%81%98%E3%82%83%E3%81%84%E3%82%89%E3%82%8C%E3%81%AA%E3%81%84-single/1572623271"
+    }
+   ]
+  },
+  {
+   "title": "悪党",
+   "kind": "Single",
+   "date": "2021-04-28",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E6%82%AA%E5%85%9A-single/1563076681"
+    }
+   ]
+  },
+  {
+   "title": "ネガティブ・マシーン",
+   "kind": "Single",
+   "date": "2021-04-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%83%8D%E3%82%AC%E3%83%86%E3%82%A3%E3%83%96-%E3%83%9E%E3%82%B7%E3%83%BC%E3%83%B3-single/1562117077"
+    }
+   ]
+  },
+  {
+   "title": "e.p. 02",
+   "kind": "Album",
+   "date": "2021-04-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/e-p-02/1561136953"
     }
    ]
   },
@@ -76,9 +285,119 @@
    "url": "https://www.youtube.com/channel/UCe00WtoLa31h4Vug_7XGPNQ"
   },
   {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1456439363"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E8%B0%B7%E5%BF%97%E9%BE%8D"
   }
  ],
- "updated": "2027-01-02"
+ "updated": "2027-01-02",
+ "apple_tried": "2027-01-02",
+ "apple_ids": [
+  1456439363
+ ],
+ "tracks": {
+  "6849550897": [
+   "この幸福が終わりますように"
+  ],
+  "6825227589": [
+   "メガネガ"
+  ],
+  "6853940650": [
+   "神様、地獄に連れてって!"
+  ],
+  "1790853928": [
+   "イン・ダクト"
+  ],
+  "1774435646": [
+   "人か鬼か修羅か猫か"
+  ],
+  "1759352441": [
+   "何事もないよ"
+  ],
+  "1746862546": [
+   "誰のせいにすればいい"
+  ],
+  "1729942903": [
+   "孤独の遺伝子"
+  ],
+  "1719067967": [
+   "愛なら捨てたはずだった"
+  ],
+  "1710326641": [
+   "コクーン (feat. 缶缶)"
+  ],
+  "1702492352": [
+   "急転直下サマー"
+  ],
+  "1687455338": [
+   "半端者"
+  ],
+  "1675236018": [
+   "(just) lein."
+  ],
+  "1657319072": [
+   "空洞サイボーグ"
+  ],
+  "1592427422": [
+   "独白",
+   "嘘ツキノウタ",
+   "蓄積する毒",
+   "正気じゃいられない",
+   "不安天来",
+   "borderline",
+   "悪党",
+   "空っぽに満ちた獣",
+   "楽園へ",
+   "ネガティブ・マシーン",
+   "美しき無常"
+  ],
+  "1580703895": [
+   "嘘ツキノウタ"
+  ],
+  "1572623271": [
+   "正気じゃいられない"
+  ],
+  "1563076681": [
+   "悪党"
+  ],
+  "1562117077": [
+   "ネガティブ・マシーン"
+  ],
+  "1561136953": [
+   "borderline",
+   "空白の朝"
+  ],
+  "1555393075": [
+   "独白",
+   "空っぽに満ちた獣",
+   "楽園へ"
+  ]
+ },
+ "album_names": {
+  "6849550897": "この幸福が終わりますように",
+  "6825227589": "メガネガ",
+  "6853940650": "神様、地獄に連れてって!",
+  "1790853928": "イン・ダクト",
+  "1774435646": "人か鬼か修羅か猫か",
+  "1759352441": "何事もないよ",
+  "1746862546": "誰のせいにすればいい",
+  "1729942903": "孤独の遺伝子",
+  "1719067967": "愛なら捨てたはずだった",
+  "1710326641": "コクーン (feat. 缶缶)",
+  "1702492352": "急転直下サマー",
+  "1687455338": "半端者",
+  "1675236018": "",
+  "1657319072": "空洞サイボーグ",
+  "1592427422": "",
+  "1580703895": "嘘ツキノウタ",
+  "1572623271": "正気じゃいられない",
+  "1563076681": "悪党",
+  "1562117077": "ネガティブ・マシーン",
+  "1561136953": "",
+  "1555393075": ""
+ },
+ "deezer_tried": "2027-01-02"
 }

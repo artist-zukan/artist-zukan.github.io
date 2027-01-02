@@ -51,16 +51,16 @@
      "url": "https://open.spotify.com/album/2tPtbV8lndPLQsWfziKtWQ"
     },
     {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/bitter-sweets-%E8%8B%A6%E3%81%84%E6%9E%9C%E5%AE%9F-single/1607627262"
+    },
+    {
      "type": "mora",
      "url": "https://mora.jp/package/43000074/TCJPR0000870966_hires/"
     },
     {
      "type": "deezer",
      "url": "https://www.deezer.com/album/291509252"
-    },
-    {
-     "type": "apple",
-     "url": "https://music.apple.com/jp/album/bitter-sweets-%E8%8B%A6%E3%81%84%E6%9E%9C%E5%AE%9F-single/1607627262"
     }
    ]
   },
@@ -210,17 +210,17 @@
      "url": "https://open.spotify.com/album/1FIf0WmUgnLvCWtdd8suHT"
     },
     {
-     "type": "mora",
-     "url": "https://mora.jp/package/43000074/TCJPR0000608968_hires/"
-    },
-    {
      "type": "apple",
      "url": "https://music.apple.com/jp/album/%E5%A4%9C%E3%81%AE%E6%9E%9C%E3%81%A6%E3%81%AB%E5%90%B9%E3%81%8F%E9%A2%A8%E3%82%88-single/1505747712"
+    },
+    {
+     "type": "mora",
+     "url": "https://mora.jp/package/43000074/TCJPR0000608968_hires/"
     }
    ]
   }
  ],
- "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174ff911b7771623b530a4e16b5",
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616100005174ff911b7771623b530a4e16b5",
  "links": [
   {
    "type": "official",
@@ -252,7 +252,7 @@
   },
   {
    "type": "youtube",
-   "url": "https://www.youtube.com/%E5%9D%82%E6%9C%AC%E3%81%A4%E3%81%A8%E3%82%80TsutomuSakamotoChannel"
+   "url": "https://www.youtube.com/channel/UC5NVM70DkI9qzH1j79pZAnA"
   },
   {
    "type": "spotify",
@@ -275,7 +275,7 @@
    "url": "https://ja.wikipedia.org/wiki/%E5%9D%82%E6%9C%AC%E3%81%A4%E3%81%A8%E3%82%80"
   }
  ],
- "updated": "2026-12-20",
+ "updated": "2027-01-02",
  "apple_tried": "2026-12-20",
  "apple_ids": [
   1505734893
@@ -502,5 +502,14 @@
   "宮原康平": "f5f00ff1-07b2-43fb-99d0-1e5214933799",
   "桑原永江": "8465a6a6-0b18-4e66-9b1a-118e2968837c"
  },
- "credits_tried": "2026-12-20"
+ "credits_tried": "2026-12-20",
+ "submitted_links": [
+  {
+   "type": "youtube",
+   "url": "https://www.youtube.com/channel/UC5NVM70DkI9qzH1j79pZAnA"
+  }
+ ],
+ "fixed": {
+  "name": "坂本つとむ"
+ }
 }

@@ -69,5 +69,22 @@
    "url": "https://ja.wikipedia.org/wiki/%E7%AC%B9%E5%B2%A1%E7%A7%80%E6%97%AD"
   }
  ],
- "updated": "2027-01-02"
+ "updated": "2027-01-02",
+ "tracks": {
+  "6825678479": [
+   "秀麗",
+   "秀麗 (Instrumental)"
+  ],
+  "6792459153": [
+   "draw",
+   "Limit",
+   "cosmetic",
+   "purple",
+   "U.F.O"
+  ]
+ },
+ "album_names": {
+  "6825678479": "秀麗",
+  "6792459153": ""
+ }
 }

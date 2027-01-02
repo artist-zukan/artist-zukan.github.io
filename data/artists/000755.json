@@ -622,5 +622,19 @@
  },
  "deezer_tried": "2026-12-31",
  "deezer_id": 4918097,
- "jp_titles": {}
+ "jp_titles": {},
+ "bands": [
+  {
+   "name": "SEBASTIAN X",
+   "mbid": "a0b0536c-7501-4d2b-980f-19a879316f8f",
+   "member": true,
+   "ended": false
+  }
+ ],
+ "credits": {
+  "works": {},
+  "songs": {}
+ },
+ "credit_ids": {},
+ "credits_tried": "2027-01-02"
 }

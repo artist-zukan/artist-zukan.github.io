@@ -214,5 +214,78 @@
    "url": "https://ja.wikipedia.org/wiki/%E3%81%8A%E3%81%8B%E3%82%82%E3%81%A8%E3%81%88%E3%81%BF"
   }
  ],
- "updated": "2027-01-01"
+ "updated": "2027-01-01",
+ "tracks": {
+  "1691859255": [
+   "sweet moratorium"
+  ],
+  "1653712158": [
+   "ANSWER",
+   "ILY IMY",
+   "MOTEL",
+   "seaside / cafeteria",
+   "生活",
+   "fall"
+  ],
+  "1580330615": [
+   "fall"
+  ],
+  "1534846367": [
+   "僕らtruth ~Brazilian flying remix~"
+  ],
+  "1534855754": [
+   "(you're)my crush ~Jamaican rock steady remix~"
+  ],
+  "1516953810": [],
+  "1480370980": [
+   "待つ人",
+   "himitsu",
+   "POOL(gappy ver.)",
+   "(you're)my crush",
+   "PURE",
+   "チックタックメモリー",
+   "planet(gappy ver.)",
+   "subway",
+   "僕らtruth",
+   "TWO LOVE",
+   "remind"
+  ],
+  "1125887044": [
+   "POOL",
+   "ひみつ",
+   "planet"
+  ],
+  "1053374478": [
+   "HIT NUMBER",
+   "Fantasy",
+   "ストライク!",
+   "BLUE NIGHT",
+   "moonwalk",
+   "東京サーチライト",
+   "大黒ふ頭で逢いましょう",
+   "HIT NUMBER - EVISBEATSとPUNCH REMIX"
+  ],
+  "1857905758": [
+   "HIT NUMBER (2025 Remaster)",
+   "Fantasy (2025 Remaster)",
+   "ストライク! (2025 Remaster)",
+   "BLUE NIGHT (2025 Remaster)",
+   "moonwalk (2025 Remaster)",
+   "東京サーチライト (2025 Remaster)",
+   "大黒ふ頭で逢いましょう (2025 Remaster)",
+   "HIT NUMBER - EVISBEATSとPUNCH REMIX (2025 Remaster)"
+  ]
+ },
+ "album_names": {
+  "1691859255": "",
+  "1653712158": "",
+  "1580330615": "",
+  "1534846367": "僕らtruth ~Brazilian flying remix~",
+  "1534855754": "",
+  "1516953810": "",
+  "1480370980": "",
+  "1125887044": "",
+  "1053374478": "ストライク!",
+  "1857905758": "ストライク! (2025 Remaster)"
+ }
 }

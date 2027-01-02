@@ -12,6 +12,39 @@
  "added": "2027-01-02",
  "releases": [
   {
+   "title": "生きている",
+   "kind": "Single",
+   "date": "2026-07-15",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E7%94%9F%E3%81%8D%E3%81%A6%E3%81%84%E3%82%8B-single/6809579236"
+    }
+   ]
+  },
+  {
+   "title": "わざとなの",
+   "kind": "Single",
+   "date": "2026-06-03",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%8F%E3%81%96%E3%81%A8%E3%81%AA%E3%81%AE-single/6810396932"
+    }
+   ]
+  },
+  {
+   "title": "嘘はなかったと思っていたい",
+   "kind": "Single",
+   "date": "2026-05-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E5%98%98%E3%81%AF%E3%81%AA%E3%81%8B%E3%81%A3%E3%81%9F%E3%81%A8%E6%80%9D%E3%81%A3%E3%81%A6%E3%81%84%E3%81%9F%E3%81%84-single/6810389473"
+    }
+   ]
+  },
+  {
    "title": "想い愛支え愛",
    "kind": "Single",
    "date": "2025-12-10",
@@ -19,6 +52,28 @@
     {
      "type": "spotify",
      "url": "https://open.spotify.com/album/4a6wFZIrNAttzXPsXgwl6c"
+    }
+   ]
+  },
+  {
+   "title": "Abounding Love",
+   "kind": "Single",
+   "date": "2025-12-10",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/abounding-love-single/1854742992"
+    }
+   ]
+  },
+  {
+   "title": "Punching Out",
+   "kind": "Single",
+   "date": "2025-08-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/punching-out-single/1830978421"
     }
    ]
   },
@@ -34,6 +89,17 @@
    ]
   },
   {
+   "title": "Fading Away (feat. Daiki Ueno)",
+   "kind": "Single",
+   "date": "2025-05-14",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/fading-away-feat-daiki-ueno-single/1811617584"
+    }
+   ]
+  },
+  {
    "title": "本気で恋してたって話",
    "kind": "Single",
    "date": "2024-12-18",
@@ -45,6 +111,17 @@
    ]
   },
   {
+   "title": "Just Me, Inlove With You",
+   "kind": "Single",
+   "date": "2024-12-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/just-me-inlove-with-you-single/1783880271"
+    }
+   ]
+  },
+  {
    "title": "and I...",
    "kind": "Single",
    "date": "2024-11-06",
@@ -52,6 +129,10 @@
     {
      "type": "spotify",
      "url": "https://open.spotify.com/album/43vFcGaxe7hB50FxHUr3BN"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/and-i-single/1777547008"
     }
    ]
   },
@@ -63,6 +144,17 @@
     {
      "type": "spotify",
      "url": "https://open.spotify.com/album/5gQFg1uszRadqMR4xmwoNh"
+    }
+   ]
+  },
+  {
+   "title": "You Rock Award",
+   "kind": "Single",
+   "date": "2024-09-04",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/you-rock-award-single/1765254379"
     }
    ]
   },
@@ -97,6 +189,17 @@
    ]
   },
   {
+   "title": "Connected Apart",
+   "kind": "Single",
+   "date": "2024-05-29",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/connected-apart-single/1747839070"
+    }
+   ]
+  },
+  {
    "title": "君の好きな人が私だったらいいな (Piano ver.)",
    "kind": "Single",
    "date": "2024-03-27",
@@ -104,6 +207,17 @@
     {
      "type": "spotify",
      "url": "https://open.spotify.com/album/3MU9ZCGVqhvTwflsAzKBtC"
+    }
+   ]
+  },
+  {
+   "title": "Kimino-Sukina-Hitoga-Watashidattara-Iina (Piano Ver.)",
+   "kind": "Single",
+   "date": "2024-03-27",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/kimino-sukina-hitoga-watashidattara-iina-piano-ver-single/1738002027"
     }
    ]
   },
@@ -119,6 +233,17 @@
    ]
   },
   {
+   "title": "Dear My Ex...",
+   "kind": "Single",
+   "date": "2023-12-20",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/dear-my-ex-single/1719921920"
+    }
+   ]
+  },
+  {
    "title": "恋人みたいに",
    "kind": "Single",
    "date": "2023-11-22",
@@ -126,6 +251,17 @@
     {
      "type": "spotify",
      "url": "https://open.spotify.com/album/7eaqcFNOwVwfOClyUqhXkt"
+    }
+   ]
+  },
+  {
+   "title": "Wanna Be Your Precious",
+   "kind": "Single",
+   "date": "2023-11-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/wanna-be-your-precious-single/1714732377"
     }
    ]
   },
@@ -145,6 +281,17 @@
    ]
   },
   {
+   "title": "Wishing I'm Her",
+   "kind": "Single",
+   "date": "2023-04-26",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/wishing-im-her-single/1681508459"
+    }
+   ]
+  },
+  {
    "title": "推しへの感謝のうた",
    "kind": "Single",
    "date": "2023-02-22",
@@ -160,6 +307,17 @@
    ]
   },
   {
+   "title": "Love Song to My \"OSHI\"",
+   "kind": "Single",
+   "date": "2023-02-22",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/love-song-to-my-oshi-single/1670265911"
+    }
+   ]
+  },
+  {
    "title": "幸せだったね",
    "kind": "Single",
    "date": "2022-12-21",
@@ -171,6 +329,17 @@
     {
      "type": "deezer",
      "url": "https://www.deezer.com/album/400908367"
+    }
+   ]
+  },
+  {
+   "title": "Forget about You",
+   "kind": "Single",
+   "date": "2022-12-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/forget-about-you-single/1657611818"
     }
    ]
   },
@@ -205,6 +374,10 @@
     {
      "type": "spotify",
      "url": "https://open.spotify.com/album/2hQA1YcoCIow4OIRCHSO0d"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/1-%E3%81%AE%E5%A5%87%E8%B7%A1-single/1638861561"
     }
    ]
   },
@@ -224,6 +397,17 @@
    ]
   },
   {
+   "title": "キミとの日々を忘れない",
+   "kind": "Single",
+   "date": "2022-03-21",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E3%82%AD%E3%83%9F%E3%81%A8%E3%81%AE%E6%97%A5%E3%80%85%E3%82%92%E5%BF%98%E3%82%8C%E3%81%AA%E3%81%84-single/1611184254"
+    }
+   ]
+  },
+  {
    "title": "会いたいな",
    "kind": "Single",
    "date": "2021-12-29",
@@ -231,6 +415,10 @@
     {
      "type": "spotify",
      "url": "https://open.spotify.com/album/3YlYW7WfeDvrrlvpnmm6go"
+    },
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/%E4%BC%9A%E3%81%84%E3%81%9F%E3%81%84%E3%81%AA-single/1599098800"
     }
    ]
   },
@@ -242,6 +430,17 @@
     {
      "type": "spotify",
      "url": "https://open.spotify.com/album/6v8elj2G4Fsfa8UutZWdVn"
+    }
+   ]
+  },
+  {
+   "title": "Thinking of You",
+   "kind": "Single",
+   "date": "2021-08-18",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/thinking-of-you-single/1656337091"
     }
    ]
   }
@@ -269,9 +468,121 @@
    "url": "https://open.spotify.com/artist/6geY1qz5UkWhIMQxp3oHCr"
   },
   {
+   "type": "apple",
+   "url": "https://music.apple.com/jp/artist/1577735026"
+  },
+  {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/153633012"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E6%89%8B%E3%81%8C%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%A0%E3%83%91%E3%83%B3"
   }
  ],
- "updated": "2027-01-02"
+ "updated": "2027-01-02",
+ "apple_tried": "2027-01-02",
+ "apple_ids": [
+  1577735026
+ ],
+ "tracks": {
+  "6809579236": [
+   "生きている"
+  ],
+  "6810396932": [
+   "わざとなの"
+  ],
+  "6810389473": [
+   "嘘はなかったと思っていたい"
+  ],
+  "1854742992": [
+   "想い愛支え愛"
+  ],
+  "1830978421": [
+   "お先に失礼します"
+  ],
+  "1811617584": [
+   "消えないで (feat. 上野大樹)"
+  ],
+  "1783880271": [
+   "本気で恋してたって話"
+  ],
+  "1777547008": [
+   "and I..."
+  ],
+  "1765254379": [
+   "頑張ったで賞"
+  ],
+  "1749175311": [
+   "儚き遠恋 (feat. 手がクリームパン)"
+  ],
+  "1747839070": [
+   "会えなくても繋がってる"
+  ],
+  "1738002027": [
+   "君の好きな人が私だったらいいな (Piano ver.)"
+  ],
+  "1719921920": [
+   "拝啓元恋人へ"
+  ],
+  "1714732377": [
+   "恋人みたいに"
+  ],
+  "1681508459": [
+   "君の好きな人が私だったらいいな"
+  ],
+  "1670265911": [
+   "推しへの感謝のうた"
+  ],
+  "1657611818": [
+   "幸せだったね"
+  ],
+  "1652594264": [
+   "世紀末並みに恋してる"
+  ],
+  "1638861561": [
+   "1%の奇跡"
+  ],
+  "1635530117": [
+   "弱虫のち晴れ",
+   "弱虫のち晴れ(Instrumental)"
+  ],
+  "1611184254": [
+   "キミとの日々を忘れない"
+  ],
+  "1599098800": [
+   "会いたいな"
+  ],
+  "1656337091": [
+   "特別じゃなくても君を想ってる"
+  ]
+ },
+ "album_names": {
+  "6809579236": "生きている",
+  "6810396932": "わざとなの",
+  "6810389473": "嘘はなかったと思っていたい",
+  "1854742992": "想い愛支え愛",
+  "1830978421": "お先に失礼します",
+  "1811617584": "消えないで (feat. 上野大樹)",
+  "1783880271": "本気で恋してたって話",
+  "1777547008": "",
+  "1765254379": "頑張ったで賞",
+  "1749175311": "儚き遠恋 (feat. 手がクリームパン)",
+  "1747839070": "会えなくても繋がってる",
+  "1738002027": "君の好きな人が私だったらいいな (Piano ver.)",
+  "1719921920": "拝啓元恋人へ",
+  "1714732377": "恋人みたいに",
+  "1681508459": "君の好きな人が私だったらいいな",
+  "1670265911": "推しへの感謝のうた",
+  "1657611818": "幸せだったね",
+  "1652594264": "世紀末並みに恋してる",
+  "1638861561": "1%の奇跡",
+  "1635530117": "弱虫のち晴れ",
+  "1611184254": "キミとの日々を忘れない",
+  "1599098800": "会いたいな",
+  "1656337091": "特別じゃなくても君を想ってる"
+ },
+ "deezer_tried": "2027-01-02",
+ "deezer_id": 153633012,
+ "jp_titles": {}
 }

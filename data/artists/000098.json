@@ -28,6 +28,10 @@
   {
    "type": "spotify",
    "url": "https://open.spotify.com/artist/3DL0SKoQo2pUhorsaFr05c"
+  },
+  {
+   "type": "linkcore",
+   "url": "https://linkco.re/uaARHN3x"
   }
  ],
  "fixed": {
@@ -37,6 +41,17 @@
  "name": "水谷真利亜",
  "kana": "みずたに まりあ",
  "releases": [
+  {
+   "title": "Smile",
+   "kind": "Single",
+   "date": "2027-01-08",
+   "links": [
+    {
+     "type": "apple",
+     "url": "https://music.apple.com/jp/album/smile-single/6854716013"
+    }
+   ]
+  },
   {
    "title": "When You Wish Upon a Star",
    "kind": "Single",
@@ -99,6 +114,10 @@
  ],
  "links": [
   {
+   "type": "linkcore",
+   "url": "https://linkco.re/uaARHN3x"
+  },
+  {
    "type": "x",
    "url": "https://x.com/Maria_Sing0723"
   },
@@ -123,7 +142,7 @@
    "url": "https://music.apple.com/jp/artist/6810588985"
   }
  ],
- "updated": "2026-12-26",
+ "updated": "2027-01-02",
  "works": [
   "愛？不穏",
   "未成年",
@@ -136,7 +155,7 @@
  "aka": [
   "MARIA"
  ],
- "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0289f54bcb83f7b8018fda4424",
+ "icon": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e485e7493697136d27a0a485",
  "deezer_tried": "2026-12-16",
  "apple_albums": [
   1605748206,
@@ -165,12 +184,16 @@
   ],
   "1603058319": [
    "未成年"
+  ],
+  "6854716013": [
+   "Smile"
   ]
  },
  "album_names": {
   "6846697982": "",
   "6810631215": "愛?不穏",
   "1605748206": "あのね。",
-  "1603058319": "未成年"
+  "1603058319": "未成年",
+  "6854716013": ""
  }
 }

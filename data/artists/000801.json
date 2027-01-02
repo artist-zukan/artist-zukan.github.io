@@ -1,0 +1,41 @@
+{
+ "id": 801,
+ "added": "2027-01-02",
+ "genres": [
+  "ssw"
+ ],
+ "works": [
+  "リップル",
+  "チェンジ"
+ ],
+ "submitted_links": [
+  {
+   "type": "official",
+   "url": "https://ao-music.net/"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/5NUhVvh0ERaLUcVqbUfDhK"
+  }
+ ],
+ "fixed": {
+  "name": "ao",
+  "kana": "あお"
+ },
+ "name": "ao",
+ "kana": "あお",
+ "apple_ids": [],
+ "releases": [],
+ "icon": "https://image-cdn-ak.spotifycdn.com/image/ab67616100005174187dba962f246a1b120d441d",
+ "links": [
+  {
+   "type": "official",
+   "url": "https://ao-music.net/"
+  },
+  {
+   "type": "spotify",
+   "url": "https://open.spotify.com/artist/5NUhVvh0ERaLUcVqbUfDhK"
+  }
+ ],
+ "updated": "2027-01-02"
+}

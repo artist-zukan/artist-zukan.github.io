@@ -192,5 +192,56 @@
    "url": "https://ja.wikipedia.org/wiki/Acherie"
   }
  ],
- "updated": "2027-01-02"
+ "updated": "2027-01-02",
+ "tracks": {
+  "1859500685": [
+   "Winter Lens"
+  ],
+  "1768183111": [
+   "Like Fireworks"
+  ],
+  "1805811317": [
+   "Burn Out",
+   "Daisy",
+   "無法地帯",
+   "My Future Code",
+   "Find Our Dream Road",
+   "Stand On",
+   "Blue Star",
+   "Starlight",
+   "Live a lie",
+   "秘色",
+   "Crystal",
+   "浸透",
+   "Secret love",
+   "lullaby",
+   "Cherry Bloom",
+   "Palette"
+  ],
+  "1766463736": [
+   "Cherry Bloom"
+  ],
+  "1718698578": [
+   "Crystal"
+  ],
+  "1668628068": [
+   "Find Our Dream Road",
+   "Stand On",
+   "Blue Star"
+  ],
+  "1611883962": [
+   "Daisy",
+   "無法地帯",
+   "My Future Code"
+  ]
+ },
+ "album_names": {
+  "1859500685": "",
+  "1768183111": "",
+  "1805811317": "",
+  "1766463736": "",
+  "1718698578": "",
+  "1668628068": "",
+  "1611883962": ""
+ }
 }

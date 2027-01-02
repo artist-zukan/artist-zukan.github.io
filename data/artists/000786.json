@@ -130,9 +130,88 @@
    "url": "https://music.apple.com/jp/artist/1574457554"
   },
   {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/95409942"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E3%81%91%E3%81%84%E3%81%A1%E3%82%83%E3%82%93_%28%E3%83%94%E3%82%A2%E3%83%8B%E3%82%B9%E3%83%88%29"
   }
  ],
- "updated": "2027-01-02"
+ "updated": "2027-01-02",
+ "tracks": {
+  "1790624397": [
+   "HELLO...",
+   "√Advent",
+   "YAKVTA",
+   "Savage‐404‐",
+   "Nocturne",
+   "Fortuna's Call"
+  ],
+  "1714554953": [
+   "→Entrance",
+   "馬の耳ドロップ feat. majiko",
+   "千鬼への合流",
+   "夜行 feat. majiko",
+   "MAIHIME",
+   "Life Game",
+   "Dance of Lake",
+   "シンフォニア",
+   "recollection",
+   "愛葬 feat. majiko",
+   "Exit→"
+  ],
+  "1701912940": [
+   "馬の耳ドロップ feat. majiko"
+  ],
+  "1685819455": [
+   "シンフォニア"
+  ],
+  "1652431678": [
+   "Edo",
+   "Lv.OFF",
+   "人間失格",
+   "Freestyle Piano Etude",
+   "Zero Rhapsody",
+   "Dear U",
+   "R-101",
+   "がぶ",
+   "is Life",
+   "かげおくり"
+  ],
+  "1649451951": [
+   "かげおくり"
+  ],
+  "1638835535": [
+   "Zero Rhapsody"
+  ],
+  "1573709119": [
+   "√Future",
+   "HIRAKE-GOMA",
+   "千寸法師",
+   "From Impulse",
+   "透明シンデレラ",
+   "思い出に添えて",
+   "般若",
+   "動き出すラボラトリー",
+   "パスピエ",
+   "World & Me",
+   "浄土",
+   "√Future (Instrumental ver. [Bonus Track])"
+  ]
+ },
+ "album_names": {
+  "1790624397": "",
+  "1714554953": "円人",
+  "1701912940": "馬の耳ドロップ feat. majiko",
+  "1685819455": "シンフォニア",
+  "1652431678": "聴十戯画",
+  "1649451951": "かげおくり",
+  "1638835535": "",
+  "1573709119": "殻落箱"
+ },
+ "deezer_tried": "2027-01-02",
+ "deezer_id": 95409942,
+ "jp_titles": {},
+ "icon": "https://cdn-images.dzcdn.net/images/artist/70fa2a458946cf63177510870e7de0ec/250x250-000000-80-0-0.jpg"
 }

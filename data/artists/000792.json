@@ -302,9 +302,158 @@
    "url": "https://music.apple.com/jp/artist/1364820182"
   },
   {
+   "type": "deezer",
+   "url": "https://www.deezer.com/artist/15123319"
+  },
+  {
    "type": "wikipedia",
    "url": "https://ja.wikipedia.org/wiki/%E7%94%B2%E7%94%B0%E3%81%BE%E3%81%B2%E3%82%8B"
   }
  ],
- "updated": "2027-01-02"
+ "updated": "2027-01-02",
+ "tracks": {
+  "1852659204": [
+   "STREET LIFE",
+   "ALL BOUT ME",
+   "TEENAGE BLUE",
+   "OMO",
+   "KNIFE",
+   "2AM",
+   "TASTE",
+   "SLEEP MODE",
+   "SORRY (4 WAITIN' 4 U)",
+   "BAD REPUTATION",
+   "her",
+   "特等席",
+   "らぶじゅてーむ",
+   "ナツロス",
+   "SIDE EYE",
+   "DOOR",
+   "ALONE",
+   "STOP ME",
+   "MISSION",
+   "MISSION (Remix)",
+   "M (Remix)",
+   "らぶじゅてーむ (Remix)",
+   "CHERRY PIE (Remix)",
+   "Snowdome (Remix)",
+   "HOME PARTY (Remix)"
+  ],
+  "1844573144": [
+   "STREET LIFE",
+   "ALL BOUT ME",
+   "TEENAGE BLUE",
+   "OMO",
+   "KNIFE",
+   "2AM",
+   "TASTE",
+   "SLEEP MODE",
+   "SORRY (4 WAITIN' 4 U)",
+   "BAD REPUTATION"
+  ],
+  "1825851020": [
+   "her"
+  ],
+  "1818353493": [
+   "ナツロス"
+  ],
+  "1808918848": [
+   "MISSION",
+   "HOME PARTY",
+   "SOURBITES",
+   "DOOR",
+   "ALONE"
+  ],
+  "1779262365": [
+   "STOP ME",
+   "SIDE EYE",
+   "I LIKE IT LIKE THAT"
+  ],
+  "1770548706": [
+   "Honey:)"
+  ],
+  "1742980011": [
+   "れんあいパン"
+  ],
+  "1726004275": [
+   "らぶじゅてーむ"
+  ],
+  "1705706707": [
+   "Ignition",
+   "ターゲット",
+   "22",
+   "Toyhouse",
+   "CHERRY PIE",
+   "One More Time",
+   "Ame Ame Za Za",
+   "Snowdome",
+   "Take my hands ～君となら～",
+   "in the air",
+   "California",
+   "Sugar=High",
+   "M",
+   "One More Time (feat. Gottz) [Bonus Track]",
+   "Ame Ame Za Za (feat. YINYO) [Bonus Track]",
+   "M (feat. SANTAWORLDVIEW) [Bonus Track]"
+  ],
+  "1692344861": [
+   "Ignition",
+   "ターゲット",
+   "22",
+   "Toyhouse",
+   "CHERRY PIE",
+   "One More Time",
+   "Ame Ame Za Za",
+   "Snowdome",
+   "Take my hands ～君となら～",
+   "in the air",
+   "California",
+   "Sugar=High",
+   "M"
+  ],
+  "1682443690": [
+   "Take my hands ～君となら～"
+  ],
+  "1663291524": [
+   "CHERRY PIE"
+  ],
+  "1654168461": [
+   "Snowdome",
+   "SECM (Sausage Egg & Cheese Muffin)",
+   "Snowdome (Instrumental)"
+  ],
+  "1640086899": [
+   "夢うらら",
+   "ごめんなさい",
+   "夢うらら (Instrumental)",
+   "Yume ooh la la.pf"
+  ],
+  "1589100266": [
+   "California",
+   "Love My Distance",
+   "California.pf",
+   "California_demo@201113"
+  ]
+ },
+ "album_names": {
+  "1852659204": "",
+  "1844573144": "",
+  "1825851020": "",
+  "1818353493": "ナツロス",
+  "1808918848": "",
+  "1779262365": "",
+  "1770548706": "",
+  "1742980011": "れんあいパン",
+  "1726004275": "らぶじゅてーむ",
+  "1705706707": "",
+  "1692344861": "",
+  "1682443690": "Take my hands ～君となら～",
+  "1663291524": "",
+  "1654168461": "",
+  "1640086899": "夢うらら",
+  "1589100266": ""
+ },
+ "deezer_tried": "2027-01-02",
+ "deezer_id": 15123319,
+ "jp_titles": {}
 }
